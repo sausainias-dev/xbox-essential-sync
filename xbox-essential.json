@@ -8,7 +8,7 @@
     "ea_play": "https://gamescriptions.com/subscription/service/xbox_ea_play",
     "ubisoft_classics": "https://gamescriptions.com/subscription/service/xbox_ubisoft_classics"
   },
-  "updated_at": "2026-11-28T23:12:10.300457+00:00",
+  "updated_at": "2026-11-29T04:35:07.401967+00:00",
   "service_counts": {
     "essential": 74,
     "pc": 569,
@@ -339,56 +339,56 @@
           "name": "Aliens: Dark Descent",
           "url": "https://gamescriptions.com/game/204354",
           "year": 2023,
-          "date_label": "Nov 30",
+          "date_label": "Tomorrow",
           "date_type": "leaves"
         },
         {
           "name": "Banishers: Ghosts of New Eden",
           "url": "https://gamescriptions.com/game/228539",
           "year": 2024,
-          "date_label": "Nov 30",
+          "date_label": "Tomorrow",
           "date_type": "leaves"
         },
         {
           "name": "Gabby's Dollhouse: Ready to Party",
           "url": "https://gamescriptions.com/game/355923",
           "year": 2025,
-          "date_label": "Nov 30",
+          "date_label": "Tomorrow",
           "date_type": "leaves"
         },
         {
           "name": "Generation Zero",
           "url": "https://gamescriptions.com/game/65445",
           "year": 2019,
-          "date_label": "Nov 30",
+          "date_label": "Tomorrow",
           "date_type": "leaves"
         },
         {
           "name": "Kill it with Fire 2",
           "url": "https://gamescriptions.com/game/252847",
           "year": 2025,
-          "date_label": "Nov 30",
+          "date_label": "Tomorrow",
           "date_type": "leaves"
         },
         {
           "name": "Moving Out 2",
           "url": "https://gamescriptions.com/game/214397",
           "year": 2023,
-          "date_label": "Nov 30",
+          "date_label": "Tomorrow",
           "date_type": "leaves"
         },
         {
           "name": "Star Trucker",
           "url": "https://gamescriptions.com/game/252787",
           "year": 2024,
-          "date_label": "Nov 30",
+          "date_label": "Tomorrow",
           "date_type": "leaves"
         },
         {
           "name": "Totally Reliable Delivery Service",
           "url": "https://gamescriptions.com/game/114058",
           "year": 2020,
-          "date_label": "Nov 30",
+          "date_label": "Tomorrow",
           "date_type": "leaves"
         }
       ],
@@ -8535,9 +8535,9 @@
         "ultimate": "Nov 27, 2024"
       },
       "leaving_dates": {
-        "pc": "Nov 30",
-        "premium": "Nov 30",
-        "ultimate": "Nov 30"
+        "pc": "Tomorrow",
+        "premium": "Tomorrow",
+        "ultimate": "Tomorrow"
       },
       "new_plan_order": {},
       "leaving_plan_order": {
@@ -12923,9 +12923,9 @@
         "ultimate": "Nov 25, 2025"
       },
       "leaving_dates": {
-        "pc": "Nov 30",
-        "premium": "Nov 30",
-        "ultimate": "Nov 30"
+        "pc": "Tomorrow",
+        "premium": "Tomorrow",
+        "ultimate": "Tomorrow"
       },
       "new_plan_order": {},
       "leaving_plan_order": {
@@ -34570,9 +34570,9 @@
       ],
       "plan_added_dates": {},
       "leaving_dates": {
-        "pc": "Nov 30",
-        "premium": "Nov 30",
-        "ultimate": "Nov 30"
+        "pc": "Tomorrow",
+        "premium": "Tomorrow",
+        "ultimate": "Tomorrow"
       },
       "new_plan_order": {},
       "leaving_plan_order": {
@@ -36062,9 +36062,9 @@
         "ultimate": "December 2021"
       },
       "leaving_dates": {
-        "pc": "Nov 30",
-        "premium": "Nov 30",
-        "ultimate": "Nov 30"
+        "pc": "Tomorrow",
+        "premium": "Tomorrow",
+        "ultimate": "Tomorrow"
       },
       "new_plan_order": {},
       "leaving_plan_order": {
@@ -43061,9 +43061,9 @@
         "ultimate": "Nov 25, 2025"
       },
       "leaving_dates": {
-        "pc": "Nov 30",
-        "premium": "Nov 30",
-        "ultimate": "Nov 30"
+        "pc": "Tomorrow",
+        "premium": "Tomorrow",
+        "ultimate": "Tomorrow"
       },
       "new_plan_order": {},
       "leaving_plan_order": {
@@ -49723,9 +49723,9 @@
         "ultimate": "May 28, 2024"
       },
       "leaving_dates": {
-        "pc": "Nov 30",
-        "premium": "Nov 30",
-        "ultimate": "Nov 30"
+        "pc": "Tomorrow",
+        "premium": "Tomorrow",
+        "ultimate": "Tomorrow"
       },
       "new_plan_order": {},
       "leaving_plan_order": {
@@ -64691,9 +64691,9 @@
         "ultimate": "Sep 03, 2024"
       },
       "leaving_dates": {
-        "pc": "Nov 30",
-        "premium": "Nov 30",
-        "ultimate": "Nov 30"
+        "pc": "Tomorrow",
+        "premium": "Tomorrow",
+        "ultimate": "Tomorrow"
       },
       "new_plan_order": {},
       "leaving_plan_order": {
@@ -74315,13 +74315,13 @@
       "community_rating": 4.5,
       "community_sentiment": "Very Positive",
       "community_rating_count": 1,
-      "community_total": 20,
+      "community_total": 22,
       "community_status_counts": {
         "completed": 7,
         "queued": 4,
         "interested": 4,
+        "playing": 3,
         "abandoned": 3,
-        "playing": 1,
         "no_interest": 1
       },
       "release_date": "March 15th, 2019",
@@ -74752,10 +74752,10 @@
         "ultimate": "April 2020"
       },
       "leaving_dates": {
-        "essential": "Nov 30",
-        "pc": "Nov 30",
-        "premium": "Nov 30",
-        "ultimate": "Nov 30"
+        "essential": "Tomorrow",
+        "pc": "Tomorrow",
+        "premium": "Tomorrow",
+        "ultimate": "Tomorrow"
       },
       "new_plan_order": {},
       "leaving_plan_order": {
