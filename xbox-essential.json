@@ -8,7 +8,7 @@
     "ea_play": "https://gamescriptions.com/subscription/service/xbox_ea_play",
     "ubisoft_classics": "https://gamescriptions.com/subscription/service/xbox_ubisoft_classics"
   },
-  "updated_at": "2026-11-29T23:35:14.397292+00:00",
+  "updated_at": "2026-11-30T05:03:52.183907+00:00",
   "service_counts": {
     "essential": 74,
     "pc": 569,
@@ -339,56 +339,56 @@
           "name": "Aliens: Dark Descent",
           "url": "https://gamescriptions.com/game/204354",
           "year": 2023,
-          "date_label": "Tomorrow",
+          "date_label": "Today",
           "date_type": "leaves"
         },
         {
           "name": "Banishers: Ghosts of New Eden",
           "url": "https://gamescriptions.com/game/228539",
           "year": 2024,
-          "date_label": "Tomorrow",
+          "date_label": "Today",
           "date_type": "leaves"
         },
         {
           "name": "Gabby's Dollhouse: Ready to Party",
           "url": "https://gamescriptions.com/game/355923",
           "year": 2025,
-          "date_label": "Tomorrow",
+          "date_label": "Today",
           "date_type": "leaves"
         },
         {
           "name": "Generation Zero",
           "url": "https://gamescriptions.com/game/65445",
           "year": 2019,
-          "date_label": "Tomorrow",
+          "date_label": "Today",
           "date_type": "leaves"
         },
         {
           "name": "Kill it with Fire 2",
           "url": "https://gamescriptions.com/game/252847",
           "year": 2025,
-          "date_label": "Tomorrow",
+          "date_label": "Today",
           "date_type": "leaves"
         },
         {
           "name": "Moving Out 2",
           "url": "https://gamescriptions.com/game/214397",
           "year": 2023,
-          "date_label": "Tomorrow",
+          "date_label": "Today",
           "date_type": "leaves"
         },
         {
           "name": "Star Trucker",
           "url": "https://gamescriptions.com/game/252787",
           "year": 2024,
-          "date_label": "Tomorrow",
+          "date_label": "Today",
           "date_type": "leaves"
         },
         {
           "name": "Totally Reliable Delivery Service",
           "url": "https://gamescriptions.com/game/114058",
           "year": 2020,
-          "date_label": "Tomorrow",
+          "date_label": "Today",
           "date_type": "leaves"
         }
       ],
@@ -396,13 +396,13 @@
         {
           "name": "Hela: Of Mice & Magic",
           "year": 2026,
-          "date_label": "Dec 1",
+          "date_label": "Tomorrow",
           "date_type": "arrives"
         },
         {
           "name": "The Outlast Trials",
           "year": 2024,
-          "date_label": "Dec 1",
+          "date_label": "Tomorrow",
           "date_type": "arrives"
         },
         {
@@ -2726,7 +2726,7 @@
             "Xbox Series X|S",
             "PC (Microsoft Windows)"
           ],
-          "availability_date": "Dec 1",
+          "availability_date": "Tomorrow",
           "availability_date_type": "arrives"
         },
         {
@@ -2765,7 +2765,7 @@
             "Xbox One",
             "PC (Microsoft Windows)"
           ],
-          "availability_date": "Dec 1",
+          "availability_date": "Tomorrow",
           "availability_date_type": "arrives"
         },
         {
@@ -5922,9 +5922,9 @@
         "ultimate": "Nov 27, 2024"
       },
       "leaving_dates": {
-        "pc": "Tomorrow",
-        "premium": "Tomorrow",
-        "ultimate": "Tomorrow"
+        "pc": "Today",
+        "premium": "Today",
+        "ultimate": "Today"
       },
       "new_plan_order": {},
       "leaving_plan_order": {
@@ -8980,9 +8980,9 @@
         "ultimate": "Nov 25, 2025"
       },
       "leaving_dates": {
-        "pc": "Tomorrow",
-        "premium": "Tomorrow",
-        "ultimate": "Tomorrow"
+        "pc": "Today",
+        "premium": "Today",
+        "ultimate": "Today"
       },
       "new_plan_order": {},
       "leaving_plan_order": {
@@ -24213,9 +24213,9 @@
       ],
       "plan_added_dates": {},
       "leaving_dates": {
-        "pc": "Tomorrow",
-        "premium": "Tomorrow",
-        "ultimate": "Tomorrow"
+        "pc": "Today",
+        "premium": "Today",
+        "ultimate": "Today"
       },
       "new_plan_order": {},
       "leaving_plan_order": {
@@ -25286,9 +25286,9 @@
         "ultimate": "December 2021"
       },
       "leaving_dates": {
-        "pc": "Tomorrow",
-        "premium": "Tomorrow",
-        "ultimate": "Tomorrow"
+        "pc": "Today",
+        "premium": "Today",
+        "ultimate": "Today"
       },
       "new_plan_order": {},
       "leaving_plan_order": {
@@ -30248,9 +30248,9 @@
         "ultimate": "Nov 25, 2025"
       },
       "leaving_dates": {
-        "pc": "Tomorrow",
-        "premium": "Tomorrow",
-        "ultimate": "Tomorrow"
+        "pc": "Today",
+        "premium": "Today",
+        "ultimate": "Today"
       },
       "new_plan_order": {},
       "leaving_plan_order": {
@@ -34956,9 +34956,9 @@
         "ultimate": "May 28, 2024"
       },
       "leaving_dates": {
-        "pc": "Tomorrow",
-        "premium": "Tomorrow",
-        "ultimate": "Tomorrow"
+        "pc": "Today",
+        "premium": "Today",
+        "ultimate": "Today"
       },
       "new_plan_order": {},
       "leaving_plan_order": {
@@ -45447,9 +45447,9 @@
         "ultimate": "Sep 03, 2024"
       },
       "leaving_dates": {
-        "pc": "Tomorrow",
-        "premium": "Tomorrow",
-        "ultimate": "Tomorrow"
+        "pc": "Today",
+        "premium": "Today",
+        "ultimate": "Today"
       },
       "new_plan_order": {},
       "leaving_plan_order": {
@@ -52512,10 +52512,10 @@
         "ultimate": "April 2020"
       },
       "leaving_dates": {
-        "essential": "Tomorrow",
-        "pc": "Tomorrow",
-        "premium": "Tomorrow",
-        "ultimate": "Tomorrow"
+        "essential": "Today",
+        "pc": "Today",
+        "premium": "Today",
+        "ultimate": "Today"
       },
       "new_plan_order": {},
       "leaving_plan_order": {
