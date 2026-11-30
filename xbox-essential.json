@@ -8,7 +8,7 @@
     "ea_play": "https://gamescriptions.com/subscription/service/xbox_ea_play",
     "ubisoft_classics": "https://gamescriptions.com/subscription/service/xbox_ubisoft_classics"
   },
-  "updated_at": "2026-11-30T05:03:52.183907+00:00",
+  "updated_at": "2026-11-30T17:49:18.303453+00:00",
   "service_counts": {
     "essential": 74,
     "pc": 569,
@@ -39032,9 +39032,9 @@
       "screenshot_urls": [
         "https://images.igdb.com/igdb/image/upload/t_screenshot_big/crur7etcfxzldjlgy5nl.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/xgucfimpzqf0c1hcmflu.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/x6ydoeqwkhaqu4yz8sgx.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/ljf1pp25tipbksu20mwo.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/x7qkldikig8yoh7rygxo.jpg"
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/x7qkldikig8yoh7rygxo.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/x6ydoeqwkhaqu4yz8sgx.jpg"
       ],
       "community_total": 4,
       "community_status_counts": {
@@ -47507,7 +47507,9 @@
         "Indie"
       ],
       "game_modes": [
-        "Single-Player"
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
       ],
       "game_style": [
         "Business"
