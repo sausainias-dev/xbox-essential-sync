@@ -96,17 +96,17 @@ class RequiredLeavingSoonSectionTests(unittest.TestCase):
 
     def test_missing_optional_section_returns_empty_list(self):
         page = self.FakePage([])
-        self.assertEqual(sync.collect_service_section(page, r"^Leaving Soon\\b"), [])
+        self.assertEqual(sync.collect_service_section(page, r"^Leaving Soon\b"), [])
 
     def test_missing_required_section_fails_the_sync(self):
         page = self.FakePage([])
         with self.assertRaisesRegex(RuntimeError, "Required source section"):
-            sync.collect_service_section(page, r"^Leaving Soon\\b", required=True)
+            sync.collect_service_section(page, r"^Leaving Soon\b", required=True)
 
     def test_required_section_without_cards_fails_the_sync(self):
         page = self.FakePage([self.FakeHeading("Leaving Soon")])
         with self.assertRaisesRegex(RuntimeError, "no game cards"):
-            sync.collect_service_section(page, r"^Leaving Soon\\b", required=True)
+            sync.collect_service_section(page, r"^Leaving Soon\b", required=True)
 
 
 class HistoricalAddedDateTests(unittest.TestCase):
