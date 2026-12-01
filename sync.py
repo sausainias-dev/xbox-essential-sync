@@ -211,7 +211,7 @@ def collect_section_meta(page, heading_name: str) -> dict[str, str]:
 
 
 
-def collect_service_section(page, heading_pattern: str) -> list[dict]:
+def collect_service_section(page, heading_pattern: str, *, required: bool = False) -> list[dict]:
     """Collect cards until the next major service section, allowing month/year subheadings."""
     headings = page.locator("h1, h2, h3, h4")
     target_index = None
@@ -223,6 +223,11 @@ def collect_service_section(page, heading_pattern: str) -> list[dict]:
             target_text = heading
             break
     if target_index is None:
+        if required:
+            raise RuntimeError(
+                f"Required source section {heading_pattern!r} was not found. "
+                "Refusing to publish an incomplete catalogue."
+            )
         return []
 
     # Month headings (e.g. "November 2026", "TBD 2027") belong to Coming Soon.
@@ -237,7 +242,12 @@ def collect_service_section(page, heading_pattern: str) -> list[dict]:
     target = headings.nth(target_index)
     try:
         y0 = target.bounding_box()["y"]
-    except Exception:
+    except Exception as exc:
+        if required:
+            raise RuntimeError(
+                f"Required source section {target_text!r} has no usable position. "
+                "Refusing to publish an incomplete catalogue."
+            ) from exc
         return []
     next_y = float("inf")
     for i in range(target_index + 1, headings.count()):
@@ -315,6 +325,11 @@ def collect_service_section(page, heading_pattern: str) -> list[dict]:
             item["date_label"] = "TBD"
             item["date_type"] = "tbd"
         result.append(item)
+    if required and not result:
+        raise RuntimeError(
+            f"Required source section {target_text!r} was found, but no game cards "
+            "were extracted. Refusing to publish an incomplete catalogue."
+        )
     print(f"  section {target_text!r}: {len(result)} games")
     return result
 
@@ -1312,7 +1327,9 @@ def main() -> None:
                 collect_service_section(page, r"^New Releases\b")
             )
             leaving_section = index_service_section(
-                collect_service_section(page, r"^Leaving Soon\b")
+                collect_service_section(
+                    page, r"^Leaving Soon\b", required=(plan == "ultimate")
+                )
             )
             if len(leaving_section) > max(40, int(expected * 0.25)):
                 raise RuntimeError(
@@ -1328,6 +1345,10 @@ def main() -> None:
             leaving_links = set(leaving_section)
             new_meta = {href: item["date_label"] for href, item in new_section.items()}
             leaving_meta = {href: item["date_label"] for href, item in leaving_section.items()}
+            print(
+                f"  {plan}: New Releases={len(new_section)}, "
+                f"Leaving Soon={len(leaving_section)}"
+            )
             service_counts[plan] = expected
 
             for game in games_by_url.values():

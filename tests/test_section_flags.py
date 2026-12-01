@@ -59,6 +59,56 @@ class ServiceSectionIndexTests(unittest.TestCase):
 
 
 
+class RequiredLeavingSoonSectionTests(unittest.TestCase):
+    class FakeHeading:
+        def __init__(self, label, y=100):
+            self.label = label
+            self.y = y
+
+        def inner_text(self, *args, **kwargs):
+            return self.label
+
+        def bounding_box(self):
+            return {"y": self.y}
+
+    class FakeLocator:
+        def __init__(self, items):
+            self.items = items
+
+        def count(self):
+            return len(self.items)
+
+        def nth(self, index):
+            return self.items[index]
+
+    class FakePage:
+        url = "https://gamescriptions.com/subscription/service/xbox_ultimate"
+
+        def __init__(self, headings):
+            self.headings = headings
+
+        def locator(self, selector):
+            if selector == "h1, h2, h3, h4":
+                return RequiredLeavingSoonSectionTests.FakeLocator(self.headings)
+            if selector == 'a[href*="/game/"]':
+                return RequiredLeavingSoonSectionTests.FakeLocator([])
+            raise AssertionError(f"Unexpected selector: {selector}")
+
+    def test_missing_optional_section_returns_empty_list(self):
+        page = self.FakePage([])
+        self.assertEqual(sync.collect_service_section(page, r"^Leaving Soon\b"), [])
+
+    def test_missing_required_section_fails_the_sync(self):
+        page = self.FakePage([])
+        with self.assertRaisesRegex(RuntimeError, "Required source section"):
+            sync.collect_service_section(page, r"^Leaving Soon\b", required=True)
+
+    def test_required_section_without_cards_fails_the_sync(self):
+        page = self.FakePage([self.FakeHeading("Leaving Soon")])
+        with self.assertRaisesRegex(RuntimeError, "no game cards"):
+            sync.collect_service_section(page, r"^Leaving Soon\b", required=True)
+
+
 class HistoricalAddedDateTests(unittest.TestCase):
     def test_parse_history_table_day_and_month_precision(self):
         html = """
