@@ -8,25 +8,25 @@
     "ea_play": "https://gamescriptions.com/subscription/service/xbox_ea_play",
     "ubisoft_classics": "https://gamescriptions.com/subscription/service/xbox_ubisoft_classics"
   },
-  "updated_at": "2026-11-30T17:49:18.303453+00:00",
+  "updated_at": "2026-12-01T08:08:27.048603+00:00",
   "service_counts": {
-    "essential": 74,
-    "pc": 569,
-    "premium": 419,
-    "ultimate": 647,
+    "essential": 73,
+    "pc": 563,
+    "premium": 412,
+    "ultimate": 641,
     "ea_play": 94,
     "ubisoft_classics": 66
   },
   "genre_counts": {
     "essential": {
-      "Adventure": 43,
-      "Third-Person": 40,
-      "Indie": 27,
+      "Adventure": 42,
+      "Third-Person": 39,
+      "Indie": 26,
       "Role-Playing": 25,
       "Shooter": 22,
       "First-Person": 20,
       "Isometric": 20,
-      "Simulator": 20,
+      "Simulator": 19,
       "Strategy": 16,
       "Platform": 14,
       "Arcade": 9,
@@ -35,7 +35,7 @@
       "Hack and Slash": 6,
       "Tactical": 6,
       "Turn-Based Strategy": 6,
-      "Racing": 5,
+      "Racing": 4,
       "Fighting": 3,
       "Quiz/Trivia": 3,
       "Real-Time Strategy": 3,
@@ -43,21 +43,21 @@
       "Virtual Reality": 2
     },
     "pc": {
-      "Adventure": 346,
-      "Third-Person": 255,
-      "First-Person": 197,
-      "Role-Playing": 179,
-      "Indie": 163,
-      "Shooter": 151,
-      "Isometric": 134,
-      "Simulator": 132,
-      "Strategy": 119,
+      "Adventure": 341,
+      "Third-Person": 253,
+      "First-Person": 195,
+      "Role-Playing": 178,
+      "Indie": 162,
+      "Shooter": 149,
+      "Isometric": 132,
+      "Simulator": 128,
+      "Strategy": 117,
       "Side-View": 67,
-      "Platform": 65,
-      "Puzzle": 57,
+      "Platform": 64,
+      "Puzzle": 58,
       "Arcade": 43,
-      "Racing": 39,
       "Hack and Slash": 38,
+      "Racing": 38,
       "Sport": 37,
       "Tactical": 27,
       "Real-Time Strategy": 25,
@@ -72,23 +72,23 @@
       "Text": 1
     },
     "premium": {
-      "Adventure": 266,
-      "Third-Person": 186,
-      "First-Person": 150,
-      "Role-Playing": 141,
-      "Indie": 132,
-      "Shooter": 119,
-      "Simulator": 100,
-      "Isometric": 94,
-      "Strategy": 85,
+      "Adventure": 260,
+      "Third-Person": 183,
+      "First-Person": 148,
+      "Role-Playing": 140,
+      "Indie": 130,
+      "Shooter": 117,
+      "Simulator": 96,
+      "Isometric": 92,
+      "Strategy": 83,
       "Side-View": 53,
-      "Platform": 47,
+      "Platform": 46,
       "Puzzle": 41,
       "Arcade": 35,
       "Hack and Slash": 35,
       "Fighting": 21,
-      "Racing": 21,
       "Turn-Based Strategy": 21,
+      "Racing": 20,
       "Tactical": 20,
       "Real-Time Strategy": 16,
       "Sport": 16,
@@ -102,21 +102,21 @@
       "Visual Novel": 1
     },
     "ultimate": {
-      "Adventure": 379,
-      "Third-Person": 303,
-      "First-Person": 210,
-      "Role-Playing": 191,
-      "Shooter": 169,
-      "Indie": 168,
-      "Simulator": 153,
-      "Isometric": 145,
-      "Strategy": 132,
+      "Adventure": 374,
+      "Third-Person": 301,
+      "First-Person": 208,
+      "Role-Playing": 190,
+      "Indie": 167,
+      "Shooter": 167,
+      "Simulator": 149,
+      "Isometric": 143,
+      "Strategy": 130,
       "Side-View": 83,
-      "Platform": 76,
-      "Puzzle": 72,
+      "Platform": 75,
+      "Puzzle": 73,
       "Arcade": 57,
       "Sport": 51,
-      "Racing": 46,
+      "Racing": 45,
       "Hack and Slash": 43,
       "Tactical": 31,
       "Turn-Based Strategy": 29,
@@ -186,10 +186,10 @@
       "name": "Game Pass Ultimate",
       "url": "https://gamescriptions.com/subscription/service/xbox_ultimate",
       "description": "Xbox Game Pass Ultimate includes new games on day one, a library of 500+ games on Xbox console, PC, and supported devices, and the ability to stream games anywhere at our best quality. Check out the latest games on Game Pass Ultimate. What's leaving, upcoming releases, and a full list of titles!",
-      "available_count": 647,
+      "available_count": 641,
       "genre_counts": {
         "Adventure": 423,
-        "Indie": 193,
+        "Indie": 194,
         "Shooter": 173,
         "Simulator": 168,
         "Strategy": 141,
@@ -207,6 +207,20 @@
         "MOBA": 2
       },
       "new_releases": [
+        {
+          "name": "Hela: Of Mice & Magic",
+          "url": "https://gamescriptions.com/game/314449",
+          "year": 2026,
+          "date_label": "Today",
+          "date_type": "added"
+        },
+        {
+          "name": "The Outlast Trials",
+          "url": "https://gamescriptions.com/game/127165",
+          "year": 2024,
+          "date_label": "Today",
+          "date_type": "added"
+        },
         {
           "name": "Arkheron",
           "url": "https://gamescriptions.com/game/368311",
@@ -318,93 +332,10 @@
           "year": 2026,
           "date_label": "Oct 29",
           "date_type": "added"
-        },
-        {
-          "name": "Plants vs. Zombies: Replanted",
-          "url": "https://gamescriptions.com/game/358529",
-          "year": 2025,
-          "date_label": "Oct 29",
-          "date_type": "added"
-        },
-        {
-          "name": "Mouthwashing",
-          "url": "https://gamescriptions.com/game/264410",
-          "year": 2024,
-          "date_label": "Oct 29",
-          "date_type": "added"
         }
       ],
-      "leaving_soon": [
-        {
-          "name": "Aliens: Dark Descent",
-          "url": "https://gamescriptions.com/game/204354",
-          "year": 2023,
-          "date_label": "Today",
-          "date_type": "leaves"
-        },
-        {
-          "name": "Banishers: Ghosts of New Eden",
-          "url": "https://gamescriptions.com/game/228539",
-          "year": 2024,
-          "date_label": "Today",
-          "date_type": "leaves"
-        },
-        {
-          "name": "Gabby's Dollhouse: Ready to Party",
-          "url": "https://gamescriptions.com/game/355923",
-          "year": 2025,
-          "date_label": "Today",
-          "date_type": "leaves"
-        },
-        {
-          "name": "Generation Zero",
-          "url": "https://gamescriptions.com/game/65445",
-          "year": 2019,
-          "date_label": "Today",
-          "date_type": "leaves"
-        },
-        {
-          "name": "Kill it with Fire 2",
-          "url": "https://gamescriptions.com/game/252847",
-          "year": 2025,
-          "date_label": "Today",
-          "date_type": "leaves"
-        },
-        {
-          "name": "Moving Out 2",
-          "url": "https://gamescriptions.com/game/214397",
-          "year": 2023,
-          "date_label": "Today",
-          "date_type": "leaves"
-        },
-        {
-          "name": "Star Trucker",
-          "url": "https://gamescriptions.com/game/252787",
-          "year": 2024,
-          "date_label": "Today",
-          "date_type": "leaves"
-        },
-        {
-          "name": "Totally Reliable Delivery Service",
-          "url": "https://gamescriptions.com/game/114058",
-          "year": 2020,
-          "date_label": "Today",
-          "date_type": "leaves"
-        }
-      ],
+      "leaving_soon": [],
       "coming_soon": [
-        {
-          "name": "Hela: Of Mice & Magic",
-          "year": 2026,
-          "date_label": "Tomorrow",
-          "date_type": "arrives"
-        },
-        {
-          "name": "The Outlast Trials",
-          "year": 2024,
-          "date_label": "Tomorrow",
-          "date_type": "arrives"
-        },
         {
           "name": "Freestyle Football 2",
           "year": 2026,
@@ -794,9 +725,6 @@
           "name": "Alice: Madness Returns"
         },
         {
-          "name": "Aliens: Dark Descent"
-        },
-        {
           "name": "Among Us"
         },
         {
@@ -906,9 +834,6 @@
         },
         {
           "name": "Ball x Pit"
-        },
-        {
-          "name": "Banishers: Ghosts of New Eden"
         },
         {
           "name": "Banjo-Kazooie"
@@ -1466,9 +1391,6 @@
           "name": "Fuzion Frenzy"
         },
         {
-          "name": "Gabby's Dollhouse: Ready to Party"
-        },
-        {
           "name": "Gang Beasts"
         },
         {
@@ -1500,9 +1422,6 @@
         },
         {
           "name": "Gears Tactics"
-        },
-        {
-          "name": "Generation Zero"
         },
         {
           "name": "Genesis Noir"
@@ -1566,6 +1485,9 @@
         },
         {
           "name": "Heavy Weapon"
+        },
+        {
+          "name": "Hela: Of Mice & Magic"
         },
         {
           "name": "Hell Is Us"
@@ -1677,9 +1599,6 @@
         },
         {
           "name": "Kernel Hearts"
-        },
-        {
-          "name": "Kill it with Fire 2"
         },
         {
           "name": "Killer Instinct 2 Classic"
@@ -1848,9 +1767,6 @@
         },
         {
           "name": "Mouthwashing"
-        },
-        {
-          "name": "Moving Out 2"
         },
         {
           "name": "MTB Mavrix"
@@ -2246,9 +2162,6 @@
           "name": "Stacking"
         },
         {
-          "name": "Star Trucker"
-        },
-        {
           "name": "Star Wars Battlefront"
         },
         {
@@ -2417,6 +2330,9 @@
           "name": "The Outer Worlds: Spacer's Choice Edition"
         },
         {
+          "name": "The Outlast Trials"
+        },
+        {
           "name": "The Rogue Prince of Persia"
         },
         {
@@ -2502,9 +2418,6 @@
         },
         {
           "name": "Totally Accurate Battle Simulator"
-        },
-        {
-          "name": "Totally Reliable Delivery Service"
         },
         {
           "name": "Towerborne"
@@ -2694,80 +2607,6 @@
         }
       ],
       "upcoming_games": [
-        {
-          "name": "Hela: Of Mice & Magic",
-          "year": 2026,
-          "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod34q.jpg",
-          "screenshot_urls": [
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc15mt4.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15mt0.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15mt2.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15mt3.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15mt5.jpg"
-          ],
-          "description": "See the world through the eyes of a brave little mouse in this enchanting 3D co-op adventure. Explore breathtaking landscapes inspired by Northern Sweden, solve puzzles, and be a force for good in a land where heartwarming storytelling and the beauty of nature intertwine.",
-          "genres": [
-            "Third-Person",
-            "Puzzle",
-            "Adventure"
-          ],
-          "game_modes": [
-            "Single-Player",
-            "Multiplayer",
-            "Co-Op",
-            "Split-Screen"
-          ],
-          "game_style": [
-            "Action",
-            "Fantasy",
-            "Open World"
-          ],
-          "platforms": [
-            "Xbox Series X|S",
-            "PC (Microsoft Windows)"
-          ],
-          "availability_date": "Tomorrow",
-          "availability_date_type": "arrives"
-        },
-        {
-          "name": "The Outlast Trials",
-          "year": 2024,
-          "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coce2f.jpg",
-          "screenshot_urls": [
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sczzrq.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sczzro.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12m32.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12oso.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12osp.jpg"
-          ],
-          "playtime_category": "Hearty Campaign",
-          "playtime_hours": "20-34 Hours",
-          "release_date": "March 5th, 2024",
-          "developer": "Red Barrels",
-          "description": "The Outlast Trials is a survival horror game you can play by yourself or with other players online. You'll have to survive the twisted, sadistic and bizarre experiments of the Murkoff Corporation, alone or in a group up to 4 players.",
-          "genres": [
-            "First-Person",
-            "Adventure",
-            "Indie"
-          ],
-          "game_modes": [
-            "Single-Player",
-            "Multiplayer",
-            "Co-Op"
-          ],
-          "game_style": [
-            "Action",
-            "Horror",
-            "Survival"
-          ],
-          "platforms": [
-            "Xbox Series X|S",
-            "Xbox One",
-            "PC (Microsoft Windows)"
-          ],
-          "availability_date": "Tomorrow",
-          "availability_date_type": "arrives"
-        },
         {
           "name": "Freestyle Football 2",
           "year": 2026,
@@ -4671,7 +4510,7 @@
       ]
     }
   },
-  "game_count_unique": 647,
+  "game_count_unique": 641,
   "games": [
     {
       "name": "33 Immortals",
@@ -5903,108 +5742,6 @@
       }
     },
     {
-      "name": "Aliens: Dark Descent",
-      "url": "https://gamescriptions.com/game/204354",
-      "plans": [
-        "pc",
-        "premium",
-        "ultimate"
-      ],
-      "new_plans": [],
-      "leaving_plans": [
-        "pc",
-        "premium",
-        "ultimate"
-      ],
-      "plan_added_dates": {
-        "pc": "Nov 27, 2024",
-        "premium": "Nov 27, 2024",
-        "ultimate": "Nov 27, 2024"
-      },
-      "leaving_dates": {
-        "pc": "Today",
-        "premium": "Today",
-        "ultimate": "Today"
-      },
-      "new_plan_order": {},
-      "leaving_plan_order": {
-        "pc": 0,
-        "premium": 0,
-        "ultimate": 0
-      },
-      "genres": [
-        "Isometric",
-        "Strategy",
-        "Adventure"
-      ],
-      "game_modes": [
-        "Single-Player"
-      ],
-      "game_style": [
-        "Action",
-        "Sci-Fi"
-      ],
-      "platforms": [
-        "Xbox Series X|S",
-        "Xbox One",
-        "PC (Microsoft Windows)"
-      ],
-      "essential": false,
-      "pc_game_pass": true,
-      "premium": true,
-      "ultimate": true,
-      "ea_play": false,
-      "ubisoft_classics": false,
-      "new": false,
-      "leaving": true,
-      "year": 2023,
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6liu.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/schclx.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/schcly.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/schcm0.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/schcm1.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/schclz.jpg"
-      ],
-      "playtime_category": "Hearty Campaign",
-      "playtime_hours": "20-34 Hours",
-      "community_total": 9,
-      "community_status_counts": {
-        "queued": 3,
-        "playing": 2,
-        "no_interest": 2,
-        "abandoned": 1,
-        "interested": 1
-      },
-      "release_date": "June 20th, 2023",
-      "developer": "Tindalos Interactive",
-      "publisher": "Focus Entertainment",
-      "description": "Drop into the gripping journey of Aliens: Dark Descent, a squad-based, single-player action game in the iconic Alien franchise. Lead your soldiers in real-time to stop a new and terrifying kind of Xenomorph outbreak on Planet Lethe.",
-      "plan_added_date_platforms": {
-        "pc": {
-          "pc": "Nov 27, 2024"
-        },
-        "premium": {
-          "pc": "Nov 27, 2024",
-          "xbox_one": "Nov 27, 2024"
-        },
-        "ultimate": {
-          "pc": "Nov 27, 2024",
-          "xbox_one": "Nov 27, 2024"
-        }
-      },
-      "plan_added_date_sources": {
-        "pc": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/",
-        "premium": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/",
-        "ultimate": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/"
-      },
-      "plan_added_date_precision": {
-        "pc": "day",
-        "premium": "day",
-        "ultimate": "day"
-      }
-    },
-    {
       "name": "Among Us",
       "url": "https://gamescriptions.com/game/111469",
       "plans": [
@@ -6372,7 +6109,7 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "premium": 7
+        "premium": 8
       },
       "leaving_plan_order": {},
       "genres": [
@@ -6749,8 +6486,8 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 0,
-        "ultimate": 0
+        "pc": 2,
+        "ultimate": 2
       },
       "leaving_plan_order": {},
       "genres": [
@@ -8961,109 +8698,6 @@
       }
     },
     {
-      "name": "Banishers: Ghosts of New Eden",
-      "url": "https://gamescriptions.com/game/228539",
-      "plans": [
-        "pc",
-        "premium",
-        "ultimate"
-      ],
-      "new_plans": [],
-      "leaving_plans": [
-        "pc",
-        "premium",
-        "ultimate"
-      ],
-      "plan_added_dates": {
-        "pc": "Nov 25, 2025",
-        "premium": "Nov 25, 2025",
-        "ultimate": "Nov 25, 2025"
-      },
-      "leaving_dates": {
-        "pc": "Today",
-        "premium": "Today",
-        "ultimate": "Today"
-      },
-      "new_plan_order": {},
-      "leaving_plan_order": {
-        "pc": 1,
-        "premium": 1,
-        "ultimate": 1
-      },
-      "genres": [
-        "Third-Person",
-        "Role-Playing",
-        "Adventure"
-      ],
-      "game_modes": [
-        "Single-Player"
-      ],
-      "game_style": [
-        "Action",
-        "Fantasy"
-      ],
-      "platforms": [
-        "Xbox Series X|S",
-        "PC (Microsoft Windows)"
-      ],
-      "essential": false,
-      "pc_game_pass": true,
-      "premium": true,
-      "ultimate": true,
-      "ea_play": false,
-      "ubisoft_classics": false,
-      "new": false,
-      "leaving": true,
-      "year": 2024,
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6lmo.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scnd7r.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scnd7t.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scnd7w.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scnd7s.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scnd7y.jpg"
-      ],
-      "playtime_category": "Lengthy Expedition",
-      "playtime_hours": "35-54 Hours",
-      "community_rating": 3.6,
-      "community_sentiment": "Mostly Positive",
-      "community_rating_count": 2,
-      "community_total": 19,
-      "community_status_counts": {
-        "queued": 8,
-        "interested": 6,
-        "completed": 4,
-        "abandoned": 1
-      },
-      "release_date": "February 13th, 2024",
-      "developer": "DON'T NOD",
-      "publisher": "Focus Entertainment",
-      "description": "Hunt ghosts as two memorable characters in a story-driven Action-RPG where your decisions carry dramatic consequences. Torn between honoring your oath to the living and saving your departed partner, how far will you go for love?",
-      "plan_added_date_platforms": {
-        "pc": {
-          "pc": "Nov 25, 2025"
-        },
-        "premium": {
-          "pc": "Nov 25, 2025",
-          "xbox_series": "Nov 25, 2025"
-        },
-        "ultimate": {
-          "pc": "Nov 25, 2025",
-          "xbox_series": "Nov 25, 2025"
-        }
-      },
-      "plan_added_date_sources": {
-        "pc": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/",
-        "premium": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/",
-        "ultimate": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/"
-      },
-      "plan_added_date_precision": {
-        "pc": "day",
-        "premium": "day",
-        "ultimate": "day"
-      }
-    },
-    {
       "name": "Banjo-Kazooie",
       "url": "https://gamescriptions.com/game/201644",
       "plans": [
@@ -10734,7 +10368,7 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "premium": 2
+        "premium": 3
       },
       "leaving_plan_order": {},
       "genres": [
@@ -12793,7 +12427,7 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "premium": 3
+        "premium": 4
       },
       "leaving_plan_order": {},
       "genres": [
@@ -20288,8 +19922,8 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 10,
-        "ultimate": 10
+        "pc": 12,
+        "ultimate": 12
       },
       "leaving_plan_order": {},
       "genres": [
@@ -23124,7 +22758,7 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "premium": 16
+        "premium": 17
       },
       "leaving_plan_order": {},
       "genres": [
@@ -23192,9 +22826,9 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 11,
-        "premium": 11,
-        "ultimate": 11
+        "pc": 13,
+        "premium": 12,
+        "ultimate": 13
       },
       "leaving_plan_order": {},
       "genres": [
@@ -23418,8 +23052,8 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 12,
-        "ultimate": 12
+        "pc": 14,
+        "ultimate": 14
       },
       "leaving_plan_order": {},
       "genres": [
@@ -23477,8 +23111,8 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 7,
-        "ultimate": 7
+        "pc": 9,
+        "ultimate": 9
       },
       "leaving_plan_order": {},
       "genres": [
@@ -24196,77 +23830,6 @@
       "developer": "Blitz Games",
       "publisher": "Microsoft Game Studios",
       "description": "Fuzion Frenzy is a launch title for the Microsoft Xbox. At its core, Fuzion Frenzy is a four-player party game featuring 45 different mini-games (not including the titular Fuzion Frenzy). A demo of the game was included with some other launch titles in the US, including Halo, Munch's Oddysee, the first Project Gotham Racing game and Amped..."
-    },
-    {
-      "name": "Gabby's Dollhouse: Ready to Party",
-      "url": "https://gamescriptions.com/game/355923",
-      "plans": [
-        "pc",
-        "premium",
-        "ultimate"
-      ],
-      "new_plans": [],
-      "leaving_plans": [
-        "pc",
-        "premium",
-        "ultimate"
-      ],
-      "plan_added_dates": {},
-      "leaving_dates": {
-        "pc": "Today",
-        "premium": "Today",
-        "ultimate": "Today"
-      },
-      "new_plan_order": {},
-      "leaving_plan_order": {
-        "pc": 2,
-        "premium": 2,
-        "ultimate": 2
-      },
-      "genres": [
-        "Platform",
-        "Adventure"
-      ],
-      "game_modes": [
-        "Single-Player",
-        "Multiplayer",
-        "Co-Op",
-        "Split-Screen"
-      ],
-      "game_style": [
-        "Action",
-        "Kids"
-      ],
-      "platforms": [
-        "Xbox Series X|S",
-        "PC (Microsoft Windows)"
-      ],
-      "essential": false,
-      "pc_game_pass": true,
-      "premium": true,
-      "ultimate": true,
-      "ea_play": false,
-      "ubisoft_classics": false,
-      "new": false,
-      "leaving": true,
-      "year": 2025,
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc0b0.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scy15c.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scy15d.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scy15e.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scy15f.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scy15g.jpg"
-      ],
-      "playtime_category": "Bite-Sized",
-      "playtime_hours": "0-3 Hours",
-      "community_total": 1,
-      "community_status_counts": {
-        "no_interest": 1
-      },
-      "release_date": "September 19th, 2025",
-      "developer": "Outright Games",
-      "description": "Throw a party with Gabby and the Gabby Cats. Explore magical worlds – enjoy fun activities, minigames and rewards playing solo or with a friend."
     },
     {
       "name": "Gang Beasts",
@@ -25267,105 +24830,6 @@
       }
     },
     {
-      "name": "Generation Zero",
-      "url": "https://gamescriptions.com/game/65445",
-      "plans": [
-        "pc",
-        "premium",
-        "ultimate"
-      ],
-      "new_plans": [],
-      "leaving_plans": [
-        "pc",
-        "premium",
-        "ultimate"
-      ],
-      "plan_added_dates": {
-        "pc": "December 2021",
-        "premium": "December 2021",
-        "ultimate": "December 2021"
-      },
-      "leaving_dates": {
-        "pc": "Today",
-        "premium": "Today",
-        "ultimate": "Today"
-      },
-      "new_plan_order": {},
-      "leaving_plan_order": {
-        "pc": 3,
-        "premium": 3,
-        "ultimate": 3
-      },
-      "genres": [
-        "First-Person",
-        "Shooter",
-        "Adventure"
-      ],
-      "game_modes": [
-        "Single-Player",
-        "Multiplayer",
-        "Co-Op"
-      ],
-      "game_style": [
-        "Action",
-        "Open World"
-      ],
-      "platforms": [
-        "Xbox One",
-        "PC (Microsoft Windows)"
-      ],
-      "essential": false,
-      "pc_game_pass": true,
-      "premium": true,
-      "ultimate": true,
-      "ea_play": false,
-      "ubisoft_classics": false,
-      "new": false,
-      "leaving": true,
-      "year": 2019,
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co66ky.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/xjp8mwmdjh9gffvws3bd.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/crjhnzyzpui9mucaqfdg.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/c6iukes2uasdn8nwbnih.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/eqmjmbkgtaz1dnclr2do.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/jutahdnuvvb2wragxetn.jpg"
-      ],
-      "playtime_category": "Lengthy Expedition",
-      "playtime_hours": "35-54 Hours",
-      "community_total": 3,
-      "community_status_counts": {
-        "queued": 2,
-        "no_interest": 1
-      },
-      "release_date": "March 26th, 2019",
-      "developer": "Systemic Reaction",
-      "description": "Generation Zero is a stealth-action shooter where you wage guerilla warfare against lethal mechanical enemies. Explore a vast open world map inspired by the Swedish Cold War era, take part in the resistance alone or with up to three friends in seamless co-op.",
-      "plan_added_date_platforms": {
-        "pc": {
-          "pc": "December 2021"
-        },
-        "premium": {
-          "pc": "December 2021",
-          "xbox_one": "December 2021"
-        },
-        "ultimate": {
-          "pc": "December 2021",
-          "xbox_one": "December 2021"
-        }
-      },
-      "plan_added_date_sources": {
-        "pc": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/",
-        "premium": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/",
-        "ultimate": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/"
-      },
-      "plan_added_date_precision": {
-        "pc": "month",
-        "premium": "month",
-        "ultimate": "month"
-      }
-    },
-    {
       "name": "Genesis Noir",
       "url": "https://gamescriptions.com/game/27413",
       "plans": [
@@ -25724,9 +25188,9 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 3,
-        "premium": 8,
-        "ultimate": 3
+        "pc": 5,
+        "premium": 9,
+        "ultimate": 5
       },
       "leaving_plan_order": {},
       "genres": [
@@ -25789,8 +25253,8 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 14,
-        "ultimate": 14
+        "pc": 16,
+        "ultimate": 16
       },
       "leaving_plan_order": {},
       "genres": [
@@ -27167,6 +26631,70 @@
       "description": "Heavy Weapon unleashes adrenaline-soaked side-scrolling shoot-'em-up arcade action. With a blast of retro eighties videogame chic, Heavy Weapon brings classic shooter action and explosive power. Fight through 19 story-based missions to upgrade six different weapon banks, or jump into instant action with the blazing Survival mode."
     },
     {
+      "name": "Hela: Of Mice & Magic",
+      "url": "https://gamescriptions.com/game/314449",
+      "plans": [
+        "pc",
+        "ultimate"
+      ],
+      "new_plans": [
+        "pc",
+        "ultimate"
+      ],
+      "leaving_plans": [],
+      "plan_added_dates": {
+        "pc": "Today",
+        "ultimate": "Today"
+      },
+      "leaving_dates": {},
+      "new_plan_order": {
+        "pc": 0,
+        "ultimate": 0
+      },
+      "leaving_plan_order": {},
+      "genres": [
+        "Third-Person",
+        "Puzzle",
+        "Adventure"
+      ],
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op",
+        "Split-Screen"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy",
+        "Open World"
+      ],
+      "platforms": [
+        "Xbox Series X|S",
+        "PC (Microsoft Windows)"
+      ],
+      "essential": false,
+      "pc_game_pass": true,
+      "premium": false,
+      "ultimate": true,
+      "ea_play": false,
+      "ubisoft_classics": false,
+      "new": true,
+      "leaving": false,
+      "year": 2026,
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod34q.jpg",
+      "screenshot_urls": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc15mt4.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15mt0.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15mt2.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15mt3.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15mt5.jpg"
+      ],
+      "release_date": "December 1st, 2026",
+      "developer": "Windup Games",
+      "publisher": "Knights Peak",
+      "description": "See the world through the eyes of a brave little mouse in this enchanting 3D co-op adventure. Explore breathtaking landscapes inspired by Northern Sweden, solve puzzles, and be a force for good in a land where heartwarming storytelling and the beauty of nature intertwine."
+    },
+    {
       "name": "Hell Is Us",
       "url": "https://gamescriptions.com/game/196954",
       "plans": [
@@ -27996,7 +27524,7 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "premium": 4
+        "premium": 5
       },
       "leaving_plan_order": {},
       "genres": [
@@ -28342,8 +27870,8 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 6,
-        "ultimate": 6
+        "pc": 8,
+        "ultimate": 8
       },
       "leaving_plan_order": {},
       "genres": [
@@ -29616,9 +29144,9 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 4,
-        "premium": 9,
-        "ultimate": 4
+        "pc": 6,
+        "premium": 10,
+        "ultimate": 6
       },
       "leaving_plan_order": {},
       "genres": [
@@ -30229,106 +29757,6 @@
       }
     },
     {
-      "name": "Kill it with Fire 2",
-      "url": "https://gamescriptions.com/game/252847",
-      "plans": [
-        "pc",
-        "premium",
-        "ultimate"
-      ],
-      "new_plans": [],
-      "leaving_plans": [
-        "pc",
-        "premium",
-        "ultimate"
-      ],
-      "plan_added_dates": {
-        "pc": "Nov 25, 2025",
-        "premium": "Nov 25, 2025",
-        "ultimate": "Nov 25, 2025"
-      },
-      "leaving_dates": {
-        "pc": "Today",
-        "premium": "Today",
-        "ultimate": "Today"
-      },
-      "new_plan_order": {},
-      "leaving_plan_order": {
-        "pc": 4,
-        "premium": 4,
-        "ultimate": 4
-      },
-      "genres": [
-        "First-Person",
-        "Shooter",
-        "Simulator",
-        "Adventure",
-        "Indie"
-      ],
-      "game_modes": [
-        "Single-Player",
-        "Multiplayer",
-        "Co-Op"
-      ],
-      "game_style": [
-        "Action",
-        "Horror",
-        "Comedy"
-      ],
-      "platforms": [
-        "Xbox Series X|S",
-        "PC (Microsoft Windows)"
-      ],
-      "essential": false,
-      "pc_game_pass": true,
-      "premium": true,
-      "ultimate": true,
-      "ea_play": false,
-      "ubisoft_classics": false,
-      "new": false,
-      "leaving": true,
-      "year": 2025,
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6m17.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scmwpy.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmwq3.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmwq8.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmwqc.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmwqh.jpg"
-      ],
-      "playtime_category": "A Solid Adventure",
-      "playtime_hours": "10-19 Hours",
-      "community_total": 1,
-      "community_status_counts": {
-        "no_interest": 1
-      },
-      "release_date": "November 25th, 2025",
-      "developer": "Casey Donnellan Games LLC",
-      "publisher": "tinyBuild",
-      "description": "Arachnophobia. The Game. The Sequel.",
-      "plan_added_date_platforms": {
-        "pc": {
-          "pc": "Nov 25, 2025"
-        },
-        "premium": {
-          "pc": "Nov 25, 2025"
-        },
-        "ultimate": {
-          "pc": "Nov 25, 2025"
-        }
-      },
-      "plan_added_date_sources": {
-        "pc": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/",
-        "premium": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/",
-        "ultimate": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/"
-      },
-      "plan_added_date_precision": {
-        "pc": "day",
-        "premium": "day",
-        "ultimate": "day"
-      }
-    },
-    {
       "name": "Killer Instinct",
       "url": "https://gamescriptions.com/game/278293",
       "plans": [
@@ -30511,7 +29939,8 @@
       "leaving_plan_order": {},
       "genres": [
         "Third-Person",
-        "Hack and Slash"
+        "Hack and Slash",
+        "Indie"
       ],
       "game_modes": [
         "Multiplayer"
@@ -34795,7 +34224,7 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "premium": 0
+        "premium": 1
       },
       "leaving_plan_order": {},
       "genres": [
@@ -34875,21 +34304,15 @@
         "ultimate"
       ],
       "new_plans": [
-        "pc",
-        "premium",
-        "ultimate"
+        "premium"
       ],
       "leaving_plans": [],
       "plan_added_dates": {
-        "pc": "Oct 29",
-        "premium": "Oct 29",
-        "ultimate": "Oct 29"
+        "premium": "Oct 29"
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 17,
-        "premium": 15,
-        "ultimate": 17
+        "premium": 16
       },
       "leaving_plan_order": {},
       "genres": [
@@ -34935,111 +34358,6 @@
       "developer": "Wrong Organ",
       "publisher": "Critical Reflex",
       "description": "The five crew members of The Tulpar are stranded in the empty reaches of space, shrouded in perpetual sunset. God is not watching."
-    },
-    {
-      "name": "Moving Out 2",
-      "url": "https://gamescriptions.com/game/214397",
-      "plans": [
-        "pc",
-        "premium",
-        "ultimate"
-      ],
-      "new_plans": [],
-      "leaving_plans": [
-        "pc",
-        "premium",
-        "ultimate"
-      ],
-      "plan_added_dates": {
-        "pc": "May 28, 2024",
-        "premium": "May 28, 2024",
-        "ultimate": "May 28, 2024"
-      },
-      "leaving_dates": {
-        "pc": "Today",
-        "premium": "Today",
-        "ultimate": "Today"
-      },
-      "new_plan_order": {},
-      "leaving_plan_order": {
-        "pc": 5,
-        "premium": 5,
-        "ultimate": 5
-      },
-      "genres": [
-        "Isometric",
-        "Simulator",
-        "Strategy",
-        "Indie"
-      ],
-      "game_modes": [
-        "Single-Player",
-        "Multiplayer",
-        "Co-Op"
-      ],
-      "game_style": [
-        "Action",
-        "Comedy",
-        "Party"
-      ],
-      "platforms": [
-        "Xbox Series X|S",
-        "Xbox One",
-        "PC (Microsoft Windows)"
-      ],
-      "essential": false,
-      "pc_game_pass": true,
-      "premium": true,
-      "ultimate": true,
-      "ea_play": false,
-      "ubisoft_classics": false,
-      "new": false,
-      "leaving": true,
-      "year": 2023,
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8zgy.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scii2h.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scii2i.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scii2k.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scii2l.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scii2g.jpg"
-      ],
-      "playtime_category": "A Solid Adventure",
-      "playtime_hours": "10-19 Hours",
-      "community_total": 6,
-      "community_status_counts": {
-        "queued": 2,
-        "no_interest": 2,
-        "completed": 1,
-        "interested": 1
-      },
-      "release_date": "August 15th, 2023",
-      "developer": "DEVM Games",
-      "publisher": "Team17",
-      "description": "Moving Out 2 is a video game in which payers attempt to move objects across various levels without hitting objections. It combines elements of strategy, puzzles, and party video games. It is a sequel to Moving Out.",
-      "plan_added_date_platforms": {
-        "pc": {
-          "pc": "May 28, 2024"
-        },
-        "premium": {
-          "pc": "May 28, 2024",
-          "xbox_one": "May 28, 2024"
-        },
-        "ultimate": {
-          "pc": "May 28, 2024",
-          "xbox_one": "May 28, 2024"
-        }
-      },
-      "plan_added_date_sources": {
-        "pc": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/",
-        "premium": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/",
-        "ultimate": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/"
-      },
-      "plan_added_date_precision": {
-        "pc": "day",
-        "premium": "day",
-        "ultimate": "day"
-      }
     },
     {
       "name": "MTB Mavrix",
@@ -37579,9 +36897,9 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 2,
-        "premium": 6,
-        "ultimate": 2
+        "pc": 4,
+        "premium": 7,
+        "ultimate": 4
       },
       "leaving_plan_order": {},
       "genres": [
@@ -38535,9 +37853,9 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 13,
-        "premium": 14,
-        "ultimate": 13
+        "pc": 15,
+        "premium": 15,
+        "ultimate": 15
       },
       "leaving_plan_order": {},
       "genres": [
@@ -39156,20 +38474,14 @@
         "ea_play"
       ],
       "new_plans": [
-        "pc",
-        "ultimate",
         "ea_play"
       ],
       "leaving_plans": [],
       "plan_added_dates": {
-        "pc": "Oct 29",
-        "ultimate": "Oct 29",
         "ea_play": "Oct 29"
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 16,
-        "ultimate": 16,
         "ea_play": 0
       },
       "leaving_plan_order": {},
@@ -42394,7 +41706,7 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "premium": 5
+        "premium": 6
       },
       "leaving_plan_order": {},
       "genres": [
@@ -44496,9 +43808,9 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 1,
-        "premium": 1,
-        "ultimate": 1
+        "pc": 3,
+        "premium": 2,
+        "ultimate": 3
       },
       "leaving_plan_order": {},
       "genres": [
@@ -45426,104 +44738,6 @@
       "release_date": "February 8th, 2011",
       "developer": "Double Fine Productions",
       "description": "Embark on an adventure to rescue Charlie’s family from the nefarious industrialist known only as the 'Baron."
-    },
-    {
-      "name": "Star Trucker",
-      "url": "https://gamescriptions.com/game/252787",
-      "plans": [
-        "pc",
-        "premium",
-        "ultimate"
-      ],
-      "new_plans": [],
-      "leaving_plans": [
-        "pc",
-        "premium",
-        "ultimate"
-      ],
-      "plan_added_dates": {
-        "pc": "Sep 03, 2024",
-        "premium": "Sep 03, 2024",
-        "ultimate": "Sep 03, 2024"
-      },
-      "leaving_dates": {
-        "pc": "Today",
-        "premium": "Today",
-        "ultimate": "Today"
-      },
-      "new_plan_order": {},
-      "leaving_plan_order": {
-        "pc": 6,
-        "premium": 6,
-        "ultimate": 6
-      },
-      "genres": [
-        "First-Person",
-        "Third-Person",
-        "Simulator",
-        "Adventure"
-      ],
-      "game_modes": [
-        "Single-Player"
-      ],
-      "game_style": [
-        "Sci-Fi",
-        "Comedy"
-      ],
-      "platforms": [
-        "Xbox Series X|S",
-        "PC (Microsoft Windows)"
-      ],
-      "essential": false,
-      "pc_game_pass": true,
-      "premium": true,
-      "ultimate": true,
-      "ea_play": false,
-      "ubisoft_classics": false,
-      "new": false,
-      "leaving": true,
-      "year": 2024,
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6lv0.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scmwg7.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmwg9.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmwgb.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmwgh.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmwgf.jpg"
-      ],
-      "playtime_category": "Hearty Campaign",
-      "playtime_hours": "20-34 Hours",
-      "community_total": 3,
-      "community_status_counts": {
-        "queued": 1,
-        "abandoned": 1,
-        "no_interest": 1
-      },
-      "release_date": "September 3rd, 2024",
-      "developer": "Monster and Monster",
-      "publisher": "Raw Fury",
-      "description": "Haul cargo, trade salvage and keep your space suit close as you search for fame and fortune among the stars in a game that puts an interstellar twist on the truck sim genre.",
-      "plan_added_date_platforms": {
-        "pc": {
-          "pc": "Sep 03, 2024"
-        },
-        "premium": {
-          "pc": "Sep 03, 2024"
-        },
-        "ultimate": {
-          "pc": "Sep 03, 2024"
-        }
-      },
-      "plan_added_date_sources": {
-        "pc": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/",
-        "premium": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/",
-        "ultimate": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/"
-      },
-      "plan_added_date_precision": {
-        "pc": "day",
-        "premium": "day",
-        "ultimate": "day"
-      }
     },
     {
       "name": "Star Wars Battlefront",
@@ -47853,8 +47067,8 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 8,
-        "ultimate": 8
+        "pc": 10,
+        "ultimate": 10
       },
       "leaving_plan_order": {},
       "genres": [
@@ -48457,8 +47671,8 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 15,
-        "ultimate": 15
+        "pc": 17,
+        "ultimate": 17
       },
       "leaving_plan_order": {},
       "genres": [
@@ -50184,6 +49398,79 @@
       }
     },
     {
+      "name": "The Outlast Trials",
+      "url": "https://gamescriptions.com/game/127165",
+      "plans": [
+        "pc",
+        "premium",
+        "ultimate"
+      ],
+      "new_plans": [
+        "pc",
+        "premium",
+        "ultimate"
+      ],
+      "leaving_plans": [],
+      "plan_added_dates": {
+        "pc": "Today",
+        "premium": "Today",
+        "ultimate": "Today"
+      },
+      "leaving_dates": {},
+      "new_plan_order": {
+        "pc": 1,
+        "premium": 0,
+        "ultimate": 1
+      },
+      "leaving_plan_order": {},
+      "genres": [
+        "First-Person",
+        "Adventure",
+        "Indie"
+      ],
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Horror",
+        "Survival"
+      ],
+      "platforms": [
+        "Xbox Series X|S",
+        "Xbox One",
+        "PC (Microsoft Windows)"
+      ],
+      "essential": false,
+      "pc_game_pass": true,
+      "premium": true,
+      "ultimate": true,
+      "ea_play": false,
+      "ubisoft_classics": false,
+      "new": true,
+      "leaving": false,
+      "year": 2024,
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coce2f.jpg",
+      "screenshot_urls": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sczzrq.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sczzro.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12m32.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12oso.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12osp.jpg"
+      ],
+      "playtime_category": "Hearty Campaign",
+      "playtime_hours": "20-34 Hours",
+      "community_total": 1,
+      "community_status_counts": {
+        "completed": 1
+      },
+      "release_date": "March 5th, 2024",
+      "developer": "Red Barrels",
+      "description": "The Outlast Trials is a survival horror game you can play by yourself or with other players online. You'll have to survive the twisted, sadistic and bizarre experiments of the Murkoff Corporation, alone or in a group up to 4 players."
+    },
+    {
       "name": "The Rogue Prince of Persia",
       "url": "https://gamescriptions.com/game/296843",
       "plans": [
@@ -50736,17 +50023,11 @@
         "premium",
         "ultimate"
       ],
-      "new_plans": [
-        "premium"
-      ],
+      "new_plans": [],
       "leaving_plans": [],
-      "plan_added_dates": {
-        "premium": "Oct 27"
-      },
+      "plan_added_dates": {},
       "leaving_dates": {},
-      "new_plan_order": {
-        "premium": 17
-      },
+      "new_plan_order": {},
       "leaving_plan_order": {},
       "genres": [
         "First-Person",
@@ -50769,7 +50050,7 @@
       "ultimate": true,
       "ea_play": false,
       "ubisoft_classics": false,
-      "new": true,
+      "new": false,
       "leaving": false,
       "year": 2025,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9jkt.jpg",
@@ -51463,9 +50744,9 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 5,
-        "premium": 10,
-        "ultimate": 5
+        "pc": 7,
+        "premium": 11,
+        "ultimate": 7
       },
       "leaving_plan_order": {},
       "genres": [
@@ -52489,120 +51770,6 @@
       "plan_added_date_precision": {
         "premium": "day",
         "ultimate": "day"
-      }
-    },
-    {
-      "name": "Totally Reliable Delivery Service",
-      "url": "https://gamescriptions.com/game/114058",
-      "plans": [
-        "essential",
-        "pc",
-        "premium",
-        "ultimate"
-      ],
-      "new_plans": [],
-      "leaving_plans": [
-        "essential",
-        "pc",
-        "premium",
-        "ultimate"
-      ],
-      "plan_added_dates": {
-        "essential": "April 2020",
-        "pc": "Dec 01, 2022",
-        "premium": "April 2020",
-        "ultimate": "April 2020"
-      },
-      "leaving_dates": {
-        "essential": "Today",
-        "pc": "Today",
-        "premium": "Today",
-        "ultimate": "Today"
-      },
-      "new_plan_order": {},
-      "leaving_plan_order": {
-        "essential": 0,
-        "pc": 7,
-        "premium": 7,
-        "ultimate": 7
-      },
-      "genres": [
-        "Third-Person",
-        "Racing",
-        "Simulator",
-        "Adventure",
-        "Indie"
-      ],
-      "game_modes": [
-        "Single-Player",
-        "Multiplayer",
-        "Co-Op"
-      ],
-      "game_style": [
-        "Action",
-        "Party"
-      ],
-      "platforms": [
-        "Xbox Series X|S",
-        "Xbox One",
-        "PC (Microsoft Windows)"
-      ],
-      "essential": true,
-      "pc_game_pass": true,
-      "premium": true,
-      "ultimate": true,
-      "ea_play": false,
-      "ubisoft_classics": false,
-      "new": false,
-      "leaving": true,
-      "year": 2020,
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaajx.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc61a2.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc619x.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc619w.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc61a0.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc619z.jpg"
-      ],
-      "playtime_category": "Short & Sweet",
-      "playtime_hours": "4-9 Hours",
-      "community_total": 4,
-      "community_status_counts": {
-        "queued": 2,
-        "interested": 1,
-        "no_interest": 1
-      },
-      "release_date": "April 1st, 2020",
-      "developer": "We're Five Games",
-      "publisher": "tinyBuild",
-      "description": "Delivery Attempted. That's the Totally Reliable Delivery Service guarantee! T.R.D.S.",
-      "plan_added_date_platforms": {
-        "essential": {
-          "xbox_one": "April 2020"
-        },
-        "pc": {
-          "pc": "Dec 01, 2022"
-        },
-        "premium": {
-          "pc": "Dec 01, 2022",
-          "xbox_one": "April 2020"
-        },
-        "ultimate": {
-          "pc": "Dec 01, 2022",
-          "xbox_one": "April 2020"
-        }
-      },
-      "plan_added_date_sources": {
-        "essential": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/",
-        "pc": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/",
-        "premium": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/",
-        "ultimate": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/"
-      },
-      "plan_added_date_precision": {
-        "essential": "month",
-        "pc": "day",
-        "premium": "month",
-        "ultimate": "month"
       }
     },
     {
@@ -53976,7 +53143,7 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "premium": 13
+        "premium": 14
       },
       "leaving_plan_order": {},
       "genres": [
@@ -54573,7 +53740,7 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "premium": 12
+        "premium": 13
       },
       "leaving_plan_order": {},
       "genres": [
@@ -55241,8 +54408,8 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 9,
-        "ultimate": 9
+        "pc": 11,
+        "ultimate": 11
       },
       "leaving_plan_order": {},
       "genres": [
@@ -57670,8 +56837,8 @@
     }
   ],
   "addition_date_coverage": {
-    "filled_plan_dates": 1294,
-    "unmatched_games": 202,
+    "filled_plan_dates": 1272,
+    "unmatched_games": 203,
     "history_records": 2715
   }
 }
