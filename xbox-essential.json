@@ -8,7 +8,7 @@
     "ea_play": "https://gamescriptions.com/subscription/service/xbox_ea_play",
     "ubisoft_classics": "https://gamescriptions.com/subscription/service/xbox_ubisoft_classics"
   },
-  "updated_at": "2026-12-01T08:08:27.048603+00:00",
+  "updated_at": "2026-12-01T21:06:34.285165+00:00",
   "service_counts": {
     "essential": 73,
     "pc": 563,
@@ -188,21 +188,21 @@
       "description": "Xbox Game Pass Ultimate includes new games on day one, a library of 500+ games on Xbox console, PC, and supported devices, and the ability to stream games anywhere at our best quality. Check out the latest games on Game Pass Ultimate. What's leaving, upcoming releases, and a full list of titles!",
       "available_count": 641,
       "genre_counts": {
-        "Adventure": 423,
-        "Indie": 194,
-        "Shooter": 173,
-        "Simulator": 168,
-        "Strategy": 141,
+        "Adventure": 427,
+        "Indie": 198,
+        "Shooter": 176,
+        "Simulator": 171,
+        "Strategy": 143,
         "Platform": 82,
-        "Puzzle": 78,
-        "Arcade": 57,
+        "Puzzle": 79,
+        "Arcade": 58,
         "Sport": 52,
         "Racing": 46,
         "Tactical": 33,
         "Fighting": 28,
         "Card & Board Game": 21,
         "Music": 8,
-        "Visual Novel": 6,
+        "Visual Novel": 7,
         "Quiz/Trivia": 5,
         "MOBA": 2
       },
@@ -334,8 +334,106 @@
           "date_type": "added"
         }
       ],
-      "leaving_soon": [],
+      "leaving_soon": [
+        {
+          "name": "A Game About Digging A Hole",
+          "url": "https://gamescriptions.com/game/325554",
+          "year": 2025,
+          "date_label": "Dec 15",
+          "date_type": "leaves"
+        },
+        {
+          "name": "Clone Drone in the Danger Zone",
+          "url": "https://gamescriptions.com/game/29411",
+          "year": 2021,
+          "date_label": "Dec 15",
+          "date_type": "leaves"
+        },
+        {
+          "name": "For the King II",
+          "url": "https://gamescriptions.com/game/217311",
+          "year": 2023,
+          "date_label": "Dec 15",
+          "date_type": "leaves"
+        },
+        {
+          "name": "Lost Records: Bloom & Rage",
+          "url": "https://gamescriptions.com/game/279642",
+          "year": 2025,
+          "date_label": "Dec 15",
+          "date_type": "leaves"
+        },
+        {
+          "name": "Monster Sanctuary",
+          "url": "https://gamescriptions.com/game/89594",
+          "year": 2020,
+          "date_label": "Dec 15",
+          "date_type": "leaves"
+        },
+        {
+          "name": "Symphonia",
+          "url": "https://gamescriptions.com/game/263008",
+          "year": 2024,
+          "date_label": "Dec 15",
+          "date_type": "leaves"
+        },
+        {
+          "name": "Brews & Bastards",
+          "url": "https://gamescriptions.com/game/265392",
+          "year": 2025,
+          "date_label": "Dec 31",
+          "date_type": "leaves"
+        },
+        {
+          "name": "Final Fantasy",
+          "url": "https://gamescriptions.com/game/158980",
+          "year": 2021,
+          "date_label": "Dec 31",
+          "date_type": "leaves"
+        },
+        {
+          "name": "House Flipper",
+          "url": "https://gamescriptions.com/game/27744",
+          "year": 2018,
+          "date_label": "Dec 31",
+          "date_type": "leaves"
+        },
+        {
+          "name": "Legend of Mana",
+          "url": "https://gamescriptions.com/game/143616",
+          "year": 2021,
+          "date_label": "Dec 31",
+          "date_type": "leaves"
+        },
+        {
+          "name": "Nickelodeon All-Star Brawl 2",
+          "url": "https://gamescriptions.com/game/259206",
+          "year": 2023,
+          "date_label": "Dec 31",
+          "date_type": "leaves"
+        },
+        {
+          "name": "Trials of Mana",
+          "url": "https://gamescriptions.com/game/119391",
+          "year": 2020,
+          "date_label": "Dec 31",
+          "date_type": "leaves"
+        },
+        {
+          "name": "Visions of Mana",
+          "url": "https://gamescriptions.com/game/279636",
+          "year": 2024,
+          "date_label": "Dec 31",
+          "date_type": "leaves"
+        }
+      ],
       "coming_soon": [
+        {
+          "name": "Dumpster Gang",
+          "year": 2026,
+          "date_label": "Dec 3",
+          "date_type": "arrives"
+        },
         {
           "name": "Freestyle Football 2",
           "year": 2026,
@@ -346,6 +444,53 @@
           "name": "A Game About Digging A Hole Together",
           "year": 2026,
           "date_label": "Dec 4",
+          "date_type": "arrives"
+        },
+        {
+          "name": "The Grinch 2: Saving Christmas",
+          "year": 2026,
+          "date_label": "Dec 8",
+          "date_type": "arrives"
+        },
+        {
+          "name": "The Precinct",
+          "year": 2025,
+          "date_label": "Dec 8",
+          "date_type": "arrives"
+        },
+        {
+          "name": "There Are No Ghosts at the Grand",
+          "date_label": "Dec 9",
+          "date_type": "arrives"
+        },
+        {
+          "name": "BioShock 2 Remastered",
+          "year": 2016,
+          "date_label": "Dec 10",
+          "date_type": "arrives"
+        },
+        {
+          "name": "BioShock Infinite: The Complete Edition",
+          "year": 2014,
+          "date_label": "Dec 10",
+          "date_type": "arrives"
+        },
+        {
+          "name": "BioShock Remastered",
+          "year": 2016,
+          "date_label": "Dec 10",
+          "date_type": "arrives"
+        },
+        {
+          "name": "Schedule I",
+          "year": 2025,
+          "date_label": "Dec 10",
+          "date_type": "arrives"
+        },
+        {
+          "name": "Doki Doki Literature Club Plus!",
+          "year": 2021,
+          "date_label": "Dec 15",
           "date_type": "arrives"
         },
         {
@@ -370,6 +515,12 @@
           "name": "Armatus",
           "year": 2027,
           "date_label": "Jan 7",
+          "date_type": "arrives"
+        },
+        {
+          "name": "Nubby's Number Factory",
+          "year": 2025,
+          "date_label": "Jan 13",
           "date_type": "arrives"
         },
         {
@@ -417,12 +568,6 @@
         {
           "name": "Croak",
           "year": 2027,
-          "date_label": "Mar 31",
-          "date_type": "arrives"
-        },
-        {
-          "name": "Dumpster Gang",
-          "year": 2026,
           "date_label": "Mar 31",
           "date_type": "arrives"
         },
@@ -630,11 +775,6 @@
         {
           "name": "The Last Caretaker",
           "year": 2025,
-          "date_label": "TBD",
-          "date_type": "tbd"
-        },
-        {
-          "name": "There Are No Ghosts at the Grand",
           "date_label": "TBD",
           "date_type": "tbd"
         },
@@ -2608,6 +2748,38 @@
       ],
       "upcoming_games": [
         {
+          "name": "Dumpster Gang",
+          "year": 2026,
+          "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocrop.jpg",
+          "screenshot_urls": [
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc14wcr.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14wcs.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14wct.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14wcu.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14wcv.jpg"
+          ],
+          "description": "Play as a gang of mischievous raccoons in this chaotic co-op sandbox for 1-4 players. Complete ridiculous missions, steal everything you can carry, and outsmart a relentless Exterminator determined to throw your gang behind bars.",
+          "genres": [
+            "Third-Person",
+            "Simulator",
+            "Indie"
+          ],
+          "game_modes": [
+            "Single-Player",
+            "Multiplayer",
+            "Co-Op"
+          ],
+          "game_style": [
+            "Action"
+          ],
+          "platforms": [
+            "Xbox Series X|S",
+            "PC (Microsoft Windows)"
+          ],
+          "availability_date": "Dec 3",
+          "availability_date_type": "arrives"
+        },
+        {
           "name": "Freestyle Football 2",
           "year": 2026,
           "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/codday.jpg",
@@ -2668,6 +2840,302 @@
             "PC (Microsoft Windows)"
           ],
           "availability_date": "Dec 4",
+          "availability_date_type": "arrives"
+        },
+        {
+          "name": "The Grinch 2: Saving Christmas",
+          "year": 2026,
+          "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocjdn.jpg",
+          "screenshot_urls": [
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc147vh.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc147ve.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc147vl.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc147vd.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc147vj.jpg"
+          ],
+          "release_date": "September 18th, 2026",
+          "developer": "Casual Brothers",
+          "publisher": "Outright Games",
+          "description": "Play as the Grinch, collect ornaments, master gadgets, and tackle festive challenges to decorate the ultimate Christmas tree for the Whos.",
+          "genres": [
+            "Third-Person",
+            "Adventure"
+          ],
+          "game_modes": [
+            "Single-Player",
+            "Multiplayer",
+            "Co-Op"
+          ],
+          "game_style": [
+            "Action",
+            "Kids"
+          ],
+          "platforms": [
+            "Xbox Series X|S",
+            "PC (Microsoft Windows)"
+          ],
+          "availability_date": "Dec 8",
+          "availability_date_type": "arrives"
+        },
+        {
+          "name": "The Precinct",
+          "year": 2025,
+          "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9la1.jpg",
+          "screenshot_urls": [
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scmfxf.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmfxg.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmfxh.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmfxi.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmfxk.jpg"
+          ],
+          "release_date": "May 13th, 2025",
+          "developer": "Fallen Tree Games",
+          "publisher": "Kwalee",
+          "description": "Averno City, 1983. Gangs rule the streets and your father lies restless in his grave. Clean up the city, uncover the truth, and embark on thrilling vehicle chases through destructible environments in this neon-noir action sandbox police game.",
+          "genres": [
+            "Isometric",
+            "Simulator",
+            "Indie"
+          ],
+          "game_modes": [
+            "Single-Player"
+          ],
+          "game_style": [
+            "Action",
+            "Sandbox",
+            "Open World"
+          ],
+          "platforms": [
+            "Xbox Series X|S",
+            "PC (Microsoft Windows)"
+          ],
+          "availability_date": "Dec 8",
+          "availability_date_type": "arrives"
+        },
+        {
+          "name": "There Are No Ghosts at the Grand",
+          "year": 2026,
+          "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9xx1.jpg",
+          "screenshot_urls": [
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scxa92.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxa95.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxbfw.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxbfx.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxbft.jpg"
+          ],
+          "description": "Inherit a crumbling English hotel and restore it by day—while battling ghosts by night. With a sardonic cat, a talking power tool, and a twisting supernatural plot, this is a musical mystery unlike any other. Will you be able to hold it together while everything around you falls apart?",
+          "genres": [
+            "First-Person",
+            "Music",
+            "Puzzle",
+            "Role-Playing",
+            "Simulator",
+            "Adventure",
+            "Indie"
+          ],
+          "game_modes": [
+            "Single-Player"
+          ],
+          "game_style": [
+            "Action",
+            "Horror",
+            "Comedy",
+            "Mystery"
+          ],
+          "platforms": [
+            "Xbox Series X|S",
+            "PC (Microsoft Windows)"
+          ],
+          "availability_date": "Dec 9",
+          "availability_date_type": "arrives"
+        },
+        {
+          "name": "BioShock 2 Remastered",
+          "year": 2016,
+          "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co54yw.jpg",
+          "screenshot_urls": [
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/noe7nxfay95soqpnomhe.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/t4ujprnduytl6asojjnc.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/za96rxdwlrqzviszutcb.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/c9cpud6rn2qcpud2ksca.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scu385.jpg"
+          ],
+          "playtime_category": "A Solid Adventure",
+          "playtime_hours": "10-19 Hours",
+          "release_date": "September 14th, 2016",
+          "developer": "2K Australia",
+          "publisher": "2K Games",
+          "description": "BioShock 2 Remastered was released as a part of BioShock: The Collection and also available separately for PC. The remastered version has achievements, full controller support, high resolution textures, models and interface, and 4K resolution support.",
+          "genres": [
+            "First-Person",
+            "Shooter",
+            "Role-Playing"
+          ],
+          "game_modes": [
+            "Single-Player"
+          ],
+          "game_style": [
+            "Action",
+            "Sci-Fi",
+            "Horror"
+          ],
+          "platforms": [
+            "Xbox One",
+            "PC (Microsoft Windows)"
+          ],
+          "availability_date": "Dec 10",
+          "availability_date_type": "arrives"
+        },
+        {
+          "name": "BioShock Infinite: The Complete Edition",
+          "year": 2014,
+          "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co50k0.jpg",
+          "screenshot_urls": [
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc6eix.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc6eiu.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scpuq0.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scpuq1.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scpupy.jpg"
+          ],
+          "playtime_category": "A Solid Adventure",
+          "playtime_hours": "10-19 Hours",
+          "release_date": "November 4th, 2014",
+          "developer": "Irrational Games",
+          "publisher": "2K Games",
+          "description": "BioShock Infinite: The Complete Edition is a re-release of BioShock Infinite including all its downloadable content.",
+          "genres": [
+            "First-Person",
+            "Shooter",
+            "Adventure"
+          ],
+          "game_modes": [
+            "Single-Player"
+          ],
+          "game_style": [
+            "Action",
+            "Fantasy",
+            "Sci-Fi",
+            "Horror",
+            "Drama"
+          ],
+          "platforms": [
+            "Xbox One",
+            "PC (Microsoft Windows)"
+          ],
+          "availability_date": "Dec 10",
+          "availability_date_type": "arrives"
+        },
+        {
+          "name": "BioShock Remastered",
+          "year": 2016,
+          "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co54yu.jpg",
+          "screenshot_urls": [
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/bfpacz3a5djw7xcxa2ds.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scprhy.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scu1ae.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scu1af.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scu1ag.jpg"
+          ],
+          "playtime_category": "A Solid Adventure",
+          "playtime_hours": "10-19 Hours",
+          "release_date": "September 14th, 2016",
+          "developer": "2K Australia",
+          "publisher": "2K Games",
+          "description": "BioShock Remastered was released as a part of BioShock: The Collection and also available separately for PC. The remastered version has achievements, full controller support, high resolution textures, models and interface, and 4K resolution support.",
+          "genres": [
+            "First-Person",
+            "Shooter",
+            "Role-Playing",
+            "Adventure"
+          ],
+          "game_modes": [
+            "Single-Player"
+          ],
+          "game_style": [
+            "Action",
+            "Sci-Fi",
+            "Horror"
+          ],
+          "platforms": [
+            "Xbox One",
+            "PC (Microsoft Windows)"
+          ],
+          "availability_date": "Dec 10",
+          "availability_date_type": "arrives"
+        },
+        {
+          "name": "Schedule I",
+          "year": 2025,
+          "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9adi.jpg",
+          "screenshot_urls": [
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scv33u.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scv33v.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scv33w.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scv33x.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scv33z.jpg"
+          ],
+          "playtime_category": "Hearty Campaign",
+          "playtime_hours": "20-34 Hours",
+          "release_date": "March 24th, 2025",
+          "developer": "TVGS",
+          "description": "Schedule I is a first-person open-world crime simulation game where players build and manage a drug trafficking operation in the fictional city of Hyland Point. Gameplay combines business management with tactical strategy, as players grow and manufacture various substances, sell to residents while avoiding police, and expand through hirin...",
+          "genres": [
+            "First-Person",
+            "Third-Person",
+            "Simulator",
+            "Strategy",
+            "Indie"
+          ],
+          "game_modes": [
+            "Single-Player",
+            "Multiplayer",
+            "Co-Op"
+          ],
+          "game_style": [
+            "Action",
+            "Open World"
+          ],
+          "platforms": [
+            "PC (Microsoft Windows)"
+          ],
+          "availability_date": "Dec 10",
+          "availability_date_type": "arrives"
+        },
+        {
+          "name": "Doki Doki Literature Club Plus!",
+          "year": 2021,
+          "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coawpa.jpg",
+          "screenshot_urls": [
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scagni.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scagnk.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scagnf.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scagne.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scagng.jpg"
+          ],
+          "release_date": "June 30th, 2021",
+          "developer": "Team Salvato",
+          "publisher": "Serenity Forge",
+          "description": "Welcome to the club! Write poems for your crush and experience the terror of school romance in this critically-acclaimed psychological horror story.",
+          "genres": [
+            "Text",
+            "Role-Playing",
+            "Simulator",
+            "Adventure",
+            "Indie",
+            "Visual Novel"
+          ],
+          "game_modes": [
+            "Single-Player"
+          ],
+          "game_style": [
+            "Horror",
+            "Romance"
+          ],
+          "platforms": [
+            "Xbox One",
+            "PC (Microsoft Windows)"
+          ],
+          "availability_date": "Dec 15",
           "availability_date_type": "arrives"
         },
         {
@@ -2795,6 +3263,41 @@
             "PC (Microsoft Windows)"
           ],
           "availability_date": "Jan 7",
+          "availability_date_type": "arrives"
+        },
+        {
+          "name": "Nubby's Number Factory",
+          "year": 2025,
+          "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co946o.jpg",
+          "screenshot_urls": [
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scxgi1.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxgi5.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxgi2.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxgi3.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxgi4.jpg"
+          ],
+          "playtime_category": "Short & Sweet",
+          "playtime_hours": "4-9 Hours",
+          "release_date": "March 7th, 2025",
+          "developer": "MogDogBlog Productions",
+          "description": "A plinko-style roguelike where you work at a number factory. Launch your spherical friend, Nubby, down a pegboard to make bigger and bigger numbers! But beware, if you fail to meet your number quota, the sun will explode.",
+          "genres": [
+            "Side-View",
+            "Puzzle",
+            "Strategy",
+            "Indie",
+            "Arcade"
+          ],
+          "game_modes": [
+            "Single-Player"
+          ],
+          "game_style": [
+            "Comedy"
+          ],
+          "platforms": [
+            "PC (Microsoft Windows)"
+          ],
+          "availability_date": "Jan 13",
           "availability_date_type": "arrives"
         },
         {
@@ -3041,38 +3544,6 @@
           ],
           "game_modes": [
             "Single-Player"
-          ],
-          "game_style": [
-            "Action"
-          ],
-          "platforms": [
-            "Xbox Series X|S",
-            "PC (Microsoft Windows)"
-          ],
-          "availability_date": "Mar 31",
-          "availability_date_type": "arrives"
-        },
-        {
-          "name": "Dumpster Gang",
-          "year": 2026,
-          "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocrop.jpg",
-          "screenshot_urls": [
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc14wcr.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14wcs.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14wct.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14wcu.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14wcv.jpg"
-          ],
-          "description": "Play as a gang of mischievous raccoons in this chaotic co-op sandbox for 1-4 players. Complete ridiculous missions, steal everything you can carry, and outsmart a relentless Exterminator determined to throw your gang behind bars.",
-          "genres": [
-            "Third-Person",
-            "Simulator",
-            "Indie"
-          ],
-          "game_modes": [
-            "Single-Player",
-            "Multiplayer",
-            "Co-Op"
           ],
           "game_style": [
             "Action"
@@ -4244,43 +4715,6 @@
           "availability_date_type": "tbd"
         },
         {
-          "name": "There Are No Ghosts at the Grand",
-          "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9xx1.jpg",
-          "screenshot_urls": [
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scxa92.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxa95.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxbfw.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxbfx.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxbft.jpg"
-          ],
-          "developer": "Friday Sundae",
-          "description": "Inherit a crumbling English hotel and restore it by day—while battling ghosts by night. With a sardonic cat, a talking power tool, and a twisting supernatural plot, this is a musical mystery unlike any other. Will you be able to hold it together while everything around you falls apart?",
-          "genres": [
-            "First-Person",
-            "Music",
-            "Puzzle",
-            "Role-Playing",
-            "Simulator",
-            "Adventure",
-            "Indie"
-          ],
-          "game_modes": [
-            "Single-Player"
-          ],
-          "game_style": [
-            "Action",
-            "Horror",
-            "Comedy",
-            "Mystery"
-          ],
-          "platforms": [
-            "Xbox Series X|S",
-            "PC (Microsoft Windows)"
-          ],
-          "availability_date": "TBD",
-          "availability_date_type": "tbd"
-        },
-        {
           "name": "Treetopians",
           "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coazpv.jpg",
           "screenshot_urls": [
@@ -4699,15 +5133,27 @@
         "ultimate"
       ],
       "new_plans": [],
-      "leaving_plans": [],
+      "leaving_plans": [
+        "pc",
+        "premium",
+        "ultimate"
+      ],
       "plan_added_dates": {
         "pc": "Dec 09, 2025",
         "premium": "Dec 09, 2025",
         "ultimate": "Dec 09, 2025"
       },
-      "leaving_dates": {},
+      "leaving_dates": {
+        "pc": "Dec 15",
+        "premium": "Dec 15",
+        "ultimate": "Dec 15"
+      },
       "new_plan_order": {},
-      "leaving_plan_order": {},
+      "leaving_plan_order": {
+        "pc": 0,
+        "premium": 0,
+        "ultimate": 0
+      },
       "genres": [
         "First-Person",
         "Simulator",
@@ -4735,7 +5181,7 @@
       "ea_play": false,
       "ubisoft_classics": false,
       "new": false,
-      "leaving": false,
+      "leaving": true,
       "year": 2025,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co95en.jpg",
       "screenshot_urls": [
@@ -11175,15 +11621,27 @@
         "ultimate"
       ],
       "new_plans": [],
-      "leaving_plans": [],
+      "leaving_plans": [
+        "pc",
+        "premium",
+        "ultimate"
+      ],
       "plan_added_dates": {
         "pc": "Jan 06, 2026",
         "premium": "Jan 06, 2026",
         "ultimate": "Jan 06, 2026"
       },
-      "leaving_dates": {},
+      "leaving_dates": {
+        "pc": "Dec 31",
+        "premium": "Dec 31",
+        "ultimate": "Dec 31"
+      },
       "new_plan_order": {},
-      "leaving_plan_order": {},
+      "leaving_plan_order": {
+        "pc": 6,
+        "premium": 6,
+        "ultimate": 6
+      },
       "genres": [
         "Isometric",
         "Role-Playing",
@@ -11210,7 +11668,7 @@
       "ea_play": false,
       "ubisoft_classics": false,
       "new": false,
-      "leaving": false,
+      "leaving": true,
       "year": 2025,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co972z.jpg",
       "screenshot_urls": [
@@ -13176,15 +13634,27 @@
         "ultimate"
       ],
       "new_plans": [],
-      "leaving_plans": [],
+      "leaving_plans": [
+        "pc",
+        "premium",
+        "ultimate"
+      ],
       "plan_added_dates": {
         "pc": "Dec 05, 2023",
         "premium": "Dec 05, 2023",
         "ultimate": "Dec 05, 2023"
       },
-      "leaving_dates": {},
+      "leaving_dates": {
+        "pc": "Dec 15",
+        "premium": "Dec 15",
+        "ultimate": "Dec 15"
+      },
       "new_plan_order": {},
-      "leaving_plan_order": {},
+      "leaving_plan_order": {
+        "pc": 1,
+        "premium": 1,
+        "ultimate": 1
+      },
       "genres": [
         "Third-Person",
         "Fighting",
@@ -13215,7 +13685,7 @@
       "ea_play": false,
       "ubisoft_classics": false,
       "new": false,
-      "leaving": false,
+      "leaving": true,
       "year": 2021,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6f1a.jpg",
       "screenshot_urls": [
@@ -22231,15 +22701,27 @@
         "ultimate"
       ],
       "new_plans": [],
-      "leaving_plans": [],
+      "leaving_plans": [
+        "pc",
+        "premium",
+        "ultimate"
+      ],
       "plan_added_dates": {
         "pc": "Jan 08, 2026",
         "premium": "Jan 08, 2026",
         "ultimate": "Jan 08, 2026"
       },
-      "leaving_dates": {},
+      "leaving_dates": {
+        "pc": "Dec 31",
+        "premium": "Dec 31",
+        "ultimate": "Dec 31"
+      },
       "new_plan_order": {},
-      "leaving_plan_order": {},
+      "leaving_plan_order": {
+        "pc": 7,
+        "premium": 7,
+        "ultimate": 7
+      },
       "genres": [
         "Isometric",
         "Side-View",
@@ -22263,7 +22745,7 @@
       "ea_play": false,
       "ubisoft_classics": false,
       "new": false,
-      "leaving": false,
+      "leaving": true,
       "year": 2021,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6pl8.jpg",
       "screenshot_urls": [
@@ -23255,14 +23737,26 @@
         "ultimate"
       ],
       "new_plans": [],
-      "leaving_plans": [],
+      "leaving_plans": [
+        "pc",
+        "premium",
+        "ultimate"
+      ],
       "plan_added_dates": {
         "premium": "Sep 17, 2025",
         "ultimate": "Sep 17, 2025"
       },
-      "leaving_dates": {},
+      "leaving_dates": {
+        "pc": "Dec 15",
+        "premium": "Dec 15",
+        "ultimate": "Dec 15"
+      },
       "new_plan_order": {},
-      "leaving_plan_order": {},
+      "leaving_plan_order": {
+        "pc": 2,
+        "premium": 2,
+        "ultimate": 2
+      },
       "genres": [
         "Isometric",
         "Side-View",
@@ -23292,7 +23786,7 @@
       "ea_play": false,
       "ubisoft_classics": false,
       "new": false,
-      "leaving": false,
+      "leaving": true,
       "year": 2023,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7e1r.jpg",
       "screenshot_urls": [
@@ -27925,15 +28419,27 @@
         "ultimate"
       ],
       "new_plans": [],
-      "leaving_plans": [],
+      "leaving_plans": [
+        "pc",
+        "premium",
+        "ultimate"
+      ],
       "plan_added_dates": {
         "pc": "July 2022",
         "premium": "July 2022",
         "ultimate": "July 2022"
       },
-      "leaving_dates": {},
+      "leaving_dates": {
+        "pc": "Dec 31",
+        "premium": "Dec 31",
+        "ultimate": "Dec 31"
+      },
       "new_plan_order": {},
-      "leaving_plan_order": {},
+      "leaving_plan_order": {
+        "pc": 8,
+        "premium": 8,
+        "ultimate": 8
+      },
       "genres": [
         "First-Person",
         "Simulator",
@@ -27959,7 +28465,7 @@
       "ea_play": false,
       "ubisoft_classics": false,
       "new": false,
-      "leaving": false,
+      "leaving": true,
       "year": 2018,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4xdy.jpg",
       "screenshot_urls": [
@@ -30340,15 +30846,27 @@
         "ultimate"
       ],
       "new_plans": [],
-      "leaving_plans": [],
+      "leaving_plans": [
+        "pc",
+        "premium",
+        "ultimate"
+      ],
       "plan_added_dates": {
         "pc": "October 2024",
         "premium": "October 2024",
         "ultimate": "October 2024"
       },
-      "leaving_dates": {},
+      "leaving_dates": {
+        "pc": "Dec 31",
+        "premium": "Dec 31",
+        "ultimate": "Dec 31"
+      },
       "new_plan_order": {},
-      "leaving_plan_order": {},
+      "leaving_plan_order": {
+        "pc": 9,
+        "premium": 9,
+        "ultimate": 9
+      },
       "genres": [
         "Side-View",
         "Role-Playing",
@@ -30375,7 +30893,7 @@
       "ea_play": false,
       "ubisoft_classics": false,
       "new": false,
-      "leaving": false,
+      "leaving": true,
       "year": 2021,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2us6.jpg",
       "screenshot_urls": [
@@ -31016,15 +31534,27 @@
         "ultimate"
       ],
       "new_plans": [],
-      "leaving_plans": [],
+      "leaving_plans": [
+        "pc",
+        "premium",
+        "ultimate"
+      ],
       "plan_added_dates": {
         "pc": "Dec 02, 2025",
         "premium": "Dec 02, 2025",
         "ultimate": "Dec 02, 2025"
       },
-      "leaving_dates": {},
+      "leaving_dates": {
+        "pc": "Dec 15",
+        "premium": "Dec 15",
+        "ultimate": "Dec 15"
+      },
       "new_plan_order": {},
-      "leaving_plan_order": {},
+      "leaving_plan_order": {
+        "pc": 3,
+        "premium": 3,
+        "ultimate": 3
+      },
       "genres": [
         "Third-Person",
         "Adventure",
@@ -31048,7 +31578,7 @@
       "ea_play": false,
       "ubisoft_classics": false,
       "new": false,
-      "leaving": false,
+      "leaving": true,
       "year": 2025,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9p3a.jpg",
       "screenshot_urls": [
@@ -33751,16 +34281,31 @@
         "ultimate"
       ],
       "new_plans": [],
-      "leaving_plans": [],
+      "leaving_plans": [
+        "essential",
+        "pc",
+        "premium",
+        "ultimate"
+      ],
       "plan_added_dates": {
         "essential": "Dec 08, 2020",
         "pc": "December 2020",
         "premium": "December 2020",
         "ultimate": "December 2020"
       },
-      "leaving_dates": {},
+      "leaving_dates": {
+        "essential": "Dec 15",
+        "pc": "Dec 15",
+        "premium": "Dec 15",
+        "ultimate": "Dec 15"
+      },
       "new_plan_order": {},
-      "leaving_plan_order": {},
+      "leaving_plan_order": {
+        "essential": 0,
+        "pc": 4,
+        "premium": 4,
+        "ultimate": 4
+      },
       "genres": [
         "Side-View",
         "Platform",
@@ -33789,7 +34334,7 @@
       "ea_play": false,
       "ubisoft_classics": false,
       "new": false,
-      "leaving": false,
+      "leaving": true,
       "year": 2020,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1q3q.jpg",
       "screenshot_urls": [
@@ -35646,15 +36191,27 @@
         "ultimate"
       ],
       "new_plans": [],
-      "leaving_plans": [],
+      "leaving_plans": [
+        "pc",
+        "premium",
+        "ultimate"
+      ],
       "plan_added_dates": {
         "pc": "Jul 03, 2024",
         "premium": "Jul 03, 2024",
         "ultimate": "Jul 03, 2024"
       },
-      "leaving_dates": {},
+      "leaving_dates": {
+        "pc": "Dec 31",
+        "premium": "Dec 31",
+        "ultimate": "Dec 31"
+      },
       "new_plan_order": {},
-      "leaving_plan_order": {},
+      "leaving_plan_order": {
+        "pc": 10,
+        "premium": 10,
+        "ultimate": 10
+      },
       "genres": [
         "Side-View",
         "Fighting",
@@ -35682,7 +36239,7 @@
       "ea_play": false,
       "ubisoft_classics": false,
       "new": false,
-      "leaving": false,
+      "leaving": true,
       "year": 2023,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co756t.jpg",
       "screenshot_urls": [
@@ -46785,15 +47342,27 @@
         "ultimate"
       ],
       "new_plans": [],
-      "leaving_plans": [],
+      "leaving_plans": [
+        "pc",
+        "premium",
+        "ultimate"
+      ],
       "plan_added_dates": {
         "pc": "Jun 03, 2025",
         "premium": "Jun 03, 2025",
         "ultimate": "Jun 03, 2025"
       },
-      "leaving_dates": {},
+      "leaving_dates": {
+        "pc": "Dec 15",
+        "premium": "Dec 15",
+        "ultimate": "Dec 15"
+      },
       "new_plan_order": {},
-      "leaving_plan_order": {},
+      "leaving_plan_order": {
+        "pc": 5,
+        "premium": 5,
+        "ultimate": 5
+      },
       "genres": [
         "Side-View",
         "Platform",
@@ -46818,7 +47387,7 @@
       "ea_play": false,
       "ubisoft_classics": false,
       "new": false,
-      "leaving": false,
+      "leaving": true,
       "year": 2024,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6zic.jpg",
       "screenshot_urls": [
@@ -52249,11 +52818,23 @@
         "ultimate"
       ],
       "new_plans": [],
-      "leaving_plans": [],
+      "leaving_plans": [
+        "pc",
+        "premium",
+        "ultimate"
+      ],
       "plan_added_dates": {},
-      "leaving_dates": {},
+      "leaving_dates": {
+        "pc": "Dec 31",
+        "premium": "Dec 31",
+        "ultimate": "Dec 31"
+      },
       "new_plan_order": {},
-      "leaving_plan_order": {},
+      "leaving_plan_order": {
+        "pc": 11,
+        "premium": 11,
+        "ultimate": 11
+      },
       "genres": [
         "Third-Person",
         "Role-Playing",
@@ -52277,7 +52858,7 @@
       "ea_play": false,
       "ubisoft_classics": false,
       "new": false,
-      "leaving": false,
+      "leaving": true,
       "year": 2020,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1lzw.jpg",
       "screenshot_urls": [
@@ -53495,15 +54076,27 @@
         "ultimate"
       ],
       "new_plans": [],
-      "leaving_plans": [],
+      "leaving_plans": [
+        "pc",
+        "premium",
+        "ultimate"
+      ],
       "plan_added_dates": {
         "pc": "Sep 25, 2025",
         "premium": "Sep 25, 2025",
         "ultimate": "Sep 25, 2025"
       },
-      "leaving_dates": {},
+      "leaving_dates": {
+        "pc": "Dec 31",
+        "premium": "Dec 31",
+        "ultimate": "Dec 31"
+      },
       "new_plan_order": {},
-      "leaving_plan_order": {},
+      "leaving_plan_order": {
+        "pc": 12,
+        "premium": 12,
+        "ultimate": 12
+      },
       "genres": [
         "Third-Person",
         "Role-Playing",
@@ -53527,7 +54120,7 @@
       "ea_play": false,
       "ubisoft_classics": false,
       "new": false,
-      "leaving": false,
+      "leaving": true,
       "year": 2024,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob7na.jpg",
       "screenshot_urls": [
