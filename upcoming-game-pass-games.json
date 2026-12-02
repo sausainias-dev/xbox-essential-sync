@@ -1,12 +1,44 @@
 {
   "source": "Subli.one Xbox Game Pass Ultimate",
-  "updated_at": "2026-12-01T02:28:39.331784+00:00",
-  "count": 61,
+  "updated_at": "2026-12-02T02:55:29.419064+00:00",
+  "count": 69,
   "games": [
+    {
+      "name": "Dumpster Gang",
+      "year": 2026,
+      "availability_date": "Tomorrow",
+      "availability_date_type": "arrives",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocrop.jpg",
+      "screenshot_urls": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc14wcr.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14wcs.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14wct.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14wcu.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14wcv.jpg"
+      ],
+      "description": "Play as a gang of mischievous raccoons in this chaotic co-op sandbox for 1-4 players. Complete ridiculous missions, steal everything you can carry, and outsmart a relentless Exterminator determined to throw your gang behind bars.",
+      "genres": [
+        "Third-Person",
+        "Simulator",
+        "Indie"
+      ],
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action"
+      ],
+      "platforms": [
+        "Xbox Series X|S",
+        "PC (Microsoft Windows)"
+      ]
+    },
     {
       "name": "Freestyle Football 2",
       "year": 2026,
-      "availability_date": "Dec 3",
+      "availability_date": "Tomorrow",
       "availability_date_type": "arrives",
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/codday.jpg",
       "screenshot_urls": [
@@ -63,6 +95,302 @@
       ],
       "platforms": [
         "Xbox Series X|S",
+        "PC (Microsoft Windows)"
+      ]
+    },
+    {
+      "name": "The Grinch 2: Saving Christmas",
+      "year": 2026,
+      "availability_date": "Dec 8",
+      "availability_date_type": "arrives",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocjdn.jpg",
+      "screenshot_urls": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc147vh.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc147ve.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc147vl.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc147vd.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc147vj.jpg"
+      ],
+      "release_date": "September 18th, 2026",
+      "developer": "Casual Brothers",
+      "publisher": "Outright Games",
+      "description": "Play as the Grinch, collect ornaments, master gadgets, and tackle festive challenges to decorate the ultimate Christmas tree for the Whos.",
+      "genres": [
+        "Third-Person",
+        "Adventure"
+      ],
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Kids"
+      ],
+      "platforms": [
+        "Xbox Series X|S",
+        "PC (Microsoft Windows)"
+      ]
+    },
+    {
+      "name": "The Precinct",
+      "year": 2025,
+      "availability_date": "Dec 8",
+      "availability_date_type": "arrives",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9la1.jpg",
+      "screenshot_urls": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scmfxf.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmfxg.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmfxh.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmfxi.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmfxk.jpg"
+      ],
+      "release_date": "May 13th, 2025",
+      "developer": "Fallen Tree Games",
+      "publisher": "Kwalee",
+      "description": "Averno City, 1983. Gangs rule the streets and your father lies restless in his grave. Clean up the city, uncover the truth, and embark on thrilling vehicle chases through destructible environments in this neon-noir action sandbox police game.",
+      "genres": [
+        "Isometric",
+        "Simulator",
+        "Indie"
+      ],
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Sandbox",
+        "Open World"
+      ],
+      "platforms": [
+        "Xbox Series X|S",
+        "PC (Microsoft Windows)"
+      ]
+    },
+    {
+      "name": "There Are No Ghosts at the Grand",
+      "availability_date": "Dec 9",
+      "availability_date_type": "arrives",
+      "year": 2026,
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9xx1.jpg",
+      "screenshot_urls": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scxa92.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxa95.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxbfw.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxbfx.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxbft.jpg"
+      ],
+      "description": "Inherit a crumbling English hotel and restore it by day—while battling ghosts by night. With a sardonic cat, a talking power tool, and a twisting supernatural plot, this is a musical mystery unlike any other. Will you be able to hold it together while everything around you falls apart?",
+      "genres": [
+        "First-Person",
+        "Music",
+        "Puzzle",
+        "Role-Playing",
+        "Simulator",
+        "Adventure",
+        "Indie"
+      ],
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Horror",
+        "Comedy",
+        "Mystery"
+      ],
+      "platforms": [
+        "Xbox Series X|S",
+        "PC (Microsoft Windows)"
+      ]
+    },
+    {
+      "name": "BioShock 2 Remastered",
+      "year": 2016,
+      "availability_date": "Dec 10",
+      "availability_date_type": "arrives",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co54yw.jpg",
+      "screenshot_urls": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/noe7nxfay95soqpnomhe.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/t4ujprnduytl6asojjnc.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/za96rxdwlrqzviszutcb.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/c9cpud6rn2qcpud2ksca.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scu385.jpg"
+      ],
+      "playtime_category": "A Solid Adventure",
+      "playtime_hours": "10-19 Hours",
+      "release_date": "September 14th, 2016",
+      "developer": "2K Australia",
+      "publisher": "2K Games",
+      "description": "BioShock 2 Remastered was released as a part of BioShock: The Collection and also available separately for PC. The remastered version has achievements, full controller support, high resolution textures, models and interface, and 4K resolution support.",
+      "genres": [
+        "First-Person",
+        "Shooter",
+        "Role-Playing"
+      ],
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi",
+        "Horror"
+      ],
+      "platforms": [
+        "Xbox One",
+        "PC (Microsoft Windows)"
+      ]
+    },
+    {
+      "name": "BioShock Infinite: The Complete Edition",
+      "year": 2014,
+      "availability_date": "Dec 10",
+      "availability_date_type": "arrives",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co50k0.jpg",
+      "screenshot_urls": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc6eix.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc6eiu.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scpuq0.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scpuq1.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scpupy.jpg"
+      ],
+      "playtime_category": "A Solid Adventure",
+      "playtime_hours": "10-19 Hours",
+      "release_date": "November 4th, 2014",
+      "developer": "Irrational Games",
+      "publisher": "2K Games",
+      "description": "BioShock Infinite: The Complete Edition is a re-release of BioShock Infinite including all its downloadable content.",
+      "genres": [
+        "First-Person",
+        "Shooter",
+        "Adventure"
+      ],
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy",
+        "Sci-Fi",
+        "Horror",
+        "Drama"
+      ],
+      "platforms": [
+        "Xbox One",
+        "PC (Microsoft Windows)"
+      ]
+    },
+    {
+      "name": "BioShock Remastered",
+      "year": 2016,
+      "availability_date": "Dec 10",
+      "availability_date_type": "arrives",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co54yu.jpg",
+      "screenshot_urls": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/bfpacz3a5djw7xcxa2ds.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scprhy.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scu1ae.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scu1af.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scu1ag.jpg"
+      ],
+      "playtime_category": "A Solid Adventure",
+      "playtime_hours": "10-19 Hours",
+      "release_date": "September 14th, 2016",
+      "developer": "2K Australia",
+      "publisher": "2K Games",
+      "description": "BioShock Remastered was released as a part of BioShock: The Collection and also available separately for PC. The remastered version has achievements, full controller support, high resolution textures, models and interface, and 4K resolution support.",
+      "genres": [
+        "First-Person",
+        "Shooter",
+        "Role-Playing",
+        "Adventure"
+      ],
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi",
+        "Horror"
+      ],
+      "platforms": [
+        "Xbox One",
+        "PC (Microsoft Windows)"
+      ]
+    },
+    {
+      "name": "Schedule I",
+      "year": 2025,
+      "availability_date": "Dec 10",
+      "availability_date_type": "arrives",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9adi.jpg",
+      "screenshot_urls": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scv33u.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scv33v.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scv33w.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scv33x.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scv33z.jpg"
+      ],
+      "playtime_category": "Hearty Campaign",
+      "playtime_hours": "20-34 Hours",
+      "release_date": "March 24th, 2025",
+      "developer": "TVGS",
+      "description": "Schedule I is a first-person open-world crime simulation game where players build and manage a drug trafficking operation in the fictional city of Hyland Point. Gameplay combines business management with tactical strategy, as players grow and manufacture various substances, sell to residents while avoiding police, and expand through hirin...",
+      "genres": [
+        "First-Person",
+        "Third-Person",
+        "Simulator",
+        "Strategy",
+        "Indie"
+      ],
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Open World"
+      ],
+      "platforms": [
+        "PC (Microsoft Windows)"
+      ]
+    },
+    {
+      "name": "Doki Doki Literature Club Plus!",
+      "year": 2021,
+      "availability_date": "Dec 15",
+      "availability_date_type": "arrives",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coawpa.jpg",
+      "screenshot_urls": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scagni.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scagnk.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scagnf.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scagne.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scagng.jpg"
+      ],
+      "release_date": "June 30th, 2021",
+      "developer": "Team Salvato",
+      "publisher": "Serenity Forge",
+      "description": "Welcome to the club! Write poems for your crush and experience the terror of school romance in this critically-acclaimed psychological horror story.",
+      "genres": [
+        "Text",
+        "Role-Playing",
+        "Simulator",
+        "Adventure",
+        "Indie",
+        "Visual Novel"
+      ],
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Horror",
+        "Romance"
+      ],
+      "platforms": [
+        "Xbox One",
         "PC (Microsoft Windows)"
       ]
     },
@@ -190,6 +518,41 @@
       ],
       "platforms": [
         "Xbox Series X|S",
+        "PC (Microsoft Windows)"
+      ]
+    },
+    {
+      "name": "Nubby's Number Factory",
+      "year": 2025,
+      "availability_date": "Jan 13",
+      "availability_date_type": "arrives",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co946o.jpg",
+      "screenshot_urls": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scxgi1.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxgi5.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxgi2.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxgi3.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxgi4.jpg"
+      ],
+      "playtime_category": "Short & Sweet",
+      "playtime_hours": "4-9 Hours",
+      "release_date": "March 7th, 2025",
+      "developer": "MogDogBlog Productions",
+      "description": "A plinko-style roguelike where you work at a number factory. Launch your spherical friend, Nubby, down a pegboard to make bigger and bigger numbers! But beware, if you fail to meet your number quota, the sun will explode.",
+      "genres": [
+        "Side-View",
+        "Puzzle",
+        "Strategy",
+        "Indie",
+        "Arcade"
+      ],
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Comedy"
+      ],
+      "platforms": [
         "PC (Microsoft Windows)"
       ]
     },
@@ -439,38 +802,6 @@
       ],
       "game_modes": [
         "Single-Player"
-      ],
-      "game_style": [
-        "Action"
-      ],
-      "platforms": [
-        "Xbox Series X|S",
-        "PC (Microsoft Windows)"
-      ]
-    },
-    {
-      "name": "Dumpster Gang",
-      "year": 2026,
-      "availability_date": "Mar 31",
-      "availability_date_type": "arrives",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocrop.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc14wcr.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14wcs.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14wct.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14wcu.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14wcv.jpg"
-      ],
-      "description": "Play as a gang of mischievous raccoons in this chaotic co-op sandbox for 1-4 players. Complete ridiculous missions, steal everything you can carry, and outsmart a relentless Exterminator determined to throw your gang behind bars.",
-      "genres": [
-        "Third-Person",
-        "Simulator",
-        "Indie"
-      ],
-      "game_modes": [
-        "Single-Player",
-        "Multiplayer",
-        "Co-Op"
       ],
       "game_style": [
         "Action"
@@ -1633,43 +1964,6 @@
         "Sci-Fi",
         "Survival",
         "Open World"
-      ],
-      "platforms": [
-        "Xbox Series X|S",
-        "PC (Microsoft Windows)"
-      ]
-    },
-    {
-      "name": "There Are No Ghosts at the Grand",
-      "availability_date": "TBD",
-      "availability_date_type": "tbd",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9xx1.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scxa92.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxa95.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxbfw.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxbfx.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxbft.jpg"
-      ],
-      "developer": "Friday Sundae",
-      "description": "Inherit a crumbling English hotel and restore it by day—while battling ghosts by night. With a sardonic cat, a talking power tool, and a twisting supernatural plot, this is a musical mystery unlike any other. Will you be able to hold it together while everything around you falls apart?",
-      "genres": [
-        "First-Person",
-        "Music",
-        "Puzzle",
-        "Role-Playing",
-        "Simulator",
-        "Adventure",
-        "Indie"
-      ],
-      "game_modes": [
-        "Single-Player"
-      ],
-      "game_style": [
-        "Action",
-        "Horror",
-        "Comedy",
-        "Mystery"
       ],
       "platforms": [
         "Xbox Series X|S",
