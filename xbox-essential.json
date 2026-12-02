@@ -8,11 +8,11 @@
     "ea_play": "https://gamescriptions.com/subscription/service/xbox_ea_play",
     "ubisoft_classics": "https://gamescriptions.com/subscription/service/xbox_ubisoft_classics"
   },
-  "updated_at": "2026-12-01T21:06:34.285165+00:00",
+  "updated_at": "2026-12-02T09:49:02.762280+00:00",
   "service_counts": {
     "essential": 73,
     "pc": 563,
-    "premium": 412,
+    "premium": 415,
     "ultimate": 641,
     "ea_play": 94,
     "ubisoft_classics": 66
@@ -72,23 +72,23 @@
       "Text": 1
     },
     "premium": {
-      "Adventure": 260,
-      "Third-Person": 183,
-      "First-Person": 148,
-      "Role-Playing": 140,
-      "Indie": 130,
+      "Adventure": 261,
+      "Third-Person": 185,
+      "First-Person": 149,
+      "Role-Playing": 142,
+      "Indie": 131,
       "Shooter": 117,
-      "Simulator": 96,
+      "Simulator": 97,
       "Isometric": 92,
       "Strategy": 83,
       "Side-View": 53,
       "Platform": 46,
-      "Puzzle": 41,
-      "Arcade": 35,
+      "Puzzle": 42,
+      "Arcade": 36,
       "Hack and Slash": 35,
       "Fighting": 21,
+      "Racing": 21,
       "Turn-Based Strategy": 21,
-      "Racing": 20,
       "Tactical": 20,
       "Real-Time Strategy": 16,
       "Sport": 16,
@@ -97,9 +97,9 @@
       "Point-and-Click": 9,
       "Quiz/Trivia": 4,
       "Music": 3,
+      "Visual Novel": 2,
       "MOBA": 1,
-      "Text": 1,
-      "Visual Novel": 1
+      "Text": 1
     },
     "ultimate": {
       "Adventure": 374,
@@ -188,16 +188,16 @@
       "description": "Xbox Game Pass Ultimate includes new games on day one, a library of 500+ games on Xbox console, PC, and supported devices, and the ability to stream games anywhere at our best quality. Check out the latest games on Game Pass Ultimate. What's leaving, upcoming releases, and a full list of titles!",
       "available_count": 641,
       "genre_counts": {
-        "Adventure": 427,
-        "Indie": 198,
-        "Shooter": 176,
-        "Simulator": 171,
-        "Strategy": 143,
-        "Platform": 82,
+        "Adventure": 420,
+        "Indie": 195,
+        "Shooter": 174,
+        "Simulator": 167,
+        "Strategy": 141,
+        "Platform": 81,
         "Puzzle": 79,
         "Arcade": 58,
         "Sport": 52,
-        "Racing": 46,
+        "Racing": 45,
         "Tactical": 33,
         "Fighting": 28,
         "Card & Board Game": 21,
@@ -211,14 +211,14 @@
           "name": "Hela: Of Mice & Magic",
           "url": "https://gamescriptions.com/game/314449",
           "year": 2026,
-          "date_label": "Today",
+          "date_label": "Dec 1",
           "date_type": "added"
         },
         {
           "name": "The Outlast Trials",
           "url": "https://gamescriptions.com/game/127165",
           "year": 2024,
-          "date_label": "Today",
+          "date_label": "Dec 1",
           "date_type": "added"
         },
         {
@@ -431,13 +431,13 @@
         {
           "name": "Dumpster Gang",
           "year": 2026,
-          "date_label": "Dec 3",
+          "date_label": "Tomorrow",
           "date_type": "arrives"
         },
         {
           "name": "Freestyle Football 2",
           "year": 2026,
-          "date_label": "Dec 3",
+          "date_label": "Tomorrow",
           "date_type": "arrives"
         },
         {
@@ -2776,7 +2776,7 @@
             "Xbox Series X|S",
             "PC (Microsoft Windows)"
           ],
-          "availability_date": "Dec 3",
+          "availability_date": "Tomorrow",
           "availability_date_type": "arrives"
         },
         {
@@ -2807,7 +2807,7 @@
             "Xbox Series X|S",
             "PC (Microsoft Windows)"
           ],
-          "availability_date": "Dec 3",
+          "availability_date": "Tomorrow",
           "availability_date_type": "arrives"
         },
         {
@@ -2853,6 +2853,8 @@
             "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc147vd.jpg",
             "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc147vj.jpg"
           ],
+          "playtime_category": "Bite-Sized",
+          "playtime_hours": "0-3 Hours",
           "release_date": "September 18th, 2026",
           "developer": "Casual Brothers",
           "publisher": "Outright Games",
@@ -2888,6 +2890,8 @@
             "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmfxi.jpg",
             "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmfxk.jpg"
           ],
+          "playtime_category": "A Solid Adventure",
+          "playtime_hours": "10-19 Hours",
           "release_date": "May 13th, 2025",
           "developer": "Fallen Tree Games",
           "publisher": "Kwalee",
@@ -3112,6 +3116,8 @@
             "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scagne.jpg",
             "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scagng.jpg"
           ],
+          "playtime_category": "Short & Sweet",
+          "playtime_hours": "4-9 Hours",
           "release_date": "June 30th, 2021",
           "developer": "Team Salvato",
           "publisher": "Serenity Forge",
@@ -6152,10 +6158,10 @@
       "community_rating": 4.5,
       "community_sentiment": "Very Positive",
       "community_rating_count": 1,
-      "community_total": 10,
+      "community_total": 11,
       "community_status_counts": {
+        "queued": 3,
         "interested": 3,
-        "queued": 2,
         "completed": 2,
         "playing": 1,
         "abandoned": 1,
@@ -6555,7 +6561,7 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "premium": 8
+        "premium": 11
       },
       "leaving_plan_order": {},
       "genres": [
@@ -7093,11 +7099,11 @@
       ],
       "playtime_category": "Hearty Campaign",
       "playtime_hours": "20-34 Hours",
-      "community_total": 6,
+      "community_total": 7,
       "community_status_counts": {
         "no_interest": 3,
-        "interested": 2,
-        "queued": 1
+        "queued": 2,
+        "interested": 2
       },
       "release_date": "June 28th, 2002",
       "developer": "Arkane Studios",
@@ -10028,10 +10034,10 @@
       "community_rating": 4.8,
       "community_sentiment": "Overwhelmingly Positive",
       "community_rating_count": 2,
-      "community_total": 13,
+      "community_total": 14,
       "community_status_counts": {
+        "queued": 4,
         "completed": 4,
-        "queued": 3,
         "abandoned": 2,
         "interested": 2,
         "no_interest": 2
@@ -10814,7 +10820,7 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "premium": 3
+        "premium": 6
       },
       "leaving_plan_order": {},
       "genres": [
@@ -12885,7 +12891,7 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "premium": 4
+        "premium": 7
       },
       "leaving_plan_order": {},
       "genres": [
@@ -15008,16 +15014,22 @@
       "url": "https://gamescriptions.com/game/372144",
       "plans": [
         "pc",
+        "premium",
         "ultimate"
       ],
-      "new_plans": [],
+      "new_plans": [
+        "premium"
+      ],
       "leaving_plans": [],
       "plan_added_dates": {
+        "premium": "May 28, 2026",
         "pc": "May 28, 2026",
         "ultimate": "May 28, 2026"
       },
       "leaving_dates": {},
-      "new_plan_order": {},
+      "new_plan_order": {
+        "premium": 0
+      },
       "leaving_plan_order": {},
       "genres": [
         "Racing",
@@ -15036,11 +15048,11 @@
       ],
       "essential": false,
       "pc_game_pass": true,
-      "premium": false,
+      "premium": true,
       "ultimate": true,
       "ea_play": false,
       "ubisoft_classics": false,
-      "new": false,
+      "new": true,
       "leaving": false,
       "year": 2026,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coan16.jpg",
@@ -15066,6 +15078,10 @@
         "pc": {
           "pc": "May 28, 2026"
         },
+        "premium": {
+          "pc": "May 28, 2026",
+          "xbox_series": "May 28, 2026"
+        },
         "ultimate": {
           "pc": "May 28, 2026",
           "xbox_series": "May 28, 2026"
@@ -15073,10 +15089,12 @@
       },
       "plan_added_date_sources": {
         "pc": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/",
+        "premium": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/",
         "ultimate": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/"
       },
       "plan_added_date_precision": {
         "pc": "day",
+        "premium": "day",
         "ultimate": "day"
       }
     },
@@ -18364,10 +18382,10 @@
       "community_rating": 5.0,
       "community_sentiment": "Overwhelmingly Positive",
       "community_rating_count": 1,
-      "community_total": 9,
+      "community_total": 10,
       "community_status_counts": {
         "no_interest": 4,
-        "queued": 2,
+        "queued": 3,
         "completed": 2,
         "interested": 1
       },
@@ -23231,17 +23249,11 @@
         "premium",
         "ultimate"
       ],
-      "new_plans": [
-        "premium"
-      ],
+      "new_plans": [],
       "leaving_plans": [],
-      "plan_added_dates": {
-        "premium": "Oct 29"
-      },
+      "plan_added_dates": {},
       "leaving_dates": {},
-      "new_plan_order": {
-        "premium": 17
-      },
+      "new_plan_order": {},
       "leaving_plan_order": {},
       "genres": [
         "Third-Person",
@@ -23266,7 +23278,7 @@
       "ultimate": true,
       "ea_play": false,
       "ubisoft_classics": false,
-      "new": true,
+      "new": false,
       "leaving": false,
       "year": 2021,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob9hh.jpg",
@@ -23309,7 +23321,7 @@
       "leaving_dates": {},
       "new_plan_order": {
         "pc": 13,
-        "premium": 12,
+        "premium": 15,
         "ultimate": 13
       },
       "leaving_plan_order": {},
@@ -23408,6 +23420,8 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12f2s.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12f2t.jpg"
       ],
+      "playtime_category": "Hearty Campaign",
+      "playtime_hours": "20-34 Hours",
       "community_total": 1,
       "community_status_counts": {
         "no_interest": 1
@@ -23566,6 +23580,8 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc15hhs.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15hht.jpg"
       ],
+      "playtime_category": "Grand Saga",
+      "playtime_hours": "55-79 Hours",
       "community_total": 1,
       "community_status_counts": {
         "interested": 1
@@ -23628,6 +23644,8 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16tys.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16tyt.jpg"
       ],
+      "playtime_category": "Grand Saga",
+      "playtime_hours": "55-79 Hours",
       "community_total": 1,
       "community_status_counts": {
         "no_interest": 1
@@ -23694,9 +23712,9 @@
       ],
       "playtime_category": "Short & Sweet",
       "playtime_hours": "4-9 Hours",
-      "community_total": 9,
+      "community_total": 10,
       "community_status_counts": {
-        "queued": 3,
+        "queued": 4,
         "abandoned": 2,
         "no_interest": 2,
         "completed": 1,
@@ -25683,7 +25701,7 @@
       "leaving_dates": {},
       "new_plan_order": {
         "pc": 5,
-        "premium": 9,
+        "premium": 12,
         "ultimate": 5
       },
       "leaving_plan_order": {},
@@ -25785,6 +25803,8 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14vll.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14vlm.jpg"
       ],
+      "playtime_category": "Hearty Campaign",
+      "playtime_hours": "20-34 Hours",
       "release_date": "November 2nd, 2026",
       "description": "Gravhounds is a 1–4 player co-op action builder. Drop into hostile planets as a pack, build and defend your base in physics-driven mayhem, and extract with everything you can carry before you become alien chow. The longer you stay, the greater the danger..."
     },
@@ -27137,8 +27157,8 @@
       ],
       "leaving_plans": [],
       "plan_added_dates": {
-        "pc": "Today",
-        "ultimate": "Today"
+        "pc": "Dec 1",
+        "ultimate": "Dec 1"
       },
       "leaving_dates": {},
       "new_plan_order": {
@@ -28018,7 +28038,7 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "premium": 5
+        "premium": 8
       },
       "leaving_plan_order": {},
       "genres": [
@@ -28401,6 +28421,8 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxahs.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxahr.jpg"
       ],
+      "playtime_category": "Bite-Sized",
+      "playtime_hours": "0-3 Hours",
       "community_total": 2,
       "community_status_counts": {
         "completed": 1,
@@ -29063,16 +29085,22 @@
       "url": "https://gamescriptions.com/game/294592",
       "plans": [
         "pc",
+        "premium",
         "ultimate"
       ],
-      "new_plans": [],
+      "new_plans": [
+        "premium"
+      ],
       "leaving_plans": [],
       "plan_added_dates": {
+        "premium": "Apr 30, 2026",
         "pc": "Apr 30, 2026",
         "ultimate": "Apr 30, 2026"
       },
       "leaving_dates": {},
-      "new_plan_order": {},
+      "new_plan_order": {
+        "premium": 1
+      },
       "leaving_plan_order": {},
       "genres": [
         "Third-Person",
@@ -29091,11 +29119,11 @@
       ],
       "essential": false,
       "pc_game_pass": true,
-      "premium": false,
+      "premium": true,
       "ultimate": true,
       "ea_play": false,
       "ubisoft_classics": false,
-      "new": false,
+      "new": true,
       "leaving": false,
       "year": 2026,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc03c.jpg",
@@ -29119,16 +29147,21 @@
         "pc": {
           "pc": "Apr 30, 2026"
         },
+        "premium": {
+          "pc": "Apr 30, 2026"
+        },
         "ultimate": {
           "pc": "Apr 30, 2026"
         }
       },
       "plan_added_date_sources": {
         "pc": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/",
+        "premium": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/",
         "ultimate": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/"
       },
       "plan_added_date_precision": {
         "pc": "day",
+        "premium": "day",
         "ultimate": "day"
       }
     },
@@ -29651,7 +29684,7 @@
       "leaving_dates": {},
       "new_plan_order": {
         "pc": 6,
-        "premium": 10,
+        "premium": 13,
         "ultimate": 6
       },
       "leaving_plan_order": {},
@@ -34769,7 +34802,7 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "premium": 1
+        "premium": 4
       },
       "leaving_plan_order": {},
       "genres": [
@@ -34848,17 +34881,11 @@
         "premium",
         "ultimate"
       ],
-      "new_plans": [
-        "premium"
-      ],
+      "new_plans": [],
       "leaving_plans": [],
-      "plan_added_dates": {
-        "premium": "Oct 29"
-      },
+      "plan_added_dates": {},
       "leaving_dates": {},
-      "new_plan_order": {
-        "premium": 16
-      },
+      "new_plan_order": {},
       "leaving_plan_order": {},
       "genres": [
         "First-Person",
@@ -34882,7 +34909,7 @@
       "ultimate": true,
       "ea_play": false,
       "ubisoft_classics": false,
-      "new": true,
+      "new": false,
       "leaving": false,
       "year": 2024,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co70oi.jpg",
@@ -37455,7 +37482,7 @@
       "leaving_dates": {},
       "new_plan_order": {
         "pc": 4,
-        "premium": 7,
+        "premium": 10,
         "ultimate": 4
       },
       "leaving_plan_order": {},
@@ -38399,19 +38426,16 @@
       ],
       "new_plans": [
         "pc",
-        "premium",
         "ultimate"
       ],
       "leaving_plans": [],
       "plan_added_dates": {
         "pc": "Nov 3",
-        "premium": "Nov 3",
         "ultimate": "Nov 3"
       },
       "leaving_dates": {},
       "new_plan_order": {
         "pc": 15,
-        "premium": 15,
         "ultimate": 15
       },
       "leaving_plan_order": {},
@@ -41811,7 +41835,7 @@
       "release_date": "August 27th, 2026",
       "developer": "Asobo Studio",
       "publisher": "Focus Entertainment",
-      "description": "Resonance: A Plague Tale Legacy is an upcoming action-adventure game developed by Asobo Studio and published by Focus Entertainment. Set 15 years before A Plague Tale: Requiem, it follows Sophia, a young plunderer, as she travels to Minotaur’s Island and searches for answers about her past. The game is described as an original story set i...",
+      "description": "Resonance: A Plague Tale Legacy is an action-adventure game developed by Asobo Studio and published by Focus Entertainment. Set 15 years before A Plague Tale: Requiem, it follows Sophia, a young plunderer, as she travels to Minotaur’s Island and searches for answers about her past. The game is described as an original story set in the A P...",
       "plan_added_date_platforms": {
         "pc": {
           "pc": "Aug 27, 2026"
@@ -42263,7 +42287,7 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "premium": 6
+        "premium": 9
       },
       "leaving_plan_order": {},
       "genres": [
@@ -44366,7 +44390,7 @@
       "leaving_dates": {},
       "new_plan_order": {
         "pc": 3,
-        "premium": 2,
+        "premium": 5,
         "ultimate": 3
       },
       "leaving_plan_order": {},
@@ -45748,9 +45772,9 @@
       "community_rating": 3.5,
       "community_sentiment": "Mostly Positive",
       "community_rating_count": 1,
-      "community_total": 7,
+      "community_total": 8,
       "community_status_counts": {
-        "queued": 2,
+        "queued": 3,
         "completed": 2,
         "abandoned": 1,
         "interested": 1,
@@ -47673,6 +47697,8 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scu0ig.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scu0id.jpg"
       ],
+      "playtime_category": "A Solid Adventure",
+      "playtime_hours": "10-19 Hours",
       "community_total": 2,
       "community_status_counts": {
         "playing": 1,
@@ -49798,16 +49824,22 @@
       "url": "https://gamescriptions.com/game/152246",
       "plans": [
         "pc",
+        "premium",
         "ultimate"
       ],
-      "new_plans": [],
+      "new_plans": [
+        "premium"
+      ],
       "leaving_plans": [],
       "plan_added_dates": {
+        "premium": "Oct 29, 2025",
         "pc": "Oct 29, 2025",
         "ultimate": "Oct 29, 2025"
       },
       "leaving_dates": {},
-      "new_plan_order": {},
+      "new_plan_order": {
+        "premium": 2
+      },
       "leaving_plan_order": {},
       "genres": [
         "First-Person",
@@ -49828,11 +49860,11 @@
       ],
       "essential": false,
       "pc_game_pass": true,
-      "premium": false,
+      "premium": true,
       "ultimate": true,
       "ea_play": false,
       "ubisoft_classics": false,
-      "new": false,
+      "new": true,
       "leaving": false,
       "year": 2025,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9xx4.jpg",
@@ -49863,6 +49895,10 @@
         "pc": {
           "pc": "Oct 29, 2025"
         },
+        "premium": {
+          "pc": "Oct 29, 2025",
+          "xbox_series": "Oct 29, 2025"
+        },
         "ultimate": {
           "pc": "Oct 29, 2025",
           "xbox_series": "Oct 29, 2025"
@@ -49870,10 +49906,12 @@
       },
       "plan_added_date_sources": {
         "pc": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/",
+        "premium": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/",
         "ultimate": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/"
       },
       "plan_added_date_precision": {
         "pc": "day",
+        "premium": "day",
         "ultimate": "day"
       }
     },
@@ -49981,14 +50019,14 @@
       ],
       "leaving_plans": [],
       "plan_added_dates": {
-        "pc": "Today",
-        "premium": "Today",
-        "ultimate": "Today"
+        "pc": "Dec 1",
+        "premium": "Dec 1",
+        "ultimate": "Dec 1"
       },
       "leaving_dates": {},
       "new_plan_order": {
         "pc": 1,
-        "premium": 0,
+        "premium": 3,
         "ultimate": 1
       },
       "leaving_plan_order": {},
@@ -51314,7 +51352,7 @@
       "leaving_dates": {},
       "new_plan_order": {
         "pc": 7,
-        "premium": 11,
+        "premium": 14,
         "ultimate": 7
       },
       "leaving_plan_order": {},
@@ -53724,7 +53762,7 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "premium": 14
+        "premium": 17
       },
       "leaving_plan_order": {},
       "genres": [
@@ -54333,7 +54371,7 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "premium": 13
+        "premium": 16
       },
       "leaving_plan_order": {},
       "genres": [
@@ -55038,6 +55076,8 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc106mr.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc106mt.jpg"
       ],
+      "playtime_category": "Hearty Campaign",
+      "playtime_hours": "20-34 Hours",
       "release_date": "November 10th, 2026",
       "developer": "Auroch Digital",
       "description": "Thrust into a universe of relentless war, become the embodiment of bullet hell in Warhammer Survivors, a fast-paced roguelite survivors game. Play as characters from the Warhammer 40,000 and Warhammer: Age of Sigmar universes, collect and evolve iconic weapons and destroy endless swarms of enemies."
@@ -55096,11 +55136,11 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/g7vlaanlh2eu7ou9avtz.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sctsx7.jpg"
       ],
-      "community_total": 6,
+      "community_total": 7,
       "community_status_counts": {
         "interested": 3,
-        "completed": 2,
-        "queued": 1
+        "queued": 2,
+        "completed": 2
       },
       "release_date": "March 8th, 2018",
       "developer": "Fatshark",
@@ -57195,9 +57235,9 @@
       ],
       "playtime_category": "A Solid Adventure",
       "playtime_hours": "10-19 Hours",
-      "community_total": 8,
+      "community_total": 9,
       "community_status_counts": {
-        "queued": 3,
+        "queued": 4,
         "completed": 3,
         "interested": 1,
         "no_interest": 1
@@ -57430,7 +57470,7 @@
     }
   ],
   "addition_date_coverage": {
-    "filled_plan_dates": 1272,
+    "filled_plan_dates": 1275,
     "unmatched_games": 203,
     "history_records": 2715
   }
