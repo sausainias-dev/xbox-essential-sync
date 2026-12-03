@@ -1,75 +1,12 @@
 {
   "source": "Subli.one Xbox Game Pass Ultimate",
-  "updated_at": "2026-12-02T02:55:29.419064+00:00",
-  "count": 69,
+  "updated_at": "2026-12-03T07:43:16.899105+00:00",
+  "count": 67,
   "games": [
-    {
-      "name": "Dumpster Gang",
-      "year": 2026,
-      "availability_date": "Tomorrow",
-      "availability_date_type": "arrives",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocrop.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc14wcr.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14wcs.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14wct.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14wcu.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14wcv.jpg"
-      ],
-      "description": "Play as a gang of mischievous raccoons in this chaotic co-op sandbox for 1-4 players. Complete ridiculous missions, steal everything you can carry, and outsmart a relentless Exterminator determined to throw your gang behind bars.",
-      "genres": [
-        "Third-Person",
-        "Simulator",
-        "Indie"
-      ],
-      "game_modes": [
-        "Single-Player",
-        "Multiplayer",
-        "Co-Op"
-      ],
-      "game_style": [
-        "Action"
-      ],
-      "platforms": [
-        "Xbox Series X|S",
-        "PC (Microsoft Windows)"
-      ]
-    },
-    {
-      "name": "Freestyle Football 2",
-      "year": 2026,
-      "availability_date": "Tomorrow",
-      "availability_date_type": "arrives",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/codday.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc12lwm.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12lwp.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12lwj.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12lwk.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12lwv.jpg"
-      ],
-      "description": "Freestyle Football 2 is a fast-paced, 5v5 match-based online multiplayer soccer game. Each position has a unique role, and you'll utilize a variety of strategies and skills to achieve victory with your team. Stylish play and unique characters transform the pitch into a stage.",
-      "genres": [
-        "Third-Person",
-        "Sport"
-      ],
-      "game_modes": [
-        "Single-Player",
-        "Multiplayer",
-        "Co-Op"
-      ],
-      "game_style": [
-        "Action"
-      ],
-      "platforms": [
-        "Xbox Series X|S",
-        "PC (Microsoft Windows)"
-      ]
-    },
     {
       "name": "A Game About Digging A Hole Together",
       "year": 2026,
-      "availability_date": "Dec 4",
+      "availability_date": "Tomorrow",
       "availability_date_type": "arrives",
       "cover_url": "https://gamescriptions.com/_next/image?url=https%3A%2F%2Fimages.gamescriptions.com%2Fcdn-cgi%2Fimage%2Fwidth%3D250%2Cformat%3Dauto%2Fgames%2F0_A_Game_About_Digging_A_Hole_Together.jpg&w=3840&q=75",
       "screenshot_urls": [
@@ -111,6 +48,8 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc147vd.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc147vj.jpg"
       ],
+      "playtime_category": "Bite-Sized",
+      "playtime_hours": "0-3 Hours",
       "release_date": "September 18th, 2026",
       "developer": "Casual Brothers",
       "publisher": "Outright Games",
@@ -146,6 +85,8 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmfxi.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmfxk.jpg"
       ],
+      "playtime_category": "A Solid Adventure",
+      "playtime_hours": "10-19 Hours",
       "release_date": "May 13th, 2025",
       "developer": "Fallen Tree Games",
       "publisher": "Kwalee",
@@ -354,6 +295,7 @@
         "Open World"
       ],
       "platforms": [
+        "Xbox Series X|S",
         "PC (Microsoft Windows)"
       ]
     },
@@ -370,6 +312,8 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scagne.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scagng.jpg"
       ],
+      "playtime_category": "Short & Sweet",
+      "playtime_hours": "4-9 Hours",
       "release_date": "June 30th, 2021",
       "developer": "Team Salvato",
       "publisher": "Serenity Forge",
@@ -1208,6 +1152,7 @@
       "genres": [
         "First-Person",
         "Music",
+        "Puzzle",
         "Adventure",
         "Indie"
       ],
@@ -1845,11 +1790,11 @@
       "availability_date_type": "tbd",
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc77x.jpg",
       "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scsods.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scsoe6.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsodv.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsods.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsodt.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsoe6.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsoe1.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsody.jpg"
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsoe1.jpg"
       ],
       "description": "Unite to survive: push back the blood plague to reclaim the land's resources and carve out a life in the zombie apocalypse.",
       "genres": [
