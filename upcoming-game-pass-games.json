@@ -1,6 +1,6 @@
 {
   "source": "Subli.one Xbox Game Pass Ultimate",
-  "updated_at": "2026-12-04T08:00:49.365943+00:00",
+  "updated_at": "2026-12-04T20:58:07.893932+00:00",
   "count": 66,
   "games": [
     {
@@ -730,11 +730,11 @@
       "availability_date_type": "arrives",
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coakyl.jpg",
       "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sczfjb.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc15ao0.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15ao1.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sczfjb.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sczfjc.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14m4q.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sczfjd.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sczfjm.jpg"
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14m4q.jpg"
       ],
       "description": "Lead a cult and prepare for the end of the world in Join Us, the upcoming co-op, open-world survival experience. Ride bears, build up your perfect base, and prepare for the apocalypse.",
       "genres": [
