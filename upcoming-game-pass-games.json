@@ -1,40 +1,8 @@
 {
   "source": "Subli.one Xbox Game Pass Ultimate",
-  "updated_at": "2026-12-03T07:43:16.899105+00:00",
-  "count": 67,
+  "updated_at": "2026-12-04T08:00:49.365943+00:00",
+  "count": 66,
   "games": [
-    {
-      "name": "A Game About Digging A Hole Together",
-      "year": 2026,
-      "availability_date": "Tomorrow",
-      "availability_date_type": "arrives",
-      "cover_url": "https://gamescriptions.com/_next/image?url=https%3A%2F%2Fimages.gamescriptions.com%2Fcdn-cgi%2Fimage%2Fwidth%3D250%2Cformat%3Dauto%2Fgames%2F0_A_Game_About_Digging_A_Hole_Together.jpg&w=3840&q=75",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc15hi5.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15hi8.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15hi7.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15hi6.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15hi9.jpg"
-      ],
-      "description": "A minimalist game about digging a hole at the beach, now with friends. Dig together, collect resources, sell them, upgrade your equipment and search for a promised treasure buried deep beneath the sand.",
-      "genres": [
-        "First-Person",
-        "Simulator",
-        "Adventure"
-      ],
-      "game_modes": [
-        "Single-Player",
-        "Multiplayer",
-        "Co-Op"
-      ],
-      "game_style": [
-        "Sandbox"
-      ],
-      "platforms": [
-        "Xbox Series X|S",
-        "PC (Microsoft Windows)"
-      ]
-    },
     {
       "name": "The Grinch 2: Saving Christmas",
       "year": 2026,
@@ -818,6 +786,35 @@
       ]
     },
     {
+      "name": "Erosion",
+      "year": 2027,
+      "availability_date": "Apr 2",
+      "availability_date_type": "arrives",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coav92.jpg",
+      "screenshot_urls": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc10fme.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10fmg.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10fmi.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10fmf.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10fmk.jpg"
+      ],
+      "description": "Your daughter's been kidnapped. Every death costs you a decade. Explore a roguelike open world where your actions reshape the timeline.",
+      "genres": [
+        "Isometric",
+        "Adventure"
+      ],
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action"
+      ],
+      "platforms": [
+        "Xbox Series X|S",
+        "PC (Microsoft Windows)"
+      ]
+    },
+    {
       "name": "Mariachi Legends",
       "year": 2027,
       "availability_date": "Apr 27",
@@ -1169,36 +1166,6 @@
       ]
     },
     {
-      "name": "Erosion",
-      "availability_date": "TBD",
-      "availability_date_type": "tbd",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coav92.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc10fme.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10fmg.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10fmi.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10fmf.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10fmk.jpg"
-      ],
-      "developer": "PlotTwist Studios",
-      "publisher": "Lyrical Games",
-      "description": "Your daughter's been kidnapped. Every death costs you a decade. Explore a roguelike open world where your actions reshape the timeline.",
-      "genres": [
-        "Isometric",
-        "Adventure"
-      ],
-      "game_modes": [
-        "Single-Player"
-      ],
-      "game_style": [
-        "Action"
-      ],
-      "platforms": [
-        "Xbox Series X|S",
-        "PC (Microsoft Windows)"
-      ]
-    },
-    {
       "name": "Harmonium: The Musical",
       "availability_date": "TBD",
       "availability_date_type": "tbd",
@@ -1255,7 +1222,6 @@
       ],
       "platforms": [
         "Xbox Series X|S",
-        "Xbox One",
         "PC (Microsoft Windows)"
       ]
     },
