@@ -8,12 +8,12 @@
     "ea_play": "https://gamescriptions.com/subscription/service/xbox_ea_play",
     "ubisoft_classics": "https://gamescriptions.com/subscription/service/xbox_ubisoft_classics"
   },
-  "updated_at": "2026-12-03T14:12:18.811009+00:00",
+  "updated_at": "2026-12-04T09:30:02.590959+00:00",
   "service_counts": {
     "essential": 73,
-    "pc": 565,
-    "premium": 415,
-    "ultimate": 643,
+    "pc": 567,
+    "premium": 416,
+    "ultimate": 645,
     "ea_play": 94,
     "ubisoft_classics": 66
   },
@@ -32,8 +32,8 @@
       "Arcade": 9,
       "Puzzle": 7,
       "Side-View": 7,
+      "Tactical": 7,
       "Hack and Slash": 6,
-      "Tactical": 6,
       "Turn-Based Strategy": 6,
       "Racing": 4,
       "Fighting": 3,
@@ -43,14 +43,14 @@
       "Virtual Reality": 2
     },
     "pc": {
-      "Adventure": 341,
-      "Third-Person": 255,
-      "First-Person": 195,
+      "Adventure": 342,
+      "Third-Person": 256,
+      "First-Person": 196,
       "Role-Playing": 179,
       "Indie": 164,
-      "Shooter": 149,
+      "Shooter": 150,
       "Isometric": 132,
-      "Simulator": 130,
+      "Simulator": 131,
       "Strategy": 117,
       "Side-View": 67,
       "Platform": 64,
@@ -59,7 +59,7 @@
       "Hack and Slash": 38,
       "Racing": 38,
       "Sport": 38,
-      "Tactical": 27,
+      "Tactical": 28,
       "Real-Time Strategy": 25,
       "Turn-Based Strategy": 25,
       "Fighting": 21,
@@ -73,11 +73,11 @@
     },
     "premium": {
       "Adventure": 261,
-      "Third-Person": 185,
+      "Third-Person": 186,
       "First-Person": 149,
       "Role-Playing": 142,
       "Indie": 131,
-      "Shooter": 117,
+      "Shooter": 118,
       "Simulator": 97,
       "Isometric": 92,
       "Strategy": 83,
@@ -88,8 +88,8 @@
       "Hack and Slash": 35,
       "Fighting": 21,
       "Racing": 21,
+      "Tactical": 21,
       "Turn-Based Strategy": 21,
-      "Tactical": 20,
       "Real-Time Strategy": 16,
       "Sport": 16,
       "Card & Board Game": 11,
@@ -102,13 +102,13 @@
       "Text": 1
     },
     "ultimate": {
-      "Adventure": 374,
-      "Third-Person": 303,
-      "First-Person": 208,
+      "Adventure": 375,
+      "Third-Person": 304,
+      "First-Person": 209,
       "Role-Playing": 191,
       "Indie": 169,
-      "Shooter": 167,
-      "Simulator": 151,
+      "Shooter": 168,
+      "Simulator": 152,
       "Isometric": 143,
       "Strategy": 130,
       "Side-View": 83,
@@ -118,7 +118,7 @@
       "Sport": 52,
       "Racing": 45,
       "Hack and Slash": 43,
-      "Tactical": 31,
+      "Tactical": 32,
       "Turn-Based Strategy": 29,
       "Fighting": 27,
       "Real-Time Strategy": 26,
@@ -186,11 +186,11 @@
       "name": "Game Pass Ultimate",
       "url": "https://gamescriptions.com/subscription/service/xbox_ultimate",
       "description": "Xbox Game Pass Ultimate includes new games on day one, a library of 500+ games on Xbox console, PC, and supported devices, and the ability to stream games anywhere at our best quality. Check out the latest games on Game Pass Ultimate. What's leaving, upcoming releases, and a full list of titles!",
-      "available_count": 643,
+      "available_count": 645,
       "genre_counts": {
         "Adventure": 420,
         "Indie": 196,
-        "Shooter": 174,
+        "Shooter": 175,
         "Simulator": 168,
         "Strategy": 141,
         "Platform": 81,
@@ -198,7 +198,7 @@
         "Arcade": 58,
         "Sport": 52,
         "Racing": 45,
-        "Tactical": 33,
+        "Tactical": 34,
         "Fighting": 28,
         "Card & Board Game": 21,
         "Music": 8,
@@ -208,17 +208,31 @@
       },
       "new_releases": [
         {
+          "name": "A Game About Digging A Hole Together",
+          "url": "https://gamescriptions.com/game/420890",
+          "year": 2026,
+          "date_label": "Today",
+          "date_type": "added"
+        },
+        {
           "name": "Dumpster Gang",
           "url": "https://gamescriptions.com/game/415120",
           "year": 2026,
-          "date_label": "Today",
+          "date_label": "Dec 3",
           "date_type": "added"
         },
         {
           "name": "Freestyle Football 2",
           "url": "https://gamescriptions.com/game/362044",
           "year": 2026,
-          "date_label": "Today",
+          "date_label": "Dec 3",
+          "date_type": "added"
+        },
+        {
+          "name": "ARC Raiders",
+          "url": "https://gamescriptions.com/game/185258",
+          "year": 2025,
+          "date_label": "Dec 3",
           "date_type": "added"
         },
         {
@@ -318,20 +332,6 @@
           "year": 2025,
           "date_label": "Nov 5",
           "date_type": "added"
-        },
-        {
-          "name": "Football Manager 27",
-          "url": "https://gamescriptions.com/game/420884",
-          "year": 2026,
-          "date_label": "Nov 3",
-          "date_type": "added"
-        },
-        {
-          "name": "Pit of Goblin",
-          "url": "https://gamescriptions.com/game/321166",
-          "year": 2026,
-          "date_label": "Nov 3",
-          "date_type": "added"
         }
       ],
       "leaving_soon": [
@@ -428,12 +428,6 @@
         }
       ],
       "coming_soon": [
-        {
-          "name": "A Game About Digging A Hole Together",
-          "year": 2026,
-          "date_label": "Tomorrow",
-          "date_type": "arrives"
-        },
         {
           "name": "The Grinch 2: Saving Christmas",
           "year": 2026,
@@ -572,6 +566,12 @@
           "date_type": "arrives"
         },
         {
+          "name": "Erosion",
+          "year": 2027,
+          "date_label": "Apr 2",
+          "date_type": "arrives"
+        },
+        {
           "name": "Mariachi Legends",
           "year": 2027,
           "date_label": "Apr 27",
@@ -630,11 +630,6 @@
         {
           "name": "Don't Fret",
           "year": 2026,
-          "date_label": "TBD",
-          "date_type": "tbd"
-        },
-        {
-          "name": "Erosion",
           "date_label": "TBD",
           "date_type": "tbd"
         },
@@ -820,6 +815,9 @@
           "name": "A Game About Digging A Hole"
         },
         {
+          "name": "A Game About Digging A Hole Together"
+        },
+        {
           "name": "A Way Out"
         },
         {
@@ -869,6 +867,9 @@
         },
         {
           "name": "Ara: History Untold"
+        },
+        {
+          "name": "ARC Raiders"
         },
         {
           "name": "Ark: Survival Ascended"
@@ -2742,38 +2743,6 @@
       ],
       "upcoming_games": [
         {
-          "name": "A Game About Digging A Hole Together",
-          "year": 2026,
-          "cover_url": "https://gamescriptions.com/_next/image?url=https%3A%2F%2Fimages.gamescriptions.com%2Fcdn-cgi%2Fimage%2Fwidth%3D250%2Cformat%3Dauto%2Fgames%2F0_A_Game_About_Digging_A_Hole_Together.jpg&w=3840&q=75",
-          "screenshot_urls": [
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc15hi5.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15hi8.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15hi7.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15hi6.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15hi9.jpg"
-          ],
-          "description": "A minimalist game about digging a hole at the beach, now with friends. Dig together, collect resources, sell them, upgrade your equipment and search for a promised treasure buried deep beneath the sand.",
-          "genres": [
-            "First-Person",
-            "Simulator",
-            "Adventure"
-          ],
-          "game_modes": [
-            "Single-Player",
-            "Multiplayer",
-            "Co-Op"
-          ],
-          "game_style": [
-            "Sandbox"
-          ],
-          "platforms": [
-            "Xbox Series X|S",
-            "PC (Microsoft Windows)"
-          ],
-          "availability_date": "Tomorrow",
-          "availability_date_type": "arrives"
-        },
-        {
           "name": "The Grinch 2: Saving Christmas",
           "year": 2026,
           "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocjdn.jpg",
@@ -3556,6 +3525,35 @@
           "availability_date_type": "arrives"
         },
         {
+          "name": "Erosion",
+          "year": 2027,
+          "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coav92.jpg",
+          "screenshot_urls": [
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc10fme.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10fmg.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10fmi.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10fmf.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10fmk.jpg"
+          ],
+          "description": "Your daughter's been kidnapped. Every death costs you a decade. Explore a roguelike open world where your actions reshape the timeline.",
+          "genres": [
+            "Isometric",
+            "Adventure"
+          ],
+          "game_modes": [
+            "Single-Player"
+          ],
+          "game_style": [
+            "Action"
+          ],
+          "platforms": [
+            "Xbox Series X|S",
+            "PC (Microsoft Windows)"
+          ],
+          "availability_date": "Apr 2",
+          "availability_date_type": "arrives"
+        },
+        {
           "name": "Mariachi Legends",
           "year": 2027,
           "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co93lp.jpg",
@@ -3907,36 +3905,6 @@
           "availability_date_type": "tbd"
         },
         {
-          "name": "Erosion",
-          "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coav92.jpg",
-          "screenshot_urls": [
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc10fme.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10fmg.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10fmi.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10fmf.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10fmk.jpg"
-          ],
-          "developer": "PlotTwist Studios",
-          "publisher": "Lyrical Games",
-          "description": "Your daughter's been kidnapped. Every death costs you a decade. Explore a roguelike open world where your actions reshape the timeline.",
-          "genres": [
-            "Isometric",
-            "Adventure"
-          ],
-          "game_modes": [
-            "Single-Player"
-          ],
-          "game_style": [
-            "Action"
-          ],
-          "platforms": [
-            "Xbox Series X|S",
-            "PC (Microsoft Windows)"
-          ],
-          "availability_date": "TBD",
-          "availability_date_type": "tbd"
-        },
-        {
           "name": "Harmonium: The Musical",
           "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7hik.jpg",
           "screenshot_urls": [
@@ -3991,7 +3959,6 @@
           ],
           "platforms": [
             "Xbox Series X|S",
-            "Xbox One",
             "PC (Microsoft Windows)"
           ],
           "availability_date": "TBD",
@@ -4883,7 +4850,7 @@
       ]
     }
   },
-  "game_count_unique": 643,
+  "game_count_unique": 645,
   "games": [
     {
       "name": "33 Immortals",
@@ -5086,6 +5053,67 @@
       "developer": "DoubleBee",
       "publisher": "Drillhounds",
       "description": "A minimalist game about digging a hole in the garden of a newly purchased house. Collect resources, sell them, upgrade your equipment and discover a mysterious secret. Costs you only one coffee!"
+    },
+    {
+      "name": "A Game About Digging A Hole Together",
+      "url": "https://gamescriptions.com/game/420890",
+      "plans": [
+        "pc",
+        "ultimate"
+      ],
+      "new_plans": [
+        "pc",
+        "ultimate"
+      ],
+      "leaving_plans": [],
+      "plan_added_dates": {
+        "pc": "Today",
+        "ultimate": "Today"
+      },
+      "leaving_dates": {},
+      "new_plan_order": {
+        "pc": 0,
+        "ultimate": 0
+      },
+      "leaving_plan_order": {},
+      "genres": [
+        "First-Person",
+        "Simulator",
+        "Adventure"
+      ],
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Sandbox"
+      ],
+      "platforms": [
+        "Xbox Series X|S",
+        "PC (Microsoft Windows)"
+      ],
+      "essential": false,
+      "pc_game_pass": true,
+      "premium": false,
+      "ultimate": true,
+      "ea_play": false,
+      "ubisoft_classics": false,
+      "new": true,
+      "leaving": false,
+      "year": 2026,
+      "cover_url": "https://gamescriptions.com/_next/image?url=https%3A%2F%2Fimages.gamescriptions.com%2Fcdn-cgi%2Fimage%2Fwidth%3D250%2Cformat%3Dauto%2Fgames%2F0_A_Game_About_Digging_A_Hole_Together.jpg&w=3840&q=75",
+      "screenshot_urls": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc15hi5.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15hi8.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15hi7.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15hi6.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15hi9.jpg"
+      ],
+      "release_date": "December 4th, 2026",
+      "developer": "Mi'pu'mi Games",
+      "publisher": "Shochiku",
+      "description": "A minimalist game about digging a hole at the beach, now with friends. Dig together, collect resources, sell them, upgrade your equipment and search for a promised treasure buried deep beneath the sand."
     },
     {
       "name": "A Way Out",
@@ -6059,7 +6087,7 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "premium": 11
+        "premium": 12
       },
       "leaving_plan_order": {},
       "genres": [
@@ -6176,6 +6204,69 @@
       "developer": "Oxide Games",
       "publisher": "Xbox Game Studios",
       "description": "Build a nation and lead your people throughout history to the pinnacles of human achievement as you explore new lands, develop arts and culture, conduct diplomacy, and go head-to-head with your rivals to prove you are the greatest ruler ever known. Featuring both familiar and innovative gameplay mechanics, Ara: History Untold delivers an..."
+    },
+    {
+      "name": "ARC Raiders",
+      "url": "https://gamescriptions.com/game/185258",
+      "plans": [
+        "pc",
+        "premium",
+        "ultimate"
+      ],
+      "new_plans": [
+        "pc",
+        "premium",
+        "ultimate"
+      ],
+      "leaving_plans": [],
+      "plan_added_dates": {
+        "pc": "Dec 3",
+        "premium": "Dec 3",
+        "ultimate": "Dec 3"
+      },
+      "leaving_dates": {},
+      "new_plan_order": {
+        "pc": 3,
+        "premium": 0,
+        "ultimate": 3
+      },
+      "leaving_plan_order": {},
+      "genres": [
+        "Third-Person",
+        "Shooter"
+      ],
+      "game_modes": [
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi"
+      ],
+      "platforms": [
+        "Xbox Series X|S",
+        "PC (Microsoft Windows)"
+      ],
+      "essential": false,
+      "pc_game_pass": true,
+      "premium": true,
+      "ultimate": true,
+      "ea_play": false,
+      "ubisoft_classics": false,
+      "new": true,
+      "leaving": false,
+      "year": 2025,
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9rk1.jpg",
+      "screenshot_urls": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scii62.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11kk7.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11kk8.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11kk9.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11kka.jpg"
+      ],
+      "release_date": "October 30th, 2025",
+      "developer": "Embark Studios",
+      "description": "ARC Raiders is a multiplayer extraction adventure, set in a lethal future earth, ravaged by a mysterious mechanized threat known as ARC. Enlist as a Raider and scavenge the surface to thrive in a desolate world. But beware of the machines."
     },
     {
       "name": "Ark: Survival Ascended",
@@ -6334,8 +6425,8 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 4,
-        "ultimate": 4
+        "pc": 6,
+        "ultimate": 6
       },
       "leaving_plan_order": {},
       "genres": [
@@ -9575,7 +9666,7 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "premium": 6
+        "premium": 7
       },
       "leaving_plan_order": {},
       "genres": [
@@ -11130,7 +11221,7 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "premium": 7
+        "premium": 8
       },
       "leaving_plan_order": {},
       "genres": [
@@ -12717,7 +12808,7 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "premium": 0
+        "premium": 1
       },
       "leaving_plan_order": {},
       "genres": [
@@ -15291,7 +15382,7 @@
       "community_status_counts": {
         "interested": 2,
         "no_interest": 2,
-        "playing": 1
+        "completed": 1
       },
       "release_date": "August 8th, 2024",
       "developer": "id Software",
@@ -15969,13 +16060,13 @@
       ],
       "leaving_plans": [],
       "plan_added_dates": {
-        "pc": "Today",
-        "ultimate": "Today"
+        "pc": "Dec 3",
+        "ultimate": "Dec 3"
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 0,
-        "ultimate": 0
+        "pc": 1,
+        "ultimate": 1
       },
       "leaving_plan_order": {},
       "genres": [
@@ -17049,8 +17140,8 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 14,
-        "ultimate": 14
+        "pc": 16,
+        "ultimate": 16
       },
       "leaving_plan_order": {},
       "genres": [
@@ -19380,9 +19471,9 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 15,
-        "premium": 15,
-        "ultimate": 15
+        "pc": 17,
+        "premium": 16,
+        "ultimate": 17
       },
       "leaving_plan_order": {},
       "genres": [
@@ -19551,20 +19642,11 @@
         "pc",
         "ultimate"
       ],
-      "new_plans": [
-        "pc",
-        "ultimate"
-      ],
+      "new_plans": [],
       "leaving_plans": [],
-      "plan_added_dates": {
-        "pc": "Nov 3",
-        "ultimate": "Nov 3"
-      },
+      "plan_added_dates": {},
       "leaving_dates": {},
-      "new_plan_order": {
-        "pc": 16,
-        "ultimate": 16
-      },
+      "new_plan_order": {},
       "leaving_plan_order": {},
       "genres": [
         "Simulator",
@@ -19586,7 +19668,7 @@
       "ultimate": true,
       "ea_play": false,
       "ubisoft_classics": false,
-      "new": true,
+      "new": false,
       "leaving": false,
       "year": 2026,
       "cover_url": "https://gamescriptions.com/_next/image?url=https%3A%2F%2Fimages.gamescriptions.com%2Fcdn-cgi%2Fimage%2Fwidth%3D250%2Cformat%3Dauto%2Fgames%2F0_Football_Manager_27.jpg&w=3840&q=75",
@@ -19623,8 +19705,8 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 11,
-        "ultimate": 11
+        "pc": 13,
+        "ultimate": 13
       },
       "leaving_plan_order": {},
       "genres": [
@@ -20090,13 +20172,13 @@
       ],
       "leaving_plans": [],
       "plan_added_dates": {
-        "pc": "Today",
-        "ultimate": "Today"
+        "pc": "Dec 3",
+        "ultimate": "Dec 3"
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 1,
-        "ultimate": 1
+        "pc": 2,
+        "ultimate": 2
       },
       "leaving_plan_order": {},
       "genres": [
@@ -21266,9 +21348,9 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 7,
-        "premium": 12,
-        "ultimate": 7
+        "pc": 9,
+        "premium": 13,
+        "ultimate": 9
       },
       "leaving_plan_order": {},
       "genres": [
@@ -22366,8 +22448,8 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 2,
-        "ultimate": 2
+        "pc": 4,
+        "ultimate": 4
       },
       "leaving_plan_order": {},
       "genres": [
@@ -23056,7 +23138,7 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "premium": 8
+        "premium": 9
       },
       "leaving_plan_order": {},
       "genres": [
@@ -23325,8 +23407,8 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 10,
-        "ultimate": 10
+        "pc": 12,
+        "ultimate": 12
       },
       "leaving_plan_order": {},
       "genres": [
@@ -23865,7 +23947,7 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "premium": 1
+        "premium": 2
       },
       "leaving_plan_order": {},
       "genres": [
@@ -24316,9 +24398,9 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 8,
-        "premium": 13,
-        "ultimate": 8
+        "pc": 10,
+        "premium": 14,
+        "ultimate": 10
       },
       "leaving_plan_order": {},
       "genres": [
@@ -28271,7 +28353,7 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "premium": 4
+        "premium": 5
       },
       "leaving_plan_order": {},
       "genres": [
@@ -30417,9 +30499,9 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 6,
-        "premium": 10,
-        "ultimate": 6
+        "pc": 8,
+        "premium": 11,
+        "ultimate": 8
       },
       "leaving_plan_order": {},
       "genres": [
@@ -31191,20 +31273,11 @@
         "premium",
         "ultimate"
       ],
-      "new_plans": [
-        "pc",
-        "ultimate"
-      ],
+      "new_plans": [],
       "leaving_plans": [],
-      "plan_added_dates": {
-        "pc": "Nov 3",
-        "ultimate": "Nov 3"
-      },
+      "plan_added_dates": {},
       "leaving_dates": {},
-      "new_plan_order": {
-        "pc": 17,
-        "ultimate": 17
-      },
+      "new_plan_order": {},
       "leaving_plan_order": {},
       "genres": [
         "First-Person",
@@ -31231,7 +31304,7 @@
       "ultimate": true,
       "ea_play": false,
       "ubisoft_classics": false,
-      "new": true,
+      "new": false,
       "leaving": false,
       "year": 2026,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/codbjj.jpg",
@@ -34235,7 +34308,7 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "premium": 9
+        "premium": 10
       },
       "leaving_plan_order": {},
       "genres": [
@@ -35949,9 +36022,9 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 5,
-        "premium": 5,
-        "ultimate": 5
+        "pc": 7,
+        "premium": 6,
+        "ultimate": 7
       },
       "leaving_plan_order": {},
       "genres": [
@@ -38141,6 +38214,7 @@
         "First-Person",
         "Shooter",
         "Puzzle",
+        "Tactical",
         "Indie"
       ],
       "game_modes": [
@@ -38467,8 +38541,8 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 12,
-        "ultimate": 12
+        "pc": 14,
+        "ultimate": 14
       },
       "leaving_plan_order": {},
       "genres": [
@@ -40182,7 +40256,7 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "premium": 2
+        "premium": 3
       },
       "leaving_plan_order": {},
       "genres": [
@@ -40319,9 +40393,9 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 3,
-        "premium": 3,
-        "ultimate": 3
+        "pc": 5,
+        "premium": 4,
+        "ultimate": 5
       },
       "leaving_plan_order": {},
       "genres": [
@@ -41465,9 +41539,9 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 9,
-        "premium": 14,
-        "ultimate": 9
+        "pc": 11,
+        "premium": 15,
+        "ultimate": 11
       },
       "leaving_plan_order": {},
       "genres": [
@@ -43434,17 +43508,11 @@
         "premium",
         "ultimate"
       ],
-      "new_plans": [
-        "premium"
-      ],
+      "new_plans": [],
       "leaving_plans": [],
-      "plan_added_dates": {
-        "premium": "Nov 4"
-      },
+      "plan_added_dates": {},
       "leaving_dates": {},
-      "new_plan_order": {
-        "premium": 17
-      },
+      "new_plan_order": {},
       "leaving_plan_order": {},
       "genres": [
         "First-Person",
@@ -43471,7 +43539,7 @@
       "ultimate": true,
       "ea_play": false,
       "ubisoft_classics": false,
-      "new": true,
+      "new": false,
       "leaving": false,
       "year": 2026,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobyj9.jpg",
@@ -43898,7 +43966,7 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "premium": 16
+        "premium": 17
       },
       "leaving_plan_order": {},
       "genres": [
@@ -44406,8 +44474,8 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 13,
-        "ultimate": 13
+        "pc": 15,
+        "ultimate": 15
       },
       "leaving_plan_order": {},
       "genres": [
@@ -46258,7 +46326,7 @@
   ],
   "addition_date_coverage": {
     "filled_plan_dates": 0,
-    "unmatched_games": 643,
+    "unmatched_games": 645,
     "history_records": 0
   }
 }
