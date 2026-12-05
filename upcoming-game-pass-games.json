@@ -1,6 +1,6 @@
 {
   "source": "Subli.one Xbox Game Pass Ultimate",
-  "updated_at": "2026-12-04T20:58:07.893932+00:00",
+  "updated_at": "2026-12-05T07:59:14.249260+00:00",
   "count": 66,
   "games": [
     {
@@ -16,8 +16,8 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc147vd.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc147vj.jpg"
       ],
-      "playtime_category": "Bite-Sized",
-      "playtime_hours": "0-3 Hours",
+      "playtime_category": "Short & Sweet",
+      "playtime_hours": "3-5 Hours",
       "release_date": "September 18th, 2026",
       "developer": "Casual Brothers",
       "publisher": "Outright Games",
@@ -53,8 +53,8 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmfxi.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmfxk.jpg"
       ],
-      "playtime_category": "A Solid Adventure",
-      "playtime_hours": "10-19 Hours",
+      "playtime_category": "Focused Adventure",
+      "playtime_hours": "10-14 Hours",
       "release_date": "May 13th, 2025",
       "developer": "Fallen Tree Games",
       "publisher": "Kwalee",
@@ -127,8 +127,8 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/c9cpud6rn2qcpud2ksca.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scu385.jpg"
       ],
-      "playtime_category": "A Solid Adventure",
-      "playtime_hours": "10-19 Hours",
+      "playtime_category": "Focused Adventure",
+      "playtime_hours": "10-14 Hours",
       "release_date": "September 14th, 2016",
       "developer": "2K Australia",
       "publisher": "2K Games",
@@ -164,8 +164,8 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scpuq1.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scpupy.jpg"
       ],
-      "playtime_category": "A Solid Adventure",
-      "playtime_hours": "10-19 Hours",
+      "playtime_category": "Solid Campaign",
+      "playtime_hours": "15-24 Hours",
       "release_date": "November 4th, 2014",
       "developer": "Irrational Games",
       "publisher": "2K Games",
@@ -203,8 +203,8 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scu1af.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scu1ag.jpg"
       ],
-      "playtime_category": "A Solid Adventure",
-      "playtime_hours": "10-19 Hours",
+      "playtime_category": "Solid Campaign",
+      "playtime_hours": "15-24 Hours",
       "release_date": "September 14th, 2016",
       "developer": "2K Australia",
       "publisher": "2K Games",
@@ -241,8 +241,8 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scv33x.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scv33z.jpg"
       ],
-      "playtime_category": "Hearty Campaign",
-      "playtime_hours": "20-34 Hours",
+      "playtime_category": "Hearty Journey",
+      "playtime_hours": "25-39 Hours",
       "release_date": "March 24th, 2025",
       "developer": "TVGS",
       "description": "Schedule I is a first-person open-world crime simulation game where players build and manage a drug trafficking operation in the fictional city of Hyland Point. Gameplay combines business management with tactical strategy, as players grow and manufacture various substances, sell to residents while avoiding police, and expand through hirin...",
@@ -280,8 +280,8 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scagne.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scagng.jpg"
       ],
-      "playtime_category": "Short & Sweet",
-      "playtime_hours": "4-9 Hours",
+      "playtime_category": "Tight Campaign",
+      "playtime_hours": "6-9 Hours",
       "release_date": "June 30th, 2021",
       "developer": "Team Salvato",
       "publisher": "Serenity Forge",
@@ -319,8 +319,8 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scx9ph.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scx9pc.jpg"
       ],
-      "playtime_category": "Short & Sweet",
-      "playtime_hours": "4-9 Hours",
+      "playtime_category": "Tight Campaign",
+      "playtime_hours": "6-9 Hours",
       "release_date": "April 24th, 2026",
       "developer": "No Goblin",
       "description": "Do crimes using only your camera and your crew! In Snap & Grab, any photo you take could be the key to cool crime success. Travel to exotic sandbox locations, photograph treasures and reveal threats, then combine your photos in unique ways to create a rad heist plan.",
@@ -447,7 +447,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxgi4.jpg"
       ],
       "playtime_category": "Short & Sweet",
-      "playtime_hours": "4-9 Hours",
+      "playtime_hours": "3-5 Hours",
       "release_date": "March 7th, 2025",
       "developer": "MogDogBlog Productions",
       "description": "A plinko-style roguelike where you work at a number factory. Launch your spherical friend, Nubby, down a pegboard to make bigger and bigger numbers! But beware, if you fail to meet your number quota, the sun will explode.",
@@ -465,6 +465,8 @@
         "Comedy"
       ],
       "platforms": [
+        "Xbox Series X|S",
+        "Xbox One",
         "PC (Microsoft Windows)"
       ]
     },
@@ -609,8 +611,8 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsoev.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsoez.jpg"
       ],
-      "playtime_category": "Hearty Campaign",
-      "playtime_hours": "20-34 Hours",
+      "playtime_category": "Hearty Journey",
+      "playtime_hours": "25-39 Hours",
       "description": "Become the Hero you want to be in an immersive open-world action-RPG where each choice shapes your journey, reputation is everything, and fairytale endings are never guaranteed.",
       "genres": [
         "Third-Person",
@@ -1423,7 +1425,7 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scu3oj.jpg"
       ],
       "playtime_category": "Short & Sweet",
-      "playtime_hours": "4-9 Hours",
+      "playtime_hours": "3-5 Hours",
       "release_date": "September 15th, 2025",
       "developer": "Trioskaz",
       "publisher": "Critical Reflex",
@@ -1856,8 +1858,8 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scvkg3.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scvkg4.jpg"
       ],
-      "playtime_category": "Lengthy Expedition",
-      "playtime_hours": "35-54 Hours",
+      "playtime_category": "Hearty Journey",
+      "playtime_hours": "25-39 Hours",
       "release_date": "November 6th, 2025",
       "developer": "Channel37",
       "description": "The Last Caretaker is a thoughtful take on the survival-crafting genre, where every decision you make and every action has a consequence. Immerse yourself in a meticulously crafted world where the fate of humanity rests in your hands. Your mission is clear: recover human seeds, reactivate the Lazarus Complex, and launch the last of humani...",
