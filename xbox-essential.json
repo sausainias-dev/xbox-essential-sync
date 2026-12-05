@@ -8,7 +8,7 @@
     "ea_play": "https://gamescriptions.com/subscription/service/xbox_ea_play",
     "ubisoft_classics": "https://gamescriptions.com/subscription/service/xbox_ubisoft_classics"
   },
-  "updated_at": "2026-12-05T05:12:41.596374+00:00",
+  "updated_at": "2026-12-05T14:58:17.644264+00:00",
   "service_counts": {
     "essential": 73,
     "pc": 567,
@@ -5320,9 +5320,9 @@
       ],
       "playtime_category": "Grand Saga",
       "playtime_hours": "60-89 Hours",
-      "community_total": 8,
+      "community_total": 7,
       "community_status_counts": {
-        "interested": 5,
+        "interested": 4,
         "queued": 2,
         "no_interest": 1
       },
@@ -7305,10 +7305,9 @@
       ],
       "playtime_category": "Focused Adventure",
       "playtime_hours": "10-14 Hours",
-      "community_total": 3,
+      "community_total": 2,
       "community_status_counts": {
         "abandoned": 1,
-        "interested": 1,
         "no_interest": 1
       },
       "release_date": "July 13th, 2026",
@@ -7722,11 +7721,11 @@
       "community_rating": 4.5,
       "community_sentiment": "Very Positive",
       "community_rating_count": 2,
-      "community_total": 17,
+      "community_total": 16,
       "community_status_counts": {
         "completed": 6,
-        "interested": 5,
         "queued": 4,
+        "interested": 4,
         "playing": 1,
         "abandoned": 1
       },
@@ -38371,9 +38370,9 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc6vpu.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc6vpw.jpg"
       ],
-      "community_total": 11,
+      "community_total": 10,
       "community_status_counts": {
-        "interested": 6,
+        "interested": 5,
         "playing": 2,
         "queued": 1,
         "abandoned": 1,
@@ -54151,9 +54150,9 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sch7gh.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sch7gk.jpg"
       ],
-      "community_total": 6,
+      "community_total": 5,
       "community_status_counts": {
-        "interested": 4,
+        "interested": 3,
         "playing": 1,
         "queued": 1
       },
