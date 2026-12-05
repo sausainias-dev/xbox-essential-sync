@@ -1,7 +1,7 @@
 {
   "source": "Subli.one Xbox Game Pass Ultimate",
-  "updated_at": "2026-12-05T07:59:14.249260+00:00",
-  "count": 66,
+  "updated_at": "2026-12-05T20:39:44.270408+00:00",
+  "count": 67,
   "games": [
     {
       "name": "The Grinch 2: Saving Christmas",
@@ -842,6 +842,40 @@
       "game_style": [
         "Action",
         "Mystery"
+      ],
+      "platforms": [
+        "Xbox Series X|S",
+        "PC (Microsoft Windows)"
+      ]
+    },
+    {
+      "name": "Everbloom",
+      "year": 2027,
+      "availability_date": "Jun 30",
+      "availability_date_type": "arrives",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa0oj.jpg",
+      "screenshot_urls": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sctrqv.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sctrqt.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sctrqr.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sctrqs.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sctrqu.jpg"
+      ],
+      "description": "Everbloom is a cute and cozy farming social sim set in a world of whimsy - grow buckets of popcorn right on the plant and make chocolate milk by feeding your cows candy bars. Grow, care, build, decorate, and explore the world of Everbloom solo or with your friends.",
+      "genres": [
+        "Third-Person",
+        "Role-Playing",
+        "Simulator",
+        "Adventure",
+        "Indie"
+      ],
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Fantasy"
       ],
       "platforms": [
         "Xbox Series X|S",
