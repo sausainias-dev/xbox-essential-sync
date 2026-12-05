@@ -1,6 +1,6 @@
 {
   "source": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/",
-  "updated_at": "2026-12-04T20:11:56.872046+00:00",
+  "updated_at": "2026-12-05T05:12:41.596374+00:00",
   "coverage": {
     "filled_plan_dates": 1275,
     "unmatched_games": 207,
@@ -97,8 +97,8 @@
     },
     "https://gamescriptions.com/game/420890": {
       "plan_added_dates": {
-        "pc": "Today",
-        "ultimate": "Today"
+        "pc": "Dec 4",
+        "ultimate": "Dec 4"
       },
       "plan_added_date_sources": {},
       "plan_added_date_precision": {},
