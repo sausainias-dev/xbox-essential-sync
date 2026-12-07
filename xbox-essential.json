@@ -8,7 +8,7 @@
     "ea_play": "https://gamescriptions.com/subscription/service/xbox_ea_play",
     "ubisoft_classics": "https://gamescriptions.com/subscription/service/xbox_ubisoft_classics"
   },
-  "updated_at": "2026-12-06T23:50:27.691535+00:00",
+  "updated_at": "2026-12-07T05:09:42.197361+00:00",
   "service_counts": {
     "essential": 73,
     "pc": 567,
@@ -431,13 +431,13 @@
         {
           "name": "The Grinch 2: Saving Christmas",
           "year": 2026,
-          "date_label": "Dec 8",
+          "date_label": "Tomorrow",
           "date_type": "arrives"
         },
         {
           "name": "The Precinct",
           "year": 2025,
-          "date_label": "Dec 8",
+          "date_label": "Tomorrow",
           "date_type": "arrives"
         },
         {
@@ -2782,7 +2782,7 @@
             "Xbox Series X|S",
             "PC (Microsoft Windows)"
           ],
-          "availability_date": "Dec 8",
+          "availability_date": "Tomorrow",
           "availability_date_type": "arrives"
         },
         {
@@ -2819,7 +2819,7 @@
             "Xbox Series X|S",
             "PC (Microsoft Windows)"
           ],
-          "availability_date": "Dec 8",
+          "availability_date": "Tomorrow",
           "availability_date_type": "arrives"
         },
         {
@@ -27394,10 +27394,6 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15mt3.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15mt5.jpg"
       ],
-      "community_total": 1,
-      "community_status_counts": {
-        "playing": 1
-      },
       "release_date": "December 1st, 2026",
       "developer": "Windup Games",
       "publisher": "Knights Peak",
