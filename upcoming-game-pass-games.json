@@ -1,12 +1,12 @@
 {
   "source": "Subli.one Xbox Game Pass Ultimate",
-  "updated_at": "2026-12-06T20:41:02.872213+00:00",
+  "updated_at": "2026-12-07T08:29:47.861205+00:00",
   "count": 67,
   "games": [
     {
       "name": "The Grinch 2: Saving Christmas",
       "year": 2026,
-      "availability_date": "Dec 8",
+      "availability_date": "Tomorrow",
       "availability_date_type": "arrives",
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocjdn.jpg",
       "screenshot_urls": [
@@ -43,7 +43,7 @@
     {
       "name": "The Precinct",
       "year": 2025,
-      "availability_date": "Dec 8",
+      "availability_date": "Tomorrow",
       "availability_date_type": "arrives",
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9la1.jpg",
       "screenshot_urls": [
