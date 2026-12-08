@@ -1,85 +1,11 @@
 {
   "source": "Subli.one Xbox Game Pass Ultimate",
-  "updated_at": "2026-12-07T08:29:47.861205+00:00",
-  "count": 67,
+  "updated_at": "2026-12-08T02:14:59.855908+00:00",
+  "count": 65,
   "games": [
     {
-      "name": "The Grinch 2: Saving Christmas",
-      "year": 2026,
-      "availability_date": "Tomorrow",
-      "availability_date_type": "arrives",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocjdn.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc147vh.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc147ve.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc147vl.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc147vd.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc147vj.jpg"
-      ],
-      "playtime_category": "Short & Sweet",
-      "playtime_hours": "3-5 Hours",
-      "release_date": "September 18th, 2026",
-      "developer": "Casual Brothers",
-      "publisher": "Outright Games",
-      "description": "Play as the Grinch, collect ornaments, master gadgets, and tackle festive challenges to decorate the ultimate Christmas tree for the Whos.",
-      "genres": [
-        "Third-Person",
-        "Adventure"
-      ],
-      "game_modes": [
-        "Single-Player",
-        "Multiplayer",
-        "Co-Op"
-      ],
-      "game_style": [
-        "Action",
-        "Kids"
-      ],
-      "platforms": [
-        "Xbox Series X|S",
-        "PC (Microsoft Windows)"
-      ]
-    },
-    {
-      "name": "The Precinct",
-      "year": 2025,
-      "availability_date": "Tomorrow",
-      "availability_date_type": "arrives",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9la1.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scmfxf.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmfxg.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmfxh.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmfxi.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmfxk.jpg"
-      ],
-      "playtime_category": "Focused Adventure",
-      "playtime_hours": "10-14 Hours",
-      "release_date": "May 13th, 2025",
-      "developer": "Fallen Tree Games",
-      "publisher": "Kwalee",
-      "description": "Averno City, 1983. Gangs rule the streets and your father lies restless in his grave. Clean up the city, uncover the truth, and embark on thrilling vehicle chases through destructible environments in this neon-noir action sandbox police game.",
-      "genres": [
-        "Isometric",
-        "Simulator",
-        "Indie"
-      ],
-      "game_modes": [
-        "Single-Player"
-      ],
-      "game_style": [
-        "Action",
-        "Sandbox",
-        "Open World"
-      ],
-      "platforms": [
-        "Xbox Series X|S",
-        "PC (Microsoft Windows)"
-      ]
-    },
-    {
       "name": "There Are No Ghosts at the Grand",
-      "availability_date": "Dec 9",
+      "availability_date": "Tomorrow",
       "availability_date_type": "arrives",
       "year": 2026,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9xx1.jpg",
@@ -1181,6 +1107,9 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scqwgd.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scqwgf.jpg"
       ],
+      "release_date": "December 8th, 2026",
+      "developer": "Scary Kid Studios",
+      "publisher": "Digital Pajamas",
       "description": "Don't! Fret is stylized first-person psychological mascot-horror game set in a musically themed world. Play as a guitar named Fret to solve puzzles, escape from foes, and uncover the mystery behind Harmonic Heights.",
       "genres": [
         "First-Person",
