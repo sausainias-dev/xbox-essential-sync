@@ -8,7 +8,7 @@
     "ea_play": "https://gamescriptions.com/subscription/service/xbox_ea_play",
     "ubisoft_classics": "https://gamescriptions.com/subscription/service/xbox_ubisoft_classics"
   },
-  "updated_at": "2026-12-08T05:59:38.161026+00:00",
+  "updated_at": "2026-12-08T17:36:09.782430+00:00",
   "service_counts": {
     "essential": 73,
     "pc": 569,
@@ -50230,13 +50230,13 @@
       "new": true,
       "leaving": false,
       "year": 2024,
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coce2f.jpg",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/codw9f.jpg",
       "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sczzrq.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc175pz.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc175q0.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sczzrq.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sczzro.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12m32.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12oso.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12osp.jpg"
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12m32.jpg"
       ],
       "playtime_category": "Hearty Journey",
       "playtime_hours": "25-39 Hours",
