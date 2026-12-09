@@ -8,12 +8,12 @@
     "ea_play": "https://gamescriptions.com/subscription/service/xbox_ea_play",
     "ubisoft_classics": "https://gamescriptions.com/subscription/service/xbox_ubisoft_classics"
   },
-  "updated_at": "2026-12-08T17:36:09.782430+00:00",
+  "updated_at": "2026-12-09T03:07:24.040185+00:00",
   "service_counts": {
     "essential": 73,
-    "pc": 569,
+    "pc": 570,
     "premium": 418,
-    "ultimate": 647,
+    "ultimate": 648,
     "ea_play": 94,
     "ubisoft_classics": 66
   },
@@ -43,18 +43,18 @@
       "Virtual Reality": 2
     },
     "pc": {
-      "Adventure": 343,
+      "Adventure": 344,
       "Third-Person": 257,
-      "First-Person": 197,
-      "Role-Playing": 179,
-      "Indie": 165,
+      "First-Person": 198,
+      "Role-Playing": 180,
+      "Indie": 166,
       "Shooter": 150,
       "Isometric": 133,
-      "Simulator": 132,
+      "Simulator": 133,
       "Strategy": 117,
       "Side-View": 67,
       "Platform": 64,
-      "Puzzle": 58,
+      "Puzzle": 59,
       "Arcade": 43,
       "Hack and Slash": 39,
       "Racing": 38,
@@ -65,9 +65,9 @@
       "Fighting": 18,
       "Card & Board Game": 16,
       "Virtual Reality": 14,
+      "Music": 5,
       "Point-and-Click": 5,
       "Visual Novel": 5,
-      "Music": 4,
       "MOBA": 2,
       "Text": 1
     },
@@ -102,18 +102,18 @@
       "Text": 1
     },
     "ultimate": {
-      "Adventure": 376,
+      "Adventure": 377,
       "Third-Person": 305,
-      "First-Person": 210,
-      "Role-Playing": 191,
-      "Indie": 170,
+      "First-Person": 211,
+      "Role-Playing": 192,
+      "Indie": 171,
       "Shooter": 168,
-      "Simulator": 153,
+      "Simulator": 154,
       "Isometric": 144,
       "Strategy": 130,
       "Side-View": 83,
       "Platform": 75,
-      "Puzzle": 73,
+      "Puzzle": 74,
       "Arcade": 57,
       "Sport": 52,
       "Racing": 45,
@@ -125,7 +125,7 @@
       "Card & Board Game": 20,
       "Virtual Reality": 16,
       "Point-and-Click": 9,
-      "Music": 5,
+      "Music": 6,
       "Quiz/Trivia": 5,
       "Visual Novel": 5,
       "MOBA": 2,
@@ -186,7 +186,7 @@
       "name": "Game Pass Ultimate",
       "url": "https://gamescriptions.com/subscription/service/xbox_ultimate",
       "description": "Xbox Game Pass Ultimate includes new games on day one, a library of 500+ games on Xbox console, PC, and supported devices, and the ability to stream games anywhere at our best quality. Check out the latest games on Game Pass Ultimate. What's leaving, upcoming releases, and a full list of titles!",
-      "available_count": 647,
+      "available_count": 648,
       "genre_counts": {
         "Adventure": 421,
         "Indie": 197,
@@ -208,17 +208,23 @@
       },
       "new_releases": [
         {
+          "name": "There Are No Ghosts at the Grand",
+          "url": "https://gamescriptions.com/game/347841",
+          "date_label": "Today",
+          "date_type": "added"
+        },
+        {
           "name": "The Grinch 2: Saving Christmas",
           "url": "https://gamescriptions.com/game/409510",
           "year": 2026,
-          "date_label": "Today",
+          "date_label": "Dec 8",
           "date_type": "added"
         },
         {
           "name": "The Precinct",
           "url": "https://gamescriptions.com/game/249013",
           "year": 2025,
-          "date_label": "Today",
+          "date_label": "Dec 8",
           "date_type": "added"
         },
         {
@@ -325,13 +331,6 @@
           "year": 2026,
           "date_label": "Nov 10",
           "date_type": "added"
-        },
-        {
-          "name": "Warhammer Survivors",
-          "url": "https://gamescriptions.com/game/376145",
-          "year": 2026,
-          "date_label": "Nov 10",
-          "date_type": "added"
         }
       ],
       "leaving_soon": [
@@ -429,32 +428,27 @@
       ],
       "coming_soon": [
         {
-          "name": "There Are No Ghosts at the Grand",
-          "date_label": "Tomorrow",
-          "date_type": "arrives"
-        },
-        {
           "name": "BioShock 2 Remastered",
           "year": 2016,
-          "date_label": "Dec 10",
+          "date_label": "Tomorrow",
           "date_type": "arrives"
         },
         {
           "name": "BioShock Infinite: The Complete Edition",
           "year": 2014,
-          "date_label": "Dec 10",
+          "date_label": "Tomorrow",
           "date_type": "arrives"
         },
         {
           "name": "BioShock Remastered",
           "year": 2016,
-          "date_label": "Dec 10",
+          "date_label": "Tomorrow",
           "date_type": "arrives"
         },
         {
           "name": "Schedule I",
           "year": 2025,
-          "date_label": "Dec 10",
+          "date_label": "Tomorrow",
           "date_type": "arrives"
         },
         {
@@ -2519,6 +2513,9 @@
           "name": "TheHunter: Call of the Wild"
         },
         {
+          "name": "There Are No Ghosts at the Grand"
+        },
+        {
           "name": "Thronefall"
         },
         {
@@ -2743,43 +2740,6 @@
       ],
       "upcoming_games": [
         {
-          "name": "There Are No Ghosts at the Grand",
-          "year": 2026,
-          "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9xx1.jpg",
-          "screenshot_urls": [
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scxa92.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxa95.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxbfw.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxbfx.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxbft.jpg"
-          ],
-          "description": "Inherit a crumbling English hotel and restore it by day—while battling ghosts by night. With a sardonic cat, a talking power tool, and a twisting supernatural plot, this is a musical mystery unlike any other. Will you be able to hold it together while everything around you falls apart?",
-          "genres": [
-            "First-Person",
-            "Music",
-            "Puzzle",
-            "Role-Playing",
-            "Simulator",
-            "Adventure",
-            "Indie"
-          ],
-          "game_modes": [
-            "Single-Player"
-          ],
-          "game_style": [
-            "Action",
-            "Horror",
-            "Comedy",
-            "Mystery"
-          ],
-          "platforms": [
-            "Xbox Series X|S",
-            "PC (Microsoft Windows)"
-          ],
-          "availability_date": "Tomorrow",
-          "availability_date_type": "arrives"
-        },
-        {
           "name": "BioShock 2 Remastered",
           "year": 2016,
           "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co54yw.jpg",
@@ -2813,7 +2773,7 @@
             "Xbox One",
             "PC (Microsoft Windows)"
           ],
-          "availability_date": "Dec 10",
+          "availability_date": "Tomorrow",
           "availability_date_type": "arrives"
         },
         {
@@ -2852,7 +2812,7 @@
             "Xbox One",
             "PC (Microsoft Windows)"
           ],
-          "availability_date": "Dec 10",
+          "availability_date": "Tomorrow",
           "availability_date_type": "arrives"
         },
         {
@@ -2890,7 +2850,7 @@
             "Xbox One",
             "PC (Microsoft Windows)"
           ],
-          "availability_date": "Dec 10",
+          "availability_date": "Tomorrow",
           "availability_date_type": "arrives"
         },
         {
@@ -2929,7 +2889,7 @@
             "Xbox Series X|S",
             "PC (Microsoft Windows)"
           ],
-          "availability_date": "Dec 10",
+          "availability_date": "Tomorrow",
           "availability_date_type": "arrives"
         },
         {
@@ -4815,7 +4775,7 @@
       ]
     }
   },
-  "game_count_unique": 647,
+  "game_count_unique": 648,
   "games": [
     {
       "name": "33 Immortals",
@@ -5116,8 +5076,8 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 2,
-        "ultimate": 2
+        "pc": 3,
+        "ultimate": 3
       },
       "leaving_plan_order": {},
       "genres": [
@@ -6676,9 +6636,9 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 5,
+        "pc": 6,
         "premium": 2,
-        "ultimate": 5
+        "ultimate": 6
       },
       "leaving_plan_order": {},
       "genres": [
@@ -6929,8 +6889,8 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 8,
-        "ultimate": 8
+        "pc": 9,
+        "ultimate": 9
       },
       "leaving_plan_order": {},
       "genres": [
@@ -6962,15 +6922,15 @@
       "year": 2026,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod9ru.jpg",
       "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scz7aq.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scz7au.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scz7as.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scz7at.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scz7ar.jpg"
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc175x4.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc175x2.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc175x8.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc175x6.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc175x3.jpg"
       ],
       "release_date": "November 27th, 2026",
       "developer": "Bonfire Studios",
-      "description": "Arkheron is a fast-paced, isometric PvP where every item you grab rewrites how you play mid-fight. Take two friends up the Tower, pull off strats that shouldn’t work, and fight your way to the next floor."
+      "description": "Arkheron is a fast-paced, team-based PvP game where items grant powerful abilities to master. Combine them to outplay rival teams with skill and creativity as you fight your way up the Tower. Every run challenges you to adapt, survive, and master new combinations."
     },
     {
       "name": "Army of Two",
@@ -19098,8 +19058,8 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 3,
-        "ultimate": 3
+        "pc": 4,
+        "ultimate": 4
       },
       "leaving_plan_order": {},
       "genres": [
@@ -23645,8 +23605,8 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 15,
-        "ultimate": 15
+        "pc": 16,
+        "ultimate": 16
       },
       "leaving_plan_order": {},
       "genres": [
@@ -24254,8 +24214,8 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 4,
-        "ultimate": 4
+        "pc": 5,
+        "ultimate": 5
       },
       "leaving_plan_order": {},
       "genres": [
@@ -25800,9 +25760,9 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 11,
+        "pc": 12,
         "premium": 15,
-        "ultimate": 11
+        "ultimate": 12
       },
       "leaving_plan_order": {},
       "genres": [
@@ -27253,8 +27213,8 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 6,
-        "ultimate": 6
+        "pc": 7,
+        "ultimate": 7
       },
       "leaving_plan_order": {},
       "genres": [
@@ -28476,8 +28436,8 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 14,
-        "ultimate": 14
+        "pc": 15,
+        "ultimate": 15
       },
       "leaving_plan_order": {},
       "genres": [
@@ -29776,9 +29736,9 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 12,
+        "pc": 13,
         "premium": 16,
-        "ultimate": 12
+        "ultimate": 13
       },
       "leaving_plan_order": {},
       "genres": [
@@ -37587,9 +37547,9 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 10,
+        "pc": 11,
         "premium": 13,
-        "ultimate": 10
+        "ultimate": 11
       },
       "leaving_plan_order": {},
       "genres": [
@@ -44179,7 +44139,7 @@
       },
       "release_date": "November 13th, 2014",
       "developer": "Maxis",
-      "publisher": "Electronic Arts",
+      "publisher": "Aspyr Media",
       "description": "SimCity: Complete Edition is a compilation pack that includes SimCity (2013), its expansion pack Cities of Tomorrow, and all five paid downloadable contents (British City Set, French City Set, German City Set, Amusement Park Set, and Airships Set) released for SimCity (2013)."
     },
     {
@@ -44489,9 +44449,9 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 9,
+        "pc": 10,
         "premium": 8,
-        "ultimate": 9
+        "ultimate": 10
       },
       "leaving_plan_order": {},
       "genres": [
@@ -46570,7 +46530,7 @@
       },
       "release_date": "May 22nd, 2018",
       "developer": "Undead Labs",
-      "publisher": "Xbox Game Studios",
+      "publisher": "Secret Mode",
       "description": "The next installment in the critically acclaimed “State of Decay” franchise immerses you in an all-new, multiplayer zombie survival fantasy. Build a lasting community, working with other players or solo to overcome challenges while exploring your own unique story in a world that remembers the choices you make.",
       "plan_added_date_platforms": {
         "essential": {
@@ -47763,8 +47723,8 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 16,
-        "ultimate": 16
+        "pc": 17,
+        "ultimate": 17
       },
       "leaving_plan_order": {},
       "genres": [
@@ -49660,15 +49620,15 @@
       ],
       "leaving_plans": [],
       "plan_added_dates": {
-        "pc": "Today",
-        "premium": "Today",
-        "ultimate": "Today"
+        "pc": "Dec 8",
+        "premium": "Dec 8",
+        "ultimate": "Dec 8"
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 0,
+        "pc": 1,
         "premium": 0,
-        "ultimate": 0
+        "ultimate": 1
       },
       "leaving_plan_order": {},
       "genres": [
@@ -50196,9 +50156,9 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 7,
+        "pc": 8,
         "premium": 6,
-        "ultimate": 7
+        "ultimate": 8
       },
       "leaving_plan_order": {},
       "genres": [
@@ -50263,15 +50223,15 @@
       ],
       "leaving_plans": [],
       "plan_added_dates": {
-        "pc": "Today",
-        "premium": "Today",
-        "ultimate": "Today"
+        "pc": "Dec 8",
+        "premium": "Dec 8",
+        "ultimate": "Dec 8"
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 1,
+        "pc": 2,
         "premium": 1,
-        "ultimate": 1
+        "ultimate": 2
       },
       "leaving_plan_order": {},
       "genres": [
@@ -51569,6 +51529,76 @@
       }
     },
     {
+      "name": "There Are No Ghosts at the Grand",
+      "url": "https://gamescriptions.com/game/347841",
+      "plans": [
+        "pc",
+        "ultimate"
+      ],
+      "new_plans": [
+        "pc",
+        "ultimate"
+      ],
+      "leaving_plans": [],
+      "plan_added_dates": {
+        "pc": "Today",
+        "ultimate": "Today"
+      },
+      "leaving_dates": {},
+      "new_plan_order": {
+        "pc": 0,
+        "ultimate": 0
+      },
+      "leaving_plan_order": {},
+      "genres": [
+        "First-Person",
+        "Music",
+        "Puzzle",
+        "Role-Playing",
+        "Simulator",
+        "Adventure",
+        "Indie"
+      ],
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Horror",
+        "Comedy",
+        "Mystery"
+      ],
+      "platforms": [
+        "Xbox Series X|S",
+        "PC (Microsoft Windows)"
+      ],
+      "essential": false,
+      "pc_game_pass": true,
+      "premium": false,
+      "ultimate": true,
+      "ea_play": false,
+      "ubisoft_classics": false,
+      "new": true,
+      "leaving": false,
+      "year": 2026,
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9xx1.jpg",
+      "screenshot_urls": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scxa92.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxa95.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxbfw.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxbfx.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxbft.jpg"
+      ],
+      "community_total": 4,
+      "community_status_counts": {
+        "interested": 3,
+        "queued": 1
+      },
+      "release_date": "December 9th, 2026",
+      "developer": "Friday Sundae",
+      "description": "Inherit a crumbling English hotel and restore it by day—while battling ghosts by night. With a sardonic cat, a talking power tool, and a twisting supernatural plot, this is a musical mystery unlike any other. Will you be able to hold it together while everything around you falls apart?"
+    },
+    {
       "name": "Thronefall",
       "url": "https://gamescriptions.com/game/236547",
       "plans": [
@@ -51589,9 +51619,9 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 13,
+        "pc": 14,
         "premium": 17,
-        "ultimate": 13
+        "ultimate": 14
       },
       "leaving_plan_order": {},
       "genres": [
@@ -55260,20 +55290,11 @@
         "pc",
         "ultimate"
       ],
-      "new_plans": [
-        "pc",
-        "ultimate"
-      ],
+      "new_plans": [],
       "leaving_plans": [],
-      "plan_added_dates": {
-        "pc": "Nov 10",
-        "ultimate": "Nov 10"
-      },
+      "plan_added_dates": {},
       "leaving_dates": {},
-      "new_plan_order": {
-        "pc": 17,
-        "ultimate": 17
-      },
+      "new_plan_order": {},
       "leaving_plan_order": {},
       "genres": [
         "Isometric",
@@ -55297,7 +55318,7 @@
       "ultimate": true,
       "ea_play": false,
       "ubisoft_classics": false,
-      "new": true,
+      "new": false,
       "leaving": false,
       "year": 2026,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/codcp8.jpg",
@@ -57705,7 +57726,7 @@
   ],
   "addition_date_coverage": {
     "filled_plan_dates": 1275,
-    "unmatched_games": 209,
+    "unmatched_games": 210,
     "history_records": 2715
   }
 }

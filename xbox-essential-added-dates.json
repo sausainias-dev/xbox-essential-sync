@@ -1,9 +1,9 @@
 {
   "source": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/",
-  "updated_at": "2026-12-08T17:36:09.782430+00:00",
+  "updated_at": "2026-12-09T03:07:24.040185+00:00",
   "coverage": {
     "filled_plan_dates": 1275,
-    "unmatched_games": 209,
+    "unmatched_games": 210,
     "history_records": 2715
   },
   "games": {
@@ -11054,9 +11054,9 @@
     },
     "https://gamescriptions.com/game/409510": {
       "plan_added_dates": {
-        "pc": "Today",
-        "premium": "Today",
-        "ultimate": "Today"
+        "pc": "Dec 8",
+        "premium": "Dec 8",
+        "ultimate": "Dec 8"
       },
       "plan_added_date_sources": {},
       "plan_added_date_precision": {},
@@ -11224,9 +11224,9 @@
     },
     "https://gamescriptions.com/game/249013": {
       "plan_added_dates": {
-        "pc": "Today",
-        "premium": "Today",
-        "ultimate": "Today"
+        "pc": "Dec 8",
+        "premium": "Dec 8",
+        "ultimate": "Dec 8"
       },
       "plan_added_date_sources": {},
       "plan_added_date_precision": {},
@@ -11445,6 +11445,15 @@
           "xbox_one": "April 2018"
         }
       }
+    },
+    "https://gamescriptions.com/game/347841": {
+      "plan_added_dates": {
+        "pc": "Today",
+        "ultimate": "Today"
+      },
+      "plan_added_date_sources": {},
+      "plan_added_date_precision": {},
+      "plan_added_date_platforms": {}
     },
     "https://gamescriptions.com/game/236547": {
       "plan_added_dates": {
@@ -12313,15 +12322,6 @@
           "xbox_series": "Jan 29, 2026"
         }
       }
-    },
-    "https://gamescriptions.com/game/376145": {
-      "plan_added_dates": {
-        "pc": "Nov 10",
-        "ultimate": "Nov 10"
-      },
-      "plan_added_date_sources": {},
-      "plan_added_date_precision": {},
-      "plan_added_date_platforms": {}
     },
     "https://gamescriptions.com/game/55189": {
       "plan_added_dates": {
