@@ -1,49 +1,12 @@
 {
   "source": "Subli.one Xbox Game Pass Ultimate",
-  "updated_at": "2026-12-08T18:42:26.945974+00:00",
-  "count": 65,
+  "updated_at": "2026-12-09T11:38:46.676406+00:00",
+  "count": 64,
   "games": [
-    {
-      "name": "There Are No Ghosts at the Grand",
-      "availability_date": "Tomorrow",
-      "availability_date_type": "arrives",
-      "year": 2026,
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9xx1.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scxa92.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxa95.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxbfw.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxbfx.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxbft.jpg"
-      ],
-      "description": "Inherit a crumbling English hotel and restore it by day—while battling ghosts by night. With a sardonic cat, a talking power tool, and a twisting supernatural plot, this is a musical mystery unlike any other. Will you be able to hold it together while everything around you falls apart?",
-      "genres": [
-        "First-Person",
-        "Music",
-        "Puzzle",
-        "Role-Playing",
-        "Simulator",
-        "Adventure",
-        "Indie"
-      ],
-      "game_modes": [
-        "Single-Player"
-      ],
-      "game_style": [
-        "Action",
-        "Horror",
-        "Comedy",
-        "Mystery"
-      ],
-      "platforms": [
-        "Xbox Series X|S",
-        "PC (Microsoft Windows)"
-      ]
-    },
     {
       "name": "BioShock 2 Remastered",
       "year": 2016,
-      "availability_date": "Dec 10",
+      "availability_date": "Tomorrow",
       "availability_date_type": "arrives",
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co54yw.jpg",
       "screenshot_urls": [
@@ -80,7 +43,7 @@
     {
       "name": "BioShock Infinite: The Complete Edition",
       "year": 2014,
-      "availability_date": "Dec 10",
+      "availability_date": "Tomorrow",
       "availability_date_type": "arrives",
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co50k0.jpg",
       "screenshot_urls": [
@@ -119,7 +82,7 @@
     {
       "name": "BioShock Remastered",
       "year": 2016,
-      "availability_date": "Dec 10",
+      "availability_date": "Tomorrow",
       "availability_date_type": "arrives",
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co54yu.jpg",
       "screenshot_urls": [
@@ -157,7 +120,7 @@
     {
       "name": "Schedule I",
       "year": 2025,
-      "availability_date": "Dec 10",
+      "availability_date": "Tomorrow",
       "availability_date_type": "arrives",
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9adi.jpg",
       "screenshot_urls": [
