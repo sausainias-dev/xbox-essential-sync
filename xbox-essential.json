@@ -8,7 +8,7 @@
     "ea_play": "https://gamescriptions.com/subscription/service/xbox_ea_play",
     "ubisoft_classics": "https://gamescriptions.com/subscription/service/xbox_ubisoft_classics"
   },
-  "updated_at": "2026-12-09T03:07:24.040185+00:00",
+  "updated_at": "2026-12-09T19:45:42.104561+00:00",
   "service_counts": {
     "essential": 73,
     "pc": 570,
@@ -44,7 +44,7 @@
     },
     "pc": {
       "Adventure": 344,
-      "Third-Person": 257,
+      "Third-Person": 258,
       "First-Person": 198,
       "Role-Playing": 180,
       "Indie": 166,
@@ -103,7 +103,7 @@
     },
     "ultimate": {
       "Adventure": 377,
-      "Third-Person": 305,
+      "Third-Person": 306,
       "First-Person": 211,
       "Role-Playing": 192,
       "Indie": 171,
@@ -192,7 +192,7 @@
         "Indie": 197,
         "Shooter": 175,
         "Simulator": 169,
-        "Strategy": 141,
+        "Strategy": 142,
         "Platform": 81,
         "Puzzle": 80,
         "Arcade": 58,
@@ -3812,6 +3812,7 @@
             "First-Person",
             "Music",
             "Puzzle",
+            "Strategy",
             "Adventure",
             "Indie"
           ],
@@ -6894,6 +6895,7 @@
       },
       "leaving_plan_order": {},
       "genres": [
+        "Third-Person",
         "Isometric",
         "Fighting",
         "Role-Playing",
@@ -10240,10 +10242,10 @@
       "community_rating": 4.0,
       "community_sentiment": "Very Positive",
       "community_rating_count": 1,
-      "community_total": 9,
+      "community_total": 10,
       "community_status_counts": {
         "interested": 4,
-        "queued": 2,
+        "queued": 3,
         "playing": 1,
         "completed": 1,
         "abandoned": 1
@@ -28037,12 +28039,12 @@
       "community_rating": 4.0,
       "community_sentiment": "Very Positive",
       "community_rating_count": 2,
-      "community_total": 11,
+      "community_total": 12,
       "community_status_counts": {
         "completed": 5,
         "interested": 4,
-        "playing": 1,
-        "queued": 1
+        "queued": 2,
+        "playing": 1
       },
       "release_date": "December 13th, 2022",
       "developer": "Squanch Games",
@@ -28132,9 +28134,9 @@
       "community_rating": 4.0,
       "community_sentiment": "Very Positive",
       "community_rating_count": 1,
-      "community_total": 9,
+      "community_total": 10,
       "community_status_counts": {
-        "queued": 3,
+        "queued": 4,
         "interested": 3,
         "completed": 2,
         "abandoned": 1
@@ -32212,12 +32214,12 @@
       ],
       "playtime_category": "Short & Sweet",
       "playtime_hours": "3-5 Hours",
-      "community_total": 5,
+      "community_total": 6,
       "community_status_counts": {
         "playing": 2,
+        "interested": 2,
         "queued": 1,
-        "abandoned": 1,
-        "interested": 1
+        "abandoned": 1
       },
       "release_date": "December 1st, 2025",
       "developer": "Tribute Games",
