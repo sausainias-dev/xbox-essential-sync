@@ -1,7 +1,7 @@
 {
   "source": "Subli.one Xbox Game Pass Ultimate",
-  "updated_at": "2026-12-10T03:17:45.228559+00:00",
-  "count": 60,
+  "updated_at": "2026-12-10T23:00:57.211429+00:00",
+  "count": 61,
   "games": [
     {
       "name": "Doki Doki Literature Club Plus!",
@@ -1522,6 +1522,29 @@
       ],
       "platforms": [
         "Xbox Series X|S",
+        "PC (Microsoft Windows)"
+      ]
+    },
+    {
+      "name": "Star Wars: Knights of the Old Republic - Remake",
+      "availability_date": "TBD",
+      "availability_date_type": "tbd",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3swg.jpg",
+      "developer": "Saber Interactive",
+      "publisher": "Lucasfilm Games",
+      "description": "Star Wars: Knights of the Old Republic - Remake is a modernized recreation of BioWare's 2003 role-playing classic set 4,000 years before the events of the Star Wars films. Players create a Jedi character and navigate the sprawling galactic conflict between the Republic and the Sith Empire. Through choices, lightsaber combat, and Force pow...",
+      "genres": [
+        "Role-Playing",
+        "Adventure"
+      ],
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Fantasy",
+        "Sci-Fi"
+      ],
+      "platforms": [
         "PC (Microsoft Windows)"
       ]
     },
