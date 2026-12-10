@@ -1,9 +1,9 @@
 {
   "source": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/",
-  "updated_at": "2026-12-09T19:45:42.104561+00:00",
+  "updated_at": "2026-12-10T12:05:17.976041+00:00",
   "coverage": {
     "filled_plan_dates": 1275,
-    "unmatched_games": 210,
+    "unmatched_games": 214,
     "history_records": 2715
   },
   "games": {
@@ -499,8 +499,8 @@
     },
     "https://gamescriptions.com/game/348192": {
       "plan_added_dates": {
-        "premium": "Apr 28, 2026",
         "pc": "Apr 28, 2026",
+        "premium": "Apr 28, 2026",
         "ultimate": "Apr 28, 2026"
       },
       "plan_added_date_sources": {
@@ -1359,6 +1359,36 @@
           "pc": "Oct 16, 2026"
         }
       }
+    },
+    "https://gamescriptions.com/game/34294": {
+      "plan_added_dates": {
+        "pc": "Today",
+        "premium": "Today",
+        "ultimate": "Today"
+      },
+      "plan_added_date_sources": {},
+      "plan_added_date_precision": {},
+      "plan_added_date_platforms": {}
+    },
+    "https://gamescriptions.com/game/41595": {
+      "plan_added_dates": {
+        "pc": "Today",
+        "premium": "Today",
+        "ultimate": "Today"
+      },
+      "plan_added_date_sources": {},
+      "plan_added_date_precision": {},
+      "plan_added_date_platforms": {}
+    },
+    "https://gamescriptions.com/game/34293": {
+      "plan_added_dates": {
+        "pc": "Today",
+        "premium": "Today",
+        "ultimate": "Today"
+      },
+      "plan_added_date_sources": {},
+      "plan_added_date_precision": {},
+      "plan_added_date_platforms": {}
     },
     "https://gamescriptions.com/game/372112": {
       "plan_added_dates": {
@@ -4557,15 +4587,6 @@
         }
       }
     },
-    "https://gamescriptions.com/game/420982": {
-      "plan_added_dates": {
-        "pc": "Nov 10",
-        "ultimate": "Nov 10"
-      },
-      "plan_added_date_sources": {},
-      "plan_added_date_precision": {},
-      "plan_added_date_platforms": {}
-    },
     "https://gamescriptions.com/game/11162": {
       "plan_added_dates": {
         "premium": "Jun 03, 2021",
@@ -5163,7 +5184,6 @@
     "https://gamescriptions.com/game/5849": {
       "plan_added_dates": {
         "pc": "Nov 12",
-        "premium": "Nov 12",
         "ultimate": "Nov 12"
       },
       "plan_added_date_sources": {},
@@ -5871,15 +5891,6 @@
         }
       }
     },
-    "https://gamescriptions.com/game/347898": {
-      "plan_added_dates": {
-        "pc": "Nov 10",
-        "ultimate": "Nov 10"
-      },
-      "plan_added_date_sources": {},
-      "plan_added_date_precision": {},
-      "plan_added_date_platforms": {}
-    },
     "https://gamescriptions.com/game/27744": {
       "plan_added_dates": {
         "pc": "July 2022",
@@ -6228,7 +6239,6 @@
     "https://gamescriptions.com/game/252485": {
       "plan_added_dates": {
         "pc": "Nov 11",
-        "premium": "Nov 11",
         "ultimate": "Nov 11"
       },
       "plan_added_date_sources": {},
@@ -9581,6 +9591,16 @@
         }
       }
     },
+    "https://gamescriptions.com/game/328373": {
+      "plan_added_dates": {
+        "pc": "Today",
+        "premium": "Today",
+        "ultimate": "Today"
+      },
+      "plan_added_date_sources": {},
+      "plan_added_date_precision": {},
+      "plan_added_date_platforms": {}
+    },
     "https://gamescriptions.com/game/8730": {
       "plan_added_dates": {
         "premium": "Jun 01, 2017",
@@ -10623,15 +10643,6 @@
         }
       }
     },
-    "https://gamescriptions.com/game/317817": {
-      "plan_added_dates": {
-        "pc": "Nov 10",
-        "ultimate": "Nov 10"
-      },
-      "plan_added_date_sources": {},
-      "plan_added_date_precision": {},
-      "plan_added_date_platforms": {}
-    },
     "https://gamescriptions.com/game/309862": {
       "plan_added_dates": {
         "pc": "Feb 24, 2026",
@@ -11448,18 +11459,8 @@
     },
     "https://gamescriptions.com/game/347841": {
       "plan_added_dates": {
-        "pc": "Today",
-        "ultimate": "Today"
-      },
-      "plan_added_date_sources": {},
-      "plan_added_date_precision": {},
-      "plan_added_date_platforms": {}
-    },
-    "https://gamescriptions.com/game/236547": {
-      "plan_added_dates": {
-        "pc": "Nov 11",
-        "premium": "Nov 11",
-        "ultimate": "Nov 11"
+        "pc": "Dec 9",
+        "ultimate": "Dec 9"
       },
       "plan_added_date_sources": {},
       "plan_added_date_precision": {},

@@ -8,12 +8,12 @@
     "ea_play": "https://gamescriptions.com/subscription/service/xbox_ea_play",
     "ubisoft_classics": "https://gamescriptions.com/subscription/service/xbox_ubisoft_classics"
   },
-  "updated_at": "2026-12-09T19:45:42.104561+00:00",
+  "updated_at": "2026-12-10T12:05:17.976041+00:00",
   "service_counts": {
     "essential": 73,
-    "pc": 570,
-    "premium": 418,
-    "ultimate": 648,
+    "pc": 574,
+    "premium": 422,
+    "ultimate": 652,
     "ea_play": 94,
     "ubisoft_classics": 66
   },
@@ -43,15 +43,15 @@
       "Virtual Reality": 2
     },
     "pc": {
-      "Adventure": 344,
-      "Third-Person": 258,
-      "First-Person": 198,
-      "Role-Playing": 180,
-      "Indie": 166,
-      "Shooter": 150,
+      "Adventure": 346,
+      "Third-Person": 259,
+      "First-Person": 202,
+      "Role-Playing": 182,
+      "Indie": 167,
+      "Shooter": 153,
+      "Simulator": 134,
       "Isometric": 133,
-      "Simulator": 133,
-      "Strategy": 117,
+      "Strategy": 118,
       "Side-View": 67,
       "Platform": 64,
       "Puzzle": 59,
@@ -72,15 +72,15 @@
       "Text": 1
     },
     "premium": {
-      "Adventure": 262,
-      "Third-Person": 187,
-      "First-Person": 149,
-      "Role-Playing": 141,
-      "Indie": 132,
-      "Shooter": 118,
-      "Simulator": 98,
+      "Adventure": 264,
+      "Third-Person": 188,
+      "First-Person": 153,
+      "Role-Playing": 143,
+      "Indie": 133,
+      "Shooter": 121,
+      "Simulator": 99,
       "Isometric": 93,
-      "Strategy": 83,
+      "Strategy": 84,
       "Side-View": 53,
       "Platform": 46,
       "Puzzle": 42,
@@ -102,15 +102,15 @@
       "Text": 1
     },
     "ultimate": {
-      "Adventure": 377,
-      "Third-Person": 306,
-      "First-Person": 211,
-      "Role-Playing": 192,
-      "Indie": 171,
-      "Shooter": 168,
-      "Simulator": 154,
+      "Adventure": 379,
+      "Third-Person": 307,
+      "First-Person": 215,
+      "Role-Playing": 194,
+      "Indie": 172,
+      "Shooter": 171,
+      "Simulator": 155,
       "Isometric": 144,
-      "Strategy": 130,
+      "Strategy": 131,
       "Side-View": 83,
       "Platform": 75,
       "Puzzle": 74,
@@ -186,7 +186,7 @@
       "name": "Game Pass Ultimate",
       "url": "https://gamescriptions.com/subscription/service/xbox_ultimate",
       "description": "Xbox Game Pass Ultimate includes new games on day one, a library of 500+ games on Xbox console, PC, and supported devices, and the ability to stream games anywhere at our best quality. Check out the latest games on Game Pass Ultimate. What's leaving, upcoming releases, and a full list of titles!",
-      "available_count": 648,
+      "available_count": 652,
       "genre_counts": {
         "Adventure": 421,
         "Indie": 197,
@@ -208,9 +208,37 @@
       },
       "new_releases": [
         {
+          "name": "Schedule I",
+          "url": "https://gamescriptions.com/game/328373",
+          "year": 2025,
+          "date_label": "Today",
+          "date_type": "added"
+        },
+        {
+          "name": "BioShock 2 Remastered",
+          "url": "https://gamescriptions.com/game/34294",
+          "year": 2016,
+          "date_label": "Today",
+          "date_type": "added"
+        },
+        {
+          "name": "BioShock Remastered",
+          "url": "https://gamescriptions.com/game/34293",
+          "year": 2016,
+          "date_label": "Today",
+          "date_type": "added"
+        },
+        {
+          "name": "BioShock Infinite: The Complete Edition",
+          "url": "https://gamescriptions.com/game/41595",
+          "year": 2014,
+          "date_label": "Today",
+          "date_type": "added"
+        },
+        {
           "name": "There Are No Ghosts at the Grand",
           "url": "https://gamescriptions.com/game/347841",
-          "date_label": "Today",
+          "date_label": "Dec 9",
           "date_type": "added"
         },
         {
@@ -302,34 +330,6 @@
           "url": "https://gamescriptions.com/game/252485",
           "year": 2026,
           "date_label": "Nov 11",
-          "date_type": "added"
-        },
-        {
-          "name": "Thronefall",
-          "url": "https://gamescriptions.com/game/236547",
-          "year": 2024,
-          "date_label": "Nov 11",
-          "date_type": "added"
-        },
-        {
-          "name": "Hope in the City",
-          "url": "https://gamescriptions.com/game/347898",
-          "year": 2026,
-          "date_label": "Nov 10",
-          "date_type": "added"
-        },
-        {
-          "name": "Football Manager 27 Console",
-          "url": "https://gamescriptions.com/game/420982",
-          "year": 2026,
-          "date_label": "Nov 10",
-          "date_type": "added"
-        },
-        {
-          "name": "Tanuki: Pon's Summer",
-          "url": "https://gamescriptions.com/game/317817",
-          "year": 2026,
-          "date_label": "Nov 10",
           "date_type": "added"
         }
       ],
@@ -427,30 +427,6 @@
         }
       ],
       "coming_soon": [
-        {
-          "name": "BioShock 2 Remastered",
-          "year": 2016,
-          "date_label": "Tomorrow",
-          "date_type": "arrives"
-        },
-        {
-          "name": "BioShock Infinite: The Complete Edition",
-          "year": 2014,
-          "date_label": "Tomorrow",
-          "date_type": "arrives"
-        },
-        {
-          "name": "BioShock Remastered",
-          "year": 2016,
-          "date_label": "Tomorrow",
-          "date_type": "arrives"
-        },
-        {
-          "name": "Schedule I",
-          "year": 2025,
-          "date_label": "Tomorrow",
-          "date_type": "arrives"
-        },
         {
           "name": "Doki Doki Literature Club Plus!",
           "year": 2021,
@@ -723,6 +699,11 @@
         {
           "name": "Spyro: A Realm Beyond",
           "year": 2027,
+          "date_label": "TBD",
+          "date_type": "tbd"
+        },
+        {
+          "name": "Star Wars: Knights of the Old Republic - Remake",
           "date_label": "TBD",
           "date_type": "tbd"
         },
@@ -1011,6 +992,15 @@
         },
         {
           "name": "Beyond These Stars"
+        },
+        {
+          "name": "BioShock 2 Remastered"
+        },
+        {
+          "name": "BioShock Infinite: The Complete Edition"
+        },
+        {
+          "name": "BioShock Remastered"
         },
         {
           "name": "Black"
@@ -2192,6 +2182,9 @@
           "name": "Sandustry"
         },
         {
+          "name": "Schedule I"
+        },
+        {
           "name": "Scramble Knights Online"
         },
         {
@@ -2739,159 +2732,6 @@
         }
       ],
       "upcoming_games": [
-        {
-          "name": "BioShock 2 Remastered",
-          "year": 2016,
-          "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co54yw.jpg",
-          "screenshot_urls": [
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/noe7nxfay95soqpnomhe.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/t4ujprnduytl6asojjnc.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/za96rxdwlrqzviszutcb.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/c9cpud6rn2qcpud2ksca.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scu385.jpg"
-          ],
-          "playtime_category": "Focused Adventure",
-          "playtime_hours": "10-14 Hours",
-          "release_date": "September 14th, 2016",
-          "developer": "2K Australia",
-          "publisher": "2K Games",
-          "description": "BioShock 2 Remastered was released as a part of BioShock: The Collection and also available separately for PC. The remastered version has achievements, full controller support, high resolution textures, models and interface, and 4K resolution support.",
-          "genres": [
-            "First-Person",
-            "Shooter",
-            "Role-Playing"
-          ],
-          "game_modes": [
-            "Single-Player"
-          ],
-          "game_style": [
-            "Action",
-            "Sci-Fi",
-            "Horror"
-          ],
-          "platforms": [
-            "Xbox One",
-            "PC (Microsoft Windows)"
-          ],
-          "availability_date": "Tomorrow",
-          "availability_date_type": "arrives"
-        },
-        {
-          "name": "BioShock Infinite: The Complete Edition",
-          "year": 2014,
-          "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co50k0.jpg",
-          "screenshot_urls": [
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc6eix.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc6eiu.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scpuq0.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scpuq1.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scpupy.jpg"
-          ],
-          "playtime_category": "Solid Campaign",
-          "playtime_hours": "15-24 Hours",
-          "release_date": "November 4th, 2014",
-          "developer": "Irrational Games",
-          "publisher": "2K Games",
-          "description": "BioShock Infinite: The Complete Edition is a re-release of BioShock Infinite including all its downloadable content.",
-          "genres": [
-            "First-Person",
-            "Shooter",
-            "Adventure"
-          ],
-          "game_modes": [
-            "Single-Player"
-          ],
-          "game_style": [
-            "Action",
-            "Fantasy",
-            "Sci-Fi",
-            "Horror",
-            "Drama"
-          ],
-          "platforms": [
-            "Xbox One",
-            "PC (Microsoft Windows)"
-          ],
-          "availability_date": "Tomorrow",
-          "availability_date_type": "arrives"
-        },
-        {
-          "name": "BioShock Remastered",
-          "year": 2016,
-          "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co54yu.jpg",
-          "screenshot_urls": [
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/bfpacz3a5djw7xcxa2ds.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scprhy.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scu1ae.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scu1af.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scu1ag.jpg"
-          ],
-          "playtime_category": "Solid Campaign",
-          "playtime_hours": "15-24 Hours",
-          "release_date": "September 14th, 2016",
-          "developer": "2K Australia",
-          "publisher": "2K Games",
-          "description": "BioShock Remastered was released as a part of BioShock: The Collection and also available separately for PC. The remastered version has achievements, full controller support, high resolution textures, models and interface, and 4K resolution support.",
-          "genres": [
-            "First-Person",
-            "Shooter",
-            "Role-Playing",
-            "Adventure"
-          ],
-          "game_modes": [
-            "Single-Player"
-          ],
-          "game_style": [
-            "Action",
-            "Sci-Fi",
-            "Horror"
-          ],
-          "platforms": [
-            "Xbox One",
-            "PC (Microsoft Windows)"
-          ],
-          "availability_date": "Tomorrow",
-          "availability_date_type": "arrives"
-        },
-        {
-          "name": "Schedule I",
-          "year": 2025,
-          "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9adi.jpg",
-          "screenshot_urls": [
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scv33u.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scv33v.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scv33w.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scv33x.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scv33z.jpg"
-          ],
-          "playtime_category": "Hearty Journey",
-          "playtime_hours": "25-39 Hours",
-          "release_date": "March 24th, 2025",
-          "developer": "TVGS",
-          "description": "Schedule I is a first-person open-world crime simulation game where players build and manage a drug trafficking operation in the fictional city of Hyland Point. Gameplay combines business management with tactical strategy, as players grow and manufacture various substances, sell to residents while avoiding police, and expand through hirin...",
-          "genres": [
-            "First-Person",
-            "Third-Person",
-            "Simulator",
-            "Strategy",
-            "Indie"
-          ],
-          "game_modes": [
-            "Single-Player",
-            "Multiplayer",
-            "Co-Op"
-          ],
-          "game_style": [
-            "Action",
-            "Open World"
-          ],
-          "platforms": [
-            "Xbox Series X|S",
-            "PC (Microsoft Windows)"
-          ],
-          "availability_date": "Tomorrow",
-          "availability_date_type": "arrives"
-        },
         {
           "name": "Doki Doki Literature Club Plus!",
           "year": 2021,
@@ -4415,6 +4255,26 @@
           "availability_date_type": "tbd"
         },
         {
+          "name": "Star Wars: Knights of the Old Republic - Remake",
+          "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3swg.jpg",
+          "developer": "Embracer Group",
+          "publisher": "Lucasfilm Games",
+          "description": "Star Wars: Knights of the Old Republic - Remake is a modernized recreation of BioWare's 2003 role-playing classic set 4,000 years before the events of the Star Wars films. Players create a Jedi character and navigate the sprawling galactic conflict between the Republic and the Sith Empire. Through choices, lightsaber combat, and Force pow...",
+          "genres": [
+            "Role-Playing"
+          ],
+          "game_modes": [],
+          "game_style": [
+            "Fantasy",
+            "Sci-Fi"
+          ],
+          "platforms": [
+            "PC (Microsoft Windows)"
+          ],
+          "availability_date": "TBD",
+          "availability_date_type": "tbd"
+        },
+        {
           "name": "State of Decay 3",
           "year": 2027,
           "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc77x.jpg",
@@ -4776,7 +4636,7 @@
       ]
     }
   },
-  "game_count_unique": 648,
+  "game_count_unique": 652,
   "games": [
     {
       "name": "33 Immortals",
@@ -5077,8 +4937,8 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 3,
-        "ultimate": 3
+        "pc": 7,
+        "ultimate": 7
       },
       "leaving_plan_order": {},
       "genres": [
@@ -6439,19 +6299,15 @@
         "premium",
         "ultimate"
       ],
-      "new_plans": [
-        "premium"
-      ],
+      "new_plans": [],
       "leaving_plans": [],
       "plan_added_dates": {
-        "premium": "Apr 28, 2026",
         "pc": "Apr 28, 2026",
+        "premium": "Apr 28, 2026",
         "ultimate": "Apr 28, 2026"
       },
       "leaving_dates": {},
-      "new_plan_order": {
-        "premium": 14
-      },
+      "new_plan_order": {},
       "leaving_plan_order": {},
       "genres": [
         "Third-Person",
@@ -6476,7 +6332,7 @@
       "ultimate": true,
       "ea_play": false,
       "ubisoft_classics": false,
-      "new": true,
+      "new": false,
       "leaving": false,
       "year": 2026,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobrkd.jpg",
@@ -6637,9 +6493,9 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 6,
-        "premium": 2,
-        "ultimate": 6
+        "pc": 10,
+        "premium": 6,
+        "ultimate": 10
       },
       "leaving_plan_order": {},
       "genres": [
@@ -6890,8 +6746,8 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 9,
-        "ultimate": 9
+        "pc": 13,
+        "ultimate": 13
       },
       "leaving_plan_order": {},
       "genres": [
@@ -8189,11 +8045,12 @@
       "community_rating": 4.3,
       "community_sentiment": "Very Positive",
       "community_rating_count": 3,
-      "community_total": 16,
+      "community_total": 17,
       "community_status_counts": {
         "completed": 9,
         "queued": 5,
-        "interested": 2
+        "interested": 2,
+        "playing": 1
       },
       "release_date": "November 11th, 2014",
       "developer": "Ubisoft Montreal",
@@ -10698,6 +10555,230 @@
       }
     },
     {
+      "name": "BioShock 2 Remastered",
+      "url": "https://gamescriptions.com/game/34294",
+      "plans": [
+        "pc",
+        "premium",
+        "ultimate"
+      ],
+      "new_plans": [
+        "pc",
+        "premium",
+        "ultimate"
+      ],
+      "leaving_plans": [],
+      "plan_added_dates": {
+        "pc": "Today",
+        "premium": "Today",
+        "ultimate": "Today"
+      },
+      "leaving_dates": {},
+      "new_plan_order": {
+        "pc": 1,
+        "premium": 1,
+        "ultimate": 1
+      },
+      "leaving_plan_order": {},
+      "genres": [
+        "First-Person",
+        "Shooter",
+        "Role-Playing"
+      ],
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi",
+        "Horror"
+      ],
+      "platforms": [
+        "Xbox One",
+        "PC (Microsoft Windows)"
+      ],
+      "essential": false,
+      "pc_game_pass": true,
+      "premium": true,
+      "ultimate": true,
+      "ea_play": false,
+      "ubisoft_classics": false,
+      "new": true,
+      "leaving": false,
+      "year": 2016,
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co54yw.jpg",
+      "screenshot_urls": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/noe7nxfay95soqpnomhe.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/t4ujprnduytl6asojjnc.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/za96rxdwlrqzviszutcb.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/c9cpud6rn2qcpud2ksca.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scu385.jpg"
+      ],
+      "playtime_category": "Focused Adventure",
+      "playtime_hours": "10-14 Hours",
+      "community_rating": 4.0,
+      "community_sentiment": "Very Positive",
+      "community_rating_count": 1,
+      "community_total": 3,
+      "community_status_counts": {
+        "queued": 2,
+        "completed": 1
+      },
+      "release_date": "September 14th, 2016",
+      "developer": "2K Australia",
+      "publisher": "2K Games",
+      "description": "BioShock 2 Remastered was released as a part of BioShock: The Collection and also available separately for PC. The remastered version has achievements, full controller support, high resolution textures, models and interface, and 4K resolution support."
+    },
+    {
+      "name": "BioShock Infinite: The Complete Edition",
+      "url": "https://gamescriptions.com/game/41595",
+      "plans": [
+        "pc",
+        "premium",
+        "ultimate"
+      ],
+      "new_plans": [
+        "pc",
+        "premium",
+        "ultimate"
+      ],
+      "leaving_plans": [],
+      "plan_added_dates": {
+        "pc": "Today",
+        "premium": "Today",
+        "ultimate": "Today"
+      },
+      "leaving_dates": {},
+      "new_plan_order": {
+        "pc": 3,
+        "premium": 3,
+        "ultimate": 3
+      },
+      "leaving_plan_order": {},
+      "genres": [
+        "First-Person",
+        "Shooter",
+        "Adventure"
+      ],
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy",
+        "Sci-Fi",
+        "Horror",
+        "Drama"
+      ],
+      "platforms": [
+        "Xbox One",
+        "PC (Microsoft Windows)"
+      ],
+      "essential": false,
+      "pc_game_pass": true,
+      "premium": true,
+      "ultimate": true,
+      "ea_play": false,
+      "ubisoft_classics": false,
+      "new": true,
+      "leaving": false,
+      "year": 2014,
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co50k0.jpg",
+      "screenshot_urls": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc6eix.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc6eiu.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scpuq0.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scpuq1.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scpupy.jpg"
+      ],
+      "playtime_category": "Solid Campaign",
+      "playtime_hours": "15-24 Hours",
+      "community_total": 1,
+      "community_status_counts": {
+        "completed": 1
+      },
+      "release_date": "November 4th, 2014",
+      "developer": "Irrational Games",
+      "publisher": "2K Games",
+      "description": "BioShock Infinite: The Complete Edition is a re-release of BioShock Infinite including all its downloadable content."
+    },
+    {
+      "name": "BioShock Remastered",
+      "url": "https://gamescriptions.com/game/34293",
+      "plans": [
+        "pc",
+        "premium",
+        "ultimate"
+      ],
+      "new_plans": [
+        "pc",
+        "premium",
+        "ultimate"
+      ],
+      "leaving_plans": [],
+      "plan_added_dates": {
+        "pc": "Today",
+        "premium": "Today",
+        "ultimate": "Today"
+      },
+      "leaving_dates": {},
+      "new_plan_order": {
+        "pc": 2,
+        "premium": 2,
+        "ultimate": 2
+      },
+      "leaving_plan_order": {},
+      "genres": [
+        "First-Person",
+        "Shooter",
+        "Role-Playing",
+        "Adventure"
+      ],
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi",
+        "Horror"
+      ],
+      "platforms": [
+        "Xbox One",
+        "PC (Microsoft Windows)"
+      ],
+      "essential": false,
+      "pc_game_pass": true,
+      "premium": true,
+      "ultimate": true,
+      "ea_play": false,
+      "ubisoft_classics": false,
+      "new": true,
+      "leaving": false,
+      "year": 2016,
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co54yu.jpg",
+      "screenshot_urls": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/bfpacz3a5djw7xcxa2ds.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scprhy.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scu1ae.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scu1af.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scu1ag.jpg"
+      ],
+      "playtime_category": "Solid Campaign",
+      "playtime_hours": "15-24 Hours",
+      "community_rating": 4.5,
+      "community_sentiment": "Very Positive",
+      "community_rating_count": 1,
+      "community_total": 3,
+      "community_status_counts": {
+        "queued": 2,
+        "completed": 1
+      },
+      "release_date": "September 14th, 2016",
+      "developer": "2K Australia",
+      "publisher": "2K Games",
+      "description": "BioShock Remastered was released as a part of BioShock: The Collection and also available separately for PC. The remastered version has achievements, full controller support, high resolution textures, models and interface, and 4K resolution support."
+    },
+    {
       "name": "Black",
       "url": "https://gamescriptions.com/game/5749",
       "plans": [
@@ -10776,7 +10857,7 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "premium": 9
+        "premium": 13
       },
       "leaving_plan_order": {},
       "genres": [
@@ -12849,7 +12930,7 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "premium": 10
+        "premium": 14
       },
       "leaving_plan_order": {},
       "genres": [
@@ -14987,7 +15068,7 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "premium": 3
+        "premium": 7
       },
       "leaving_plan_order": {},
       "genres": [
@@ -19060,8 +19141,8 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 4,
-        "ultimate": 4
+        "pc": 8,
+        "ultimate": 8
       },
       "leaving_plan_order": {},
       "genres": [
@@ -23596,20 +23677,11 @@
         "pc",
         "ultimate"
       ],
-      "new_plans": [
-        "pc",
-        "ultimate"
-      ],
+      "new_plans": [],
       "leaving_plans": [],
-      "plan_added_dates": {
-        "pc": "Nov 10",
-        "ultimate": "Nov 10"
-      },
+      "plan_added_dates": {},
       "leaving_dates": {},
-      "new_plan_order": {
-        "pc": 16,
-        "ultimate": 16
-      },
+      "new_plan_order": {},
       "leaving_plan_order": {},
       "genres": [
         "Simulator",
@@ -23631,7 +23703,7 @@
       "ultimate": true,
       "ea_play": false,
       "ubisoft_classics": false,
-      "new": true,
+      "new": false,
       "leaving": false,
       "year": 2026,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod9du.jpg",
@@ -24216,8 +24288,8 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 5,
-        "ultimate": 5
+        "pc": 9,
+        "ultimate": 9
       },
       "leaving_plan_order": {},
       "genres": [
@@ -25751,20 +25823,17 @@
       ],
       "new_plans": [
         "pc",
-        "premium",
         "ultimate"
       ],
       "leaving_plans": [],
       "plan_added_dates": {
         "pc": "Nov 12",
-        "premium": "Nov 12",
         "ultimate": "Nov 12"
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 12,
-        "premium": 15,
-        "ultimate": 12
+        "pc": 16,
+        "ultimate": 16
       },
       "leaving_plan_order": {},
       "genres": [
@@ -27215,8 +27284,8 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 7,
-        "ultimate": 7
+        "pc": 11,
+        "ultimate": 11
       },
       "leaving_plan_order": {},
       "genres": [
@@ -28092,7 +28161,7 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "premium": 11
+        "premium": 15
       },
       "leaving_plan_order": {},
       "genres": [
@@ -28427,20 +28496,11 @@
         "pc",
         "ultimate"
       ],
-      "new_plans": [
-        "pc",
-        "ultimate"
-      ],
+      "new_plans": [],
       "leaving_plans": [],
-      "plan_added_dates": {
-        "pc": "Nov 10",
-        "ultimate": "Nov 10"
-      },
+      "plan_added_dates": {},
       "leaving_dates": {},
-      "new_plan_order": {
-        "pc": 15,
-        "ultimate": 15
-      },
+      "new_plan_order": {},
       "leaving_plan_order": {},
       "genres": [
         "Third-Person",
@@ -28464,7 +28524,7 @@
       "ultimate": true,
       "ea_play": false,
       "ubisoft_classics": false,
-      "new": true,
+      "new": false,
       "leaving": false,
       "year": 2026,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9y32.jpg",
@@ -29154,7 +29214,7 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "premium": 4
+        "premium": 8
       },
       "leaving_plan_order": {},
       "genres": [
@@ -29727,20 +29787,17 @@
       ],
       "new_plans": [
         "pc",
-        "premium",
         "ultimate"
       ],
       "leaving_plans": [],
       "plan_added_dates": {
         "pc": "Nov 11",
-        "premium": "Nov 11",
         "ultimate": "Nov 11"
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 13,
-        "premium": 16,
-        "ultimate": 13
+        "pc": 17,
+        "ultimate": 17
       },
       "leaving_plan_order": {},
       "genres": [
@@ -34870,7 +34927,7 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "premium": 7
+        "premium": 11
       },
       "leaving_plan_order": {},
       "genres": [
@@ -37549,9 +37606,9 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 11,
-        "premium": 13,
-        "ultimate": 11
+        "pc": 15,
+        "premium": 17,
+        "ultimate": 15
       },
       "leaving_plan_order": {},
       "genres": [
@@ -42348,7 +42405,7 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "premium": 12
+        "premium": 16
       },
       "leaving_plan_order": {},
       "genres": [
@@ -43128,6 +43185,75 @@
         "premium": "day",
         "ultimate": "day"
       }
+    },
+    {
+      "name": "Schedule I",
+      "url": "https://gamescriptions.com/game/328373",
+      "plans": [
+        "pc",
+        "premium",
+        "ultimate"
+      ],
+      "new_plans": [
+        "pc",
+        "premium",
+        "ultimate"
+      ],
+      "leaving_plans": [],
+      "plan_added_dates": {
+        "pc": "Today",
+        "premium": "Today",
+        "ultimate": "Today"
+      },
+      "leaving_dates": {},
+      "new_plan_order": {
+        "pc": 0,
+        "premium": 0,
+        "ultimate": 0
+      },
+      "leaving_plan_order": {},
+      "genres": [
+        "First-Person",
+        "Third-Person",
+        "Simulator",
+        "Strategy",
+        "Indie"
+      ],
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Open World"
+      ],
+      "platforms": [
+        "Xbox Series X|S",
+        "PC (Microsoft Windows)"
+      ],
+      "essential": false,
+      "pc_game_pass": true,
+      "premium": true,
+      "ultimate": true,
+      "ea_play": false,
+      "ubisoft_classics": false,
+      "new": true,
+      "leaving": false,
+      "year": 2025,
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9adi.jpg",
+      "screenshot_urls": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scv33u.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scv33v.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scv33w.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scv33x.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scv33z.jpg"
+      ],
+      "playtime_category": "Hearty Journey",
+      "playtime_hours": "25-39 Hours",
+      "release_date": "March 24th, 2025",
+      "developer": "TVGS",
+      "description": "Schedule I is a first-person open-world crime simulation game where players build and manage a drug trafficking operation in the fictional city of Hyland Point. Gameplay combines business management with tactical strategy, as players grow and manufacture various substances, sell to residents while avoiding police, and expand through hirin..."
     },
     {
       "name": "Scramble Knights Online",
@@ -44451,9 +44577,9 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 10,
-        "premium": 8,
-        "ultimate": 10
+        "pc": 14,
+        "premium": 12,
+        "ultimate": 14
       },
       "leaving_plan_order": {},
       "genres": [
@@ -46060,7 +46186,8 @@
       "game_modes": [
         "Single-Player",
         "Multiplayer",
-        "Co-Op"
+        "Co-Op",
+        "Split-Screen"
       ],
       "game_style": [
         "Fantasy",
@@ -47714,20 +47841,11 @@
         "pc",
         "ultimate"
       ],
-      "new_plans": [
-        "pc",
-        "ultimate"
-      ],
+      "new_plans": [],
       "leaving_plans": [],
-      "plan_added_dates": {
-        "pc": "Nov 10",
-        "ultimate": "Nov 10"
-      },
+      "plan_added_dates": {},
       "leaving_dates": {},
-      "new_plan_order": {
-        "pc": 17,
-        "ultimate": 17
-      },
+      "new_plan_order": {},
       "leaving_plan_order": {},
       "genres": [
         "Third-Person",
@@ -47751,7 +47869,7 @@
       "ultimate": true,
       "ea_play": false,
       "ubisoft_classics": false,
-      "new": true,
+      "new": false,
       "leaving": false,
       "year": 2026,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8uyz.jpg",
@@ -49628,9 +49746,9 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 1,
-        "premium": 0,
-        "ultimate": 1
+        "pc": 5,
+        "premium": 4,
+        "ultimate": 5
       },
       "leaving_plan_order": {},
       "genres": [
@@ -49971,7 +50089,7 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "premium": 5
+        "premium": 9
       },
       "leaving_plan_order": {},
       "genres": [
@@ -50158,9 +50276,9 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 8,
-        "premium": 6,
-        "ultimate": 8
+        "pc": 12,
+        "premium": 10,
+        "ultimate": 12
       },
       "leaving_plan_order": {},
       "genres": [
@@ -50231,9 +50349,9 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 2,
-        "premium": 1,
-        "ultimate": 2
+        "pc": 6,
+        "premium": 5,
+        "ultimate": 6
       },
       "leaving_plan_order": {},
       "genres": [
@@ -51543,13 +51661,13 @@
       ],
       "leaving_plans": [],
       "plan_added_dates": {
-        "pc": "Today",
-        "ultimate": "Today"
+        "pc": "Dec 9",
+        "ultimate": "Dec 9"
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 0,
-        "ultimate": 0
+        "pc": 4,
+        "ultimate": 4
       },
       "leaving_plan_order": {},
       "genres": [
@@ -51608,23 +51726,11 @@
         "premium",
         "ultimate"
       ],
-      "new_plans": [
-        "pc",
-        "premium",
-        "ultimate"
-      ],
+      "new_plans": [],
       "leaving_plans": [],
-      "plan_added_dates": {
-        "pc": "Nov 11",
-        "premium": "Nov 11",
-        "ultimate": "Nov 11"
-      },
+      "plan_added_dates": {},
       "leaving_dates": {},
-      "new_plan_order": {
-        "pc": 14,
-        "premium": 17,
-        "ultimate": 14
-      },
+      "new_plan_order": {},
       "leaving_plan_order": {},
       "genres": [
         "Isometric",
@@ -51653,7 +51759,7 @@
       "ultimate": true,
       "ea_play": false,
       "ubisoft_classics": false,
-      "new": true,
+      "new": false,
       "leaving": false,
       "year": 2024,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8ydi.jpg",
@@ -57728,7 +57834,7 @@
   ],
   "addition_date_coverage": {
     "filled_plan_dates": 1275,
-    "unmatched_games": 210,
+    "unmatched_games": 214,
     "history_records": 2715
   }
 }
