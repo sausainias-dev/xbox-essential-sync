@@ -8,7 +8,7 @@
     "ea_play": "https://gamescriptions.com/subscription/service/xbox_ea_play",
     "ubisoft_classics": "https://gamescriptions.com/subscription/service/xbox_ubisoft_classics"
   },
-  "updated_at": "2026-12-11T05:18:28.247270+00:00",
+  "updated_at": "2026-12-11T22:43:25.898682+00:00",
   "service_counts": {
     "essential": 73,
     "pc": 574,
@@ -3890,23 +3890,26 @@
           "name": "Nirvana Noir",
           "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7h68.jpg",
           "screenshot_urls": [
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scptpd.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scptpg.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scptpd.jpg",
             "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scptpe.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scptpf.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scptpg.jpg"
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scptpf.jpg"
           ],
           "developer": "Feral Cat Den",
           "publisher": "Fellow Traveller",
           "description": "Nirvana Noir, the sequel to 2021's \"Genesis Noir,\" is a cosmic adventure beyond time and space. Become your own existential threat and put out the fires of eternity. Dual noir adventures beyond time and space; one where the Big Bang was never fired, the other an explosion of color and sin.",
           "genres": [
             "Third-Person",
+            "Point-and-Click",
             "Adventure",
             "Indie"
           ],
           "game_modes": [
             "Single-Player"
           ],
-          "game_style": [],
+          "game_style": [
+            "Mystery"
+          ],
           "platforms": [
             "Xbox Series X|S",
             "PC (Microsoft Windows)"
@@ -4257,9 +4260,16 @@
         {
           "name": "Star Wars: Knights of the Old Republic - Remake",
           "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxd0.jpg",
+          "screenshot_urls": [
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc178is.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc178in.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc178ip.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc178im.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc178io.jpg"
+          ],
           "developer": "Saber Interactive",
           "publisher": "Lucasfilm Games",
-          "description": "Star Wars: Knights of the Old Republic - Remake is a modernized recreation of BioWare's 2003 role-playing classic set 4,000 years before the events of the Star Wars films. Players create a Jedi character and navigate the sprawling galactic conflict between the Republic and the Sith Empire. Through choices, lightsaber combat, and Force pow...",
+          "description": "Rediscover Star Wars: Knights of the Old Republic Remake, rebuilt with all-new visuals and sound. Set four thousand years before the Galactic Empire, create your character and journey with iconic companions aboard the Ebon Hawk. To survive, you must master real-time action combat with tactical pause mechanics.",
           "genres": [
             "Third-Person",
             "Role-Playing",
@@ -23968,11 +23978,11 @@
       "year": 2026,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc78v.jpg",
       "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sca9im.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sca9il.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sca9ii.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sca9ij.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sca9ik.jpg"
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc15i4k.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15i4o.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15i4i.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15i4h.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15i4j.jpg"
       ],
       "playtime_category": "Short & Sweet",
       "playtime_hours": "3-5 Hours",
