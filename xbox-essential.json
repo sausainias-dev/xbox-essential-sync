@@ -8,7 +8,7 @@
     "ea_play": "https://gamescriptions.com/subscription/service/xbox_ea_play",
     "ubisoft_classics": "https://gamescriptions.com/subscription/service/xbox_ubisoft_classics"
   },
-  "updated_at": "2026-12-10T12:05:17.976041+00:00",
+  "updated_at": "2026-12-11T05:18:28.247270+00:00",
   "service_counts": {
     "essential": 73,
     "pc": 574,
@@ -188,7 +188,7 @@
       "description": "Xbox Game Pass Ultimate includes new games on day one, a library of 500+ games on Xbox console, PC, and supported devices, and the ability to stream games anywhere at our best quality. Check out the latest games on Game Pass Ultimate. What's leaving, upcoming releases, and a full list of titles!",
       "available_count": 652,
       "genre_counts": {
-        "Adventure": 421,
+        "Adventure": 422,
         "Indie": 197,
         "Shooter": 175,
         "Simulator": 169,
@@ -211,28 +211,28 @@
           "name": "Schedule I",
           "url": "https://gamescriptions.com/game/328373",
           "year": 2025,
-          "date_label": "Today",
-          "date_type": "added"
-        },
-        {
-          "name": "BioShock 2 Remastered",
-          "url": "https://gamescriptions.com/game/34294",
-          "year": 2016,
-          "date_label": "Today",
+          "date_label": "Dec 10",
           "date_type": "added"
         },
         {
           "name": "BioShock Remastered",
           "url": "https://gamescriptions.com/game/34293",
           "year": 2016,
-          "date_label": "Today",
+          "date_label": "Dec 10",
+          "date_type": "added"
+        },
+        {
+          "name": "BioShock 2 Remastered",
+          "url": "https://gamescriptions.com/game/34294",
+          "year": 2016,
+          "date_label": "Dec 10",
           "date_type": "added"
         },
         {
           "name": "BioShock Infinite: The Complete Edition",
           "url": "https://gamescriptions.com/game/41595",
           "year": 2014,
-          "date_label": "Today",
+          "date_label": "Dec 10",
           "date_type": "added"
         },
         {
@@ -4228,7 +4228,7 @@
         {
           "name": "Spyro: A Realm Beyond",
           "year": 2027,
-          "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc7e0.jpg",
+          "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxdc.jpg",
           "screenshot_urls": [
             "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc13pdl.jpg",
             "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13pdi.jpg",
@@ -4256,19 +4256,27 @@
         },
         {
           "name": "Star Wars: Knights of the Old Republic - Remake",
-          "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3swg.jpg",
-          "developer": "Embracer Group",
+          "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxd0.jpg",
+          "developer": "Saber Interactive",
           "publisher": "Lucasfilm Games",
           "description": "Star Wars: Knights of the Old Republic - Remake is a modernized recreation of BioWare's 2003 role-playing classic set 4,000 years before the events of the Star Wars films. Players create a Jedi character and navigate the sprawling galactic conflict between the Republic and the Sith Empire. Through choices, lightsaber combat, and Force pow...",
           "genres": [
-            "Role-Playing"
+            "Third-Person",
+            "Role-Playing",
+            "Adventure"
           ],
-          "game_modes": [],
+          "game_modes": [
+            "Single-Player"
+          ],
           "game_style": [
+            "Action",
             "Fantasy",
-            "Sci-Fi"
+            "Sci-Fi",
+            "Stealth",
+            "Open World"
           ],
           "platforms": [
+            "Xbox Series X|S",
             "PC (Microsoft Windows)"
           ],
           "availability_date": "TBD",
@@ -4975,6 +4983,8 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15hi6.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15hi9.jpg"
       ],
+      "playtime_category": "Short & Sweet",
+      "playtime_hours": "3-5 Hours",
       "release_date": "December 4th, 2026",
       "developer": "Mi'pu'mi Games",
       "publisher": "Shochiku",
@@ -10529,6 +10539,8 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sclfxn.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sclfxp.jpg"
       ],
+      "playtime_category": "Lengthy Expedition",
+      "playtime_hours": "40-59 Hours",
       "community_total": 1,
       "community_status_counts": {
         "queued": 1
@@ -10569,15 +10581,15 @@
       ],
       "leaving_plans": [],
       "plan_added_dates": {
-        "pc": "Today",
-        "premium": "Today",
-        "ultimate": "Today"
+        "pc": "Dec 10",
+        "premium": "Dec 10",
+        "ultimate": "Dec 10"
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 1,
-        "premium": 1,
-        "ultimate": 1
+        "pc": 2,
+        "premium": 2,
+        "ultimate": 2
       },
       "leaving_plan_order": {},
       "genres": [
@@ -10624,7 +10636,7 @@
         "queued": 2,
         "completed": 1
       },
-      "release_date": "September 14th, 2016",
+      "release_date": "September 13th, 2016",
       "developer": "2K Australia",
       "publisher": "2K Games",
       "description": "BioShock 2 Remastered was released as a part of BioShock: The Collection and also available separately for PC. The remastered version has achievements, full controller support, high resolution textures, models and interface, and 4K resolution support."
@@ -10644,9 +10656,9 @@
       ],
       "leaving_plans": [],
       "plan_added_dates": {
-        "pc": "Today",
-        "premium": "Today",
-        "ultimate": "Today"
+        "pc": "Dec 10",
+        "premium": "Dec 10",
+        "ultimate": "Dec 10"
       },
       "leaving_dates": {},
       "new_plan_order": {
@@ -10717,15 +10729,15 @@
       ],
       "leaving_plans": [],
       "plan_added_dates": {
-        "pc": "Today",
-        "premium": "Today",
-        "ultimate": "Today"
+        "pc": "Dec 10",
+        "premium": "Dec 10",
+        "ultimate": "Dec 10"
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 2,
-        "premium": 2,
-        "ultimate": 2
+        "pc": 1,
+        "premium": 1,
+        "ultimate": 1
       },
       "leaving_plan_order": {},
       "genres": [
@@ -19179,6 +19191,8 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14wcu.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14wcv.jpg"
       ],
+      "playtime_category": "Tight Campaign",
+      "playtime_hours": "6-9 Hours",
       "release_date": "December 3rd, 2026",
       "developer": "Coyote House Games",
       "publisher": "Curve Games",
@@ -27328,6 +27342,8 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15mt3.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15mt5.jpg"
       ],
+      "playtime_category": "Focused Adventure",
+      "playtime_hours": "10-14 Hours",
       "release_date": "December 1st, 2026",
       "developer": "Windup Games",
       "publisher": "Knights Peak",
@@ -43201,9 +43217,9 @@
       ],
       "leaving_plans": [],
       "plan_added_dates": {
-        "pc": "Today",
-        "premium": "Today",
-        "ultimate": "Today"
+        "pc": "Dec 10",
+        "premium": "Dec 10",
+        "ultimate": "Dec 10"
       },
       "leaving_dates": {},
       "new_plan_order": {
