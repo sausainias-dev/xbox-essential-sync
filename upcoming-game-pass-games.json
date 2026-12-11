@@ -1,6 +1,6 @@
 {
   "source": "Subli.one Xbox Game Pass Ultimate",
-  "updated_at": "2026-12-10T23:00:57.211429+00:00",
+  "updated_at": "2026-12-11T15:20:02.704886+00:00",
   "count": 61,
   "games": [
     {
@@ -1501,7 +1501,7 @@
       "year": 2027,
       "availability_date": "TBD",
       "availability_date_type": "tbd",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc7e0.jpg",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxdc.jpg",
       "screenshot_urls": [
         "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc13pdl.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13pdi.jpg",
@@ -1529,11 +1529,19 @@
       "name": "Star Wars: Knights of the Old Republic - Remake",
       "availability_date": "TBD",
       "availability_date_type": "tbd",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3swg.jpg",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxd0.jpg",
+      "screenshot_urls": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc178is.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc178in.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc178ip.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc178im.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc178io.jpg"
+      ],
       "developer": "Saber Interactive",
       "publisher": "Lucasfilm Games",
-      "description": "Star Wars: Knights of the Old Republic - Remake is a modernized recreation of BioWare's 2003 role-playing classic set 4,000 years before the events of the Star Wars films. Players create a Jedi character and navigate the sprawling galactic conflict between the Republic and the Sith Empire. Through choices, lightsaber combat, and Force pow...",
+      "description": "Rediscover Star Wars: Knights of the Old Republic Remake, rebuilt with all-new visuals and sound. Set four thousand years before the Galactic Empire, create your character and journey with iconic companions aboard the Ebon Hawk. To survive, you must master real-time action combat with tactical pause mechanics.",
       "genres": [
+        "Third-Person",
         "Role-Playing",
         "Adventure"
       ],
@@ -1541,10 +1549,14 @@
         "Single-Player"
       ],
       "game_style": [
+        "Action",
         "Fantasy",
-        "Sci-Fi"
+        "Sci-Fi",
+        "Stealth",
+        "Open World"
       ],
       "platforms": [
+        "Xbox Series X|S",
         "PC (Microsoft Windows)"
       ]
     },
