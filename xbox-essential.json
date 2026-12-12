@@ -8,7 +8,7 @@
     "ea_play": "https://gamescriptions.com/subscription/service/xbox_ea_play",
     "ubisoft_classics": "https://gamescriptions.com/subscription/service/xbox_ubisoft_classics"
   },
-  "updated_at": "2026-12-11T22:43:25.898682+00:00",
+  "updated_at": "2026-12-12T12:58:05.570579+00:00",
   "service_counts": {
     "essential": 73,
     "pc": 574,
@@ -188,7 +188,7 @@
       "description": "Xbox Game Pass Ultimate includes new games on day one, a library of 500+ games on Xbox console, PC, and supported devices, and the ability to stream games anywhere at our best quality. Check out the latest games on Game Pass Ultimate. What's leaving, upcoming releases, and a full list of titles!",
       "available_count": 652,
       "genre_counts": {
-        "Adventure": 422,
+        "Adventure": 421,
         "Indie": 197,
         "Shooter": 175,
         "Simulator": 169,
@@ -699,11 +699,6 @@
         {
           "name": "Spyro: A Realm Beyond",
           "year": 2027,
-          "date_label": "TBD",
-          "date_type": "tbd"
-        },
-        {
-          "name": "Star Wars: Knights of the Old Republic - Remake",
           "date_label": "TBD",
           "date_type": "tbd"
         },
@@ -4249,41 +4244,6 @@
           ],
           "game_style": [
             "Action"
-          ],
-          "platforms": [
-            "Xbox Series X|S",
-            "PC (Microsoft Windows)"
-          ],
-          "availability_date": "TBD",
-          "availability_date_type": "tbd"
-        },
-        {
-          "name": "Star Wars: Knights of the Old Republic - Remake",
-          "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxd0.jpg",
-          "screenshot_urls": [
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc178is.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc178in.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc178ip.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc178im.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc178io.jpg"
-          ],
-          "developer": "Saber Interactive",
-          "publisher": "Lucasfilm Games",
-          "description": "Rediscover Star Wars: Knights of the Old Republic Remake, rebuilt with all-new visuals and sound. Set four thousand years before the Galactic Empire, create your character and journey with iconic companions aboard the Ebon Hawk. To survive, you must master real-time action combat with tactical pause mechanics.",
-          "genres": [
-            "Third-Person",
-            "Role-Playing",
-            "Adventure"
-          ],
-          "game_modes": [
-            "Single-Player"
-          ],
-          "game_style": [
-            "Action",
-            "Fantasy",
-            "Sci-Fi",
-            "Stealth",
-            "Open World"
           ],
           "platforms": [
             "Xbox Series X|S",
@@ -29283,6 +29243,7 @@
       },
       "release_date": "April 30th, 2026",
       "developer": "Nagai Industries",
+      "publisher": "Beep Japan",
       "description": "Inkonbini: One Store. Many Stories is a cozy slice-of-life game about running a small-town convenience store, inspired by early 1990s Japan. Meet regulars, stock shelves, and watch quiet, everyday moments turn into meaningful stories.",
       "plan_added_date_platforms": {
         "pc": {
