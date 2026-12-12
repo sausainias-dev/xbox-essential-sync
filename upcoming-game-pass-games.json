@@ -1,7 +1,7 @@
 {
   "source": "Subli.one Xbox Game Pass Ultimate",
-  "updated_at": "2026-12-11T15:20:02.704886+00:00",
-  "count": 61,
+  "updated_at": "2026-12-12T09:43:51.116808+00:00",
+  "count": 60,
   "games": [
     {
       "name": "Doki Doki Literature Club Plus!",
@@ -1163,23 +1163,26 @@
       "availability_date_type": "tbd",
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7h68.jpg",
       "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scptpd.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scptpg.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scptpd.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scptpe.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scptpf.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scptpg.jpg"
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scptpf.jpg"
       ],
       "developer": "Feral Cat Den",
       "publisher": "Fellow Traveller",
       "description": "Nirvana Noir, the sequel to 2021's \"Genesis Noir,\" is a cosmic adventure beyond time and space. Become your own existential threat and put out the fires of eternity. Dual noir adventures beyond time and space; one where the Big Bang was never fired, the other an explosion of color and sin.",
       "genres": [
         "Third-Person",
+        "Point-and-Click",
         "Adventure",
         "Indie"
       ],
       "game_modes": [
         "Single-Player"
       ],
-      "game_style": [],
+      "game_style": [
+        "Mystery"
+      ],
       "platforms": [
         "Xbox Series X|S",
         "PC (Microsoft Windows)"
@@ -1519,41 +1522,6 @@
       ],
       "game_style": [
         "Action"
-      ],
-      "platforms": [
-        "Xbox Series X|S",
-        "PC (Microsoft Windows)"
-      ]
-    },
-    {
-      "name": "Star Wars: Knights of the Old Republic - Remake",
-      "availability_date": "TBD",
-      "availability_date_type": "tbd",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxd0.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc178is.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc178in.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc178ip.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc178im.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc178io.jpg"
-      ],
-      "developer": "Saber Interactive",
-      "publisher": "Lucasfilm Games",
-      "description": "Rediscover Star Wars: Knights of the Old Republic Remake, rebuilt with all-new visuals and sound. Set four thousand years before the Galactic Empire, create your character and journey with iconic companions aboard the Ebon Hawk. To survive, you must master real-time action combat with tactical pause mechanics.",
-      "genres": [
-        "Third-Person",
-        "Role-Playing",
-        "Adventure"
-      ],
-      "game_modes": [
-        "Single-Player"
-      ],
-      "game_style": [
-        "Action",
-        "Fantasy",
-        "Sci-Fi",
-        "Stealth",
-        "Open World"
       ],
       "platforms": [
         "Xbox Series X|S",
