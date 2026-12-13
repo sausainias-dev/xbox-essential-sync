@@ -1,6 +1,6 @@
 {
   "source": "Subli.one Xbox Game Pass Ultimate",
-  "updated_at": "2026-12-13T04:37:45.181700+00:00",
+  "updated_at": "2026-12-13T21:52:49.965942+00:00",
   "count": 60,
   "games": [
     {
@@ -38,103 +38,6 @@
         "Romance"
       ],
       "platforms": [
-        "Xbox One",
-        "PC (Microsoft Windows)"
-      ]
-    },
-    {
-      "name": "Snap & Grab",
-      "year": 2026,
-      "availability_date": "TBD",
-      "availability_date_type": "tbd",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9xi4.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scx9pg.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scx9pf.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scx9pe.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scx9ph.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scx9pc.jpg"
-      ],
-      "playtime_category": "Tight Campaign",
-      "playtime_hours": "6-9 Hours",
-      "release_date": "April 24th, 2026",
-      "developer": "No Goblin",
-      "description": "Do crimes using only your camera and your crew! In Snap & Grab, any photo you take could be the key to cool crime success. Travel to exotic sandbox locations, photograph treasures and reveal threats, then combine your photos in unique ways to create a rad heist plan.",
-      "genres": [
-        "Third-Person",
-        "Strategy",
-        "Adventure",
-        "Indie"
-      ],
-      "game_modes": [
-        "Single-Player"
-      ],
-      "game_style": [
-        "Action"
-      ],
-      "platforms": [
-        "PC (Microsoft Windows)"
-      ]
-    },
-    {
-      "name": "What Goes Up",
-      "year": 2026,
-      "availability_date": "TBD",
-      "availability_date_type": "tbd",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocryr.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc14z9z.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14z9n.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14z9o.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14z9p.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14z9q.jpg"
-      ],
-      "description": "A chaotic co-op physics-building game where you stack, balance and jury rig gigantic junk towers to ridiculous heights for collection using the power of grav guns and friendship before the clock runs out",
-      "genres": [
-        "Third-Person",
-        "Puzzle"
-      ],
-      "game_modes": [
-        "Single-Player",
-        "Multiplayer",
-        "Co-Op"
-      ],
-      "game_style": [],
-      "platforms": [
-        "Xbox Series X|S",
-        "PC (Microsoft Windows)"
-      ]
-    },
-    {
-      "name": "Wildekin",
-      "year": 2026,
-      "availability_date": "TBD",
-      "availability_date_type": "tbd",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coabgi.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scyntp.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyntq.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyntr.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scynts.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyntt.jpg"
-      ],
-      "description": "Wildekin is a 3D pixel-art adventure where up to 4 friends can build, explore, survive and thrive—or at least try to before some creature tries to turn you into a light snack!",
-      "genres": [
-        "Isometric",
-        "Adventure",
-        "Indie"
-      ],
-      "game_modes": [
-        "Single-Player",
-        "Multiplayer",
-        "Co-Op"
-      ],
-      "game_style": [
-        "Action",
-        "Survival"
-      ],
-      "platforms": [
-        "Xbox Series X|S",
         "Xbox One",
         "PC (Microsoft Windows)"
       ]
@@ -1471,6 +1374,40 @@
       ]
     },
     {
+      "name": "Snap & Grab",
+      "year": 2026,
+      "availability_date": "TBD",
+      "availability_date_type": "tbd",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9xi4.jpg",
+      "screenshot_urls": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scx9pg.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scx9pf.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scx9pe.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scx9ph.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scx9pc.jpg"
+      ],
+      "playtime_category": "Tight Campaign",
+      "playtime_hours": "6-9 Hours",
+      "release_date": "April 24th, 2026",
+      "developer": "No Goblin",
+      "description": "Do crimes using only your camera and your crew! In Snap & Grab, any photo you take could be the key to cool crime success. Travel to exotic sandbox locations, photograph treasures and reveal threats, then combine your photos in unique ways to create a rad heist plan.",
+      "genres": [
+        "Third-Person",
+        "Strategy",
+        "Adventure",
+        "Indie"
+      ],
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action"
+      ],
+      "platforms": [
+        "PC (Microsoft Windows)"
+      ]
+    },
+    {
       "name": "Son of Thanjai",
       "year": 2027,
       "availability_date": "TBD",
@@ -1767,6 +1704,69 @@
       ],
       "game_style": [],
       "platforms": [
+        "Xbox One",
+        "PC (Microsoft Windows)"
+      ]
+    },
+    {
+      "name": "What Goes Up",
+      "year": 2026,
+      "availability_date": "TBD",
+      "availability_date_type": "tbd",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocryr.jpg",
+      "screenshot_urls": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc14z9z.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14z9n.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14z9o.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14z9p.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14z9q.jpg"
+      ],
+      "description": "A chaotic co-op physics-building game where you stack, balance and jury rig gigantic junk towers to ridiculous heights for collection using the power of grav guns and friendship before the clock runs out",
+      "genres": [
+        "Third-Person",
+        "Puzzle"
+      ],
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [],
+      "platforms": [
+        "Xbox Series X|S",
+        "PC (Microsoft Windows)"
+      ]
+    },
+    {
+      "name": "Wildekin",
+      "year": 2026,
+      "availability_date": "TBD",
+      "availability_date_type": "tbd",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coabgi.jpg",
+      "screenshot_urls": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scyntp.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyntq.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyntr.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scynts.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyntt.jpg"
+      ],
+      "description": "Wildekin is a 3D pixel-art adventure where up to 4 friends can build, explore, survive and thrive—or at least try to before some creature tries to turn you into a light snack!",
+      "genres": [
+        "Isometric",
+        "Adventure",
+        "Indie"
+      ],
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Survival"
+      ],
+      "platforms": [
+        "Xbox Series X|S",
         "Xbox One",
         "PC (Microsoft Windows)"
       ]
