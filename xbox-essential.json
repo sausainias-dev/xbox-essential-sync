@@ -8,7 +8,7 @@
     "ea_play": "https://gamescriptions.com/subscription/service/xbox_ea_play",
     "ubisoft_classics": "https://gamescriptions.com/subscription/service/xbox_ubisoft_classics"
   },
-  "updated_at": "2026-12-12T12:58:05.570579+00:00",
+  "updated_at": "2026-12-13T07:18:50.661208+00:00",
   "service_counts": {
     "essential": 73,
     "pc": 574,
@@ -5014,10 +5014,10 @@
       "community_rating_count": 3,
       "community_total": 12,
       "community_status_counts": {
-        "completed": 7,
+        "completed": 6,
         "queued": 3,
-        "abandoned": 1,
-        "interested": 1
+        "interested": 2,
+        "abandoned": 1
       },
       "release_date": "March 23rd, 2018",
       "developer": "Hazelight Studios",
@@ -5084,10 +5084,10 @@
       ],
       "playtime_category": "Grand Saga",
       "playtime_hours": "60-89 Hours",
-      "community_total": 7,
+      "community_total": 8,
       "community_status_counts": {
         "interested": 4,
-        "queued": 2,
+        "queued": 3,
         "no_interest": 1
       },
       "release_date": "July 22nd, 2025",
@@ -5445,10 +5445,10 @@
       ],
       "playtime_category": "Massive Odyssey",
       "playtime_hours": "90-119 Hours",
-      "community_total": 8,
+      "community_total": 7,
       "community_status_counts": {
-        "queued": 3,
         "no_interest": 3,
+        "queued": 2,
         "completed": 1,
         "interested": 1
       },
@@ -5534,10 +5534,10 @@
       ],
       "playtime_category": "Lengthy Expedition",
       "playtime_hours": "40-59 Hours",
-      "community_total": 5,
+      "community_total": 4,
       "community_status_counts": {
-        "queued": 2,
         "no_interest": 2,
+        "queued": 1,
         "completed": 1
       },
       "release_date": "October 15th, 2020",
@@ -5708,11 +5708,11 @@
       ],
       "playtime_category": "Lengthy Expedition",
       "playtime_hours": "40-59 Hours",
-      "community_total": 6,
+      "community_total": 5,
       "community_status_counts": {
-        "queued": 2,
         "completed": 2,
-        "no_interest": 2
+        "no_interest": 2,
+        "queued": 1
       },
       "release_date": "February 20th, 2018",
       "developer": "Tantalus Media",
@@ -5980,10 +5980,9 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sceeq5.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmrof.jpg"
       ],
-      "community_total": 6,
+      "community_total": 5,
       "community_status_counts": {
         "no_interest": 2,
-        "queued": 1,
         "completed": 1,
         "abandoned": 1,
         "interested": 1
@@ -6073,10 +6072,10 @@
       ],
       "playtime_category": "Solid Campaign",
       "playtime_hours": "15-24 Hours",
-      "community_total": 6,
+      "community_total": 5,
       "community_status_counts": {
         "no_interest": 3,
-        "queued": 2,
+        "queued": 1,
         "abandoned": 1
       },
       "release_date": "November 30th, 1997",
@@ -6165,9 +6164,9 @@
       "community_rating": 4.0,
       "community_sentiment": "Very Positive",
       "community_rating_count": 1,
-      "community_total": 12,
+      "community_total": 11,
       "community_status_counts": {
-        "queued": 4,
+        "queued": 3,
         "abandoned": 3,
         "no_interest": 3,
         "completed": 1,
@@ -6259,10 +6258,10 @@
       ],
       "playtime_category": "Solid Campaign",
       "playtime_hours": "15-24 Hours",
-      "community_total": 9,
+      "community_total": 8,
       "community_status_counts": {
-        "queued": 3,
         "interested": 3,
+        "queued": 2,
         "abandoned": 2,
         "no_interest": 1
       },
@@ -6673,12 +6672,11 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/lzmrdnhiofonnoffki5w.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc6vn8.jpg"
       ],
-      "community_total": 7,
+      "community_total": 6,
       "community_status_counts": {
         "interested": 2,
         "no_interest": 2,
         "playing": 1,
-        "queued": 1,
         "abandoned": 1
       },
       "release_date": "August 27th, 2017",
@@ -6888,11 +6886,11 @@
       ],
       "playtime_category": "Hearty Journey",
       "playtime_hours": "25-39 Hours",
-      "community_total": 7,
+      "community_total": 6,
       "community_status_counts": {
         "no_interest": 3,
-        "queued": 2,
-        "interested": 2
+        "interested": 2,
+        "queued": 1
       },
       "release_date": "June 28th, 2002",
       "developer": "Arkane Studios",
@@ -7215,9 +7213,9 @@
       "community_rating": 3.0,
       "community_sentiment": "Mostly Positive",
       "community_rating_count": 1,
-      "community_total": 10,
+      "community_total": 9,
       "community_status_counts": {
-        "queued": 3,
+        "queued": 2,
         "completed": 2,
         "abandoned": 2,
         "interested": 2,
@@ -7282,10 +7280,10 @@
       "community_rating": 3.5,
       "community_sentiment": "Mostly Positive",
       "community_rating_count": 1,
-      "community_total": 9,
+      "community_total": 8,
       "community_status_counts": {
-        "queued": 3,
         "interested": 3,
+        "queued": 2,
         "completed": 2,
         "no_interest": 1
       },
@@ -7347,11 +7345,11 @@
       "community_rating": 3.5,
       "community_sentiment": "Mostly Positive",
       "community_rating_count": 1,
-      "community_total": 10,
+      "community_total": 9,
       "community_status_counts": {
-        "queued": 3,
         "completed": 3,
         "interested": 3,
+        "queued": 2,
         "no_interest": 1
       },
       "release_date": "February 9th, 2016",
@@ -7415,9 +7413,9 @@
       "community_rating": 4.3,
       "community_sentiment": "Very Positive",
       "community_rating_count": 3,
-      "community_total": 12,
+      "community_total": 11,
       "community_status_counts": {
-        "completed": 6,
+        "completed": 5,
         "queued": 3,
         "interested": 2,
         "abandoned": 1
@@ -7556,8 +7554,8 @@
       "community_total": 20,
       "community_status_counts": {
         "completed": 10,
-        "queued": 5,
-        "interested": 3,
+        "queued": 4,
+        "interested": 4,
         "abandoned": 2
       },
       "release_date": "October 29th, 2013",
@@ -7795,8 +7793,8 @@
       "community_total": 28,
       "community_status_counts": {
         "completed": 15,
-        "queued": 6,
-        "abandoned": 3,
+        "queued": 5,
+        "abandoned": 4,
         "playing": 2,
         "interested": 2
       },
@@ -7888,9 +7886,9 @@
       "community_rating": 3.7,
       "community_sentiment": "Mostly Positive",
       "community_rating_count": 3,
-      "community_total": 9,
+      "community_total": 8,
       "community_status_counts": {
-        "queued": 4,
+        "queued": 3,
         "completed": 3,
         "interested": 2
       },
@@ -7958,9 +7956,9 @@
       "community_total": 14,
       "community_status_counts": {
         "completed": 8,
-        "queued": 4,
-        "abandoned": 1,
-        "interested": 1
+        "queued": 3,
+        "interested": 2,
+        "abandoned": 1
       },
       "release_date": "October 23rd, 2015",
       "developer": "Ubisoft Québec",
@@ -8027,8 +8025,8 @@
       "community_rating_count": 3,
       "community_total": 17,
       "community_status_counts": {
-        "completed": 9,
-        "queued": 5,
+        "completed": 10,
+        "queued": 4,
         "interested": 2,
         "playing": 1
       },
@@ -8106,9 +8104,9 @@
       "community_total": 27,
       "community_status_counts": {
         "completed": 10,
-        "queued": 6,
         "interested": 6,
-        "abandoned": 3,
+        "queued": 5,
+        "abandoned": 4,
         "playing": 2
       },
       "release_date": "November 10th, 2020",
@@ -8200,9 +8198,9 @@
       "community_rating": 2.5,
       "community_sentiment": "Mixed",
       "community_rating_count": 1,
-      "community_total": 10,
+      "community_total": 9,
       "community_status_counts": {
-        "queued": 4,
+        "queued": 3,
         "interested": 3,
         "completed": 2,
         "abandoned": 1
@@ -9280,10 +9278,10 @@
       "community_rating": 4.3,
       "community_sentiment": "Very Positive",
       "community_rating_count": 1,
-      "community_total": 14,
+      "community_total": 13,
       "community_status_counts": {
-        "queued": 5,
         "completed": 5,
+        "queued": 4,
         "interested": 3,
         "playing": 1
       },
@@ -9443,9 +9441,9 @@
       "community_rating": 3.5,
       "community_sentiment": "Mostly Positive",
       "community_rating_count": 1,
-      "community_total": 12,
+      "community_total": 11,
       "community_status_counts": {
-        "queued": 5,
+        "queued": 4,
         "completed": 2,
         "interested": 2,
         "no_interest": 2,
@@ -9534,9 +9532,9 @@
       "community_rating": 4.6,
       "community_sentiment": "Overwhelmingly Positive",
       "community_rating_count": 2,
-      "community_total": 11,
+      "community_total": 10,
       "community_status_counts": {
-        "completed": 8,
+        "completed": 7,
         "queued": 2,
         "no_interest": 1
       },
@@ -9829,8 +9827,8 @@
       "community_rating_count": 2,
       "community_total": 14,
       "community_status_counts": {
-        "queued": 4,
-        "completed": 4,
+        "completed": 5,
+        "queued": 3,
         "abandoned": 2,
         "interested": 2,
         "no_interest": 2
@@ -9987,11 +9985,10 @@
       "community_rating": 4.0,
       "community_sentiment": "Very Positive",
       "community_rating_count": 1,
-      "community_total": 6,
+      "community_total": 5,
       "community_status_counts": {
         "completed": 3,
-        "no_interest": 2,
-        "queued": 1
+        "no_interest": 2
       },
       "release_date": "August 20th, 2020",
       "developer": "Dlala Studios",
@@ -10426,12 +10423,12 @@
       ],
       "playtime_category": "Tight Campaign",
       "playtime_hours": "6-9 Hours",
-      "community_total": 10,
+      "community_total": 9,
       "community_status_counts": {
         "no_interest": 4,
-        "queued": 2,
         "completed": 2,
-        "abandoned": 2
+        "abandoned": 2,
+        "queued": 1
       },
       "release_date": "September 8th, 2020",
       "developer": "PHL Collective",
@@ -10601,9 +10598,9 @@
       "community_rating": 4.0,
       "community_sentiment": "Very Positive",
       "community_rating_count": 1,
-      "community_total": 3,
+      "community_total": 2,
       "community_status_counts": {
-        "queued": 2,
+        "queued": 1,
         "completed": 1
       },
       "release_date": "September 13th, 2016",
@@ -10750,9 +10747,9 @@
       "community_rating": 4.5,
       "community_sentiment": "Very Positive",
       "community_rating_count": 1,
-      "community_total": 3,
+      "community_total": 2,
       "community_status_counts": {
-        "queued": 2,
+        "queued": 1,
         "completed": 1
       },
       "release_date": "September 14th, 2016",
@@ -11516,11 +11513,11 @@
       ],
       "playtime_category": "Short & Sweet",
       "playtime_hours": "3-5 Hours",
-      "community_total": 11,
+      "community_total": 10,
       "community_status_counts": {
         "no_interest": 4,
-        "queued": 3,
         "completed": 3,
+        "queued": 2,
         "abandoned": 1
       },
       "release_date": "November 17th, 2023",
@@ -11793,11 +11790,10 @@
       "community_rating": 3.5,
       "community_sentiment": "Mostly Positive",
       "community_rating_count": 1,
-      "community_total": 7,
+      "community_total": 6,
       "community_status_counts": {
         "completed": 2,
         "interested": 2,
-        "queued": 1,
         "abandoned": 1,
         "no_interest": 1
       },
@@ -11980,10 +11976,10 @@
       "community_rating": 4.0,
       "community_sentiment": "Very Positive",
       "community_rating_count": 1,
-      "community_total": 6,
+      "community_total": 5,
       "community_status_counts": {
-        "queued": 2,
         "interested": 2,
+        "queued": 1,
         "completed": 1,
         "abandoned": 1
       },
@@ -12051,11 +12047,11 @@
       "community_rating": 4.0,
       "community_sentiment": "Very Positive",
       "community_rating_count": 1,
-      "community_total": 10,
+      "community_total": 9,
       "community_status_counts": {
         "interested": 4,
         "completed": 3,
-        "queued": 2,
+        "queued": 1,
         "no_interest": 1
       },
       "release_date": "December 28th, 2023",
@@ -12137,10 +12133,10 @@
       ],
       "playtime_category": "Solid Campaign",
       "playtime_hours": "15-24 Hours",
-      "community_total": 5,
+      "community_total": 4,
       "community_status_counts": {
-        "queued": 2,
         "playing": 1,
+        "queued": 1,
         "completed": 1,
         "no_interest": 1
       },
@@ -12480,12 +12476,11 @@
       "community_rating": 4.0,
       "community_sentiment": "Very Positive",
       "community_rating_count": 1,
-      "community_total": 8,
+      "community_total": 7,
       "community_status_counts": {
         "completed": 3,
         "interested": 2,
         "playing": 1,
-        "queued": 1,
         "abandoned": 1
       },
       "release_date": "October 25th, 2019",
@@ -12857,12 +12852,12 @@
       "community_rating": 4.5,
       "community_sentiment": "Very Positive",
       "community_rating_count": 3,
-      "community_total": 13,
+      "community_total": 12,
       "community_status_counts": {
         "completed": 6,
         "interested": 3,
-        "queued": 2,
         "playing": 1,
+        "queued": 1,
         "no_interest": 1
       },
       "release_date": "November 2nd, 2017",
@@ -13295,9 +13290,9 @@
       "community_rating": 3.0,
       "community_sentiment": "Mostly Positive",
       "community_rating_count": 1,
-      "community_total": 11,
+      "community_total": 10,
       "community_status_counts": {
-        "completed": 6,
+        "completed": 5,
         "interested": 3,
         "queued": 1,
         "no_interest": 1
@@ -13365,10 +13360,10 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc6lfp.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc6lfq.jpg"
       ],
-      "community_total": 5,
+      "community_total": 4,
       "community_status_counts": {
-        "queued": 2,
         "no_interest": 2,
+        "queued": 1,
         "interested": 1
       },
       "release_date": "June 8th, 2021",
@@ -13455,12 +13450,12 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/dwhwyahob4d4zsnjztmo.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/zlkrgd6re31fzznlqetg.jpg"
       ],
-      "community_total": 10,
+      "community_total": 9,
       "community_status_counts": {
         "no_interest": 4,
-        "queued": 2,
         "abandoned": 2,
-        "interested": 2
+        "interested": 2,
+        "queued": 1
       },
       "release_date": "March 10th, 2015",
       "developer": "Colossal Order",
@@ -13724,9 +13719,8 @@
       ],
       "playtime_category": "Tight Campaign",
       "playtime_hours": "6-9 Hours",
-      "community_total": 3,
+      "community_total": 2,
       "community_status_counts": {
-        "queued": 1,
         "completed": 1,
         "no_interest": 1
       },
@@ -13891,9 +13885,9 @@
       ],
       "playtime_category": "Lengthy Expedition",
       "playtime_hours": "40-59 Hours",
-      "community_total": 7,
+      "community_total": 6,
       "community_status_counts": {
-        "queued": 3,
+        "queued": 2,
         "no_interest": 2,
         "completed": 1,
         "interested": 1
@@ -14026,9 +14020,9 @@
       ],
       "playtime_category": "Grand Saga",
       "playtime_hours": "60-89 Hours",
-      "community_total": 2,
+      "community_total": 1,
       "community_status_counts": {
-        "queued": 2
+        "queued": 1
       },
       "release_date": "September 20th, 2022",
       "developer": "Weltenbauer. Software Entwicklung",
@@ -14112,9 +14106,9 @@
       "community_rating": 3.0,
       "community_sentiment": "Mostly Positive",
       "community_rating_count": 1,
-      "community_total": 4,
+      "community_total": 3,
       "community_status_counts": {
-        "queued": 2,
+        "queued": 1,
         "completed": 1,
         "interested": 1
       },
@@ -14201,12 +14195,12 @@
       "community_rating": 4.3,
       "community_sentiment": "Very Positive",
       "community_rating_count": 4,
-      "community_total": 17,
+      "community_total": 16,
       "community_status_counts": {
         "completed": 6,
         "interested": 4,
-        "queued": 3,
         "playing": 2,
+        "queued": 2,
         "abandoned": 2
       },
       "release_date": "August 27th, 2019",
@@ -14395,9 +14389,9 @@
       ],
       "playtime_category": "Focused Adventure",
       "playtime_hours": "10-14 Hours",
-      "community_total": 4,
+      "community_total": 3,
       "community_status_counts": {
-        "queued": 2,
+        "queued": 1,
         "interested": 1,
         "no_interest": 1
       },
@@ -14561,9 +14555,9 @@
       "community_rating": 3.8,
       "community_sentiment": "Mostly Positive",
       "community_rating_count": 2,
-      "community_total": 4,
+      "community_total": 3,
       "community_status_counts": {
-        "completed": 3,
+        "completed": 2,
         "abandoned": 1
       },
       "release_date": "October 19th, 2010",
@@ -14626,10 +14620,10 @@
       ],
       "playtime_category": "Tight Campaign",
       "playtime_hours": "6-9 Hours",
-      "community_total": 6,
+      "community_total": 5,
       "community_status_counts": {
-        "completed": 2,
         "queued": 1,
+        "completed": 1,
         "abandoned": 1,
         "interested": 1,
         "no_interest": 1
@@ -14902,9 +14896,9 @@
       ],
       "playtime_category": "Solid Campaign",
       "playtime_hours": "15-24 Hours",
-      "community_total": 7,
+      "community_total": 6,
       "community_status_counts": {
-        "queued": 3,
+        "queued": 2,
         "completed": 2,
         "playing": 1,
         "interested": 1
@@ -15308,9 +15302,9 @@
       "community_rating": 4.3,
       "community_sentiment": "Very Positive",
       "community_rating_count": 1,
-      "community_total": 15,
+      "community_total": 14,
       "community_status_counts": {
-        "completed": 5,
+        "completed": 4,
         "interested": 4,
         "queued": 3,
         "abandoned": 2,
@@ -15439,11 +15433,11 @@
       "community_rating": 5.0,
       "community_sentiment": "Overwhelmingly Positive",
       "community_rating_count": 1,
-      "community_total": 11,
+      "community_total": 10,
       "community_status_counts": {
         "completed": 5,
         "interested": 3,
-        "queued": 2,
+        "queued": 1,
         "no_interest": 1
       },
       "release_date": "February 19th, 2013",
@@ -15565,10 +15559,6 @@
       ],
       "playtime_category": "Lengthy Expedition",
       "playtime_hours": "40-59 Hours",
-      "community_total": 1,
-      "community_status_counts": {
-        "queued": 1
-      },
       "release_date": "June 17th, 2025",
       "developer": "Sassy Chap Games",
       "publisher": "Team17",
@@ -15736,12 +15726,11 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc6vle.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc6vlh.jpg"
       ],
-      "community_total": 7,
+      "community_total": 6,
       "community_status_counts": {
         "queued": 2,
         "interested": 2,
-        "no_interest": 2,
-        "completed": 1
+        "no_interest": 2
       },
       "release_date": "June 14th, 2016",
       "developer": "Behaviour Interactive",
@@ -15834,11 +15823,11 @@
       "community_rating": 4.6,
       "community_sentiment": "Overwhelmingly Positive",
       "community_rating_count": 3,
-      "community_total": 22,
+      "community_total": 21,
       "community_status_counts": {
         "interested": 8,
-        "queued": 6,
         "completed": 6,
+        "queued": 5,
         "abandoned": 1,
         "no_interest": 1
       },
@@ -16022,10 +16011,10 @@
       "community_rating": 4.5,
       "community_sentiment": "Very Positive",
       "community_rating_count": 2,
-      "community_total": 20,
+      "community_total": 19,
       "community_status_counts": {
-        "queued": 6,
         "completed": 6,
+        "queued": 5,
         "interested": 4,
         "no_interest": 2,
         "playing": 1,
@@ -16113,9 +16102,9 @@
       "community_rating": 4.3,
       "community_sentiment": "Very Positive",
       "community_rating_count": 2,
-      "community_total": 11,
+      "community_total": 10,
       "community_status_counts": {
-        "completed": 6,
+        "completed": 5,
         "interested": 2,
         "no_interest": 2,
         "queued": 1
@@ -16187,11 +16176,11 @@
       "community_rating": 3.4,
       "community_sentiment": "Mostly Positive",
       "community_rating_count": 2,
-      "community_total": 13,
+      "community_total": 12,
       "community_status_counts": {
         "completed": 4,
-        "queued": 3,
         "interested": 3,
+        "queued": 2,
         "no_interest": 2,
         "abandoned": 1
       },
@@ -16425,9 +16414,9 @@
       "community_rating": 4.7,
       "community_sentiment": "Overwhelmingly Positive",
       "community_rating_count": 4,
-      "community_total": 33,
+      "community_total": 32,
       "community_status_counts": {
-        "queued": 11,
+        "queued": 10,
         "interested": 10,
         "completed": 7,
         "playing": 4,
@@ -16519,11 +16508,11 @@
       "community_rating": 4.5,
       "community_sentiment": "Very Positive",
       "community_rating_count": 1,
-      "community_total": 10,
+      "community_total": 9,
       "community_status_counts": {
         "interested": 5,
         "completed": 3,
-        "queued": 2
+        "queued": 1
       },
       "release_date": "September 14th, 2021",
       "developer": "Arkane Studios",
@@ -16780,10 +16769,10 @@
       "community_rating": 4.5,
       "community_sentiment": "Very Positive",
       "community_rating_count": 1,
-      "community_total": 5,
+      "community_total": 4,
       "community_status_counts": {
-        "queued": 2,
         "no_interest": 2,
+        "queued": 1,
         "completed": 1
       },
       "release_date": "May 7th, 2019",
@@ -17412,11 +17401,11 @@
       "community_rating": 3.0,
       "community_sentiment": "Mostly Positive",
       "community_rating_count": 1,
-      "community_total": 8,
+      "community_total": 7,
       "community_status_counts": {
-        "queued": 2,
         "completed": 2,
         "abandoned": 2,
+        "queued": 1,
         "interested": 1,
         "no_interest": 1
       },
@@ -17504,9 +17493,9 @@
       ],
       "playtime_category": "Hearty Journey",
       "playtime_hours": "25-39 Hours",
-      "community_total": 5,
+      "community_total": 4,
       "community_status_counts": {
-        "queued": 2,
+        "queued": 1,
         "abandoned": 1,
         "interested": 1,
         "no_interest": 1
@@ -17962,10 +17951,10 @@
       ],
       "playtime_category": "Hearty Journey",
       "playtime_hours": "25-39 Hours",
-      "community_total": 5,
+      "community_total": 4,
       "community_status_counts": {
-        "queued": 2,
         "no_interest": 2,
+        "queued": 1,
         "abandoned": 1
       },
       "release_date": "November 15th, 2011",
@@ -18111,9 +18100,9 @@
       ],
       "playtime_category": "Focused Adventure",
       "playtime_hours": "10-14 Hours",
-      "community_total": 3,
+      "community_total": 2,
       "community_status_counts": {
-        "queued": 3
+        "queued": 2
       },
       "release_date": "September 27th, 2022",
       "developer": "Bippinbits",
@@ -18406,10 +18395,10 @@
       "community_rating": 5.0,
       "community_sentiment": "Overwhelmingly Positive",
       "community_rating_count": 1,
-      "community_total": 10,
+      "community_total": 9,
       "community_status_counts": {
         "no_interest": 4,
-        "queued": 3,
+        "queued": 2,
         "completed": 2,
         "interested": 1
       },
@@ -18480,10 +18469,10 @@
       "community_rating": 4.3,
       "community_sentiment": "Very Positive",
       "community_rating_count": 1,
-      "community_total": 16,
+      "community_total": 15,
       "community_status_counts": {
         "interested": 6,
-        "queued": 5,
+        "queued": 4,
         "completed": 3,
         "abandoned": 1,
         "no_interest": 1
@@ -18664,9 +18653,9 @@
       "community_rating": 3.0,
       "community_sentiment": "Mostly Positive",
       "community_rating_count": 1,
-      "community_total": 9,
+      "community_total": 8,
       "community_status_counts": {
-        "queued": 3,
+        "queued": 2,
         "completed": 2,
         "interested": 2,
         "abandoned": 1,
@@ -18739,12 +18728,11 @@
       "community_rating": 2.0,
       "community_sentiment": "Mostly Negative",
       "community_rating_count": 1,
-      "community_total": 10,
+      "community_total": 9,
       "community_status_counts": {
         "completed": 4,
         "interested": 3,
-        "abandoned": 2,
-        "queued": 1
+        "abandoned": 2
       },
       "release_date": "November 18th, 2014",
       "developer": "BioWare Edmonton",
@@ -18819,11 +18807,11 @@
       "community_rating": 3.0,
       "community_sentiment": "Mostly Positive",
       "community_rating_count": 2,
-      "community_total": 10,
+      "community_total": 9,
       "community_status_counts": {
         "completed": 3,
         "interested": 3,
-        "queued": 2,
+        "queued": 1,
         "abandoned": 1,
         "no_interest": 1
       },
@@ -18989,11 +18977,11 @@
       "community_rating": 3.0,
       "community_sentiment": "Mostly Positive",
       "community_rating_count": 1,
-      "community_total": 18,
+      "community_total": 17,
       "community_status_counts": {
         "interested": 9,
         "completed": 4,
-        "queued": 3,
+        "queued": 2,
         "abandoned": 1,
         "no_interest": 1
       },
@@ -19075,10 +19063,6 @@
       ],
       "playtime_category": "Focused Adventure",
       "playtime_hours": "10-14 Hours",
-      "community_total": 1,
-      "community_status_counts": {
-        "queued": 1
-      },
       "release_date": "May 5th, 2025",
       "developer": "Sleepy Mill Studio",
       "publisher": "The Arcade Crew",
@@ -19370,10 +19354,9 @@
       ],
       "playtime_category": "Solid Campaign",
       "playtime_hours": "15-24 Hours",
-      "community_total": 6,
+      "community_total": 5,
       "community_status_counts": {
         "no_interest": 3,
-        "queued": 1,
         "abandoned": 1,
         "interested": 1
       },
@@ -19792,10 +19775,10 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sclgx8.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sclgx9.jpg"
       ],
-      "community_total": 7,
+      "community_total": 6,
       "community_status_counts": {
         "no_interest": 5,
-        "queued": 2
+        "queued": 1
       },
       "release_date": "April 7th, 2023",
       "developer": "EA Orlando",
@@ -19928,11 +19911,11 @@
       "year": 2023,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co71e9.jpg",
       "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scof7e.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scof7f.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scof7g.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scof7f.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scof7h.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scof7i.jpg"
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scof7i.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scof7e.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scof7g.jpg"
       ],
       "playtime_category": "Focused Adventure",
       "playtime_hours": "10-14 Hours",
@@ -20457,11 +20440,11 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/zfx0hl9rbll4g1dnerzw.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/ek2bzursxpe4wgs2g6bi.jpg"
       ],
-      "community_total": 6,
+      "community_total": 5,
       "community_status_counts": {
         "no_interest": 3,
-        "completed": 2,
-        "queued": 1
+        "queued": 1,
+        "completed": 1
       },
       "release_date": "December 16th, 2014",
       "developer": "Frontier Developments",
@@ -20603,10 +20586,9 @@
       ],
       "playtime_category": "Focused Adventure",
       "playtime_hours": "10-14 Hours",
-      "community_total": 4,
+      "community_total": 3,
       "community_status_counts": {
-        "interested": 3,
-        "queued": 1
+        "interested": 3
       },
       "release_date": "October 19th, 2021",
       "developer": "Pine Studio",
@@ -20692,9 +20674,9 @@
       ],
       "playtime_category": "Focused Adventure",
       "playtime_hours": "10-14 Hours",
-      "community_total": 6,
+      "community_total": 5,
       "community_status_counts": {
-        "queued": 3,
+        "queued": 2,
         "abandoned": 1,
         "interested": 1,
         "no_interest": 1
@@ -21001,10 +20983,10 @@
       "community_rating": 3.5,
       "community_sentiment": "Mostly Positive",
       "community_rating_count": 1,
-      "community_total": 8,
+      "community_total": 7,
       "community_status_counts": {
         "interested": 3,
-        "queued": 2,
+        "queued": 1,
         "completed": 1,
         "abandoned": 1,
         "no_interest": 1
@@ -21151,11 +21133,11 @@
       "community_rating": 4.5,
       "community_sentiment": "Very Positive",
       "community_rating_count": 1,
-      "community_total": 8,
+      "community_total": 7,
       "community_status_counts": {
         "completed": 3,
-        "queued": 2,
         "interested": 2,
+        "queued": 1,
         "no_interest": 1
       },
       "release_date": "October 26th, 2010",
@@ -21218,10 +21200,9 @@
       ],
       "playtime_category": "Lengthy Expedition",
       "playtime_hours": "40-59 Hours",
-      "community_total": 5,
+      "community_total": 4,
       "community_status_counts": {
         "no_interest": 3,
-        "completed": 1,
         "interested": 1
       },
       "release_date": "October 29th, 1998",
@@ -21310,9 +21291,9 @@
       "community_rating": 4.2,
       "community_sentiment": "Very Positive",
       "community_rating_count": 3,
-      "community_total": 11,
+      "community_total": 10,
       "community_status_counts": {
-        "completed": 5,
+        "completed": 4,
         "interested": 2,
         "no_interest": 2,
         "playing": 1,
@@ -21504,12 +21485,12 @@
       "community_rating": 3.3,
       "community_sentiment": "Mostly Positive",
       "community_rating_count": 2,
-      "community_total": 11,
+      "community_total": 10,
       "community_status_counts": {
         "interested": 4,
         "queued": 2,
-        "completed": 2,
         "abandoned": 2,
+        "completed": 1,
         "no_interest": 1
       },
       "release_date": "November 14th, 2018",
@@ -21598,10 +21579,9 @@
       ],
       "playtime_category": "Lengthy Expedition",
       "playtime_hours": "40-59 Hours",
-      "community_total": 5,
+      "community_total": 4,
       "community_status_counts": {
         "no_interest": 3,
-        "completed": 1,
         "interested": 1
       },
       "release_date": "March 15th, 2001",
@@ -21963,10 +21943,10 @@
       "community_rating": 4.5,
       "community_sentiment": "Very Positive",
       "community_rating_count": 2,
-      "community_total": 15,
+      "community_total": 14,
       "community_status_counts": {
         "completed": 8,
-        "queued": 4,
+        "queued": 3,
         "interested": 2,
         "abandoned": 1
       },
@@ -22175,8 +22155,8 @@
       "community_rating_count": 4,
       "community_total": 19,
       "community_status_counts": {
-        "queued": 7,
-        "completed": 6,
+        "completed": 7,
+        "queued": 6,
         "interested": 4,
         "abandoned": 1,
         "no_interest": 1
@@ -22276,10 +22256,10 @@
       "community_rating": 3.5,
       "community_sentiment": "Mostly Positive",
       "community_rating_count": 1,
-      "community_total": 13,
+      "community_total": 12,
       "community_status_counts": {
         "completed": 6,
-        "queued": 4,
+        "queued": 3,
         "interested": 2,
         "no_interest": 1
       },
@@ -22369,10 +22349,10 @@
       ],
       "playtime_category": "Hearty Journey",
       "playtime_hours": "25-39 Hours",
-      "community_total": 12,
+      "community_total": 11,
       "community_status_counts": {
         "completed": 5,
-        "queued": 4,
+        "queued": 3,
         "interested": 3
       },
       "release_date": "February 23rd, 2016",
@@ -22612,9 +22592,9 @@
       "community_rating": 2.5,
       "community_sentiment": "Mixed",
       "community_rating_count": 1,
-      "community_total": 5,
+      "community_total": 4,
       "community_status_counts": {
-        "queued": 3,
+        "queued": 2,
         "abandoned": 1,
         "no_interest": 1
       },
@@ -22725,9 +22705,9 @@
       ],
       "playtime_category": "Short & Sweet",
       "playtime_hours": "3-5 Hours",
-      "community_total": 3,
+      "community_total": 2,
       "community_status_counts": {
-        "queued": 2,
+        "queued": 1,
         "no_interest": 1
       },
       "release_date": "February 6th, 2006",
@@ -22862,9 +22842,8 @@
       "community_rating": 4.0,
       "community_sentiment": "Very Positive",
       "community_rating_count": 1,
-      "community_total": 3,
+      "community_total": 2,
       "community_status_counts": {
-        "queued": 1,
         "completed": 1,
         "no_interest": 1
       },
@@ -22949,9 +22928,8 @@
       ],
       "playtime_category": "Solid Campaign",
       "playtime_hours": "15-24 Hours",
-      "community_total": 3,
+      "community_total": 2,
       "community_status_counts": {
-        "queued": 1,
         "completed": 1,
         "no_interest": 1
       },
@@ -23036,9 +23014,8 @@
       ],
       "playtime_category": "Hearty Journey",
       "playtime_hours": "25-39 Hours",
-      "community_total": 2,
+      "community_total": 1,
       "community_status_counts": {
-        "queued": 1,
         "interested": 1
       },
       "release_date": "July 28th, 2021",
@@ -23120,9 +23097,8 @@
       ],
       "playtime_category": "Solid Campaign",
       "playtime_hours": "15-24 Hours",
-      "community_total": 2,
+      "community_total": 1,
       "community_status_counts": {
-        "queued": 1,
         "interested": 1
       },
       "release_date": "September 8th, 2021",
@@ -23766,9 +23742,9 @@
       ],
       "playtime_category": "Tight Campaign",
       "playtime_hours": "6-9 Hours",
-      "community_total": 10,
+      "community_total": 9,
       "community_status_counts": {
-        "queued": 4,
+        "queued": 3,
         "abandoned": 2,
         "no_interest": 2,
         "completed": 1,
@@ -24519,9 +24495,8 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/rkt3sfweayufigznbaax.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/oyjfhbfbknokamq2e2wg.jpg"
       ],
-      "community_total": 4,
+      "community_total": 3,
       "community_status_counts": {
-        "queued": 1,
         "completed": 1,
         "interested": 1,
         "no_interest": 1
@@ -24620,10 +24595,10 @@
       "community_rating": 4.8,
       "community_sentiment": "Overwhelmingly Positive",
       "community_rating_count": 2,
-      "community_total": 11,
+      "community_total": 10,
       "community_status_counts": {
         "completed": 5,
-        "queued": 4,
+        "queued": 3,
         "interested": 2
       },
       "release_date": "September 9th, 2019",
@@ -25424,9 +25399,9 @@
       "community_rating": 4.0,
       "community_sentiment": "Very Positive",
       "community_rating_count": 1,
-      "community_total": 5,
+      "community_total": 4,
       "community_status_counts": {
-        "queued": 2,
+        "queued": 1,
         "completed": 1,
         "abandoned": 1,
         "no_interest": 1
@@ -25517,11 +25492,10 @@
       "community_rating": 3.5,
       "community_sentiment": "Mostly Positive",
       "community_rating_count": 2,
-      "community_total": 6,
+      "community_total": 5,
       "community_status_counts": {
         "completed": 2,
         "interested": 2,
-        "queued": 1,
         "no_interest": 1
       },
       "release_date": "March 11th, 2021",
@@ -25667,12 +25641,12 @@
       "community_rating": 3.5,
       "community_sentiment": "Mostly Positive",
       "community_rating_count": 2,
-      "community_total": 11,
+      "community_total": 10,
       "community_status_counts": {
         "completed": 5,
-        "queued": 2,
         "interested": 2,
         "playing": 1,
+        "queued": 1,
         "abandoned": 1
       },
       "release_date": "March 24th, 2022",
@@ -25973,10 +25947,9 @@
       ],
       "playtime_category": "Focused Adventure",
       "playtime_hours": "10-14 Hours",
-      "community_total": 5,
+      "community_total": 4,
       "community_status_counts": {
         "no_interest": 2,
-        "queued": 1,
         "abandoned": 1,
         "interested": 1
       },
@@ -26261,10 +26234,10 @@
       "community_rating": 5.0,
       "community_sentiment": "Overwhelmingly Positive",
       "community_rating_count": 2,
-      "community_total": 9,
+      "community_total": 8,
       "community_status_counts": {
-        "queued": 3,
         "completed": 3,
+        "queued": 2,
         "interested": 2,
         "playing": 1
       },
@@ -26975,9 +26948,9 @@
       "community_rating": 3.0,
       "community_sentiment": "Mostly Positive",
       "community_rating_count": 1,
-      "community_total": 5,
+      "community_total": 4,
       "community_status_counts": {
-        "completed": 3,
+        "completed": 2,
         "interested": 1,
         "no_interest": 1
       },
@@ -27069,9 +27042,9 @@
       "community_rating": 2.5,
       "community_sentiment": "Mixed",
       "community_rating_count": 1,
-      "community_total": 5,
+      "community_total": 4,
       "community_status_counts": {
-        "completed": 3,
+        "completed": 2,
         "interested": 1,
         "no_interest": 1
       },
@@ -27161,10 +27134,10 @@
       "community_rating": 4.5,
       "community_sentiment": "Very Positive",
       "community_rating_count": 1,
-      "community_total": 9,
+      "community_total": 8,
       "community_status_counts": {
-        "completed": 3,
         "interested": 3,
+        "completed": 2,
         "abandoned": 2,
         "playing": 1
       },
@@ -27538,9 +27511,9 @@
       "community_rating": 4.3,
       "community_sentiment": "Very Positive",
       "community_rating_count": 2,
-      "community_total": 13,
+      "community_total": 12,
       "community_status_counts": {
-        "queued": 6,
+        "queued": 5,
         "completed": 4,
         "abandoned": 2,
         "interested": 1
@@ -27720,9 +27693,8 @@
       ],
       "playtime_category": "Hearty Journey",
       "playtime_hours": "25-39 Hours",
-      "community_total": 4,
+      "community_total": 3,
       "community_status_counts": {
-        "queued": 1,
         "completed": 1,
         "abandoned": 1,
         "interested": 1
@@ -27932,9 +27904,8 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc91xk.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc8xf1.jpg"
       ],
-      "community_total": 3,
+      "community_total": 2,
       "community_status_counts": {
-        "queued": 1,
         "interested": 1,
         "no_interest": 1
       },
@@ -28000,10 +27971,10 @@
       "community_rating": 4.3,
       "community_sentiment": "Very Positive",
       "community_rating_count": 3,
-      "community_total": 14,
+      "community_total": 13,
       "community_status_counts": {
         "completed": 5,
-        "queued": 4,
+        "queued": 3,
         "abandoned": 2,
         "interested": 2,
         "playing": 1
@@ -28094,12 +28065,12 @@
       "community_rating": 4.0,
       "community_sentiment": "Very Positive",
       "community_rating_count": 2,
-      "community_total": 12,
+      "community_total": 11,
       "community_status_counts": {
         "completed": 5,
         "interested": 4,
-        "queued": 2,
-        "playing": 1
+        "playing": 1,
+        "queued": 1
       },
       "release_date": "December 13th, 2022",
       "developer": "Squanch Games",
@@ -28277,12 +28248,12 @@
       "community_rating": 4.0,
       "community_sentiment": "Very Positive",
       "community_rating_count": 7,
-      "community_total": 30,
+      "community_total": 29,
       "community_status_counts": {
         "completed": 8,
         "interested": 8,
         "playing": 7,
-        "queued": 6,
+        "queued": 5,
         "abandoned": 1
       },
       "release_date": "February 10th, 2023",
@@ -28348,11 +28319,11 @@
       "community_rating": 4.8,
       "community_sentiment": "Overwhelmingly Positive",
       "community_rating_count": 2,
-      "community_total": 23,
+      "community_total": 22,
       "community_status_counts": {
         "interested": 7,
-        "queued": 6,
         "completed": 6,
+        "queued": 5,
         "abandoned": 3,
         "playing": 1
       },
@@ -28960,10 +28931,10 @@
       "community_rating": 3.5,
       "community_sentiment": "Mostly Positive",
       "community_rating_count": 1,
-      "community_total": 6,
+      "community_total": 5,
       "community_status_counts": {
-        "queued": 2,
         "playing": 1,
+        "queued": 1,
         "completed": 1,
         "interested": 1,
         "no_interest": 1
@@ -29146,9 +29117,9 @@
       "community_rating": 3.8,
       "community_sentiment": "Very Positive",
       "community_rating_count": 3,
-      "community_total": 8,
+      "community_total": 7,
       "community_status_counts": {
-        "queued": 3,
+        "queued": 2,
         "completed": 2,
         "interested": 2,
         "no_interest": 1
@@ -29325,10 +29296,10 @@
       ],
       "playtime_category": "Solid Campaign",
       "playtime_hours": "15-24 Hours",
-      "community_total": 6,
+      "community_total": 5,
       "community_status_counts": {
-        "queued": 2,
         "interested": 2,
+        "queued": 1,
         "abandoned": 1,
         "no_interest": 1
       },
@@ -29423,9 +29394,9 @@
       "community_rating": 4.2,
       "community_sentiment": "Very Positive",
       "community_rating_count": 3,
-      "community_total": 12,
+      "community_total": 11,
       "community_status_counts": {
-        "completed": 7,
+        "completed": 6,
         "interested": 4,
         "no_interest": 1
       },
@@ -29513,9 +29484,9 @@
       ],
       "playtime_category": "Tight Campaign",
       "playtime_hours": "6-9 Hours",
-      "community_total": 2,
+      "community_total": 1,
       "community_status_counts": {
-        "queued": 2
+        "queued": 1
       },
       "release_date": "June 22nd, 2011",
       "developer": "Double Fine Productions",
@@ -29580,9 +29551,9 @@
       "community_rating": 4.5,
       "community_sentiment": "Very Positive",
       "community_rating_count": 2,
-      "community_total": 15,
+      "community_total": 14,
       "community_status_counts": {
-        "completed": 7,
+        "completed": 6,
         "interested": 3,
         "queued": 2,
         "playing": 1,
@@ -29664,10 +29635,10 @@
       ],
       "playtime_category": "Hearty Journey",
       "playtime_hours": "25-39 Hours",
-      "community_total": 5,
+      "community_total": 4,
       "community_status_counts": {
-        "queued": 2,
         "no_interest": 2,
+        "queued": 1,
         "abandoned": 1
       },
       "release_date": "February 27th, 2007",
@@ -30445,9 +30416,8 @@
       "community_rating": 4.0,
       "community_sentiment": "Very Positive",
       "community_rating_count": 1,
-      "community_total": 2,
+      "community_total": 1,
       "community_status_counts": {
-        "queued": 1,
         "completed": 1
       },
       "release_date": "November 22nd, 2013",
@@ -30881,11 +30851,11 @@
       "community_rating": 4.5,
       "community_sentiment": "Very Positive",
       "community_rating_count": 1,
-      "community_total": 6,
+      "community_total": 5,
       "community_status_counts": {
-        "queued": 2,
         "interested": 2,
         "playing": 1,
+        "queued": 1,
         "completed": 1
       },
       "release_date": "December 11th, 2018",
@@ -31278,9 +31248,9 @@
       ],
       "playtime_category": "Hearty Journey",
       "playtime_hours": "25-39 Hours",
-      "community_total": 5,
+      "community_total": 4,
       "community_status_counts": {
-        "queued": 4,
+        "queued": 3,
         "abandoned": 1
       },
       "release_date": "February 21st, 2025",
@@ -31371,9 +31341,9 @@
       "community_rating": 4.2,
       "community_sentiment": "Very Positive",
       "community_rating_count": 3,
-      "community_total": 11,
+      "community_total": 10,
       "community_status_counts": {
-        "completed": 6,
+        "completed": 5,
         "interested": 4,
         "queued": 1
       },
@@ -31560,11 +31530,11 @@
       "community_rating": 4.0,
       "community_sentiment": "Very Positive",
       "community_rating_count": 2,
-      "community_total": 10,
+      "community_total": 9,
       "community_status_counts": {
-        "queued": 3,
         "completed": 3,
         "interested": 3,
+        "queued": 2,
         "no_interest": 1
       },
       "release_date": "April 28th, 2017",
@@ -31630,11 +31600,11 @@
       "community_rating": 3.5,
       "community_sentiment": "Mostly Positive",
       "community_rating_count": 1,
-      "community_total": 7,
+      "community_total": 6,
       "community_status_counts": {
-        "queued": 2,
         "completed": 2,
         "abandoned": 2,
+        "queued": 1,
         "interested": 1
       },
       "release_date": "September 10th, 2021",
@@ -32344,9 +32314,9 @@
       "community_rating": 3.8,
       "community_sentiment": "Very Positive",
       "community_rating_count": 3,
-      "community_total": 11,
+      "community_total": 10,
       "community_status_counts": {
-        "completed": 6,
+        "completed": 5,
         "queued": 2,
         "no_interest": 2,
         "abandoned": 1
@@ -32408,10 +32378,10 @@
       "community_rating": 4.5,
       "community_sentiment": "Very Positive",
       "community_rating_count": 3,
-      "community_total": 9,
+      "community_total": 8,
       "community_status_counts": {
         "completed": 5,
-        "queued": 3,
+        "queued": 2,
         "no_interest": 1
       },
       "release_date": "January 26th, 2010",
@@ -32474,10 +32444,10 @@
       "community_rating": 3.9,
       "community_sentiment": "Very Positive",
       "community_rating_count": 3,
-      "community_total": 9,
+      "community_total": 8,
       "community_status_counts": {
         "completed": 4,
-        "queued": 3,
+        "queued": 2,
         "no_interest": 2
       },
       "release_date": "March 6th, 2012",
@@ -32547,10 +32517,10 @@
       "community_rating": 4.5,
       "community_sentiment": "Very Positive",
       "community_rating_count": 5,
-      "community_total": 16,
+      "community_total": 15,
       "community_status_counts": {
         "completed": 8,
-        "queued": 4,
+        "queued": 3,
         "interested": 3,
         "no_interest": 1
       },
@@ -32727,9 +32697,8 @@
       ],
       "playtime_category": "Solid Campaign",
       "playtime_hours": "15-24 Hours",
-      "community_total": 2,
+      "community_total": 1,
       "community_status_counts": {
-        "queued": 1,
         "abandoned": 1
       },
       "release_date": "June 1st, 2015",
@@ -32813,9 +32782,8 @@
       "community_rating": 4.5,
       "community_sentiment": "Very Positive",
       "community_rating_count": 1,
-      "community_total": 3,
+      "community_total": 2,
       "community_status_counts": {
-        "queued": 1,
         "completed": 1,
         "interested": 1
       },
@@ -32993,9 +32961,9 @@
       ],
       "playtime_category": "Grand Saga",
       "playtime_hours": "60-89 Hours",
-      "community_total": 4,
+      "community_total": 3,
       "community_status_counts": {
-        "queued": 2,
+        "queued": 1,
         "abandoned": 1,
         "no_interest": 1
       },
@@ -33079,9 +33047,9 @@
       "community_rating": 3.0,
       "community_sentiment": "Mostly Positive",
       "community_rating_count": 1,
-      "community_total": 6,
+      "community_total": 5,
       "community_status_counts": {
-        "completed": 3,
+        "completed": 2,
         "no_interest": 2,
         "queued": 1
       },
@@ -34019,9 +33987,9 @@
       "community_rating": 5.0,
       "community_sentiment": "Overwhelmingly Positive",
       "community_rating_count": 1,
-      "community_total": 11,
+      "community_total": 10,
       "community_status_counts": {
-        "completed": 4,
+        "completed": 3,
         "abandoned": 3,
         "queued": 2,
         "interested": 2
@@ -34085,9 +34053,9 @@
       ],
       "playtime_category": "Focused Adventure",
       "playtime_hours": "10-14 Hours",
-      "community_total": 12,
+      "community_total": 11,
       "community_status_counts": {
-        "queued": 5,
+        "queued": 4,
         "completed": 2,
         "abandoned": 2,
         "interested": 2,
@@ -34335,10 +34303,9 @@
       ],
       "playtime_category": "Short & Sweet",
       "playtime_hours": "3-5 Hours",
-      "community_total": 5,
+      "community_total": 4,
       "community_status_counts": {
         "no_interest": 3,
-        "queued": 1,
         "interested": 1
       },
       "release_date": "September 26th, 2024",
@@ -34404,10 +34371,10 @@
       ],
       "playtime_category": "Tight Campaign",
       "playtime_hours": "6-9 Hours",
-      "community_total": 6,
+      "community_total": 5,
       "community_status_counts": {
-        "queued": 2,
         "no_interest": 2,
+        "queued": 1,
         "abandoned": 1,
         "interested": 1
       },
@@ -34491,9 +34458,8 @@
       ],
       "playtime_category": "Hearty Journey",
       "playtime_hours": "25-39 Hours",
-      "community_total": 4,
+      "community_total": 3,
       "community_status_counts": {
-        "queued": 1,
         "completed": 1,
         "abandoned": 1,
         "no_interest": 1
@@ -35164,10 +35130,10 @@
       "community_rating": 4.0,
       "community_sentiment": "Very Positive",
       "community_rating_count": 1,
-      "community_total": 8,
+      "community_total": 7,
       "community_status_counts": {
         "no_interest": 5,
-        "queued": 2,
+        "queued": 1,
         "completed": 1
       },
       "release_date": "October 21st, 2021",
@@ -35340,12 +35306,11 @@
       "community_rating": 3.0,
       "community_sentiment": "Mostly Positive",
       "community_rating_count": 1,
-      "community_total": 6,
+      "community_total": 5,
       "community_status_counts": {
         "completed": 2,
         "no_interest": 2,
-        "playing": 1,
-        "queued": 1
+        "playing": 1
       },
       "release_date": "November 3rd, 2015",
       "developer": "Ghost Games",
@@ -35408,10 +35373,9 @@
       ],
       "playtime_category": "Hearty Journey",
       "playtime_hours": "25-39 Hours",
-      "community_total": 5,
+      "community_total": 4,
       "community_status_counts": {
         "no_interest": 2,
-        "queued": 1,
         "completed": 1,
         "interested": 1
       },
@@ -35493,11 +35457,11 @@
       "community_rating": 3.5,
       "community_sentiment": "Mostly Positive",
       "community_rating_count": 1,
-      "community_total": 7,
+      "community_total": 6,
       "community_status_counts": {
-        "queued": 2,
         "no_interest": 2,
         "playing": 1,
+        "queued": 1,
         "completed": 1,
         "interested": 1
       },
@@ -35581,11 +35545,10 @@
       "community_rating": 2.0,
       "community_sentiment": "Mostly Negative",
       "community_rating_count": 1,
-      "community_total": 6,
+      "community_total": 5,
       "community_status_counts": {
         "completed": 2,
         "abandoned": 2,
-        "queued": 1,
         "no_interest": 1
       },
       "release_date": "October 30th, 2012",
@@ -35647,10 +35610,10 @@
       "community_rating": 3.5,
       "community_sentiment": "Mostly Positive",
       "community_rating_count": 1,
-      "community_total": 5,
+      "community_total": 4,
       "community_status_counts": {
-        "queued": 2,
         "no_interest": 2,
+        "queued": 1,
         "completed": 1
       },
       "release_date": "November 10th, 2017",
@@ -35713,11 +35676,10 @@
       "community_rating": 4.5,
       "community_sentiment": "Very Positive",
       "community_rating_count": 1,
-      "community_total": 6,
+      "community_total": 5,
       "community_status_counts": {
         "abandoned": 2,
         "no_interest": 2,
-        "queued": 1,
         "completed": 1
       },
       "release_date": "November 15th, 2013",
@@ -35780,9 +35742,9 @@
       "community_rating": 2.8,
       "community_sentiment": "Mixed",
       "community_rating_count": 1,
-      "community_total": 6,
+      "community_total": 5,
       "community_status_counts": {
-        "queued": 3,
+        "queued": 2,
         "no_interest": 2,
         "abandoned": 1
       },
@@ -35962,10 +35924,9 @@
       "community_rating": 4.0,
       "community_sentiment": "Very Positive",
       "community_rating_count": 1,
-      "community_total": 6,
+      "community_total": 5,
       "community_status_counts": {
         "no_interest": 2,
-        "queued": 1,
         "completed": 1,
         "abandoned": 1,
         "interested": 1
@@ -36221,11 +36182,11 @@
       "community_rating": 4.0,
       "community_sentiment": "Very Positive",
       "community_rating_count": 1,
-      "community_total": 11,
+      "community_total": 10,
       "community_status_counts": {
         "interested": 5,
-        "queued": 3,
-        "completed": 3
+        "completed": 3,
+        "queued": 2
       },
       "release_date": "March 23rd, 2018",
       "developer": "LEVEL-5",
@@ -36287,9 +36248,9 @@
       ],
       "playtime_category": "Lengthy Expedition",
       "playtime_hours": "40-59 Hours",
-      "community_total": 5,
+      "community_total": 4,
       "community_status_counts": {
-        "queued": 3,
+        "queued": 2,
         "completed": 1,
         "interested": 1
       },
@@ -36390,9 +36351,9 @@
       ],
       "playtime_category": "Tight Campaign",
       "playtime_hours": "6-9 Hours",
-      "community_total": 4,
+      "community_total": 3,
       "community_status_counts": {
-        "queued": 2,
+        "queued": 1,
         "completed": 1,
         "no_interest": 1
       },
@@ -36484,10 +36445,9 @@
       "community_rating": 4.5,
       "community_sentiment": "Very Positive",
       "community_rating_count": 1,
-      "community_total": 7,
+      "community_total": 6,
       "community_status_counts": {
         "interested": 4,
-        "queued": 1,
         "completed": 1,
         "abandoned": 1
       },
@@ -36838,11 +36798,11 @@
       "community_rating": 4.0,
       "community_sentiment": "Very Positive",
       "community_rating_count": 2,
-      "community_total": 14,
+      "community_total": 13,
       "community_status_counts": {
         "queued": 4,
         "interested": 4,
-        "completed": 3,
+        "completed": 2,
         "abandoned": 2,
         "playing": 1
       },
@@ -37004,11 +36964,11 @@
       "community_rating": 4.5,
       "community_sentiment": "Very Positive",
       "community_rating_count": 2,
-      "community_total": 11,
+      "community_total": 10,
       "community_status_counts": {
         "completed": 5,
         "interested": 3,
-        "queued": 2,
+        "queued": 1,
         "abandoned": 1
       },
       "release_date": "March 11th, 2016",
@@ -37098,10 +37058,10 @@
       "community_rating": 5.0,
       "community_sentiment": "Overwhelmingly Positive",
       "community_rating_count": 1,
-      "community_total": 11,
+      "community_total": 10,
       "community_status_counts": {
         "completed": 4,
-        "queued": 3,
+        "queued": 2,
         "abandoned": 2,
         "interested": 2
       },
@@ -37284,11 +37244,10 @@
       ],
       "playtime_category": "Focused Adventure",
       "playtime_hours": "10-14 Hours",
-      "community_total": 7,
+      "community_total": 6,
       "community_status_counts": {
         "completed": 2,
         "abandoned": 2,
-        "queued": 1,
         "interested": 1,
         "no_interest": 1
       },
@@ -37980,10 +37939,9 @@
       ],
       "playtime_category": "Short & Sweet",
       "playtime_hours": "3-5 Hours",
-      "community_total": 4,
+      "community_total": 3,
       "community_status_counts": {
         "no_interest": 2,
-        "completed": 1,
         "abandoned": 1
       },
       "release_date": "September 3rd, 2008",
@@ -38316,11 +38274,10 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc6vpu.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc6vpw.jpg"
       ],
-      "community_total": 10,
+      "community_total": 9,
       "community_status_counts": {
         "interested": 5,
         "playing": 2,
-        "queued": 1,
         "abandoned": 1,
         "no_interest": 1
       },
@@ -38460,9 +38417,8 @@
       ],
       "playtime_category": "Grand Saga",
       "playtime_hours": "60-89 Hours",
-      "community_total": 2,
+      "community_total": 1,
       "community_status_counts": {
-        "queued": 1,
         "completed": 1
       },
       "release_date": "May 8th, 2018",
@@ -38957,10 +38913,9 @@
       "community_rating": 4.0,
       "community_sentiment": "Very Positive",
       "community_rating_count": 1,
-      "community_total": 6,
+      "community_total": 5,
       "community_status_counts": {
         "completed": 2,
-        "queued": 1,
         "abandoned": 1,
         "interested": 1,
         "no_interest": 1
@@ -39272,9 +39227,9 @@
       ],
       "playtime_category": "Hearty Journey",
       "playtime_hours": "25-39 Hours",
-      "community_total": 5,
+      "community_total": 4,
       "community_status_counts": {
-        "queued": 3,
+        "queued": 2,
         "completed": 1,
         "no_interest": 1
       },
@@ -39357,10 +39312,9 @@
       ],
       "playtime_category": "Solid Campaign",
       "playtime_hours": "15-24 Hours",
-      "community_total": 5,
+      "community_total": 4,
       "community_status_counts": {
         "no_interest": 3,
-        "queued": 1,
         "abandoned": 1
       },
       "release_date": "June 5th, 1989",
@@ -39413,10 +39367,9 @@
       ],
       "playtime_category": "Solid Campaign",
       "playtime_hours": "15-24 Hours",
-      "community_total": 5,
+      "community_total": 4,
       "community_status_counts": {
         "no_interest": 3,
-        "queued": 1,
         "abandoned": 1
       },
       "release_date": "December 31st, 1991",
@@ -39472,10 +39425,10 @@
       ],
       "playtime_category": "Hearty Journey",
       "playtime_hours": "25-39 Hours",
-      "community_total": 5,
+      "community_total": 4,
       "community_status_counts": {
         "no_interest": 3,
-        "queued": 2
+        "queued": 1
       },
       "release_date": "November 30th, 1998",
       "developer": "Bullfrog Productions",
@@ -39632,10 +39585,10 @@
       "community_rating": 4.1,
       "community_sentiment": "Very Positive",
       "community_rating_count": 3,
-      "community_total": 18,
+      "community_total": 17,
       "community_status_counts": {
         "interested": 8,
-        "completed": 6,
+        "completed": 5,
         "queued": 2,
         "playing": 1,
         "abandoned": 1
@@ -39719,11 +39672,11 @@
       "community_rating": 4.3,
       "community_sentiment": "Very Positive",
       "community_rating_count": 1,
-      "community_total": 15,
+      "community_total": 14,
       "community_status_counts": {
         "completed": 5,
         "interested": 4,
-        "queued": 3,
+        "queued": 2,
         "playing": 1,
         "abandoned": 1,
         "no_interest": 1
@@ -39790,12 +39743,12 @@
       "community_rating": 4.8,
       "community_sentiment": "Overwhelmingly Positive",
       "community_rating_count": 2,
-      "community_total": 8,
+      "community_total": 7,
       "community_status_counts": {
-        "completed": 2,
         "interested": 2,
         "playing": 1,
         "queued": 1,
+        "completed": 1,
         "abandoned": 1,
         "no_interest": 1
       },
@@ -39886,11 +39839,11 @@
       "community_rating": 3.5,
       "community_sentiment": "Mostly Positive",
       "community_rating_count": 1,
-      "community_total": 13,
+      "community_total": 12,
       "community_status_counts": {
         "interested": 7,
         "completed": 3,
-        "queued": 2,
+        "queued": 1,
         "abandoned": 1
       },
       "release_date": "August 24th, 2021",
@@ -40070,11 +40023,10 @@
       ],
       "playtime_category": "Tight Campaign",
       "playtime_hours": "6-9 Hours",
-      "community_total": 5,
+      "community_total": 4,
       "community_status_counts": {
         "interested": 2,
         "queued": 1,
-        "completed": 1,
         "no_interest": 1
       },
       "release_date": "October 18th, 2005",
@@ -40162,12 +40114,12 @@
       "community_rating": 3.5,
       "community_sentiment": "Mostly Positive",
       "community_rating_count": 1,
-      "community_total": 7,
+      "community_total": 6,
       "community_status_counts": {
-        "completed": 2,
         "interested": 2,
         "no_interest": 2,
-        "queued": 1
+        "queued": 1,
+        "completed": 1
       },
       "release_date": "August 10th, 2023",
       "developer": "Nightdive Studios",
@@ -40249,11 +40201,10 @@
       ],
       "playtime_category": "Tight Campaign",
       "playtime_hours": "6-9 Hours",
-      "community_total": 6,
+      "community_total": 5,
       "community_status_counts": {
         "no_interest": 3,
         "queued": 1,
-        "completed": 1,
         "interested": 1
       },
       "release_date": "December 2nd, 1999",
@@ -40338,11 +40289,11 @@
       "community_rating": 5.0,
       "community_sentiment": "Overwhelmingly Positive",
       "community_rating_count": 2,
-      "community_total": 10,
+      "community_total": 9,
       "community_status_counts": {
         "completed": 5,
-        "queued": 2,
         "interested": 2,
+        "queued": 1,
         "abandoned": 1
       },
       "release_date": "April 5th, 2016",
@@ -40639,9 +40590,9 @@
       "community_rating": 5.0,
       "community_sentiment": "Overwhelmingly Positive",
       "community_rating_count": 1,
-      "community_total": 8,
+      "community_total": 7,
       "community_status_counts": {
-        "queued": 3,
+        "queued": 2,
         "completed": 2,
         "abandoned": 1,
         "interested": 1,
@@ -40713,11 +40664,11 @@
       "community_rating": 4.0,
       "community_sentiment": "Very Positive",
       "community_rating_count": 1,
-      "community_total": 9,
+      "community_total": 8,
       "community_status_counts": {
         "interested": 3,
-        "queued": 2,
         "completed": 2,
+        "queued": 1,
         "abandoned": 1,
         "no_interest": 1
       },
@@ -40805,11 +40756,11 @@
       "community_rating": 5.0,
       "community_sentiment": "Overwhelmingly Positive",
       "community_rating_count": 1,
-      "community_total": 10,
+      "community_total": 9,
       "community_status_counts": {
         "completed": 3,
         "no_interest": 3,
-        "queued": 2,
+        "queued": 1,
         "abandoned": 1,
         "interested": 1
       },
@@ -40967,9 +40918,9 @@
       "community_rating": 4.7,
       "community_sentiment": "Overwhelmingly Positive",
       "community_rating_count": 3,
-      "community_total": 12,
+      "community_total": 11,
       "community_status_counts": {
-        "completed": 6,
+        "completed": 5,
         "interested": 3,
         "playing": 1,
         "queued": 1,
@@ -41379,9 +41330,9 @@
       "community_rating": 4.3,
       "community_sentiment": "Very Positive",
       "community_rating_count": 2,
-      "community_total": 4,
+      "community_total": 3,
       "community_status_counts": {
-        "queued": 2,
+        "queued": 1,
         "completed": 1,
         "interested": 1
       },
@@ -41555,11 +41506,11 @@
       "community_rating": 4.5,
       "community_sentiment": "Very Positive",
       "community_rating_count": 4,
-      "community_total": 18,
+      "community_total": 17,
       "community_status_counts": {
         "completed": 8,
         "interested": 4,
-        "queued": 3,
+        "queued": 2,
         "playing": 1,
         "abandoned": 1,
         "no_interest": 1
@@ -41651,11 +41602,11 @@
       "community_rating": 4.2,
       "community_sentiment": "Very Positive",
       "community_rating_count": 3,
-      "community_total": 14,
+      "community_total": 13,
       "community_status_counts": {
         "completed": 6,
-        "queued": 3,
         "interested": 3,
+        "queued": 2,
         "abandoned": 1,
         "no_interest": 1
       },
@@ -41841,11 +41792,11 @@
       "community_rating": 4.3,
       "community_sentiment": "Very Positive",
       "community_rating_count": 4,
-      "community_total": 14,
+      "community_total": 13,
       "community_status_counts": {
         "completed": 6,
         "interested": 5,
-        "queued": 3
+        "queued": 2
       },
       "release_date": "May 6th, 2021",
       "developer": "Capcom Development Division 1",
@@ -42015,10 +41966,10 @@
       ],
       "playtime_category": "Tight Campaign",
       "playtime_hours": "6-9 Hours",
-      "community_total": 6,
+      "community_total": 5,
       "community_status_counts": {
         "no_interest": 3,
-        "queued": 2,
+        "queued": 1,
         "interested": 1
       },
       "release_date": "November 19th, 2001",
@@ -42113,10 +42064,10 @@
       "community_rating": 4.0,
       "community_sentiment": "Very Positive",
       "community_rating_count": 1,
-      "community_total": 9,
+      "community_total": 8,
       "community_status_counts": {
-        "queued": 3,
         "interested": 3,
+        "queued": 2,
         "no_interest": 2,
         "completed": 1
       },
@@ -42523,12 +42474,12 @@
       "community_rating": 3.5,
       "community_sentiment": "Mostly Positive",
       "community_rating_count": 1,
-      "community_total": 9,
+      "community_total": 8,
       "community_status_counts": {
-        "queued": 2,
         "abandoned": 2,
         "interested": 2,
         "playing": 1,
+        "queued": 1,
         "completed": 1,
         "no_interest": 1
       },
@@ -42618,10 +42569,10 @@
       "community_rating": 4.5,
       "community_sentiment": "Very Positive",
       "community_rating_count": 1,
-      "community_total": 6,
+      "community_total": 5,
       "community_status_counts": {
-        "queued": 2,
         "no_interest": 2,
+        "queued": 1,
         "completed": 1,
         "interested": 1
       },
@@ -42886,10 +42837,9 @@
       ],
       "playtime_category": "Short & Sweet",
       "playtime_hours": "3-5 Hours",
-      "community_total": 5,
+      "community_total": 4,
       "community_status_counts": {
         "no_interest": 2,
-        "queued": 1,
         "completed": 1,
         "abandoned": 1
       },
@@ -43064,11 +43014,10 @@
       "community_rating": 3.8,
       "community_sentiment": "Mostly Positive",
       "community_rating_count": 2,
-      "community_total": 10,
+      "community_total": 9,
       "community_status_counts": {
         "completed": 7,
-        "interested": 2,
-        "queued": 1
+        "interested": 2
       },
       "release_date": "November 22nd, 2013",
       "developer": "Crytek Frankfurt",
@@ -43422,9 +43371,9 @@
       "community_rating": 3.5,
       "community_sentiment": "Mostly Positive",
       "community_rating_count": 1,
-      "community_total": 5,
+      "community_total": 4,
       "community_status_counts": {
-        "queued": 2,
+        "queued": 1,
         "completed": 1,
         "interested": 1,
         "no_interest": 1
@@ -43584,10 +43533,10 @@
       ],
       "playtime_category": "Focused Adventure",
       "playtime_hours": "10-14 Hours",
-      "community_total": 6,
+      "community_total": 5,
       "community_status_counts": {
-        "queued": 2,
         "no_interest": 2,
+        "queued": 1,
         "completed": 1,
         "interested": 1
       },
@@ -43650,12 +43599,12 @@
       ],
       "playtime_category": "Hearty Journey",
       "playtime_hours": "25-39 Hours",
-      "community_total": 10,
+      "community_total": 9,
       "community_status_counts": {
         "no_interest": 3,
-        "queued": 2,
         "completed": 2,
         "interested": 2,
+        "queued": 1,
         "abandoned": 1
       },
       "release_date": "September 18th, 2014",
@@ -43714,11 +43663,11 @@
       ],
       "playtime_category": "Lengthy Expedition",
       "playtime_hours": "40-59 Hours",
-      "community_total": 8,
+      "community_total": 7,
       "community_status_counts": {
         "no_interest": 3,
-        "queued": 2,
         "interested": 2,
+        "queued": 1,
         "completed": 1
       },
       "release_date": "August 20th, 2015",
@@ -44025,10 +43974,9 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scb3jh.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scb3jj.jpg"
       ],
-      "community_total": 6,
+      "community_total": 5,
       "community_status_counts": {
         "no_interest": 3,
-        "queued": 1,
         "abandoned": 1,
         "interested": 1
       },
@@ -44135,10 +44083,9 @@
       ],
       "playtime_category": "Focused Adventure",
       "playtime_hours": "10-14 Hours",
-      "community_total": 5,
+      "community_total": 4,
       "community_status_counts": {
         "no_interest": 3,
-        "queued": 1,
         "abandoned": 1
       },
       "release_date": "May 16th, 2000",
@@ -44195,10 +44142,10 @@
       "community_rating": 5.0,
       "community_sentiment": "Overwhelmingly Positive",
       "community_rating_count": 1,
-      "community_total": 6,
+      "community_total": 5,
       "community_status_counts": {
         "no_interest": 3,
-        "completed": 2,
+        "completed": 1,
         "abandoned": 1
       },
       "release_date": "September 22nd, 2003",
@@ -44454,11 +44401,11 @@
       "community_rating": 5.0,
       "community_sentiment": "Overwhelmingly Positive",
       "community_rating_count": 1,
-      "community_total": 11,
+      "community_total": 10,
       "community_status_counts": {
         "interested": 4,
-        "queued": 3,
         "playing": 2,
+        "queued": 2,
         "no_interest": 2
       },
       "release_date": "February 16th, 2024",
@@ -44606,9 +44553,9 @@
       ],
       "playtime_category": "Solid Campaign",
       "playtime_hours": "15-24 Hours",
-      "community_total": 3,
+      "community_total": 2,
       "community_status_counts": {
-        "queued": 2,
+        "queued": 1,
         "interested": 1
       },
       "release_date": "June 4th, 2021",
@@ -44940,10 +44887,10 @@
       ],
       "playtime_category": "Solid Campaign",
       "playtime_hours": "15-24 Hours",
-      "community_total": 8,
+      "community_total": 7,
       "community_status_counts": {
-        "queued": 3,
         "no_interest": 3,
+        "queued": 2,
         "completed": 1,
         "interested": 1
       },
@@ -45037,12 +44984,12 @@
       "community_rating": 4.3,
       "community_sentiment": "Very Positive",
       "community_rating_count": 3,
-      "community_total": 10,
+      "community_total": 9,
       "community_status_counts": {
         "completed": 3,
-        "queued": 2,
         "interested": 2,
         "no_interest": 2,
+        "queued": 1,
         "abandoned": 1
       },
       "release_date": "March 3rd, 2014",
@@ -45187,11 +45134,10 @@
       ],
       "playtime_category": "Tight Campaign",
       "playtime_hours": "6-9 Hours",
-      "community_total": 5,
+      "community_total": 4,
       "community_status_counts": {
         "no_interest": 2,
         "playing": 1,
-        "queued": 1,
         "abandoned": 1
       },
       "release_date": "October 4th, 2024",
@@ -45279,9 +45225,9 @@
       "community_rating": 3.5,
       "community_sentiment": "Mostly Positive",
       "community_rating_count": 1,
-      "community_total": 6,
+      "community_total": 5,
       "community_status_counts": {
-        "completed": 4,
+        "completed": 3,
         "abandoned": 1,
         "no_interest": 1
       },
@@ -45343,9 +45289,9 @@
       ],
       "playtime_category": "Hearty Journey",
       "playtime_hours": "25-39 Hours",
-      "community_total": 8,
+      "community_total": 7,
       "community_status_counts": {
-        "queued": 4,
+        "queued": 3,
         "completed": 2,
         "abandoned": 1,
         "no_interest": 1
@@ -45487,9 +45433,9 @@
       ],
       "playtime_category": "Tight Campaign",
       "playtime_hours": "6-9 Hours",
-      "community_total": 2,
+      "community_total": 1,
       "community_status_counts": {
-        "queued": 2
+        "queued": 1
       },
       "release_date": "February 8th, 2011",
       "developer": "Double Fine Productions",
@@ -45550,11 +45496,10 @@
       "community_rating": 3.5,
       "community_sentiment": "Mostly Positive",
       "community_rating_count": 1,
-      "community_total": 7,
+      "community_total": 6,
       "community_status_counts": {
         "completed": 3,
-        "abandoned": 3,
-        "queued": 1
+        "abandoned": 3
       },
       "release_date": "November 17th, 2015",
       "developer": "EA Digital Illusions CE",
@@ -45618,11 +45563,11 @@
       "community_rating": 3.0,
       "community_sentiment": "Mostly Positive",
       "community_rating_count": 2,
-      "community_total": 10,
+      "community_total": 9,
       "community_status_counts": {
         "completed": 4,
-        "queued": 2,
         "no_interest": 2,
+        "queued": 1,
         "abandoned": 1,
         "interested": 1
       },
@@ -45754,11 +45699,11 @@
       "community_rating": 4.3,
       "community_sentiment": "Very Positive",
       "community_rating_count": 3,
-      "community_total": 17,
+      "community_total": 16,
       "community_status_counts": {
         "completed": 8,
         "interested": 6,
-        "queued": 2,
+        "queued": 1,
         "abandoned": 1
       },
       "release_date": "April 28th, 2023",
@@ -45947,9 +45892,9 @@
       "community_rating": 3.5,
       "community_sentiment": "Mostly Positive",
       "community_rating_count": 1,
-      "community_total": 8,
+      "community_total": 7,
       "community_status_counts": {
-        "queued": 3,
+        "queued": 2,
         "completed": 2,
         "abandoned": 1,
         "interested": 1,
@@ -46208,13 +46153,13 @@
       "community_rating": 4.5,
       "community_sentiment": "Very Positive",
       "community_rating_count": 1,
-      "community_total": 11,
+      "community_total": 10,
       "community_status_counts": {
         "abandoned": 3,
         "interested": 3,
-        "queued": 2,
         "completed": 2,
-        "playing": 1
+        "playing": 1,
+        "queued": 1
       },
       "release_date": "February 26th, 2016",
       "developer": "ConcernedApe",
@@ -46635,12 +46580,11 @@
       "community_rating": 4.5,
       "community_sentiment": "Very Positive",
       "community_rating_count": 1,
-      "community_total": 8,
+      "community_total": 7,
       "community_status_counts": {
         "completed": 2,
         "abandoned": 2,
         "playing": 1,
-        "queued": 1,
         "interested": 1,
         "no_interest": 1
       },
@@ -46732,9 +46676,9 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/u3uoqnu3psiw68adjvn4.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/hfqyswgjeeqbhw61uo8f.jpg"
       ],
-      "community_total": 3,
+      "community_total": 2,
       "community_status_counts": {
-        "queued": 2,
+        "queued": 1,
         "no_interest": 1
       },
       "release_date": "April 27th, 2015",
@@ -46801,9 +46745,9 @@
       "community_rating": 4.0,
       "community_sentiment": "Very Positive",
       "community_rating_count": 1,
-      "community_total": 5,
+      "community_total": 4,
       "community_status_counts": {
-        "queued": 2,
+        "queued": 1,
         "completed": 1,
         "abandoned": 1,
         "no_interest": 1
@@ -46970,12 +46914,11 @@
       "community_rating": 3.3,
       "community_sentiment": "Mostly Positive",
       "community_rating_count": 2,
-      "community_total": 8,
+      "community_total": 7,
       "community_status_counts": {
         "completed": 2,
         "abandoned": 2,
         "interested": 2,
-        "queued": 1,
         "no_interest": 1
       },
       "release_date": "October 28th, 2014",
@@ -47062,11 +47005,10 @@
       "community_rating": 3.5,
       "community_sentiment": "Mostly Positive",
       "community_rating_count": 1,
-      "community_total": 6,
+      "community_total": 5,
       "community_status_counts": {
         "abandoned": 2,
         "no_interest": 2,
-        "queued": 1,
         "completed": 1
       },
       "release_date": "November 7th, 2017",
@@ -47237,10 +47179,9 @@
       ],
       "playtime_category": "Solid Campaign",
       "playtime_hours": "15-24 Hours",
-      "community_total": 4,
+      "community_total": 3,
       "community_status_counts": {
-        "no_interest": 3,
-        "queued": 1
+        "no_interest": 3
       },
       "release_date": "May 12th, 2020",
       "developer": "Metalhead Software",
@@ -47323,10 +47264,9 @@
       ],
       "playtime_category": "Focused Adventure",
       "playtime_hours": "10-14 Hours",
-      "community_total": 6,
+      "community_total": 5,
       "community_status_counts": {
-        "no_interest": 5,
-        "queued": 1
+        "no_interest": 5
       },
       "release_date": "May 30th, 2023",
       "developer": "Metalhead Software",
@@ -47417,11 +47357,11 @@
       "community_rating": 4.5,
       "community_sentiment": "Very Positive",
       "community_rating_count": 1,
-      "community_total": 10,
+      "community_total": 9,
       "community_status_counts": {
-        "queued": 3,
         "completed": 3,
         "interested": 3,
+        "queued": 2,
         "no_interest": 1
       },
       "release_date": "July 16th, 2020",
@@ -48316,10 +48256,9 @@
       ],
       "playtime_category": "Massive Odyssey",
       "playtime_hours": "90-119 Hours",
-      "community_total": 5,
+      "community_total": 4,
       "community_status_counts": {
         "queued": 2,
-        "completed": 1,
         "interested": 1,
         "no_interest": 1
       },
@@ -48627,10 +48566,10 @@
       ],
       "playtime_category": "Grand Saga",
       "playtime_hours": "60-89 Hours",
-      "community_total": 4,
+      "community_total": 3,
       "community_status_counts": {
-        "queued": 2,
-        "no_interest": 2
+        "no_interest": 2,
+        "queued": 1
       },
       "release_date": "August 27th, 2019",
       "developer": "inXile Entertainment",
@@ -48719,9 +48658,8 @@
       ],
       "playtime_category": "Grand Saga",
       "playtime_hours": "60-89 Hours",
-      "community_total": 3,
+      "community_total": 2,
       "community_status_counts": {
-        "queued": 1,
         "interested": 1,
         "no_interest": 1
       },
@@ -48809,10 +48747,9 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sctl9g.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sctl9m.jpg"
       ],
-      "community_total": 4,
+      "community_total": 3,
       "community_status_counts": {
         "interested": 2,
-        "completed": 1,
         "no_interest": 1
       },
       "release_date": "June 18th, 2020",
@@ -48875,10 +48812,10 @@
       "community_rating": 4.0,
       "community_sentiment": "Very Positive",
       "community_rating_count": 1,
-      "community_total": 5,
+      "community_total": 4,
       "community_status_counts": {
-        "queued": 2,
         "interested": 2,
+        "queued": 1,
         "completed": 1
       },
       "release_date": "January 22nd, 2013",
@@ -48957,9 +48894,9 @@
       "community_rating": 4.0,
       "community_sentiment": "Very Positive",
       "community_rating_count": 1,
-      "community_total": 4,
+      "community_total": 3,
       "community_status_counts": {
-        "queued": 2,
+        "queued": 1,
         "interested": 1,
         "no_interest": 1
       },
@@ -49121,10 +49058,10 @@
       ],
       "playtime_category": "Solid Campaign",
       "playtime_hours": "15-24 Hours",
-      "community_total": 6,
+      "community_total": 5,
       "community_status_counts": {
         "no_interest": 3,
-        "queued": 2,
+        "queued": 1,
         "abandoned": 1
       },
       "release_date": "October 31st, 1998",
@@ -49203,11 +49140,10 @@
       ],
       "playtime_category": "Massive Odyssey",
       "playtime_hours": "90-119 Hours",
-      "community_total": 6,
+      "community_total": 5,
       "community_status_counts": {
         "no_interest": 3,
-        "interested": 2,
-        "queued": 1
+        "interested": 2
       },
       "release_date": "May 1st, 2002",
       "developer": "Bethesda Game Studios",
@@ -49266,9 +49202,9 @@
       ],
       "playtime_category": "Grand Saga",
       "playtime_hours": "60-89 Hours",
-      "community_total": 11,
+      "community_total": 10,
       "community_status_counts": {
-        "completed": 4,
+        "completed": 3,
         "interested": 3,
         "no_interest": 3,
         "queued": 1
@@ -49431,12 +49367,12 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/iwxfsjenqvbqvovopgi9.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/zxhojtw6s7dofxshxmqo.jpg"
       ],
-      "community_total": 10,
+      "community_total": 9,
       "community_status_counts": {
         "interested": 3,
         "no_interest": 3,
-        "queued": 2,
-        "completed": 2
+        "completed": 2,
+        "queued": 1
       },
       "release_date": "April 4th, 2014",
       "developer": "ZeniMax Online Studios",
@@ -49521,10 +49457,10 @@
       ],
       "playtime_category": "Massive Odyssey",
       "playtime_hours": "90-119 Hours",
-      "community_total": 15,
+      "community_total": 14,
       "community_status_counts": {
         "completed": 5,
-        "queued": 4,
+        "queued": 3,
         "interested": 3,
         "playing": 2,
         "abandoned": 1
@@ -49677,11 +49613,11 @@
       "community_rating": 4.3,
       "community_sentiment": "Very Positive",
       "community_rating_count": 3,
-      "community_total": 16,
+      "community_total": 15,
       "community_status_counts": {
-        "queued": 5,
         "completed": 5,
         "interested": 5,
+        "queued": 4,
         "no_interest": 1
       },
       "release_date": "October 12th, 2017",
@@ -49834,10 +49770,9 @@
       "community_rating": 4.0,
       "community_sentiment": "Very Positive",
       "community_rating_count": 1,
-      "community_total": 5,
+      "community_total": 4,
       "community_status_counts": {
         "completed": 3,
-        "queued": 1,
         "abandoned": 1
       },
       "release_date": "December 16th, 2021",
@@ -49930,9 +49865,9 @@
       "community_rating": 4.0,
       "community_sentiment": "Very Positive",
       "community_rating_count": 1,
-      "community_total": 7,
+      "community_total": 6,
       "community_status_counts": {
-        "queued": 4,
+        "queued": 3,
         "completed": 2,
         "interested": 1
       },
@@ -50022,11 +49957,11 @@
       "community_rating": 4.0,
       "community_sentiment": "Very Positive",
       "community_rating_count": 1,
-      "community_total": 10,
+      "community_total": 9,
       "community_status_counts": {
         "interested": 4,
         "completed": 3,
-        "queued": 2,
+        "queued": 1,
         "abandoned": 1
       },
       "release_date": "October 25th, 2019",
@@ -50208,10 +50143,10 @@
       ],
       "playtime_category": "Hearty Journey",
       "playtime_hours": "25-39 Hours",
-      "community_total": 4,
+      "community_total": 3,
       "community_status_counts": {
-        "queued": 2,
         "playing": 1,
+        "queued": 1,
         "no_interest": 1
       },
       "release_date": "March 7th, 2023",
@@ -50587,9 +50522,9 @@
       ],
       "playtime_category": "Solid Campaign",
       "playtime_hours": "15-24 Hours",
-      "community_total": 7,
+      "community_total": 6,
       "community_status_counts": {
-        "queued": 4,
+        "queued": 3,
         "completed": 2,
         "no_interest": 1
       },
@@ -50829,11 +50764,11 @@
       "community_rating": 5.0,
       "community_sentiment": "Overwhelmingly Positive",
       "community_rating_count": 1,
-      "community_total": 6,
+      "community_total": 5,
       "community_status_counts": {
-        "queued": 2,
         "completed": 2,
-        "no_interest": 2
+        "no_interest": 2,
+        "queued": 1
       },
       "release_date": "June 2nd, 2009",
       "developer": "The Sims Studio",
@@ -50898,12 +50833,11 @@
       "community_rating": 4.5,
       "community_sentiment": "Very Positive",
       "community_rating_count": 3,
-      "community_total": 10,
+      "community_total": 9,
       "community_status_counts": {
         "completed": 3,
         "abandoned": 3,
         "no_interest": 2,
-        "queued": 1,
         "interested": 1
       },
       "release_date": "September 2nd, 2014",
@@ -51034,9 +50968,9 @@
       "community_rating": 4.8,
       "community_sentiment": "Overwhelmingly Positive",
       "community_rating_count": 1,
-      "community_total": 12,
+      "community_total": 11,
       "community_status_counts": {
-        "queued": 5,
+        "queued": 4,
         "interested": 4,
         "completed": 1,
         "abandoned": 1,
@@ -51101,9 +51035,9 @@
       ],
       "playtime_category": "Hearty Journey",
       "playtime_hours": "25-39 Hours",
-      "community_total": 6,
+      "community_total": 5,
       "community_status_counts": {
-        "queued": 3,
+        "queued": 2,
         "interested": 2,
         "no_interest": 1
       },
@@ -51192,10 +51126,9 @@
       "community_rating": 3.5,
       "community_sentiment": "Mostly Positive",
       "community_rating_count": 2,
-      "community_total": 7,
+      "community_total": 6,
       "community_status_counts": {
         "completed": 4,
-        "queued": 1,
         "interested": 1,
         "no_interest": 1
       },
@@ -51276,10 +51209,9 @@
       "community_rating": 3.3,
       "community_sentiment": "Mostly Positive",
       "community_rating_count": 2,
-      "community_total": 6,
+      "community_total": 5,
       "community_status_counts": {
         "completed": 3,
-        "queued": 1,
         "interested": 1,
         "no_interest": 1
       },
@@ -51358,10 +51290,9 @@
       "community_rating": 4.0,
       "community_sentiment": "Very Positive",
       "community_rating_count": 1,
-      "community_total": 7,
+      "community_total": 6,
       "community_status_counts": {
         "completed": 4,
-        "queued": 1,
         "interested": 1,
         "no_interest": 1
       },
@@ -51518,9 +51449,8 @@
       "community_rating": 3.0,
       "community_sentiment": "Mostly Positive",
       "community_rating_count": 1,
-      "community_total": 4,
+      "community_total": 3,
       "community_status_counts": {
-        "queued": 1,
         "completed": 1,
         "interested": 1,
         "no_interest": 1
@@ -51594,10 +51524,10 @@
       ],
       "playtime_category": "Lengthy Expedition",
       "playtime_hours": "40-59 Hours",
-      "community_total": 8,
+      "community_total": 7,
       "community_status_counts": {
         "interested": 3,
-        "queued": 2,
+        "queued": 1,
         "completed": 1,
         "abandoned": 1,
         "no_interest": 1
@@ -51913,9 +51843,9 @@
       "community_rating": 4.7,
       "community_sentiment": "Overwhelmingly Positive",
       "community_rating_count": 3,
-      "community_total": 13,
+      "community_total": 12,
       "community_status_counts": {
-        "completed": 8,
+        "completed": 7,
         "interested": 4,
         "no_interest": 1
       },
@@ -52097,11 +52027,11 @@
       "community_rating": 4.5,
       "community_sentiment": "Very Positive",
       "community_rating_count": 1,
-      "community_total": 11,
+      "community_total": 10,
       "community_status_counts": {
         "completed": 5,
         "interested": 3,
-        "queued": 2,
+        "queued": 1,
         "no_interest": 1
       },
       "release_date": "October 4th, 2019",
@@ -52168,12 +52098,12 @@
       "community_rating": 4.8,
       "community_sentiment": "Overwhelmingly Positive",
       "community_rating_count": 2,
-      "community_total": 17,
+      "community_total": 16,
       "community_status_counts": {
         "completed": 6,
-        "queued": 3,
         "abandoned": 3,
         "interested": 3,
+        "queued": 2,
         "no_interest": 2
       },
       "release_date": "March 6th, 2017",
@@ -52340,9 +52270,9 @@
       "community_rating": 4.3,
       "community_sentiment": "Very Positive",
       "community_rating_count": 1,
-      "community_total": 13,
+      "community_total": 12,
       "community_status_counts": {
-        "completed": 9,
+        "completed": 8,
         "abandoned": 2,
         "queued": 1,
         "interested": 1
@@ -52435,8 +52365,8 @@
       "community_rating_count": 1,
       "community_total": 23,
       "community_status_counts": {
-        "completed": 7,
-        "queued": 5,
+        "completed": 8,
+        "queued": 4,
         "interested": 4,
         "playing": 3,
         "abandoned": 3,
@@ -52623,9 +52553,9 @@
       ],
       "playtime_category": "Hearty Journey",
       "playtime_hours": "25-39 Hours",
-      "community_total": 4,
+      "community_total": 3,
       "community_status_counts": {
-        "queued": 3,
+        "queued": 2,
         "no_interest": 1
       },
       "release_date": "February 27th, 2017",
@@ -52715,9 +52645,9 @@
       ],
       "playtime_category": "Solid Campaign",
       "playtime_hours": "15-24 Hours",
-      "community_total": 5,
+      "community_total": 4,
       "community_status_counts": {
-        "queued": 2,
+        "queued": 1,
         "abandoned": 1,
         "interested": 1,
         "no_interest": 1
@@ -52958,9 +52888,9 @@
       ],
       "playtime_category": "Hearty Journey",
       "playtime_hours": "25-39 Hours",
-      "community_total": 4,
+      "community_total": 3,
       "community_status_counts": {
-        "queued": 3,
+        "queued": 2,
         "no_interest": 1
       },
       "release_date": "September 18th, 2019",
@@ -53112,10 +53042,9 @@
       "community_rating": 4.0,
       "community_sentiment": "Very Positive",
       "community_rating_count": 1,
-      "community_total": 3,
+      "community_total": 2,
       "community_status_counts": {
-        "completed": 2,
-        "queued": 1
+        "completed": 2
       },
       "release_date": "June 21st, 2023",
       "developer": "Trepang Studios",
@@ -53199,10 +53128,10 @@
       "community_rating": 4.0,
       "community_sentiment": "Very Positive",
       "community_rating_count": 2,
-      "community_total": 5,
+      "community_total": 4,
       "community_status_counts": {
-        "queued": 2,
         "completed": 2,
+        "queued": 1,
         "no_interest": 1
       },
       "release_date": "April 16th, 2014",
@@ -53338,9 +53267,9 @@
       ],
       "playtime_category": "Short & Sweet",
       "playtime_hours": "3-5 Hours",
-      "community_total": 2,
+      "community_total": 1,
       "community_status_counts": {
-        "queued": 2
+        "queued": 1
       },
       "release_date": "June 13th, 2016",
       "developer": "Ubisoft Kyiv",
@@ -53401,11 +53330,11 @@
       "community_rating": 3.5,
       "community_sentiment": "Mostly Positive",
       "community_rating_count": 1,
-      "community_total": 8,
+      "community_total": 7,
       "community_status_counts": {
         "abandoned": 3,
-        "queued": 2,
         "no_interest": 2,
+        "queued": 1,
         "completed": 1
       },
       "release_date": "February 26th, 2019",
@@ -53474,11 +53403,10 @@
       "community_rating": 4.0,
       "community_sentiment": "Very Positive",
       "community_rating_count": 1,
-      "community_total": 8,
+      "community_total": 7,
       "community_status_counts": {
         "completed": 3,
         "interested": 3,
-        "queued": 1,
         "abandoned": 1
       },
       "release_date": "March 16th, 2022",
@@ -53740,10 +53668,10 @@
       ],
       "playtime_category": "Tight Campaign",
       "playtime_hours": "6-9 Hours",
-      "community_total": 4,
+      "community_total": 3,
       "community_status_counts": {
-        "queued": 2,
-        "no_interest": 2
+        "no_interest": 2,
+        "queued": 1
       },
       "release_date": "August 16th, 2016",
       "developer": "Ubisoft Chengdu",
@@ -53804,11 +53732,11 @@
       "community_rating": 4.0,
       "community_sentiment": "Very Positive",
       "community_rating_count": 1,
-      "community_total": 9,
+      "community_total": 8,
       "community_status_counts": {
         "interested": 4,
-        "queued": 2,
         "abandoned": 2,
+        "queued": 1,
         "completed": 1
       },
       "release_date": "February 9th, 2016",
@@ -53875,10 +53803,10 @@
       "community_rating": 4.0,
       "community_sentiment": "Very Positive",
       "community_rating_count": 1,
-      "community_total": 9,
+      "community_total": 8,
       "community_status_counts": {
-        "queued": 3,
         "interested": 3,
+        "queued": 2,
         "completed": 2,
         "abandoned": 1
       },
@@ -53957,11 +53885,11 @@
       "community_rating": 4.0,
       "community_sentiment": "Very Positive",
       "community_rating_count": 1,
-      "community_total": 12,
+      "community_total": 11,
       "community_status_counts": {
         "completed": 7,
-        "queued": 2,
         "interested": 2,
+        "queued": 1,
         "no_interest": 1
       },
       "release_date": "June 24th, 2014",
@@ -54259,12 +54187,12 @@
       "community_rating": 4.5,
       "community_sentiment": "Very Positive",
       "community_rating_count": 1,
-      "community_total": 9,
+      "community_total": 8,
       "community_status_counts": {
         "completed": 3,
-        "queued": 2,
         "interested": 2,
         "playing": 1,
+        "queued": 1,
         "no_interest": 1
       },
       "release_date": "February 1st, 2022",
@@ -54855,10 +54783,9 @@
       "community_rating": 4.5,
       "community_sentiment": "Very Positive",
       "community_rating_count": 1,
-      "community_total": 4,
+      "community_total": 3,
       "community_status_counts": {
         "playing": 1,
-        "queued": 1,
         "abandoned": 1,
         "interested": 1
       },
@@ -55151,12 +55078,11 @@
       "community_rating": 3.5,
       "community_sentiment": "Mostly Positive",
       "community_rating_count": 1,
-      "community_total": 7,
+      "community_total": 6,
       "community_status_counts": {
         "abandoned": 2,
         "interested": 2,
         "queued": 1,
-        "completed": 1,
         "no_interest": 1
       },
       "release_date": "November 30th, 2022",
@@ -55249,10 +55175,10 @@
       ],
       "playtime_category": "Massive Odyssey",
       "playtime_hours": "90-119 Hours",
-      "community_total": 6,
+      "community_total": 5,
       "community_status_counts": {
-        "queued": 2,
         "interested": 2,
+        "queued": 1,
         "completed": 1,
         "no_interest": 1
       },
@@ -55484,11 +55410,11 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/g7vlaanlh2eu7ou9avtz.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sctsx7.jpg"
       ],
-      "community_total": 7,
+      "community_total": 6,
       "community_status_counts": {
         "interested": 3,
         "queued": 2,
-        "completed": 2
+        "completed": 1
       },
       "release_date": "March 8th, 2018",
       "developer": "Fatshark",
@@ -55571,10 +55497,9 @@
       ],
       "playtime_category": "Grand Saga",
       "playtime_hours": "60-89 Hours",
-      "community_total": 4,
+      "community_total": 3,
       "community_status_counts": {
         "no_interest": 2,
-        "queued": 1,
         "interested": 1
       },
       "release_date": "October 13th, 2015",
@@ -55664,11 +55589,11 @@
       ],
       "playtime_category": "Lengthy Expedition",
       "playtime_hours": "40-59 Hours",
-      "community_total": 9,
+      "community_total": 8,
       "community_status_counts": {
-        "queued": 3,
         "interested": 3,
-        "no_interest": 3
+        "no_interest": 3,
+        "queued": 2
       },
       "release_date": "August 27th, 2020",
       "developer": "inXile Entertainment",
@@ -55751,10 +55676,9 @@
       ],
       "playtime_category": "Hearty Journey",
       "playtime_hours": "25-39 Hours",
-      "community_total": 4,
+      "community_total": 3,
       "community_status_counts": {
         "no_interest": 2,
-        "queued": 1,
         "interested": 1
       },
       "release_date": "February 25th, 2020",
@@ -55844,8 +55768,8 @@
       "community_rating_count": 4,
       "community_total": 17,
       "community_status_counts": {
-        "completed": 9,
-        "queued": 4,
+        "completed": 10,
+        "queued": 3,
         "abandoned": 3,
         "interested": 1
       },
@@ -55917,11 +55841,11 @@
       "community_rating": 4.3,
       "community_sentiment": "Very Positive",
       "community_rating_count": 3,
-      "community_total": 18,
+      "community_total": 17,
       "community_status_counts": {
         "interested": 6,
         "completed": 5,
-        "queued": 4,
+        "queued": 3,
         "playing": 1,
         "abandoned": 1,
         "no_interest": 1
@@ -56025,11 +55949,11 @@
       ],
       "playtime_category": "Hearty Journey",
       "playtime_hours": "25-39 Hours",
-      "community_total": 12,
+      "community_total": 11,
       "community_status_counts": {
         "interested": 5,
-        "queued": 3,
         "completed": 3,
+        "queued": 2,
         "abandoned": 1
       },
       "release_date": "October 29th, 2020",
@@ -56128,10 +56052,10 @@
       "community_rating": 3.0,
       "community_sentiment": "Mostly Positive",
       "community_rating_count": 2,
-      "community_total": 8,
+      "community_total": 7,
       "community_status_counts": {
         "completed": 3,
-        "queued": 2,
+        "queued": 1,
         "abandoned": 1,
         "interested": 1,
         "no_interest": 1
@@ -56902,11 +56826,11 @@
       "community_rating": 4.5,
       "community_sentiment": "Very Positive",
       "community_rating_count": 1,
-      "community_total": 11,
+      "community_total": 10,
       "community_status_counts": {
         "interested": 4,
-        "queued": 3,
         "completed": 3,
+        "queued": 2,
         "no_interest": 1
       },
       "release_date": "October 26th, 2017",
@@ -56996,11 +56920,11 @@
       "community_rating": 4.8,
       "community_sentiment": "Overwhelmingly Positive",
       "community_rating_count": 1,
-      "community_total": 13,
+      "community_total": 12,
       "community_status_counts": {
         "completed": 8,
-        "queued": 2,
         "interested": 2,
+        "queued": 1,
         "abandoned": 1
       },
       "release_date": "May 20th, 2014",
@@ -57080,11 +57004,11 @@
       "community_rating": 4.6,
       "community_sentiment": "Overwhelmingly Positive",
       "community_rating_count": 2,
-      "community_total": 10,
+      "community_total": 9,
       "community_status_counts": {
         "completed": 5,
-        "queued": 2,
         "interested": 2,
+        "queued": 1,
         "no_interest": 1
       },
       "release_date": "May 4th, 2015",
@@ -57149,9 +57073,9 @@
       "community_rating": 3.5,
       "community_sentiment": "Mostly Positive",
       "community_rating_count": 1,
-      "community_total": 8,
+      "community_total": 7,
       "community_status_counts": {
-        "queued": 3,
+        "queued": 2,
         "completed": 2,
         "interested": 2,
         "no_interest": 1
@@ -57517,9 +57441,9 @@
       "community_rating": 3.5,
       "community_sentiment": "Mostly Positive",
       "community_rating_count": 1,
-      "community_total": 7,
+      "community_total": 6,
       "community_status_counts": {
-        "queued": 3,
+        "queued": 2,
         "completed": 2,
         "no_interest": 2
       },
@@ -57584,9 +57508,9 @@
       ],
       "playtime_category": "Solid Campaign",
       "playtime_hours": "15-24 Hours",
-      "community_total": 9,
+      "community_total": 8,
       "community_status_counts": {
-        "queued": 4,
+        "queued": 3,
         "completed": 3,
         "interested": 1,
         "no_interest": 1
@@ -57807,10 +57731,9 @@
       ],
       "playtime_category": "Tight Campaign",
       "playtime_hours": "6-9 Hours",
-      "community_total": 4,
+      "community_total": 3,
       "community_status_counts": {
         "no_interest": 2,
-        "queued": 1,
         "interested": 1
       },
       "release_date": "September 15th, 2009",
