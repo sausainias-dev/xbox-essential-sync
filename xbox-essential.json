@@ -8,7 +8,7 @@
     "ea_play": "https://gamescriptions.com/subscription/service/xbox_ea_play",
     "ubisoft_classics": "https://gamescriptions.com/subscription/service/xbox_ubisoft_classics"
   },
-  "updated_at": "2026-12-13T07:18:50.661208+00:00",
+  "updated_at": "2026-12-14T02:59:37.534435+00:00",
   "service_counts": {
     "essential": 73,
     "pc": 574,
@@ -188,9 +188,9 @@
       "description": "Xbox Game Pass Ultimate includes new games on day one, a library of 500+ games on Xbox console, PC, and supported devices, and the ability to stream games anywhere at our best quality. Check out the latest games on Game Pass Ultimate. What's leaving, upcoming releases, and a full list of titles!",
       "available_count": 652,
       "genre_counts": {
-        "Adventure": 421,
+        "Adventure": 422,
         "Indie": 197,
-        "Shooter": 175,
+        "Shooter": 178,
         "Simulator": 169,
         "Strategy": 142,
         "Platform": 81,
@@ -338,42 +338,42 @@
           "name": "A Game About Digging A Hole",
           "url": "https://gamescriptions.com/game/325554",
           "year": 2025,
-          "date_label": "Dec 15",
+          "date_label": "Tomorrow",
           "date_type": "leaves"
         },
         {
           "name": "Clone Drone in the Danger Zone",
           "url": "https://gamescriptions.com/game/29411",
           "year": 2021,
-          "date_label": "Dec 15",
+          "date_label": "Tomorrow",
           "date_type": "leaves"
         },
         {
           "name": "For the King II",
           "url": "https://gamescriptions.com/game/217311",
           "year": 2023,
-          "date_label": "Dec 15",
+          "date_label": "Tomorrow",
           "date_type": "leaves"
         },
         {
           "name": "Lost Records: Bloom & Rage",
           "url": "https://gamescriptions.com/game/279642",
           "year": 2025,
-          "date_label": "Dec 15",
+          "date_label": "Tomorrow",
           "date_type": "leaves"
         },
         {
           "name": "Monster Sanctuary",
           "url": "https://gamescriptions.com/game/89594",
           "year": 2020,
-          "date_label": "Dec 15",
+          "date_label": "Tomorrow",
           "date_type": "leaves"
         },
         {
           "name": "Symphonia",
           "url": "https://gamescriptions.com/game/263008",
           "year": 2024,
-          "date_label": "Dec 15",
+          "date_label": "Tomorrow",
           "date_type": "leaves"
         },
         {
@@ -430,26 +430,8 @@
         {
           "name": "Doki Doki Literature Club Plus!",
           "year": 2021,
-          "date_label": "Dec 15",
+          "date_label": "Tomorrow",
           "date_type": "arrives"
-        },
-        {
-          "name": "Snap & Grab",
-          "year": 2026,
-          "date_label": "TBD",
-          "date_type": "tbd"
-        },
-        {
-          "name": "What Goes Up",
-          "year": 2026,
-          "date_label": "TBD",
-          "date_type": "tbd"
-        },
-        {
-          "name": "Wildekin",
-          "year": 2026,
-          "date_label": "TBD",
-          "date_type": "tbd"
         },
         {
           "name": "Armatus",
@@ -479,6 +461,12 @@
           "name": "Witchbrook",
           "year": 2027,
           "date_label": "Jan 28",
+          "date_type": "arrives"
+        },
+        {
+          "name": "Mr Magpie's Harmless Card Game",
+          "year": 2027,
+          "date_label": "Feb 18",
           "date_type": "arrives"
         },
         {
@@ -518,13 +506,13 @@
           "date_type": "arrives"
         },
         {
-          "name": "Mr Magpie's Harmless Card Game",
+          "name": "Erosion",
           "year": 2027,
-          "date_label": "Mar 31",
+          "date_label": "Apr 2",
           "date_type": "arrives"
         },
         {
-          "name": "Erosion",
+          "name": "Spyro: A Realm Beyond",
           "year": 2027,
           "date_label": "Apr 2",
           "date_type": "arrives"
@@ -691,13 +679,13 @@
           "date_type": "tbd"
         },
         {
-          "name": "Son of Thanjai",
-          "year": 2027,
+          "name": "Snap & Grab",
+          "year": 2026,
           "date_label": "TBD",
           "date_type": "tbd"
         },
         {
-          "name": "Spyro: A Realm Beyond",
+          "name": "Son of Thanjai",
           "year": 2027,
           "date_label": "TBD",
           "date_type": "tbd"
@@ -747,8 +735,30 @@
           "date_type": "tbd"
         },
         {
+          "name": "What Goes Up",
+          "year": 2026,
+          "date_label": "TBD",
+          "date_type": "tbd"
+        },
+        {
+          "name": "Wildekin",
+          "year": 2026,
+          "date_label": "TBD",
+          "date_type": "tbd"
+        },
+        {
           "name": "Ark II",
           "year": 2028,
+          "date_label": "TBD",
+          "date_type": "tbd"
+        },
+        {
+          "name": "Fallout 3: Remaster",
+          "date_label": "TBD",
+          "date_type": "tbd"
+        },
+        {
+          "name": "Fallout: New Vegas Remaster",
           "date_label": "TBD",
           "date_type": "tbd"
         },
@@ -764,6 +774,11 @@
         },
         {
           "name": "Fallout 5",
+          "date_label": "TBD",
+          "date_type": "tbd"
+        },
+        {
+          "name": "Wolfenstein 3",
           "date_label": "TBD",
           "date_type": "tbd"
         }
@@ -2763,105 +2778,8 @@
             "Xbox One",
             "PC (Microsoft Windows)"
           ],
-          "availability_date": "Dec 15",
+          "availability_date": "Tomorrow",
           "availability_date_type": "arrives"
-        },
-        {
-          "name": "Snap & Grab",
-          "year": 2026,
-          "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9xi4.jpg",
-          "screenshot_urls": [
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scx9pg.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scx9pf.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scx9pe.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scx9ph.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scx9pc.jpg"
-          ],
-          "playtime_category": "Tight Campaign",
-          "playtime_hours": "6-9 Hours",
-          "release_date": "April 24th, 2026",
-          "developer": "No Goblin",
-          "description": "Do crimes using only your camera and your crew! In Snap & Grab, any photo you take could be the key to cool crime success. Travel to exotic sandbox locations, photograph treasures and reveal threats, then combine your photos in unique ways to create a rad heist plan.",
-          "genres": [
-            "Third-Person",
-            "Strategy",
-            "Adventure",
-            "Indie"
-          ],
-          "game_modes": [
-            "Single-Player"
-          ],
-          "game_style": [
-            "Action"
-          ],
-          "platforms": [
-            "PC (Microsoft Windows)"
-          ],
-          "availability_date": "TBD",
-          "availability_date_type": "tbd"
-        },
-        {
-          "name": "What Goes Up",
-          "year": 2026,
-          "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocryr.jpg",
-          "screenshot_urls": [
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc14z9z.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14z9n.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14z9o.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14z9p.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14z9q.jpg"
-          ],
-          "description": "A chaotic co-op physics-building game where you stack, balance and jury rig gigantic junk towers to ridiculous heights for collection using the power of grav guns and friendship before the clock runs out",
-          "genres": [
-            "Third-Person",
-            "Puzzle"
-          ],
-          "game_modes": [
-            "Single-Player",
-            "Multiplayer",
-            "Co-Op"
-          ],
-          "game_style": [],
-          "platforms": [
-            "Xbox Series X|S",
-            "PC (Microsoft Windows)"
-          ],
-          "availability_date": "TBD",
-          "availability_date_type": "tbd"
-        },
-        {
-          "name": "Wildekin",
-          "year": 2026,
-          "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coabgi.jpg",
-          "screenshot_urls": [
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scyntp.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyntq.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyntr.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scynts.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyntt.jpg"
-          ],
-          "description": "Wildekin is a 3D pixel-art adventure where up to 4 friends can build, explore, survive and thrive—or at least try to before some creature tries to turn you into a light snack!",
-          "genres": [
-            "Isometric",
-            "Adventure",
-            "Indie"
-          ],
-          "game_modes": [
-            "Single-Player",
-            "Multiplayer",
-            "Co-Op"
-          ],
-          "game_style": [
-            "Action",
-            "Survival"
-          ],
-          "platforms": [
-            "Xbox Series X|S",
-            "Xbox One",
-            "PC (Microsoft Windows)"
-          ],
-          "availability_date": "TBD",
-          "availability_date_type": "tbd"
         },
         {
           "name": "Armatus",
@@ -3025,6 +2943,35 @@
             "PC (Microsoft Windows)"
           ],
           "availability_date": "Jan 28",
+          "availability_date_type": "arrives"
+        },
+        {
+          "name": "Mr Magpie's Harmless Card Game",
+          "year": 2027,
+          "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9yqq.jpg",
+          "screenshot_urls": [
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scxg2v.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxg2u.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxg2t.jpg"
+          ],
+          "description": "A push-your-luck roguelike deckbuilder. Set in a corporate backrooms. Played against a creepy puppet.",
+          "genres": [
+            "First-Person",
+            "Strategy",
+            "Turn-Based Strategy",
+            "Indie"
+          ],
+          "game_modes": [
+            "Single-Player"
+          ],
+          "game_style": [
+            "Horror"
+          ],
+          "platforms": [
+            "Xbox Series X|S",
+            "PC (Microsoft Windows)"
+          ],
+          "availability_date": "Feb 18",
           "availability_date_type": "arrives"
         },
         {
@@ -3219,35 +3166,6 @@
           "availability_date_type": "arrives"
         },
         {
-          "name": "Mr Magpie's Harmless Card Game",
-          "year": 2027,
-          "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9yqq.jpg",
-          "screenshot_urls": [
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scxg2v.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxg2u.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxg2t.jpg"
-          ],
-          "description": "A push-your-luck roguelike deckbuilder. Set in a corporate backrooms. Played against a creepy puppet.",
-          "genres": [
-            "First-Person",
-            "Strategy",
-            "Turn-Based Strategy",
-            "Indie"
-          ],
-          "game_modes": [
-            "Single-Player"
-          ],
-          "game_style": [
-            "Horror"
-          ],
-          "platforms": [
-            "Xbox Series X|S",
-            "PC (Microsoft Windows)"
-          ],
-          "availability_date": "Mar 31",
-          "availability_date_type": "arrives"
-        },
-        {
           "name": "Erosion",
           "year": 2027,
           "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coav92.jpg",
@@ -3261,6 +3179,35 @@
           "description": "Your daughter's been kidnapped. Every death costs you a decade. Explore a roguelike open world where your actions reshape the timeline.",
           "genres": [
             "Isometric",
+            "Adventure"
+          ],
+          "game_modes": [
+            "Single-Player"
+          ],
+          "game_style": [
+            "Action"
+          ],
+          "platforms": [
+            "Xbox Series X|S",
+            "PC (Microsoft Windows)"
+          ],
+          "availability_date": "Apr 2",
+          "availability_date_type": "arrives"
+        },
+        {
+          "name": "Spyro: A Realm Beyond",
+          "year": 2027,
+          "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxdc.jpg",
+          "screenshot_urls": [
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc13pdl.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13pdi.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13pdj.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13pdk.jpg"
+          ],
+          "description": "Take flight in a brand-new journey through a strange and wondrous realm. When Spyro finds himself stranded, his journey to discover a way home is interrupted by the arrival of a vicious invading force known as the Scavs.",
+          "genres": [
+            "Third-Person",
+            "Platform",
             "Adventure"
           ],
           "game_modes": [
@@ -4195,6 +4142,40 @@
           "availability_date_type": "tbd"
         },
         {
+          "name": "Snap & Grab",
+          "year": 2026,
+          "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9xi4.jpg",
+          "screenshot_urls": [
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scx9pg.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scx9pf.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scx9pe.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scx9ph.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scx9pc.jpg"
+          ],
+          "playtime_category": "Tight Campaign",
+          "playtime_hours": "6-9 Hours",
+          "release_date": "April 24th, 2026",
+          "developer": "No Goblin",
+          "description": "Do crimes using only your camera and your crew! In Snap & Grab, any photo you take could be the key to cool crime success. Travel to exotic sandbox locations, photograph treasures and reveal threats, then combine your photos in unique ways to create a rad heist plan.",
+          "genres": [
+            "Third-Person",
+            "Strategy",
+            "Adventure",
+            "Indie"
+          ],
+          "game_modes": [
+            "Single-Player"
+          ],
+          "game_style": [
+            "Action"
+          ],
+          "platforms": [
+            "PC (Microsoft Windows)"
+          ],
+          "availability_date": "TBD",
+          "availability_date_type": "tbd"
+        },
+        {
           "name": "Son of Thanjai",
           "year": 2027,
           "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coab96.jpg",
@@ -4208,35 +4189,6 @@
           "description": "Son of Thanjai is a cinematic action-adventure epic set in the culturally rich 11th-century South India. As a Chola king burdened by legacy, you must embark on a personal journey that blurs the line between duty and destiny. Will you rise as a legend–or be forgotten?",
           "genres": [
             "Third-Person",
-            "Adventure"
-          ],
-          "game_modes": [
-            "Single-Player"
-          ],
-          "game_style": [
-            "Action"
-          ],
-          "platforms": [
-            "Xbox Series X|S",
-            "PC (Microsoft Windows)"
-          ],
-          "availability_date": "TBD",
-          "availability_date_type": "tbd"
-        },
-        {
-          "name": "Spyro: A Realm Beyond",
-          "year": 2027,
-          "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxdc.jpg",
-          "screenshot_urls": [
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc13pdl.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13pdi.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13pdj.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13pdk.jpg"
-          ],
-          "description": "Take flight in a brand-new journey through a strange and wondrous realm. When Spyro finds himself stranded, his journey to discover a way home is interrupted by the arrival of a vicious invading force known as the Scavs.",
-          "genres": [
-            "Third-Person",
-            "Platform",
             "Adventure"
           ],
           "game_modes": [
@@ -4496,6 +4448,69 @@
           "availability_date_type": "tbd"
         },
         {
+          "name": "What Goes Up",
+          "year": 2026,
+          "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocryr.jpg",
+          "screenshot_urls": [
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc14z9z.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14z9n.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14z9o.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14z9p.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14z9q.jpg"
+          ],
+          "description": "A chaotic co-op physics-building game where you stack, balance and jury rig gigantic junk towers to ridiculous heights for collection using the power of grav guns and friendship before the clock runs out",
+          "genres": [
+            "Third-Person",
+            "Puzzle"
+          ],
+          "game_modes": [
+            "Single-Player",
+            "Multiplayer",
+            "Co-Op"
+          ],
+          "game_style": [],
+          "platforms": [
+            "Xbox Series X|S",
+            "PC (Microsoft Windows)"
+          ],
+          "availability_date": "TBD",
+          "availability_date_type": "tbd"
+        },
+        {
+          "name": "Wildekin",
+          "year": 2026,
+          "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coabgi.jpg",
+          "screenshot_urls": [
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scyntp.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyntq.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyntr.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scynts.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyntt.jpg"
+          ],
+          "description": "Wildekin is a 3D pixel-art adventure where up to 4 friends can build, explore, survive and thrive—or at least try to before some creature tries to turn you into a light snack!",
+          "genres": [
+            "Isometric",
+            "Adventure",
+            "Indie"
+          ],
+          "game_modes": [
+            "Single-Player",
+            "Multiplayer",
+            "Co-Op"
+          ],
+          "game_style": [
+            "Action",
+            "Survival"
+          ],
+          "platforms": [
+            "Xbox Series X|S",
+            "Xbox One",
+            "PC (Microsoft Windows)"
+          ],
+          "availability_date": "TBD",
+          "availability_date_type": "tbd"
+        },
+        {
           "name": "Ark II",
           "year": 2028,
           "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4v2q.jpg",
@@ -4529,6 +4544,62 @@
             "Xbox Series X|S",
             "PC (Microsoft Windows)"
           ],
+          "availability_date": "TBD",
+          "availability_date_type": "tbd"
+        },
+        {
+          "name": "Fallout 3: Remaster",
+          "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocj2i.jpg",
+          "developer": "Bethesda Game Studios",
+          "publisher": "Bethesda Softworks",
+          "description": "A remaster of Fallout 3 announced on July 17, 2026.",
+          "genres": [
+            "First-Person",
+            "Third-Person",
+            "Shooter",
+            "Role-Playing"
+          ],
+          "game_modes": [
+            "Single-Player"
+          ],
+          "game_style": [
+            "Action",
+            "Sci-Fi",
+            "Survival",
+            "Stealth",
+            "Sandbox",
+            "Open World"
+          ],
+          "platforms": [
+            "PC (Microsoft Windows)"
+          ],
+          "availability_date": "TBD",
+          "availability_date_type": "tbd"
+        },
+        {
+          "name": "Fallout: New Vegas Remaster",
+          "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cockkx.jpg",
+          "developer": "Bethesda Game Studios",
+          "publisher": "Bethesda Softworks",
+          "description": "A remaster of Fallout: New Vegas announced on July 17, 2026.",
+          "genres": [
+            "First-Person",
+            "Third-Person",
+            "Shooter",
+            "Role-Playing"
+          ],
+          "game_modes": [
+            "Single-Player"
+          ],
+          "game_style": [
+            "Action",
+            "Sci-Fi",
+            "Survival",
+            "Stealth",
+            "Sandbox",
+            "Open World"
+          ],
+          "platforms": [],
           "availability_date": "TBD",
           "availability_date_type": "tbd"
         },
@@ -4607,6 +4678,23 @@
             "Sandbox",
             "Open World"
           ],
+          "platforms": [],
+          "availability_date": "TBD",
+          "availability_date_type": "tbd"
+        },
+        {
+          "name": "Wolfenstein 3",
+          "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/codd8p.jpg",
+          "developer": "MachineGames",
+          "publisher": "Bethesda Softworks",
+          "genres": [
+            "Shooter",
+            "Adventure"
+          ],
+          "game_modes": [
+            "Single-Player"
+          ],
+          "game_style": [],
           "platforms": [],
           "availability_date": "TBD",
           "availability_date_type": "tbd"
@@ -4814,9 +4902,9 @@
         "ultimate": "Dec 09, 2025"
       },
       "leaving_dates": {
-        "pc": "Dec 15",
-        "premium": "Dec 15",
-        "ultimate": "Dec 15"
+        "pc": "Tomorrow",
+        "premium": "Tomorrow",
+        "ultimate": "Tomorrow"
       },
       "new_plan_order": {},
       "leaving_plan_order": {
@@ -13667,9 +13755,9 @@
         "ultimate": "Dec 05, 2023"
       },
       "leaving_dates": {
-        "pc": "Dec 15",
-        "premium": "Dec 15",
-        "ultimate": "Dec 15"
+        "pc": "Tomorrow",
+        "premium": "Tomorrow",
+        "ultimate": "Tomorrow"
       },
       "new_plan_order": {},
       "leaving_plan_order": {
@@ -23795,9 +23883,9 @@
         "ultimate": "Sep 17, 2025"
       },
       "leaving_dates": {
-        "pc": "Dec 15",
-        "premium": "Dec 15",
-        "ultimate": "Dec 15"
+        "pc": "Tomorrow",
+        "premium": "Tomorrow",
+        "ultimate": "Tomorrow"
       },
       "new_plan_order": {},
       "leaving_plan_order": {
@@ -31655,9 +31743,9 @@
         "ultimate": "Dec 02, 2025"
       },
       "leaving_dates": {
-        "pc": "Dec 15",
-        "premium": "Dec 15",
-        "ultimate": "Dec 15"
+        "pc": "Tomorrow",
+        "premium": "Tomorrow",
+        "ultimate": "Tomorrow"
       },
       "new_plan_order": {},
       "leaving_plan_order": {
@@ -31955,11 +32043,11 @@
       "year": 2024,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8owk.jpg",
       "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scsqxs.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsqxt.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scsqxt.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsqxv.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsqxs.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsqxq.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsqxr.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsqxv.jpg"
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsqxr.jpg"
       ],
       "community_total": 5,
       "community_status_counts": {
@@ -34406,10 +34494,10 @@
         "ultimate": "December 2020"
       },
       "leaving_dates": {
-        "essential": "Dec 15",
-        "pc": "Dec 15",
-        "premium": "Dec 15",
-        "ultimate": "Dec 15"
+        "essential": "Tomorrow",
+        "pc": "Tomorrow",
+        "premium": "Tomorrow",
+        "ultimate": "Tomorrow"
       },
       "new_plan_order": {},
       "leaving_plan_order": {
@@ -47496,9 +47584,9 @@
         "ultimate": "Jun 03, 2025"
       },
       "leaving_dates": {
-        "pc": "Dec 15",
-        "premium": "Dec 15",
-        "ultimate": "Dec 15"
+        "pc": "Tomorrow",
+        "premium": "Tomorrow",
+        "ultimate": "Tomorrow"
       },
       "new_plan_order": {},
       "leaving_plan_order": {
