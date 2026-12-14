@@ -1,12 +1,12 @@
 {
   "source": "Subli.one Xbox Game Pass Ultimate",
-  "updated_at": "2026-12-13T21:52:49.965942+00:00",
-  "count": 60,
+  "updated_at": "2026-12-14T14:25:21.624671+00:00",
+  "count": 64,
   "games": [
     {
       "name": "Doki Doki Literature Club Plus!",
       "year": 2021,
-      "availability_date": "Dec 15",
+      "availability_date": "Tomorrow",
       "availability_date_type": "arrives",
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coawpa.jpg",
       "screenshot_urls": [
@@ -207,6 +207,35 @@
       ]
     },
     {
+      "name": "Mr Magpie's Harmless Card Game",
+      "year": 2027,
+      "availability_date": "Feb 18",
+      "availability_date_type": "arrives",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9yqq.jpg",
+      "screenshot_urls": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scxg2v.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxg2u.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxg2t.jpg"
+      ],
+      "description": "A push-your-luck roguelike deckbuilder. Set in a corporate backrooms. Played against a creepy puppet.",
+      "genres": [
+        "First-Person",
+        "Strategy",
+        "Turn-Based Strategy",
+        "Indie"
+      ],
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Horror"
+      ],
+      "platforms": [
+        "Xbox Series X|S",
+        "PC (Microsoft Windows)"
+      ]
+    },
+    {
       "name": "Persona 4 Revival",
       "year": 2027,
       "availability_date": "Feb 18",
@@ -398,35 +427,6 @@
       ]
     },
     {
-      "name": "Mr Magpie's Harmless Card Game",
-      "year": 2027,
-      "availability_date": "Mar 31",
-      "availability_date_type": "arrives",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9yqq.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scxg2v.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxg2u.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxg2t.jpg"
-      ],
-      "description": "A push-your-luck roguelike deckbuilder. Set in a corporate backrooms. Played against a creepy puppet.",
-      "genres": [
-        "First-Person",
-        "Strategy",
-        "Turn-Based Strategy",
-        "Indie"
-      ],
-      "game_modes": [
-        "Single-Player"
-      ],
-      "game_style": [
-        "Horror"
-      ],
-      "platforms": [
-        "Xbox Series X|S",
-        "PC (Microsoft Windows)"
-      ]
-    },
-    {
       "name": "Erosion",
       "year": 2027,
       "availability_date": "Apr 2",
@@ -442,6 +442,35 @@
       "description": "Your daughter's been kidnapped. Every death costs you a decade. Explore a roguelike open world where your actions reshape the timeline.",
       "genres": [
         "Isometric",
+        "Adventure"
+      ],
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action"
+      ],
+      "platforms": [
+        "Xbox Series X|S",
+        "PC (Microsoft Windows)"
+      ]
+    },
+    {
+      "name": "Spyro: A Realm Beyond",
+      "year": 2027,
+      "availability_date": "Apr 2",
+      "availability_date_type": "arrives",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxdc.jpg",
+      "screenshot_urls": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc13pdl.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13pdi.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13pdj.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13pdk.jpg"
+      ],
+      "description": "Take flight in a brand-new journey through a strange and wondrous realm. When Spyro finds himself stranded, his journey to discover a way home is interrupted by the arrival of a vicious invading force known as the Scavs.",
+      "genres": [
+        "Third-Person",
+        "Platform",
         "Adventure"
       ],
       "game_modes": [
@@ -1437,35 +1466,6 @@
       ]
     },
     {
-      "name": "Spyro: A Realm Beyond",
-      "year": 2027,
-      "availability_date": "TBD",
-      "availability_date_type": "tbd",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxdc.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc13pdl.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13pdi.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13pdj.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13pdk.jpg"
-      ],
-      "description": "Take flight in a brand-new journey through a strange and wondrous realm. When Spyro finds himself stranded, his journey to discover a way home is interrupted by the arrival of a vicious invading force known as the Scavs.",
-      "genres": [
-        "Third-Person",
-        "Platform",
-        "Adventure"
-      ],
-      "game_modes": [
-        "Single-Player"
-      ],
-      "game_style": [
-        "Action"
-      ],
-      "platforms": [
-        "Xbox Series X|S",
-        "PC (Microsoft Windows)"
-      ]
-    },
-    {
       "name": "State of Decay 3",
       "year": 2027,
       "availability_date": "TBD",
@@ -1809,6 +1809,62 @@
       ]
     },
     {
+      "name": "Fallout 3: Remaster",
+      "availability_date": "TBD",
+      "availability_date_type": "tbd",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocj2i.jpg",
+      "developer": "Bethesda Game Studios",
+      "publisher": "Bethesda Softworks",
+      "description": "A remaster of Fallout 3 announced on July 17, 2026.",
+      "genres": [
+        "First-Person",
+        "Third-Person",
+        "Shooter",
+        "Role-Playing"
+      ],
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi",
+        "Survival",
+        "Stealth",
+        "Sandbox",
+        "Open World"
+      ],
+      "platforms": [
+        "PC (Microsoft Windows)"
+      ]
+    },
+    {
+      "name": "Fallout: New Vegas Remaster",
+      "availability_date": "TBD",
+      "availability_date_type": "tbd",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cockkx.jpg",
+      "developer": "Bethesda Game Studios",
+      "publisher": "Bethesda Softworks",
+      "description": "A remaster of Fallout: New Vegas announced on July 17, 2026.",
+      "genres": [
+        "First-Person",
+        "Third-Person",
+        "Shooter",
+        "Role-Playing"
+      ],
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi",
+        "Survival",
+        "Stealth",
+        "Sandbox",
+        "Open World"
+      ],
+      "platforms": []
+    },
+    {
       "name": "OD: Knock",
       "availability_date": "TBD",
       "availability_date_type": "tbd",
@@ -1886,6 +1942,49 @@
         "Open World"
       ],
       "platforms": []
+    },
+    {
+      "name": "Wolfenstein 3",
+      "availability_date": "TBD",
+      "availability_date_type": "tbd",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/codd8p.jpg",
+      "developer": "MachineGames",
+      "publisher": "Bethesda Softworks",
+      "genres": [
+        "Shooter",
+        "Adventure"
+      ],
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [],
+      "platforms": []
+    },
+    {
+      "name": "Diablo V",
+      "year": 2029,
+      "availability_date": "Mar 31",
+      "availability_date_type": "arrives",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocw4k.jpg",
+      "description": "For three decades, Sanctuary has stood on the edge of oblivion, and we’ve managed to push the darkness back… until now. The next era of Diablo is now in development. Revealed during the BlizzCon 2026 Opening Ceremony, Diablo V takes players into a Sanctuary that has fallen.",
+      "genres": [
+        "Isometric",
+        "Role-Playing",
+        "Hack and Slash"
+      ],
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy",
+        "Horror"
+      ],
+      "platforms": [
+        "PC (Microsoft Windows)"
+      ]
     }
   ]
 }
