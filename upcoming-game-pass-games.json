@@ -1,47 +1,8 @@
 {
   "source": "Subli.one Xbox Game Pass Ultimate",
-  "updated_at": "2026-12-14T14:25:21.624671+00:00",
-  "count": 64,
+  "updated_at": "2026-12-15T14:07:00.409426+00:00",
+  "count": 63,
   "games": [
-    {
-      "name": "Doki Doki Literature Club Plus!",
-      "year": 2021,
-      "availability_date": "Tomorrow",
-      "availability_date_type": "arrives",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coawpa.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scagni.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scagnk.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scagnf.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scagne.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scagng.jpg"
-      ],
-      "playtime_category": "Tight Campaign",
-      "playtime_hours": "6-9 Hours",
-      "release_date": "June 30th, 2021",
-      "developer": "Team Salvato",
-      "publisher": "Serenity Forge",
-      "description": "Welcome to the club! Write poems for your crush and experience the terror of school romance in this critically-acclaimed psychological horror story.",
-      "genres": [
-        "Text",
-        "Role-Playing",
-        "Simulator",
-        "Adventure",
-        "Indie",
-        "Visual Novel"
-      ],
-      "game_modes": [
-        "Single-Player"
-      ],
-      "game_style": [
-        "Horror",
-        "Romance"
-      ],
-      "platforms": [
-        "Xbox One",
-        "PC (Microsoft Windows)"
-      ]
-    },
     {
       "name": "Armatus",
       "year": 2027,
