@@ -1,6 +1,6 @@
 {
   "source": "Subli.one Xbox Game Pass Ultimate",
-  "updated_at": "2026-12-16T08:41:41.586071+00:00",
+  "updated_at": "2026-12-16T21:12:12.558659+00:00",
   "count": 63,
   "games": [
     {
@@ -1700,17 +1700,18 @@
     },
     {
       "name": "Wildekin",
-      "year": 2026,
       "availability_date": "TBD",
       "availability_date_type": "tbd",
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coabgi.jpg",
       "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scyntp.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyntq.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scyntq.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyntt.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyntr.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scynts.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyntt.jpg"
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyntu.jpg"
       ],
+      "developer": "Cute Newt",
+      "publisher": "Chucklefish Games",
       "description": "Wildekin is a 3D pixel-art adventure where up to 4 friends can build, explore, survive and thrive—or at least try to before some creature tries to turn you into a light snack!",
       "genres": [
         "Isometric",
