@@ -8,33 +8,33 @@
     "ea_play": "https://gamescriptions.com/subscription/service/xbox_ea_play",
     "ubisoft_classics": "https://gamescriptions.com/subscription/service/xbox_ubisoft_classics"
   },
-  "updated_at": "2026-12-14T23:58:39.486185+00:00",
+  "updated_at": "2026-12-16T08:20:03.072280+00:00",
   "service_counts": {
-    "essential": 73,
-    "pc": 574,
-    "premium": 422,
-    "ultimate": 652,
+    "essential": 72,
+    "pc": 569,
+    "premium": 418,
+    "ultimate": 647,
     "ea_play": 94,
     "ubisoft_classics": 66
   },
   "genre_counts": {
     "essential": {
-      "Adventure": 42,
+      "Adventure": 41,
       "Third-Person": 39,
-      "Indie": 26,
-      "Role-Playing": 25,
+      "Indie": 25,
+      "Role-Playing": 24,
       "Shooter": 22,
       "First-Person": 20,
       "Isometric": 20,
       "Simulator": 19,
-      "Strategy": 16,
-      "Platform": 14,
+      "Strategy": 15,
+      "Platform": 13,
       "Arcade": 9,
       "Puzzle": 7,
-      "Side-View": 7,
       "Tactical": 7,
       "Hack and Slash": 6,
-      "Turn-Based Strategy": 6,
+      "Side-View": 6,
+      "Turn-Based Strategy": 5,
       "Racing": 4,
       "Fighting": 3,
       "Quiz/Trivia": 3,
@@ -43,53 +43,53 @@
       "Virtual Reality": 2
     },
     "pc": {
-      "Adventure": 346,
-      "Third-Person": 259,
-      "First-Person": 202,
-      "Role-Playing": 182,
-      "Indie": 167,
-      "Shooter": 153,
-      "Simulator": 134,
-      "Isometric": 133,
-      "Strategy": 118,
-      "Side-View": 67,
-      "Platform": 64,
+      "Adventure": 342,
+      "Third-Person": 257,
+      "First-Person": 201,
+      "Role-Playing": 181,
+      "Indie": 162,
+      "Shooter": 152,
+      "Simulator": 133,
+      "Isometric": 132,
+      "Strategy": 116,
+      "Side-View": 64,
+      "Platform": 62,
       "Puzzle": 59,
-      "Arcade": 43,
-      "Hack and Slash": 39,
+      "Arcade": 42,
+      "Hack and Slash": 38,
       "Racing": 38,
       "Sport": 38,
       "Tactical": 28,
       "Real-Time Strategy": 25,
-      "Turn-Based Strategy": 25,
-      "Fighting": 18,
+      "Turn-Based Strategy": 24,
+      "Fighting": 17,
       "Card & Board Game": 16,
       "Virtual Reality": 14,
+      "Visual Novel": 6,
       "Music": 5,
       "Point-and-Click": 5,
-      "Visual Novel": 5,
       "MOBA": 2,
-      "Text": 1
+      "Text": 2
     },
     "premium": {
-      "Adventure": 264,
-      "Third-Person": 188,
+      "Adventure": 261,
+      "Third-Person": 186,
       "First-Person": 153,
-      "Role-Playing": 143,
-      "Indie": 133,
+      "Role-Playing": 142,
+      "Indie": 128,
       "Shooter": 121,
-      "Simulator": 99,
-      "Isometric": 93,
-      "Strategy": 84,
-      "Side-View": 53,
-      "Platform": 46,
+      "Simulator": 98,
+      "Isometric": 92,
+      "Strategy": 82,
+      "Side-View": 50,
+      "Platform": 44,
       "Puzzle": 42,
-      "Arcade": 36,
-      "Hack and Slash": 36,
+      "Arcade": 35,
+      "Hack and Slash": 35,
       "Racing": 21,
       "Tactical": 21,
-      "Turn-Based Strategy": 21,
-      "Fighting": 18,
+      "Turn-Based Strategy": 20,
+      "Fighting": 17,
       "Real-Time Strategy": 16,
       "Sport": 16,
       "Card & Board Game": 11,
@@ -97,39 +97,39 @@
       "Point-and-Click": 9,
       "Quiz/Trivia": 4,
       "Music": 3,
-      "Visual Novel": 2,
-      "MOBA": 1,
-      "Text": 1
+      "Visual Novel": 3,
+      "Text": 2,
+      "MOBA": 1
     },
     "ultimate": {
-      "Adventure": 379,
-      "Third-Person": 307,
-      "First-Person": 215,
-      "Role-Playing": 194,
-      "Indie": 172,
-      "Shooter": 171,
-      "Simulator": 155,
-      "Isometric": 144,
-      "Strategy": 131,
-      "Side-View": 83,
-      "Platform": 75,
+      "Adventure": 375,
+      "Third-Person": 305,
+      "First-Person": 214,
+      "Role-Playing": 193,
+      "Shooter": 170,
+      "Indie": 167,
+      "Simulator": 154,
+      "Isometric": 143,
+      "Strategy": 129,
+      "Side-View": 80,
       "Puzzle": 74,
-      "Arcade": 57,
+      "Platform": 73,
+      "Arcade": 56,
       "Sport": 52,
       "Racing": 45,
-      "Hack and Slash": 44,
+      "Hack and Slash": 43,
       "Tactical": 32,
-      "Turn-Based Strategy": 29,
+      "Turn-Based Strategy": 28,
       "Real-Time Strategy": 26,
-      "Fighting": 24,
+      "Fighting": 23,
       "Card & Board Game": 20,
       "Virtual Reality": 16,
       "Point-and-Click": 9,
       "Music": 6,
+      "Visual Novel": 6,
       "Quiz/Trivia": 5,
-      "Visual Novel": 5,
       "MOBA": 2,
-      "Text": 1
+      "Text": 2
     },
     "ea_play": {
       "Third-Person": 62,
@@ -186,7 +186,7 @@
       "name": "Game Pass Ultimate",
       "url": "https://gamescriptions.com/subscription/service/xbox_ultimate",
       "description": "Xbox Game Pass Ultimate includes new games on day one, a library of 500+ games on Xbox console, PC, and supported devices, and the ability to stream games anywhere at our best quality. Check out the latest games on Game Pass Ultimate. What's leaving, upcoming releases, and a full list of titles!",
-      "available_count": 652,
+      "available_count": 647,
       "genre_counts": {
         "Adventure": 422,
         "Indie": 197,
@@ -207,6 +207,13 @@
         "MOBA": 2
       },
       "new_releases": [
+        {
+          "name": "Doki Doki Literature Club Plus!",
+          "url": "https://gamescriptions.com/game/152122",
+          "year": 2021,
+          "date_label": "Dec 15",
+          "date_type": "added"
+        },
         {
           "name": "Schedule I",
           "url": "https://gamescriptions.com/game/328373",
@@ -324,58 +331,9 @@
           "year": 2003,
           "date_label": "Nov 12",
           "date_type": "added"
-        },
-        {
-          "name": "John Carpenter's Toxic Commando",
-          "url": "https://gamescriptions.com/game/252485",
-          "year": 2026,
-          "date_label": "Nov 11",
-          "date_type": "added"
         }
       ],
       "leaving_soon": [
-        {
-          "name": "A Game About Digging A Hole",
-          "url": "https://gamescriptions.com/game/325554",
-          "year": 2025,
-          "date_label": "Tomorrow",
-          "date_type": "leaves"
-        },
-        {
-          "name": "Clone Drone in the Danger Zone",
-          "url": "https://gamescriptions.com/game/29411",
-          "year": 2021,
-          "date_label": "Tomorrow",
-          "date_type": "leaves"
-        },
-        {
-          "name": "For the King II",
-          "url": "https://gamescriptions.com/game/217311",
-          "year": 2023,
-          "date_label": "Tomorrow",
-          "date_type": "leaves"
-        },
-        {
-          "name": "Lost Records: Bloom & Rage",
-          "url": "https://gamescriptions.com/game/279642",
-          "year": 2025,
-          "date_label": "Tomorrow",
-          "date_type": "leaves"
-        },
-        {
-          "name": "Monster Sanctuary",
-          "url": "https://gamescriptions.com/game/89594",
-          "year": 2020,
-          "date_label": "Tomorrow",
-          "date_type": "leaves"
-        },
-        {
-          "name": "Symphonia",
-          "url": "https://gamescriptions.com/game/263008",
-          "year": 2024,
-          "date_label": "Tomorrow",
-          "date_type": "leaves"
-        },
         {
           "name": "Brews & Bastards",
           "url": "https://gamescriptions.com/game/265392",
@@ -427,12 +385,6 @@
         }
       ],
       "coming_soon": [
-        {
-          "name": "Doki Doki Literature Club Plus!",
-          "year": 2021,
-          "date_label": "Tomorrow",
-          "date_type": "arrives"
-        },
         {
           "name": "Armatus",
           "year": 2027,
@@ -797,9 +749,6 @@
           "name": "9 Kings"
         },
         {
-          "name": "A Game About Digging A Hole"
-        },
-        {
           "name": "A Game About Digging A Hole Together"
         },
         {
@@ -1121,9 +1070,6 @@
           "name": "Cities: Skylines II"
         },
         {
-          "name": "Clone Drone in the Danger Zone"
-        },
-        {
           "name": "Cloverpit"
         },
         {
@@ -1278,6 +1224,9 @@
         },
         {
           "name": "Dodo Duckie"
+        },
+        {
+          "name": "Doki Doki Literature Club Plus!"
         },
         {
           "name": "Dome Keeper"
@@ -1494,9 +1443,6 @@
         },
         {
           "name": "For Honor"
-        },
-        {
-          "name": "For the King II"
         },
         {
           "name": "Forever Ago"
@@ -1778,9 +1724,6 @@
           "name": "Lost in Random"
         },
         {
-          "name": "Lost Records: Bloom & Rage"
-        },
-        {
           "name": "Luna Abyss"
         },
         {
@@ -1875,9 +1818,6 @@
         },
         {
           "name": "Monopoly Madness"
-        },
-        {
-          "name": "Monster Sanctuary"
         },
         {
           "name": "Monster Train 2"
@@ -2366,9 +2306,6 @@
           "name": "Supermarket Simulator"
         },
         {
-          "name": "Symphonia"
-        },
-        {
           "name": "Tales of Kenzera: Zau"
         },
         {
@@ -2748,45 +2685,6 @@
         }
       ],
       "upcoming_games": [
-        {
-          "name": "Doki Doki Literature Club Plus!",
-          "year": 2021,
-          "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coawpa.jpg",
-          "screenshot_urls": [
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scagni.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scagnk.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scagnf.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scagne.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scagng.jpg"
-          ],
-          "playtime_category": "Tight Campaign",
-          "playtime_hours": "6-9 Hours",
-          "release_date": "June 30th, 2021",
-          "developer": "Team Salvato",
-          "publisher": "Serenity Forge",
-          "description": "Welcome to the club! Write poems for your crush and experience the terror of school romance in this critically-acclaimed psychological horror story.",
-          "genres": [
-            "Text",
-            "Role-Playing",
-            "Simulator",
-            "Adventure",
-            "Indie",
-            "Visual Novel"
-          ],
-          "game_modes": [
-            "Single-Player"
-          ],
-          "game_style": [
-            "Horror",
-            "Romance"
-          ],
-          "platforms": [
-            "Xbox One",
-            "PC (Microsoft Windows)"
-          ],
-          "availability_date": "Tomorrow",
-          "availability_date_type": "arrives"
-        },
         {
           "name": "Armatus",
           "year": 2027,
@@ -4734,7 +4632,7 @@
       ]
     }
   },
-  "game_count_unique": 652,
+  "game_count_unique": 647,
   "games": [
     {
       "name": "33 Immortals",
@@ -4915,110 +4813,6 @@
       }
     },
     {
-      "name": "A Game About Digging A Hole",
-      "url": "https://gamescriptions.com/game/325554",
-      "plans": [
-        "pc",
-        "premium",
-        "ultimate"
-      ],
-      "new_plans": [],
-      "leaving_plans": [
-        "pc",
-        "premium",
-        "ultimate"
-      ],
-      "plan_added_dates": {
-        "pc": "Dec 09, 2025",
-        "premium": "Dec 09, 2025",
-        "ultimate": "Dec 09, 2025"
-      },
-      "leaving_dates": {
-        "pc": "Tomorrow",
-        "premium": "Tomorrow",
-        "ultimate": "Tomorrow"
-      },
-      "new_plan_order": {},
-      "leaving_plan_order": {
-        "pc": 0,
-        "premium": 0,
-        "ultimate": 0
-      },
-      "genres": [
-        "First-Person",
-        "Simulator",
-        "Adventure",
-        "Indie",
-        "Arcade"
-      ],
-      "game_modes": [
-        "Single-Player"
-      ],
-      "game_style": [
-        "Action",
-        "Horror",
-        "Survival",
-        "Sandbox"
-      ],
-      "platforms": [
-        "Xbox Series X|S",
-        "PC (Microsoft Windows)"
-      ],
-      "essential": false,
-      "pc_game_pass": true,
-      "premium": true,
-      "ultimate": true,
-      "ea_play": false,
-      "ubisoft_classics": false,
-      "new": false,
-      "leaving": true,
-      "year": 2025,
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co95en.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scurxs.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scurxy.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scurxz.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scury0.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scury1.jpg"
-      ],
-      "playtime_category": "Short & Sweet",
-      "playtime_hours": "3-5 Hours",
-      "community_total": 5,
-      "community_status_counts": {
-        "interested": 2,
-        "queued": 1,
-        "completed": 1,
-        "no_interest": 1
-      },
-      "release_date": "February 7th, 2025",
-      "developer": "DoubleBee",
-      "publisher": "Drillhounds",
-      "description": "A minimalist game about digging a hole in the garden of a newly purchased house. Collect resources, sell them, upgrade your equipment and discover a mysterious secret. Costs you only one coffee!",
-      "plan_added_date_platforms": {
-        "pc": {
-          "pc": "Dec 09, 2025"
-        },
-        "premium": {
-          "pc": "Dec 09, 2025",
-          "xbox_series": "Dec 09, 2025"
-        },
-        "ultimate": {
-          "pc": "Dec 09, 2025",
-          "xbox_series": "Dec 09, 2025"
-        }
-      },
-      "plan_added_date_sources": {
-        "pc": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/",
-        "premium": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/",
-        "ultimate": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/"
-      },
-      "plan_added_date_precision": {
-        "pc": "day",
-        "premium": "day",
-        "ultimate": "day"
-      }
-    },
-    {
       "name": "A Game About Digging A Hole Together",
       "url": "https://gamescriptions.com/game/420890",
       "plans": [
@@ -5036,8 +4830,8 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 7,
-        "ultimate": 7
+        "pc": 8,
+        "ultimate": 8
       },
       "leaving_plan_order": {},
       "genres": [
@@ -6593,9 +6387,9 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 10,
-        "premium": 6,
-        "ultimate": 10
+        "pc": 11,
+        "premium": 8,
+        "ultimate": 11
       },
       "leaving_plan_order": {},
       "genres": [
@@ -6850,8 +6644,8 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 13,
-        "ultimate": 13
+        "pc": 14,
+        "ultimate": 14
       },
       "leaving_plan_order": {},
       "genres": [
@@ -10680,9 +10474,9 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 2,
-        "premium": 2,
-        "ultimate": 2
+        "pc": 3,
+        "premium": 4,
+        "ultimate": 3
       },
       "leaving_plan_order": {},
       "genres": [
@@ -10755,9 +10549,9 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 3,
-        "premium": 3,
-        "ultimate": 3
+        "pc": 4,
+        "premium": 5,
+        "ultimate": 4
       },
       "leaving_plan_order": {},
       "genres": [
@@ -10828,9 +10622,9 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 1,
-        "premium": 1,
-        "ultimate": 1
+        "pc": 2,
+        "premium": 3,
+        "ultimate": 2
       },
       "leaving_plan_order": {},
       "genres": [
@@ -10962,7 +10756,7 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "premium": 13
+        "premium": 15
       },
       "leaving_plan_order": {},
       "genres": [
@@ -11787,9 +11581,9 @@
       },
       "new_plan_order": {},
       "leaving_plan_order": {
-        "pc": 6,
-        "premium": 6,
-        "ultimate": 6
+        "pc": 0,
+        "premium": 0,
+        "ultimate": 0
       },
       "genres": [
         "Isometric",
@@ -13034,7 +12828,7 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "premium": 14
+        "premium": 16
       },
       "leaving_plan_order": {},
       "genres": [
@@ -13487,7 +13281,10 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc6lfp.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc6lfq.jpg"
       ],
-      "community_total": 4,
+      "community_rating": 4.0,
+      "community_sentiment": "Very Positive",
+      "community_rating_count": 1,
+      "community_total": 5,
       "community_status_counts": {
         "no_interest": 2,
         "queued": 1,
@@ -13775,110 +13572,6 @@
       }
     },
     {
-      "name": "Clone Drone in the Danger Zone",
-      "url": "https://gamescriptions.com/game/29411",
-      "plans": [
-        "pc",
-        "premium",
-        "ultimate"
-      ],
-      "new_plans": [],
-      "leaving_plans": [
-        "pc",
-        "premium",
-        "ultimate"
-      ],
-      "plan_added_dates": {
-        "pc": "Dec 05, 2023",
-        "premium": "Dec 05, 2023",
-        "ultimate": "Dec 05, 2023"
-      },
-      "leaving_dates": {
-        "pc": "Tomorrow",
-        "premium": "Tomorrow",
-        "ultimate": "Tomorrow"
-      },
-      "new_plan_order": {},
-      "leaving_plan_order": {
-        "pc": 1,
-        "premium": 1,
-        "ultimate": 1
-      },
-      "genres": [
-        "Third-Person",
-        "Fighting",
-        "Shooter",
-        "Simulator",
-        "Hack and Slash",
-        "Indie"
-      ],
-      "game_modes": [
-        "Single-Player",
-        "Multiplayer",
-        "Co-Op"
-      ],
-      "game_style": [
-        "Action",
-        "Sci-Fi",
-        "Comedy"
-      ],
-      "platforms": [
-        "Xbox Series X|S",
-        "Xbox One",
-        "PC (Microsoft Windows)"
-      ],
-      "essential": false,
-      "pc_game_pass": true,
-      "premium": true,
-      "ultimate": true,
-      "ea_play": false,
-      "ubisoft_classics": false,
-      "new": false,
-      "leaving": true,
-      "year": 2021,
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6f1a.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/u5yvvr7qbvqin9ks1gd3.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/x5g7btajlpoqprbxsnjk.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/qt8menqdnjmkjwxc6waz.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/acvgvfawmbp7iyib7uih.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/ul35q66cccmgj69qpij3.jpg"
-      ],
-      "playtime_category": "Tight Campaign",
-      "playtime_hours": "6-9 Hours",
-      "community_total": 2,
-      "community_status_counts": {
-        "completed": 1,
-        "no_interest": 1
-      },
-      "release_date": "July 27th, 2021",
-      "developer": "Doborog Games",
-      "description": "Clone Drone in the Danger Zone is a third person sword fighter where any part of your body can be sliced off. With your mind downloaded into a robot gladiator, you must survive the sinister trials of the arena.",
-      "plan_added_date_platforms": {
-        "pc": {
-          "pc": "Dec 05, 2023"
-        },
-        "premium": {
-          "pc": "Dec 05, 2023",
-          "xbox_series": "Dec 05, 2023"
-        },
-        "ultimate": {
-          "pc": "Dec 05, 2023",
-          "xbox_series": "Dec 05, 2023"
-        }
-      },
-      "plan_added_date_sources": {
-        "pc": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/",
-        "premium": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/",
-        "ultimate": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/"
-      },
-      "plan_added_date_precision": {
-        "pc": "day",
-        "premium": "day",
-        "ultimate": "day"
-      }
-    },
-    {
       "name": "Cloverpit",
       "url": "https://gamescriptions.com/game/338902",
       "plans": [
@@ -14140,10 +13833,10 @@
       "year": 2022,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co513s.jpg",
       "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/schl4a.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/schl4d.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/schl4a.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/schl4b.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/schl4c.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/schl4d.jpg"
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/schl4c.jpg"
       ],
       "playtime_category": "Grand Saga",
       "playtime_hours": "60-89 Hours",
@@ -15170,7 +14863,7 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "premium": 7
+        "premium": 9
       },
       "leaving_plan_order": {},
       "genres": [
@@ -18171,6 +17864,75 @@
       "description": "Aliens abducted your chicken friends! Play as Dodo, a brave but slightly clueless duck on a mission to bring them home. The twist?"
     },
     {
+      "name": "Doki Doki Literature Club Plus!",
+      "url": "https://gamescriptions.com/game/152122",
+      "plans": [
+        "pc",
+        "premium",
+        "ultimate"
+      ],
+      "new_plans": [
+        "pc",
+        "premium",
+        "ultimate"
+      ],
+      "leaving_plans": [],
+      "plan_added_dates": {
+        "pc": "Dec 15",
+        "premium": "Dec 15",
+        "ultimate": "Dec 15"
+      },
+      "leaving_dates": {},
+      "new_plan_order": {
+        "pc": 0,
+        "premium": 1,
+        "ultimate": 0
+      },
+      "leaving_plan_order": {},
+      "genres": [
+        "Text",
+        "Role-Playing",
+        "Simulator",
+        "Adventure",
+        "Indie",
+        "Visual Novel"
+      ],
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Horror",
+        "Romance"
+      ],
+      "platforms": [
+        "Xbox One",
+        "PC (Microsoft Windows)"
+      ],
+      "essential": false,
+      "pc_game_pass": true,
+      "premium": true,
+      "ultimate": true,
+      "ea_play": false,
+      "ubisoft_classics": false,
+      "new": true,
+      "leaving": false,
+      "year": 2021,
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coawpa.jpg",
+      "screenshot_urls": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scagni.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scagnk.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scagnf.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scagne.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scagng.jpg"
+      ],
+      "playtime_category": "Tight Campaign",
+      "playtime_hours": "6-9 Hours",
+      "release_date": "June 30th, 2021",
+      "developer": "Team Salvato",
+      "publisher": "Serenity Forge",
+      "description": "Welcome to the club! Write poems for your crush and experience the terror of school romance in this critically-acclaimed psychological horror story."
+    },
+    {
       "name": "Dome Keeper",
       "url": "https://gamescriptions.com/game/200611",
       "plans": [
@@ -18693,9 +18455,9 @@
       "community_rating": 4.0,
       "community_sentiment": "Very Positive",
       "community_rating_count": 3,
-      "community_total": 16,
+      "community_total": 17,
       "community_status_counts": {
-        "completed": 6,
+        "completed": 7,
         "queued": 5,
         "interested": 4,
         "no_interest": 1
@@ -19235,8 +18997,8 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 8,
-        "ultimate": 8
+        "pc": 9,
+        "ultimate": 9
       },
       "leaving_plan_order": {},
       "genres": [
@@ -22931,9 +22693,9 @@
       },
       "new_plan_order": {},
       "leaving_plan_order": {
-        "pc": 7,
-        "premium": 7,
-        "ultimate": 7
+        "pc": 1,
+        "premium": 1,
+        "ultimate": 1
       },
       "genres": [
         "Isometric",
@@ -23914,102 +23676,6 @@
       }
     },
     {
-      "name": "For the King II",
-      "url": "https://gamescriptions.com/game/217311",
-      "plans": [
-        "pc",
-        "premium",
-        "ultimate"
-      ],
-      "new_plans": [],
-      "leaving_plans": [
-        "pc",
-        "premium",
-        "ultimate"
-      ],
-      "plan_added_dates": {
-        "premium": "Sep 17, 2025",
-        "ultimate": "Sep 17, 2025"
-      },
-      "leaving_dates": {
-        "pc": "Tomorrow",
-        "premium": "Tomorrow",
-        "ultimate": "Tomorrow"
-      },
-      "new_plan_order": {},
-      "leaving_plan_order": {
-        "pc": 2,
-        "premium": 2,
-        "ultimate": 2
-      },
-      "genres": [
-        "Isometric",
-        "Side-View",
-        "Role-Playing",
-        "Strategy",
-        "Adventure",
-        "Indie"
-      ],
-      "game_modes": [
-        "Single-Player",
-        "Multiplayer",
-        "Co-Op"
-      ],
-      "game_style": [
-        "Fantasy",
-        "Open World"
-      ],
-      "platforms": [
-        "Xbox Series X|S",
-        "Xbox One",
-        "PC (Microsoft Windows)"
-      ],
-      "essential": false,
-      "pc_game_pass": true,
-      "premium": true,
-      "ultimate": true,
-      "ea_play": false,
-      "ubisoft_classics": false,
-      "new": false,
-      "leaving": true,
-      "year": 2023,
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7e1r.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scivjs.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scivju.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scivjw.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scivjv.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scivjy.jpg"
-      ],
-      "playtime_category": "Lengthy Expedition",
-      "playtime_hours": "40-59 Hours",
-      "community_total": 4,
-      "community_status_counts": {
-        "queued": 2,
-        "interested": 2
-      },
-      "release_date": "November 2nd, 2023",
-      "developer": "IronOak Games",
-      "publisher": "Curve Games",
-      "description": "Battle against Fahrul's tyrannical Queen alone or as a party of 4 players in the sequel to For The King, the massively popular turn-based roguelike tabletop RPG. Level up and explore as you unravel the once beloved Queen's terrible secret.",
-      "plan_added_date_platforms": {
-        "premium": {
-          "xbox_one": "Sep 17, 2025"
-        },
-        "ultimate": {
-          "xbox_one": "Sep 17, 2025"
-        }
-      },
-      "plan_added_date_sources": {
-        "premium": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/",
-        "ultimate": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/"
-      },
-      "plan_added_date_precision": {
-        "premium": "day",
-        "ultimate": "day"
-      }
-    },
-    {
       "name": "Forever Ago",
       "url": "https://gamescriptions.com/game/136299",
       "plans": [
@@ -24385,8 +24051,8 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 9,
-        "ultimate": 9
+        "pc": 10,
+        "ultimate": 10
       },
       "leaving_plan_order": {},
       "genres": [
@@ -25928,8 +25594,8 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 16,
-        "ultimate": 16
+        "pc": 17,
+        "ultimate": 17
       },
       "leaving_plan_order": {},
       "genres": [
@@ -26739,7 +26405,7 @@
       "community_rating": 4.8,
       "community_sentiment": "Overwhelmingly Positive",
       "community_rating_count": 2,
-      "community_total": 10,
+      "community_total": 11,
       "community_status_counts": {
         "queued": 3,
         "completed": 3,
@@ -27382,8 +27048,8 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 11,
-        "ultimate": 11
+        "pc": 12,
+        "ultimate": 12
       },
       "leaving_plan_order": {},
       "genres": [
@@ -27430,7 +27096,7 @@
       "playtime_hours": "10-14 Hours",
       "release_date": "December 1st, 2026",
       "developer": "Windup Games",
-      "publisher": "Knights Peak",
+      "publisher": "Shochiku",
       "description": "See the world through the eyes of a brave little mouse in this enchanting 3D co-op adventure. Explore breathtaking landscapes inspired by Northern Sweden, solve puzzles, and be a force for good in a land where heartwarming storytelling and the beauty of nature intertwine."
     },
     {
@@ -28085,7 +27751,9 @@
         "Single-Player"
       ],
       "game_style": [
-        "Action"
+        "Action",
+        "Sci-Fi",
+        "Comedy"
       ],
       "platforms": [
         "Xbox Series X|S",
@@ -28260,7 +27928,7 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "premium": 15
+        "premium": 17
       },
       "leaving_plan_order": {},
       "genres": [
@@ -28671,9 +28339,9 @@
       },
       "new_plan_order": {},
       "leaving_plan_order": {
-        "pc": 8,
-        "premium": 8,
-        "ultimate": 8
+        "pc": 2,
+        "premium": 2,
+        "ultimate": 2
       },
       "genres": [
         "First-Person",
@@ -29314,7 +28982,7 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "premium": 8
+        "premium": 10
       },
       "leaving_plan_order": {},
       "genres": [
@@ -29887,20 +29555,11 @@
         "premium",
         "ultimate"
       ],
-      "new_plans": [
-        "pc",
-        "ultimate"
-      ],
+      "new_plans": [],
       "leaving_plans": [],
-      "plan_added_dates": {
-        "pc": "Nov 11",
-        "ultimate": "Nov 11"
-      },
+      "plan_added_dates": {},
       "leaving_dates": {},
-      "new_plan_order": {
-        "pc": 17,
-        "ultimate": 17
-      },
+      "new_plan_order": {},
       "leaving_plan_order": {},
       "genres": [
         "First-Person",
@@ -29926,7 +29585,7 @@
       "ultimate": true,
       "ea_play": false,
       "ubisoft_classics": false,
-      "new": true,
+      "new": false,
       "leaving": false,
       "year": 2026,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob0lw.jpg",
@@ -31113,9 +30772,9 @@
       },
       "new_plan_order": {},
       "leaving_plan_order": {
-        "pc": 9,
-        "premium": 9,
-        "ultimate": 9
+        "pc": 3,
+        "premium": 3,
+        "ultimate": 3
       },
       "genres": [
         "Side-View",
@@ -31780,123 +31439,26 @@
       }
     },
     {
-      "name": "Lost Records: Bloom & Rage",
-      "url": "https://gamescriptions.com/game/279642",
-      "plans": [
-        "pc",
-        "premium",
-        "ultimate"
-      ],
-      "new_plans": [],
-      "leaving_plans": [
-        "pc",
-        "premium",
-        "ultimate"
-      ],
-      "plan_added_dates": {
-        "pc": "Dec 02, 2025",
-        "premium": "Dec 02, 2025",
-        "ultimate": "Dec 02, 2025"
-      },
-      "leaving_dates": {
-        "pc": "Tomorrow",
-        "premium": "Tomorrow",
-        "ultimate": "Tomorrow"
-      },
-      "new_plan_order": {},
-      "leaving_plan_order": {
-        "pc": 3,
-        "premium": 3,
-        "ultimate": 3
-      },
-      "genres": [
-        "Third-Person",
-        "Adventure",
-        "Indie"
-      ],
-      "game_modes": [
-        "Single-Player"
-      ],
-      "game_style": [
-        "Mystery",
-        "Romance"
-      ],
-      "platforms": [
-        "Xbox Series X|S",
-        "PC (Microsoft Windows)"
-      ],
-      "essential": false,
-      "pc_game_pass": true,
-      "premium": true,
-      "ultimate": true,
-      "ea_play": false,
-      "ubisoft_classics": false,
-      "new": false,
-      "leaving": true,
-      "year": 2025,
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9p3a.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scpv0k.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scpv0l.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scpv0m.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scpv0n.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scpv0p.jpg"
-      ],
-      "playtime_category": "Focused Adventure",
-      "playtime_hours": "10-14 Hours",
-      "campaign_chapters": 25,
-      "community_rating": 4.0,
-      "community_sentiment": "Very Positive",
-      "community_rating_count": 3,
-      "community_total": 13,
-      "community_status_counts": {
-        "completed": 5,
-        "queued": 3,
-        "interested": 3,
-        "abandoned": 2
-      },
-      "release_date": "February 18th, 2025",
-      "developer": "DON'T NOD",
-      "description": "Lost Records: Bloom & Rage is a brand-new story-driven journey through time from the creative minds behind Life is Strange. The magical summer of 1995 is one of self-discovery and forging unbreakable bonds for high school friends Swann, Nora, Autumn, and Kat. 27 years of no contact later, fate reunites them to confront the long-buried sec...",
-      "plan_added_date_platforms": {
-        "pc": {
-          "pc": "Dec 02, 2025"
-        },
-        "premium": {
-          "pc": "Dec 02, 2025",
-          "xbox_series": "Dec 02, 2025"
-        },
-        "ultimate": {
-          "pc": "Dec 02, 2025",
-          "xbox_series": "Dec 02, 2025"
-        }
-      },
-      "plan_added_date_sources": {
-        "pc": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/",
-        "premium": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/",
-        "ultimate": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/"
-      },
-      "plan_added_date_precision": {
-        "pc": "day",
-        "premium": "day",
-        "ultimate": "day"
-      }
-    },
-    {
       "name": "Luna Abyss",
       "url": "https://gamescriptions.com/game/213620",
       "plans": [
         "pc",
+        "premium",
         "ultimate"
       ],
-      "new_plans": [],
+      "new_plans": [
+        "premium"
+      ],
       "leaving_plans": [],
       "plan_added_dates": {
+        "premium": "May 21, 2026",
         "pc": "May 21, 2026",
         "ultimate": "May 21, 2026"
       },
       "leaving_dates": {},
-      "new_plan_order": {},
+      "new_plan_order": {
+        "premium": 0
+      },
       "leaving_plan_order": {},
       "genres": [
         "First-Person",
@@ -31916,11 +31478,11 @@
       ],
       "essential": false,
       "pc_game_pass": true,
-      "premium": false,
+      "premium": true,
       "ultimate": true,
       "ea_play": false,
       "ubisoft_classics": false,
-      "new": false,
+      "new": true,
       "leaving": false,
       "year": 2026,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa1i3.jpg",
@@ -31948,6 +31510,10 @@
         "pc": {
           "pc": "May 21, 2026"
         },
+        "premium": {
+          "pc": "May 21, 2026",
+          "xbox_series": "May 21, 2026"
+        },
         "ultimate": {
           "pc": "May 21, 2026",
           "xbox_series": "May 21, 2026"
@@ -31955,10 +31521,12 @@
       },
       "plan_added_date_sources": {
         "pc": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/",
+        "premium": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/",
         "ultimate": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/"
       },
       "plan_added_date_precision": {
         "pc": "day",
+        "premium": "day",
         "ultimate": "day"
       }
     },
@@ -34529,121 +34097,6 @@
       "description": "Would you like to become the new Mr. Monopoly? It’s your lucky day!"
     },
     {
-      "name": "Monster Sanctuary",
-      "url": "https://gamescriptions.com/game/89594",
-      "plans": [
-        "essential",
-        "pc",
-        "premium",
-        "ultimate"
-      ],
-      "new_plans": [],
-      "leaving_plans": [
-        "essential",
-        "pc",
-        "premium",
-        "ultimate"
-      ],
-      "plan_added_dates": {
-        "essential": "Dec 08, 2020",
-        "pc": "December 2020",
-        "premium": "December 2020",
-        "ultimate": "December 2020"
-      },
-      "leaving_dates": {
-        "essential": "Tomorrow",
-        "pc": "Tomorrow",
-        "premium": "Tomorrow",
-        "ultimate": "Tomorrow"
-      },
-      "new_plan_order": {},
-      "leaving_plan_order": {
-        "essential": 0,
-        "pc": 4,
-        "premium": 4,
-        "ultimate": 4
-      },
-      "genres": [
-        "Side-View",
-        "Platform",
-        "Role-Playing",
-        "Strategy",
-        "Turn-Based Strategy",
-        "Adventure",
-        "Indie"
-      ],
-      "game_modes": [
-        "Single-Player",
-        "Multiplayer"
-      ],
-      "game_style": [
-        "Action",
-        "Fantasy"
-      ],
-      "platforms": [
-        "Xbox One",
-        "PC (Microsoft Windows)"
-      ],
-      "essential": true,
-      "pc_game_pass": true,
-      "premium": true,
-      "ultimate": true,
-      "ea_play": false,
-      "ubisoft_classics": false,
-      "new": false,
-      "leaving": true,
-      "year": 2020,
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1q3q.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/vq5p66bfxhyopioy4jvg.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/gtjdikwmpnixb40yjxqa.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/d6r6yfhhgtc62wdhr6yz.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/glkei0y9vzmqlbetw85b.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/qf0bg4rssnrjgzg1o8vo.jpg"
-      ],
-      "playtime_category": "Hearty Journey",
-      "playtime_hours": "25-39 Hours",
-      "community_total": 4,
-      "community_status_counts": {
-        "queued": 1,
-        "completed": 1,
-        "abandoned": 1,
-        "no_interest": 1
-      },
-      "release_date": "December 7th, 2020",
-      "developer": "Moi Rai Games",
-      "publisher": "Team17",
-      "description": "A pixel art monster collecting game featuring sideview visuals, metroidvania like exploration and challenging turn based combat.",
-      "plan_added_date_platforms": {
-        "essential": {
-          "xbox_one": "Dec 08, 2020"
-        },
-        "pc": {
-          "pc": "December 2020"
-        },
-        "premium": {
-          "pc": "December 2020",
-          "xbox_one": "Dec 08, 2020"
-        },
-        "ultimate": {
-          "pc": "December 2020",
-          "xbox_one": "Dec 08, 2020"
-        }
-      },
-      "plan_added_date_sources": {
-        "essential": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/",
-        "pc": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/",
-        "premium": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/",
-        "ultimate": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/"
-      },
-      "plan_added_date_precision": {
-        "essential": "day",
-        "pc": "month",
-        "premium": "month",
-        "ultimate": "month"
-      }
-    },
-    {
       "name": "Monster Train 2",
       "url": "https://gamescriptions.com/game/332273",
       "plans": [
@@ -35026,7 +34479,7 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "premium": 11
+        "premium": 13
       },
       "leaving_plan_order": {},
       "genres": [
@@ -36454,9 +35907,9 @@
       },
       "new_plan_order": {},
       "leaving_plan_order": {
-        "pc": 10,
-        "premium": 10,
-        "ultimate": 10
+        "pc": 4,
+        "premium": 4,
+        "ultimate": 4
       },
       "genres": [
         "Side-View",
@@ -37687,20 +37140,17 @@
       ],
       "new_plans": [
         "pc",
-        "premium",
         "ultimate"
       ],
       "leaving_plans": [],
       "plan_added_dates": {
         "pc": "Nov 17",
-        "premium": "Nov 17",
         "ultimate": "Nov 17"
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 15,
-        "premium": 17,
-        "ultimate": 15
+        "pc": 16,
+        "ultimate": 16
       },
       "leaving_plan_order": {},
       "genres": [
@@ -42482,19 +41932,15 @@
         "premium",
         "ultimate"
       ],
-      "new_plans": [
-        "premium"
-      ],
+      "new_plans": [],
       "leaving_plans": [],
       "plan_added_dates": {
-        "premium": "Feb 12, 2026",
         "pc": "Feb 12, 2026",
+        "premium": "Feb 12, 2026",
         "ultimate": "Feb 12, 2026"
       },
       "leaving_dates": {},
-      "new_plan_order": {
-        "premium": 16
-      },
+      "new_plan_order": {},
       "leaving_plan_order": {},
       "genres": [
         "First-Person",
@@ -42520,7 +41966,7 @@
       "ultimate": true,
       "ea_play": false,
       "ubisoft_classics": false,
-      "new": true,
+      "new": false,
       "leaving": false,
       "year": 2026,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coavec.jpg",
@@ -43294,9 +42740,9 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 0,
-        "premium": 0,
-        "ultimate": 0
+        "pc": 1,
+        "premium": 2,
+        "ultimate": 1
       },
       "leaving_plan_order": {},
       "genres": [
@@ -44665,9 +44111,9 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 14,
-        "premium": 12,
-        "ultimate": 14
+        "pc": 15,
+        "premium": 14,
+        "ultimate": 15
       },
       "leaving_plan_order": {},
       "genres": [
@@ -47633,105 +47079,6 @@
       }
     },
     {
-      "name": "Symphonia",
-      "url": "https://gamescriptions.com/game/263008",
-      "plans": [
-        "pc",
-        "premium",
-        "ultimate"
-      ],
-      "new_plans": [],
-      "leaving_plans": [
-        "pc",
-        "premium",
-        "ultimate"
-      ],
-      "plan_added_dates": {
-        "pc": "Jun 03, 2025",
-        "premium": "Jun 03, 2025",
-        "ultimate": "Jun 03, 2025"
-      },
-      "leaving_dates": {
-        "pc": "Tomorrow",
-        "premium": "Tomorrow",
-        "ultimate": "Tomorrow"
-      },
-      "new_plan_order": {},
-      "leaving_plan_order": {
-        "pc": 5,
-        "premium": 5,
-        "ultimate": 5
-      },
-      "genres": [
-        "Side-View",
-        "Platform",
-        "Adventure",
-        "Indie"
-      ],
-      "game_modes": [
-        "Single-Player"
-      ],
-      "game_style": [
-        "Action"
-      ],
-      "platforms": [
-        "Xbox Series X|S",
-        "Xbox One",
-        "PC (Microsoft Windows)"
-      ],
-      "essential": false,
-      "pc_game_pass": true,
-      "premium": true,
-      "ultimate": true,
-      "ea_play": false,
-      "ubisoft_classics": false,
-      "new": false,
-      "leaving": true,
-      "year": 2024,
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6zic.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sco422.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sco426.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sco428.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sco42c.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sco42a.jpg"
-      ],
-      "playtime_category": "Micro-Experience",
-      "playtime_hours": "1-2 Hours",
-      "community_total": 3,
-      "community_status_counts": {
-        "interested": 2,
-        "completed": 1
-      },
-      "release_date": "December 5th, 2024",
-      "developer": "Sunny Peak",
-      "publisher": "Headup Games",
-      "description": "Awaken an expansive musical realm in this non-violent and poetic platformer. In Symphonia, you'll use the power of your violin coupled with your platforming skills to gather an orchestra to bring the musical machinery of the world back to life.",
-      "plan_added_date_platforms": {
-        "pc": {
-          "pc": "Jun 03, 2025"
-        },
-        "premium": {
-          "pc": "Jun 03, 2025",
-          "xbox_one": "Jun 03, 2025"
-        },
-        "ultimate": {
-          "pc": "Jun 03, 2025",
-          "xbox_one": "Jun 03, 2025"
-        }
-      },
-      "plan_added_date_sources": {
-        "pc": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/",
-        "premium": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/",
-        "ultimate": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/"
-      },
-      "plan_added_date_precision": {
-        "pc": "day",
-        "premium": "day",
-        "ultimate": "day"
-      }
-    },
-    {
       "name": "Tales of Kenzera: Zau",
       "url": "https://gamescriptions.com/game/279641",
       "plans": [
@@ -49829,9 +49176,9 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 5,
-        "premium": 4,
-        "ultimate": 5
+        "pc": 6,
+        "premium": 6,
+        "ultimate": 6
       },
       "leaving_plan_order": {},
       "genres": [
@@ -50172,7 +49519,7 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "premium": 9
+        "premium": 11
       },
       "leaving_plan_order": {},
       "genres": [
@@ -50359,9 +49706,9 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 12,
-        "premium": 10,
-        "ultimate": 12
+        "pc": 13,
+        "premium": 12,
+        "ultimate": 13
       },
       "leaving_plan_order": {},
       "genres": [
@@ -50432,9 +49779,9 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 6,
-        "premium": 5,
-        "ultimate": 6
+        "pc": 7,
+        "premium": 7,
+        "ultimate": 7
       },
       "leaving_plan_order": {},
       "genres": [
@@ -51749,8 +51096,8 @@
       },
       "leaving_dates": {},
       "new_plan_order": {
-        "pc": 4,
-        "ultimate": 4
+        "pc": 5,
+        "ultimate": 5
       },
       "leaving_plan_order": {},
       "genres": [
@@ -53327,9 +52674,9 @@
       },
       "new_plan_order": {},
       "leaving_plan_order": {
-        "pc": 11,
-        "premium": 11,
-        "ultimate": 11
+        "pc": 5,
+        "premium": 5,
+        "ultimate": 5
       },
       "genres": [
         "Third-Person",
@@ -54585,9 +53932,9 @@
       },
       "new_plan_order": {},
       "leaving_plan_order": {
-        "pc": 12,
-        "premium": 12,
-        "ultimate": 12
+        "pc": 6,
+        "premium": 6,
+        "ultimate": 6
       },
       "genres": [
         "Third-Person",
@@ -57912,8 +57259,8 @@
     }
   ],
   "addition_date_coverage": {
-    "filled_plan_dates": 1275,
-    "unmatched_games": 214,
+    "filled_plan_dates": 1258,
+    "unmatched_games": 215,
     "history_records": 2715
   }
 }
