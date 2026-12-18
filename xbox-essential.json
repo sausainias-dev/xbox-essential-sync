@@ -8,14 +8,14 @@
     "ea_play": "https://gamescriptions.com/subscription/service/xbox_ea_play",
     "ubisoft_classics": "https://gamescriptions.com/subscription/service/xbox_ubisoft_classics"
   },
-  "updated_at": "2026-12-18T11:52:05.789390+00:00",
+  "updated_at": "2026-12-18T17:08:00.133937+00:00",
   "service_counts": {
     "essential": 109,
-    "pc": 604,
+    "pc": 606,
     "premium": 458,
     "ultimate": 684,
     "ea_play": 98,
-    "ubisoft_classics": 66
+    "ubisoft_classics": 64
   },
   "genre_counts": {
     "essential": {
@@ -46,27 +46,27 @@
       "Auditory": 1
     },
     "pc": {
-      "Adventure": 355,
+      "Adventure": 356,
       "Third-Person": 276,
       "First-Person": 212,
       "Role-Playing": 192,
       "Shooter": 165,
       "Indie": 164,
-      "Simulator": 144,
-      "Isometric": 137,
-      "Strategy": 118,
-      "Side-View": 67,
+      "Simulator": 145,
+      "Isometric": 138,
+      "Strategy": 120,
+      "Side-View": 68,
       "Platform": 64,
       "Puzzle": 64,
-      "Arcade": 44,
+      "Arcade": 45,
       "Hack and Slash": 41,
       "Sport": 41,
       "Racing": 39,
       "Tactical": 34,
       "Real-Time Strategy": 26,
       "Turn-Based Strategy": 24,
+      "Card & Board Game": 19,
       "Fighting": 19,
-      "Card & Board Game": 17,
       "Virtual Reality": 15,
       "Point-and-Click": 6,
       "Visual Novel": 6,
@@ -160,19 +160,19 @@
       "Real-Time Strategy": 1
     },
     "ubisoft_classics": {
-      "Adventure": 50,
-      "Third-Person": 32,
+      "Adventure": 48,
+      "Third-Person": 30,
       "Shooter": 20,
       "First-Person": 18,
       "Role-Playing": 16,
       "Side-View": 16,
-      "Platform": 12,
       "Strategy": 12,
+      "Platform": 11,
       "Isometric": 8,
       "Simulator": 8,
-      "Puzzle": 7,
       "Racing": 7,
       "Arcade": 6,
+      "Puzzle": 6,
       "Tactical": 6,
       "Card & Board Game": 5,
       "Sport": 5,
@@ -7297,8 +7297,7 @@
       "url": "https://gamescriptions.com/game/113",
       "plans": [
         "pc",
-        "ultimate",
-        "ubisoft_classics"
+        "ultimate"
       ],
       "new_plans": [],
       "leaving_plans": [],
@@ -7332,7 +7331,7 @@
       "premium": false,
       "ultimate": true,
       "ea_play": false,
-      "ubisoft_classics": true,
+      "ubisoft_classics": false,
       "new": false,
       "leaving": false,
       "year": 2010,
@@ -7614,8 +7613,7 @@
       "url": "https://gamescriptions.com/game/127",
       "plans": [
         "pc",
-        "ultimate",
-        "ubisoft_classics"
+        "ultimate"
       ],
       "new_plans": [],
       "leaving_plans": [],
@@ -7648,7 +7646,7 @@
       "premium": false,
       "ultimate": true,
       "ea_play": false,
-      "ubisoft_classics": true,
+      "ubisoft_classics": false,
       "new": false,
       "leaving": false,
       "year": 2009,
@@ -13894,7 +13892,6 @@
       "url": "https://gamescriptions.com/game/237966",
       "plans": [
         "essential",
-        "pc",
         "premium",
         "ultimate"
       ],
@@ -13920,7 +13917,7 @@
         "Xbox Series X|S"
       ],
       "essential": true,
-      "pc_game_pass": true,
+      "pc_game_pass": false,
       "premium": true,
       "ultimate": true,
       "ea_play": false,
@@ -29581,6 +29578,7 @@
       "name": "Hungry Shark World",
       "url": "https://gamescriptions.com/game/58597",
       "plans": [
+        "pc",
         "ultimate",
         "ubisoft_classics"
       ],
@@ -29605,7 +29603,7 @@
         "Xbox One"
       ],
       "essential": false,
-      "pc_game_pass": false,
+      "pc_game_pass": true,
       "premium": false,
       "ultimate": true,
       "ea_play": false,
@@ -35252,6 +35250,7 @@
       "name": "Monopoly",
       "url": "https://gamescriptions.com/game/305234",
       "plans": [
+        "pc",
         "ultimate",
         "ubisoft_classics"
       ],
@@ -35288,7 +35287,7 @@
         "PC (Microsoft Windows)"
       ],
       "essential": false,
-      "pc_game_pass": false,
+      "pc_game_pass": true,
       "premium": false,
       "ultimate": true,
       "ea_play": false,
@@ -35320,6 +35319,7 @@
       "name": "Monopoly Madness",
       "url": "https://gamescriptions.com/game/178279",
       "plans": [
+        "pc",
         "ultimate",
         "ubisoft_classics"
       ],
@@ -35356,7 +35356,7 @@
         "PC (Microsoft Windows)"
       ],
       "essential": false,
-      "pc_game_pass": false,
+      "pc_game_pass": true,
       "premium": false,
       "ultimate": true,
       "ea_play": false,
