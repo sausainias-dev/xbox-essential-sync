@@ -8,134 +8,140 @@
     "ea_play": "https://gamescriptions.com/subscription/service/xbox_ea_play",
     "ubisoft_classics": "https://gamescriptions.com/subscription/service/xbox_ubisoft_classics"
   },
-  "updated_at": "2026-12-18T03:11:49.865124+00:00",
+  "updated_at": "2026-12-18T11:52:05.789390+00:00",
   "service_counts": {
-    "essential": 72,
-    "pc": 571,
-    "premium": 419,
-    "ultimate": 649,
-    "ea_play": 97,
+    "essential": 109,
+    "pc": 604,
+    "premium": 458,
+    "ultimate": 684,
+    "ea_play": 98,
     "ubisoft_classics": 66
   },
   "genre_counts": {
     "essential": {
-      "Adventure": 41,
-      "Third-Person": 39,
-      "Indie": 25,
-      "Role-Playing": 24,
-      "Shooter": 22,
-      "First-Person": 20,
-      "Isometric": 20,
-      "Simulator": 19,
-      "Strategy": 15,
-      "Platform": 13,
-      "Arcade": 9,
-      "Puzzle": 7,
-      "Tactical": 7,
-      "Hack and Slash": 6,
-      "Side-View": 6,
-      "Turn-Based Strategy": 5,
-      "Racing": 4,
-      "Fighting": 3,
+      "Third-Person": 59,
+      "Adventure": 51,
+      "Shooter": 38,
+      "Role-Playing": 35,
+      "First-Person": 33,
+      "Isometric": 28,
+      "Indie": 26,
+      "Simulator": 26,
+      "Strategy": 23,
+      "Platform": 15,
+      "Tactical": 15,
+      "Arcade": 12,
+      "Puzzle": 11,
+      "Hack and Slash": 10,
+      "Side-View": 8,
+      "Turn-Based Strategy": 7,
+      "Fighting": 5,
+      "Racing": 5,
+      "Sport": 5,
+      "Card & Board Game": 4,
+      "MOBA": 4,
+      "Real-Time Strategy": 4,
       "Quiz/Trivia": 3,
-      "Real-Time Strategy": 3,
-      "Sport": 3,
-      "Virtual Reality": 2
+      "Virtual Reality": 3,
+      "Auditory": 1
     },
     "pc": {
-      "Adventure": 343,
-      "Third-Person": 257,
-      "First-Person": 201,
-      "Role-Playing": 180,
-      "Indie": 162,
-      "Shooter": 152,
-      "Simulator": 135,
-      "Isometric": 134,
-      "Strategy": 116,
-      "Side-View": 64,
-      "Platform": 62,
-      "Puzzle": 59,
-      "Arcade": 42,
-      "Hack and Slash": 38,
-      "Racing": 38,
-      "Sport": 38,
-      "Tactical": 28,
-      "Real-Time Strategy": 25,
+      "Adventure": 355,
+      "Third-Person": 276,
+      "First-Person": 212,
+      "Role-Playing": 192,
+      "Shooter": 165,
+      "Indie": 164,
+      "Simulator": 144,
+      "Isometric": 137,
+      "Strategy": 118,
+      "Side-View": 67,
+      "Platform": 64,
+      "Puzzle": 64,
+      "Arcade": 44,
+      "Hack and Slash": 41,
+      "Sport": 41,
+      "Racing": 39,
+      "Tactical": 34,
+      "Real-Time Strategy": 26,
       "Turn-Based Strategy": 24,
-      "Fighting": 17,
-      "Card & Board Game": 16,
-      "Virtual Reality": 14,
+      "Fighting": 19,
+      "Card & Board Game": 17,
+      "Virtual Reality": 15,
+      "Point-and-Click": 6,
       "Visual Novel": 6,
+      "MOBA": 5,
       "Music": 5,
-      "Point-and-Click": 5,
-      "MOBA": 2,
-      "Text": 2
+      "Text": 2,
+      "Auditory": 1
     },
     "premium": {
-      "Adventure": 262,
-      "Third-Person": 186,
-      "First-Person": 153,
-      "Role-Playing": 143,
-      "Indie": 129,
-      "Shooter": 121,
-      "Simulator": 98,
-      "Isometric": 92,
-      "Strategy": 82,
-      "Side-View": 51,
-      "Platform": 44,
-      "Puzzle": 42,
-      "Arcade": 35,
-      "Hack and Slash": 35,
-      "Racing": 21,
-      "Tactical": 21,
-      "Turn-Based Strategy": 20,
-      "Fighting": 17,
-      "Real-Time Strategy": 16,
-      "Sport": 16,
-      "Card & Board Game": 12,
-      "Virtual Reality": 10,
-      "Point-and-Click": 9,
+      "Adventure": 273,
+      "Third-Person": 206,
+      "First-Person": 168,
+      "Role-Playing": 154,
+      "Shooter": 138,
+      "Indie": 130,
+      "Simulator": 106,
+      "Isometric": 99,
+      "Strategy": 88,
+      "Side-View": 53,
+      "Puzzle": 47,
+      "Platform": 45,
+      "Arcade": 38,
+      "Hack and Slash": 38,
+      "Tactical": 29,
+      "Racing": 22,
+      "Turn-Based Strategy": 22,
+      "Fighting": 19,
+      "Sport": 18,
+      "Real-Time Strategy": 17,
+      "Card & Board Game": 16,
+      "Virtual Reality": 11,
+      "Point-and-Click": 10,
+      "MOBA": 5,
       "Quiz/Trivia": 4,
       "Music": 3,
       "Visual Novel": 3,
       "Text": 2,
-      "MOBA": 1
+      "Auditory": 1
     },
     "ultimate": {
-      "Adventure": 376,
-      "Third-Person": 305,
-      "First-Person": 214,
-      "Role-Playing": 192,
-      "Shooter": 170,
-      "Indie": 167,
-      "Simulator": 156,
-      "Isometric": 145,
-      "Strategy": 129,
-      "Side-View": 80,
-      "Puzzle": 74,
-      "Platform": 73,
-      "Arcade": 56,
-      "Sport": 52,
-      "Racing": 45,
-      "Hack and Slash": 43,
-      "Tactical": 32,
+      "Adventure": 387,
+      "Third-Person": 325,
+      "First-Person": 227,
+      "Role-Playing": 202,
+      "Shooter": 186,
+      "Indie": 169,
+      "Simulator": 165,
+      "Isometric": 148,
+      "Strategy": 132,
+      "Side-View": 83,
+      "Puzzle": 79,
+      "Platform": 74,
+      "Arcade": 59,
+      "Sport": 55,
+      "Racing": 47,
+      "Hack and Slash": 46,
+      "Tactical": 38,
       "Turn-Based Strategy": 28,
-      "Real-Time Strategy": 26,
-      "Fighting": 23,
-      "Card & Board Game": 20,
-      "Virtual Reality": 16,
-      "Point-and-Click": 9,
+      "Real-Time Strategy": 27,
+      "Fighting": 25,
+      "Card & Board Game": 21,
+      "Virtual Reality": 17,
+      "Point-and-Click": 10,
       "Music": 6,
       "Visual Novel": 6,
+      "MOBA": 5,
       "Quiz/Trivia": 5,
-      "MOBA": 2,
-      "Text": 2
+      "Text": 2,
+      "Auditory": 1
     },
     "ea_play": {
-      "Third-Person": 63,
+      "Third-Person": 64,
       "Adventure": 39,
-      "First-Person": 31,
-      "Shooter": 30,
+      "First-Person": 32,
+      "Shooter": 31,
       "Simulator": 29,
       "Sport": 26,
       "Puzzle": 17,
@@ -155,14 +161,14 @@
     },
     "ubisoft_classics": {
       "Adventure": 50,
-      "Third-Person": 33,
+      "Third-Person": 32,
       "Shooter": 20,
       "First-Person": 18,
       "Role-Playing": 16,
-      "Side-View": 15,
+      "Side-View": 16,
       "Platform": 12,
       "Strategy": 12,
-      "Isometric": 9,
+      "Isometric": 8,
       "Simulator": 8,
       "Puzzle": 7,
       "Racing": 7,
@@ -186,25 +192,25 @@
       "name": "Game Pass Ultimate",
       "url": "https://gamescriptions.com/subscription/service/xbox_ultimate",
       "description": "Xbox Game Pass Ultimate includes new games on day one, a library of 500+ games on Xbox console, PC, and supported devices, and the ability to stream games anywhere at our best quality. Check out the latest games on Game Pass Ultimate. What's leaving, upcoming releases, and a full list of titles!",
-      "available_count": 649,
+      "available_count": 684,
       "genre_counts": {
-        "Adventure": 418,
-        "Indie": 191,
-        "Shooter": 177,
-        "Simulator": 169,
-        "Strategy": 140,
-        "Puzzle": 80,
-        "Platform": 79,
-        "Arcade": 57,
-        "Sport": 52,
-        "Racing": 45,
-        "Tactical": 34,
-        "Fighting": 24,
-        "Card & Board Game": 21,
+        "Adventure": 429,
+        "Indie": 193,
+        "Shooter": 193,
+        "Simulator": 178,
+        "Strategy": 143,
+        "Puzzle": 85,
+        "Platform": 80,
+        "Arcade": 60,
+        "Sport": 55,
+        "Racing": 47,
+        "Tactical": 40,
+        "Fighting": 26,
+        "Card & Board Game": 22,
         "Music": 8,
         "Visual Novel": 7,
-        "Quiz/Trivia": 5,
-        "MOBA": 2
+        "MOBA": 5,
+        "Quiz/Trivia": 5
       },
       "new_releases": [
         {
@@ -781,6 +787,9 @@
           "name": "Age of Mythology: Retold"
         },
         {
+          "name": "Albion Online"
+        },
+        {
           "name": "Alice: Madness Returns"
         },
         {
@@ -788,6 +797,9 @@
         },
         {
           "name": "An Elder Scrolls Legend: Battlespire"
+        },
+        {
+          "name": "Aniimo"
         },
         {
           "name": "Anno 1800"
@@ -826,6 +838,9 @@
           "name": "Ascend to Zero"
         },
         {
+          "name": "Asphalt Legends"
+        },
+        {
           "name": "Assassin's Creed Brotherhood"
         },
         {
@@ -836,6 +851,9 @@
         },
         {
           "name": "Assassin's Creed Chronicles: Russia"
+        },
+        {
+          "name": "Assassin's Creed Chronicles: Trilogy Pack"
         },
         {
           "name": "Assassin's Creed II"
@@ -859,6 +877,9 @@
           "name": "Assassin's Creed Revelations"
         },
         {
+          "name": "Assassin's Creed Rogue"
+        },
+        {
           "name": "Assassin's Creed Syndicate"
         },
         {
@@ -869,9 +890,6 @@
         },
         {
           "name": "Assassin's Creed: Freedom Cry"
-        },
-        {
-          "name": "Assassin's Creed: Liberation HD"
         },
         {
           "name": "Assassin's Creed: Rogue Remastered"
@@ -1000,6 +1018,9 @@
           "name": "Bounty Star"
         },
         {
+          "name": "Brawlhalla"
+        },
+        {
           "name": "Brews & Bastards"
         },
         {
@@ -1037,6 +1058,9 @@
         },
         {
           "name": "Call of Duty: Vanguard"
+        },
+        {
+          "name": "Call of Duty: Warzone"
         },
         {
           "name": "Call of Duty: WWII"
@@ -1246,6 +1270,12 @@
           "name": "Doom Eternal"
         },
         {
+          "name": "Doom Eternal: The Ancient Gods - Part One"
+        },
+        {
+          "name": "Doom Eternal: The Ancient Gods - Part Two"
+        },
+        {
           "name": "Doom: The Dark Ages"
         },
         {
@@ -1316,6 +1346,9 @@
         },
         {
           "name": "Elite: Dangerous"
+        },
+        {
+          "name": "Enlisted"
         },
         {
           "name": "Escape Academy 2: Back 2 School"
@@ -1447,6 +1480,9 @@
           "name": "Forever Ago"
         },
         {
+          "name": "Fortnite"
+        },
+        {
           "name": "Forza Horizon 5"
         },
         {
@@ -1454,6 +1490,9 @@
         },
         {
           "name": "Forza Motorsport"
+        },
+        {
+          "name": "FragPunk"
         },
         {
           "name": "Freestyle Football 2"
@@ -1507,7 +1546,13 @@
           "name": "Ghostwire: Tokyo"
         },
         {
+          "name": "Goals"
+        },
+        {
           "name": "Goat Simulator 3"
+        },
+        {
+          "name": "GoldenEye 007"
         },
         {
           "name": "Grabbed by the Ghoulies"
@@ -1517,6 +1562,9 @@
         },
         {
           "name": "Grid Legends"
+        },
+        {
+          "name": "Grim Fandango Remastered"
         },
         {
           "name": "Grounded"
@@ -1586,6 +1634,9 @@
         },
         {
           "name": "Heroes of Might and Magic III: Complete"
+        },
+        {
+          "name": "Heroes of the Storm"
         },
         {
           "name": "Hi-Fi Rush"
@@ -1774,13 +1825,25 @@
           "name": "Medieval Dynasty"
         },
         {
+          "name": "Microsoft Bubble"
+        },
+        {
           "name": "Microsoft Flight Simulator"
         },
         {
           "name": "Microsoft Flight Simulator 2024"
         },
         {
+          "name": "Microsoft Jewel"
+        },
+        {
+          "name": "Microsoft Mahjong"
+        },
+        {
           "name": "Microsoft Solitaire Collection"
+        },
+        {
+          "name": "Microsoft Sudoku"
         },
         {
           "name": "Minecraft"
@@ -1790,6 +1853,9 @@
         },
         {
           "name": "Minecraft Dungeons II"
+        },
+        {
+          "name": "Minecraft: Java & Bedrock Edition"
         },
         {
           "name": "Minecraft: Legends"
@@ -1850,6 +1916,9 @@
         },
         {
           "name": "MySims: Cozy Bundle"
+        },
+        {
+          "name": "Naraka: Bladepoint"
         },
         {
           "name": "Need for Speed"
@@ -1913,6 +1982,9 @@
         },
         {
           "name": "OddBallers"
+        },
+        {
+          "name": "Once Human"
         },
         {
           "name": "Ori and the Blind Forest: Definitive Edition"
@@ -2125,6 +2197,9 @@
           "name": "Roboquest"
         },
         {
+          "name": "Rocket League"
+        },
+        {
           "name": "Routine"
         },
         {
@@ -2203,6 +2278,9 @@
           "name": "Sledding Game"
         },
         {
+          "name": "Smite 2"
+        },
+        {
           "name": "Sniper Ghost Warrior Contracts 2"
         },
         {
@@ -2278,7 +2356,7 @@
           "name": "Starseeker: Astroneer Expeditions"
         },
         {
-          "name": "State of Decay 2"
+          "name": "State of Decay 2: Juggernaut Edition"
         },
         {
           "name": "State of Decay: Year-One Survival Edition"
@@ -2387,6 +2465,12 @@
         },
         {
           "name": "The Evil Within 2"
+        },
+        {
+          "name": "The Finals"
+        },
+        {
+          "name": "The First Descendant"
         },
         {
           "name": "The Grinch 2: Saving Christmas"
@@ -2584,13 +2668,16 @@
           "name": "Voidtrain"
         },
         {
-          "name": "Warcraft II: Tides of Darkness"
+          "name": "War Thunder"
+        },
+        {
+          "name": "Warcraft I: Remastered"
+        },
+        {
+          "name": "Warcraft II: Remastered"
         },
         {
           "name": "Warcraft III: Reforged"
-        },
-        {
-          "name": "Warcraft: Orcs & Humans"
         },
         {
           "name": "Warhammer 40,000: Darktide"
@@ -2638,6 +2725,9 @@
           "name": "Wheel World"
         },
         {
+          "name": "Where Winds Meet"
+        },
+        {
           "name": "Wild Hearts"
         },
         {
@@ -2665,13 +2755,34 @@
           "name": "Wolfenstein: Youngblood"
         },
         {
+          "name": "World of Tanks: Blitz"
+        },
+        {
+          "name": "World of Tanks: Heat"
+        },
+        {
+          "name": "World of Tanks: Modern Armor"
+        },
+        {
+          "name": "World of Warships"
+        },
+        {
+          "name": "World of Warships: Legends"
+        },
+        {
           "name": "World War Z: Aftermath"
         },
         {
           "name": "Wuchang: Fallen Feathers"
         },
         {
+          "name": "Wuthering Waves"
+        },
+        {
           "name": "Young Suns"
+        },
+        {
+          "name": "Zenless Zone Zero"
         },
         {
           "name": "Zombi"
@@ -4638,7 +4749,7 @@
       ]
     }
   },
-  "game_count_unique": 650,
+  "game_count_unique": 685,
   "games": [
     {
       "name": "33 Immortals",
@@ -5751,6 +5862,59 @@
       }
     },
     {
+      "name": "Albion Online",
+      "url": "https://gamescriptions.com/game/19698",
+      "plans": [
+        "essential",
+        "pc",
+        "premium",
+        "ultimate"
+      ],
+      "new_plans": [],
+      "leaving_plans": [],
+      "plan_added_dates": {},
+      "leaving_dates": {},
+      "new_plan_order": {},
+      "leaving_plan_order": {},
+      "genres": [
+        "Isometric",
+        "Role-Playing"
+      ],
+      "game_modes": [
+        "Multiplayer",
+        "MMO"
+      ],
+      "game_style": [
+        "Fantasy",
+        "Sandbox",
+        "Open World"
+      ],
+      "platforms": [
+        "Xbox Series X|S",
+        "PC (Microsoft Windows)"
+      ],
+      "essential": true,
+      "pc_game_pass": true,
+      "premium": true,
+      "ultimate": true,
+      "ea_play": false,
+      "ubisoft_classics": false,
+      "new": false,
+      "leaving": false,
+      "year": 2017,
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocsxx.jpg",
+      "screenshot_urls": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc14tbk.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14tbj.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14tbl.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14tbm.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14tbn.jpg"
+      ],
+      "release_date": "July 17th, 2017",
+      "developer": "Sandbox Interactive",
+      "description": "Albion Online is a free-to-play sandbox MMORPG set in a medieval fantasy world inspired by Arthurian legends. The game uses a classless system where a player's equipped gear determines their abilities and playstyle. Items span eight tiers and are entirely player-crafted, forming a fully player-driven economy."
+    },
+    {
       "name": "Alice: Madness Returns",
       "url": "https://gamescriptions.com/game/1040",
       "plans": [
@@ -6023,6 +6187,62 @@
         "premium": "day",
         "ultimate": "day"
       }
+    },
+    {
+      "name": "Aniimo",
+      "url": "https://gamescriptions.com/game/348202",
+      "plans": [
+        "essential",
+        "pc",
+        "premium",
+        "ultimate"
+      ],
+      "new_plans": [],
+      "leaving_plans": [],
+      "plan_added_dates": {},
+      "leaving_dates": {},
+      "new_plan_order": {},
+      "leaving_plan_order": {},
+      "genres": [
+        "Third-Person",
+        "Puzzle",
+        "Role-Playing",
+        "Adventure"
+      ],
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy",
+        "Open World"
+      ],
+      "platforms": [
+        "Xbox Series X|S",
+        "PC (Microsoft Windows)"
+      ],
+      "essential": true,
+      "pc_game_pass": true,
+      "premium": true,
+      "ultimate": true,
+      "ea_play": false,
+      "ubisoft_classics": false,
+      "new": false,
+      "leaving": false,
+      "year": 2026,
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxcd.jpg",
+      "screenshot_urls": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc1783h.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc1783i.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxmel.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxmem.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxmej.jpg"
+      ],
+      "release_date": "September 16th, 2026",
+      "developer": "Pawprint Studio",
+      "description": "Aniimo is a free-to-play, next-gen creature-catching open-world RPG. Explore the vast continent of Idyll, Twine with unique Aniimo, unlock new abilities. Travel to a sky-floating metropolis, meet other Pathfinders, and battle in exciting competitions."
     },
     {
       "name": "Anno 1800",
@@ -7017,6 +7237,62 @@
       }
     },
     {
+      "name": "Asphalt Legends",
+      "url": "https://gamescriptions.com/game/23314",
+      "plans": [
+        "essential",
+        "pc",
+        "premium",
+        "ultimate"
+      ],
+      "new_plans": [],
+      "leaving_plans": [],
+      "plan_added_dates": {},
+      "leaving_dates": {},
+      "new_plan_order": {},
+      "leaving_plan_order": {},
+      "genres": [
+        "First-Person",
+        "Third-Person",
+        "Racing",
+        "Sport",
+        "Arcade"
+      ],
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action"
+      ],
+      "platforms": [
+        "Xbox Series X|S",
+        "Xbox One",
+        "PC (Microsoft Windows)"
+      ],
+      "essential": true,
+      "pc_game_pass": true,
+      "premium": true,
+      "ultimate": true,
+      "ea_play": false,
+      "ubisoft_classics": false,
+      "new": false,
+      "leaving": false,
+      "year": 2018,
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocsfb.jpg",
+      "screenshot_urls": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc5rht.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc5rhv.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14yaa.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14ya5.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14ya6.jpg"
+      ],
+      "release_date": "February 25th, 2018",
+      "developer": "Gameloft",
+      "description": "Legends features a top roster of real hypercars for you to drive that is unlike that found in any other game, from renowned car manufacturers like Ferrari, Porsche, Lamborghini and W Motors. You’re free to pick the dream car you need and race across spectacular locations against rival speed machines around the world. Hit the fast track an..."
+    },
+    {
       "name": "Assassin's Creed Brotherhood",
       "url": "https://gamescriptions.com/game/113",
       "plans": [
@@ -7282,6 +7558,56 @@
       "developer": "Climax Studios",
       "publisher": "Ubisoft Entertainment",
       "description": "Chronicles: Russia will feature the Russian assassin Nikolai Orelov in 1918, during the aftermath of the October Revolution. Orelov wants to leave with his family, but is required to perform one last mission for the Assassin Order: infiltrate the house where the Tsar's family is being held by the Bolsheviks, and steal an artifact that has..."
+    },
+    {
+      "name": "Assassin's Creed Chronicles: Trilogy Pack",
+      "url": "https://gamescriptions.com/game/52416",
+      "plans": [
+        "ultimate",
+        "ubisoft_classics"
+      ],
+      "new_plans": [],
+      "leaving_plans": [],
+      "plan_added_dates": {},
+      "leaving_dates": {},
+      "new_plan_order": {},
+      "leaving_plan_order": {},
+      "genres": [
+        "Side-View",
+        "Adventure"
+      ],
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy",
+        "Historical",
+        "Stealth"
+      ],
+      "platforms": [
+        "Xbox One",
+        "PC (Microsoft Windows)"
+      ],
+      "essential": false,
+      "pc_game_pass": false,
+      "premium": false,
+      "ultimate": true,
+      "ea_play": false,
+      "ubisoft_classics": true,
+      "new": false,
+      "leaving": false,
+      "year": 2016,
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2xnk.jpg",
+      "screenshot_urls": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc5s6j.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc5s6i.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc5s6k.jpg"
+      ],
+      "release_date": "February 9th, 2016",
+      "developer": "Climax Studios",
+      "publisher": "Ubisoft Entertainment",
+      "description": "Expand your Assassin’s Creed experience and discover the forgotten stories of three remarkable Assassins in brand-new settings with fresh 2.5D stealth gameplay: • Play the adventures of three cult Assassins: Each chapter comes with a unique hero and a new setting all interconnected through a common plot that will only be revealed at the..."
     },
     {
       "name": "Assassin's Creed II",
@@ -7824,6 +8150,70 @@
       "description": "Assassin's Creed Revelations is a third-person action-adventure stealth game set primarily in Constantinople during the rise of the Ottoman Empire. Players control an aging Ezio Auditore as he searches for five keys to unlock a library built by Altair, while also playing brief flashback sequences as Altair and first-person platforming sec..."
     },
     {
+      "name": "Assassin's Creed Rogue",
+      "url": "https://gamescriptions.com/game/7570",
+      "plans": [
+        "pc",
+        "ultimate"
+      ],
+      "new_plans": [],
+      "leaving_plans": [],
+      "plan_added_dates": {},
+      "leaving_dates": {},
+      "new_plan_order": {},
+      "leaving_plan_order": {},
+      "genres": [
+        "Third-Person",
+        "Role-Playing",
+        "Adventure"
+      ],
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy",
+        "Historical",
+        "Stealth",
+        "Open World"
+      ],
+      "platforms": [
+        "PC (Microsoft Windows)"
+      ],
+      "essential": false,
+      "pc_game_pass": true,
+      "premium": false,
+      "ultimate": true,
+      "ea_play": false,
+      "ubisoft_classics": false,
+      "new": false,
+      "leaving": false,
+      "year": 2014,
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1xir.jpg",
+      "screenshot_urls": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/xeyi9yk9jejvyqfqxf6m.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/df1gorenmjrz83fe6hwx.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/lw5xjcozcirdyjzb3nxo.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/yjnlbd6qsmqii7milsay.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/s0luzuvtqwpr7lbhtxwn.jpg"
+      ],
+      "playtime_category": "Solid Campaign",
+      "playtime_hours": "15-24 Hours",
+      "community_rating": 3.0,
+      "community_sentiment": "Mostly Positive",
+      "community_rating_count": 1,
+      "community_total": 4,
+      "community_status_counts": {
+        "queued": 2,
+        "completed": 2
+      },
+      "release_date": "November 11th, 2014",
+      "developer": "Ubisoft Sofia",
+      "publisher": "Ubisoft Entertainment",
+      "description": "Assassin's Creed Rogue is a 2014 action-adventure video game developed by Ubisoft Sofia and published by Ubisoft. It is the seventh major installment in the Assassin's Creed series, and is set between 2012's Assassin's Creed III and 2013's Assassin's Creed IV: Black Flag. It also has ties to Assassin's Creed Unity, which was released on t..."
+    },
+    {
       "name": "Assassin's Creed Syndicate",
       "url": "https://gamescriptions.com/game/8263",
       "plans": [
@@ -8074,8 +8464,7 @@
       "url": "https://gamescriptions.com/game/3775",
       "plans": [
         "pc",
-        "ultimate",
-        "ubisoft_classics"
+        "ultimate"
       ],
       "new_plans": [],
       "leaving_plans": [],
@@ -8107,7 +8496,7 @@
       "premium": false,
       "ultimate": true,
       "ea_play": false,
-      "ubisoft_classics": true,
+      "ubisoft_classics": false,
       "new": false,
       "leaving": false,
       "year": 2013,
@@ -8136,73 +8525,11 @@
       "description": "Born a slave, Adewale found freedom as a pirate aboard Edward Kenway’s ship, the Jackdaw. 15 years later, Adewale has become a trained Assassin who finds himself shipwrecked in Saint-Domingue without weapons or crew. He now has to acquire a ship and gather his own crew to free the slaves and avenge them."
     },
     {
-      "name": "Assassin's Creed: Liberation HD",
-      "url": "https://gamescriptions.com/game/20864",
-      "plans": [
-        "pc",
-        "ultimate",
-        "ubisoft_classics"
-      ],
-      "new_plans": [],
-      "leaving_plans": [],
-      "plan_added_dates": {},
-      "leaving_dates": {},
-      "new_plan_order": {},
-      "leaving_plan_order": {},
-      "genres": [
-        "Third-Person",
-        "Isometric",
-        "Adventure"
-      ],
-      "game_modes": [
-        "Single-Player"
-      ],
-      "game_style": [
-        "Action",
-        "Fantasy",
-        "Sci-Fi",
-        "Historical",
-        "Stealth",
-        "Open World"
-      ],
-      "platforms": [
-        "PC (Microsoft Windows)"
-      ],
-      "essential": false,
-      "pc_game_pass": true,
-      "premium": false,
-      "ultimate": true,
-      "ea_play": false,
-      "ubisoft_classics": true,
-      "new": false,
-      "leaving": false,
-      "year": 2014,
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1xin.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scpppx.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scpppz.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scppq0.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scpppw.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/ak8raismtqs1sqwnnlhr.jpg"
-      ],
-      "playtime_category": "Focused Adventure",
-      "playtime_hours": "10-14 Hours",
-      "community_total": 5,
-      "community_status_counts": {
-        "interested": 3,
-        "queued": 2
-      },
-      "release_date": "January 15th, 2014",
-      "developer": "Ubisoft Sofia",
-      "publisher": "Ubisoft Entertainment",
-      "description": "Assassin’s Creed: Liberation HD is an action‑adventure stealth game set in 18th‑century New Orleans and surrounding territories, starring Aveline de Grandpré as she navigates colonial politics, slavery, and hidden conspiracies. Play through single‑player missions that blend stealth, parkour, and assassinations while upgrading gear and abi..."
-    },
-    {
       "name": "Assassin's Creed: Rogue Remastered",
       "url": "https://gamescriptions.com/game/81205",
       "plans": [
-        "pc",
-        "ultimate"
+        "ultimate",
+        "ubisoft_classics"
       ],
       "new_plans": [],
       "leaving_plans": [],
@@ -8227,11 +8554,11 @@
         "Xbox One"
       ],
       "essential": false,
-      "pc_game_pass": true,
+      "pc_game_pass": false,
       "premium": false,
       "ultimate": true,
       "ea_play": false,
-      "ubisoft_classics": false,
+      "ubisoft_classics": true,
       "new": false,
       "leaving": false,
       "year": 2018,
@@ -9636,7 +9963,8 @@
       "url": "https://gamescriptions.com/game/7081",
       "plans": [
         "pc",
-        "ultimate"
+        "ultimate",
+        "ea_play"
       ],
       "new_plans": [],
       "leaving_plans": [],
@@ -9666,7 +9994,7 @@
       "pc_game_pass": true,
       "premium": false,
       "ultimate": true,
-      "ea_play": false,
+      "ea_play": true,
       "ubisoft_classics": false,
       "new": false,
       "leaving": false,
@@ -11565,6 +11893,68 @@
       }
     },
     {
+      "name": "Brawlhalla",
+      "url": "https://gamescriptions.com/game/10233",
+      "plans": [
+        "essential",
+        "pc",
+        "premium",
+        "ultimate"
+      ],
+      "new_plans": [],
+      "leaving_plans": [],
+      "plan_added_dates": {},
+      "leaving_dates": {},
+      "new_plan_order": {},
+      "leaving_plan_order": {},
+      "genres": [
+        "Side-View",
+        "Fighting",
+        "Platform",
+        "Indie",
+        "Arcade"
+      ],
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy",
+        "Historical"
+      ],
+      "platforms": [
+        "Xbox One",
+        "PC (Microsoft Windows)"
+      ],
+      "essential": true,
+      "pc_game_pass": true,
+      "premium": true,
+      "ultimate": true,
+      "ea_play": false,
+      "ubisoft_classics": false,
+      "new": false,
+      "leaving": false,
+      "year": 2017,
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6i3u.jpg",
+      "screenshot_urls": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scwnbw.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scwnbz.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scwnc2.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scwnbx.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scwnc4.jpg"
+      ],
+      "community_total": 1,
+      "community_status_counts": {
+        "queued": 1
+      },
+      "release_date": "October 17th, 2017",
+      "developer": "Blue Mammoth Games",
+      "publisher": "Ubisoft Entertainment",
+      "description": "Brawlhalla is a free platform fighting game with over 100 million players that supports up to 8 players online in a single match with full cross-play. Frequent updates. 50 unique characters and counting."
+    },
+    {
       "name": "Brews & Bastards",
       "url": "https://gamescriptions.com/game/265392",
       "plans": [
@@ -12724,6 +13114,88 @@
       }
     },
     {
+      "name": "Call of Duty: Warzone",
+      "url": "https://gamescriptions.com/game/217815",
+      "plans": [
+        "essential",
+        "pc",
+        "premium",
+        "ultimate"
+      ],
+      "new_plans": [],
+      "leaving_plans": [],
+      "plan_added_dates": {
+        "essential": "Oct 25, 2024",
+        "premium": "Oct 25, 2024",
+        "ultimate": "Oct 25, 2024"
+      },
+      "leaving_dates": {},
+      "new_plan_order": {},
+      "leaving_plan_order": {},
+      "genres": [
+        "First-Person",
+        "Shooter",
+        "Tactical"
+      ],
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op",
+        "Battle Royale"
+      ],
+      "game_style": [
+        "Action",
+        "Warfare"
+      ],
+      "platforms": [
+        "Xbox Series X|S",
+        "Xbox One",
+        "PC (Microsoft Windows)"
+      ],
+      "essential": true,
+      "pc_game_pass": true,
+      "premium": true,
+      "ultimate": true,
+      "ea_play": false,
+      "ubisoft_classics": false,
+      "new": false,
+      "leaving": false,
+      "year": 2022,
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa8id.jpg",
+      "screenshot_urls": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scjt9r.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scjt9t.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scixkr.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scixkh.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scixkt.jpg"
+      ],
+      "release_date": "November 16th, 2022",
+      "developer": "Infinity Ward",
+      "publisher": "Activision",
+      "description": "Call of Duty: Warzone is a free-to-play combat game with multiple modes and new gameplay updates. It includes Fortune’s Keep, Endgame (limited time), Battle Royale, Black Ops Royale, and Resurgence, each offering different match types and objectives.",
+      "plan_added_date_platforms": {
+        "essential": {
+          "xbox_one": "Oct 25, 2024"
+        },
+        "premium": {
+          "xbox_one": "Oct 25, 2024"
+        },
+        "ultimate": {
+          "xbox_one": "Oct 25, 2024"
+        }
+      },
+      "plan_added_date_sources": {
+        "essential": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/",
+        "premium": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/",
+        "ultimate": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/"
+      },
+      "plan_added_date_precision": {
+        "essential": "day",
+        "premium": "day",
+        "ultimate": "day"
+      }
+    },
+    {
       "name": "Call of Duty: WWII",
       "url": "https://gamescriptions.com/game/28204",
       "plans": [
@@ -13171,6 +13643,7 @@
       "name": "Child of Light",
       "url": "https://gamescriptions.com/game/4756",
       "plans": [
+        "pc",
         "ultimate",
         "ubisoft_classics"
       ],
@@ -13199,7 +13672,7 @@
         "PC (Microsoft Windows)"
       ],
       "essential": false,
-      "pc_game_pass": false,
+      "pc_game_pass": true,
       "premium": false,
       "ultimate": true,
       "ea_play": false,
@@ -18410,6 +18883,127 @@
       }
     },
     {
+      "name": "Doom Eternal: The Ancient Gods - Part One",
+      "url": "https://gamescriptions.com/game/136539",
+      "plans": [
+        "essential",
+        "pc",
+        "premium",
+        "ultimate"
+      ],
+      "new_plans": [],
+      "leaving_plans": [],
+      "plan_added_dates": {},
+      "leaving_dates": {},
+      "new_plan_order": {},
+      "leaving_plan_order": {},
+      "genres": [
+        "First-Person",
+        "Shooter",
+        "Arcade"
+      ],
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi"
+      ],
+      "platforms": [
+        "Xbox Series X|S",
+        "Xbox One",
+        "PC (Microsoft Windows)"
+      ],
+      "essential": true,
+      "pc_game_pass": true,
+      "premium": true,
+      "ultimate": true,
+      "ea_play": false,
+      "ubisoft_classics": false,
+      "new": false,
+      "leaving": false,
+      "year": 2020,
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3f5b.jpg",
+      "screenshot_urls": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc8j4q.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc8j4r.jpg"
+      ],
+      "community_rating": 3.5,
+      "community_sentiment": "Mostly Positive",
+      "community_rating_count": 1,
+      "community_total": 1,
+      "community_status_counts": {
+        "completed": 1
+      },
+      "release_date": "October 20th, 2020",
+      "developer": "DLC for Doom Eternal id Software",
+      "publisher": "Bethesda Softworks",
+      "description": "The Ancient Gods picks up after the end of the main story in a time where, due to the Slayer's actions, the armies of heaven and hell have fallen out of balance. The demons have flooded in to overtake the weakened angelic realm, so the Slayer's been called in to clean up the mess."
+    },
+    {
+      "name": "Doom Eternal: The Ancient Gods - Part Two",
+      "url": "https://gamescriptions.com/game/144731",
+      "plans": [
+        "essential",
+        "pc",
+        "premium",
+        "ultimate"
+      ],
+      "new_plans": [],
+      "leaving_plans": [],
+      "plan_added_dates": {},
+      "leaving_dates": {},
+      "new_plan_order": {},
+      "leaving_plan_order": {},
+      "genres": [
+        "First-Person",
+        "Auditory",
+        "Shooter"
+      ],
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy",
+        "Sci-Fi",
+        "Horror"
+      ],
+      "platforms": [
+        "Xbox Series X|S",
+        "Xbox One",
+        "PC (Microsoft Windows)"
+      ],
+      "essential": true,
+      "pc_game_pass": true,
+      "premium": true,
+      "ultimate": true,
+      "ea_play": false,
+      "ubisoft_classics": false,
+      "new": false,
+      "leaving": false,
+      "year": 2021,
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3f5c.jpg",
+      "screenshot_urls": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc95cs.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc95ct.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc95cu.jpg"
+      ],
+      "community_rating": 4.0,
+      "community_sentiment": "Very Positive",
+      "community_rating_count": 1,
+      "community_total": 1,
+      "community_status_counts": {
+        "completed": 1
+      },
+      "release_date": "March 18th, 2021",
+      "developer": "DLC for Doom Eternal id Software",
+      "publisher": "Bethesda Softworks",
+      "description": "The Ancient Gods - Part Two is the epic conclusion to the Doom Slayer's Saga and the second campaign expansion to the critically acclaimed Doom Eternal."
+    },
+    {
       "name": "Doom: The Dark Ages",
       "url": "https://gamescriptions.com/game/302704",
       "plans": [
@@ -20373,6 +20967,63 @@
         "premium": "day",
         "ultimate": "day"
       }
+    },
+    {
+      "name": "Enlisted",
+      "url": "https://gamescriptions.com/game/26431",
+      "plans": [
+        "essential",
+        "pc",
+        "premium",
+        "ultimate"
+      ],
+      "new_plans": [],
+      "leaving_plans": [],
+      "plan_added_dates": {},
+      "leaving_dates": {},
+      "new_plan_order": {},
+      "leaving_plan_order": {},
+      "genres": [
+        "First-Person",
+        "Third-Person",
+        "Shooter",
+        "Simulator"
+      ],
+      "game_modes": [
+        "Multiplayer",
+        "Co-Op",
+        "MMO"
+      ],
+      "game_style": [
+        "Historical",
+        "Warfare"
+      ],
+      "platforms": [
+        "Xbox Series X|S",
+        "Xbox One",
+        "PC (Microsoft Windows)"
+      ],
+      "essential": true,
+      "pc_game_pass": true,
+      "premium": true,
+      "ultimate": true,
+      "ea_play": false,
+      "ubisoft_classics": false,
+      "new": false,
+      "leaving": false,
+      "year": 2020,
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2q1y.jpg",
+      "screenshot_urls": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/vhkxsic40inhce1oiqbn.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/n1kotviezoyo7vlafvns.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/hvajyimmb0u0wy4w2usv.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/dfk3hnr655c2xxmaxlkm.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc98j4.jpg"
+      ],
+      "release_date": "November 10th, 2020",
+      "developer": "Darkflow Software",
+      "publisher": "Gaijin Entertainment",
+      "description": "Enlisted is a squad-based first person MMO shooter covering key battles from World War II. The game carefully recreates weapons, military vehicles and the atmosphere of that era, while demonstrating really massive clashes of numerous soldiers, tanks and aircraft with artillery and naval support. Most of the Enlisted game modes simulate a..."
     },
     {
       "name": "Escape Academy 2: Back 2 School",
@@ -23773,6 +24424,67 @@
       }
     },
     {
+      "name": "Fortnite",
+      "url": "https://gamescriptions.com/game/1905",
+      "plans": [
+        "pc",
+        "ultimate"
+      ],
+      "new_plans": [],
+      "leaving_plans": [],
+      "plan_added_dates": {},
+      "leaving_dates": {},
+      "new_plan_order": {},
+      "leaving_plan_order": {},
+      "genres": [
+        "Third-Person",
+        "Shooter",
+        "Simulator"
+      ],
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op",
+        "Split-Screen",
+        "Battle Royale"
+      ],
+      "game_style": [
+        "Action",
+        "Survival",
+        "Sandbox",
+        "Open World"
+      ],
+      "platforms": [
+        "Xbox Series X|S",
+        "Xbox One",
+        "PC (Microsoft Windows)"
+      ],
+      "essential": false,
+      "pc_game_pass": true,
+      "premium": false,
+      "ultimate": true,
+      "ea_play": false,
+      "ubisoft_classics": false,
+      "new": false,
+      "leaving": false,
+      "year": 2020,
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/codvcy.jpg",
+      "screenshot_urls": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc105bo.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scvtmq.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scvtms.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc105bt.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc105br.jpg"
+      ],
+      "community_total": 1,
+      "community_status_counts": {
+        "abandoned": 1
+      },
+      "release_date": "June 29th, 2020",
+      "developer": "Epic Games",
+      "description": "Fortnite is a free-to-play online game where you and your friends can create, play and battle. Be the last player standing in Battle Royale and Zero Build, experience a concert or live event, or discover over a million creator-made games, including racing, parkour, zombie survival and more."
+    },
+    {
       "name": "Forza Horizon 5",
       "url": "https://gamescriptions.com/game/141503",
       "plans": [
@@ -24050,6 +24762,59 @@
         "premium": "day",
         "ultimate": "day"
       }
+    },
+    {
+      "name": "FragPunk",
+      "url": "https://gamescriptions.com/game/305155",
+      "plans": [
+        "essential",
+        "pc",
+        "premium",
+        "ultimate"
+      ],
+      "new_plans": [],
+      "leaving_plans": [],
+      "plan_added_dates": {},
+      "leaving_dates": {},
+      "new_plan_order": {},
+      "leaving_plan_order": {},
+      "genres": [
+        "First-Person",
+        "Shooter",
+        "MOBA"
+      ],
+      "game_modes": [
+        "Multiplayer",
+        "Co-Op",
+        "MMO"
+      ],
+      "game_style": [
+        "Action"
+      ],
+      "platforms": [
+        "Xbox Series X|S",
+        "PC (Microsoft Windows)"
+      ],
+      "essential": true,
+      "pc_game_pass": true,
+      "premium": true,
+      "ultimate": true,
+      "ea_play": false,
+      "ubisoft_classics": false,
+      "new": false,
+      "leaving": false,
+      "year": 2025,
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/codbpb.jpg",
+      "screenshot_urls": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scsoeo.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsoer.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14yj8.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14yjd.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14yje.jpg"
+      ],
+      "release_date": "March 6th, 2025",
+      "developer": "Bad Guitar Studio",
+      "description": "FragPunk is the new free-to-play 5v5 hero shooter poised to break the rules of combat. What makes FragPunk different is the introduction of Shard Cards that can affect the playing field for all players. Shard Cards are voted on by players before each round and can change the entire playing field – from making player’s heads big to your te..."
     },
     {
       "name": "Freestyle Football 2",
@@ -25352,6 +26117,9 @@
       "name": "Genshin Impact",
       "url": "https://gamescriptions.com/game/119277",
       "plans": [
+        "essential",
+        "pc",
+        "premium",
         "ultimate"
       ],
       "new_plans": [],
@@ -25379,9 +26147,9 @@
         "Xbox Series X|S",
         "PC (Microsoft Windows)"
       ],
-      "essential": false,
-      "pc_game_pass": false,
-      "premium": false,
+      "essential": true,
+      "pc_game_pass": true,
+      "premium": true,
       "ultimate": true,
       "ea_play": false,
       "ubisoft_classics": false,
@@ -25500,6 +26268,60 @@
       }
     },
     {
+      "name": "Goals",
+      "url": "https://gamescriptions.com/game/289602",
+      "plans": [
+        "essential",
+        "pc",
+        "premium",
+        "ultimate"
+      ],
+      "new_plans": [],
+      "leaving_plans": [],
+      "plan_added_dates": {},
+      "leaving_dates": {},
+      "new_plan_order": {},
+      "leaving_plan_order": {},
+      "genres": [
+        "Third-Person",
+        "Isometric",
+        "Simulator",
+        "Sport"
+      ],
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Non-Fiction"
+      ],
+      "platforms": [
+        "Xbox Series X|S",
+        "PC (Microsoft Windows)"
+      ],
+      "essential": true,
+      "pc_game_pass": true,
+      "premium": true,
+      "ultimate": true,
+      "ea_play": false,
+      "ubisoft_classics": false,
+      "new": false,
+      "leaving": false,
+      "year": 2026,
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocuxb.jpg",
+      "screenshot_urls": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc153ey.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc153ez.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc153f0.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc153f1.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc153f2.jpg"
+      ],
+      "release_date": "June 4th, 2026",
+      "description": "GOALS is a fast, responsive football game built for pure skill, real competition, and a global community. Gameplay first, free to play, crossplay and unique players. No excuses - just football."
+    },
+    {
       "name": "Goat Simulator 3",
       "url": "https://gamescriptions.com/game/204360",
       "plans": [
@@ -25594,9 +26416,86 @@
       }
     },
     {
+      "name": "GoldenEye 007",
+      "url": "https://gamescriptions.com/game/233877",
+      "plans": [
+        "premium",
+        "ultimate"
+      ],
+      "new_plans": [],
+      "leaving_plans": [],
+      "plan_added_dates": {
+        "premium": "Jan 27, 2023",
+        "ultimate": "Jan 27, 2023"
+      },
+      "leaving_dates": {},
+      "new_plan_order": {},
+      "leaving_plan_order": {},
+      "genres": [
+        "First-Person",
+        "Shooter"
+      ],
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Split-Screen"
+      ],
+      "game_style": [
+        "Action"
+      ],
+      "platforms": [
+        "Xbox Series X|S",
+        "Xbox One"
+      ],
+      "essential": false,
+      "pc_game_pass": false,
+      "premium": true,
+      "ultimate": true,
+      "ea_play": false,
+      "ubisoft_classics": false,
+      "new": false,
+      "leaving": false,
+      "year": 2023,
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa0y0.jpg",
+      "screenshot_urls": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scksp1.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scksp3.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scksp6.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scksp8.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sckspc.jpg"
+      ],
+      "playtime_category": "Focused Adventure",
+      "playtime_hours": "10-14 Hours",
+      "community_total": 1,
+      "community_status_counts": {
+        "interested": 1
+      },
+      "release_date": "January 26th, 2023",
+      "developer": "Rare",
+      "publisher": "Xbox Game Studios",
+      "description": "James Bond returns! Relive the timeless gameplay that defined a gaming generation as you guide 007 through a global adventure. Use stealth and force as you see fit to complete your objectives, enjoying achievements and upgraded features that bring Bond to a new age.",
+      "plan_added_date_platforms": {
+        "premium": {
+          "xbox_one": "Jan 27, 2023"
+        },
+        "ultimate": {
+          "xbox_one": "Jan 27, 2023"
+        }
+      },
+      "plan_added_date_sources": {
+        "premium": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/",
+        "ultimate": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/"
+      },
+      "plan_added_date_precision": {
+        "premium": "day",
+        "ultimate": "day"
+      }
+    },
+    {
       "name": "Grabbed by the Ghoulies",
       "url": "https://gamescriptions.com/game/5849",
       "plans": [
+        "essential",
         "pc",
         "premium",
         "ultimate"
@@ -25634,7 +26533,7 @@
       "platforms": [
         "Xbox"
       ],
-      "essential": false,
+      "essential": true,
       "pc_game_pass": true,
       "premium": true,
       "ultimate": true,
@@ -25801,6 +26700,98 @@
         "pc": "month",
         "ultimate": "month",
         "ea_play": "month"
+      }
+    },
+    {
+      "name": "Grim Fandango Remastered",
+      "url": "https://gamescriptions.com/game/8682",
+      "plans": [
+        "pc",
+        "premium",
+        "ultimate"
+      ],
+      "new_plans": [],
+      "leaving_plans": [],
+      "plan_added_dates": {
+        "pc": "Oct 29, 2020",
+        "premium": "Oct 29, 2020",
+        "ultimate": "Oct 29, 2020"
+      },
+      "leaving_dates": {},
+      "new_plan_order": {},
+      "leaving_plan_order": {},
+      "genres": [
+        "Isometric",
+        "Point-and-Click",
+        "Puzzle",
+        "Adventure"
+      ],
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Comedy",
+        "Drama"
+      ],
+      "platforms": [
+        "Xbox One",
+        "PC (Microsoft Windows)"
+      ],
+      "essential": false,
+      "pc_game_pass": true,
+      "premium": true,
+      "ultimate": true,
+      "ea_play": false,
+      "ubisoft_classics": false,
+      "new": false,
+      "leaving": false,
+      "year": 2015,
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co27pj.jpg",
+      "screenshot_urls": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/cig4fzariertxz2t7czs.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/wymfig5gueouplqjma2z.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/ojvghhktwtkfvl2eb8mi.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/hu5bxodqypmlee03ez9a.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/lby9kivhzsuoyt8auyqn.jpg"
+      ],
+      "playtime_category": "Focused Adventure",
+      "playtime_hours": "10-14 Hours",
+      "community_rating": 4.0,
+      "community_sentiment": "Very Positive",
+      "community_rating_count": 2,
+      "community_total": 8,
+      "community_status_counts": {
+        "completed": 3,
+        "interested": 2,
+        "queued": 1,
+        "abandoned": 1,
+        "no_interest": 1
+      },
+      "release_date": "January 26th, 2015",
+      "developer": "Double Fine Productions",
+      "description": "Something's rotten in the land of the dead, and you're being played for a sucker. Meet Manny Calavera, travel agent at the Department of Death. He sells luxury packages to souls on their four-year journey to eternal rest.",
+      "plan_added_date_platforms": {
+        "pc": {
+          "pc": "Oct 29, 2020"
+        },
+        "premium": {
+          "pc": "Oct 29, 2020",
+          "xbox_one": "Oct 29, 2020"
+        },
+        "ultimate": {
+          "pc": "Oct 29, 2020",
+          "xbox_one": "Oct 29, 2020"
+        }
+      },
+      "plan_added_date_sources": {
+        "pc": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/",
+        "premium": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/",
+        "ultimate": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/"
+      },
+      "plan_added_date_precision": {
+        "pc": "day",
+        "premium": "day",
+        "ultimate": "day"
       }
     },
     {
@@ -27739,6 +28730,58 @@
       "developer": "New World Computing",
       "publisher": "The 3DO Company",
       "description": "This compilation contains: - Heroes of Might and Magic III: The Restoration of Erathia (base game) - Heroes of Might and Magic III: Armageddon's Blade (add-on) - Heroes of Might and Magic III: The Shadow of Death (add-on) When Erathia's King Gryphonheart is murdered by traitors he is resurrected as an undead warlord who leads a ruthless..."
+    },
+    {
+      "name": "Heroes of the Storm",
+      "url": "https://gamescriptions.com/game/7313",
+      "plans": [
+        "essential",
+        "pc",
+        "premium",
+        "ultimate"
+      ],
+      "new_plans": [],
+      "leaving_plans": [],
+      "plan_added_dates": {},
+      "leaving_dates": {},
+      "new_plan_order": {},
+      "leaving_plan_order": {},
+      "genres": [
+        "Isometric",
+        "MOBA"
+      ],
+      "game_modes": [
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy",
+        "Sci-Fi"
+      ],
+      "platforms": [
+        "PC (Microsoft Windows)"
+      ],
+      "essential": true,
+      "pc_game_pass": true,
+      "premium": true,
+      "ultimate": true,
+      "ea_play": false,
+      "ubisoft_classics": false,
+      "new": false,
+      "leaving": false,
+      "year": 2015,
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9sx0.jpg",
+      "screenshot_urls": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc15cnf.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15cnl.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15cng.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15cnh.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15cni.jpg"
+      ],
+      "release_date": "June 2nd, 2015",
+      "developer": "Blizzard Entertainment",
+      "description": "Heroes of the Storm is a Multiplayer Online Battle Arena (MOBA) video game by Blizzard Entertainment. The game brings together characters (known in the game as Heroes) from multiple Blizzard universes (Warcraft, StarCraft, Diablo, Overwatch) and puts them against each other in a 5 versus 5 battle across a variety of Battlegrounds. The gam..."
     },
     {
       "name": "Hi-Fi Rush",
@@ -30703,7 +31746,9 @@
       "name": "League of Legends",
       "url": "https://gamescriptions.com/game/115",
       "plans": [
+        "essential",
         "pc",
+        "premium",
         "ultimate"
       ],
       "new_plans": [],
@@ -30729,9 +31774,9 @@
       "platforms": [
         "PC (Microsoft Windows)"
       ],
-      "essential": false,
+      "essential": true,
       "pc_game_pass": true,
-      "premium": false,
+      "premium": true,
       "ultimate": true,
       "ea_play": false,
       "ubisoft_classics": false,
@@ -30860,7 +31905,9 @@
       "name": "Legends of Runeterra",
       "url": "https://gamescriptions.com/game/124701",
       "plans": [
+        "essential",
         "pc",
+        "premium",
         "ultimate"
       ],
       "new_plans": [],
@@ -30885,9 +31932,9 @@
       "platforms": [
         "PC (Microsoft Windows)"
       ],
-      "essential": false,
+      "essential": true,
       "pc_game_pass": true,
-      "premium": false,
+      "premium": true,
       "ultimate": true,
       "ea_play": false,
       "ubisoft_classics": false,
@@ -32887,6 +33934,51 @@
       }
     },
     {
+      "name": "Microsoft Bubble",
+      "url": "https://gamescriptions.com/game/336071",
+      "plans": [
+        "essential",
+        "pc",
+        "premium",
+        "ultimate"
+      ],
+      "new_plans": [],
+      "leaving_plans": [],
+      "plan_added_dates": {},
+      "leaving_dates": {},
+      "new_plan_order": {},
+      "leaving_plan_order": {},
+      "genres": [
+        "Puzzle"
+      ],
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [],
+      "platforms": [
+        "PC (Microsoft Windows)"
+      ],
+      "essential": true,
+      "pc_game_pass": true,
+      "premium": true,
+      "ultimate": true,
+      "ea_play": false,
+      "ubisoft_classics": false,
+      "new": false,
+      "leaving": false,
+      "year": 2026,
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9jy4.jpg",
+      "screenshot_urls": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scvsf5.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scvsf6.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scvsf7.jpg"
+      ],
+      "release_date": "March 23rd, 2026",
+      "developer": "Microsoft",
+      "publisher": "MSN Games",
+      "description": "Aim the Bubble launcher to match 3 or more of the same bubble color. Release the launcher and send your bubble to pop the matching bunch off the board!"
+    },
+    {
       "name": "Microsoft Flight Simulator",
       "url": "https://gamescriptions.com/game/119295",
       "plans": [
@@ -33064,10 +34156,94 @@
       }
     },
     {
+      "name": "Microsoft Jewel",
+      "url": "https://gamescriptions.com/game/400773",
+      "plans": [
+        "essential",
+        "pc",
+        "premium",
+        "ultimate"
+      ],
+      "new_plans": [],
+      "leaving_plans": [],
+      "plan_added_dates": {},
+      "leaving_dates": {},
+      "new_plan_order": {},
+      "leaving_plan_order": {},
+      "genres": [],
+      "game_modes": [],
+      "game_style": [],
+      "platforms": [
+        "PC (Microsoft Windows)"
+      ],
+      "essential": true,
+      "pc_game_pass": true,
+      "premium": true,
+      "ultimate": true,
+      "ea_play": false,
+      "ubisoft_classics": false,
+      "new": false,
+      "leaving": false,
+      "year": 2026,
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc14o.jpg",
+      "release_date": "May 7th, 2026",
+      "developer": "Microsoft Casual Games",
+      "publisher": "Xbox Game Studios"
+    },
+    {
+      "name": "Microsoft Mahjong",
+      "url": "https://gamescriptions.com/game/8977",
+      "plans": [
+        "essential",
+        "pc",
+        "premium",
+        "ultimate"
+      ],
+      "new_plans": [],
+      "leaving_plans": [],
+      "plan_added_dates": {},
+      "leaving_dates": {},
+      "new_plan_order": {},
+      "leaving_plan_order": {},
+      "genres": [
+        "Isometric",
+        "Puzzle",
+        "Card & Board Game"
+      ],
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [],
+      "platforms": [
+        "PC (Microsoft Windows)"
+      ],
+      "essential": true,
+      "pc_game_pass": true,
+      "premium": true,
+      "ultimate": true,
+      "ea_play": false,
+      "ubisoft_classics": false,
+      "new": false,
+      "leaving": false,
+      "year": 2012,
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6ec9.jpg",
+      "screenshot_urls": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc8y5r.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc8y5s.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc8y5t.jpg"
+      ],
+      "release_date": "October 26th, 2012",
+      "developer": "Arkadium",
+      "publisher": "Microsoft Studios",
+      "description": "Microsoft Mahjong (formerly Mahjong Titans and Taipei) is a computer game version of mahjong solitaire published by Microsoft. The version titled Mahjong Titans was developed by Oberon Games and included in Windows Vista and Windows 7 (except Starter and Home Basic editions). It takes advantage of the new graphical user interface (GUI) of..."
+    },
+    {
       "name": "Microsoft Solitaire Collection",
       "url": "https://gamescriptions.com/game/28059",
       "plans": [
+        "essential",
         "pc",
+        "premium",
         "ultimate"
       ],
       "new_plans": [],
@@ -33088,9 +34264,9 @@
       "platforms": [
         "PC (Microsoft Windows)"
       ],
-      "essential": false,
+      "essential": true,
       "pc_game_pass": true,
-      "premium": false,
+      "premium": true,
       "ultimate": true,
       "ea_play": false,
       "ubisoft_classics": false,
@@ -33114,6 +34290,50 @@
       "developer": "Microsoft Casual Games",
       "publisher": "Microsoft Corporation",
       "description": "Microsoft Solitaire Collection is a video game included with Windows 10. It replaces Solitaire, FreeCell and Spider Solitaire included with the previous versions of Windows. It also adds Pyramid and TriPeaks to Windows for the first time and introduces new daily challenges and themes."
+    },
+    {
+      "name": "Microsoft Sudoku",
+      "url": "https://gamescriptions.com/game/60285",
+      "plans": [
+        "essential",
+        "pc",
+        "premium",
+        "ultimate"
+      ],
+      "new_plans": [],
+      "leaving_plans": [],
+      "plan_added_dates": {},
+      "leaving_dates": {},
+      "new_plan_order": {},
+      "leaving_plan_order": {},
+      "genres": [
+        "Puzzle"
+      ],
+      "game_modes": [],
+      "game_style": [],
+      "platforms": [
+        "PC (Microsoft Windows)"
+      ],
+      "essential": true,
+      "pc_game_pass": true,
+      "premium": true,
+      "ultimate": true,
+      "ea_play": false,
+      "ubisoft_classics": false,
+      "new": false,
+      "leaving": false,
+      "year": 2014,
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8yvr.jpg",
+      "screenshot_urls": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc8xb1.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc8xb2.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc8xb3.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc8xb4.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc8xb5.jpg"
+      ],
+      "release_date": "March 6th, 2014",
+      "developer": "Microsoft Corporation",
+      "description": "Relax and keep your mind sharp with a game of Microsoft Sudoku, the world’s best Sudoku app. Bring the classic game you love to a whole new light! The #1 logic puzzle game has turned up the brilliance with fresh colors, exciting new features, new levels of difficulty, daily challenges, achievements and MORE!"
     },
     {
       "name": "Minecraft",
@@ -33383,6 +34603,65 @@
         "pc": "day",
         "ultimate": "day"
       }
+    },
+    {
+      "name": "Minecraft: Java & Bedrock Edition",
+      "url": "https://gamescriptions.com/game/204910",
+      "plans": [
+        "pc",
+        "premium",
+        "ultimate"
+      ],
+      "new_plans": [],
+      "leaving_plans": [],
+      "plan_added_dates": {},
+      "leaving_dates": {},
+      "new_plan_order": {},
+      "leaving_plan_order": {},
+      "genres": [
+        "First-Person",
+        "Third-Person",
+        "Simulator",
+        "Adventure"
+      ],
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy",
+        "Survival",
+        "Sandbox",
+        "Kids",
+        "Open World",
+        "4X"
+      ],
+      "platforms": [
+        "PC (Microsoft Windows)"
+      ],
+      "essential": false,
+      "pc_game_pass": true,
+      "premium": true,
+      "ultimate": true,
+      "ea_play": false,
+      "ubisoft_classics": false,
+      "new": false,
+      "leaving": false,
+      "year": 2022,
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa0ti.jpg",
+      "screenshot_urls": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scvxd5.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scvxd4.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scvxd3.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scvxd6.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scvxd7.jpg"
+      ],
+      "release_date": "June 7th, 2022",
+      "developer": "Mojang Studios",
+      "publisher": "Xbox Game Studios",
+      "description": "Create, explore, survive, repeat. Get Minecraft: Java Edition and Bedrock Edition as a package deal for Windows! With Minecraft: Java & Bedrock Edition for Windows, you can easily switch between games using the unified launcher and cross-play with any current edition of Minecraft."
     },
     {
       "name": "Minecraft: Legends",
@@ -34963,6 +36242,96 @@
         "pc": "day",
         "ultimate": "day",
         "ea_play": "day"
+      }
+    },
+    {
+      "name": "Naraka: Bladepoint",
+      "url": "https://gamescriptions.com/game/127352",
+      "plans": [
+        "essential",
+        "pc",
+        "premium",
+        "ultimate"
+      ],
+      "new_plans": [],
+      "leaving_plans": [],
+      "plan_added_dates": {
+        "essential": "Jun 23, 2022",
+        "pc": "Jun 23, 2022",
+        "premium": "Jun 23, 2022",
+        "ultimate": "Jun 23, 2022"
+      },
+      "leaving_dates": {},
+      "new_plan_order": {},
+      "leaving_plan_order": {},
+      "genres": [
+        "Third-Person",
+        "Fighting",
+        "Hack and Slash"
+      ],
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op",
+        "Battle Royale"
+      ],
+      "game_style": [
+        "Action",
+        "Survival"
+      ],
+      "platforms": [
+        "Xbox Series X|S",
+        "Xbox One",
+        "PC (Microsoft Windows)"
+      ],
+      "essential": true,
+      "pc_game_pass": true,
+      "premium": true,
+      "ultimate": true,
+      "ea_play": false,
+      "ubisoft_classics": false,
+      "new": false,
+      "leaving": false,
+      "year": 2021,
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coce28.jpg",
+      "screenshot_urls": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc7g0s.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc7g0o.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc7g0r.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc7g0p.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc7g0q.jpg"
+      ],
+      "release_date": "August 12th, 2021",
+      "developer": "24 Entertainment",
+      "publisher": "NetEase Games Montréal",
+      "description": "Naraka: Bladepoint is a 60-player action Battle Royale offering players insane mobility powered by parkour and grappling hook, a vast arsenal of melee and ranged weapons, and a roster of characters with powerful abilities—transform yourself into a gigantic Vajra Warrior and crush your enemies!",
+      "plan_added_date_platforms": {
+        "essential": {
+          "xbox_one": "Jun 23, 2022"
+        },
+        "pc": {
+          "pc": "Jun 23, 2022"
+        },
+        "premium": {
+          "pc": "Jun 23, 2022",
+          "xbox_one": "Jun 23, 2022"
+        },
+        "ultimate": {
+          "pc": "Jun 23, 2022",
+          "xbox_one": "Jun 23, 2022"
+        }
+      },
+      "plan_added_date_sources": {
+        "essential": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/",
+        "pc": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/",
+        "premium": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/",
+        "ultimate": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/"
+      },
+      "plan_added_date_precision": {
+        "essential": "day",
+        "pc": "day",
+        "premium": "day",
+        "ultimate": "day"
       }
     },
     {
@@ -36623,6 +37992,66 @@
       "description": "Fast and frantic multiplayer dodgeball that will put both skills and friendships to the test with hilarious surprises and brutally unfair tactics."
     },
     {
+      "name": "Once Human",
+      "url": "https://gamescriptions.com/game/204538",
+      "plans": [
+        "essential",
+        "pc",
+        "premium",
+        "ultimate"
+      ],
+      "new_plans": [],
+      "leaving_plans": [],
+      "plan_added_dates": {},
+      "leaving_dates": {},
+      "new_plan_order": {},
+      "leaving_plan_order": {},
+      "genres": [
+        "Third-Person",
+        "Shooter",
+        "Role-Playing",
+        "Strategy",
+        "Adventure"
+      ],
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op",
+        "MMO"
+      ],
+      "game_style": [
+        "Action",
+        "Survival",
+        "Sandbox",
+        "Open World",
+        "4X"
+      ],
+      "platforms": [
+        "Xbox Series X|S",
+        "PC (Microsoft Windows)"
+      ],
+      "essential": true,
+      "pc_game_pass": true,
+      "premium": true,
+      "ultimate": true,
+      "ea_play": false,
+      "ubisoft_classics": false,
+      "new": false,
+      "leaving": false,
+      "year": 2024,
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/codpck.jpg",
+      "screenshot_urls": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc16y1a.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16y1b.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16y1c.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16y1d.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc16y1e.jpg"
+      ],
+      "release_date": "July 9th, 2024",
+      "developer": "Starry Studio",
+      "description": "Once Human is a multiplayer open-world survival game set in a strange, post-apocalyptic future. Unite with friends to fight monstrous enemies, uncover secret plots, compete for resources, and build your own territory. Once, you were merely human."
+    },
+    {
       "name": "Ori and the Blind Forest: Definitive Edition",
       "url": "https://gamescriptions.com/game/19456",
       "plans": [
@@ -37094,7 +38523,9 @@
       "name": "Overwatch",
       "url": "https://gamescriptions.com/game/125174",
       "plans": [
+        "essential",
         "pc",
+        "premium",
         "ultimate"
       ],
       "new_plans": [],
@@ -37122,9 +38553,9 @@
         "Xbox One",
         "PC (Microsoft Windows)"
       ],
-      "essential": false,
+      "essential": true,
       "pc_game_pass": true,
-      "premium": false,
+      "premium": true,
       "ultimate": true,
       "ea_play": false,
       "ubisoft_classics": false,
@@ -39334,6 +40765,7 @@
       "name": "Prince of Persia: The Lost Crown",
       "url": "https://gamescriptions.com/game/252476",
       "plans": [
+        "pc",
         "ultimate",
         "ubisoft_classics"
       ],
@@ -39367,7 +40799,7 @@
         "PC (Microsoft Windows)"
       ],
       "essential": false,
-      "pc_game_pass": false,
+      "pc_game_pass": true,
       "premium": false,
       "ultimate": true,
       "ea_play": false,
@@ -42316,6 +43748,84 @@
       }
     },
     {
+      "name": "Rocket League",
+      "url": "https://gamescriptions.com/game/11198",
+      "plans": [
+        "pc",
+        "ultimate"
+      ],
+      "new_plans": [],
+      "leaving_plans": [],
+      "plan_added_dates": {
+        "ultimate": "Jul 10, 2018"
+      },
+      "leaving_dates": {},
+      "new_plan_order": {},
+      "leaving_plan_order": {},
+      "genres": [
+        "Third-Person",
+        "Racing",
+        "Sport",
+        "Indie"
+      ],
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op",
+        "Split-Screen"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi"
+      ],
+      "platforms": [
+        "Xbox Series X|S",
+        "Xbox One",
+        "PC (Microsoft Windows)"
+      ],
+      "essential": false,
+      "pc_game_pass": true,
+      "premium": false,
+      "ultimate": true,
+      "ea_play": false,
+      "ubisoft_classics": false,
+      "new": false,
+      "leaving": false,
+      "year": 2015,
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/codzmk.jpg",
+      "screenshot_urls": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/ipnuinh71ny8bcblibgq.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/obxqkxqtfhpvgd4wkb24.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/x2ebxdsn5kfjcnjbo7q2.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/zbk8r9mm9bb56duk5tjp.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/w23nbjchdt6ulfxws9nt.jpg"
+      ],
+      "playtime_category": "Lengthy Expedition",
+      "playtime_hours": "40-59 Hours",
+      "community_rating": 4.5,
+      "community_sentiment": "Very Positive",
+      "community_rating_count": 2,
+      "community_total": 6,
+      "community_status_counts": {
+        "completed": 4,
+        "abandoned": 1
+      },
+      "release_date": "July 6th, 2015",
+      "developer": "Psyonix",
+      "description": "Rocket League is a high-powered hybrid of arcade-style soccer and vehicular mayhem with easy-to-understand controls and fluid, physics-driven competition. Rocket League includes casual and competitive Online Matches, a fully-featured offline Season Mode, special “Mutators” that let you change the rules entirely, hockey and basketball-insp...",
+      "plan_added_date_platforms": {
+        "ultimate": {
+          "xbox_one": "Jul 10, 2018"
+        }
+      },
+      "plan_added_date_sources": {
+        "ultimate": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/"
+      },
+      "plan_added_date_precision": {
+        "ultimate": "day"
+      }
+    },
+    {
       "name": "Routine",
       "url": "https://gamescriptions.com/game/8948",
       "plans": [
@@ -44205,6 +45715,61 @@
         "pc": "day",
         "ultimate": "day"
       }
+    },
+    {
+      "name": "Smite 2",
+      "url": "https://gamescriptions.com/game/282566",
+      "plans": [
+        "essential",
+        "pc",
+        "premium",
+        "ultimate"
+      ],
+      "new_plans": [],
+      "leaving_plans": [],
+      "plan_added_dates": {},
+      "leaving_dates": {},
+      "new_plan_order": {},
+      "leaving_plan_order": {},
+      "genres": [
+        "Third-Person",
+        "Role-Playing",
+        "Strategy",
+        "Adventure",
+        "MOBA"
+      ],
+      "game_modes": [
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy"
+      ],
+      "platforms": [
+        "Xbox Series X|S",
+        "PC (Microsoft Windows)"
+      ],
+      "essential": true,
+      "pc_game_pass": true,
+      "premium": true,
+      "ultimate": true,
+      "ea_play": false,
+      "ubisoft_classics": false,
+      "new": false,
+      "leaving": false,
+      "year": 2024,
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7m9c.jpg",
+      "screenshot_urls": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scq45g.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scq45h.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scq45i.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scq45j.jpg"
+      ],
+      "release_date": "August 27th, 2024",
+      "developer": "Titan Forge Games",
+      "publisher": "Hi-Rez Studios",
+      "description": "Become a god and wage war in SMITE 2, the Unreal Engine 5-powered sequel to the legendary third-person action MOBA. If you love challenging competition, intense action, ability-driven combat, rewarding teamwork, or godly mythology, you’ll see why 40+ million players love SMITE."
     },
     {
       "name": "Sniper Ghost Warrior Contracts 2",
@@ -46237,8 +47802,8 @@
       }
     },
     {
-      "name": "State of Decay 2",
-      "url": "https://gamescriptions.com/game/19541",
+      "name": "State of Decay 2: Juggernaut Edition",
+      "url": "https://gamescriptions.com/game/131843",
       "plans": [
         "essential",
         "pc",
@@ -46247,19 +47812,15 @@
       ],
       "new_plans": [],
       "leaving_plans": [],
-      "plan_added_dates": {
-        "essential": "May 22, 2018",
-        "pc": "Jun 09, 2019",
-        "premium": "May 22, 2018",
-        "ultimate": "May 22, 2018"
-      },
+      "plan_added_dates": {},
       "leaving_dates": {},
       "new_plan_order": {},
       "leaving_plan_order": {},
       "genres": [
         "Third-Person",
         "Role-Playing",
-        "Simulator"
+        "Simulator",
+        "Adventure"
       ],
       "game_modes": [
         "Single-Player",
@@ -46284,60 +47845,19 @@
       "ubisoft_classics": false,
       "new": false,
       "leaving": false,
-      "year": 2018,
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2569.jpg",
+      "year": 2020,
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2cgx.jpg",
       "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/gfinlogdwozssszwplpk.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/l69i0tjp7rjdqhdnr9yz.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/f9an53sndgtz2fpwsz2a.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/qrvvwefnyr1ukh3ude5u.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/rln85al8ovpxeuwciuh8.jpg"
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc8el5.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc8el6.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc8el8.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc8el7.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc8el9.jpg"
       ],
-      "playtime_category": "Hearty Journey",
-      "playtime_hours": "25-39 Hours",
-      "community_rating": 4.5,
-      "community_sentiment": "Very Positive",
-      "community_rating_count": 1,
-      "community_total": 7,
-      "community_status_counts": {
-        "completed": 2,
-        "abandoned": 2,
-        "playing": 1,
-        "interested": 1,
-        "no_interest": 1
-      },
-      "release_date": "May 22nd, 2018",
+      "release_date": "March 13th, 2020",
       "developer": "Undead Labs",
       "publisher": "Secret Mode",
-      "description": "The next installment in the critically acclaimed “State of Decay” franchise immerses you in an all-new, multiplayer zombie survival fantasy. Build a lasting community, working with other players or solo to overcome challenges while exploring your own unique story in a world that remembers the choices you make.",
-      "plan_added_date_platforms": {
-        "essential": {
-          "xbox_one": "May 22, 2018"
-        },
-        "pc": {
-          "pc": "Jun 09, 2019"
-        },
-        "premium": {
-          "pc": "Jun 09, 2019",
-          "xbox_one": "May 22, 2018"
-        },
-        "ultimate": {
-          "pc": "Jun 09, 2019",
-          "xbox_one": "May 22, 2018"
-        }
-      },
-      "plan_added_date_sources": {
-        "essential": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/",
-        "pc": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/",
-        "premium": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/",
-        "ultimate": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/"
-      },
-      "plan_added_date_precision": {
-        "essential": "day",
-        "pc": "day",
-        "premium": "day",
-        "ultimate": "day"
-      }
+      "description": "The dead have risen and civilization has fallen. Now it's up to you to gather survivors, scavenge for resources and build a community with up to three of your friends in a post-apocalyptic world – a world where you define what it means to survive in this ultimate zombie survival simulation."
     },
     {
       "name": "State of Decay: Year-One Survival Edition",
@@ -47530,7 +49050,9 @@
       "name": "Teamfight Tactics",
       "url": "https://gamescriptions.com/game/120176",
       "plans": [
+        "essential",
         "pc",
+        "premium",
         "ultimate"
       ],
       "new_plans": [],
@@ -47556,9 +49078,9 @@
       "platforms": [
         "PC (Microsoft Windows)"
       ],
-      "essential": false,
+      "essential": true,
       "pc_game_pass": true,
-      "premium": false,
+      "premium": true,
       "ultimate": true,
       "ea_play": false,
       "ubisoft_classics": false,
@@ -49270,6 +50792,114 @@
         "premium": "day",
         "ultimate": "day"
       }
+    },
+    {
+      "name": "The Finals",
+      "url": "https://gamescriptions.com/game/214417",
+      "plans": [
+        "essential",
+        "pc",
+        "premium",
+        "ultimate"
+      ],
+      "new_plans": [],
+      "leaving_plans": [],
+      "plan_added_dates": {},
+      "leaving_dates": {},
+      "new_plan_order": {},
+      "leaving_plan_order": {},
+      "genres": [
+        "First-Person",
+        "Shooter"
+      ],
+      "game_modes": [
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action"
+      ],
+      "platforms": [
+        "Xbox Series X|S",
+        "PC (Microsoft Windows)"
+      ],
+      "essential": true,
+      "pc_game_pass": true,
+      "premium": true,
+      "ultimate": true,
+      "ea_play": false,
+      "ubisoft_classics": false,
+      "new": false,
+      "leaving": false,
+      "year": 2023,
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod6ev.jpg",
+      "screenshot_urls": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scz4ry.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15vr2.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15vr0.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15vqz.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15vr1.jpg"
+      ],
+      "release_date": "December 7th, 2023",
+      "developer": "Embark Studios",
+      "description": "The Finals is the world’s first Dynamism Shooter, a free-to-play, fast-paced, physics-driven, first-person shooter set on the stage of the biggest Gameshow of the future! Fight for Fans and fortune in fully-destructible, virtual Arenas that guarantee no two rounds will ever play the same!"
+    },
+    {
+      "name": "The First Descendant",
+      "url": "https://gamescriptions.com/game/208476",
+      "plans": [
+        "essential",
+        "pc",
+        "premium",
+        "ultimate"
+      ],
+      "new_plans": [],
+      "leaving_plans": [],
+      "plan_added_dates": {},
+      "leaving_dates": {},
+      "new_plan_order": {},
+      "leaving_plan_order": {},
+      "genres": [
+        "Third-Person",
+        "Shooter",
+        "Role-Playing",
+        "Adventure"
+      ],
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi"
+      ],
+      "platforms": [
+        "Xbox Series X|S",
+        "Xbox One",
+        "PC (Microsoft Windows)"
+      ],
+      "essential": true,
+      "pc_game_pass": true,
+      "premium": true,
+      "ultimate": true,
+      "ea_play": false,
+      "ubisoft_classics": false,
+      "new": false,
+      "leaving": false,
+      "year": 2024,
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/codebl.jpg",
+      "screenshot_urls": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/schtv8.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/schtv9.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sctlab.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/schtva.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/schtvb.jpg"
+      ],
+      "release_date": "July 2nd, 2024",
+      "developer": "Nexon Games",
+      "publisher": "Nexon Korea",
+      "description": "Launched in July 2024, The First Descendant is a next-generation third-person co-op action RPG looter shooter featuring high-quality graphics developed using Unreal Engine 5. In the game, players become a Descendant whose mission is to combat against alien invaders – The Vulgus who crossed dimensions over 100 years ago and brought with th..."
     },
     {
       "name": "The Grinch 2: Saving Christmas",
@@ -52888,7 +54518,6 @@
       "name": "Trials of the Blood Dragon",
       "url": "https://gamescriptions.com/game/19553",
       "plans": [
-        "pc",
         "ultimate",
         "ubisoft_classics"
       ],
@@ -52919,7 +54548,7 @@
         "PC (Microsoft Windows)"
       ],
       "essential": false,
-      "pc_game_pass": true,
+      "pc_game_pass": false,
       "premium": false,
       "ultimate": true,
       "ea_play": false,
@@ -53653,7 +55282,9 @@
       "name": "Valorant",
       "url": "https://gamescriptions.com/game/126459",
       "plans": [
+        "essential",
         "pc",
+        "premium",
         "ultimate"
       ],
       "new_plans": [],
@@ -53679,9 +55310,9 @@
         "Xbox Series X|S",
         "PC (Microsoft Windows)"
       ],
-      "essential": false,
+      "essential": true,
       "pc_game_pass": true,
-      "premium": false,
+      "premium": true,
       "ultimate": true,
       "ea_play": false,
       "ubisoft_classics": false,
@@ -54488,9 +56119,10 @@
       }
     },
     {
-      "name": "Warcraft II: Tides of Darkness",
-      "url": "https://gamescriptions.com/game/130",
+      "name": "War Thunder",
+      "url": "https://gamescriptions.com/game/2165",
       "plans": [
+        "essential",
         "pc",
         "premium",
         "ultimate"
@@ -54502,18 +56134,80 @@
       "new_plan_order": {},
       "leaving_plan_order": {},
       "genres": [
-        "Isometric",
-        "Real-Time Strategy",
-        "Strategy"
+        "First-Person",
+        "Third-Person",
+        "Virtual Reality",
+        "Shooter",
+        "Simulator",
+        "Tactical"
       ],
       "game_modes": [
         "Single-Player",
-        "Multiplayer"
+        "Multiplayer",
+        "Co-Op",
+        "MMO"
+      ],
+      "game_style": [
+        "Action",
+        "Historical",
+        "Warfare"
+      ],
+      "platforms": [
+        "Xbox Series X|S",
+        "Xbox One",
+        "PC (Microsoft Windows)"
+      ],
+      "essential": true,
+      "pc_game_pass": true,
+      "premium": true,
+      "ultimate": true,
+      "ea_play": false,
+      "ubisoft_classics": false,
+      "new": false,
+      "leaving": false,
+      "year": 2013,
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1p78.jpg",
+      "screenshot_urls": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/xi1mpnvoyicupovdjjus.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/uzk0ba6qegctlgb1mo8e.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/jpcu0wuzm7j21hueginu.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/ltoxfmto7f2ffhcxli25.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/mzhyjgk0ysrlumilm6tw.jpg"
+      ],
+      "release_date": "January 28th, 2013",
+      "developer": "Gaijin Entertainment",
+      "description": "War Thunder is a free-to-play vehicular combat MMO featuring aircraft, ground vehicles, and naval craft spanning from the early 20th century to the modern era. Players progress through technology trees across multiple nations, unlocking increasingly advanced military vehicles. The game offers three realism tiers for each vehicle type: arc..."
+    },
+    {
+      "name": "Warcraft I: Remastered",
+      "url": "https://gamescriptions.com/game/322108",
+      "plans": [
+        "pc",
+        "premium",
+        "ultimate"
+      ],
+      "new_plans": [],
+      "leaving_plans": [],
+      "plan_added_dates": {
+        "pc": "Jun 26, 2025",
+        "premium": "Jun 26, 2025",
+        "ultimate": "Jun 26, 2025"
+      },
+      "leaving_dates": {},
+      "new_plan_order": {},
+      "leaving_plan_order": {},
+      "genres": [
+        "Real-Time Strategy"
+      ],
+      "game_modes": [
+        "Single-Player"
       ],
       "game_style": [
         "Fantasy"
       ],
-      "platforms": [],
+      "platforms": [
+        "PC (Microsoft Windows)"
+      ],
       "essential": false,
       "pc_game_pass": true,
       "premium": true,
@@ -54522,29 +56216,105 @@
       "ubisoft_classics": false,
       "new": false,
       "leaving": false,
-      "year": 1995,
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3wix.jpg",
+      "year": 2024,
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co91fe.jpg",
       "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/xj55rj6cdjmnbkxw11be.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/fhsqttqx0h0jtnfbvd3a.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/folasyu6s8lx6w7dtzxo.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scf5q5.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scf5q6.jpg"
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scufo9.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scufo8.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scufo7.jpg"
       ],
-      "playtime_category": "Hearty Journey",
-      "playtime_hours": "25-39 Hours",
-      "community_rating": 4.0,
-      "community_sentiment": "Very Positive",
-      "community_rating_count": 1,
-      "community_total": 4,
-      "community_status_counts": {
-        "no_interest": 2,
-        "playing": 1,
-        "completed": 1
-      },
-      "release_date": "December 5th, 1995",
+      "release_date": "November 13th, 2024",
       "developer": "Blizzard Entertainment",
-      "description": "Warcraft II: Tides of Darkness is a Strategy video game published by Blizzard Entertainment released on 1995 for MS-DOS. Warcraft 2 is a successor of the popular Warcraft real-time strategy game. The game contains many improvements over the previous version in graphics, sounds and playability."
+      "description": "Journey back to the beginning of a 30-year legacy with the first Warcraft story created in 1994, now remastered with vivid, all-new visuals and modernized controls! Experience the inciting war between Orcs and Humans that shook Azeroth to its core. Defend the realm as the noble Alliance, or seek to conquer it as the bloodthirsty Horde ac...",
+      "plan_added_date_platforms": {
+        "pc": {
+          "pc": "Jun 26, 2025"
+        },
+        "premium": {
+          "pc": "Jun 26, 2025"
+        },
+        "ultimate": {
+          "pc": "Jun 26, 2025"
+        }
+      },
+      "plan_added_date_sources": {
+        "pc": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/",
+        "premium": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/",
+        "ultimate": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/"
+      },
+      "plan_added_date_precision": {
+        "pc": "day",
+        "premium": "day",
+        "ultimate": "day"
+      }
+    },
+    {
+      "name": "Warcraft II: Remastered",
+      "url": "https://gamescriptions.com/game/322109",
+      "plans": [
+        "pc",
+        "premium",
+        "ultimate"
+      ],
+      "new_plans": [],
+      "leaving_plans": [],
+      "plan_added_dates": {
+        "pc": "Jun 26, 2025",
+        "premium": "Jun 26, 2025",
+        "ultimate": "Jun 26, 2025"
+      },
+      "leaving_dates": {},
+      "new_plan_order": {},
+      "leaving_plan_order": {},
+      "genres": [
+        "Real-Time Strategy"
+      ],
+      "game_modes": [],
+      "game_style": [
+        "Fantasy"
+      ],
+      "platforms": [
+        "PC (Microsoft Windows)"
+      ],
+      "essential": false,
+      "pc_game_pass": true,
+      "premium": true,
+      "ultimate": true,
+      "ea_play": false,
+      "ubisoft_classics": false,
+      "new": false,
+      "leaving": false,
+      "year": 2024,
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co91ff.jpg",
+      "screenshot_urls": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scufof.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scufog.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scufoe.jpg"
+      ],
+      "release_date": "November 13th, 2024",
+      "developer": "Blizzard Entertainment",
+      "description": "Captain your own fleet in the second Warcraft title created in 1995, now remastered with vivid, all-new visuals and modernized controls! War between orc and humans rages on across the seas, and the fate of the world hangs in the balance as the great tacticians of the Horde and the Alliance clash. Only one thing is certain: winning this w...",
+      "plan_added_date_platforms": {
+        "pc": {
+          "pc": "Jun 26, 2025"
+        },
+        "premium": {
+          "pc": "Jun 26, 2025"
+        },
+        "ultimate": {
+          "pc": "Jun 26, 2025"
+        }
+      },
+      "plan_added_date_sources": {
+        "pc": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/",
+        "premium": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/",
+        "ultimate": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/"
+      },
+      "plan_added_date_precision": {
+        "pc": "day",
+        "premium": "day",
+        "ultimate": "day"
+      }
     },
     {
       "name": "Warcraft III: Reforged",
@@ -54629,64 +56399,6 @@
         "premium": "day",
         "ultimate": "day"
       }
-    },
-    {
-      "name": "Warcraft: Orcs & Humans",
-      "url": "https://gamescriptions.com/game/129",
-      "plans": [
-        "pc",
-        "premium",
-        "ultimate"
-      ],
-      "new_plans": [],
-      "leaving_plans": [],
-      "plan_added_dates": {},
-      "leaving_dates": {},
-      "new_plan_order": {},
-      "leaving_plan_order": {},
-      "genres": [
-        "Isometric",
-        "Real-Time Strategy",
-        "Strategy"
-      ],
-      "game_modes": [
-        "Single-Player",
-        "Multiplayer"
-      ],
-      "game_style": [
-        "Fantasy"
-      ],
-      "platforms": [
-        "PC (Microsoft Windows)"
-      ],
-      "essential": false,
-      "pc_game_pass": true,
-      "premium": true,
-      "ultimate": true,
-      "ea_play": false,
-      "ubisoft_classics": false,
-      "new": false,
-      "leaving": false,
-      "year": 1994,
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1xup.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/wuzbx46786srwqf6xvkd.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/qnoocrkvjko6ajz6izlc.jpg"
-      ],
-      "playtime_category": "Solid Campaign",
-      "playtime_hours": "15-24 Hours",
-      "community_rating": 4.0,
-      "community_sentiment": "Very Positive",
-      "community_rating_count": 1,
-      "community_total": 4,
-      "community_status_counts": {
-        "no_interest": 3,
-        "completed": 1
-      },
-      "release_date": "November 23rd, 1994",
-      "developer": "Blizzard Entertainment",
-      "publisher": "Interplay Entertainment",
-      "description": "Warcraft: Orcs & Humans is the first game in the Warcraft series developed by Blizzard Entertainment. The Orcish hordes are summoned through the dark portal to the peaceful human Kingdom of Azeroth. When the two races meet each other, a terrible war ensues."
     },
     {
       "name": "Warhammer 40,000: Darktide",
@@ -55996,6 +57708,69 @@
       }
     },
     {
+      "name": "Where Winds Meet",
+      "url": "https://gamescriptions.com/game/214414",
+      "plans": [
+        "essential",
+        "pc",
+        "premium",
+        "ultimate"
+      ],
+      "new_plans": [],
+      "leaving_plans": [],
+      "plan_added_dates": {},
+      "leaving_dates": {},
+      "new_plan_order": {},
+      "leaving_plan_order": {},
+      "genres": [
+        "Third-Person",
+        "Role-Playing",
+        "Adventure"
+      ],
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy",
+        "Historical",
+        "Open World"
+      ],
+      "platforms": [
+        "Xbox Series X|S",
+        "PC (Microsoft Windows)"
+      ],
+      "essential": true,
+      "pc_game_pass": true,
+      "premium": true,
+      "ultimate": true,
+      "ea_play": false,
+      "ubisoft_classics": false,
+      "new": false,
+      "leaving": false,
+      "year": 2024,
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coauhs.jpg",
+      "screenshot_urls": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scuxp9.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scuxpa.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scuxpf.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scuxpc.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scuxpb.jpg"
+      ],
+      "playtime_category": "Grand Saga",
+      "playtime_hours": "60-89 Hours",
+      "community_total": 1,
+      "community_status_counts": {
+        "interested": 1
+      },
+      "release_date": "December 27th, 2024",
+      "developer": "Everstone Studio",
+      "publisher": "NetEase Games",
+      "description": "Where Winds Meet is a free-to-play wuxia action-adventure RPG set in China during the Five Dynasties and Ten Kingdoms period. Players take on the role of a wandering adventurer known as a youxia, wielding a variety of weapons including swords, spears, fans, and umbrellas, each paired with distinct martial arts styles. The open world spans..."
+    },
+    {
       "name": "Wild Hearts",
       "url": "https://gamescriptions.com/game/218793",
       "plans": [
@@ -56775,6 +58550,286 @@
       }
     },
     {
+      "name": "World of Tanks: Blitz",
+      "url": "https://gamescriptions.com/game/7393",
+      "plans": [
+        "essential",
+        "pc",
+        "premium",
+        "ultimate"
+      ],
+      "new_plans": [],
+      "leaving_plans": [],
+      "plan_added_dates": {},
+      "leaving_dates": {},
+      "new_plan_order": {},
+      "leaving_plan_order": {},
+      "genres": [
+        "Third-Person",
+        "Shooter",
+        "Role-Playing",
+        "Simulator",
+        "Strategy",
+        "Tactical"
+      ],
+      "game_modes": [
+        "Multiplayer",
+        "Co-Op",
+        "MMO"
+      ],
+      "game_style": [
+        "Action",
+        "Warfare"
+      ],
+      "platforms": [
+        "PC (Microsoft Windows)"
+      ],
+      "essential": true,
+      "pc_game_pass": true,
+      "premium": true,
+      "ultimate": true,
+      "ea_play": false,
+      "ubisoft_classics": false,
+      "new": false,
+      "leaving": false,
+      "year": 2014,
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobbuw.jpg",
+      "screenshot_urls": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc13bf3.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13bf4.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13bf5.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13bf6.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13bf7.jpg"
+      ],
+      "release_date": "June 28th, 2014",
+      "developer": "Wargaming.net",
+      "description": "World of Tanks Blitz is truly World of Tanks on-the-go. It has the great visuals and satisfying controls, both built from the ground up to feel natural on the platform. And it has the same great tank-battle gameplay that World of Tanks has been known for."
+    },
+    {
+      "name": "World of Tanks: Heat",
+      "url": "https://gamescriptions.com/game/361890",
+      "plans": [
+        "essential",
+        "pc",
+        "premium",
+        "ultimate"
+      ],
+      "new_plans": [],
+      "leaving_plans": [],
+      "plan_added_dates": {},
+      "leaving_dates": {},
+      "new_plan_order": {},
+      "leaving_plan_order": {},
+      "genres": [
+        "First-Person",
+        "Third-Person",
+        "Shooter",
+        "Simulator",
+        "Tactical"
+      ],
+      "game_modes": [
+        "Multiplayer",
+        "MMO"
+      ],
+      "game_style": [
+        "Action"
+      ],
+      "platforms": [
+        "Xbox Series X|S",
+        "PC (Microsoft Windows)"
+      ],
+      "essential": true,
+      "pc_game_pass": true,
+      "premium": true,
+      "ultimate": true,
+      "ea_play": false,
+      "ubisoft_classics": false,
+      "new": false,
+      "leaving": false,
+      "year": 2026,
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc4ax.jpg",
+      "screenshot_urls": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scymdp.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scymdm.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scymds.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scymdt.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scymdo.jpg"
+      ],
+      "release_date": "May 26th, 2026",
+      "developer": "Wargaming.net",
+      "description": "World of Tanks: HEAT is a free-to-play PvP vehicle shooter with powerful abilities and explosive team combat. Pilot customizable tanks and unleash Agent skills in 10v10 online battles, where tactical warfare meets FPS-style intensity. Take control."
+    },
+    {
+      "name": "World of Tanks: Modern Armor",
+      "url": "https://gamescriptions.com/game/296792",
+      "plans": [
+        "essential",
+        "premium",
+        "ultimate"
+      ],
+      "new_plans": [],
+      "leaving_plans": [],
+      "plan_added_dates": {},
+      "leaving_dates": {},
+      "new_plan_order": {},
+      "leaving_plan_order": {},
+      "genres": [
+        "First-Person",
+        "Third-Person",
+        "Shooter",
+        "Strategy"
+      ],
+      "game_modes": [
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Historical",
+        "Warfare"
+      ],
+      "platforms": [
+        "Xbox Series X|S",
+        "Xbox One"
+      ],
+      "essential": true,
+      "pc_game_pass": false,
+      "premium": true,
+      "ultimate": true,
+      "ea_play": false,
+      "ubisoft_classics": false,
+      "new": false,
+      "leaving": false,
+      "year": 2014,
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9z5c.jpg",
+      "screenshot_urls": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scrui8.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scrui9.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scruia.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scruib.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scruic.jpg"
+      ],
+      "release_date": "February 12th, 2014",
+      "developer": "Wargaming Chicago-Baltimore",
+      "publisher": "Wargaming.net",
+      "description": "The battlefield calls! World of Tanks Modern Armor puts you in command of over 1,000 modern and legendary tanks. Download for free, then lead your team to victory in intense PvP combat."
+    },
+    {
+      "name": "World of Warships",
+      "url": "https://gamescriptions.com/game/5587",
+      "plans": [
+        "essential",
+        "pc",
+        "premium",
+        "ultimate"
+      ],
+      "new_plans": [],
+      "leaving_plans": [],
+      "plan_added_dates": {},
+      "leaving_dates": {},
+      "new_plan_order": {},
+      "leaving_plan_order": {},
+      "genres": [
+        "First-Person",
+        "Third-Person",
+        "Isometric",
+        "Side-View",
+        "Shooter",
+        "Real-Time Strategy",
+        "Simulator",
+        "Tactical"
+      ],
+      "game_modes": [
+        "Multiplayer",
+        "Co-Op",
+        "MMO"
+      ],
+      "game_style": [
+        "Action",
+        "Historical",
+        "Warfare"
+      ],
+      "platforms": [
+        "PC (Microsoft Windows)"
+      ],
+      "essential": true,
+      "pc_game_pass": true,
+      "premium": true,
+      "ultimate": true,
+      "ea_play": false,
+      "ubisoft_classics": false,
+      "new": false,
+      "leaving": false,
+      "year": 2015,
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod0v3.jpg",
+      "screenshot_urls": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/q2jwwt1eewl4pu9bkuv9.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/tserxxnpx7gr3t1inbrf.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/wheemj57wlvexyqayhsv.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/kp6gvak6iznconyr6h3y.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/fdbwdwfs3wosuizciu6v.jpg"
+      ],
+      "release_date": "September 17th, 2015",
+      "developer": "Wargaming.net",
+      "description": "World of Warships is a free to play online naval combat game by Wargaming.net. Players compete in a variety of historic warships from numerous national origins. Take control of Destroyers, Cruisers, Battleships, Submarines and Aircraft Carriers in competitive game modes, or cooperatively sail into historic operations."
+    },
+    {
+      "name": "World of Warships: Legends",
+      "url": "https://gamescriptions.com/game/107250",
+      "plans": [
+        "essential",
+        "pc",
+        "premium",
+        "ultimate"
+      ],
+      "new_plans": [],
+      "leaving_plans": [],
+      "plan_added_dates": {},
+      "leaving_dates": {},
+      "new_plan_order": {},
+      "leaving_plan_order": {},
+      "genres": [
+        "Third-Person",
+        "Shooter",
+        "Simulator",
+        "Strategy",
+        "Tactical"
+      ],
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op",
+        "MMO"
+      ],
+      "game_style": [
+        "Action",
+        "Warfare"
+      ],
+      "platforms": [
+        "Xbox One",
+        "PC (Microsoft Windows)"
+      ],
+      "essential": true,
+      "pc_game_pass": true,
+      "premium": true,
+      "ultimate": true,
+      "ea_play": false,
+      "ubisoft_classics": false,
+      "new": false,
+      "leaving": false,
+      "year": 2019,
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/codw80.jpg",
+      "screenshot_urls": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/qbdmtf9zle15maffeq0e.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/iljn6jt79m9agvzsogvp.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/neijcbjduumwsyzidodt.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/kmuuuueesztgtlmn5pv5.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/fxrdi9xss0muab3y6yuu.jpg"
+      ],
+      "release_date": "August 12th, 2019",
+      "developer": "Wargaming.net",
+      "description": "World of Warships: Legends is a global multiplayer free-to-play online game in which you can master the seas on the decks of history’s greatest warships! Recruit Legendary Commanders, upgrade your vessels, and stake your claim to naval domination alongside and against players from around the world."
+    },
+    {
       "name": "World War Z: Aftermath",
       "url": "https://gamescriptions.com/game/152123",
       "plans": [
@@ -56973,6 +59028,64 @@
       }
     },
     {
+      "name": "Wuthering Waves",
+      "url": "https://gamescriptions.com/game/202956",
+      "plans": [
+        "essential",
+        "pc",
+        "premium",
+        "ultimate"
+      ],
+      "new_plans": [],
+      "leaving_plans": [],
+      "plan_added_dates": {},
+      "leaving_dates": {},
+      "new_plan_order": {},
+      "leaving_plan_order": {},
+      "genres": [
+        "Third-Person",
+        "Role-Playing",
+        "Hack and Slash",
+        "Adventure"
+      ],
+      "game_modes": [
+        "Single-Player",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy",
+        "Sci-Fi",
+        "Open World"
+      ],
+      "platforms": [
+        "Xbox Series X|S",
+        "PC (Microsoft Windows)"
+      ],
+      "essential": true,
+      "pc_game_pass": true,
+      "premium": true,
+      "ultimate": true,
+      "ea_play": false,
+      "ubisoft_classics": false,
+      "new": false,
+      "leaving": false,
+      "year": 2024,
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coddqy.jpg",
+      "screenshot_urls": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scuir9.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10gh8.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11lgo.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc11lgp.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scuir8.jpg"
+      ],
+      "playtime_category": "Lengthy Expedition",
+      "playtime_hours": "40-59 Hours",
+      "release_date": "May 22nd, 2024",
+      "developer": "Kuro Games",
+      "description": "Wuthering Waves is a story-rich open-world action RPG. You wake from your slumber as Rover, joined by a vibrant cast of Resonators on a journey to reclaim your lost memories and surmount the Lament. The game features fast-paced combat with a variety of mechanics such as Extreme Evasion and Dodge Counter."
+    },
+    {
       "name": "Young Suns",
       "url": "https://gamescriptions.com/game/378678",
       "plans": [
@@ -57060,6 +59173,60 @@
         "premium": "month",
         "ultimate": "month"
       }
+    },
+    {
+      "name": "Zenless Zone Zero",
+      "url": "https://gamescriptions.com/game/200551",
+      "plans": [
+        "essential",
+        "pc",
+        "premium",
+        "ultimate"
+      ],
+      "new_plans": [],
+      "leaving_plans": [],
+      "plan_added_dates": {},
+      "leaving_dates": {},
+      "new_plan_order": {},
+      "leaving_plan_order": {},
+      "genres": [
+        "Third-Person",
+        "Role-Playing",
+        "Hack and Slash",
+        "Adventure"
+      ],
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy",
+        "Sci-Fi"
+      ],
+      "platforms": [
+        "Xbox Series X|S",
+        "PC (Microsoft Windows)"
+      ],
+      "essential": true,
+      "pc_game_pass": true,
+      "premium": true,
+      "ultimate": true,
+      "ea_play": false,
+      "ubisoft_classics": false,
+      "new": false,
+      "leaving": false,
+      "year": 2024,
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocnek.jpg",
+      "screenshot_urls": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scte48.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scte49.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scte4b.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10hjo.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10hjp.jpg"
+      ],
+      "release_date": "June 20th, 2024",
+      "developer": "miHoYo",
+      "description": "Zenless Zone Zero is an all-new 3D action game from HoYoverse, here to provide a thrilling combat experience. Build a squad of up to three and begin your assault with Basic and Special Attacks. Dodge and Parry to neutralize your opponents' counterattacks, and when they're Stunned, unleash a powerful combo of Chain Attacks to finish them o..."
     },
     {
       "name": "Zombi",
@@ -57416,8 +59583,8 @@
     }
   ],
   "addition_date_coverage": {
-    "filled_plan_dates": 1258,
-    "unmatched_games": 218,
+    "filled_plan_dates": 1273,
+    "unmatched_games": 247,
     "history_records": 2715
   }
 }
