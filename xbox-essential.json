@@ -8,7 +8,7 @@
     "ea_play": "https://gamescriptions.com/subscription/service/xbox_ea_play",
     "ubisoft_classics": "https://gamescriptions.com/subscription/service/xbox_ubisoft_classics"
   },
-  "updated_at": "2026-12-19T03:05:14.376471+00:00",
+  "updated_at": "2026-12-19T11:20:23.833802+00:00",
   "service_counts": {
     "essential": 109,
     "pc": 606,
@@ -11366,10 +11366,10 @@
       "playtime_hours": "10-14 Hours",
       "community_total": 6,
       "community_status_counts": {
-        "queued": 2,
+        "interested": 2,
         "no_interest": 2,
-        "abandoned": 1,
-        "interested": 1
+        "queued": 1,
+        "abandoned": 1
       },
       "release_date": "October 7th, 2002",
       "developer": "Artoon",
@@ -15108,11 +15108,11 @@
       "community_rating": 4.3,
       "community_sentiment": "Very Positive",
       "community_rating_count": 2,
-      "community_total": 13,
+      "community_total": 14,
       "community_status_counts": {
         "queued": 6,
         "completed": 4,
-        "interested": 2,
+        "interested": 3,
         "playing": 1
       },
       "release_date": "October 2nd, 2020",
@@ -15198,12 +15198,12 @@
       ],
       "playtime_category": "Solid Campaign",
       "playtime_hours": "15-24 Hours",
-      "community_total": 6,
+      "community_total": 7,
       "community_status_counts": {
         "queued": 2,
         "completed": 2,
-        "playing": 1,
-        "interested": 1
+        "interested": 2,
+        "playing": 1
       },
       "release_date": "June 30th, 2017",
       "developer": "Vicarious Visions",
@@ -16314,11 +16314,11 @@
       "community_rating": 4.5,
       "community_sentiment": "Very Positive",
       "community_rating_count": 2,
-      "community_total": 20,
+      "community_total": 19,
       "community_status_counts": {
         "queued": 6,
         "completed": 6,
-        "interested": 4,
+        "interested": 3,
         "no_interest": 2,
         "playing": 1,
         "abandoned": 1
@@ -20183,9 +20183,9 @@
       "community_rating": 4.8,
       "community_sentiment": "Overwhelmingly Positive",
       "community_rating_count": 2,
-      "community_total": 10,
+      "community_total": 9,
       "community_status_counts": {
-        "playing": 4,
+        "playing": 3,
         "completed": 3,
         "queued": 2,
         "no_interest": 1
@@ -21146,9 +21146,9 @@
       ],
       "playtime_category": "Focused Adventure",
       "playtime_hours": "10-14 Hours",
-      "community_total": 3,
+      "community_total": 2,
       "community_status_counts": {
-        "interested": 3
+        "interested": 2
       },
       "release_date": "October 19th, 2021",
       "developer": "Pine Studio",
@@ -21234,11 +21234,10 @@
       ],
       "playtime_category": "Focused Adventure",
       "playtime_hours": "10-14 Hours",
-      "community_total": 5,
+      "community_total": 4,
       "community_status_counts": {
         "queued": 2,
         "abandoned": 1,
-        "interested": 1,
         "no_interest": 1
       },
       "release_date": "October 23rd, 2025",
@@ -21482,7 +21481,7 @@
       "community_total": 3,
       "community_status_counts": {
         "no_interest": 2,
-        "queued": 1
+        "interested": 1
       },
       "release_date": "May 30th, 2025",
       "developer": "Codemasters",
@@ -27145,10 +27144,10 @@
       "community_rating": 4.5,
       "community_sentiment": "Very Positive",
       "community_rating_count": 3,
-      "community_total": 7,
+      "community_total": 8,
       "community_status_counts": {
         "completed": 3,
-        "interested": 2,
+        "interested": 3,
         "playing": 1,
         "queued": 1
       },
@@ -29187,10 +29186,10 @@
       "community_rating": 4.8,
       "community_sentiment": "Overwhelmingly Positive",
       "community_rating_count": 2,
-      "community_total": 23,
+      "community_total": 22,
       "community_status_counts": {
         "completed": 7,
-        "interested": 7,
+        "interested": 6,
         "queued": 5,
         "abandoned": 3,
         "playing": 1
@@ -29280,12 +29279,12 @@
       "community_rating": 4.6,
       "community_sentiment": "Overwhelmingly Positive",
       "community_rating_count": 2,
-      "community_total": 16,
+      "community_total": 15,
       "community_status_counts": {
         "queued": 5,
         "completed": 4,
-        "interested": 4,
-        "playing": 3
+        "playing": 3,
+        "interested": 3
       },
       "release_date": "September 4th, 2025",
       "developer": "Team Cherry",
@@ -30418,11 +30417,11 @@
       "community_rating": 4.5,
       "community_sentiment": "Very Positive",
       "community_rating_count": 2,
-      "community_total": 15,
+      "community_total": 14,
       "community_status_counts": {
         "completed": 6,
         "queued": 3,
-        "interested": 3,
+        "interested": 2,
         "playing": 1,
         "abandoned": 1,
         "no_interest": 1
@@ -47443,11 +47442,11 @@
       "community_rating": 4.5,
       "community_sentiment": "Very Positive",
       "community_rating_count": 1,
-      "community_total": 11,
+      "community_total": 10,
       "community_status_counts": {
         "completed": 3,
         "abandoned": 3,
-        "interested": 3,
+        "interested": 2,
         "playing": 1,
         "queued": 1
       },
@@ -54802,10 +54801,9 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scuqqm.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scuqqn.jpg"
       ],
-      "community_total": 2,
+      "community_total": 1,
       "community_status_counts": {
-        "abandoned": 1,
-        "interested": 1
+        "abandoned": 1
       },
       "release_date": "December 9th, 2025",
       "developer": "Clever Endeavour Games",
