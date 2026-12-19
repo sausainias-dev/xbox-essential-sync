@@ -8,7 +8,7 @@
     "ea_play": "https://gamescriptions.com/subscription/service/xbox_ea_play",
     "ubisoft_classics": "https://gamescriptions.com/subscription/service/xbox_ubisoft_classics"
   },
-  "updated_at": "2026-12-19T16:18:48.085518+00:00",
+  "updated_at": "2026-12-19T20:46:37.763858+00:00",
   "service_counts": {
     "essential": 109,
     "pc": 606,
@@ -6240,6 +6240,8 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxmem.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxmej.jpg"
       ],
+      "playtime_category": "Lengthy Expedition",
+      "playtime_hours": "40-59 Hours",
       "release_date": "September 16th, 2026",
       "developer": "Pawprint Studio",
       "description": "Aniimo is a free-to-play, next-gen creature-catching open-world RPG. Explore the vast continent of Idyll, Twine with unique Aniimo, unlock new abilities. Travel to a sky-floating metropolis, meet other Pathfinders, and battle in exciting competitions."
@@ -26318,6 +26320,8 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc153f1.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc153f2.jpg"
       ],
+      "playtime_category": "Micro-Experience",
+      "playtime_hours": "1-2 Hours",
       "release_date": "June 4th, 2026",
       "description": "GOALS is a fast, responsive football game built for pure skill, real competition, and a global community. Gameplay first, free to play, crossplay and unique players. No excuses - just football."
     },
@@ -33974,6 +33978,8 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scvsf6.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scvsf7.jpg"
       ],
+      "playtime_category": "Tight Campaign",
+      "playtime_hours": "6-9 Hours",
       "release_date": "March 23rd, 2026",
       "developer": "Microsoft",
       "publisher": "MSN Games",
@@ -34187,6 +34193,8 @@
       "leaving": false,
       "year": 2026,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc14o.jpg",
+      "playtime_category": "Solid Campaign",
+      "playtime_hours": "15-24 Hours",
       "release_date": "May 7th, 2026",
       "developer": "Microsoft Casual Games",
       "publisher": "Xbox Game Studios"
@@ -34233,6 +34241,8 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc8y5s.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc8y5t.jpg"
       ],
+      "playtime_category": "Solid Campaign",
+      "playtime_hours": "15-24 Hours",
       "release_date": "October 26th, 2012",
       "developer": "Arkadium",
       "publisher": "Microsoft Studios",
@@ -36103,6 +36113,8 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scvs6x.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scvs6y.jpg"
       ],
+      "playtime_category": "Solid Campaign",
+      "playtime_hours": "15-24 Hours",
       "release_date": "November 19th, 2024",
       "developer": "Maxis",
       "publisher": "Electronic Arts",
@@ -36156,6 +36168,8 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scvs70.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scvs71.jpg"
       ],
+      "playtime_category": "Solid Campaign",
+      "playtime_hours": "15-24 Hours",
       "release_date": "November 19th, 2024",
       "developer": "Maxis",
       "publisher": "Electronic Arts",
@@ -47860,6 +47874,8 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc8el7.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc8el9.jpg"
       ],
+      "playtime_category": "Hearty Journey",
+      "playtime_hours": "25-39 Hours",
       "release_date": "March 13th, 2020",
       "developer": "Undead Labs",
       "publisher": "Secret Mode",
@@ -50902,6 +50918,8 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/schtva.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/schtvb.jpg"
       ],
+      "playtime_category": "Grand Saga",
+      "playtime_hours": "60-89 Hours",
       "release_date": "July 2nd, 2024",
       "developer": "Nexon Games",
       "publisher": "Nexon Korea",
@@ -51910,6 +51928,8 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scv7tz.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scv7u0.jpg"
       ],
+      "playtime_category": "Hearty Journey",
+      "playtime_hours": "25-39 Hours",
       "release_date": "January 31st, 2025",
       "developer": "Maxis",
       "publisher": "Electronic Arts",
@@ -52161,6 +52181,8 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scv7tf.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scv7td.jpg"
       ],
+      "playtime_category": "Solid Campaign",
+      "playtime_hours": "15-24 Hours",
       "release_date": "January 31st, 2025",
       "developer": "Maxis",
       "publisher": "Electronic Arts",
@@ -56228,6 +56250,8 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scufo8.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scufo7.jpg"
       ],
+      "playtime_category": "Hearty Journey",
+      "playtime_hours": "25-39 Hours",
       "release_date": "November 13th, 2024",
       "developer": "Blizzard Entertainment",
       "description": "Journey back to the beginning of a 30-year legacy with the first Warcraft story created in 1994, now remastered with vivid, all-new visuals and modernized controls! Experience the inciting war between Orcs and Humans that shook Azeroth to its core. Defend the realm as the noble Alliance, or seek to conquer it as the bloodthirsty Horde ac...",
@@ -56296,6 +56320,8 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scufog.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scufoe.jpg"
       ],
+      "playtime_category": "Hearty Journey",
+      "playtime_hours": "25-39 Hours",
       "release_date": "November 13th, 2024",
       "developer": "Blizzard Entertainment",
       "description": "Captain your own fleet in the second Warcraft title created in 1995, now remastered with vivid, all-new visuals and modernized controls! War between orc and humans rages on across the seas, and the fate of the world hangs in the balance as the great tacticians of the Horde and the Alliance clash. Only one thing is certain: winning this w...",
