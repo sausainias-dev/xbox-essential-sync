@@ -8,7 +8,7 @@
     "ea_play": "https://gamescriptions.com/subscription/service/xbox_ea_play",
     "ubisoft_classics": "https://gamescriptions.com/subscription/service/xbox_ubisoft_classics"
   },
-  "updated_at": "2026-12-21T03:07:07.831532+00:00",
+  "updated_at": "2026-12-21T13:52:53.624156+00:00",
   "service_counts": {
     "essential": 109,
     "pc": 606,
@@ -46,12 +46,12 @@
       "Auditory": 1
     },
     "pc": {
-      "Adventure": 356,
+      "Adventure": 355,
       "Third-Person": 276,
-      "First-Person": 212,
-      "Role-Playing": 192,
-      "Shooter": 165,
+      "First-Person": 211,
+      "Role-Playing": 191,
       "Indie": 164,
+      "Shooter": 164,
       "Simulator": 145,
       "Isometric": 138,
       "Strategy": 120,
@@ -76,11 +76,11 @@
       "Auditory": 1
     },
     "premium": {
-      "Adventure": 273,
+      "Adventure": 272,
       "Third-Person": 206,
-      "First-Person": 168,
-      "Role-Playing": 154,
-      "Shooter": 138,
+      "First-Person": 167,
+      "Role-Playing": 153,
+      "Shooter": 137,
       "Indie": 130,
       "Simulator": 106,
       "Isometric": 99,
@@ -107,11 +107,11 @@
       "Auditory": 1
     },
     "ultimate": {
-      "Adventure": 387,
+      "Adventure": 386,
       "Third-Person": 325,
-      "First-Person": 227,
-      "Role-Playing": 202,
-      "Shooter": 186,
+      "First-Person": 226,
+      "Role-Playing": 201,
+      "Shooter": 185,
       "Indie": 169,
       "Simulator": 165,
       "Isometric": 148,
@@ -51195,33 +51195,14 @@
       ],
       "new_plans": [],
       "leaving_plans": [],
-      "plan_added_dates": {
-        "pc": "Oct 25, 2019",
-        "premium": "Oct 25, 2019",
-        "ultimate": "Oct 25, 2019"
-      },
+      "plan_added_dates": {},
       "leaving_dates": {},
       "new_plan_order": {},
       "leaving_plan_order": {},
-      "genres": [
-        "First-Person",
-        "Shooter",
-        "Role-Playing",
-        "Adventure"
-      ],
-      "game_modes": [
-        "Single-Player"
-      ],
-      "game_style": [
-        "Action",
-        "Sci-Fi",
-        "Open World"
-      ],
-      "platforms": [
-        "Xbox Series X|S",
-        "Xbox One",
-        "PC (Microsoft Windows)"
-      ],
+      "genres": [],
+      "game_modes": [],
+      "game_style": [],
+      "platforms": [],
       "essential": false,
       "pc_game_pass": true,
       "premium": true,
@@ -51230,54 +51211,7 @@
       "ubisoft_classics": false,
       "new": false,
       "leaving": false,
-      "year": 2019,
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2eew.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc68vw.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc68vv.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc68w0.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc5r8b.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc68vx.jpg"
-      ],
-      "playtime_category": "Hearty Journey",
-      "playtime_hours": "25-39 Hours",
-      "community_rating": 4.0,
-      "community_sentiment": "Very Positive",
-      "community_rating_count": 1,
-      "community_total": 10,
-      "community_status_counts": {
-        "interested": 4,
-        "completed": 3,
-        "queued": 2,
-        "abandoned": 1
-      },
-      "release_date": "October 25th, 2019",
-      "developer": "Obsidian Entertainment",
-      "publisher": "Private Division",
-      "description": "The Outer Worlds is a new single-player sci-fi RPG from Obsidian Entertainment and Private Division. As you explore the furthest reaches of space and encounter a host of factions all vying for power, who you decide to become will determine the fate of everyone in Halcyon. In the corporate equation for the colony, you are the unplanned var...",
-      "plan_added_date_platforms": {
-        "pc": {
-          "pc": "Oct 25, 2019"
-        },
-        "premium": {
-          "pc": "Oct 25, 2019",
-          "xbox_one": "Oct 25, 2019"
-        },
-        "ultimate": {
-          "pc": "Oct 25, 2019",
-          "xbox_one": "Oct 25, 2019"
-        }
-      },
-      "plan_added_date_sources": {
-        "pc": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/",
-        "premium": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/",
-        "ultimate": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/"
-      },
-      "plan_added_date_precision": {
-        "pc": "day",
-        "premium": "day",
-        "ultimate": "day"
-      }
+      "enrich_error": "HTTPSConnectionPool(host='gamescriptions.com', port=443): Read timed out. (read timeout=30)"
     },
     {
       "name": "The Outer Worlds 2",
@@ -59623,8 +59557,8 @@
     }
   ],
   "addition_date_coverage": {
-    "filled_plan_dates": 1273,
-    "unmatched_games": 247,
+    "filled_plan_dates": 1270,
+    "unmatched_games": 248,
     "history_records": 2715
   }
 }
