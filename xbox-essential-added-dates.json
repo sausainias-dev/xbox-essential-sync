@@ -1,9 +1,9 @@
 {
   "source": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/",
-  "updated_at": "2026-12-21T13:52:53.624156+00:00",
+  "updated_at": "2026-12-22T00:00:58.853944+00:00",
   "coverage": {
-    "filled_plan_dates": 1270,
-    "unmatched_games": 248,
+    "filled_plan_dates": 1273,
+    "unmatched_games": 247,
     "history_records": 2715
   },
   "games": {
@@ -11078,6 +11078,36 @@
         "ultimate": {
           "pc": "Mar 30, 2026",
           "xbox_one": "Mar 30, 2026"
+        }
+      }
+    },
+    "https://gamescriptions.com/game/113114": {
+      "plan_added_dates": {
+        "pc": "Oct 25, 2019",
+        "premium": "Oct 25, 2019",
+        "ultimate": "Oct 25, 2019"
+      },
+      "plan_added_date_sources": {
+        "pc": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/",
+        "premium": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/",
+        "ultimate": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/"
+      },
+      "plan_added_date_precision": {
+        "pc": "day",
+        "premium": "day",
+        "ultimate": "day"
+      },
+      "plan_added_date_platforms": {
+        "pc": {
+          "pc": "Oct 25, 2019"
+        },
+        "premium": {
+          "pc": "Oct 25, 2019",
+          "xbox_one": "Oct 25, 2019"
+        },
+        "ultimate": {
+          "pc": "Oct 25, 2019",
+          "xbox_one": "Oct 25, 2019"
         }
       }
     },
