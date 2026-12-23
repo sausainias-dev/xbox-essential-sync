@@ -1,6 +1,6 @@
 {
   "source": "Subli.one Xbox Game Pass Ultimate",
-  "updated_at": "2026-12-22T23:15:34.941649+00:00",
+  "updated_at": "2026-12-23T06:17:53.351803+00:00",
   "count": 63,
   "games": [
     {
@@ -1335,67 +1335,13 @@
     {
       "name": "Sleight of Hand",
       "availability_date": "TBD",
-      "availability_date_type": "tbd",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7uny.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scv7bb.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scv7bd.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scv7bg.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scv7bf.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scv7be.jpg"
-      ],
-      "developer": "RiffRaff Games",
-      "description": "Infiltrate a hardboiled, rain-slicked city of taboo, where ritual magic and cursed artefacts set apart those with power from those without. Sleight of Hand is a 3rd-person Stealth-Action Deckbuilder about taking down the coven you used to run with.",
-      "genres": [
-        "Third-Person",
-        "Tactical",
-        "Adventure"
-      ],
-      "game_modes": [
-        "Single-Player"
-      ],
-      "game_style": [
-        "Action",
-        "Stealth"
-      ],
-      "platforms": [
-        "Xbox Series X|S",
-        "PC (Microsoft Windows)"
-      ]
+      "availability_date_type": "tbd"
     },
     {
       "name": "Snap & Grab",
       "year": 2026,
       "availability_date": "TBD",
-      "availability_date_type": "tbd",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9xi4.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scx9pg.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scx9pf.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scx9pe.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scx9ph.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scx9pc.jpg"
-      ],
-      "playtime_category": "Tight Campaign",
-      "playtime_hours": "6-9 Hours",
-      "release_date": "April 24th, 2026",
-      "developer": "No Goblin",
-      "description": "Do crimes using only your camera and your crew! In Snap & Grab, any photo you take could be the key to cool crime success. Travel to exotic sandbox locations, photograph treasures and reveal threats, then combine your photos in unique ways to create a rad heist plan.",
-      "genres": [
-        "Third-Person",
-        "Strategy",
-        "Adventure",
-        "Indie"
-      ],
-      "game_modes": [
-        "Single-Player"
-      ],
-      "game_style": [
-        "Action"
-      ],
-      "platforms": [
-        "PC (Microsoft Windows)"
-      ]
+      "availability_date_type": "tbd"
     },
     {
       "name": "Son of Thanjai",
@@ -1882,7 +1828,7 @@
       "name": "Fallout 5",
       "availability_date": "TBD",
       "availability_date_type": "tbd",
-      "cover_url": "https://gamescriptions.com/_next/image?url=https%3A%2F%2Fimages.gamescriptions.com%2Fcdn-cgi%2Fimage%2Fwidth%3D250%2Cformat%3Dauto%2Fgames%2Fmissing_boxart.png&w=3840&q=75",
+      "cover_url": "https://images.gamescriptions.com/cdn-cgi/image/width=250,format=auto/games/missing_boxart.png",
       "developer": "Bethesda Game Studios",
       "publisher": "Bethesda Softworks",
       "description": "Bethesda announced that Fallout 5 is currently in pre-production and will release after The Elder Scrolls VI.",
