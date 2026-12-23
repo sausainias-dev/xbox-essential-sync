@@ -1,6 +1,6 @@
 {
   "source": "Subli.one Xbox Game Pass Ultimate",
-  "updated_at": "2026-12-23T13:59:29.615133+00:00",
+  "updated_at": "2026-12-23T23:11:47.111921+00:00",
   "count": 63,
   "games": [
     {
@@ -46,8 +46,6 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxgi3.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxgi4.jpg"
       ],
-      "playtime_category": "Short & Sweet",
-      "playtime_hours": "3-5 Hours",
       "release_date": "March 7th, 2025",
       "developer": "MogDogBlog Productions",
       "description": "A plinko-style roguelike where you work at a number factory. Launch your spherical friend, Nubby, down a pegboard to make bigger and bigger numbers! But beware, if you fail to meet your number quota, the sun will explode.",
@@ -240,8 +238,6 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsoev.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsoez.jpg"
       ],
-      "playtime_category": "Hearty Journey",
-      "playtime_hours": "25-39 Hours",
       "description": "Become the Hero you want to be in an immersive open-world action-RPG where each choice shapes your journey, reputation is everything, and fairytale endings are never guaranteed.",
       "genres": [
         "Third-Person",
@@ -1094,8 +1090,6 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scu3oi.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scu3oj.jpg"
       ],
-      "playtime_category": "Short & Sweet",
-      "playtime_hours": "3-5 Hours",
       "release_date": "September 15th, 2025",
       "developer": "Trioskaz",
       "publisher": "Critical Reflex",
@@ -1376,8 +1370,6 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scx9ph.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scx9pc.jpg"
       ],
-      "playtime_category": "Tight Campaign",
-      "playtime_hours": "6-9 Hours",
       "release_date": "April 24th, 2026",
       "developer": "No Goblin",
       "description": "Do crimes using only your camera and your crew! In Snap & Grab, any photo you take could be the key to cool crime success. Travel to exotic sandbox locations, photograph treasures and reveal threats, then combine your photos in unique ways to create a rad heist plan.",
@@ -1431,7 +1423,7 @@
       "year": 2027,
       "availability_date": "TBD",
       "availability_date_type": "tbd",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc77x.jpg",
+      "cover_url": "https://images.gamescriptions.com/cdn-cgi/image/width=250,format=auto/games/135993_State_of_Decay_3.jpg",
       "screenshot_urls": [
         "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scsoe6.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsodv.jpg",
@@ -1533,8 +1525,6 @@
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scvkg3.jpg",
         "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scvkg4.jpg"
       ],
-      "playtime_category": "Hearty Journey",
-      "playtime_hours": "25-39 Hours",
       "release_date": "November 6th, 2025",
       "developer": "Channel37",
       "description": "The Last Caretaker is a thoughtful take on the survival-crafting genre, where every decision you make and every action has a consequence. Immerse yourself in a meticulously crafted world where the fate of humanity rests in your hands. Your mission is clear: recover human seeds, reactivate the Lazarus Complex, and launch the last of humani...",
