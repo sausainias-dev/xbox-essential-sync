@@ -58,7 +58,7 @@ class AvailableGamesCountTests(unittest.TestCase):
         self.assertIsNotNone(sync.available_heading(page))
 
     def test_reads_count_from_body_when_heading_semantics_change(self):
-        page = FakePage(body_text="Overview\\nAvailable Games \\n ( 109 )\\nSearch")
+        page = FakePage(body_text="Overview\nAvailable Games \n ( 109 )\nSearch")
         self.assertEqual(sync.expected_count(page), 109)
 
     def test_waits_for_delayed_count_instead_of_failing_early(self):
