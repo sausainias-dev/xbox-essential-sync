@@ -42,23 +42,68 @@ def clean_title(value: str) -> tuple[str, int | None]:
     return value, None
 
 
+AVAILABLE_HEADING_SELECTOR = "h1, h2, h3, h4, h5, h6, [role='heading']"
+AVAILABLE_COUNT_RE = re.compile(r"\bAvailable\s+Games\s*\(\s*(\d+)\s*\)", re.I)
+
+
+def _available_count_from_text(value: str | None) -> int | None:
+    match = AVAILABLE_COUNT_RE.search(clean(value))
+    return int(match.group(1)) if match else None
+
+
 def expected_count(page) -> int | None:
-    headings = page.locator("h2, h3")
+    headings = page.locator(AVAILABLE_HEADING_SELECTOR)
     for i in range(headings.count()):
-        text = clean(headings.nth(i).inner_text())
-        m = re.search(r"^Available Games\s*\((\d+)\)", text, re.I)
-        if m:
-            return int(m.group(1))
-    m = re.search(r"Available Games\s*\((\d+)\)", page.locator("body").inner_text(), re.I)
-    return int(m.group(1)) if m else None
+        count = _available_count_from_text(headings.nth(i).inner_text())
+        if count is not None:
+            return count
+    return _available_count_from_text(page.locator("body").inner_text())
+
+
+def wait_for_available_count(
+    page,
+    plan: str,
+    timeout_ms: int = 30000,
+    poll_interval_ms: int = 500,
+) -> int:
+    """Wait for the source's dynamically-rendered Available Games count.
+
+    GameScriptions sometimes renders the PC plan's main list later than
+    DOMContentLoaded. Do not treat that transient state as a missing section,
+    and never infer the expected count from a partially-rendered table.
+    """
+    deadline = time.monotonic() + (timeout_ms / 1000)
+    while True:
+        count = expected_count(page)
+        if count is not None:
+            return count
+
+        remaining_ms = int((deadline - time.monotonic()) * 1000)
+        if remaining_ms <= 0:
+            break
+        page.wait_for_timeout(min(poll_interval_ms, max(1, remaining_ms)))
+
+    try:
+        title = clean(page.title())
+    except Exception:
+        title = "<unavailable>"
+    try:
+        body_preview = clean(page.locator("body").inner_text())[:240]
+    except Exception:
+        body_preview = "<unavailable>"
+    raise RuntimeError(
+        f"{plan}: could not read Available Games count after {timeout_ms} ms "
+        f"(title={title!r}, url={getattr(page, 'url', '<unknown>')!r}, "
+        f"body_preview={body_preview!r})"
+    )
 
 
 def available_heading(page):
-    headings = page.locator("h2, h3")
+    headings = page.locator(AVAILABLE_HEADING_SELECTOR)
     for i in range(headings.count()):
-        h = headings.nth(i)
-        if re.match(r"^Available Games\s*\(\d+\)", clean(h.inner_text()), re.I):
-            return h
+        heading = headings.nth(i)
+        if _available_count_from_text(heading.inner_text()) is not None:
+            return heading
     return None
 
 
@@ -1286,9 +1331,7 @@ def main() -> None:
             page.goto(url, wait_until="domcontentloaded", timeout=90000)
             page.wait_for_timeout(1500)
 
-            expected = expected_count(page)
-            if expected is None:
-                raise RuntimeError(f"{plan}: could not read Available Games count")
+            expected = wait_for_available_count(page, plan)
 
             games_by_url = extract_available_games(page, expected)
             if plan == "ultimate":
