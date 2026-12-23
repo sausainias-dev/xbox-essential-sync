@@ -1,6 +1,6 @@
 {
   "source": "Subli.one Xbox Game Pass Ultimate",
-  "updated_at": "2026-12-23T06:17:53.351803+00:00",
+  "updated_at": "2026-12-23T13:59:29.615133+00:00",
   "count": 63,
   "games": [
     {
@@ -1335,13 +1335,67 @@
     {
       "name": "Sleight of Hand",
       "availability_date": "TBD",
-      "availability_date_type": "tbd"
+      "availability_date_type": "tbd",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7uny.jpg",
+      "screenshot_urls": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scv7bb.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scv7bd.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scv7bg.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scv7bf.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scv7be.jpg"
+      ],
+      "developer": "RiffRaff Games",
+      "description": "Infiltrate a hardboiled, rain-slicked city of taboo, where ritual magic and cursed artefacts set apart those with power from those without. Sleight of Hand is a 3rd-person Stealth-Action Deckbuilder about taking down the coven you used to run with.",
+      "genres": [
+        "Third-Person",
+        "Tactical",
+        "Adventure"
+      ],
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Stealth"
+      ],
+      "platforms": [
+        "Xbox Series X|S",
+        "PC (Microsoft Windows)"
+      ]
     },
     {
       "name": "Snap & Grab",
       "year": 2026,
       "availability_date": "TBD",
-      "availability_date_type": "tbd"
+      "availability_date_type": "tbd",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9xi4.jpg",
+      "screenshot_urls": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scx9pg.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scx9pf.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scx9pe.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scx9ph.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scx9pc.jpg"
+      ],
+      "playtime_category": "Tight Campaign",
+      "playtime_hours": "6-9 Hours",
+      "release_date": "April 24th, 2026",
+      "developer": "No Goblin",
+      "description": "Do crimes using only your camera and your crew! In Snap & Grab, any photo you take could be the key to cool crime success. Travel to exotic sandbox locations, photograph treasures and reveal threats, then combine your photos in unique ways to create a rad heist plan.",
+      "genres": [
+        "Third-Person",
+        "Strategy",
+        "Adventure",
+        "Indie"
+      ],
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action"
+      ],
+      "platforms": [
+        "PC (Microsoft Windows)"
+      ]
     },
     {
       "name": "Son of Thanjai",
