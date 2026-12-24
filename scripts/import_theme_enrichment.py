@@ -91,7 +91,7 @@ def normalize_dlc_title(value: object) -> str:
     import re
     import unicodedata
     text = str(value or "").casefold()
-    text = re.sub(r"\\s*\\(\\s*pc\\s*\\)$", "", text)
+    text = re.sub(r"\s*\(\s*pc\s*\)$", "", text)
     text = re.sub(r"[™®©]", "", text)
     text = unicodedata.normalize("NFKD", text)
     text = "".join(ch for ch in text if not unicodedata.combining(ch))
