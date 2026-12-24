@@ -2,7 +2,7 @@
   "baseline_source": "GameScriptions",
   "candidate_source": "Microsoft Xbox Game Pass public catalog",
   "baseline_updated_at": "2026-12-22T22:42:21.527069+00:00",
-  "candidate_updated_at": "2026-12-24T02:06:03.928517+00:00",
+  "candidate_updated_at": "2026-12-24T02:12:31.870433+00:00",
   "baseline_game_count_unique": 685,
   "candidate_game_count_unique": 777,
   "unique_title_match_count": 580,
@@ -326,70 +326,59 @@
     "pc": 575,
     "premium": 514,
     "ultimate": 777,
-    "ea_play": 148,
-    "ubisoft_classics": 76
+    "ea_play": 98,
+    "ubisoft_classics": 63
   },
   "service_count_deltas": {
     "essential": 9,
     "pc": -31,
     "premium": 56,
     "ultimate": 93,
-    "ea_play": 50,
-    "ubisoft_classics": 12
+    "ea_play": 0,
+    "ubisoft_classics": -1
   },
   "plan_membership_mismatch_counts": {
     "pc": 92,
-    "ea_play": 18,
+    "ea_play": 7,
     "ubisoft_classics": 4
   },
   "plan_membership_mismatch_samples": {
     "pc": [
-      "OddBallers™",
-      "Minecraft",
-      "Trackmania Turbo",
-      "Assassin's Creed® Chronicles: Russia",
-      "Farming Simulator 25",
-      "Battlefield™ Hardline",
-      "Overwatch®",
-      "Battlefield 4",
-      "Crysis 2",
-      "Trials Rising",
-      "Fortnite",
-      "Fallout 76",
-      "Dragon Age: Origins",
-      "Need for Speed™ Payback",
-      "ZOMBI",
-      "The Settlers: New Allies",
-      "Dead Island 2",
+      "Titanfall® 2",
       "Tom Clancy's The Division",
-      "UNO™",
-      "Wolfenstein: The New Order"
+      "Assassin's Creed Revelations",
+      "Plants vs. Zombies™: Replanted",
+      "SnowRunner",
+      "Wolfenstein® II: The New Colossus™",
+      "STAR WARS™ Battlefront™ II",
+      "Valiant Hearts: The Great War",
+      "DOOM Eternal: The Ancient Gods - Part One",
+      "Fallout 3",
+      "Crysis 2",
+      "Dragon Age™: Inquisition",
+      "Rabbids®: Party of Legends",
+      "Battlefield™ Hardline",
+      "Psychonauts",
+      "Dead Island 2",
+      "The Outer Worlds",
+      "Starlink: Battle for Atlas™",
+      "Transference",
+      "Call of Duty®: WWII"
     ],
     "ea_play": [
-      "The Sims™ Legacy Collection",
-      "Peggle® Nights",
-      "The Sims™ 2 Legacy Collection",
-      "Populous™ II: Trials of the Olympian Gods",
-      "SimCity™ 4 Deluxe Edition",
-      "Jade Empire™: Special Edition",
-      "Populous™",
-      "Dungeon Keeper™ 2",
-      "SPORE™",
-      "Sid Meier's Alpha Centauri™ Planetary Pack",
-      "SimCity™: Complete Edition",
-      "Dungeon Keeper™",
-      "The Saboteur™",
-      "Need for Speed™ Most Wanted",
-      "SimCity 2000™ Special Edition",
-      "Command & Conquer™ Remastered Collection",
-      "Populous™: The Beginning",
-      "The Bard's Tale Trilogy"
+      "Dragon Age™ II",
+      "WILD HEARTS™",
+      "Madden NFL 25",
+      "Battlefield™ 2042",
+      "The Bard's Tale Trilogy",
+      "It Takes Two",
+      "Mass Effect"
     ],
     "ubisoft_classics": [
-      "Assassin's Creed Revelations",
       "The Rogue Prince of Persia™",
-      "Assassin's Creed Brotherhood",
-      "Assassin's Creed Rogue"
+      "The Crew Motorfest",
+      "Far Cry® 6",
+      "Anno 1800™"
     ]
   },
   "duplicate_normalized_titles": {
@@ -624,29 +613,17 @@
       "subscription": "ultimate",
       "count": 20
     },
-    "ea_play.ultimate_console": {
+    "ea_play.ultimate": {
       "sigl": "b8900d09-a491-44cc-916e-32b5acae621b",
       "context": "console",
       "subscription": "ultimate",
       "count": 99
     },
-    "ea_play.ultimate_pc": {
-      "sigl": "1d33fbb9-b895-4732-a8ca-a55c8b99fa2c",
-      "context": "pc",
-      "subscription": "ultimate",
-      "count": 89
-    },
-    "ubisoft_classics.ultimate_console": {
+    "ubisoft_classics.ultimate": {
       "sigl": "66ec875c-a391-44f5-9a54-a28bd6f976ce",
       "context": "console",
       "subscription": "ultimate",
       "count": 64
-    },
-    "ubisoft_classics.ultimate_pc": {
-      "sigl": "66ec875c-a391-44f5-9a54-a28bd6f976ce",
-      "context": "pc",
-      "subscription": "ultimate",
-      "count": 60
     }
   },
   "microsoft_product_count": 927,
@@ -658,8 +635,8 @@
     "pc": 575,
     "premium": 514,
     "ultimate": 777,
-    "ea_play": 148,
-    "ubisoft_classics": 76
+    "ea_play": 98,
+    "ubisoft_classics": 63
   },
   "microsoft_multi_sku_group_count": 128,
   "microsoft_product_type_excluded_count": 8,
@@ -685,11 +662,11 @@
     },
     "ea_play": {
       "list_only": 0,
-      "pass_only": 1
+      "pass_only": 51
     },
     "ubisoft_classics": {
       "list_only": 0,
-      "pass_only": 1
+      "pass_only": 14
     }
   },
   "microsoft_xbox_title_id_duplicate_groups": 21,
@@ -704,8 +681,7 @@
           "ultimate"
         ],
         "microsoft_plans": [
-          "ultimate",
-          "ubisoft_classics"
+          "ultimate"
         ],
         "product_id": null,
         "platforms": [
@@ -718,11 +694,11 @@
           "ubisoft_classics"
         ],
         "pass_dates": {
-          "CFQ7TTBZT8LN": {
+          "CFQ7TTC0KHS0": {
             "entry": "2025-10-01T16:00:00Z",
             "exit": null
           },
-          "CFQ7TTC0KHS0": {
+          "CFQ7TTBZT8LN": {
             "entry": "2025-10-01T16:00:00Z",
             "exit": null
           }
@@ -754,16 +730,16 @@
           "ubisoft_classics"
         ],
         "pass_dates": {
+          "CFQ7TTC0KHS0": {
+            "entry": "2025-10-01T16:00:00Z",
+            "exit": "2099-04-26T00:00:00Z"
+          },
           "CFQ7TTBZT8LN": {
             "entry": "2025-10-01T16:00:00Z",
             "exit": null
           },
           "CFQ7TTBZT8K1": {
             "entry": "2026-10-08T10:00:00Z",
-            "exit": "2099-04-26T00:00:00Z"
-          },
-          "CFQ7TTC0KHS0": {
-            "entry": "2025-10-01T16:00:00Z",
             "exit": "2099-04-26T00:00:00Z"
           }
         }
@@ -792,11 +768,11 @@
           "ubisoft_classics"
         ],
         "pass_dates": {
-          "CFQ7TTBZT8K1": {
+          "CFQ7TTC0KHS0": {
             "entry": "2026-10-08T10:00:00Z",
             "exit": "2099-04-26T00:00:00Z"
           },
-          "CFQ7TTC0KHS0": {
+          "CFQ7TTBZT8K1": {
             "entry": "2026-10-08T10:00:00Z",
             "exit": "2099-04-26T00:00:00Z"
           }
@@ -828,16 +804,16 @@
           "ubisoft_classics"
         ],
         "pass_dates": {
+          "CFQ7TTC0KHS0": {
+            "entry": "2025-10-01T16:00:00Z",
+            "exit": "2099-04-26T00:00:00Z"
+          },
           "CFQ7TTBZT8LN": {
             "entry": "2025-10-01T16:00:00Z",
             "exit": null
           },
           "CFQ7TTBZT8K1": {
             "entry": "2026-10-08T10:00:00Z",
-            "exit": "2099-04-26T00:00:00Z"
-          },
-          "CFQ7TTC0KHS0": {
-            "entry": "2025-10-01T16:00:00Z",
             "exit": "2099-04-26T00:00:00Z"
           }
         }
@@ -866,10 +842,6 @@
           "ubisoft_classics"
         ],
         "pass_dates": {
-          "CFQ7TTBZT8K1": {
-            "entry": "2026-01-08T10:00:00Z",
-            "exit": "2099-04-26T00:00:00Z"
-          },
           "CFQ7TTC0KHS0": {
             "entry": "2026-01-08T10:00:00Z",
             "exit": "2099-04-26T00:00:00Z"
@@ -877,6 +849,10 @@
           "CFQ7TTC0K6L8": {
             "entry": "2025-10-01T16:00:00Z",
             "exit": null
+          },
+          "CFQ7TTBZT8K1": {
+            "entry": "2026-01-08T10:00:00Z",
+            "exit": "2099-04-26T00:00:00Z"
           }
         }
       },
@@ -888,8 +864,7 @@
           "ultimate"
         ],
         "microsoft_plans": [
-          "ultimate",
-          "ubisoft_classics"
+          "ultimate"
         ],
         "product_id": null,
         "platforms": [
@@ -901,11 +876,11 @@
           "ubisoft_classics"
         ],
         "pass_dates": {
-          "CFQ7TTBZT8LN": {
+          "CFQ7TTC0KHS0": {
             "entry": "2025-10-01T16:00:00Z",
             "exit": null
           },
-          "CFQ7TTC0KHS0": {
+          "CFQ7TTBZT8LN": {
             "entry": "2025-10-01T16:00:00Z",
             "exit": null
           }
@@ -919,8 +894,7 @@
           "ultimate"
         ],
         "microsoft_plans": [
-          "ultimate",
-          "ubisoft_classics"
+          "ultimate"
         ],
         "product_id": null,
         "platforms": [
@@ -932,11 +906,11 @@
           "ubisoft_classics"
         ],
         "pass_dates": {
-          "CFQ7TTBZT8LN": {
+          "CFQ7TTC0KHS0": {
             "entry": "2025-10-01T16:00:00Z",
             "exit": null
           },
-          "CFQ7TTC0KHS0": {
+          "CFQ7TTBZT8LN": {
             "entry": "2025-10-01T16:00:00Z",
             "exit": null
           }
@@ -967,16 +941,16 @@
           "ubisoft_classics"
         ],
         "pass_dates": {
+          "CFQ7TTC0KHS0": {
+            "entry": "2025-10-01T16:00:00Z",
+            "exit": "2099-04-26T00:00:00Z"
+          },
           "CFQ7TTBZT8LN": {
             "entry": "2025-10-01T16:00:00Z",
             "exit": null
           },
           "CFQ7TTBZT8K1": {
             "entry": "2026-10-08T10:00:00Z",
-            "exit": "2099-04-26T00:00:00Z"
-          },
-          "CFQ7TTC0KHS0": {
-            "entry": "2025-10-01T16:00:00Z",
             "exit": "2099-04-26T00:00:00Z"
           }
         }
@@ -1221,16 +1195,16 @@
           "ubisoft_classics"
         ],
         "pass_dates": {
+          "CFQ7TTC0KHS0": {
+            "entry": "2025-10-01T16:00:00Z",
+            "exit": "2099-04-26T00:00:00Z"
+          },
           "CFQ7TTBZT8LN": {
             "entry": "2025-10-01T16:00:00Z",
             "exit": null
           },
           "CFQ7TTBZT8K1": {
             "entry": "2026-09-24T00:00:00Z",
-            "exit": "2099-04-26T00:00:00Z"
-          },
-          "CFQ7TTC0KHS0": {
-            "entry": "2025-10-01T16:00:00Z",
             "exit": "2099-04-26T00:00:00Z"
           }
         }
@@ -1262,20 +1236,20 @@
           "premium"
         ],
         "pass_dates": {
-          "CFQ7TTC0P85B": {
-            "entry": "2024-08-12T14:00:00Z",
-            "exit": null
-          },
-          "CFQ7TTC10QFD": {
-            "entry": "2026-04-23T15:00:00Z",
+          "CFQ7TTC0K6L8": {
+            "entry": "2024-03-13T00:00:00Z",
             "exit": null
           },
           "CFQ7TTC0K5DJ": {
             "entry": "2024-08-21T00:00:00Z",
             "exit": null
           },
-          "CFQ7TTC0K6L8": {
-            "entry": "2024-03-13T00:00:00Z",
+          "CFQ7TTC10QFD": {
+            "entry": "2026-04-23T15:00:00Z",
+            "exit": null
+          },
+          "CFQ7TTC0P85B": {
+            "entry": "2024-08-12T14:00:00Z",
             "exit": null
           }
         }
@@ -1607,7 +1581,7 @@
           "premium"
         ],
         "pass_dates": {
-          "CFQ7TTC0P85B": {
+          "CFQ7TTC0K6L8": {
             "entry": "2026-12-01T00:00:00Z",
             "exit": null
           },
@@ -1615,7 +1589,7 @@
             "entry": "2026-12-01T00:00:00Z",
             "exit": null
           },
-          "CFQ7TTC0K6L8": {
+          "CFQ7TTC0P85B": {
             "entry": "2026-12-01T00:00:00Z",
             "exit": null
           }
@@ -1648,7 +1622,7 @@
           "premium"
         ],
         "pass_dates": {
-          "CFQ7TTC0P85B": {
+          "CFQ7TTC0K6L8": {
             "entry": "2026-12-01T00:00:00Z",
             "exit": null
           },
@@ -1656,7 +1630,7 @@
             "entry": "2026-12-01T00:00:00Z",
             "exit": null
           },
-          "CFQ7TTC0K6L8": {
+          "CFQ7TTC0P85B": {
             "entry": "2026-12-01T00:00:00Z",
             "exit": null
           }
@@ -1812,20 +1786,20 @@
           "premium"
         ],
         "pass_dates": {
-          "CFQ7TTC0P85B": {
-            "entry": "2024-07-11T18:00:00Z",
-            "exit": null
-          },
-          "CFQ7TTC10QFD": {
-            "entry": "2023-09-14T12:00:00Z",
+          "CFQ7TTC0K6L8": {
+            "entry": "2020-07-09T00:00:00Z",
             "exit": null
           },
           "CFQ7TTC0K5DJ": {
             "entry": "2023-09-14T12:00:00Z",
             "exit": null
           },
-          "CFQ7TTC0K6L8": {
-            "entry": "2020-07-09T00:00:00Z",
+          "CFQ7TTC10QFD": {
+            "entry": "2023-09-14T12:00:00Z",
+            "exit": null
+          },
+          "CFQ7TTC0P85B": {
+            "entry": "2024-07-11T18:00:00Z",
             "exit": null
           }
         }
@@ -1888,11 +1862,11 @@
           "ubisoft_classics"
         ],
         "pass_dates": {
-          "CFQ7TTBZT8K1": {
+          "CFQ7TTC0KHS0": {
             "entry": "2026-09-24T00:00:00Z",
             "exit": "2099-04-26T00:00:00Z"
           },
-          "CFQ7TTC0KHS0": {
+          "CFQ7TTBZT8K1": {
             "entry": "2026-09-24T00:00:00Z",
             "exit": "2099-04-26T00:00:00Z"
           }
@@ -2093,16 +2067,16 @@
           "ubisoft_classics"
         ],
         "pass_dates": {
+          "CFQ7TTC0KHS0": {
+            "entry": "2025-10-01T16:00:00Z",
+            "exit": "2099-04-17T00:00:00Z"
+          },
           "CFQ7TTBZT8LN": {
             "entry": "2025-10-01T16:00:00Z",
             "exit": null
           },
           "CFQ7TTBZT8K1": {
             "entry": "2026-09-24T00:00:00Z",
-            "exit": "2099-04-17T00:00:00Z"
-          },
-          "CFQ7TTC0KHS0": {
-            "entry": "2025-10-01T16:00:00Z",
             "exit": "2099-04-17T00:00:00Z"
           }
         }
@@ -2252,12 +2226,12 @@
           "premium"
         ],
         "pass_dates": {
-          "CFQ7TTC10QFD": {
-            "entry": "2026-10-01T00:00:00Z",
-            "exit": null
-          },
           "CFQ7TTC0K6L8": {
             "entry": "2020-05-26T08:00:00Z",
+            "exit": null
+          },
+          "CFQ7TTC10QFD": {
+            "entry": "2026-10-01T00:00:00Z",
             "exit": null
           },
           "CFQ7TTC0P85B": {
@@ -2326,16 +2300,16 @@
           "ubisoft_classics"
         ],
         "pass_dates": {
+          "CFQ7TTC0KHS0": {
+            "entry": "2025-10-01T16:00:00Z",
+            "exit": "2099-04-22T00:00:00Z"
+          },
           "CFQ7TTBZT8LN": {
             "entry": "2025-10-01T16:00:00Z",
             "exit": null
           },
           "CFQ7TTBZT8K1": {
             "entry": "2026-09-24T00:00:00Z",
-            "exit": "2099-04-22T00:00:00Z"
-          },
-          "CFQ7TTC0KHS0": {
-            "entry": "2025-10-01T16:00:00Z",
             "exit": "2099-04-22T00:00:00Z"
           }
         }
@@ -2483,16 +2457,16 @@
           "ubisoft_classics"
         ],
         "pass_dates": {
+          "CFQ7TTC0KHS0": {
+            "entry": "2025-10-01T16:00:00Z",
+            "exit": null
+          },
           "CFQ7TTBZT8LN": {
             "entry": "2025-10-01T16:00:00Z",
             "exit": null
           },
           "CFQ7TTBZT8K1": {
             "entry": "2026-09-24T00:00:00Z",
-            "exit": null
-          },
-          "CFQ7TTC0KHS0": {
-            "entry": "2025-10-01T16:00:00Z",
             "exit": null
           }
         }
@@ -2750,16 +2724,16 @@
           "ubisoft_classics"
         ],
         "pass_dates": {
+          "CFQ7TTC0KHS0": {
+            "entry": "2025-10-01T16:00:00Z",
+            "exit": "2099-04-22T00:00:00Z"
+          },
           "CFQ7TTBZT8LN": {
             "entry": "2025-10-01T16:00:00Z",
             "exit": null
           },
           "CFQ7TTBZT8K1": {
             "entry": "2026-09-24T00:00:00Z",
-            "exit": "2099-04-22T00:00:00Z"
-          },
-          "CFQ7TTC0KHS0": {
-            "entry": "2025-10-01T16:00:00Z",
             "exit": "2099-04-22T00:00:00Z"
           }
         }
@@ -2824,16 +2798,16 @@
           "ubisoft_classics"
         ],
         "pass_dates": {
+          "CFQ7TTC0KHS0": {
+            "entry": "2025-10-01T16:00:00Z",
+            "exit": "2099-04-22T00:00:00Z"
+          },
           "CFQ7TTBZT8LN": {
             "entry": "2025-10-01T16:00:00Z",
             "exit": null
           },
           "CFQ7TTBZT8K1": {
             "entry": "2026-11-18T00:00:00Z",
-            "exit": "2099-04-22T00:00:00Z"
-          },
-          "CFQ7TTC0KHS0": {
-            "entry": "2025-10-01T16:00:00Z",
             "exit": "2099-04-22T00:00:00Z"
           }
         }
@@ -2865,25 +2839,25 @@
           "ubisoft_classics"
         ],
         "pass_dates": {
-          "CFQ7TTC0K6L8": {
-            "entry": "2024-09-11T01:00:00Z",
-            "exit": null
-          },
-          "CFQ7TTC0P85B": {
-            "entry": "2024-09-11T01:00:00Z",
-            "exit": null
-          },
           "CFQ7TTC0QH5H": {
-            "entry": "2026-12-03T10:00:00Z",
-            "exit": "2099-04-22T00:00:00Z"
-          },
-          "CFQ7TTBZT8K1": {
             "entry": "2026-12-03T10:00:00Z",
             "exit": "2099-04-22T00:00:00Z"
           },
           "CFQ7TTC0KHS0": {
             "entry": "2026-12-03T10:00:00Z",
             "exit": "2099-04-22T00:00:00Z"
+          },
+          "CFQ7TTC0K6L8": {
+            "entry": "2024-09-11T01:00:00Z",
+            "exit": null
+          },
+          "CFQ7TTBZT8K1": {
+            "entry": "2026-12-03T10:00:00Z",
+            "exit": "2099-04-22T00:00:00Z"
+          },
+          "CFQ7TTC0P85B": {
+            "entry": "2024-09-11T01:00:00Z",
+            "exit": null
           }
         }
       },
@@ -2939,20 +2913,20 @@
           "premium"
         ],
         "pass_dates": {
-          "CFQ7TTC0P85B": {
-            "entry": "2024-08-12T14:00:00Z",
-            "exit": null
-          },
-          "CFQ7TTC10QFD": {
-            "entry": "2026-04-23T15:00:00Z",
+          "CFQ7TTC0K6L8": {
+            "entry": "2021-05-18T12:00:00Z",
             "exit": null
           },
           "CFQ7TTC0K5DJ": {
             "entry": "2024-08-21T00:00:00Z",
             "exit": null
           },
-          "CFQ7TTC0K6L8": {
-            "entry": "2021-05-18T12:00:00Z",
+          "CFQ7TTC10QFD": {
+            "entry": "2026-04-23T15:00:00Z",
+            "exit": null
+          },
+          "CFQ7TTC0P85B": {
+            "entry": "2024-08-12T14:00:00Z",
             "exit": null
           }
         }
@@ -3042,17 +3016,17 @@
           "ubisoft_classics"
         ],
         "pass_dates": {
-          "CFQ7TTBZT8LN": {
+          "CFQ7TTC0KHS0": {
             "entry": "2025-10-01T16:00:00Z",
-            "exit": null
+            "exit": "2099-04-26T00:00:00Z"
           },
           "CFQ7TTBZT8K1": {
             "entry": "2025-10-01T16:00:00Z",
             "exit": "2099-04-26T00:00:00Z"
           },
-          "CFQ7TTC0KHS0": {
+          "CFQ7TTBZT8LN": {
             "entry": "2025-10-01T16:00:00Z",
-            "exit": "2099-04-26T00:00:00Z"
+            "exit": null
           }
         }
       },
@@ -3081,15 +3055,15 @@
           "ubisoft_classics"
         ],
         "pass_dates": {
+          "CFQ7TTC0KHS0": {
+            "entry": "2026-10-08T10:00:00Z",
+            "exit": "2099-04-24T00:00:00Z"
+          },
           "CFQ7TTBZT8LN": {
             "entry": "2026-11-19T20:00:00Z",
             "exit": null
           },
           "CFQ7TTBZT8K1": {
-            "entry": "2026-10-08T10:00:00Z",
-            "exit": "2099-04-24T00:00:00Z"
-          },
-          "CFQ7TTC0KHS0": {
             "entry": "2026-10-08T10:00:00Z",
             "exit": "2099-04-24T00:00:00Z"
           }
@@ -3291,17 +3265,17 @@
           "ubisoft_classics"
         ],
         "pass_dates": {
-          "CFQ7TTBZT8LN": {
+          "CFQ7TTC0KHS0": {
             "entry": "2025-10-01T16:00:00Z",
-            "exit": null
+            "exit": "2099-04-24T00:00:00Z"
           },
           "CFQ7TTBZT8K1": {
             "entry": "2026-09-24T00:00:00Z",
             "exit": "2099-04-24T00:00:00Z"
           },
-          "CFQ7TTC0KHS0": {
+          "CFQ7TTBZT8LN": {
             "entry": "2025-10-01T16:00:00Z",
-            "exit": "2099-04-24T00:00:00Z"
+            "exit": null
           }
         }
       },
@@ -3359,15 +3333,15 @@
           "ubisoft_classics"
         ],
         "pass_dates": {
+          "CFQ7TTC0KHS0": {
+            "entry": "2026-10-08T10:00:00Z",
+            "exit": "2099-04-24T00:00:00Z"
+          },
           "CFQ7TTBZT8LN": {
             "entry": "2026-10-08T10:00:00Z",
             "exit": null
           },
           "CFQ7TTBZT8K1": {
-            "entry": "2026-10-08T10:00:00Z",
-            "exit": "2099-04-24T00:00:00Z"
-          },
-          "CFQ7TTC0KHS0": {
             "entry": "2026-10-08T10:00:00Z",
             "exit": "2099-04-24T00:00:00Z"
           }
@@ -3399,16 +3373,16 @@
           "ubisoft_classics"
         ],
         "pass_dates": {
+          "CFQ7TTC0KHS0": {
+            "entry": "2025-10-01T16:00:00Z",
+            "exit": "2099-04-24T00:00:00Z"
+          },
           "CFQ7TTBZT8LN": {
             "entry": "2025-10-01T16:00:00Z",
             "exit": null
           },
           "CFQ7TTBZT8K1": {
             "entry": "2026-12-16T20:00:00Z",
-            "exit": "2099-04-24T00:00:00Z"
-          },
-          "CFQ7TTC0KHS0": {
-            "entry": "2025-10-01T16:00:00Z",
             "exit": "2099-04-24T00:00:00Z"
           }
         }
@@ -3439,16 +3413,16 @@
           "ubisoft_classics"
         ],
         "pass_dates": {
+          "CFQ7TTC0KHS0": {
+            "entry": "2025-10-01T16:00:00Z",
+            "exit": "2099-04-24T00:00:00Z"
+          },
           "CFQ7TTBZT8LN": {
             "entry": "2025-10-01T16:00:00Z",
             "exit": null
           },
           "CFQ7TTBZT8K1": {
             "entry": "2026-09-24T00:00:00Z",
-            "exit": "2099-04-24T00:00:00Z"
-          },
-          "CFQ7TTC0KHS0": {
-            "entry": "2025-10-01T16:00:00Z",
             "exit": "2099-04-24T00:00:00Z"
           }
         }
@@ -3478,16 +3452,16 @@
           "ubisoft_classics"
         ],
         "pass_dates": {
+          "CFQ7TTC0KHS0": {
+            "entry": "2026-08-20T09:00:00Z",
+            "exit": "2099-04-24T00:00:00Z"
+          },
           "CFQ7TTBZT8LN": {
             "entry": "2026-08-20T09:00:00Z",
             "exit": null
           },
           "CFQ7TTBZT8K1": {
             "entry": "2026-09-24T00:00:00Z",
-            "exit": "2099-04-24T00:00:00Z"
-          },
-          "CFQ7TTC0KHS0": {
-            "entry": "2026-08-20T09:00:00Z",
             "exit": "2099-04-24T00:00:00Z"
           }
         }
@@ -3518,16 +3492,16 @@
           "ubisoft_classics"
         ],
         "pass_dates": {
+          "CFQ7TTC0KHS0": {
+            "entry": "2025-10-01T16:00:00Z",
+            "exit": "2099-04-24T00:00:00Z"
+          },
           "CFQ7TTBZT8LN": {
             "entry": "2025-10-01T16:00:00Z",
             "exit": null
           },
           "CFQ7TTBZT8K1": {
             "entry": "2026-09-24T00:00:00Z",
-            "exit": "2099-04-24T00:00:00Z"
-          },
-          "CFQ7TTC0KHS0": {
-            "entry": "2025-10-01T16:00:00Z",
             "exit": "2099-04-24T00:00:00Z"
           }
         }
@@ -3557,16 +3531,16 @@
           "ubisoft_classics"
         ],
         "pass_dates": {
+          "CFQ7TTC0KHS0": {
+            "entry": "2025-10-01T16:00:00Z",
+            "exit": "2099-04-26T00:00:00Z"
+          },
           "CFQ7TTBZT8LN": {
             "entry": "2025-10-01T16:00:00Z",
             "exit": null
           },
           "CFQ7TTBZT8K1": {
             "entry": "2026-09-24T00:00:00Z",
-            "exit": "2099-04-26T00:00:00Z"
-          },
-          "CFQ7TTC0KHS0": {
-            "entry": "2025-10-01T16:00:00Z",
             "exit": "2099-04-26T00:00:00Z"
           }
         }
@@ -3596,16 +3570,16 @@
           "ubisoft_classics"
         ],
         "pass_dates": {
+          "CFQ7TTC0KHS0": {
+            "entry": "2025-10-01T16:00:00Z",
+            "exit": "2099-04-26T00:00:00Z"
+          },
           "CFQ7TTBZT8LN": {
             "entry": "2025-10-01T16:00:00Z",
             "exit": null
           },
           "CFQ7TTBZT8K1": {
             "entry": "2026-11-09T14:00:00Z",
-            "exit": "2099-04-26T00:00:00Z"
-          },
-          "CFQ7TTC0KHS0": {
-            "entry": "2025-10-01T16:00:00Z",
             "exit": "2099-04-26T00:00:00Z"
           }
         }
@@ -3636,16 +3610,16 @@
           "ubisoft_classics"
         ],
         "pass_dates": {
+          "CFQ7TTC0KHS0": {
+            "entry": "2025-10-01T16:00:00Z",
+            "exit": "2099-04-26T00:00:00Z"
+          },
           "CFQ7TTBZT8LN": {
             "entry": "2025-10-01T16:00:00Z",
             "exit": null
           },
           "CFQ7TTBZT8K1": {
             "entry": "2026-12-16T20:00:00Z",
-            "exit": "2099-04-26T00:00:00Z"
-          },
-          "CFQ7TTC0KHS0": {
-            "entry": "2025-10-01T16:00:00Z",
             "exit": "2099-04-26T00:00:00Z"
           }
         }
@@ -3675,16 +3649,16 @@
           "premium"
         ],
         "pass_dates": {
-          "CFQ7TTC0P85B": {
-            "entry": "2025-10-01T16:00:00Z",
+          "CFQ7TTC0K6L8": {
+            "entry": "2024-07-26T16:00:00Z",
             "exit": null
           },
           "CFQ7TTC0K5DJ": {
             "entry": "2025-10-01T16:00:00Z",
             "exit": null
           },
-          "CFQ7TTC0K6L8": {
-            "entry": "2024-07-26T16:00:00Z",
+          "CFQ7TTC0P85B": {
+            "entry": "2025-10-01T16:00:00Z",
             "exit": null
           }
         }
@@ -3885,6 +3859,10 @@
           "ubisoft_classics"
         ],
         "pass_dates": {
+          "CFQ7TTC0KHS0": {
+            "entry": "2025-10-01T16:00:00Z",
+            "exit": null
+          },
           "CFQ7TTBZT8LN": {
             "entry": "2025-10-01T16:00:00Z",
             "exit": null
@@ -3892,142 +3870,22 @@
           "CFQ7TTBZT8K1": {
             "entry": "2026-10-08T10:00:00Z",
             "exit": null
-          },
-          "CFQ7TTC0KHS0": {
-            "entry": "2025-10-01T16:00:00Z",
-            "exit": null
           }
         }
       }
     ],
     "ea_play": [
       {
-        "baseline_name": "Command & Conquer Remastered Collection",
-        "microsoft_name": "Command & Conquer™ Remastered Collection",
+        "baseline_name": "Battlefield 2042",
+        "microsoft_name": "Battlefield™ 2042",
         "baseline_plans": [
-          "pc",
-          "ultimate"
-        ],
-        "microsoft_plans": [
           "pc",
           "ultimate",
           "ea_play"
         ],
-        "product_id": null,
-        "platforms": [
-          "PC"
-        ],
-        "product_type": "Game",
-        "is_ea_play": true,
-        "pass_derived_plans": [
-          "ea_play",
-          "pc"
-        ],
-        "pass_dates": {
-          "CFQ7TTC0KGQ8": {
-            "entry": "2021-03-18T00:21:00Z",
-            "exit": null
-          }
-        }
-      },
-      {
-        "baseline_name": "Dungeon Keeper",
-        "microsoft_name": "Dungeon Keeper™",
-        "baseline_plans": [
-          "pc",
-          "ultimate"
-        ],
         "microsoft_plans": [
           "pc",
-          "ultimate",
-          "ea_play"
-        ],
-        "product_id": null,
-        "platforms": [
-          "PC"
-        ],
-        "product_type": "Game",
-        "is_ea_play": true,
-        "pass_derived_plans": [
-          "ea_play",
-          "pc"
-        ],
-        "pass_dates": {
-          "CFQ7TTC0KGQ8": {
-            "entry": "2021-03-18T00:00:00Z",
-            "exit": null
-          }
-        }
-      },
-      {
-        "baseline_name": "Dungeon Keeper 2",
-        "microsoft_name": "Dungeon Keeper™ 2",
-        "baseline_plans": [
-          "pc",
           "ultimate"
-        ],
-        "microsoft_plans": [
-          "pc",
-          "ultimate",
-          "ea_play"
-        ],
-        "product_id": null,
-        "platforms": [
-          "PC"
-        ],
-        "product_type": "Game",
-        "is_ea_play": true,
-        "pass_derived_plans": [
-          "ea_play",
-          "pc"
-        ],
-        "pass_dates": {
-          "CFQ7TTC0KGQ8": {
-            "entry": "2021-03-18T00:00:00Z",
-            "exit": null
-          }
-        }
-      },
-      {
-        "baseline_name": "Jade Empire: Special Edition",
-        "microsoft_name": "Jade Empire™: Special Edition",
-        "baseline_plans": [
-          "pc",
-          "ultimate"
-        ],
-        "microsoft_plans": [
-          "pc",
-          "ultimate",
-          "ea_play"
-        ],
-        "product_id": null,
-        "platforms": [
-          "PC"
-        ],
-        "product_type": "Game",
-        "is_ea_play": true,
-        "pass_derived_plans": [
-          "ea_play",
-          "pc"
-        ],
-        "pass_dates": {
-          "CFQ7TTC0KGQ8": {
-            "entry": "2021-03-18T00:00:00Z",
-            "exit": null
-          }
-        }
-      },
-      {
-        "baseline_name": "Need for Speed: Most Wanted",
-        "microsoft_name": "Need for Speed™ Most Wanted",
-        "baseline_plans": [
-          "pc",
-          "ultimate"
-        ],
-        "microsoft_plans": [
-          "pc",
-          "ultimate",
-          "ea_play"
         ],
         "product_id": null,
         "platforms": [
@@ -4042,51 +3900,22 @@
         ],
         "pass_dates": {
           "CFQ7TTC0KGQ8": {
-            "entry": "2021-03-18T00:06:00Z",
+            "entry": "2022-11-22T16:00:00Z",
             "exit": null
           }
         }
       },
       {
-        "baseline_name": "Peggle Nights",
-        "microsoft_name": "Peggle® Nights",
+        "baseline_name": "Dragon Age II",
+        "microsoft_name": "Dragon Age™ II",
         "baseline_plans": [
-          "pc",
-          "ultimate"
-        ],
-        "microsoft_plans": [
           "pc",
           "ultimate",
           "ea_play"
         ],
-        "product_id": null,
-        "platforms": [
-          "PC"
-        ],
-        "product_type": "Game",
-        "is_ea_play": true,
-        "pass_derived_plans": [
-          "ea_play",
-          "pc"
-        ],
-        "pass_dates": {
-          "CFQ7TTC0KGQ8": {
-            "entry": "2022-02-04T16:00:00Z",
-            "exit": null
-          }
-        }
-      },
-      {
-        "baseline_name": "Populous",
-        "microsoft_name": "Populous™",
-        "baseline_plans": [
-          "pc",
-          "ultimate"
-        ],
         "microsoft_plans": [
           "pc",
-          "ultimate",
-          "ea_play"
+          "ultimate"
         ],
         "product_id": null,
         "platforms": [
@@ -4106,20 +3935,21 @@
         }
       },
       {
-        "baseline_name": "Populous II: Trials of the Olympian Gods",
-        "microsoft_name": "Populous™ II: Trials of the Olympian Gods",
+        "baseline_name": "It Takes Two",
+        "microsoft_name": "It Takes Two",
         "baseline_plans": [
-          "pc",
-          "ultimate"
-        ],
-        "microsoft_plans": [
           "pc",
           "ultimate",
           "ea_play"
         ],
+        "microsoft_plans": [
+          "pc",
+          "ultimate"
+        ],
         "product_id": null,
         "platforms": [
-          "PC"
+          "PC",
+          "Handheld"
         ],
         "product_type": "Game",
         "is_ea_play": true,
@@ -4128,182 +3958,84 @@
           "pc"
         ],
         "pass_dates": {
+          "CFQ7TTC0KGQ8": {
+            "entry": "2021-11-04T19:00:00Z",
+            "exit": null
+          }
+        }
+      },
+      {
+        "baseline_name": "Madden NFL 25",
+        "microsoft_name": "Madden NFL 25",
+        "baseline_plans": [
+          "pc",
+          "ultimate",
+          "ea_play"
+        ],
+        "microsoft_plans": [
+          "pc",
+          "ultimate"
+        ],
+        "product_id": null,
+        "platforms": [
+          "PC",
+          "Handheld"
+        ],
+        "product_type": "Game",
+        "is_ea_play": true,
+        "pass_derived_plans": [
+          "ea_play",
+          "pc"
+        ],
+        "pass_dates": {
+          "CFQ7TTC0KGQ8": {
+            "entry": "2025-02-06T16:00:00Z",
+            "exit": null
+          }
+        }
+      },
+      {
+        "baseline_name": "Mass Effect",
+        "microsoft_name": "Mass Effect",
+        "baseline_plans": [
+          "pc",
+          "premium",
+          "ultimate",
+          "ea_play"
+        ],
+        "microsoft_plans": [
+          "pc",
+          "premium",
+          "ultimate"
+        ],
+        "product_id": null,
+        "platforms": [
+          "XboxOne",
+          "XboxSeriesX",
+          "PC"
+        ],
+        "product_type": "Game",
+        "is_ea_play": true,
+        "pass_derived_plans": [
+          "ea_play",
+          "pc",
+          "premium"
+        ],
+        "pass_dates": {
+          "CFQ7TTC0K6L8": {
+            "entry": "2017-11-30T00:00:00Z",
+            "exit": null
+          },
+          "CFQ7TTC0K5DH": {
+            "entry": "2024-08-29T19:00:00Z",
+            "exit": null
+          },
           "CFQ7TTC0KGQ8": {
             "entry": "2021-03-18T00:00:00Z",
             "exit": null
-          }
-        }
-      },
-      {
-        "baseline_name": "Populous: The Beginning",
-        "microsoft_name": "Populous™: The Beginning",
-        "baseline_plans": [
-          "pc",
-          "ultimate"
-        ],
-        "microsoft_plans": [
-          "pc",
-          "ultimate",
-          "ea_play"
-        ],
-        "product_id": null,
-        "platforms": [
-          "PC"
-        ],
-        "product_type": "Game",
-        "is_ea_play": true,
-        "pass_derived_plans": [
-          "ea_play",
-          "pc"
-        ],
-        "pass_dates": {
-          "CFQ7TTC0KGQ8": {
-            "entry": "2024-04-15T15:00:00Z",
-            "exit": null
-          }
-        }
-      },
-      {
-        "baseline_name": "Sid Meier's Alpha Centauri Planetary Pack",
-        "microsoft_name": "Sid Meier's Alpha Centauri™ Planetary Pack",
-        "baseline_plans": [
-          "pc",
-          "ultimate"
-        ],
-        "microsoft_plans": [
-          "pc",
-          "ultimate",
-          "ea_play"
-        ],
-        "product_id": null,
-        "platforms": [
-          "PC"
-        ],
-        "product_type": "Game",
-        "is_ea_play": true,
-        "pass_derived_plans": [
-          "ea_play",
-          "pc"
-        ],
-        "pass_dates": {
-          "CFQ7TTC0KGQ8": {
-            "entry": "2024-04-15T15:00:00Z",
-            "exit": null
-          }
-        }
-      },
-      {
-        "baseline_name": "SimCity 2000: Special Edition",
-        "microsoft_name": "SimCity 2000™ Special Edition",
-        "baseline_plans": [
-          "pc",
-          "ultimate"
-        ],
-        "microsoft_plans": [
-          "pc",
-          "ultimate",
-          "ea_play"
-        ],
-        "product_id": null,
-        "platforms": [
-          "PC"
-        ],
-        "product_type": "Game",
-        "is_ea_play": true,
-        "pass_derived_plans": [
-          "ea_play",
-          "pc"
-        ],
-        "pass_dates": {
-          "CFQ7TTC0KGQ8": {
-            "entry": "2021-03-18T00:00:00Z",
-            "exit": null
-          }
-        }
-      },
-      {
-        "baseline_name": "SimCity 4: Deluxe Edition",
-        "microsoft_name": "SimCity™ 4 Deluxe Edition",
-        "baseline_plans": [
-          "pc",
-          "ultimate"
-        ],
-        "microsoft_plans": [
-          "pc",
-          "ultimate",
-          "ea_play"
-        ],
-        "product_id": null,
-        "platforms": [
-          "PC"
-        ],
-        "product_type": "Game",
-        "is_ea_play": true,
-        "pass_derived_plans": [
-          "ea_play",
-          "pc"
-        ],
-        "pass_dates": {
-          "CFQ7TTC0KGQ8": {
-            "entry": "2021-03-18T00:00:00Z",
-            "exit": null
-          }
-        }
-      },
-      {
-        "baseline_name": "SimCity: Complete Edition",
-        "microsoft_name": "SimCity™: Complete Edition",
-        "baseline_plans": [
-          "pc",
-          "ultimate"
-        ],
-        "microsoft_plans": [
-          "pc",
-          "ultimate",
-          "ea_play"
-        ],
-        "product_id": null,
-        "platforms": [
-          "PC"
-        ],
-        "product_type": "Game",
-        "is_ea_play": true,
-        "pass_derived_plans": [
-          "ea_play",
-          "pc"
-        ],
-        "pass_dates": {
-          "CFQ7TTC0KGQ8": {
-            "entry": "2021-03-18T00:00:00Z",
-            "exit": null
-          }
-        }
-      },
-      {
-        "baseline_name": "Spore",
-        "microsoft_name": "SPORE™",
-        "baseline_plans": [
-          "pc",
-          "ultimate"
-        ],
-        "microsoft_plans": [
-          "pc",
-          "ultimate",
-          "ea_play"
-        ],
-        "product_id": null,
-        "platforms": [
-          "PC"
-        ],
-        "product_type": "Game",
-        "is_ea_play": true,
-        "pass_derived_plans": [
-          "ea_play",
-          "pc"
-        ],
-        "pass_dates": {
-          "CFQ7TTC0KGQ8": {
-            "entry": "2021-03-18T00:00:00Z",
+          },
+          "CFQ7TTC0P85B": {
+            "entry": "2024-08-20T04:00:00Z",
             "exit": null
           }
         }
@@ -4341,7 +4073,11 @@
           "premium"
         ],
         "pass_dates": {
-          "CFQ7TTC10QFD": {
+          "CFQ7TTC0K5DH": {
+            "entry": "2024-08-29T19:00:00Z",
+            "exit": null
+          },
+          "CFQ7TTC0K5DJ": {
             "entry": "2026-07-16T19:00:00Z",
             "exit": null
           },
@@ -4349,7 +4085,7 @@
             "entry": "2019-08-13T15:00:00Z",
             "exit": null
           },
-          "CFQ7TTC0K5DJ": {
+          "CFQ7TTC10QFD": {
             "entry": "2026-07-16T19:00:00Z",
             "exit": null
           },
@@ -4360,24 +4096,20 @@
           "CFQ7TTC0P85B": {
             "entry": "2024-07-11T18:00:00Z",
             "exit": null
-          },
-          "CFQ7TTC0K5DH": {
-            "entry": "2024-08-29T19:00:00Z",
-            "exit": null
           }
         }
       },
       {
-        "baseline_name": "The Saboteur",
-        "microsoft_name": "The Saboteur™",
+        "baseline_name": "Wild Hearts",
+        "microsoft_name": "WILD HEARTS™",
         "baseline_plans": [
-          "pc",
-          "ultimate"
-        ],
-        "microsoft_plans": [
           "pc",
           "ultimate",
           "ea_play"
+        ],
+        "microsoft_plans": [
+          "pc",
+          "ultimate"
         ],
         "product_id": null,
         "platforms": [
@@ -4392,65 +4124,7 @@
         ],
         "pass_dates": {
           "CFQ7TTC0KGQ8": {
-            "entry": "2021-03-18T00:00:00Z",
-            "exit": null
-          }
-        }
-      },
-      {
-        "baseline_name": "The Sims 2: Legacy Collection",
-        "microsoft_name": "The Sims™ 2 Legacy Collection",
-        "baseline_plans": [
-          "pc",
-          "ultimate"
-        ],
-        "microsoft_plans": [
-          "pc",
-          "ultimate",
-          "ea_play"
-        ],
-        "product_id": null,
-        "platforms": [
-          "PC"
-        ],
-        "product_type": "Game",
-        "is_ea_play": true,
-        "pass_derived_plans": [
-          "ea_play",
-          "pc"
-        ],
-        "pass_dates": {
-          "CFQ7TTC0KGQ8": {
-            "entry": "2026-01-22T16:00:00Z",
-            "exit": null
-          }
-        }
-      },
-      {
-        "baseline_name": "The Sims: Legacy Collection",
-        "microsoft_name": "The Sims™ Legacy Collection",
-        "baseline_plans": [
-          "pc",
-          "ultimate"
-        ],
-        "microsoft_plans": [
-          "pc",
-          "ultimate",
-          "ea_play"
-        ],
-        "product_id": null,
-        "platforms": [
-          "PC"
-        ],
-        "product_type": "Game",
-        "is_ea_play": true,
-        "pass_derived_plans": [
-          "ea_play",
-          "pc"
-        ],
-        "pass_dates": {
-          "CFQ7TTC0KGQ8": {
-            "entry": "2026-01-22T16:00:00Z",
+            "entry": "2023-11-09T16:00:00Z",
             "exit": null
           }
         }
@@ -4458,47 +4132,18 @@
     ],
     "ubisoft_classics": [
       {
-        "baseline_name": "Assassin's Creed Brotherhood",
-        "microsoft_name": "Assassin's Creed Brotherhood",
+        "baseline_name": "Anno 1800",
+        "microsoft_name": "Anno 1800™",
         "baseline_plans": [
           "pc",
-          "ultimate"
-        ],
-        "microsoft_plans": [
+          "premium",
           "ultimate",
           "ubisoft_classics"
         ],
-        "product_id": null,
-        "platforms": [
-          "PC",
-          "Handheld"
-        ],
-        "product_type": "Game",
-        "is_ea_play": false,
-        "pass_derived_plans": [
-          "ubisoft_classics"
-        ],
-        "pass_dates": {
-          "CFQ7TTBZT8LN": {
-            "entry": "2025-10-01T16:00:00Z",
-            "exit": null
-          },
-          "CFQ7TTC0KHS0": {
-            "entry": "2025-10-01T16:00:00Z",
-            "exit": null
-          }
-        }
-      },
-      {
-        "baseline_name": "Assassin's Creed Revelations",
-        "microsoft_name": "Assassin's Creed Revelations",
-        "baseline_plans": [
-          "pc",
-          "ultimate"
-        ],
         "microsoft_plans": [
-          "ultimate",
-          "ubisoft_classics"
+          "pc",
+          "premium",
+          "ultimate"
         ],
         "product_id": null,
         "platforms": [
@@ -4507,29 +4152,42 @@
         "product_type": "Game",
         "is_ea_play": false,
         "pass_derived_plans": [
+          "pc",
+          "premium",
           "ubisoft_classics"
         ],
         "pass_dates": {
+          "CFQ7TTC0KHS0": {
+            "entry": "2026-11-19T20:00:00Z",
+            "exit": null
+          },
           "CFQ7TTBZT8LN": {
+            "entry": "2026-11-19T20:00:00Z",
+            "exit": null
+          },
+          "CFQ7TTC0P85B": {
             "entry": "2025-10-01T16:00:00Z",
             "exit": null
           },
-          "CFQ7TTC0KHS0": {
-            "entry": "2025-10-01T16:00:00Z",
+          "CFQ7TTC0KGQ8": {
+            "entry": "2025-05-01T16:00:00Z",
             "exit": null
           }
         }
       },
       {
-        "baseline_name": "Assassin's Creed Rogue",
-        "microsoft_name": "Assassin's Creed Rogue",
+        "baseline_name": "Far Cry 6",
+        "microsoft_name": "Far Cry® 6",
         "baseline_plans": [
           "pc",
-          "ultimate"
-        ],
-        "microsoft_plans": [
+          "premium",
           "ultimate",
           "ubisoft_classics"
+        ],
+        "microsoft_plans": [
+          "pc",
+          "premium",
+          "ultimate"
         ],
         "product_id": null,
         "platforms": [
@@ -4538,15 +4196,62 @@
         "product_type": "Game",
         "is_ea_play": false,
         "pass_derived_plans": [
+          "pc",
+          "premium",
           "ubisoft_classics"
         ],
         "pass_dates": {
+          "CFQ7TTC0KHS0": {
+            "entry": "2026-11-19T20:00:00Z",
+            "exit": null
+          },
           "CFQ7TTBZT8LN": {
+            "entry": "2026-11-19T20:00:00Z",
+            "exit": null
+          },
+          "CFQ7TTC0P85B": {
             "entry": "2025-10-01T16:00:00Z",
             "exit": null
           },
+          "CFQ7TTC0KGQ8": {
+            "entry": "2023-12-14T16:00:00Z",
+            "exit": null
+          }
+        }
+      },
+      {
+        "baseline_name": "The Crew: Motorfest",
+        "microsoft_name": "The Crew Motorfest",
+        "baseline_plans": [
+          "pc",
+          "ultimate",
+          "ubisoft_classics"
+        ],
+        "microsoft_plans": [
+          "pc",
+          "ultimate"
+        ],
+        "product_id": null,
+        "platforms": [
+          "PC"
+        ],
+        "product_type": "Game",
+        "is_ea_play": false,
+        "pass_derived_plans": [
+          "pc",
+          "ubisoft_classics"
+        ],
+        "pass_dates": {
           "CFQ7TTC0KHS0": {
-            "entry": "2025-10-01T16:00:00Z",
+            "entry": "2026-11-19T20:00:00Z",
+            "exit": null
+          },
+          "CFQ7TTBZT8LN": {
+            "entry": "2026-11-19T20:00:00Z",
+            "exit": null
+          },
+          "CFQ7TTC0KGQ8": {
+            "entry": "2025-11-20T15:00:00Z",
             "exit": null
           }
         }
@@ -4580,20 +4285,20 @@
             "entry": "2025-08-20T14:00:00Z",
             "exit": null
           },
-          "CFQ7TTC0K6L8": {
-            "entry": "2025-08-20T14:00:00Z",
-            "exit": null
-          },
           "CFQ7TTBZT8LN": {
             "entry": "2026-11-19T20:00:00Z",
             "exit": null
           },
-          "CFQ7TTBZT8K1": {
-            "entry": "2026-12-16T20:00:00Z",
-            "exit": null
-          },
           "CFQ7TTC0KHS0": {
             "entry": "2026-11-19T20:00:00Z",
+            "exit": null
+          },
+          "CFQ7TTC0K6L8": {
+            "entry": "2025-08-20T14:00:00Z",
+            "exit": null
+          },
+          "CFQ7TTBZT8K1": {
+            "entry": "2026-12-16T20:00:00Z",
             "exit": null
           }
         }

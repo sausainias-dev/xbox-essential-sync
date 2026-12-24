@@ -1,233 +1,12 @@
 {
   "source": "Subli.one Xbox Game Pass Ultimate",
-  "updated_at": "2026-12-24T02:06:03.928517+00:00",
+  "updated_at": "2026-12-24T02:12:31.870433+00:00",
   "count": 63,
   "games": [
     {
       "genres": [
-        "First-Person",
-        "Shooter",
-        "Adventure"
-      ],
-      "game_modes": [
-        "Single-Player",
-        "Co-Op"
-      ],
-      "game_style": [
-        "Action",
-        "Sci-Fi"
-      ],
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobtxi.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc12pm7.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12pm4.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12pm8.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12pm5.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12pm6.jpg"
-      ],
-      "description": "Explore a devastated off-world colony that is ravaged by a cataclysmic mega-storm and overrun by bloodthirsty aliens in Alien Deathstorm, the new sci-fi action horror FPS from Rebellion.",
-      "year": 2027,
-      "name": "Alien Deathstorm",
-      "plan_added_dates": {},
-      "leaving_dates": {},
-      "developer": "Rebellion",
-      "publisher": "Rebellion",
-      "platforms": [
-        "PC (Microsoft Windows)",
-        "Xbox Series X|S"
-      ],
-      "plan_added_date_sources": {},
-      "plan_added_date_precision": {},
-      "plan_added_date_platforms": {},
-      "essential": false,
-      "pc_game_pass": true,
-      "premium": false,
-      "ultimate": true,
-      "ea_play": false,
-      "ubisoft_classics": false,
-      "new": false,
-      "leaving": false,
-      "availability_date": "TBD",
-      "availability_date_type": "tbd"
-    },
-    {
-      "genres": [
-        "Isometric",
-        "Role-Playing",
-        "Simulator",
-        "Indie"
-      ],
-      "game_modes": [
-        "Single-Player",
-        "Multiplayer",
-        "Co-Op"
-      ],
-      "game_style": [
-        "Fantasy"
-      ],
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocce4.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/izgkcqt4yazm0wziegfe.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/lxtibsujznw42wnuondo.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc82ye.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc82yg.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc82yf.jpg"
-      ],
-      "description": "Experience the thrills and pitfalls of school-life in Witchbrook! Discover a spellbinding isometric pixel art world full of charm and intrigue in this richly detailed magical school and town life simulator.",
-      "year": 2027,
-      "name": "Witchbrook",
-      "plan_added_dates": {
-        "pc": "Jan 28, 2027",
-        "ultimate": "Jan 28, 2027"
-      },
-      "leaving_dates": {},
-      "developer": "Chucklefish, Robotality",
-      "publisher": "Chucklefish",
-      "platforms": [
-        "PC (Microsoft Windows)",
-        "Xbox One",
-        "Xbox Series X|S",
-        "Handheld"
-      ],
-      "plan_added_date_sources": {
-        "pc": "Microsoft PassMetadataByPassProductId",
-        "ultimate": "Microsoft PassMetadataByPassProductId"
-      },
-      "plan_added_date_precision": {
-        "pc": "day",
-        "ultimate": "day"
-      },
-      "plan_added_date_platforms": {},
-      "essential": false,
-      "pc_game_pass": true,
-      "premium": false,
-      "ultimate": true,
-      "ea_play": false,
-      "ubisoft_classics": false,
-      "new": false,
-      "leaving": false,
-      "availability_date": "Jan 28, 2027",
-      "availability_date_type": "arrives"
-    },
-    {
-      "genres": [
         "Third-Person",
         "Role-Playing",
-        "Adventure"
-      ],
-      "game_modes": [
-        "Single-Player"
-      ],
-      "game_style": [
-        "Action",
-        "Fantasy",
-        "Open World"
-      ],
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobc6d.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scsoet.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsoeu.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsoew.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsoev.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsoez.jpg"
-      ],
-      "description": "Become the Hero you want to be in an immersive open-world action-RPG where each choice shapes your journey, reputation is everything, and fairytale endings are never guaranteed.",
-      "year": 2027,
-      "name": "Fable",
-      "plan_added_dates": {
-        "pc": "Feb 23, 2027",
-        "ultimate": "Feb 23, 2027"
-      },
-      "leaving_dates": {},
-      "release_date": "February 23rd, 2027",
-      "developer": "Playground Games",
-      "publisher": "Xbox Game Studios",
-      "platforms": [
-        "Xbox Series X|S",
-        "PC (Microsoft Windows)",
-        "Handheld"
-      ],
-      "plan_added_date_sources": {
-        "pc": "Microsoft PassMetadataByPassProductId",
-        "ultimate": "Microsoft PassMetadataByPassProductId"
-      },
-      "plan_added_date_precision": {
-        "pc": "day",
-        "ultimate": "day"
-      },
-      "plan_added_date_platforms": {},
-      "essential": false,
-      "pc_game_pass": true,
-      "premium": false,
-      "ultimate": true,
-      "ea_play": false,
-      "ubisoft_classics": false,
-      "new": false,
-      "leaving": false,
-      "availability_date": "Feb 23, 2027",
-      "availability_date_type": "arrives"
-    },
-    {
-      "genres": [
-        "Third-Person",
-        "Role-Playing",
-        "Adventure"
-      ],
-      "game_modes": [
-        "Single-Player",
-        "Multiplayer",
-        "Co-Op"
-      ],
-      "game_style": [
-        "Action",
-        "Fantasy"
-      ],
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocjkb.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc13ppk.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13ppl.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13ppm.jpg"
-      ],
-      "description": "Born from war's flames, a Phoenix ascends. In this dark fantasy Three Kingdoms action RPG from Team NINJA, players use offensive and defensive Chinese martial arts to fight back against mighty demons on the battlefields of the Three Kingdoms.",
-      "year": 2027,
-      "name": "Wo Long 2: Wings of Ember",
-      "plan_added_dates": {
-        "pc": "Mar 4, 2027",
-        "ultimate": "Mar 4, 2027"
-      },
-      "leaving_dates": {},
-      "release_date": "March 4th, 2027",
-      "developer": "KOEI TECMO GAMES",
-      "publisher": "KOEI TECMO AMERICA",
-      "platforms": [
-        "Xbox Series X|S",
-        "PC (Microsoft Windows)",
-        "Handheld"
-      ],
-      "plan_added_date_sources": {
-        "pc": "Microsoft PassMetadataByPassProductId",
-        "ultimate": "Microsoft PassMetadataByPassProductId"
-      },
-      "plan_added_date_precision": {
-        "pc": "day",
-        "ultimate": "day"
-      },
-      "plan_added_date_platforms": {},
-      "essential": false,
-      "pc_game_pass": true,
-      "premium": false,
-      "ultimate": true,
-      "ea_play": false,
-      "ubisoft_classics": false,
-      "new": false,
-      "leaving": false,
-      "availability_date": "Mar 4, 2027",
-      "availability_date_type": "arrives"
-    },
-    {
-      "genres": [
-        "Third-Person",
-        "Platform",
         "Adventure"
       ],
       "game_modes": [
@@ -236,27 +15,29 @@
       "game_style": [
         "Action"
       ],
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxdc.jpg",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coave0.jpg",
       "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc13pdl.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13pdi.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13pdj.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13pdk.jpg"
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc10flm.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10flk.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10fln.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10fll.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10flj.jpg"
       ],
-      "description": "Take flight in a brand-new journey through a strange and wondrous realm. When Spyro finds himself stranded, his journey to discover a way home is interrupted by the arrival of a vicious invading force known as the Scavs.",
+      "description": "ARMATUS is a third-person roguelite shooter set in the demon-infested ruins of Paris. As the last supernatural warrior of an ancient order, armed with powerful firearms and incredible celestial powers, scour the city in search of a lost gateway to heaven - the Sunless Gate.",
       "year": 2027,
-      "name": "Spyro: A Realm Beyond™",
+      "name": "Armatus",
       "plan_added_dates": {
-        "pc": "Apr 2, 2027",
-        "ultimate": "Apr 2, 2027"
+        "pc": "Jan 7, 2027",
+        "ultimate": "Jan 7, 2027"
       },
       "leaving_dates": {},
-      "release_date": "June 7th, 2026",
-      "developer": null,
-      "publisher": "Activision Publishing Inc.",
+      "release_date": "January 7th, 2027",
+      "developer": "Counterplay Games",
+      "publisher": "Fictions",
       "platforms": [
         "Xbox Series X|S",
-        "PC (Microsoft Windows)"
+        "PC (Microsoft Windows)",
+        "Handheld"
       ],
       "plan_added_date_sources": {
         "pc": "Microsoft PassMetadataByPassProductId",
@@ -275,7 +56,7 @@
       "ubisoft_classics": false,
       "new": false,
       "leaving": false,
-      "availability_date": "Apr 2, 2027",
+      "availability_date": "Jan 7, 2027",
       "availability_date_type": "arrives"
     },
     {
@@ -324,6 +105,61 @@
       "leaving": false,
       "availability_date": "TBD",
       "availability_date_type": "tbd"
+    },
+    {
+      "genres": [
+        "Isometric",
+        "Simulator",
+        "Strategy"
+      ],
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Comedy"
+      ],
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coab61.jpg",
+      "screenshot_urls": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scymzl.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scymzm.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scymzn.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scymzo.jpg"
+      ],
+      "description": "Get rich or die trying! In Tropico 7, you step into El Presidente’s shiny boots again to build your island nation and – literally – move mountains. As glorious leader you guide your loyal citizens (and your Swiss Bank Account) through the ages toward untold prosperity.",
+      "year": 2027,
+      "name": "Tropico 7",
+      "plan_added_dates": {
+        "pc": "Jan 28, 2027",
+        "ultimate": "Jan 28, 2027"
+      },
+      "leaving_dates": {},
+      "release_date": "January 28th, 2027",
+      "developer": "Gaming Minds Studios",
+      "publisher": "Kalypso Media",
+      "platforms": [
+        "Xbox Series X|S",
+        "PC (Microsoft Windows)",
+        "Handheld"
+      ],
+      "plan_added_date_sources": {
+        "pc": "Microsoft PassMetadataByPassProductId",
+        "ultimate": "Microsoft PassMetadataByPassProductId"
+      },
+      "plan_added_date_precision": {
+        "pc": "day",
+        "ultimate": "day"
+      },
+      "plan_added_date_platforms": {},
+      "essential": false,
+      "pc_game_pass": true,
+      "premium": false,
+      "ultimate": true,
+      "ea_play": false,
+      "ubisoft_classics": false,
+      "new": false,
+      "leaving": false,
+      "availability_date": "Jan 28, 2027",
+      "availability_date_type": "arrives"
     },
     {
       "genres": [
@@ -429,6 +265,53 @@
     },
     {
       "genres": [
+        "First-Person",
+        "Shooter",
+        "Adventure"
+      ],
+      "game_modes": [
+        "Single-Player",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi"
+      ],
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobtxi.jpg",
+      "screenshot_urls": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc12pm7.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12pm4.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12pm8.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12pm5.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12pm6.jpg"
+      ],
+      "description": "Explore a devastated off-world colony that is ravaged by a cataclysmic mega-storm and overrun by bloodthirsty aliens in Alien Deathstorm, the new sci-fi action horror FPS from Rebellion.",
+      "year": 2027,
+      "name": "Alien Deathstorm",
+      "plan_added_dates": {},
+      "leaving_dates": {},
+      "developer": "Rebellion",
+      "publisher": "Rebellion",
+      "platforms": [
+        "PC (Microsoft Windows)",
+        "Xbox Series X|S"
+      ],
+      "plan_added_date_sources": {},
+      "plan_added_date_precision": {},
+      "plan_added_date_platforms": {},
+      "essential": false,
+      "pc_game_pass": true,
+      "premium": false,
+      "ultimate": true,
+      "ea_play": false,
+      "ubisoft_classics": false,
+      "new": false,
+      "leaving": false,
+      "availability_date": "TBD",
+      "availability_date_type": "tbd"
+    },
+    {
+      "genres": [
         "Third-Person",
         "Role-Playing",
         "Adventure"
@@ -437,27 +320,29 @@
         "Single-Player"
       ],
       "game_style": [
-        "Action"
+        "Action",
+        "Fantasy",
+        "Open World"
       ],
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coave0.jpg",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobc6d.jpg",
       "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc10flm.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10flk.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10fln.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10fll.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10flj.jpg"
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scsoet.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsoeu.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsoew.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsoev.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsoez.jpg"
       ],
-      "description": "ARMATUS is a third-person roguelite shooter set in the demon-infested ruins of Paris. As the last supernatural warrior of an ancient order, armed with powerful firearms and incredible celestial powers, scour the city in search of a lost gateway to heaven - the Sunless Gate.",
+      "description": "Become the Hero you want to be in an immersive open-world action-RPG where each choice shapes your journey, reputation is everything, and fairytale endings are never guaranteed.",
       "year": 2027,
-      "name": "Armatus",
+      "name": "Fable",
       "plan_added_dates": {
-        "pc": "Jan 7, 2027",
-        "ultimate": "Jan 7, 2027"
+        "pc": "Feb 23, 2027",
+        "ultimate": "Feb 23, 2027"
       },
       "leaving_dates": {},
-      "release_date": "January 7th, 2027",
-      "developer": "Counterplay Games",
-      "publisher": "Fictions",
+      "release_date": "February 23rd, 2027",
+      "developer": "Playground Games",
+      "publisher": "Xbox Game Studios",
       "platforms": [
         "Xbox Series X|S",
         "PC (Microsoft Windows)",
@@ -480,8 +365,226 @@
       "ubisoft_classics": false,
       "new": false,
       "leaving": false,
-      "availability_date": "Jan 7, 2027",
+      "availability_date": "Feb 23, 2027",
       "availability_date_type": "arrives"
+    },
+    {
+      "genres": [
+        "Third-Person",
+        "Platform",
+        "Adventure"
+      ],
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action"
+      ],
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxdc.jpg",
+      "screenshot_urls": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc13pdl.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13pdi.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13pdj.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13pdk.jpg"
+      ],
+      "description": "Take flight in a brand-new journey through a strange and wondrous realm. When Spyro finds himself stranded, his journey to discover a way home is interrupted by the arrival of a vicious invading force known as the Scavs.",
+      "year": 2027,
+      "name": "Spyro: A Realm Beyond™",
+      "plan_added_dates": {
+        "pc": "Apr 2, 2027",
+        "ultimate": "Apr 2, 2027"
+      },
+      "leaving_dates": {},
+      "release_date": "June 7th, 2026",
+      "developer": null,
+      "publisher": "Activision Publishing Inc.",
+      "platforms": [
+        "Xbox Series X|S",
+        "PC (Microsoft Windows)"
+      ],
+      "plan_added_date_sources": {
+        "pc": "Microsoft PassMetadataByPassProductId",
+        "ultimate": "Microsoft PassMetadataByPassProductId"
+      },
+      "plan_added_date_precision": {
+        "pc": "day",
+        "ultimate": "day"
+      },
+      "plan_added_date_platforms": {},
+      "essential": false,
+      "pc_game_pass": true,
+      "premium": false,
+      "ultimate": true,
+      "ea_play": false,
+      "ubisoft_classics": false,
+      "new": false,
+      "leaving": false,
+      "availability_date": "Apr 2, 2027",
+      "availability_date_type": "arrives"
+    },
+    {
+      "genres": [
+        "Third-Person",
+        "Role-Playing",
+        "Adventure"
+      ],
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy"
+      ],
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocjkb.jpg",
+      "screenshot_urls": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc13ppk.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13ppl.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13ppm.jpg"
+      ],
+      "description": "Born from war's flames, a Phoenix ascends. In this dark fantasy Three Kingdoms action RPG from Team NINJA, players use offensive and defensive Chinese martial arts to fight back against mighty demons on the battlefields of the Three Kingdoms.",
+      "year": 2027,
+      "name": "Wo Long 2: Wings of Ember",
+      "plan_added_dates": {
+        "pc": "Mar 4, 2027",
+        "ultimate": "Mar 4, 2027"
+      },
+      "leaving_dates": {},
+      "release_date": "March 4th, 2027",
+      "developer": "KOEI TECMO GAMES",
+      "publisher": "KOEI TECMO AMERICA",
+      "platforms": [
+        "Xbox Series X|S",
+        "PC (Microsoft Windows)",
+        "Handheld"
+      ],
+      "plan_added_date_sources": {
+        "pc": "Microsoft PassMetadataByPassProductId",
+        "ultimate": "Microsoft PassMetadataByPassProductId"
+      },
+      "plan_added_date_precision": {
+        "pc": "day",
+        "ultimate": "day"
+      },
+      "plan_added_date_platforms": {},
+      "essential": false,
+      "pc_game_pass": true,
+      "premium": false,
+      "ultimate": true,
+      "ea_play": false,
+      "ubisoft_classics": false,
+      "new": false,
+      "leaving": false,
+      "availability_date": "Mar 4, 2027",
+      "availability_date_type": "arrives"
+    },
+    {
+      "genres": [
+        "Isometric",
+        "Role-Playing",
+        "Simulator",
+        "Indie"
+      ],
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Fantasy"
+      ],
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocce4.jpg",
+      "screenshot_urls": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/izgkcqt4yazm0wziegfe.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/lxtibsujznw42wnuondo.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc82ye.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc82yg.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc82yf.jpg"
+      ],
+      "description": "Experience the thrills and pitfalls of school-life in Witchbrook! Discover a spellbinding isometric pixel art world full of charm and intrigue in this richly detailed magical school and town life simulator.",
+      "year": 2027,
+      "name": "Witchbrook",
+      "plan_added_dates": {
+        "pc": "Jan 28, 2027",
+        "ultimate": "Jan 28, 2027"
+      },
+      "leaving_dates": {},
+      "developer": "Chucklefish, Robotality",
+      "publisher": "Chucklefish",
+      "platforms": [
+        "Xbox One",
+        "Xbox Series X|S",
+        "PC (Microsoft Windows)",
+        "Handheld"
+      ],
+      "plan_added_date_sources": {
+        "pc": "Microsoft PassMetadataByPassProductId",
+        "ultimate": "Microsoft PassMetadataByPassProductId"
+      },
+      "plan_added_date_precision": {
+        "pc": "day",
+        "ultimate": "day"
+      },
+      "plan_added_date_platforms": {},
+      "essential": false,
+      "pc_game_pass": true,
+      "premium": false,
+      "ultimate": true,
+      "ea_play": false,
+      "ubisoft_classics": false,
+      "new": false,
+      "leaving": false,
+      "availability_date": "Jan 28, 2027",
+      "availability_date_type": "arrives"
+    },
+    {
+      "genres": [
+        "Third-Person",
+        "Shooter",
+        "Role-Playing",
+        "Adventure"
+      ],
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi"
+      ],
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9xoa.jpg",
+      "screenshot_urls": [
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scxaf7.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxaf8.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxaez.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxaf0.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxaf1.jpg"
+      ],
+      "description": "The Expanse: Osiris Reborn is a third-person Action RPG set in The Expanse universe. You’re no hero — just a merc caught in the wrong place at the wrong time, trying to hold your crew together and keep the ship up and running. Your choices will shape your story.",
+      "year": 2027,
+      "name": "The Expanse: Osiris Reborn",
+      "plan_added_dates": {},
+      "leaving_dates": {},
+      "developer": "Owlcat Games",
+      "publisher": "Owlcat Games",
+      "platforms": [
+        "Xbox One",
+        "Xbox Series X|S",
+        "PC (Microsoft Windows)"
+      ],
+      "plan_added_date_sources": {},
+      "plan_added_date_precision": {},
+      "plan_added_date_platforms": {},
+      "essential": false,
+      "pc_game_pass": true,
+      "premium": false,
+      "ultimate": true,
+      "ea_play": false,
+      "ubisoft_classics": false,
+      "new": false,
+      "leaving": false,
+      "availability_date": "TBD",
+      "availability_date_type": "tbd"
     },
     {
       "genres": [
@@ -543,109 +646,6 @@
       "new": false,
       "leaving": false,
       "availability_date": "Jan 14, 2027",
-      "availability_date_type": "arrives"
-    },
-    {
-      "genres": [
-        "Third-Person",
-        "Shooter",
-        "Role-Playing",
-        "Adventure"
-      ],
-      "game_modes": [
-        "Single-Player"
-      ],
-      "game_style": [
-        "Action",
-        "Sci-Fi"
-      ],
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9xoa.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scxaf7.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxaf8.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxaez.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxaf0.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxaf1.jpg"
-      ],
-      "description": "The Expanse: Osiris Reborn is a third-person Action RPG set in The Expanse universe. You’re no hero — just a merc caught in the wrong place at the wrong time, trying to hold your crew together and keep the ship up and running. Your choices will shape your story.",
-      "year": 2027,
-      "name": "The Expanse: Osiris Reborn",
-      "plan_added_dates": {},
-      "leaving_dates": {},
-      "developer": "Owlcat Games",
-      "publisher": "Owlcat Games",
-      "platforms": [
-        "Xbox One",
-        "Xbox Series X|S",
-        "PC (Microsoft Windows)"
-      ],
-      "plan_added_date_sources": {},
-      "plan_added_date_precision": {},
-      "plan_added_date_platforms": {},
-      "essential": false,
-      "pc_game_pass": true,
-      "premium": false,
-      "ultimate": true,
-      "ea_play": false,
-      "ubisoft_classics": false,
-      "new": false,
-      "leaving": false,
-      "availability_date": "TBD",
-      "availability_date_type": "tbd"
-    },
-    {
-      "genres": [
-        "Isometric",
-        "Simulator",
-        "Strategy"
-      ],
-      "game_modes": [
-        "Single-Player"
-      ],
-      "game_style": [
-        "Comedy"
-      ],
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coab61.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scymzl.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scymzm.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scymzn.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scymzo.jpg"
-      ],
-      "description": "Get rich or die trying! In Tropico 7, you step into El Presidente’s shiny boots again to build your island nation and – literally – move mountains. As glorious leader you guide your loyal citizens (and your Swiss Bank Account) through the ages toward untold prosperity.",
-      "year": 2027,
-      "name": "Tropico 7",
-      "plan_added_dates": {
-        "pc": "Jan 28, 2027",
-        "ultimate": "Jan 28, 2027"
-      },
-      "leaving_dates": {},
-      "release_date": "January 28th, 2027",
-      "developer": "Gaming Minds Studios",
-      "publisher": "Kalypso Media",
-      "platforms": [
-        "Xbox Series X|S",
-        "PC (Microsoft Windows)",
-        "Handheld"
-      ],
-      "plan_added_date_sources": {
-        "pc": "Microsoft PassMetadataByPassProductId",
-        "ultimate": "Microsoft PassMetadataByPassProductId"
-      },
-      "plan_added_date_precision": {
-        "pc": "day",
-        "ultimate": "day"
-      },
-      "plan_added_date_platforms": {},
-      "essential": false,
-      "pc_game_pass": true,
-      "premium": false,
-      "ultimate": true,
-      "ea_play": false,
-      "ubisoft_classics": false,
-      "new": false,
-      "leaving": false,
-      "availability_date": "Jan 28, 2027",
       "availability_date_type": "arrives"
     },
     {

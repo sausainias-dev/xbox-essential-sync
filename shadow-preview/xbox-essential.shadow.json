@@ -8,14 +8,14 @@
     "ea_play": "https://www.xbox.com/en-US/xbox-game-pass/games",
     "ubisoft_classics": "https://www.xbox.com/en-US/xbox-game-pass/games"
   },
-  "updated_at": "2026-12-24T02:06:03.928517+00:00",
+  "updated_at": "2026-12-24T02:12:31.870433+00:00",
   "service_counts": {
     "essential": 118,
     "pc": 575,
     "premium": 514,
     "ultimate": 777,
-    "ea_play": 148,
-    "ubisoft_classics": 76
+    "ea_play": 98,
+    "ubisoft_classics": 63
   },
   "genre_counts": {
     "essential": {
@@ -185,58 +185,55 @@
       "Tools": 1
     },
     "ea_play": {
-      "Third-Person": 57,
-      "Shooter": 42,
-      "Adventure": 41,
-      "First-Person": 32,
-      "Simulator": 28,
-      "Strategy": 24,
-      "Isometric": 23,
-      "Role-Playing": 20,
-      "Puzzle": 18,
-      "Sport": 18,
-      "Racing": 15,
-      "Sports": 14,
+      "Third-Person": 48,
+      "Adventure": 34,
+      "First-Person": 29,
+      "Shooter": 29,
+      "Simulator": 19,
+      "Sport": 17,
+      "Puzzle": 16,
+      "Racing": 14,
+      "Sports": 12,
       "Arcade": 10,
-      "Side-View": 9,
-      "Simulation": 9,
-      "Action & adventure": 8,
-      "Platform": 8,
-      "Real-Time Strategy": 8,
-      "Role playing": 7,
-      "Tactical": 6,
+      "Isometric": 10,
+      "Role-Playing": 10,
+      "Strategy": 10,
+      "Side-View": 8,
+      "Action & adventure": 7,
+      "Platform": 7,
+      "Simulation": 5,
+      "Tactical": 5,
       "Indie": 4,
-      "Racing & flying": 4,
       "Virtual Reality": 4,
       "Fighting": 3,
-      "Family & kids": 2,
       "Hack and Slash": 2,
-      "Other": 1,
-      "Turn-Based Strategy": 1
+      "Family & kids": 1,
+      "Real-Time Strategy": 1,
+      "Role playing": 1
     },
     "ubisoft_classics": {
-      "Adventure": 47,
-      "Third-Person": 31,
-      "Shooter": 21,
-      "Role-Playing": 17,
-      "First-Person": 16,
+      "Adventure": 42,
+      "Third-Person": 27,
+      "Shooter": 19,
+      "Role-Playing": 16,
+      "First-Person": 14,
       "Side-View": 14,
-      "Action & adventure": 11,
-      "Strategy": 11,
       "Platform": 10,
-      "Isometric": 7,
-      "Puzzle": 7,
-      "Racing": 7,
-      "Simulator": 7,
+      "Strategy": 10,
       "Arcade": 6,
+      "Isometric": 6,
+      "Puzzle": 6,
+      "Racing": 6,
+      "Simulator": 6,
+      "Action & adventure": 5,
       "Sport": 5,
       "Tactical": 5,
       "Card & Board Game": 4,
-      "Real-Time Strategy": 3,
-      "Classics": 2,
       "Indie": 2,
+      "Real-Time Strategy": 2,
       "Virtual Reality": 2,
       "Card & board": 1,
+      "Classics": 1,
       "Family & kids": 1,
       "Music": 1,
       "Quiz/Trivia": 1,
@@ -623,39 +620,21 @@
       ],
       "coming_soon": [
         {
-          "name": "Alien Deathstorm",
+          "name": "Armatus",
           "year": 2027,
-          "date_label": "TBD",
-          "date_type": "tbd"
-        },
-        {
-          "name": "Witchbrook",
-          "year": 2027,
-          "date_label": "Jan 28, 2027",
-          "date_type": "arrives"
-        },
-        {
-          "name": "Fable",
-          "year": 2027,
-          "date_label": "Feb 23, 2027",
-          "date_type": "arrives"
-        },
-        {
-          "name": "Wo Long 2: Wings of Ember",
-          "year": 2027,
-          "date_label": "Mar 4, 2027",
-          "date_type": "arrives"
-        },
-        {
-          "name": "Spyro: A Realm Beyond™",
-          "year": 2027,
-          "date_label": "Apr 2, 2027",
+          "date_label": "Jan 7, 2027",
           "date_type": "arrives"
         },
         {
           "name": "Persona 6",
           "date_label": "TBD",
           "date_type": "tbd"
+        },
+        {
+          "name": "Tropico 7",
+          "year": 2027,
+          "date_label": "Jan 28, 2027",
+          "date_type": "arrives"
         },
         {
           "name": "JOIN US",
@@ -670,15 +649,33 @@
           "date_type": "arrives"
         },
         {
-          "name": "Armatus",
+          "name": "Alien Deathstorm",
           "year": 2027,
-          "date_label": "Jan 7, 2027",
+          "date_label": "TBD",
+          "date_type": "tbd"
+        },
+        {
+          "name": "Fable",
+          "year": 2027,
+          "date_label": "Feb 23, 2027",
           "date_type": "arrives"
         },
         {
-          "name": "Nubby's Number Factory",
-          "year": 2025,
-          "date_label": "Jan 14, 2027",
+          "name": "Spyro: A Realm Beyond™",
+          "year": 2027,
+          "date_label": "Apr 2, 2027",
+          "date_type": "arrives"
+        },
+        {
+          "name": "Wo Long 2: Wings of Ember",
+          "year": 2027,
+          "date_label": "Mar 4, 2027",
+          "date_type": "arrives"
+        },
+        {
+          "name": "Witchbrook",
+          "year": 2027,
+          "date_label": "Jan 28, 2027",
           "date_type": "arrives"
         },
         {
@@ -688,9 +685,9 @@
           "date_type": "tbd"
         },
         {
-          "name": "Tropico 7",
-          "year": 2027,
-          "date_label": "Jan 28, 2027",
+          "name": "Nubby's Number Factory",
+          "year": 2025,
+          "date_label": "Jan 14, 2027",
           "date_type": "arrives"
         },
         {
@@ -4067,229 +4064,8 @@
       "upcoming_games": [
         {
           "genres": [
-            "First-Person",
-            "Shooter",
-            "Adventure"
-          ],
-          "game_modes": [
-            "Single-Player",
-            "Co-Op"
-          ],
-          "game_style": [
-            "Action",
-            "Sci-Fi"
-          ],
-          "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobtxi.jpg",
-          "screenshot_urls": [
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc12pm7.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12pm4.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12pm8.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12pm5.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12pm6.jpg"
-          ],
-          "description": "Explore a devastated off-world colony that is ravaged by a cataclysmic mega-storm and overrun by bloodthirsty aliens in Alien Deathstorm, the new sci-fi action horror FPS from Rebellion.",
-          "year": 2027,
-          "name": "Alien Deathstorm",
-          "plan_added_dates": {},
-          "leaving_dates": {},
-          "developer": "Rebellion",
-          "publisher": "Rebellion",
-          "platforms": [
-            "PC (Microsoft Windows)",
-            "Xbox Series X|S"
-          ],
-          "plan_added_date_sources": {},
-          "plan_added_date_precision": {},
-          "plan_added_date_platforms": {},
-          "essential": false,
-          "pc_game_pass": true,
-          "premium": false,
-          "ultimate": true,
-          "ea_play": false,
-          "ubisoft_classics": false,
-          "new": false,
-          "leaving": false,
-          "availability_date": "TBD",
-          "availability_date_type": "tbd"
-        },
-        {
-          "genres": [
-            "Isometric",
-            "Role-Playing",
-            "Simulator",
-            "Indie"
-          ],
-          "game_modes": [
-            "Single-Player",
-            "Multiplayer",
-            "Co-Op"
-          ],
-          "game_style": [
-            "Fantasy"
-          ],
-          "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocce4.jpg",
-          "screenshot_urls": [
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/izgkcqt4yazm0wziegfe.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/lxtibsujznw42wnuondo.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc82ye.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc82yg.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc82yf.jpg"
-          ],
-          "description": "Experience the thrills and pitfalls of school-life in Witchbrook! Discover a spellbinding isometric pixel art world full of charm and intrigue in this richly detailed magical school and town life simulator.",
-          "year": 2027,
-          "name": "Witchbrook",
-          "plan_added_dates": {
-            "pc": "Jan 28, 2027",
-            "ultimate": "Jan 28, 2027"
-          },
-          "leaving_dates": {},
-          "developer": "Chucklefish, Robotality",
-          "publisher": "Chucklefish",
-          "platforms": [
-            "PC (Microsoft Windows)",
-            "Xbox One",
-            "Xbox Series X|S",
-            "Handheld"
-          ],
-          "plan_added_date_sources": {
-            "pc": "Microsoft PassMetadataByPassProductId",
-            "ultimate": "Microsoft PassMetadataByPassProductId"
-          },
-          "plan_added_date_precision": {
-            "pc": "day",
-            "ultimate": "day"
-          },
-          "plan_added_date_platforms": {},
-          "essential": false,
-          "pc_game_pass": true,
-          "premium": false,
-          "ultimate": true,
-          "ea_play": false,
-          "ubisoft_classics": false,
-          "new": false,
-          "leaving": false,
-          "availability_date": "Jan 28, 2027",
-          "availability_date_type": "arrives"
-        },
-        {
-          "genres": [
             "Third-Person",
             "Role-Playing",
-            "Adventure"
-          ],
-          "game_modes": [
-            "Single-Player"
-          ],
-          "game_style": [
-            "Action",
-            "Fantasy",
-            "Open World"
-          ],
-          "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobc6d.jpg",
-          "screenshot_urls": [
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scsoet.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsoeu.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsoew.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsoev.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsoez.jpg"
-          ],
-          "description": "Become the Hero you want to be in an immersive open-world action-RPG where each choice shapes your journey, reputation is everything, and fairytale endings are never guaranteed.",
-          "year": 2027,
-          "name": "Fable",
-          "plan_added_dates": {
-            "pc": "Feb 23, 2027",
-            "ultimate": "Feb 23, 2027"
-          },
-          "leaving_dates": {},
-          "release_date": "February 23rd, 2027",
-          "developer": "Playground Games",
-          "publisher": "Xbox Game Studios",
-          "platforms": [
-            "Xbox Series X|S",
-            "PC (Microsoft Windows)",
-            "Handheld"
-          ],
-          "plan_added_date_sources": {
-            "pc": "Microsoft PassMetadataByPassProductId",
-            "ultimate": "Microsoft PassMetadataByPassProductId"
-          },
-          "plan_added_date_precision": {
-            "pc": "day",
-            "ultimate": "day"
-          },
-          "plan_added_date_platforms": {},
-          "essential": false,
-          "pc_game_pass": true,
-          "premium": false,
-          "ultimate": true,
-          "ea_play": false,
-          "ubisoft_classics": false,
-          "new": false,
-          "leaving": false,
-          "availability_date": "Feb 23, 2027",
-          "availability_date_type": "arrives"
-        },
-        {
-          "genres": [
-            "Third-Person",
-            "Role-Playing",
-            "Adventure"
-          ],
-          "game_modes": [
-            "Single-Player",
-            "Multiplayer",
-            "Co-Op"
-          ],
-          "game_style": [
-            "Action",
-            "Fantasy"
-          ],
-          "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocjkb.jpg",
-          "screenshot_urls": [
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc13ppk.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13ppl.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13ppm.jpg"
-          ],
-          "description": "Born from war's flames, a Phoenix ascends. In this dark fantasy Three Kingdoms action RPG from Team NINJA, players use offensive and defensive Chinese martial arts to fight back against mighty demons on the battlefields of the Three Kingdoms.",
-          "year": 2027,
-          "name": "Wo Long 2: Wings of Ember",
-          "plan_added_dates": {
-            "pc": "Mar 4, 2027",
-            "ultimate": "Mar 4, 2027"
-          },
-          "leaving_dates": {},
-          "release_date": "March 4th, 2027",
-          "developer": "KOEI TECMO GAMES",
-          "publisher": "KOEI TECMO AMERICA",
-          "platforms": [
-            "Xbox Series X|S",
-            "PC (Microsoft Windows)",
-            "Handheld"
-          ],
-          "plan_added_date_sources": {
-            "pc": "Microsoft PassMetadataByPassProductId",
-            "ultimate": "Microsoft PassMetadataByPassProductId"
-          },
-          "plan_added_date_precision": {
-            "pc": "day",
-            "ultimate": "day"
-          },
-          "plan_added_date_platforms": {},
-          "essential": false,
-          "pc_game_pass": true,
-          "premium": false,
-          "ultimate": true,
-          "ea_play": false,
-          "ubisoft_classics": false,
-          "new": false,
-          "leaving": false,
-          "availability_date": "Mar 4, 2027",
-          "availability_date_type": "arrives"
-        },
-        {
-          "genres": [
-            "Third-Person",
-            "Platform",
             "Adventure"
           ],
           "game_modes": [
@@ -4298,27 +4074,29 @@
           "game_style": [
             "Action"
           ],
-          "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxdc.jpg",
+          "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coave0.jpg",
           "screenshot_urls": [
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc13pdl.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13pdi.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13pdj.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13pdk.jpg"
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc10flm.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10flk.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10fln.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10fll.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10flj.jpg"
           ],
-          "description": "Take flight in a brand-new journey through a strange and wondrous realm. When Spyro finds himself stranded, his journey to discover a way home is interrupted by the arrival of a vicious invading force known as the Scavs.",
+          "description": "ARMATUS is a third-person roguelite shooter set in the demon-infested ruins of Paris. As the last supernatural warrior of an ancient order, armed with powerful firearms and incredible celestial powers, scour the city in search of a lost gateway to heaven - the Sunless Gate.",
           "year": 2027,
-          "name": "Spyro: A Realm Beyond™",
+          "name": "Armatus",
           "plan_added_dates": {
-            "pc": "Apr 2, 2027",
-            "ultimate": "Apr 2, 2027"
+            "pc": "Jan 7, 2027",
+            "ultimate": "Jan 7, 2027"
           },
           "leaving_dates": {},
-          "release_date": "June 7th, 2026",
-          "developer": null,
-          "publisher": "Activision Publishing Inc.",
+          "release_date": "January 7th, 2027",
+          "developer": "Counterplay Games",
+          "publisher": "Fictions",
           "platforms": [
             "Xbox Series X|S",
-            "PC (Microsoft Windows)"
+            "PC (Microsoft Windows)",
+            "Handheld"
           ],
           "plan_added_date_sources": {
             "pc": "Microsoft PassMetadataByPassProductId",
@@ -4337,7 +4115,7 @@
           "ubisoft_classics": false,
           "new": false,
           "leaving": false,
-          "availability_date": "Apr 2, 2027",
+          "availability_date": "Jan 7, 2027",
           "availability_date_type": "arrives"
         },
         {
@@ -4386,6 +4164,61 @@
           "leaving": false,
           "availability_date": "TBD",
           "availability_date_type": "tbd"
+        },
+        {
+          "genres": [
+            "Isometric",
+            "Simulator",
+            "Strategy"
+          ],
+          "game_modes": [
+            "Single-Player"
+          ],
+          "game_style": [
+            "Comedy"
+          ],
+          "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coab61.jpg",
+          "screenshot_urls": [
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scymzl.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scymzm.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scymzn.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scymzo.jpg"
+          ],
+          "description": "Get rich or die trying! In Tropico 7, you step into El Presidente’s shiny boots again to build your island nation and – literally – move mountains. As glorious leader you guide your loyal citizens (and your Swiss Bank Account) through the ages toward untold prosperity.",
+          "year": 2027,
+          "name": "Tropico 7",
+          "plan_added_dates": {
+            "pc": "Jan 28, 2027",
+            "ultimate": "Jan 28, 2027"
+          },
+          "leaving_dates": {},
+          "release_date": "January 28th, 2027",
+          "developer": "Gaming Minds Studios",
+          "publisher": "Kalypso Media",
+          "platforms": [
+            "Xbox Series X|S",
+            "PC (Microsoft Windows)",
+            "Handheld"
+          ],
+          "plan_added_date_sources": {
+            "pc": "Microsoft PassMetadataByPassProductId",
+            "ultimate": "Microsoft PassMetadataByPassProductId"
+          },
+          "plan_added_date_precision": {
+            "pc": "day",
+            "ultimate": "day"
+          },
+          "plan_added_date_platforms": {},
+          "essential": false,
+          "pc_game_pass": true,
+          "premium": false,
+          "ultimate": true,
+          "ea_play": false,
+          "ubisoft_classics": false,
+          "new": false,
+          "leaving": false,
+          "availability_date": "Jan 28, 2027",
+          "availability_date_type": "arrives"
         },
         {
           "genres": [
@@ -4491,6 +4324,53 @@
         },
         {
           "genres": [
+            "First-Person",
+            "Shooter",
+            "Adventure"
+          ],
+          "game_modes": [
+            "Single-Player",
+            "Co-Op"
+          ],
+          "game_style": [
+            "Action",
+            "Sci-Fi"
+          ],
+          "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobtxi.jpg",
+          "screenshot_urls": [
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc12pm7.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12pm4.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12pm8.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12pm5.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12pm6.jpg"
+          ],
+          "description": "Explore a devastated off-world colony that is ravaged by a cataclysmic mega-storm and overrun by bloodthirsty aliens in Alien Deathstorm, the new sci-fi action horror FPS from Rebellion.",
+          "year": 2027,
+          "name": "Alien Deathstorm",
+          "plan_added_dates": {},
+          "leaving_dates": {},
+          "developer": "Rebellion",
+          "publisher": "Rebellion",
+          "platforms": [
+            "PC (Microsoft Windows)",
+            "Xbox Series X|S"
+          ],
+          "plan_added_date_sources": {},
+          "plan_added_date_precision": {},
+          "plan_added_date_platforms": {},
+          "essential": false,
+          "pc_game_pass": true,
+          "premium": false,
+          "ultimate": true,
+          "ea_play": false,
+          "ubisoft_classics": false,
+          "new": false,
+          "leaving": false,
+          "availability_date": "TBD",
+          "availability_date_type": "tbd"
+        },
+        {
+          "genres": [
             "Third-Person",
             "Role-Playing",
             "Adventure"
@@ -4499,27 +4379,29 @@
             "Single-Player"
           ],
           "game_style": [
-            "Action"
+            "Action",
+            "Fantasy",
+            "Open World"
           ],
-          "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coave0.jpg",
+          "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobc6d.jpg",
           "screenshot_urls": [
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc10flm.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10flk.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10fln.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10fll.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10flj.jpg"
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scsoet.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsoeu.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsoew.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsoev.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsoez.jpg"
           ],
-          "description": "ARMATUS is a third-person roguelite shooter set in the demon-infested ruins of Paris. As the last supernatural warrior of an ancient order, armed with powerful firearms and incredible celestial powers, scour the city in search of a lost gateway to heaven - the Sunless Gate.",
+          "description": "Become the Hero you want to be in an immersive open-world action-RPG where each choice shapes your journey, reputation is everything, and fairytale endings are never guaranteed.",
           "year": 2027,
-          "name": "Armatus",
+          "name": "Fable",
           "plan_added_dates": {
-            "pc": "Jan 7, 2027",
-            "ultimate": "Jan 7, 2027"
+            "pc": "Feb 23, 2027",
+            "ultimate": "Feb 23, 2027"
           },
           "leaving_dates": {},
-          "release_date": "January 7th, 2027",
-          "developer": "Counterplay Games",
-          "publisher": "Fictions",
+          "release_date": "February 23rd, 2027",
+          "developer": "Playground Games",
+          "publisher": "Xbox Game Studios",
           "platforms": [
             "Xbox Series X|S",
             "PC (Microsoft Windows)",
@@ -4542,8 +4424,226 @@
           "ubisoft_classics": false,
           "new": false,
           "leaving": false,
-          "availability_date": "Jan 7, 2027",
+          "availability_date": "Feb 23, 2027",
           "availability_date_type": "arrives"
+        },
+        {
+          "genres": [
+            "Third-Person",
+            "Platform",
+            "Adventure"
+          ],
+          "game_modes": [
+            "Single-Player"
+          ],
+          "game_style": [
+            "Action"
+          ],
+          "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxdc.jpg",
+          "screenshot_urls": [
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc13pdl.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13pdi.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13pdj.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13pdk.jpg"
+          ],
+          "description": "Take flight in a brand-new journey through a strange and wondrous realm. When Spyro finds himself stranded, his journey to discover a way home is interrupted by the arrival of a vicious invading force known as the Scavs.",
+          "year": 2027,
+          "name": "Spyro: A Realm Beyond™",
+          "plan_added_dates": {
+            "pc": "Apr 2, 2027",
+            "ultimate": "Apr 2, 2027"
+          },
+          "leaving_dates": {},
+          "release_date": "June 7th, 2026",
+          "developer": null,
+          "publisher": "Activision Publishing Inc.",
+          "platforms": [
+            "Xbox Series X|S",
+            "PC (Microsoft Windows)"
+          ],
+          "plan_added_date_sources": {
+            "pc": "Microsoft PassMetadataByPassProductId",
+            "ultimate": "Microsoft PassMetadataByPassProductId"
+          },
+          "plan_added_date_precision": {
+            "pc": "day",
+            "ultimate": "day"
+          },
+          "plan_added_date_platforms": {},
+          "essential": false,
+          "pc_game_pass": true,
+          "premium": false,
+          "ultimate": true,
+          "ea_play": false,
+          "ubisoft_classics": false,
+          "new": false,
+          "leaving": false,
+          "availability_date": "Apr 2, 2027",
+          "availability_date_type": "arrives"
+        },
+        {
+          "genres": [
+            "Third-Person",
+            "Role-Playing",
+            "Adventure"
+          ],
+          "game_modes": [
+            "Single-Player",
+            "Multiplayer",
+            "Co-Op"
+          ],
+          "game_style": [
+            "Action",
+            "Fantasy"
+          ],
+          "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocjkb.jpg",
+          "screenshot_urls": [
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc13ppk.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13ppl.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13ppm.jpg"
+          ],
+          "description": "Born from war's flames, a Phoenix ascends. In this dark fantasy Three Kingdoms action RPG from Team NINJA, players use offensive and defensive Chinese martial arts to fight back against mighty demons on the battlefields of the Three Kingdoms.",
+          "year": 2027,
+          "name": "Wo Long 2: Wings of Ember",
+          "plan_added_dates": {
+            "pc": "Mar 4, 2027",
+            "ultimate": "Mar 4, 2027"
+          },
+          "leaving_dates": {},
+          "release_date": "March 4th, 2027",
+          "developer": "KOEI TECMO GAMES",
+          "publisher": "KOEI TECMO AMERICA",
+          "platforms": [
+            "Xbox Series X|S",
+            "PC (Microsoft Windows)",
+            "Handheld"
+          ],
+          "plan_added_date_sources": {
+            "pc": "Microsoft PassMetadataByPassProductId",
+            "ultimate": "Microsoft PassMetadataByPassProductId"
+          },
+          "plan_added_date_precision": {
+            "pc": "day",
+            "ultimate": "day"
+          },
+          "plan_added_date_platforms": {},
+          "essential": false,
+          "pc_game_pass": true,
+          "premium": false,
+          "ultimate": true,
+          "ea_play": false,
+          "ubisoft_classics": false,
+          "new": false,
+          "leaving": false,
+          "availability_date": "Mar 4, 2027",
+          "availability_date_type": "arrives"
+        },
+        {
+          "genres": [
+            "Isometric",
+            "Role-Playing",
+            "Simulator",
+            "Indie"
+          ],
+          "game_modes": [
+            "Single-Player",
+            "Multiplayer",
+            "Co-Op"
+          ],
+          "game_style": [
+            "Fantasy"
+          ],
+          "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocce4.jpg",
+          "screenshot_urls": [
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/izgkcqt4yazm0wziegfe.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/lxtibsujznw42wnuondo.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc82ye.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc82yg.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc82yf.jpg"
+          ],
+          "description": "Experience the thrills and pitfalls of school-life in Witchbrook! Discover a spellbinding isometric pixel art world full of charm and intrigue in this richly detailed magical school and town life simulator.",
+          "year": 2027,
+          "name": "Witchbrook",
+          "plan_added_dates": {
+            "pc": "Jan 28, 2027",
+            "ultimate": "Jan 28, 2027"
+          },
+          "leaving_dates": {},
+          "developer": "Chucklefish, Robotality",
+          "publisher": "Chucklefish",
+          "platforms": [
+            "Xbox One",
+            "Xbox Series X|S",
+            "PC (Microsoft Windows)",
+            "Handheld"
+          ],
+          "plan_added_date_sources": {
+            "pc": "Microsoft PassMetadataByPassProductId",
+            "ultimate": "Microsoft PassMetadataByPassProductId"
+          },
+          "plan_added_date_precision": {
+            "pc": "day",
+            "ultimate": "day"
+          },
+          "plan_added_date_platforms": {},
+          "essential": false,
+          "pc_game_pass": true,
+          "premium": false,
+          "ultimate": true,
+          "ea_play": false,
+          "ubisoft_classics": false,
+          "new": false,
+          "leaving": false,
+          "availability_date": "Jan 28, 2027",
+          "availability_date_type": "arrives"
+        },
+        {
+          "genres": [
+            "Third-Person",
+            "Shooter",
+            "Role-Playing",
+            "Adventure"
+          ],
+          "game_modes": [
+            "Single-Player"
+          ],
+          "game_style": [
+            "Action",
+            "Sci-Fi"
+          ],
+          "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9xoa.jpg",
+          "screenshot_urls": [
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scxaf7.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxaf8.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxaez.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxaf0.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxaf1.jpg"
+          ],
+          "description": "The Expanse: Osiris Reborn is a third-person Action RPG set in The Expanse universe. You’re no hero — just a merc caught in the wrong place at the wrong time, trying to hold your crew together and keep the ship up and running. Your choices will shape your story.",
+          "year": 2027,
+          "name": "The Expanse: Osiris Reborn",
+          "plan_added_dates": {},
+          "leaving_dates": {},
+          "developer": "Owlcat Games",
+          "publisher": "Owlcat Games",
+          "platforms": [
+            "Xbox One",
+            "Xbox Series X|S",
+            "PC (Microsoft Windows)"
+          ],
+          "plan_added_date_sources": {},
+          "plan_added_date_precision": {},
+          "plan_added_date_platforms": {},
+          "essential": false,
+          "pc_game_pass": true,
+          "premium": false,
+          "ultimate": true,
+          "ea_play": false,
+          "ubisoft_classics": false,
+          "new": false,
+          "leaving": false,
+          "availability_date": "TBD",
+          "availability_date_type": "tbd"
         },
         {
           "genres": [
@@ -4605,109 +4705,6 @@
           "new": false,
           "leaving": false,
           "availability_date": "Jan 14, 2027",
-          "availability_date_type": "arrives"
-        },
-        {
-          "genres": [
-            "Third-Person",
-            "Shooter",
-            "Role-Playing",
-            "Adventure"
-          ],
-          "game_modes": [
-            "Single-Player"
-          ],
-          "game_style": [
-            "Action",
-            "Sci-Fi"
-          ],
-          "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9xoa.jpg",
-          "screenshot_urls": [
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scxaf7.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxaf8.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxaez.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxaf0.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxaf1.jpg"
-          ],
-          "description": "The Expanse: Osiris Reborn is a third-person Action RPG set in The Expanse universe. You’re no hero — just a merc caught in the wrong place at the wrong time, trying to hold your crew together and keep the ship up and running. Your choices will shape your story.",
-          "year": 2027,
-          "name": "The Expanse: Osiris Reborn",
-          "plan_added_dates": {},
-          "leaving_dates": {},
-          "developer": "Owlcat Games",
-          "publisher": "Owlcat Games",
-          "platforms": [
-            "Xbox One",
-            "Xbox Series X|S",
-            "PC (Microsoft Windows)"
-          ],
-          "plan_added_date_sources": {},
-          "plan_added_date_precision": {},
-          "plan_added_date_platforms": {},
-          "essential": false,
-          "pc_game_pass": true,
-          "premium": false,
-          "ultimate": true,
-          "ea_play": false,
-          "ubisoft_classics": false,
-          "new": false,
-          "leaving": false,
-          "availability_date": "TBD",
-          "availability_date_type": "tbd"
-        },
-        {
-          "genres": [
-            "Isometric",
-            "Simulator",
-            "Strategy"
-          ],
-          "game_modes": [
-            "Single-Player"
-          ],
-          "game_style": [
-            "Comedy"
-          ],
-          "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coab61.jpg",
-          "screenshot_urls": [
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scymzl.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scymzm.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scymzn.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scymzo.jpg"
-          ],
-          "description": "Get rich or die trying! In Tropico 7, you step into El Presidente’s shiny boots again to build your island nation and – literally – move mountains. As glorious leader you guide your loyal citizens (and your Swiss Bank Account) through the ages toward untold prosperity.",
-          "year": 2027,
-          "name": "Tropico 7",
-          "plan_added_dates": {
-            "pc": "Jan 28, 2027",
-            "ultimate": "Jan 28, 2027"
-          },
-          "leaving_dates": {},
-          "release_date": "January 28th, 2027",
-          "developer": "Gaming Minds Studios",
-          "publisher": "Kalypso Media",
-          "platforms": [
-            "Xbox Series X|S",
-            "PC (Microsoft Windows)",
-            "Handheld"
-          ],
-          "plan_added_date_sources": {
-            "pc": "Microsoft PassMetadataByPassProductId",
-            "ultimate": "Microsoft PassMetadataByPassProductId"
-          },
-          "plan_added_date_precision": {
-            "pc": "day",
-            "ultimate": "day"
-          },
-          "plan_added_date_platforms": {},
-          "essential": false,
-          "pc_game_pass": true,
-          "premium": false,
-          "ultimate": true,
-          "ea_play": false,
-          "ubisoft_classics": false,
-          "new": false,
-          "leaving": false,
-          "availability_date": "Jan 28, 2027",
           "availability_date_type": "arrives"
         },
         {
@@ -7171,9 +7168,9 @@
       "leaving_plan_order": {},
       "leaving_dates": {},
       "platforms": [
-        "PC (Microsoft Windows)",
         "Xbox One",
         "Xbox Series X|S",
+        "PC (Microsoft Windows)",
         "Cloud Gaming"
       ],
       "essential": false,
@@ -7916,20 +7913,17 @@
       "plan_added_dates": {
         "pc": "May 01, 2025",
         "premium": "May 01, 2025",
-        "ultimate": "May 01, 2025",
-        "ubisoft_classics": "May 01, 2025"
+        "ultimate": "May 01, 2025"
       },
       "plan_added_date_sources": {
         "pc": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/",
         "premium": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/",
-        "ultimate": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/",
-        "ubisoft_classics": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/"
+        "ultimate": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/"
       },
       "plan_added_date_precision": {
         "pc": "day",
         "premium": "day",
-        "ultimate": "day",
-        "ubisoft_classics": "day"
+        "ultimate": "day"
       },
       "plan_added_date_platforms": {
         "pc": {
@@ -7942,10 +7936,6 @@
         "ultimate": {
           "pc": "May 01, 2025",
           "xbox_series": "May 01, 2025"
-        },
-        "ubisoft_classics": {
-          "pc": "May 01, 2025",
-          "xbox_series": "May 01, 2025"
         }
       },
       "name": "Anno 1800™",
@@ -7953,8 +7943,7 @@
       "plans": [
         "pc",
         "premium",
-        "ultimate",
-        "ubisoft_classics"
+        "ultimate"
       ],
       "new_plans": [],
       "leaving_plans": [],
@@ -7969,7 +7958,7 @@
       "premium": true,
       "ultimate": true,
       "ea_play": false,
-      "ubisoft_classics": true,
+      "ubisoft_classics": false,
       "new": false,
       "leaving": false
     },
@@ -9023,8 +9012,7 @@
       "url": "https://www.xbox.com/en-US/games/store/assassin-s-creed-2/9NN1M88HL5M6",
       "plans": [
         "pc",
-        "ultimate",
-        "ubisoft_classics"
+        "ultimate"
       ],
       "new_plans": [],
       "leaving_plans": [],
@@ -9032,8 +9020,7 @@
       "leaving_plan_order": {},
       "plan_added_dates": {
         "pc": "Oct 1, 2025",
-        "ultimate": "Oct 1, 2025",
-        "ubisoft_classics": "Oct 1, 2025"
+        "ultimate": "Oct 1, 2025"
       },
       "leaving_dates": {},
       "release_date": "March 1st, 2010",
@@ -9061,13 +9048,11 @@
       ],
       "plan_added_date_sources": {
         "pc": "Microsoft PassMetadataByPassProductId",
-        "ultimate": "Microsoft PassMetadataByPassProductId",
-        "ubisoft_classics": "Microsoft PassMetadataByPassProductId"
+        "ultimate": "Microsoft PassMetadataByPassProductId"
       },
       "plan_added_date_precision": {
         "pc": "day",
-        "ultimate": "day",
-        "ubisoft_classics": "day"
+        "ultimate": "day"
       },
       "plan_added_date_platforms": {},
       "game_modes": [],
@@ -9077,7 +9062,7 @@
       "premium": false,
       "ultimate": true,
       "ea_play": false,
-      "ubisoft_classics": true,
+      "ubisoft_classics": false,
       "new": false,
       "leaving": false
     },
@@ -9125,14 +9110,12 @@
       "description": "Assassin's Creed Brotherhood is an action-adventure game set in Rome, where Master Assassin Ezio Auditore takes on the Templar Order. Players recruit and command a Brotherhood of Assassins to dismantle the corrupt powers entrenched in the city. The game combines stealth, combat, and leadership as Ezio rallies allies to fight alongside him...",
       "year": 2010,
       "plan_added_dates": {
-        "ultimate": "Oct 1, 2025",
-        "ubisoft_classics": "Oct 1, 2025"
+        "ultimate": "Oct 1, 2025"
       },
       "name": "Assassin's Creed Brotherhood",
       "url": "https://gamescriptions.com/game/113",
       "plans": [
-        "ultimate",
-        "ubisoft_classics"
+        "ultimate"
       ],
       "new_plans": [],
       "leaving_plans": [],
@@ -9144,12 +9127,10 @@
         "Handheld"
       ],
       "plan_added_date_sources": {
-        "ultimate": "Microsoft PassMetadataByPassProductId",
-        "ubisoft_classics": "Microsoft PassMetadataByPassProductId"
+        "ultimate": "Microsoft PassMetadataByPassProductId"
       },
       "plan_added_date_precision": {
-        "ultimate": "day",
-        "ubisoft_classics": "day"
+        "ultimate": "day"
       },
       "plan_added_date_platforms": {},
       "essential": false,
@@ -9157,7 +9138,7 @@
       "premium": false,
       "ultimate": true,
       "ea_play": false,
-      "ubisoft_classics": true,
+      "ubisoft_classics": false,
       "new": false,
       "leaving": false
     },
@@ -9222,16 +9203,14 @@
       "name": "Assassin's Creed Freedom Cry - Standalone",
       "url": "https://www.xbox.com/en-US/games/store/assassin-s-creed-freedom-cry-standalone/9MZ1GSWX2G53",
       "plans": [
-        "ultimate",
-        "ubisoft_classics"
+        "ultimate"
       ],
       "new_plans": [],
       "leaving_plans": [],
       "new_plan_order": {},
       "leaving_plan_order": {},
       "plan_added_dates": {
-        "ultimate": "Oct 1, 2025",
-        "ubisoft_classics": "Oct 1, 2025"
+        "ultimate": "Oct 1, 2025"
       },
       "leaving_dates": {},
       "release_date": "December 17th, 2013",
@@ -9255,12 +9234,10 @@
         "PC (Microsoft Windows)"
       ],
       "plan_added_date_sources": {
-        "ultimate": "Microsoft PassMetadataByPassProductId",
-        "ubisoft_classics": "Microsoft PassMetadataByPassProductId"
+        "ultimate": "Microsoft PassMetadataByPassProductId"
       },
       "plan_added_date_precision": {
-        "ultimate": "day",
-        "ubisoft_classics": "day"
+        "ultimate": "day"
       },
       "plan_added_date_platforms": {},
       "game_modes": [],
@@ -9270,7 +9247,7 @@
       "premium": false,
       "ultimate": true,
       "ea_play": false,
-      "ubisoft_classics": true,
+      "ubisoft_classics": false,
       "new": false,
       "leaving": false
     },
@@ -9502,14 +9479,12 @@
       "description": "Assassin's Creed Revelations is a third-person action-adventure stealth game set primarily in Constantinople during the rise of the Ottoman Empire. Players control an aging Ezio Auditore as he searches for five keys to unlock a library built by Altair, while also playing brief flashback sequences as Altair and first-person platforming sec...",
       "year": 2011,
       "plan_added_dates": {
-        "ultimate": "Oct 1, 2025",
-        "ubisoft_classics": "Oct 1, 2025"
+        "ultimate": "Oct 1, 2025"
       },
       "name": "Assassin's Creed Revelations",
       "url": "https://gamescriptions.com/game/537",
       "plans": [
-        "ultimate",
-        "ubisoft_classics"
+        "ultimate"
       ],
       "new_plans": [],
       "leaving_plans": [],
@@ -9520,12 +9495,10 @@
         "PC (Microsoft Windows)"
       ],
       "plan_added_date_sources": {
-        "ultimate": "Microsoft PassMetadataByPassProductId",
-        "ubisoft_classics": "Microsoft PassMetadataByPassProductId"
+        "ultimate": "Microsoft PassMetadataByPassProductId"
       },
       "plan_added_date_precision": {
-        "ultimate": "day",
-        "ubisoft_classics": "day"
+        "ultimate": "day"
       },
       "plan_added_date_platforms": {},
       "essential": false,
@@ -9533,7 +9506,7 @@
       "premium": false,
       "ultimate": true,
       "ea_play": false,
-      "ubisoft_classics": true,
+      "ubisoft_classics": false,
       "new": false,
       "leaving": false
     },
@@ -9578,14 +9551,12 @@
       "description": "Assassin's Creed Rogue is a 2014 action-adventure video game developed by Ubisoft Sofia and published by Ubisoft. It is the seventh major installment in the Assassin's Creed series, and is set between 2012's Assassin's Creed III and 2013's Assassin's Creed IV: Black Flag. It also has ties to Assassin's Creed Unity, which was released on t...",
       "year": 2014,
       "plan_added_dates": {
-        "ultimate": "Oct 1, 2025",
-        "ubisoft_classics": "Oct 1, 2025"
+        "ultimate": "Oct 1, 2025"
       },
       "name": "Assassin's Creed Rogue",
       "url": "https://gamescriptions.com/game/7570",
       "plans": [
-        "ultimate",
-        "ubisoft_classics"
+        "ultimate"
       ],
       "new_plans": [],
       "leaving_plans": [],
@@ -9596,12 +9567,10 @@
         "PC (Microsoft Windows)"
       ],
       "plan_added_date_sources": {
-        "ultimate": "Microsoft PassMetadataByPassProductId",
-        "ubisoft_classics": "Microsoft PassMetadataByPassProductId"
+        "ultimate": "Microsoft PassMetadataByPassProductId"
       },
       "plan_added_date_precision": {
-        "ultimate": "day",
-        "ubisoft_classics": "day"
+        "ultimate": "day"
       },
       "plan_added_date_platforms": {},
       "essential": false,
@@ -9609,7 +9578,7 @@
       "premium": false,
       "ultimate": true,
       "ea_play": false,
-      "ubisoft_classics": true,
+      "ubisoft_classics": false,
       "new": false,
       "leaving": false
     },
@@ -10378,8 +10347,7 @@
       "url": "https://www.xbox.com/en-US/games/store/assassin-s-creed-iv-black-flag-gold-edition/9NVZ03XT8S2P",
       "plans": [
         "pc",
-        "ultimate",
-        "ubisoft_classics"
+        "ultimate"
       ],
       "new_plans": [],
       "leaving_plans": [],
@@ -10387,8 +10355,7 @@
       "leaving_plan_order": {},
       "plan_added_dates": {
         "pc": "Oct 1, 2025",
-        "ultimate": "Oct 1, 2025",
-        "ubisoft_classics": "Jul 21, 2026"
+        "ultimate": "Oct 1, 2025"
       },
       "leaving_dates": {},
       "release_date": "July 21st, 2026",
@@ -10413,13 +10380,11 @@
       ],
       "plan_added_date_sources": {
         "pc": "Microsoft PassMetadataByPassProductId",
-        "ultimate": "Microsoft PassMetadataByPassProductId",
-        "ubisoft_classics": "Microsoft PassMetadataByPassProductId"
+        "ultimate": "Microsoft PassMetadataByPassProductId"
       },
       "plan_added_date_precision": {
         "pc": "day",
-        "ultimate": "day",
-        "ubisoft_classics": "day"
+        "ultimate": "day"
       },
       "plan_added_date_platforms": {},
       "game_modes": [],
@@ -10429,7 +10394,7 @@
       "premium": false,
       "ultimate": true,
       "ea_play": false,
-      "ubisoft_classics": true,
+      "ubisoft_classics": false,
       "new": false,
       "leaving": false
     },
@@ -11512,8 +11477,7 @@
       "url": "https://www.xbox.com/en-US/games/store/battlefield-3-premium-edition/9N8D2CG0K9LL",
       "plans": [
         "pc",
-        "ultimate",
-        "ea_play"
+        "ultimate"
       ],
       "new_plans": [],
       "leaving_plans": [],
@@ -11555,7 +11519,7 @@
       "pc_game_pass": true,
       "premium": false,
       "ultimate": true,
-      "ea_play": true,
+      "ea_play": false,
       "ubisoft_classics": false,
       "new": false,
       "leaving": false
@@ -11717,8 +11681,7 @@
       "url": "https://www.xbox.com/en-US/games/store/battlefield-4-premium-edition/9NPSWGMTPRVW",
       "plans": [
         "pc",
-        "ultimate",
-        "ea_play"
+        "ultimate"
       ],
       "new_plans": [],
       "leaving_plans": [],
@@ -11765,7 +11728,7 @@
       "pc_game_pass": true,
       "premium": false,
       "ultimate": true,
-      "ea_play": true,
+      "ea_play": false,
       "ubisoft_classics": false,
       "new": false,
       "leaving": false
@@ -11878,18 +11841,15 @@
       "year": 2021,
       "plan_added_dates": {
         "pc": "December 2022",
-        "ultimate": "December 2022",
-        "ea_play": "December 2022"
+        "ultimate": "December 2022"
       },
       "plan_added_date_sources": {
         "pc": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/",
-        "ultimate": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/",
-        "ea_play": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/"
+        "ultimate": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/"
       },
       "plan_added_date_precision": {
         "pc": "month",
-        "ultimate": "month",
-        "ea_play": "month"
+        "ultimate": "month"
       },
       "plan_added_date_platforms": {
         "pc": {
@@ -11898,18 +11858,13 @@
         "ultimate": {
           "pc": "December 2022",
           "xbox_one": "December 2022"
-        },
-        "ea_play": {
-          "pc": "December 2022",
-          "xbox_one": "December 2022"
         }
       },
       "name": "Battlefield™ 2042",
       "url": "https://gamescriptions.com/game/125166",
       "plans": [
         "pc",
-        "ultimate",
-        "ea_play"
+        "ultimate"
       ],
       "new_plans": [],
       "leaving_plans": [],
@@ -11924,7 +11879,7 @@
       "pc_game_pass": true,
       "premium": false,
       "ultimate": true,
-      "ea_play": true,
+      "ea_play": false,
       "ubisoft_classics": false,
       "new": false,
       "leaving": false
@@ -12131,8 +12086,7 @@
       "url": "https://www.xbox.com/en-US/games/store/battlefield-6-pc/9P55XDLRJDHB",
       "plans": [
         "pc",
-        "ultimate",
-        "ea_play"
+        "ultimate"
       ],
       "new_plans": [],
       "leaving_plans": [],
@@ -12181,7 +12135,7 @@
       "pc_game_pass": true,
       "premium": false,
       "ultimate": true,
-      "ea_play": true,
+      "ea_play": false,
       "ubisoft_classics": false,
       "new": false,
       "leaving": false
@@ -12266,8 +12220,7 @@
       "url": "https://www.xbox.com/en-US/games/store/battlefield-hardline-ultimate-edition/9N40901WDQJD",
       "plans": [
         "pc",
-        "ultimate",
-        "ea_play"
+        "ultimate"
       ],
       "new_plans": [],
       "leaving_plans": [],
@@ -12313,7 +12266,7 @@
       "pc_game_pass": true,
       "premium": false,
       "ultimate": true,
-      "ea_play": true,
+      "ea_play": false,
       "ubisoft_classics": false,
       "new": false,
       "leaving": false
@@ -12399,8 +12352,7 @@
       "url": "https://www.xbox.com/en-US/games/store/battlefield-v-year-2-edition/9PDH3TB5548T",
       "plans": [
         "pc",
-        "ultimate",
-        "ea_play"
+        "ultimate"
       ],
       "new_plans": [],
       "leaving_plans": [],
@@ -12451,7 +12403,7 @@
       "pc_game_pass": true,
       "premium": false,
       "ultimate": true,
-      "ea_play": true,
+      "ea_play": false,
       "ubisoft_classics": false,
       "new": false,
       "leaving": false
@@ -15961,8 +15913,8 @@
       "leaving_plan_order": {},
       "leaving_dates": {},
       "platforms": [
-        "PC (Microsoft Windows)",
         "Xbox Series X|S",
+        "PC (Microsoft Windows)",
         "Cloud Gaming"
       ],
       "essential": true,
@@ -17023,8 +16975,7 @@
       "url": "https://gamescriptions.com/game/112104",
       "plans": [
         "pc",
-        "ultimate",
-        "ea_play"
+        "ultimate"
       ],
       "new_plans": [],
       "leaving_plans": [],
@@ -17047,7 +16998,7 @@
       "pc_game_pass": true,
       "premium": false,
       "ultimate": true,
-      "ea_play": true,
+      "ea_play": false,
       "ubisoft_classics": false,
       "new": false,
       "leaving": false
@@ -18882,8 +18833,7 @@
       "url": "https://www.xbox.com/en-US/games/store/crysis-2-maximum-edition/9P1D3TD1KHLR",
       "plans": [
         "pc",
-        "ultimate",
-        "ea_play"
+        "ultimate"
       ],
       "new_plans": [],
       "leaving_plans": [],
@@ -18924,7 +18874,7 @@
       "pc_game_pass": true,
       "premium": false,
       "ultimate": true,
-      "ea_play": true,
+      "ea_play": false,
       "ubisoft_classics": false,
       "new": false,
       "leaving": false
@@ -23204,8 +23154,7 @@
       "url": "https://gamescriptions.com/game/78",
       "plans": [
         "pc",
-        "ultimate",
-        "ea_play"
+        "ultimate"
       ],
       "new_plans": [],
       "leaving_plans": [],
@@ -23228,7 +23177,7 @@
       "pc_game_pass": true,
       "premium": false,
       "ultimate": true,
-      "ea_play": true,
+      "ea_play": false,
       "ubisoft_classics": false,
       "new": false,
       "leaving": false
@@ -23328,8 +23277,7 @@
       "url": "https://www.xbox.com/en-US/games/store/dragon-age-inquisition-game-of-the-year-edition/9MWLS68W1P7Q",
       "plans": [
         "pc",
-        "ultimate",
-        "ea_play"
+        "ultimate"
       ],
       "new_plans": [],
       "leaving_plans": [],
@@ -23380,7 +23328,7 @@
       "pc_game_pass": true,
       "premium": false,
       "ultimate": true,
-      "ea_play": true,
+      "ea_play": false,
       "ubisoft_classics": false,
       "new": false,
       "leaving": false
@@ -23390,8 +23338,7 @@
       "url": "https://www.xbox.com/en-US/games/store/dragon-age-origins-ultimate-edition/9MWQ083Z7L4F",
       "plans": [
         "pc",
-        "ultimate",
-        "ea_play"
+        "ultimate"
       ],
       "new_plans": [],
       "leaving_plans": [],
@@ -23440,7 +23387,7 @@
       "pc_game_pass": true,
       "premium": false,
       "ultimate": true,
-      "ea_play": true,
+      "ea_play": false,
       "ubisoft_classics": false,
       "new": false,
       "leaving": false
@@ -23535,8 +23482,7 @@
       "url": "https://www.xbox.com/en-US/games/store/dragon-age-the-veilguard-pc/9NHCW3R1JB1C",
       "plans": [
         "pc",
-        "ultimate",
-        "ea_play"
+        "ultimate"
       ],
       "new_plans": [],
       "leaving_plans": [],
@@ -23588,7 +23534,7 @@
       "pc_game_pass": true,
       "premium": false,
       "ultimate": true,
-      "ea_play": true,
+      "ea_play": false,
       "ubisoft_classics": false,
       "new": false,
       "leaving": false
@@ -23968,8 +23914,7 @@
       "url": "https://gamescriptions.com/game/35",
       "plans": [
         "pc",
-        "ultimate",
-        "ea_play"
+        "ultimate"
       ],
       "new_plans": [],
       "leaving_plans": [],
@@ -23992,7 +23937,7 @@
       "pc_game_pass": true,
       "premium": false,
       "ultimate": true,
-      "ea_play": true,
+      "ea_play": false,
       "ubisoft_classics": false,
       "new": false,
       "leaving": false
@@ -24043,8 +23988,7 @@
       "url": "https://gamescriptions.com/game/36",
       "plans": [
         "pc",
-        "ultimate",
-        "ea_play"
+        "ultimate"
       ],
       "new_plans": [],
       "leaving_plans": [],
@@ -24067,7 +24011,7 @@
       "pc_game_pass": true,
       "premium": false,
       "ultimate": true,
-      "ea_play": true,
+      "ea_play": false,
       "ubisoft_classics": false,
       "new": false,
       "leaving": false
@@ -24077,8 +24021,7 @@
       "url": "https://www.xbox.com/en-US/games/store/ea-sports-fc-25-pc/9P8RC7S4NRQ3",
       "plans": [
         "pc",
-        "ultimate",
-        "ea_play"
+        "ultimate"
       ],
       "new_plans": [],
       "leaving_plans": [],
@@ -24128,7 +24071,7 @@
       "pc_game_pass": true,
       "premium": false,
       "ultimate": true,
-      "ea_play": true,
+      "ea_play": false,
       "ubisoft_classics": false,
       "new": false,
       "leaving": false
@@ -24249,8 +24192,7 @@
       "url": "https://www.xbox.com/en-US/games/store/ea-sports-fc-26-pc/9N3XQQ1LHJ4X",
       "plans": [
         "pc",
-        "ultimate",
-        "ea_play"
+        "ultimate"
       ],
       "new_plans": [],
       "leaving_plans": [],
@@ -24299,7 +24241,7 @@
       "pc_game_pass": true,
       "premium": false,
       "ultimate": true,
-      "ea_play": true,
+      "ea_play": false,
       "ubisoft_classics": false,
       "new": false,
       "leaving": false
@@ -26868,8 +26810,7 @@
       "url": "https://www.xbox.com/en-US/games/store/far-cry-3/9NXWKGRHT31F",
       "plans": [
         "pc",
-        "ultimate",
-        "ubisoft_classics"
+        "ultimate"
       ],
       "new_plans": [],
       "leaving_plans": [],
@@ -26877,8 +26818,7 @@
       "leaving_plan_order": {},
       "plan_added_dates": {
         "pc": "Oct 1, 2025",
-        "ultimate": "Oct 1, 2025",
-        "ubisoft_classics": "Nov 19, 2026"
+        "ultimate": "Oct 1, 2025"
       },
       "leaving_dates": {},
       "release_date": "July 21st, 2026",
@@ -26913,13 +26853,11 @@
       ],
       "plan_added_date_sources": {
         "pc": "Microsoft PassMetadataByPassProductId",
-        "ultimate": "Microsoft PassMetadataByPassProductId",
-        "ubisoft_classics": "Microsoft PassMetadataByPassProductId"
+        "ultimate": "Microsoft PassMetadataByPassProductId"
       },
       "plan_added_date_precision": {
         "pc": "day",
-        "ultimate": "day",
-        "ubisoft_classics": "day"
+        "ultimate": "day"
       },
       "plan_added_date_platforms": {},
       "game_modes": [],
@@ -26929,7 +26867,7 @@
       "premium": false,
       "ultimate": true,
       "ea_play": false,
-      "ubisoft_classics": true,
+      "ubisoft_classics": false,
       "new": false,
       "leaving": false
     },
@@ -26937,16 +26875,14 @@
       "name": "FAR CRY 3 BLOOD DRAGON",
       "url": "https://www.xbox.com/en-US/games/store/far-cry-3-blood-dragon/9P5Z088TJQ5S",
       "plans": [
-        "ultimate",
-        "ubisoft_classics"
+        "ultimate"
       ],
       "new_plans": [],
       "leaving_plans": [],
       "new_plan_order": {},
       "leaving_plan_order": {},
       "plan_added_dates": {
-        "ultimate": "Nov 19, 2026",
-        "ubisoft_classics": "Nov 19, 2026"
+        "ultimate": "Nov 19, 2026"
       },
       "leaving_dates": {},
       "release_date": "July 21st, 2026",
@@ -26971,12 +26907,10 @@
         "PC (Microsoft Windows)"
       ],
       "plan_added_date_sources": {
-        "ultimate": "Microsoft PassMetadataByPassProductId",
-        "ubisoft_classics": "Microsoft PassMetadataByPassProductId"
+        "ultimate": "Microsoft PassMetadataByPassProductId"
       },
       "plan_added_date_precision": {
-        "ultimate": "day",
-        "ubisoft_classics": "day"
+        "ultimate": "day"
       },
       "plan_added_date_platforms": {},
       "game_modes": [],
@@ -26986,7 +26920,7 @@
       "premium": false,
       "ultimate": true,
       "ea_play": false,
-      "ubisoft_classics": true,
+      "ubisoft_classics": false,
       "new": false,
       "leaving": false
     },
@@ -27499,7 +27433,6 @@
       "description": "Dive into the gritty world of a modern-day guerrilla revolution to liberate a nation from its oppressive dictators. Welcome to Yara, a tropical paradise frozen in time. Far Cry 6 thrusts players into a modern-day guerrilla revolution.",
       "year": 2021,
       "plan_added_dates": {
-        "ubisoft_classics": "Dec 14, 2023",
         "pc": "Dec 14, 2023",
         "premium": "Dec 14, 2023",
         "ultimate": "Dec 14, 2023"
@@ -27507,14 +27440,12 @@
       "plan_added_date_sources": {
         "pc": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/",
         "premium": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/",
-        "ultimate": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/",
-        "ubisoft_classics": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/"
+        "ultimate": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/"
       },
       "plan_added_date_precision": {
         "pc": "day",
         "premium": "day",
-        "ultimate": "day",
-        "ubisoft_classics": "day"
+        "ultimate": "day"
       },
       "plan_added_date_platforms": {
         "pc": {
@@ -27527,10 +27458,6 @@
         "ultimate": {
           "pc": "Dec 14, 2023",
           "xbox_one": "Dec 14, 2023"
-        },
-        "ubisoft_classics": {
-          "pc": "Dec 14, 2023",
-          "xbox_one": "Dec 14, 2023"
         }
       },
       "name": "Far Cry® 6",
@@ -27538,8 +27465,7 @@
       "plans": [
         "pc",
         "premium",
-        "ultimate",
-        "ubisoft_classics"
+        "ultimate"
       ],
       "new_plans": [],
       "leaving_plans": [],
@@ -27554,7 +27480,7 @@
       "premium": true,
       "ultimate": true,
       "ea_play": false,
-      "ubisoft_classics": true,
+      "ubisoft_classics": false,
       "new": false,
       "leaving": false
     },
@@ -29349,8 +29275,7 @@
       "plans": [
         "pc",
         "premium",
-        "ultimate",
-        "ubisoft_classics"
+        "ultimate"
       ],
       "new_plans": [],
       "leaving_plans": [],
@@ -29359,8 +29284,7 @@
       "plan_added_dates": {
         "pc": "Jun 1, 2022",
         "premium": "Oct 1, 2025",
-        "ultimate": "Jun 1, 2022",
-        "ubisoft_classics": "Dec 3, 2026"
+        "ultimate": "Jun 1, 2022"
       },
       "leaving_dates": {},
       "release_date": "July 21st, 2026",
@@ -29385,14 +29309,12 @@
       "plan_added_date_sources": {
         "pc": "Microsoft PassMetadataByPassProductId",
         "premium": "Microsoft PassMetadataByPassProductId",
-        "ultimate": "Microsoft PassMetadataByPassProductId",
-        "ubisoft_classics": "Microsoft PassMetadataByPassProductId"
+        "ultimate": "Microsoft PassMetadataByPassProductId"
       },
       "plan_added_date_precision": {
         "pc": "day",
         "premium": "day",
-        "ultimate": "day",
-        "ubisoft_classics": "day"
+        "ultimate": "day"
       },
       "plan_added_date_platforms": {},
       "game_modes": [],
@@ -29402,7 +29324,7 @@
       "premium": true,
       "ultimate": true,
       "ea_play": false,
-      "ubisoft_classics": true,
+      "ubisoft_classics": false,
       "new": false,
       "leaving": false
     },
@@ -29602,9 +29524,9 @@
         "Racing & flying"
       ],
       "platforms": [
-        "PC (Microsoft Windows)",
         "Xbox One",
         "Xbox Series X|S",
+        "PC (Microsoft Windows)",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {
@@ -29666,8 +29588,8 @@
         "Racing & flying"
       ],
       "platforms": [
-        "Xbox Series X|S",
         "PC (Microsoft Windows)",
+        "Xbox Series X|S",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {
@@ -29868,8 +29790,8 @@
         "Sports"
       ],
       "platforms": [
-        "Xbox Series X|S",
         "PC (Microsoft Windows)",
+        "Xbox Series X|S",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {
@@ -31082,9 +31004,9 @@
       "leaving_plan_order": {},
       "leaving_dates": {},
       "platforms": [
-        "PC (Microsoft Windows)",
         "Xbox One",
         "Xbox Series X|S",
+        "PC (Microsoft Windows)",
         "Cloud Gaming"
       ],
       "essential": false,
@@ -32712,9 +32634,9 @@
       "leaving_plan_order": {},
       "leaving_dates": {},
       "platforms": [
+        "PC (Microsoft Windows)",
         "Xbox One",
         "Xbox Series X|S",
-        "PC (Microsoft Windows)",
         "Cloud Gaming"
       ],
       "essential": false,
@@ -35780,18 +35702,15 @@
       "year": 2021,
       "plan_added_dates": {
         "pc": "Nov 04, 2021",
-        "ultimate": "Nov 04, 2021",
-        "ea_play": "Nov 04, 2021"
+        "ultimate": "Nov 04, 2021"
       },
       "plan_added_date_sources": {
         "pc": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/",
-        "ultimate": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/",
-        "ea_play": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/"
+        "ultimate": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/"
       },
       "plan_added_date_precision": {
         "pc": "day",
-        "ultimate": "day",
-        "ea_play": "day"
+        "ultimate": "day"
       },
       "plan_added_date_platforms": {
         "pc": {
@@ -35800,18 +35719,13 @@
         "ultimate": {
           "pc": "Nov 04, 2021",
           "xbox_one": "Nov 04, 2021"
-        },
-        "ea_play": {
-          "pc": "Nov 04, 2021",
-          "xbox_one": "Nov 04, 2021"
         }
       },
       "name": "It Takes Two",
       "url": "https://gamescriptions.com/game/135243",
       "plans": [
         "pc",
-        "ultimate",
-        "ea_play"
+        "ultimate"
       ],
       "new_plans": [],
       "leaving_plans": [],
@@ -35826,7 +35740,7 @@
       "pc_game_pass": true,
       "premium": false,
       "ultimate": true,
-      "ea_play": true,
+      "ea_play": false,
       "ubisoft_classics": false,
       "new": false,
       "leaving": false
@@ -35932,8 +35846,7 @@
       "url": "https://gamescriptions.com/game/10",
       "plans": [
         "pc",
-        "ultimate",
-        "ea_play"
+        "ultimate"
       ],
       "new_plans": [],
       "leaving_plans": [],
@@ -35956,7 +35869,7 @@
       "pc_game_pass": true,
       "premium": false,
       "ultimate": true,
-      "ea_play": true,
+      "ea_play": false,
       "ubisoft_classics": false,
       "new": false,
       "leaving": false
@@ -38348,18 +38261,15 @@
       "year": 2024,
       "plan_added_dates": {
         "pc": "Feb 06, 2025",
-        "ultimate": "Feb 06, 2025",
-        "ea_play": "Feb 06, 2025"
+        "ultimate": "Feb 06, 2025"
       },
       "plan_added_date_sources": {
         "pc": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/",
-        "ultimate": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/",
-        "ea_play": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/"
+        "ultimate": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/"
       },
       "plan_added_date_precision": {
         "pc": "day",
-        "ultimate": "day",
-        "ea_play": "day"
+        "ultimate": "day"
       },
       "plan_added_date_platforms": {
         "pc": {
@@ -38368,18 +38278,13 @@
         "ultimate": {
           "pc": "Feb 06, 2025",
           "xbox_one": "Feb 06, 2025"
-        },
-        "ea_play": {
-          "pc": "Feb 06, 2025",
-          "xbox_one": "Feb 06, 2025"
         }
       },
       "name": "Madden NFL 25",
       "url": "https://gamescriptions.com/game/301506",
       "plans": [
         "pc",
-        "ultimate",
-        "ea_play"
+        "ultimate"
       ],
       "new_plans": [],
       "leaving_plans": [],
@@ -38394,7 +38299,7 @@
       "pc_game_pass": true,
       "premium": false,
       "ultimate": true,
-      "ea_play": true,
+      "ea_play": false,
       "ubisoft_classics": false,
       "new": false,
       "leaving": false
@@ -38704,16 +38609,14 @@
       "plan_added_dates": {
         "pc": "Mar 18, 2021",
         "premium": "Aug 20, 2024",
-        "ultimate": "Nov 30, 2017",
-        "ea_play": "Aug 29, 2024"
+        "ultimate": "Nov 30, 2017"
       },
       "name": "Mass Effect",
       "url": "https://gamescriptions.com/game/73",
       "plans": [
         "pc",
         "premium",
-        "ultimate",
-        "ea_play"
+        "ultimate"
       ],
       "new_plans": [],
       "leaving_plans": [],
@@ -38728,21 +38631,19 @@
       "plan_added_date_sources": {
         "pc": "Microsoft PassMetadataByPassProductId",
         "premium": "Microsoft PassMetadataByPassProductId",
-        "ultimate": "Microsoft PassMetadataByPassProductId",
-        "ea_play": "Microsoft PassMetadataByPassProductId"
+        "ultimate": "Microsoft PassMetadataByPassProductId"
       },
       "plan_added_date_precision": {
         "pc": "day",
         "premium": "day",
-        "ultimate": "day",
-        "ea_play": "day"
+        "ultimate": "day"
       },
       "plan_added_date_platforms": {},
       "essential": false,
       "pc_game_pass": true,
       "premium": true,
       "ultimate": true,
-      "ea_play": true,
+      "ea_play": false,
       "ubisoft_classics": false,
       "new": false,
       "leaving": false
@@ -38824,8 +38725,7 @@
       "url": "https://www.xbox.com/en-US/games/store/mass-effect-2-2010-edition/9MTP3NKHVWM6",
       "plans": [
         "pc",
-        "ultimate",
-        "ea_play"
+        "ultimate"
       ],
       "new_plans": [],
       "leaving_plans": [],
@@ -38869,7 +38769,7 @@
       "pc_game_pass": true,
       "premium": false,
       "ultimate": true,
-      "ea_play": true,
+      "ea_play": false,
       "ubisoft_classics": false,
       "new": false,
       "leaving": false
@@ -38879,8 +38779,7 @@
       "url": "https://www.xbox.com/en-US/games/store/mass-effect-3-2012-edition/9NQJCGMK9VVD",
       "plans": [
         "pc",
-        "ultimate",
-        "ea_play"
+        "ultimate"
       ],
       "new_plans": [],
       "leaving_plans": [],
@@ -38925,7 +38824,7 @@
       "pc_game_pass": true,
       "premium": false,
       "ultimate": true,
-      "ea_play": true,
+      "ea_play": false,
       "ubisoft_classics": false,
       "new": false,
       "leaving": false
@@ -39196,8 +39095,7 @@
       "url": "https://www.xbox.com/en-US/games/store/mass-effect-andromeda-deluxe-edition/9NK4NC5LFCQ7",
       "plans": [
         "pc",
-        "ultimate",
-        "ea_play"
+        "ultimate"
       ],
       "new_plans": [],
       "leaving_plans": [],
@@ -39248,7 +39146,7 @@
       "pc_game_pass": true,
       "premium": false,
       "ultimate": true,
-      "ea_play": true,
+      "ea_play": false,
       "ubisoft_classics": false,
       "new": false,
       "leaving": false
@@ -42694,8 +42592,7 @@
       "url": "https://www.xbox.com/en-US/games/store/need-for-speed-deluxe-edition/9NXLNL5JXBZJ",
       "plans": [
         "pc",
-        "ultimate",
-        "ea_play"
+        "ultimate"
       ],
       "new_plans": [],
       "leaving_plans": [],
@@ -42746,7 +42643,7 @@
       "pc_game_pass": true,
       "premium": false,
       "ultimate": true,
-      "ea_play": true,
+      "ea_play": false,
       "ubisoft_classics": false,
       "new": false,
       "leaving": false
@@ -42839,8 +42736,7 @@
       "url": "https://www.xbox.com/en-US/games/store/need-for-speed-heat-deluxe-edition/9NM857B8P3SC",
       "plans": [
         "pc",
-        "ultimate",
-        "ea_play"
+        "ultimate"
       ],
       "new_plans": [],
       "leaving_plans": [],
@@ -42891,7 +42787,7 @@
       "pc_game_pass": true,
       "premium": false,
       "ultimate": true,
-      "ea_play": true,
+      "ea_play": false,
       "ubisoft_classics": false,
       "new": false,
       "leaving": false
@@ -43038,8 +42934,7 @@
       "url": "https://gamescriptions.com/game/3193",
       "plans": [
         "pc",
-        "ultimate",
-        "ea_play"
+        "ultimate"
       ],
       "new_plans": [],
       "leaving_plans": [],
@@ -43063,7 +42958,7 @@
       "pc_game_pass": true,
       "premium": false,
       "ultimate": true,
-      "ea_play": true,
+      "ea_play": false,
       "ubisoft_classics": false,
       "new": false,
       "leaving": false
@@ -43146,8 +43041,7 @@
       "url": "https://www.xbox.com/en-US/games/store/need-for-speed-payback-deluxe-edition/9P00J6DXK9LX",
       "plans": [
         "pc",
-        "ultimate",
-        "ea_play"
+        "ultimate"
       ],
       "new_plans": [],
       "leaving_plans": [],
@@ -43198,7 +43092,7 @@
       "pc_game_pass": true,
       "premium": false,
       "ultimate": true,
-      "ea_play": true,
+      "ea_play": false,
       "ubisoft_classics": false,
       "new": false,
       "leaving": false
@@ -43208,8 +43102,7 @@
       "url": "https://www.xbox.com/en-US/games/store/need-for-speed-rivals-complete-edition/9P1CWNG8F7B5",
       "plans": [
         "pc",
-        "ultimate",
-        "ea_play"
+        "ultimate"
       ],
       "new_plans": [],
       "leaving_plans": [],
@@ -43259,7 +43152,7 @@
       "pc_game_pass": true,
       "premium": false,
       "ultimate": true,
-      "ea_play": true,
+      "ea_play": false,
       "ubisoft_classics": false,
       "new": false,
       "leaving": false
@@ -45817,8 +45710,7 @@
       "url": "https://gamescriptions.com/game/14813",
       "plans": [
         "pc",
-        "ultimate",
-        "ea_play"
+        "ultimate"
       ],
       "new_plans": [],
       "leaving_plans": [],
@@ -45833,7 +45725,7 @@
       "pc_game_pass": true,
       "premium": false,
       "ultimate": true,
-      "ea_play": true,
+      "ea_play": false,
       "ubisoft_classics": false,
       "new": false,
       "leaving": false
@@ -47033,8 +46925,7 @@
       "url": "https://www.xbox.com/en-US/games/store/plants-vs-zombies-battle-for-neighborville-deluxe-edition/9NRTXWCZ2ZJ0",
       "plans": [
         "pc",
-        "ultimate",
-        "ea_play"
+        "ultimate"
       ],
       "new_plans": [],
       "leaving_plans": [],
@@ -47080,7 +46971,7 @@
       "pc_game_pass": true,
       "premium": false,
       "ultimate": true,
-      "ea_play": true,
+      "ea_play": false,
       "ubisoft_classics": false,
       "new": false,
       "leaving": false
@@ -47090,8 +46981,7 @@
       "url": "https://www.xbox.com/en-US/games/store/plants-vs-zombies-game-of-the-year-edition/9MTNPX4WLP10",
       "plans": [
         "pc",
-        "ultimate",
-        "ea_play"
+        "ultimate"
       ],
       "new_plans": [],
       "leaving_plans": [],
@@ -47134,7 +47024,7 @@
       "pc_game_pass": true,
       "premium": false,
       "ultimate": true,
-      "ea_play": true,
+      "ea_play": false,
       "ubisoft_classics": false,
       "new": false,
       "leaving": false
@@ -47227,8 +47117,7 @@
       "url": "https://www.xbox.com/en-US/games/store/plants-vs-zombies-garden-warfare-2-deluxe-edition/9MTVHJXXF3K9",
       "plans": [
         "pc",
-        "ultimate",
-        "ea_play"
+        "ultimate"
       ],
       "new_plans": [],
       "leaving_plans": [],
@@ -47275,7 +47164,7 @@
       "pc_game_pass": true,
       "premium": false,
       "ultimate": true,
-      "ea_play": true,
+      "ea_play": false,
       "ubisoft_classics": false,
       "new": false,
       "leaving": false
@@ -47352,8 +47241,7 @@
       "url": "https://www.xbox.com/en-US/games/store/plants-vs-zombies-replanted-pc/9NGP0DJVKSFL",
       "plans": [
         "pc",
-        "ultimate",
-        "ea_play"
+        "ultimate"
       ],
       "new_plans": [
         "pc",
@@ -47403,7 +47291,7 @@
       "pc_game_pass": true,
       "premium": false,
       "ultimate": true,
-      "ea_play": true,
+      "ea_play": false,
       "ubisoft_classics": false,
       "new": true,
       "leaving": false
@@ -47547,8 +47435,7 @@
       "url": "https://gamescriptions.com/game/248",
       "plans": [
         "pc",
-        "ultimate",
-        "ea_play"
+        "ultimate"
       ],
       "new_plans": [],
       "leaving_plans": [],
@@ -47571,7 +47458,7 @@
       "pc_game_pass": true,
       "premium": false,
       "ultimate": true,
-      "ea_play": true,
+      "ea_play": false,
       "ubisoft_classics": false,
       "new": false,
       "leaving": false
@@ -47617,8 +47504,7 @@
       "url": "https://gamescriptions.com/game/8895",
       "plans": [
         "pc",
-        "ultimate",
-        "ea_play"
+        "ultimate"
       ],
       "new_plans": [],
       "leaving_plans": [],
@@ -47641,7 +47527,7 @@
       "pc_game_pass": true,
       "premium": false,
       "ultimate": true,
-      "ea_play": true,
+      "ea_play": false,
       "ubisoft_classics": false,
       "new": false,
       "leaving": false
@@ -47688,8 +47574,7 @@
       "url": "https://gamescriptions.com/game/5525",
       "plans": [
         "pc",
-        "ultimate",
-        "ea_play"
+        "ultimate"
       ],
       "new_plans": [],
       "leaving_plans": [],
@@ -47712,7 +47597,7 @@
       "pc_game_pass": true,
       "premium": false,
       "ultimate": true,
-      "ea_play": true,
+      "ea_play": false,
       "ubisoft_classics": false,
       "new": false,
       "leaving": false
@@ -50215,9 +50100,9 @@
       "leaving_plan_order": {},
       "leaving_dates": {},
       "platforms": [
-        "PC (Microsoft Windows)",
         "Xbox One",
-        "Xbox Series X|S"
+        "Xbox Series X|S",
+        "PC (Microsoft Windows)"
       ],
       "essential": false,
       "pc_game_pass": true,
@@ -50484,8 +50369,7 @@
       "plans": [
         "pc",
         "premium",
-        "ultimate",
-        "ubisoft_classics"
+        "ultimate"
       ],
       "new_plans": [],
       "leaving_plans": [],
@@ -50494,8 +50378,7 @@
       "plan_added_dates": {
         "pc": "Sep 11, 2024",
         "premium": "Oct 1, 2025",
-        "ultimate": "Sep 11, 2024",
-        "ubisoft_classics": "Dec 3, 2026"
+        "ultimate": "Sep 11, 2024"
       },
       "leaving_dates": {},
       "release_date": "July 21st, 2026",
@@ -50523,14 +50406,12 @@
       "plan_added_date_sources": {
         "pc": "Microsoft PassMetadataByPassProductId",
         "premium": "Microsoft PassMetadataByPassProductId",
-        "ultimate": "Microsoft PassMetadataByPassProductId",
-        "ubisoft_classics": "Microsoft PassMetadataByPassProductId"
+        "ultimate": "Microsoft PassMetadataByPassProductId"
       },
       "plan_added_date_precision": {
         "pc": "day",
         "premium": "day",
-        "ultimate": "day",
-        "ubisoft_classics": "day"
+        "ultimate": "day"
       },
       "plan_added_date_platforms": {},
       "game_modes": [],
@@ -50540,7 +50421,7 @@
       "premium": true,
       "ultimate": true,
       "ea_play": false,
-      "ubisoft_classics": true,
+      "ubisoft_classics": false,
       "new": false,
       "leaving": false
     },
@@ -52595,8 +52476,7 @@
       "url": "https://gamescriptions.com/game/155248",
       "plans": [
         "pc",
-        "ultimate",
-        "ea_play"
+        "ultimate"
       ],
       "new_plans": [],
       "leaving_plans": [],
@@ -52621,7 +52501,7 @@
       "pc_game_pass": true,
       "premium": false,
       "ultimate": true,
-      "ea_play": true,
+      "ea_play": false,
       "ubisoft_classics": false,
       "new": false,
       "leaving": false
@@ -52631,8 +52511,7 @@
       "url": "https://www.xbox.com/en-US/games/store/sim-city-3000-unlimited/9PMZ9LB06T8D",
       "plans": [
         "pc",
-        "ultimate",
-        "ea_play"
+        "ultimate"
       ],
       "new_plans": [],
       "leaving_plans": [],
@@ -52684,7 +52563,7 @@
       "pc_game_pass": true,
       "premium": false,
       "ultimate": true,
-      "ea_play": true,
+      "ea_play": false,
       "ubisoft_classics": false,
       "new": false,
       "leaving": false
@@ -52726,8 +52605,7 @@
       "url": "https://gamescriptions.com/game/46631",
       "plans": [
         "pc",
-        "ultimate",
-        "ea_play"
+        "ultimate"
       ],
       "new_plans": [],
       "leaving_plans": [],
@@ -52750,7 +52628,7 @@
       "pc_game_pass": true,
       "premium": false,
       "ultimate": true,
-      "ea_play": true,
+      "ea_play": false,
       "ubisoft_classics": false,
       "new": false,
       "leaving": false
@@ -52799,8 +52677,7 @@
       "url": "https://gamescriptions.com/game/27891",
       "plans": [
         "pc",
-        "ultimate",
-        "ea_play"
+        "ultimate"
       ],
       "new_plans": [],
       "leaving_plans": [],
@@ -52823,7 +52700,7 @@
       "pc_game_pass": true,
       "premium": false,
       "ultimate": true,
-      "ea_play": true,
+      "ea_play": false,
       "ubisoft_classics": false,
       "new": false,
       "leaving": false
@@ -52863,8 +52740,7 @@
       "url": "https://gamescriptions.com/game/87191",
       "plans": [
         "pc",
-        "ultimate",
-        "ea_play"
+        "ultimate"
       ],
       "new_plans": [],
       "leaving_plans": [],
@@ -52895,7 +52771,7 @@
       "pc_game_pass": true,
       "premium": false,
       "ultimate": true,
-      "ea_play": true,
+      "ea_play": false,
       "ubisoft_classics": false,
       "new": false,
       "leaving": false
@@ -54082,8 +53958,7 @@
       "url": "https://gamescriptions.com/game/1876",
       "plans": [
         "pc",
-        "ultimate",
-        "ea_play"
+        "ultimate"
       ],
       "new_plans": [],
       "leaving_plans": [],
@@ -54106,7 +53981,7 @@
       "pc_game_pass": true,
       "premium": false,
       "ultimate": true,
-      "ea_play": true,
+      "ea_play": false,
       "ubisoft_classics": false,
       "new": false,
       "leaving": false
@@ -54776,8 +54651,7 @@
       "url": "https://www.xbox.com/en-US/games/store/star-wars-battlefront-ii-celebration-edition/9MXJZGJC7BJC",
       "plans": [
         "pc",
-        "ultimate",
-        "ea_play"
+        "ultimate"
       ],
       "new_plans": [],
       "leaving_plans": [],
@@ -54828,7 +54702,7 @@
       "pc_game_pass": true,
       "premium": false,
       "ultimate": true,
-      "ea_play": true,
+      "ea_play": false,
       "ubisoft_classics": false,
       "new": false,
       "leaving": false
@@ -54838,8 +54712,7 @@
       "url": "https://www.xbox.com/en-US/games/store/star-wars-battlefront-ultimate-edition/9P5MMCTL8MFX",
       "plans": [
         "pc",
-        "ultimate",
-        "ea_play"
+        "ultimate"
       ],
       "new_plans": [],
       "leaving_plans": [],
@@ -54890,7 +54763,7 @@
       "pc_game_pass": true,
       "premium": false,
       "ultimate": true,
-      "ea_play": true,
+      "ea_play": false,
       "ubisoft_classics": false,
       "new": false,
       "leaving": false
@@ -57924,19 +57797,16 @@
       "description": "The Crew Motorfest is an open-world racing game set on scaled-down versions of the Hawaiian islands of Oahu and Maui. The third entry in The Crew series, it is structured around a festival theme with \"Playlists\" consisting of staged races, side activities, and challenges built around topics like specific car brands or motorsport disciplin...",
       "year": 2023,
       "plan_added_dates": {
-        "ubisoft_classics": "Nov 20, 2025",
         "pc": "Nov 20, 2025",
         "ultimate": "Nov 20, 2025"
       },
       "plan_added_date_sources": {
         "pc": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/",
-        "ultimate": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/",
-        "ubisoft_classics": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/"
+        "ultimate": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/"
       },
       "plan_added_date_precision": {
         "pc": "day",
-        "ultimate": "day",
-        "ubisoft_classics": "day"
+        "ultimate": "day"
       },
       "plan_added_date_platforms": {
         "pc": {
@@ -57945,18 +57815,13 @@
         "ultimate": {
           "pc": "Nov 20, 2025",
           "xbox_one": "Nov 20, 2025"
-        },
-        "ubisoft_classics": {
-          "pc": "Nov 20, 2025",
-          "xbox_one": "Nov 20, 2025"
         }
       },
       "name": "The Crew Motorfest",
       "url": "https://gamescriptions.com/game/234256",
       "plans": [
         "pc",
-        "ultimate",
-        "ubisoft_classics"
+        "ultimate"
       ],
       "new_plans": [],
       "leaving_plans": [],
@@ -57971,7 +57836,7 @@
       "premium": false,
       "ultimate": true,
       "ea_play": false,
-      "ubisoft_classics": true,
+      "ubisoft_classics": false,
       "new": false,
       "leaving": false
     },
@@ -60204,8 +60069,7 @@
       "url": "https://gamescriptions.com/game/3171",
       "plans": [
         "pc",
-        "ultimate",
-        "ea_play"
+        "ultimate"
       ],
       "new_plans": [],
       "leaving_plans": [],
@@ -60229,7 +60093,7 @@
       "pc_game_pass": true,
       "premium": false,
       "ultimate": true,
-      "ea_play": true,
+      "ea_play": false,
       "ubisoft_classics": false,
       "new": false,
       "leaving": false
@@ -60343,8 +60207,7 @@
       "url": "https://gamescriptions.com/game/329955",
       "plans": [
         "pc",
-        "ultimate",
-        "ea_play"
+        "ultimate"
       ],
       "new_plans": [],
       "leaving_plans": [],
@@ -60367,7 +60230,7 @@
       "pc_game_pass": true,
       "premium": false,
       "ultimate": true,
-      "ea_play": true,
+      "ea_play": false,
       "ubisoft_classics": false,
       "new": false,
       "leaving": false
@@ -60377,8 +60240,7 @@
       "url": "https://www.xbox.com/en-US/games/store/the-sims-3-starter-pack/9N15KXND91S0",
       "plans": [
         "pc",
-        "ultimate",
-        "ea_play"
+        "ultimate"
       ],
       "new_plans": [],
       "leaving_plans": [],
@@ -60423,7 +60285,7 @@
       "pc_game_pass": true,
       "premium": false,
       "ultimate": true,
-      "ea_play": true,
+      "ea_play": false,
       "ubisoft_classics": false,
       "new": false,
       "leaving": false
@@ -60541,8 +60403,7 @@
       "url": "https://gamescriptions.com/game/329954",
       "plans": [
         "pc",
-        "ultimate",
-        "ea_play"
+        "ultimate"
       ],
       "new_plans": [],
       "leaving_plans": [],
@@ -60565,7 +60426,7 @@
       "pc_game_pass": true,
       "premium": false,
       "ultimate": true,
-      "ea_play": true,
+      "ea_play": false,
       "ubisoft_classics": false,
       "new": false,
       "leaving": false
@@ -61578,8 +61439,7 @@
       "url": "https://www.xbox.com/en-US/games/store/titanfall-2-ultimate-edition/9NDP79SDLLLH",
       "plans": [
         "pc",
-        "ultimate",
-        "ea_play"
+        "ultimate"
       ],
       "new_plans": [],
       "leaving_plans": [],
@@ -61629,7 +61489,7 @@
       "pc_game_pass": true,
       "premium": false,
       "ultimate": true,
-      "ea_play": true,
+      "ea_play": false,
       "ubisoft_classics": false,
       "new": false,
       "leaving": false
@@ -62318,9 +62178,9 @@
         "Sports"
       ],
       "platforms": [
-        "PC (Microsoft Windows)",
         "Xbox One",
         "Xbox Series X|S",
+        "PC (Microsoft Windows)",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {
@@ -66824,18 +66684,15 @@
       "year": 2023,
       "plan_added_dates": {
         "pc": "Nov 09, 2023",
-        "ultimate": "Nov 09, 2023",
-        "ea_play": "Nov 09, 2023"
+        "ultimate": "Nov 09, 2023"
       },
       "plan_added_date_sources": {
         "pc": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/",
-        "ultimate": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/",
-        "ea_play": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/"
+        "ultimate": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/"
       },
       "plan_added_date_precision": {
         "pc": "day",
-        "ultimate": "day",
-        "ea_play": "day"
+        "ultimate": "day"
       },
       "plan_added_date_platforms": {
         "pc": {
@@ -66843,17 +66700,13 @@
         },
         "ultimate": {
           "pc": "Nov 09, 2023"
-        },
-        "ea_play": {
-          "pc": "Nov 09, 2023"
         }
       },
       "name": "WILD HEARTS™",
       "url": "https://gamescriptions.com/game/218793",
       "plans": [
         "pc",
-        "ultimate",
-        "ea_play"
+        "ultimate"
       ],
       "new_plans": [],
       "leaving_plans": [],
@@ -66868,7 +66721,7 @@
       "pc_game_pass": true,
       "premium": false,
       "ultimate": true,
-      "ea_play": true,
+      "ea_play": false,
       "ubisoft_classics": false,
       "new": false,
       "leaving": false
@@ -68305,9 +68158,9 @@
         "Action & adventure"
       ],
       "platforms": [
+        "PC (Microsoft Windows)",
         "Xbox One",
         "Xbox Series X|S",
-        "PC (Microsoft Windows)",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {
