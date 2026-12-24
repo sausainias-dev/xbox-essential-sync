@@ -1,5 +1,16 @@
 {
   "raw_product_count": 927,
+  "product_type_excluded_count": 8,
+  "product_type_excluded_sample": {
+    "BZMZ7NTDW331": "Durable",
+    "9N77PDNB7CWZ": "Durable",
+    "C1C88LBLFLPM": "Durable",
+    "BSP93M3CQ01C": "Durable",
+    "BXPMMFDPQF0G": "Durable",
+    "BRTZ2V76K66M": "Durable",
+    "9MSVGC96BBHP": "Durable",
+    "9NQT9MRSFSZ5": "Durable"
+  },
   "canonical_game_count": 788,
   "canonical_group_count": 801,
   "raw_product_to_canonical_count": 919,
@@ -8293,8 +8304,8 @@
           "XCloud"
         ],
         [
-          "PC",
           "XboxSeriesX",
+          "PC",
           "XCloud"
         ]
       ],

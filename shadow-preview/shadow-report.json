@@ -2,7 +2,7 @@
   "baseline_source": "GameScriptions",
   "candidate_source": "Microsoft Xbox Game Pass public catalog",
   "baseline_updated_at": "2026-12-22T22:42:21.527069+00:00",
-  "candidate_updated_at": "2026-12-24T01:45:15.294879+00:00",
+  "candidate_updated_at": "2026-12-24T01:46:45.525132+00:00",
   "baseline_game_count_unique": 685,
   "candidate_game_count_unique": 788,
   "unique_title_match_count": 496,
@@ -523,44 +523,44 @@
   },
   "plan_membership_mismatch_samples": {
     "pc": [
-      "Wolfenstein: The Old Blood",
-      "MONOPOLY Madness",
-      "Assassin's Creed® Chronicles: China",
-      "Battlefield 4",
-      "Trackmania Turbo",
-      "Wolfenstein: The New Order",
-      "Psychonauts",
-      "DOOM Eternal: The Ancient Gods - Part One",
-      "Mass Effect",
-      "Cooking Simulator",
+      "Wasteland 3",
       "Minecraft Dungeons",
-      "Titanfall® 2",
-      "Control",
+      "Overwatch®",
+      "Genshin Impact",
+      "Dragon Age: Origins",
+      "Rabbids®: Party of Legends",
+      "Tom Clancy's The Division",
+      "Assassin's Creed Syndicate",
+      "MONOPOLY Madness",
+      "Farming Simulator 25",
+      "ZOMBI",
       "Assassin's Creed Rogue",
-      "The Crew® 2",
-      "Assassin's Creed Brotherhood",
+      "Dead Island 2",
+      "Genesis Noir",
+      "Assassin's Creed IV Black Flag",
+      "The Settlers: New Allies",
+      "Fallout 3",
       "Valiant Hearts: The Great War",
-      "Wolfenstein: Youngblood",
-      "Diablo III: Reaper of Souls – Ultimate Evil Edition",
-      "Pillars of Eternity: Complete Edition"
+      "DOOM Eternal: The Ancient Gods - Part Two",
+      "Child of Light"
     ],
     "ea_play": [
-      "Madden NFL 25",
-      "Mass Effect",
       "It Takes Two",
       "Mirror's Edge",
+      "Madden NFL 25",
       "Dead Space 2",
       "The Bard's Tale Trilogy",
-      "Dead Space 3"
+      "Dead Space 3",
+      "Mass Effect"
     ],
     "ubisoft_classics": [
-      "Avatar: Frontiers of Pandora",
-      "UNO®",
-      "The Crew Motorfest",
-      "WATCH_DOGS",
       "Transference",
-      "Far Cry® 6",
-      "South Park: The Stick of Truth"
+      "The Crew Motorfest",
+      "South Park: The Stick of Truth",
+      "UNO®",
+      "WATCH_DOGS",
+      "Avatar: Frontiers of Pandora",
+      "Far Cry® 6"
     ]
   },
   "duplicate_normalized_titles": {
@@ -823,6 +823,7 @@
     "ubisoft_classics": 63
   },
   "microsoft_multi_sku_group_count": 117,
+  "microsoft_product_type_excluded_count": 8,
   "microsoft_xbox_title_id_duplicate_groups": 21,
   "microsoft_title_duplicate_groups": 108
 }
