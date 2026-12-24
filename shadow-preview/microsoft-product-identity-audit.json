@@ -11,18 +11,18 @@
     "9MSVGC96BBHP": "Durable",
     "9NQT9MRSFSZ5": "Durable"
   },
-  "canonical_game_count": 788,
-  "canonical_group_count": 801,
+  "canonical_game_count": 777,
+  "canonical_group_count": 790,
   "raw_product_to_canonical_count": 919,
   "plan_counts_after_canonicalization": {
     "essential": 118,
     "pc": 575,
     "premium": 514,
-    "ultimate": 788,
+    "ultimate": 777,
     "ea_play": 98,
     "ubisoft_classics": 63
   },
-  "multi_sku_group_count": 117,
+  "multi_sku_group_count": 128,
   "multi_sku_groups": [
     {
       "canonical_product_id": "9P698GM5GR3W",
@@ -72,6 +72,31 @@
       "plans": [
         "pc",
         "premium",
+        "ultimate"
+      ]
+    },
+    {
+      "canonical_product_id": "9NPVC7S5ZZ7R",
+      "product_ids": [
+        "9NPVC7S5ZZ7R",
+        "BSNZHRCKC13J"
+      ],
+      "titles": [
+        "Alice: Madness Returns™",
+        "Alice: Madness Returns"
+      ],
+      "platforms": [
+        [
+          "PC"
+        ],
+        [
+          "XboxOne",
+          "XboxSeriesX"
+        ]
+      ],
+      "plans": [
+        "ea_play",
+        "pc",
         "ultimate"
       ]
     },
@@ -328,6 +353,31 @@
         ],
         [
           "XboxOne",
+          "XboxSeriesX",
+          "XCloud"
+        ]
+      ],
+      "plans": [
+        "pc",
+        "ubisoft_classics",
+        "ultimate"
+      ]
+    },
+    {
+      "canonical_product_id": "9N9QJG4S82B5",
+      "product_ids": [
+        "9N21G14CVS5L",
+        "9N9QJG4S82B5"
+      ],
+      "titles": [
+        "Avatar: Frontiers of Pandora",
+        "Avatar: Frontiers of Pandora™"
+      ],
+      "platforms": [
+        [
+          "PC"
+        ],
+        [
           "XboxSeriesX",
           "XCloud"
         ]
@@ -637,6 +687,60 @@
       "titles": [
         "Dead Space - 2008",
         "Dead Space (2008)"
+      ],
+      "platforms": [
+        [
+          "PC",
+          "Handheld"
+        ],
+        [
+          "XboxOne",
+          "XboxSeriesX",
+          "XCloud"
+        ]
+      ],
+      "plans": [
+        "ea_play",
+        "pc",
+        "ultimate"
+      ]
+    },
+    {
+      "canonical_product_id": "C2PB7STLJGS0",
+      "product_ids": [
+        "9NZ90QLG3H0V",
+        "C2PB7STLJGS0"
+      ],
+      "titles": [
+        "Dead Space 2",
+        "Dead Space™ 2"
+      ],
+      "platforms": [
+        [
+          "PC",
+          "Handheld"
+        ],
+        [
+          "XboxOne",
+          "XboxSeriesX",
+          "XCloud"
+        ]
+      ],
+      "plans": [
+        "ea_play",
+        "pc",
+        "ultimate"
+      ]
+    },
+    {
+      "canonical_product_id": "BP73LMGB1DFD",
+      "product_ids": [
+        "9MTD9ZS1G3CC",
+        "BP73LMGB1DFD"
+      ],
+      "titles": [
+        "Dead Space 3",
+        "Dead Space™ 3"
       ],
       "platforms": [
         [
@@ -1383,6 +1487,31 @@
       ]
     },
     {
+      "canonical_product_id": "9NVB51LMXLJF",
+      "product_ids": [
+        "9NVB51LMXLJF",
+        "BV5N90RDT0SH"
+      ],
+      "titles": [
+        "Mass Effect™",
+        "Mass Effect"
+      ],
+      "platforms": [
+        [
+          "PC"
+        ],
+        [
+          "XboxOne",
+          "XboxSeriesX"
+        ]
+      ],
+      "plans": [
+        "pc",
+        "premium",
+        "ultimate"
+      ]
+    },
+    {
       "canonical_product_id": "9P6ZKM2KSSHC",
       "product_ids": [
         "9P6ZKM2KSSHC",
@@ -1401,6 +1530,57 @@
           "XboxOne",
           "XboxSeriesX",
           "XCloud"
+        ]
+      ],
+      "plans": [
+        "ea_play",
+        "pc",
+        "ultimate"
+      ]
+    },
+    {
+      "canonical_product_id": "9P28J28WGSPZ",
+      "product_ids": [
+        "9P28J28WGSPZ",
+        "C43H00X6KZRJ"
+      ],
+      "titles": [
+        "Medal of Honor Airborne™",
+        "Medal of Honor Airborne"
+      ],
+      "platforms": [
+        [
+          "PC"
+        ],
+        [
+          "XboxOne",
+          "XboxSeriesX"
+        ]
+      ],
+      "plans": [
+        "ea_play",
+        "pc",
+        "ultimate"
+      ]
+    },
+    {
+      "canonical_product_id": "BP96WRTVD7C1",
+      "product_ids": [
+        "9PJPZ1DQD0WM",
+        "BP96WRTVD7C1"
+      ],
+      "titles": [
+        "Mirror's Edge",
+        "Mirror's Edge™"
+      ],
+      "platforms": [
+        [
+          "PC",
+          "Handheld"
+        ],
+        [
+          "XboxOne",
+          "XboxSeriesX"
         ]
       ],
       "plans": [
@@ -2068,6 +2248,33 @@
       "plans": [
         "pc",
         "premium",
+        "ubisoft_classics",
+        "ultimate"
+      ]
+    },
+    {
+      "canonical_product_id": "C0QDQ0KX4HDV",
+      "product_ids": [
+        "9NQ26CN8MZ1R",
+        "C0QDQ0KX4HDV"
+      ],
+      "titles": [
+        "South Park: The Stick of Truth",
+        "South Park™: The Stick of Truth ™"
+      ],
+      "platforms": [
+        [
+          "PC",
+          "Handheld"
+        ],
+        [
+          "XboxOne",
+          "XboxSeriesX",
+          "XCloud"
+        ]
+      ],
+      "plans": [
+        "pc",
         "ubisoft_classics",
         "ultimate"
       ]
@@ -2814,6 +3021,31 @@
       ]
     },
     {
+      "canonical_product_id": "C0RNBFHQ7X96",
+      "product_ids": [
+        "9NKDZ44LZR2R",
+        "C0RNBFHQ7X96"
+      ],
+      "titles": [
+        "Transference",
+        "Transference™"
+      ],
+      "platforms": [
+        [
+          "PC"
+        ],
+        [
+          "XboxOne",
+          "XboxSeriesX",
+          "XCloud"
+        ]
+      ],
+      "plans": [
+        "ubisoft_classics",
+        "ultimate"
+      ]
+    },
+    {
       "canonical_product_id": "9P1VK0ZCQGND",
       "product_ids": [
         "9P1VK0ZCQGND",
@@ -2848,6 +3080,31 @@
       "titles": [
         "Trials Rising",
         "Trials® Rising"
+      ],
+      "platforms": [
+        [
+          "PC"
+        ],
+        [
+          "XboxOne",
+          "XboxSeriesX",
+          "XCloud"
+        ]
+      ],
+      "plans": [
+        "ubisoft_classics",
+        "ultimate"
+      ]
+    },
+    {
+      "canonical_product_id": "9NWS5S7ZGD9T",
+      "product_ids": [
+        "9NWS5S7ZGD9T",
+        "BNSDHDK45KBR"
+      ],
+      "titles": [
+        "UNO®",
+        "UNO™"
       ],
       "platforms": [
         [
@@ -2993,6 +3250,33 @@
       "plans": [
         "pc",
         "premium",
+        "ubisoft_classics",
+        "ultimate"
+      ]
+    },
+    {
+      "canonical_product_id": "9P76M1N37K6K",
+      "product_ids": [
+        "9P76M1N37K6K",
+        "C4DMGRPNSHXG"
+      ],
+      "titles": [
+        "WATCH_DOGS",
+        "WATCH_DOGS™"
+      ],
+      "platforms": [
+        [
+          "PC",
+          "Handheld"
+        ],
+        [
+          "XboxOne",
+          "XboxSeriesX",
+          "XCloud"
+        ]
+      ],
+      "plans": [
+        "pc",
         "ubisoft_classics",
         "ultimate"
       ]
