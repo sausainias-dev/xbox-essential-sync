@@ -3,7 +3,7 @@ import unittest
 
 from bs4 import BeautifulSoup
 
-from sync import render_upcoming_html
+from catalogue_helpers import render_upcoming_html
 
 
 class UpcomingRenderContractTests(unittest.TestCase):
