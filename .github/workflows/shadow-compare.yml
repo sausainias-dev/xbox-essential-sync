@@ -52,4 +52,6 @@ jobs:
             exit 0
           fi
           git commit -m "Add Microsoft catalog shadow comparison results"
+          git fetch origin feature/microsoft-catalog-source
+          git rebase origin/feature/microsoft-catalog-source
           git push origin HEAD:feature/microsoft-catalog-source
