@@ -100,14 +100,13 @@ for _plan, _catalog in (
         }
 
 SIDE_LISTS = {
+    # These are Xbox service filters on Subli.one (README.md). Do not union
+    # the PC-side lists here: PC support is game metadata, not Xbox membership.
     "ea_play": {
-        # The site aggregates Xbox and PC availability into one plan filter.
-        "ultimate_console": (_EA_PLAY_CONSOLE, "console", "ultimate"),
-        "ultimate_pc": (_EA_PLAY_PC, "pc", "ultimate"),
+        "ultimate": (_EA_PLAY_CONSOLE, "console", "ultimate"),
     },
     "ubisoft_classics": {
-        "ultimate_console": (_UBISOFT, "console", "ultimate"),
-        "ultimate_pc": (_UBISOFT, "pc", "ultimate"),
+        "ultimate": (_UBISOFT, "console", "ultimate"),
     },
 }
 PLAN_ORDER = ("essential", "pc", "premium", "ultimate", "ea_play", "ubisoft_classics")
