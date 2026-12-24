@@ -235,7 +235,7 @@ def main():
     report["market"] = market
     report["language"] = language
     identity_audit = build_product_identity_audit(snapshot)
-    report["microsoft_canonical_plan_counts"] = identity_audit["plan_counts_after_canonicalization"]
+    report["microsoft_canonical_plan_counts"] = identity_audit["source_list_plan_counts"]
     report["microsoft_multi_sku_group_count"] = identity_audit["multi_sku_group_count"]
     report["microsoft_product_type_excluded_count"] = identity_audit["product_type_excluded_count"]
     report["microsoft_pass_derived_plan_counts"] = identity_audit["pass_derived_plan_counts"]
