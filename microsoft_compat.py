@@ -5,7 +5,7 @@ import re
 from collections import Counter, defaultdict
 from datetime import datetime, timezone
 from urllib.parse import quote
-import sync as legacy
+import catalogue_helpers as helpers
 from microsoft_catalog import PLAN_ORDER, PASS_IDS, PASS_CONSOLE, PASS_UBISOFT_PC
 
 DATE_PASSES = {
@@ -25,7 +25,7 @@ PRESERVED_FIELDS = (
 )
 
 def title_key(value: str) -> str:
-    return legacy.normalize_history_title(value)
+    return helpers.normalize_history_title(value)
 
 def _index_previous(items):
     result = defaultdict(list)
@@ -136,7 +136,7 @@ def _microsoft_item(source_game, product, old, language):
     product_id = str(source_game["product_id"])
     item.update({
         "name": name,
-        "url": (old or {}).get("url") or _store_url(name, product_id, language),
+        "url": _store_url(name, product_id, language),
         "plans": list(source_game.get("plans", [])),
         "new_plans": list(source_game.get("new_plans", [])),
         "leaving_plans": list(source_game.get("leaving_plans", [])),
@@ -153,7 +153,7 @@ def _microsoft_item(source_game, product, old, language):
     if not item.get("description"):
         description = product.get("ProductDescriptionShort") or product.get("ProductDescription")
         if isinstance(description, str) and description.strip():
-            item["description"] = legacy.short_description(description)
+            item["description"] = helpers.short_description(description)
     if not item.get("developer") and isinstance(product.get("DeveloperName"), str):
         item["developer"] = product["DeveloperName"].strip() or None
     if not item.get("publisher") and isinstance(product.get("PublisherName"), str):
@@ -189,24 +189,24 @@ def _microsoft_item(source_game, product, old, language):
     item["plan_added_date_sources"] = {k:v for k,v in sources.items() if k in item["plan_added_dates"]}
     item["plan_added_date_precision"] = {k:v for k,v in precision.items() if k in item["plan_added_dates"]}
     item["plan_added_date_platforms"] = {k:v for k,v in date_platforms.items() if k in item["plan_added_dates"]}
-    return legacy.normalise(item)
+    return helpers.normalise(item)
 
-def build_upcoming_feed(snapshot, old_feed, previous_catalog):
-    old_games = list(old_feed.get("games", []))
-    old_index = _index_previous(old_games)
+def build_upcoming_feed(snapshot, previous_catalog):
+    """Build only Microsoft's official Coming Soon list; previous data is metadata cache only."""
     catalog_index = _index_previous(previous_catalog.get("games", []))
-    used_old, used_catalog = set(), set()
-    products, games = snapshot["products"], []
+    used_catalog = set()
+    products = snapshot["products"]
+    games = []
     seen = set()
 
-    # Microsoft is authoritative for the entries it currently announces.
     for source_game in snapshot.get("upcoming_games", []):
         if "ultimate" not in source_game.get("plans", []):
             continue
-        product = products[source_game["product_id"]]
-        old = _match_previous(source_game, old_index, used_old)
-        if old is None:
-            old = _match_previous(source_game, catalog_index, used_catalog)
+        product_id = source_game.get("product_id")
+        product = products.get(product_id)
+        if not product:
+            raise RuntimeError(f"Microsoft upcoming product {product_id!r} has no hydrated record.")
+        old = _match_previous(source_game, catalog_index, used_catalog)
         converted = _microsoft_item(
             dict(source_game, new_plans=[], leaving_plans=[]),
             product, old, snapshot["language"],
@@ -220,23 +220,17 @@ def build_upcoming_feed(snapshot, old_feed, previous_catalog):
             seen.add(key)
             games.append(converted)
 
-    # Microsoft's Coming Soon API intentionally contains only the currently
-    # official list. Keep the existing extended forecast cache for titles it does
-    # not expose yet; otherwise a source switch would silently delete predictions.
-    for old in old_games:
-        key = title_key(str(old.get("name", "")))
-        if not key or key in seen:
-            continue
-        games.append(copy.deepcopy(old))
-        seen.add(key)
-
+    games.sort(key=lambda game: game.get("name", "").casefold())
     return {
-        "source": old_feed.get("source", "Subli.one Xbox Game Pass Ultimate"),
-        "updated_at": snapshot["updated_at"], "count": len(games), "games": games,
+        "source": "Microsoft Xbox Game Pass public catalog",
+        "updated_at": snapshot["updated_at"],
+        "count": len(games),
+        "games": games,
     }
 
 
-def build_legacy_catalog(snapshot, previous_catalog, upcoming_feed):
+
+def build_catalog(snapshot, previous_catalog, upcoming_feed):
     old_index = _index_previous(previous_catalog.get("games", []))
     used, converted_games = set(), []
     products = snapshot["products"]
@@ -287,6 +281,29 @@ def build_legacy_catalog(snapshot, previous_catalog, upcoming_feed):
         "game_count_unique":len(converted_games), "games":converted_games,
         "addition_date_coverage":coverage,
     }
+
+
+
+def build_added_dates_index(catalog):
+    """Publish a compact date index derived exclusively from Microsoft pass metadata."""
+    games = {}
+    for game in catalog.get("games", []):
+        url = game.get("url")
+        dates = game.get("plan_added_dates") or {}
+        if not url or not isinstance(dates, dict) or not dates:
+            continue
+        games[url] = {
+            "plan_added_dates": dates,
+            "plan_added_date_sources": game.get("plan_added_date_sources", {}),
+            "plan_added_date_precision": game.get("plan_added_date_precision", {}),
+            "plan_added_date_platforms": game.get("plan_added_date_platforms", {}),
+        }
+    return {
+        "source": "Microsoft PassMetadataByPassProductId",
+        "updated_at": catalog.get("updated_at"),
+        "games": games,
+    }
+
 
 
 def compare_catalogs(old_catalog, new_catalog, old_upcoming, new_upcoming):
