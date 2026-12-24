@@ -40,14 +40,23 @@ class MicrosoftCatalogTests(unittest.TestCase):
         with self.assertRaises(MicrosoftCatalogError):
             self.client.get_list("sigl", "console", "ultimate")
 
-    def test_products_are_batched_and_complete(self):
+    def test_products_fetch_both_hydrations_in_bounded_batches(self):
         ids = [f"ID{i}" for i in range(BATCH_SIZE + 1)]
         def answer(*args, **kwargs):
-            return FakeResponse({"Products": {pid: {"ProductTitle": pid} for pid in kwargs["json"]["Products"]}})
+            payload = {}
+            for pid in kwargs["json"]["Products"]:
+                payload[pid] = {"ProductTitle": pid}
+                if kwargs["params"]["hydration"] == "MobileDetailsForConsole":
+                    payload[pid].update({"ProductType": "Game", "IsEAPlay": False})
+            return FakeResponse({"Products": payload})
         self.session.post.side_effect = answer
         result = self.client.get_products(ids)
         self.assertEqual(set(result), set(ids))
-        self.assertEqual(self.session.post.call_count, 2)
+        self.assertEqual(self.session.post.call_count, 4)
+        self.assertEqual(result["ID0"]["ProductType"], "Game")
+        hydratations = [call.kwargs["params"]["hydration"] for call in self.session.post.call_args_list]
+        self.assertEqual(hydratations.count("RemoteHighSapphire0"), 2)
+        self.assertEqual(hydratations.count("MobileDetailsForConsole"), 2)
 
     def test_missing_product_metadata_fails_closed(self):
         self.session.post.return_value = FakeResponse({"Products": {"A": {"ProductTitle": "A"}}})
@@ -106,6 +115,39 @@ class MicrosoftCatalogTests(unittest.TestCase):
         )
         self.assertEqual(set(combined["SourceProductIds"]), {"CONSOLE", "PC"})
 
+
+    def test_mobile_hydration_adds_product_type_and_platform_fallback(self):
+        ids = ["GAME", "DLC"]
+        def answer(*args, **kwargs):
+            hydration = kwargs["params"]["hydration"]
+            if hydration == "RemoteHighSapphire0":
+                return FakeResponse({"Products": {
+                    "GAME": {"ProductTitle": "Game", "PassMetadataByPassProductId": {}, "AvailablePlatforms": []},
+                    "DLC": {"ProductTitle": "Game Add-on", "AvailablePlatforms": []},
+                }})
+            return FakeResponse({"Products": {
+                "GAME": {
+                    "ProductType": "Game", "AllowedPlatforms": ["Windows.Xbox", "Windows.Desktop"],
+                    "XboxConsoleGenCompatible": ["ConsoleGen9", "ConsoleGen8"],
+                    "XboxTitleId": "123", "IsEAPlay": True,
+                },
+                "DLC": {"ProductType": "Durable", "AllowedPlatforms": ["Windows.Desktop"]},
+            }})
+        self.session.post.side_effect = answer
+        products = self.client.get_products(ids)
+        self.assertEqual(products["GAME"]["ProductType"], "Game")
+        self.assertEqual(products["GAME"]["IsEAPlay"], True)
+        self.assertEqual(set(products["GAME"]["AvailablePlatforms"]), {"XboxSeriesX", "XboxOne", "PC"})
+        self.assertEqual(products["DLC"]["ProductType"], "Durable")
+        self.assertEqual(products["DLC"]["AvailablePlatforms"], ["PC"])
+
+    def test_known_non_game_products_are_excluded_from_game_catalog(self):
+        from microsoft_catalog import _merge_products
+        merged_id, merged = _merge_products([
+            ("DLC", {"ProductTitle": "Game Add-on", "ProductType": "Durable", "AvailablePlatforms": ["PC"]})
+        ])
+        self.assertEqual(merged["ProductType"], "Durable")
+        self.assertEqual(merged_id, "DLC")
 
     def test_plan_mappings_cover_six_services(self):
         self.assertEqual(set(PLAN_LISTS), {"ultimate", "pc", "premium", "essential"})

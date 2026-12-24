@@ -16,7 +16,8 @@ import requests
 
 SIGL_URL = "https://catalog.gamepass.com/sigls/v3"
 PRODUCTS_URL = "https://catalog.gamepass.com/products"
-HYDRATION = "RemoteHighSapphire0"
+HYDRATION_REMOTE = "RemoteHighSapphire0"
+HYDRATION_MOBILE = "MobileDetailsForConsole"
 BATCH_SIZE = 40
 TIMEOUT = (10, 45)
 HEADERS = {"User-Agent": "Subli.one-XboxCatalog/1.0", "Accept": "application/json"}
@@ -101,7 +102,6 @@ for _plan, _catalog in (
 SIDE_LISTS = {
     "ea_play": {
         "ultimate": (_EA_PLAY_CONSOLE, "console", "ultimate"),
-        "pc": (_EA_PLAY_PC, "pc", "pc"),
     },
     "ubisoft_classics": {
         "ultimate": (_UBISOFT, "console", "ultimate"),
@@ -178,8 +178,11 @@ def _merge_products(items: list[tuple[str, dict[str, Any]]]) -> tuple[str, dict[
     for field in (
         "ProductDescriptionShort", "ProductDescription", "DeveloperName",
         "PublisherName", "Image_Tile", "Image_Poster", "Image_Hero",
-        "Image_TitledHero", "XboxTitleId", "XCloudTitleId",
-        "OriginalReleaseDate",
+        "Image_TitledHero", "ImageTile", "ImagePoster", "ImageHero",
+        "ImageTitledHero", "XboxTitleId", "XCloudTitleId",
+        "ProductType", "IsEAPlay", "ReviewScore", "ReviewCount",
+        "ContentRating", "ApproximateSizeInBytes", "ConsoleComingSoonDate",
+        "AllowedPlatforms", "XboxConsoleGenCompatible", "OriginalReleaseDate",
     ):
         candidates = [product.get(field) for _, product in items if product.get(field)]
         if candidates:
@@ -248,6 +251,29 @@ def _merge_products(items: list[tuple[str, dict[str, Any]]]) -> tuple[str, dict[
             pass_metadata[pass_id] = result
     if pass_metadata:
         merged["PassMetadataByPassProductId"] = pass_metadata
+
+    # ProductType is the safety boundary between games and non-game store SKUs.
+    # If any SKU in a canonical group is a real game, keep the group as a game;
+    # if every SKU is known to be a non-game, retain that type so snapshot() filters it.
+    product_types = [
+        product.get("ProductType")
+        for _, product in items
+        if isinstance(product.get("ProductType"), str) and product.get("ProductType").strip()
+    ]
+    if "Game" in product_types:
+        merged["ProductType"] = "Game"
+    elif product_types:
+        merged["ProductType"] = product_types[0]
+
+    merged["IsEAPlay"] = any(bool(product.get("IsEAPlay")) for _, product in items)
+    for field in ("AllowedPlatforms", "XboxConsoleGenCompatible"):
+        values = []
+        for _, product in items:
+            for value in product.get(field) or []:
+                if isinstance(value, str) and value and value not in values:
+                    values.append(value)
+        if values:
+            merged[field] = values
 
     return representative_id, merged
 
@@ -369,7 +395,9 @@ class MicrosoftCatalog:
             raise MicrosoftCatalogError(f"SIGL {sigl_id}/{platform}/{plan} returned no product IDs")
         return ids
 
-    def get_products(self, product_ids: list[str]) -> dict[str, dict[str, Any]]:
+    def _get_products_hydration(
+        self, product_ids: list[str], hydration: str
+    ) -> dict[str, dict[str, Any]]:
         ids = list(dict.fromkeys(product_ids))
         products: dict[str, dict[str, Any]] = {}
         for offset in range(0, len(ids), BATCH_SIZE):
@@ -377,22 +405,101 @@ class MicrosoftCatalog:
             response = self.session.post(PRODUCTS_URL, params={
                 "market": self.market,
                 "language": self.language,
-                "hydration": HYDRATION,
+                "hydration": hydration,
             }, json={"Products": batch}, timeout=TIMEOUT)
-            data = _json_response(response, f"product batch {offset // BATCH_SIZE + 1}")
+            data = _json_response(
+                response, f"{hydration} product batch {offset // BATCH_SIZE + 1}"
+            )
             batch_products = data.get("Products") if isinstance(data, dict) else None
             if not isinstance(batch_products, dict):
-                raise MicrosoftCatalogError("Microsoft products response has no Products object")
+                raise MicrosoftCatalogError(
+                    f"{hydration} response has no Products object"
+                )
             for product_id, product in batch_products.items():
                 if product_id in batch and isinstance(product, dict):
                     products[product_id] = product
         missing = sorted(set(ids) - set(products))
         if missing:
             raise MicrosoftCatalogError(
-                f"Microsoft product lookup omitted {len(missing)} of {len(ids)} IDs "
+                f"{hydration} lookup omitted {len(missing)} of {len(ids)} IDs "
                 f"(first missing: {missing[0]})"
             )
         return products
+
+    @staticmethod
+    def _apply_mobile_platform_fallback(product: dict[str, Any]) -> None:
+        """Use mobile hydration platform flags when remote hydration lacks them."""
+        existing = product.get("AvailablePlatforms")
+        if isinstance(existing, list) and existing:
+            return
+
+        allowed = product.get("AllowedPlatforms") or []
+        generations = product.get("XboxConsoleGenCompatible") or []
+        if not isinstance(allowed, list) or not isinstance(generations, list):
+            return
+
+        fallback: list[str] = []
+        if "Windows.Xbox" in allowed:
+            if "ConsoleGen9" in generations:
+                fallback.append("XboxSeriesX")
+            if "ConsoleGen8" in generations:
+                fallback.append("XboxOne")
+        if "Windows.Desktop" in allowed:
+            fallback.append("PC")
+        if fallback:
+            product["AvailablePlatforms"] = list(dict.fromkeys(fallback))
+
+    def get_products(self, product_ids: list[str]) -> dict[str, dict[str, Any]]:
+        """Fetch both Microsoft product hydrations and merge their complementary fields.
+
+        Remote hydration contains plan metadata and most store fields. MobileDetailsForConsole
+        supplies ProductType, platform compatibility, EA Play flags, reviews, age ratings
+        and fallback image metadata. Both are required for an accurate website catalog.
+        """
+        ids = list(dict.fromkeys(product_ids))
+        remote = self._get_products_hydration(ids, HYDRATION_REMOTE)
+        mobile = self._get_products_hydration(ids, HYDRATION_MOBILE)
+
+        mobile_fields = (
+            "ProductType", "IsEAPlay", "ReviewScore", "ReviewCount",
+            "ContentRating", "ApproximateSizeInBytes", "ConsoleComingSoonDate",
+            "AllowedPlatforms", "XboxConsoleGenCompatible", "XboxTitleId",
+            "ImageTile", "ImagePoster", "ImageHero", "ImageTitledHero",
+        )
+        merged: dict[str, dict[str, Any]] = {}
+        for product_id in ids:
+            product = dict(remote[product_id])
+            mobile_product = mobile[product_id]
+
+            # Keep the original remote value where populated; use mobile hydration
+            # as a fallback for overlapping fields and as the source for mobile-only
+            # fields (especially ProductType).
+            for field in mobile_fields:
+                value = mobile_product.get(field)
+                if value is not None and value != "" and (
+                    field not in product or product[field] in (None, "", [], {})
+                ):
+                    product[field] = value
+
+            # Merge categories rather than allowing either hydration to erase the other.
+            for field in ("Categories", "LocalizedCategories"):
+                values = []
+                for source in (remote[product_id], mobile_product):
+                    candidate = source.get(field)
+                    if isinstance(candidate, list):
+                        for item in candidate:
+                            if isinstance(item, str) and item and item not in values:
+                                values.append(item)
+                if values:
+                    product[field] = values
+
+            # Preserve the raw mobile response for auditability and future schema additions.
+            product["_MobileDetailsForConsole"] = mobile_product
+            self._apply_mobile_platform_fallback(product)
+            merged[product_id] = product
+
+        return merged
+
 
     def snapshot(self) -> dict[str, Any]:
         """Build a canonical in-memory snapshot; no output files are changed."""
@@ -452,13 +559,32 @@ class MicrosoftCatalog:
 
         all_ids.extend(product_id for values in coming_ids.values() for product_id in values)
         raw_products = self.get_products(all_ids)
-        products, product_to_canonical, identity_groups = canonicalize_products(raw_products)
+
+        non_game_products = {
+            product_id: product.get("ProductType")
+            for product_id, product in raw_products.items()
+            if isinstance(product.get("ProductType"), str)
+            and product.get("ProductType").strip()
+            and product.get("ProductType") != "Game"
+        }
+        game_raw_products = {
+            product_id: product
+            for product_id, product in raw_products.items()
+            if product_id not in non_game_products
+        }
+        products, product_to_canonical, identity_groups = canonicalize_products(game_raw_products)
 
         def remap_ids(values):
-            return list(dict.fromkeys(product_to_canonical[value] for value in values if value in product_to_canonical))
+            return list(dict.fromkeys(
+                product_to_canonical[value]
+                for value in values if value in product_to_canonical
+            ))
 
         def remap_set(values):
-            return set(product_to_canonical[value] for value in values if value in product_to_canonical)
+            return {
+                product_to_canonical[value]
+                for value in values if value in product_to_canonical
+            }
 
         canonical_services = {
             plan: remap_ids(values) for plan, values in raw_service_ids.items()
@@ -552,6 +678,8 @@ class MicrosoftCatalog:
             "raw_membership": dict(raw_membership),
             "product_to_canonical": product_to_canonical,
             "identity_groups": identity_groups,
+            "product_type_excluded_count": len(non_game_products),
+            "product_type_excluded_sample": dict(list(non_game_products.items())[:50]),
             "lists_audit": lists_audit,
         }
 
