@@ -142,7 +142,7 @@ def _microsoft_item(source_game, product, old, language):
         "new_plan_order": dict(source_game.get("new_plan_order", {})),
         "leaving_plan_order": dict(source_game.get("leaving_plan_order", {})),
         "plan_added_dates": dict(item.get("plan_added_dates", {})),
-        "leaving_dates": copy.deepcopy((old or {}).get("leaving_dates", {})),
+        "leaving_dates": {},
     })
     release, year = _release_date(product.get("OriginalReleaseDate"))
     if release and not item.get("release_date"):
