@@ -23,9 +23,12 @@ Unknown fields are preserved by default. To introduce a new locally owned field,
 - `data/catalogue.local.json` is the canonical record store.
 - `data/catalogue.local.json` keeps active games and games no longer present in the current Game Pass snapshot.
 - Removed games receive `availability.status = "not_currently_in_game_pass"`; their local data, translations, DLC links and playtime are retained.
-- `data/editorial/` contains the existing separate local research files and localized description files.
-- `data/editorial/xbox-catalogue-dlc-index.json` is a separate, manually owned DLC registry. DLC is not counted as a base game.
-- Git history retains previous versions. SellAuth also receives immutable, versioned catalogue snapshot files alongside the current stable aliases.
+- `data/editorial/` contains the existing separate local research files and localized description files: metadata, playtime, fallback, historical added dates, EA Play verification and language-specific game descriptions.
+- `data/editorial/locales/` contains SellAuth interface locale JSON files (currently LT, EN and DE). These are imported once and then Git-owned, just like the editorial data.
+- The recovered Game Pass description sets are retained for LT, EN, DE, FR and ES. PL, IT, NL and PT placeholder files are preserved as placeholders and are not represented as completed translations.
+- `data/editorial/xbox-catalogue-dlc-index.json` is a separate, manually owned DLC registry. During the first import, only rows explicitly marked `is_dlc=true` are recovered from the original metadata and playtime files. PC-name variants are grouped as aliases, and all playtime fields are kept. Unknown parent-game relationships remain blank rather than being guessed.
+- `data/catalogue.local.json` retains Microsoft non-game product types in a separate audit collection; partial API samples are marked as partial and never assumed to be a complete DLC feed.
+- Git history retains previous versions. SellAuth also receives immutable, versioned catalogue snapshot files alongside the current stable aliases, with content-hash cache versions for changed assets.
 
 The first successful SellAuth-enabled run bootstraps the editorial files from the currently installed theme. It imports each file only when the repository copy does not already exist. Once imported, the Git repository is authoritative; the workflow never overwrites repository editorial files from the theme.
 
