@@ -1191,6 +1191,24 @@ def render_upcoming_html(feed: dict) -> str:
                 pass
         return raw
 
+    def sort_date(value) -> str:
+        """Return YYYY-MM-DD for a date label; unknown/TBD dates sort last."""
+        raw = str(value or "").strip()
+        if not raw or raw.upper() in {"TBD", "TBA", "DATE TBA", "DATE NOT ANNOUNCED"}:
+            return ""
+        try:
+            parsed = datetime.fromisoformat(raw.replace("Z", "+00:00"))
+            return parsed.date().isoformat()
+        except ValueError:
+            pass
+        normalized = re.sub(r"(\\d{1,2})(st|nd|rd|th)", r"\\1", raw, flags=re.I)
+        for date_format in ("%b %d, %Y", "%B %d, %Y"):
+            try:
+                return datetime.strptime(normalized, date_format).date().isoformat()
+            except ValueError:
+                continue
+        return ""
+
     cards = []
     schema_items = []
     for index, game in enumerate(games, 1):
@@ -1212,6 +1230,9 @@ def render_upcoming_html(feed: dict) -> str:
         # Store genres as a JSON array, not a space-delimited string. Genre
         # labels such as "Turn-Based Strategy" must remain one filter value.
         tags = esc(json.dumps([str(x).casefold() for x in genres], ensure_ascii=False))
+        platform_tags = esc(json.dumps([str(x).casefold() for x in platforms], ensure_ascii=False))
+        arrival_sort = esc(sort_date(game.get("availability_date")))
+        release_sort = esc(sort_date(game.get("release_date")))
         details = []
         if genres:
             details.append("<p><strong>Genres:</strong> " + ", ".join(esc(x) for x in genres) + "</p>")
@@ -1255,7 +1276,7 @@ def render_upcoming_html(feed: dict) -> str:
             else:
                 media += f'<p><a href="{esc(video_url)}" rel="noopener" target="_blank">{esc(video_label)}</a></p>'
         cards.append(
-            f'<article class="game-card" data-title="{name.lower()}" data-genres="{tags}">'
+            f'<article class="game-card" data-title="{name.lower()}" data-genres="{tags}" data-platforms="{platform_tags}" data-arrival-sort="{arrival_sort}" data-release-sort="{release_sort}">'
             f'<div class="game-media">{media}</div><div class="game-info">'
             f'<h2>{title}</h2><p>{description}</p>'
             f'<p><strong>Original release:</strong> {release}</p>'
@@ -1277,6 +1298,20 @@ def render_upcoming_html(feed: dict) -> str:
     genres_all = sorted({g for game in games for g in game.get("genres", [])}, key=str.casefold)
     options = '<option value="">All genres</option>' + "".join(
         f'<option value="{esc(g.lower())}">{esc(g)}</option>' for g in genres_all
+    )
+    platforms_all = sorted(
+        {str(p) for game in games for p in game.get("platforms", []) if p},
+        key=str.casefold,
+    )
+    platform_options = '<option value="">All platforms</option>' + "".join(
+        f'<option value="{esc(p.casefold())}">{esc(p)}</option>' for p in platforms_all
+    )
+    sort_options = (
+        '<option value="arrival-asc">Expected arrival (soonest)</option>'
+        '<option value="arrival-desc">Expected arrival (latest)</option>'
+        '<option value="title-asc">Title (A–Z)</option>'
+        '<option value="title-desc">Title (Z–A)</option>'
+        '<option value="release-asc">Release date (earliest)</option>'
     )
     updated = esc(feed.get("updated_at", ""))
     schema = json.dumps({
@@ -1300,22 +1335,26 @@ def render_upcoming_html(feed: dict) -> str:
 <style>
 :root{{--bg:#0d1020;--panel:#171b2d;--text:#f5f6ff;--muted:#b9bfd4;--accent:#5865f2}}
 *{{box-sizing:border-box}}body{{margin:0;background:linear-gradient(130deg,#29134b,#101b48);color:var(--text);font:16px/1.6 system-ui,-apple-system,Segoe UI,sans-serif}}
-main{{max-width:1180px;margin:auto;padding:36px 20px 64px}}h1{{font-size:clamp(2rem,5vw,3.3rem);line-height:1.1;margin:0 0 16px}}h2{{font-size:1.45rem;margin:0 0 12px}}p{{margin:10px 0}}.intro,.toolbar,.game-card{{background:rgba(18,22,39,.88);border:1px solid #343b60;border-radius:18px;padding:22px;margin-bottom:20px}}.intro p,.muted{{color:var(--muted)}}.toolbar{{display:grid;grid-template-columns:2fr 1fr;gap:14px}}input,select{{width:100%;padding:14px 16px;border-radius:12px;border:1px solid #444b6d;background:#0d1120;color:white;font:inherit}}.count{{color:var(--muted);margin:14px 0}}.game-card{{display:grid;grid-template-columns:minmax(220px,34%) 1fr;gap:22px;overflow:hidden}}.cover{{display:block;width:100%;height:260px;object-fit:contain;object-position:center;background:#101525;border-radius:12px}}.gallery{{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:10px}}.gallery img{{width:100%;border-radius:8px}}.video{{position:relative;aspect-ratio:16/9;margin-top:12px}}.video iframe{{position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:10px}}a{{color:#aab4ff}}footer{{color:var(--muted);font-size:.9rem;margin-top:28px}}@media(max-width:700px){{main{{padding:24px 14px}}.toolbar{{grid-template-columns:1fr}}.game-card{{grid-template-columns:1fr}}.cover{{height:230px;max-height:230px;object-fit:contain;object-position:center}}}}
+main{{max-width:1180px;margin:auto;padding:36px 20px 64px}}h1{{font-size:clamp(2rem,5vw,3.3rem);line-height:1.1;margin:0 0 16px}}h2{{font-size:1.45rem;margin:0 0 12px}}p{{margin:10px 0}}.intro,.toolbar,.game-card{{background:rgba(18,22,39,.88);border:1px solid #343b60;border-radius:18px;padding:22px;margin-bottom:20px}}.intro p,.muted{{color:var(--muted)}}.toolbar{{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:14px}}input,select{{width:100%;padding:14px 16px;border-radius:12px;border:1px solid #444b6d;background:#0d1120;color:white;font:inherit}}.count{{color:var(--muted);margin:14px 0}}.game-card{{display:grid;grid-template-columns:minmax(220px,34%) 1fr;gap:22px;overflow:hidden}}.cover{{display:block;width:100%;height:260px;object-fit:contain;object-position:center;background:#101525;border-radius:12px}}.gallery{{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:10px}}.gallery img{{width:100%;border-radius:8px}}.video{{position:relative;aspect-ratio:16/9;margin-top:12px}}.video iframe{{position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:10px}}a{{color:#aab4ff}}footer{{color:var(--muted);font-size:.9rem;margin-top:28px}}@media(max-width:700px){{main{{padding:24px 14px}}.toolbar{{grid-template-columns:1fr 1fr}}.toolbar label:first-child{{grid-column:1/-1}}.game-card{{grid-template-columns:1fr}}.cover{{height:230px;max-height:230px;object-fit:contain;object-position:center}}}}
 </style></head>
 <body><main>
 <header class="intro"><h1>Upcoming Game Pass Games</h1>
 <p>Track upcoming titles expected to join Xbox Game Pass. These games are not included in the library yet. Browse release details, expected arrival dates, genres, platforms, screenshots and trailers.</p>
 <p class="muted">Expected arrival dates come from the source and may change. An expected date is not an official confirmation.</p></header>
-<section class="toolbar" aria-label="Filter upcoming games">
+<section class="toolbar" aria-label="Filter and sort upcoming games">
 <label>Search games<input id="search" type="search" placeholder="Enter a game title..." autocomplete="off"></label>
-<label>Genre<select id="genre">{options}</select></label></section>
+<label>Genre<select id="genre">{options}</select></label>
+<label>Platform<select id="platform">{platform_options}</select></label>
+<label>Sort by<select id="sort">{sort_options}</select></label></section>
 <p class="count" id="count">{len(games)} upcoming games · Data updated {updated}</p>
 <section id="games" aria-label="Upcoming Game Pass games">{''.join(cards) if cards else '<p>No upcoming games are listed right now. Check back soon.</p>'}</section>
 <footer>Last data refresh: <time>{updated}</time>. Game information is provided for discovery purposes and may be updated as release plans change.</footer>
 </main><script>
-(()=>{{const q=document.getElementById('search'),g=document.getElementById('genre'),cards=[...document.querySelectorAll('.game-card')],count=document.getElementById('count');
-function filter(){{let n=0;const term=q.value.trim().toLowerCase(),genre=g.value;cards.forEach(c=>{{const genres=JSON.parse(c.dataset.genres||"[]");const ok=c.dataset.title.includes(term)&&(!genre||genres.includes(genre));c.hidden=!ok;if(ok)n++}});count.textContent=n+' of '+cards.length+' games shown · Data updated {updated}'}}
-q.addEventListener('input',filter);g.addEventListener('change',filter)}})();
+(()=>{{const q=document.getElementById('search'),g=document.getElementById('genre'),p=document.getElementById('platform'),s=document.getElementById('sort'),cards=[...document.querySelectorAll('.game-card')],container=document.getElementById('games'),count=document.getElementById('count');
+function compareTitle(a,b){{return a.dataset.title.localeCompare(b.dataset.title)}}
+function sortCards(){{const mode=s.value;const sorted=[...cards].sort((a,b)=>{{if(mode==='title-asc')return compareTitle(a,b);if(mode==='title-desc')return compareTitle(b,a);const key=mode==='release-asc'?'releaseSort':'arrivalSort';const da=a.dataset[key]||'',db=b.dataset[key]||'';if(!da&&!db)return compareTitle(a,b);if(!da)return 1;if(!db)return -1;const cmp=da.localeCompare(db);return (mode==='arrival-desc'?-cmp:cmp)||compareTitle(a,b)}});container.append(...sorted)}}
+function filter(){{let n=0;const term=q.value.trim().toLowerCase(),genre=g.value,platform=p.value;cards.forEach(c=>{{const genres=JSON.parse(c.dataset.genres||"[]"),platforms=JSON.parse(c.dataset.platforms||"[]");const ok=c.dataset.title.includes(term)&&(!genre||genres.includes(genre))&&(!platform||platforms.includes(platform));c.hidden=!ok;if(ok)n++}});count.textContent=n+' of '+cards.length+' games shown · Data updated {updated}'}}
+q.addEventListener('input',filter);g.addEventListener('change',filter);p.addEventListener('change',filter);s.addEventListener('change',()=>{{sortCards();filter()}});sortCards();filter()}})();
 </script></body></html>"""
 
 def main() -> None:
