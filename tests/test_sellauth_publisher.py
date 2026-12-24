@@ -1,4 +1,5 @@
 import contextlib
+import hashlib
 import importlib.util
 import io
 import json
@@ -140,7 +141,11 @@ class SellAuthPublisherTests(unittest.TestCase):
             assets = theme / "assets"
             (theme / "layouts").mkdir(parents=True)
             assets.mkdir(parents=True)
-            (theme / "layouts" / "master.njk").write_text("theme layout", encoding="utf-8")
+            (theme / "layouts" / "master.njk").write_text(
+                '<script src="{{ \'custom.js\' | assetUrl }}?v=old"></script>\\n'
+                '<script src="{{ \'xbox-catalogue-core.js\' | assetUrl }}?v=old"></script>',
+                encoding="utf-8",
+            )
             (assets / "keep-existing.css").write_text("body{}", encoding="utf-8")
             (assets / "xbox-catalogue-core.js").write_text(self.make_core(), encoding="utf-8")
             (assets / "custom.js").write_text(
@@ -176,6 +181,18 @@ class SellAuthPublisherTests(unittest.TestCase):
             self.assertTrue((assets / "xbox-catalogue-publish-manifest.json").is_file())
             self.assertNotIn("raw.githubusercontent.com", (assets / "xbox-catalogue-core.js").read_text(encoding="utf-8"))
             self.assertNotIn("raw.githubusercontent.com", (assets / "upcoming-game-pass-games.js").read_text(encoding="utf-8"))
+
+            catalogue_hash = hashlib.sha256((assets / "xbox-essential.json").read_bytes()).hexdigest()[:16]
+            upcoming_hash = hashlib.sha256((assets / "upcoming-game-pass-games.json").read_bytes()).hexdigest()[:16]
+            custom_hash = hashlib.sha256((assets / "custom.js").read_bytes()).hexdigest()[:16]
+            core_hash = hashlib.sha256((assets / "xbox-catalogue-core.js").read_bytes()).hexdigest()[:16]
+            core_js = (assets / "xbox-catalogue-core.js").read_text(encoding="utf-8")
+            upcoming_js = (assets / "upcoming-game-pass-games.js").read_text(encoding="utf-8")
+            master = (theme / "layouts" / "master.njk").read_text(encoding="utf-8")
+            self.assertIn("xbox-essential.json?v=" + catalogue_hash, core_js)
+            self.assertIn("upcoming-game-pass-games.json?v=" + upcoming_hash, upcoming_js)
+            self.assertIn("custom.js' | assetUrl }}?v=" + custom_hash, master)
+            self.assertIn("xbox-catalogue-core.js' | assetUrl }}?v=" + core_hash, master)
 
 
 if __name__ == "__main__":
