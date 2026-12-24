@@ -65,7 +65,7 @@ def patch_core(core_path: Path) -> None:
     text = core_path.read_text(encoding="utf-8")
     text = replace_one(
         text,
-        r"const endpoint\s*=\s*'https://raw\\.githubusercontent\\.com/sausainias-dev/xbox-essential-sync/main/xbox-essential\\.json[^']*'\s*;",
+        r"const endpoint\s*=\s*'https://raw[.]githubusercontent[.]com/sausainias-dev/xbox-essential-sync/main/xbox-essential[.]json[^']*'\s*;",
         "const endpoint = new URL('xbox-essential.json', catalogueAssetBase || window.location.href).href;",
         "Xbox catalogue endpoint",
     )
@@ -90,7 +90,7 @@ def patch_core(core_path: Path) -> None:
 
 def patch_upcoming(path: Path) -> None:
     text = path.read_text(encoding="utf-8")
-    pattern = r"  const endpoint = root\.dataset\.feedUrl \|\|\s*'https://raw\\.githubusercontent\\.com/sausainias-dev/xbox-essential-sync/main/upcoming-game-pass-games\\.json[^']*';"
+    pattern = r"  const endpoint = root\.dataset\.feedUrl \|\|\s*'https://raw[.]githubusercontent[.]com/sausainias-dev/xbox-essential-sync/main/upcoming-game-pass-games[.]json[^']*';"
     replacement = (
         "  const currentUpcomingScript = document.currentScript || "
         "Array.from(document.scripts || []).reverse().find(script => "
