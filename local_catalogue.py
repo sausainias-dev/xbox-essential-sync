@@ -254,6 +254,7 @@ def merge_local_catalogue(
     now: str | None = None,
     non_game_products: dict | None = None,
     excluded_count: int | None = None,
+    persist: bool = True,
 ) -> tuple[dict, dict]:
     """Upsert current Microsoft games into the durable local DB and return site view.
 
@@ -432,8 +433,15 @@ def merge_local_catalogue(
         ),
     }
 
-    _atomic_json(path, db)
+    if persist:
+        _atomic_json(path, db)
     return site_view, db
+
+
+def save_local_database(db: dict, db_path: Path | None = None) -> None:
+    """Persist only after the caller has validated the full sync candidate."""
+    path = db_path or DEFAULT_DB_PATH
+    _atomic_json(path, db)
 
 
 def validate_local_database(db: dict) -> dict:
