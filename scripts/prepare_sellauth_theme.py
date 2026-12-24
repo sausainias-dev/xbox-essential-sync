@@ -124,16 +124,16 @@ def patch_theme_templates(theme_dir: Path) -> None:
         original = text
         text = re.sub(
             r'data-feed-url="https://raw[.]githubusercontent[.]com/sausainias-dev/xbox-essential-sync/main/upcoming-game-pass-games[.]json[^"]*"',
-            'data-feed-url="{{ \\'upcoming-game-pass-games.json\\' | assetUrl }}"',
+            "data-feed-url=\"{{ 'upcoming-game-pass-games.json' | assetUrl }}\"",
             text,
         )
         text = re.sub(
             r'data-live-url="https://raw[.]githubusercontent[.]com/sausainias-dev/xbox-essential-sync/main/xbox-essential[.]json[^"]*"',
-            'data-live-url="{{ \\'xbox-essential.json\\' | assetUrl }}"',
+            "data-live-url=\"{{ 'xbox-essential.json' | assetUrl }}\"",
             text,
         )
         text = re.sub(
-            r'\\s*\\{% if _usesXboxFeed %\\}\\s*<link rel="preconnect" href="https://sausainias-dev[.]github[.]io" crossorigin\\s*/>\\s*\\{% endif %\\}',
+            r'\s*\{% if _usesXboxFeed %\}\s*<link rel="preconnect" href="https://sausainias-dev[.]github[.]io" crossorigin\s*/>\s*\{% endif %\}',
             '',
             text,
         )
