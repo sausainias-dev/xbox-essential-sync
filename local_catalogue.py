@@ -611,6 +611,68 @@ def save_local_database(db: dict, db_path: Path | None = None) -> None:
     _atomic_json(path, db)
 
 
+def filter_dlc_from_upcoming(upcoming: dict, db: dict) -> dict:
+    """Remove only manually classified DLC from the Upcoming games feed."""
+    aliases = set()
+    for record in (db.get("dlc") or {}).values():
+        if not isinstance(record, dict):
+            continue
+        values = [record.get("name"), *(record.get("aliases") or [])]
+        local_data = record.get("local_data")
+        if isinstance(local_data, dict):
+            values.append(local_data.get("name"))
+        for value in values:
+            key = _dlc_alias_key(value)
+            if key:
+                aliases.add(key)
+
+    result = copy.deepcopy(upcoming)
+    games = result.get("games")
+    if not isinstance(games, list):
+        raise RuntimeError("Upcoming feed games collection is invalid.")
+    result["games"] = [
+        game for game in games
+        if not isinstance(game, dict) or _dlc_alias_key(game.get("name")) not in aliases
+    ]
+    result["count"] = len(result["games"])
+    result["local_classification"] = {
+        "excluded_dlc_count": len(games) - len(result["games"]),
+        "source": "Subli.one local DLC registry",
+    }
+    return result
+
+
+def validate_storefront_catalogue(catalogue: dict) -> dict:
+    """Validate the filtered, local-first feed that is actually published."""
+    games = catalogue.get("games")
+    if not isinstance(games, list) or not games:
+        raise RuntimeError("Storefront catalogue must contain at least one game.")
+    seen_ids = set()
+    for game in games:
+        if not isinstance(game, dict) or not game.get("name"):
+            raise RuntimeError("Storefront catalogue contains an invalid game.")
+        if game.get("is_dlc") is True or game.get("entity_type") == "dlc":
+            raise RuntimeError(f"DLC leaked into the game feed: {game.get('name')}")
+        pid = product_id_from_game(game)
+        if pid:
+            if pid in seen_ids:
+                raise RuntimeError(f"Duplicate product ID in storefront catalogue: {pid}")
+            seen_ids.add(pid)
+
+    expected_counts = {
+        plan: sum(plan in (game.get("plans") or []) for game in games)
+        for plan in PLAN_ORDER
+    }
+    if catalogue.get("service_counts") != expected_counts:
+        raise RuntimeError("Storefront plan counts do not match the filtered local game rows.")
+    if catalogue.get("game_count_unique") != len(games):
+        raise RuntimeError("Storefront unique game count does not match its game rows.")
+    return {
+        "storefront_game_count": len(games),
+        "storefront_plan_counts": expected_counts,
+    }
+
+
 def validate_local_database(db: dict) -> dict:
     if db.get("schema_version") != 1:
         raise RuntimeError("Unsupported local catalogue schema version.")
