@@ -98,6 +98,7 @@ jobs:
           path.chmod(0o600)
           PY
           npm install --global sellauth-theme-cli@0.1.41
+          python scripts/patch_sellauth_cli.py "$(npm root -g)/sellauth-theme-cli/lib/sync-theme.js"
           rm -rf "themes/$SELLAUTH_THEME_ID"
           output="$(sellauth-theme pull --theme "$SELLAUTH_THEME_ID" --shop "$SELLAUTH_SHOP_ID" 2>&1)"
           echo "$output"
