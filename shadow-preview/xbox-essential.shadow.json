@@ -8,7 +8,7 @@
     "ea_play": "https://www.xbox.com/en-US/xbox-game-pass/games",
     "ubisoft_classics": "https://www.xbox.com/en-US/xbox-game-pass/games"
   },
-  "updated_at": "2026-12-24T02:12:31.870433+00:00",
+  "updated_at": "2026-12-24T02:20:09.677119+00:00",
   "service_counts": {
     "essential": 118,
     "pc": 575,
@@ -620,44 +620,15 @@
       ],
       "coming_soon": [
         {
-          "name": "Armatus",
-          "year": 2027,
-          "date_label": "Jan 7, 2027",
-          "date_type": "arrives"
-        },
-        {
-          "name": "Persona 6",
-          "date_label": "TBD",
-          "date_type": "tbd"
-        },
-        {
-          "name": "Tropico 7",
-          "year": 2027,
-          "date_label": "Jan 28, 2027",
-          "date_type": "arrives"
-        },
-        {
           "name": "JOIN US",
           "year": 2027,
           "date_label": "TBD",
           "date_type": "tbd"
         },
         {
-          "name": "STRANGER THAN HEAVEN",
+          "name": "Armatus",
           "year": 2027,
-          "date_label": "Jan 15, 2027",
-          "date_type": "arrives"
-        },
-        {
-          "name": "Alien Deathstorm",
-          "year": 2027,
-          "date_label": "TBD",
-          "date_type": "tbd"
-        },
-        {
-          "name": "Fable",
-          "year": 2027,
-          "date_label": "Feb 23, 2027",
+          "date_label": "Jan 7, 2027",
           "date_type": "arrives"
         },
         {
@@ -667,15 +638,21 @@
           "date_type": "arrives"
         },
         {
-          "name": "Wo Long 2: Wings of Ember",
+          "name": "Fable",
           "year": 2027,
-          "date_label": "Mar 4, 2027",
+          "date_label": "Feb 23, 2027",
           "date_type": "arrives"
         },
         {
           "name": "Witchbrook",
           "year": 2027,
           "date_label": "Jan 28, 2027",
+          "date_type": "arrives"
+        },
+        {
+          "name": "STRANGER THAN HEAVEN",
+          "year": 2027,
+          "date_label": "Jan 15, 2027",
           "date_type": "arrives"
         },
         {
@@ -691,10 +668,33 @@
           "date_type": "arrives"
         },
         {
+          "name": "Wo Long 2: Wings of Ember",
+          "year": 2027,
+          "date_label": "Mar 4, 2027",
+          "date_type": "arrives"
+        },
+        {
+          "name": "Tropico 7",
+          "year": 2027,
+          "date_label": "Jan 28, 2027",
+          "date_type": "arrives"
+        },
+        {
           "name": "Persona 4 Revival",
           "year": 2027,
           "date_label": "Feb 18, 2027",
           "date_type": "arrives"
+        },
+        {
+          "name": "Alien Deathstorm",
+          "year": 2027,
+          "date_label": "TBD",
+          "date_type": "tbd"
+        },
+        {
+          "name": "Persona 6",
+          "date_label": "TBD",
+          "date_type": "tbd"
         },
         {
           "name": "Mr Magpie's Harmless Card Game",
@@ -4065,6 +4065,54 @@
         {
           "genres": [
             "Third-Person",
+            "Simulator",
+            "Adventure"
+          ],
+          "game_modes": [
+            "Single-Player",
+            "Multiplayer",
+            "Co-Op"
+          ],
+          "game_style": [
+            "Action",
+            "Survival"
+          ],
+          "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coakyl.jpg",
+          "screenshot_urls": [
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc15ao0.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15ao1.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sczfjb.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sczfjc.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14m4q.jpg"
+          ],
+          "description": "Lead a cult and prepare for the end of the world in Join Us, the upcoming co-op, open-world survival experience. Ride bears, build up your perfect base, and prepare for the apocalypse.",
+          "year": 2027,
+          "name": "JOIN US",
+          "plan_added_dates": {},
+          "leaving_dates": {},
+          "developer": "Wolf Haus Games",
+          "publisher": "Wolf Haus Games",
+          "platforms": [
+            "Xbox Series X|S",
+            "PC (Microsoft Windows)"
+          ],
+          "plan_added_date_sources": {},
+          "plan_added_date_precision": {},
+          "plan_added_date_platforms": {},
+          "essential": false,
+          "pc_game_pass": true,
+          "premium": false,
+          "ultimate": true,
+          "ea_play": false,
+          "ubisoft_classics": false,
+          "new": false,
+          "leaving": false,
+          "availability_date": "TBD",
+          "availability_date_type": "tbd"
+        },
+        {
+          "genres": [
+            "Third-Person",
             "Role-Playing",
             "Adventure"
           ],
@@ -4116,315 +4164,6 @@
           "new": false,
           "leaving": false,
           "availability_date": "Jan 7, 2027",
-          "availability_date_type": "arrives"
-        },
-        {
-          "genres": [
-            "Third-Person",
-            "Role-Playing",
-            "Turn-Based Strategy",
-            "Adventure"
-          ],
-          "game_modes": [
-            "Single-Player"
-          ],
-          "game_style": [
-            "Drama",
-            "Mystery"
-          ],
-          "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc7cm.jpg",
-          "screenshot_urls": [
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc13yew.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13yex.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13yey.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13yez.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13yf0.jpg"
-          ],
-          "developer": "P Studio",
-          "publisher": "Atlus",
-          "description": "With over 30 million copies sold worldwide, the Persona series has defined a generation of RPG storytelling. Now, after years of anticipation, the next installment is finally revealed.",
-          "name": "Persona 6",
-          "plan_added_dates": {},
-          "leaving_dates": {},
-          "platforms": [
-            "Xbox Series X|S",
-            "PC (Microsoft Windows)",
-            "Handheld"
-          ],
-          "plan_added_date_sources": {},
-          "plan_added_date_precision": {},
-          "plan_added_date_platforms": {},
-          "essential": false,
-          "pc_game_pass": true,
-          "premium": false,
-          "ultimate": true,
-          "ea_play": false,
-          "ubisoft_classics": false,
-          "new": false,
-          "leaving": false,
-          "availability_date": "TBD",
-          "availability_date_type": "tbd"
-        },
-        {
-          "genres": [
-            "Isometric",
-            "Simulator",
-            "Strategy"
-          ],
-          "game_modes": [
-            "Single-Player"
-          ],
-          "game_style": [
-            "Comedy"
-          ],
-          "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coab61.jpg",
-          "screenshot_urls": [
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scymzl.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scymzm.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scymzn.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scymzo.jpg"
-          ],
-          "description": "Get rich or die trying! In Tropico 7, you step into El Presidente’s shiny boots again to build your island nation and – literally – move mountains. As glorious leader you guide your loyal citizens (and your Swiss Bank Account) through the ages toward untold prosperity.",
-          "year": 2027,
-          "name": "Tropico 7",
-          "plan_added_dates": {
-            "pc": "Jan 28, 2027",
-            "ultimate": "Jan 28, 2027"
-          },
-          "leaving_dates": {},
-          "release_date": "January 28th, 2027",
-          "developer": "Gaming Minds Studios",
-          "publisher": "Kalypso Media",
-          "platforms": [
-            "Xbox Series X|S",
-            "PC (Microsoft Windows)",
-            "Handheld"
-          ],
-          "plan_added_date_sources": {
-            "pc": "Microsoft PassMetadataByPassProductId",
-            "ultimate": "Microsoft PassMetadataByPassProductId"
-          },
-          "plan_added_date_precision": {
-            "pc": "day",
-            "ultimate": "day"
-          },
-          "plan_added_date_platforms": {},
-          "essential": false,
-          "pc_game_pass": true,
-          "premium": false,
-          "ultimate": true,
-          "ea_play": false,
-          "ubisoft_classics": false,
-          "new": false,
-          "leaving": false,
-          "availability_date": "Jan 28, 2027",
-          "availability_date_type": "arrives"
-        },
-        {
-          "genres": [
-            "Third-Person",
-            "Simulator",
-            "Adventure"
-          ],
-          "game_modes": [
-            "Single-Player",
-            "Multiplayer",
-            "Co-Op"
-          ],
-          "game_style": [
-            "Action",
-            "Survival"
-          ],
-          "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coakyl.jpg",
-          "screenshot_urls": [
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc15ao0.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15ao1.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sczfjb.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sczfjc.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14m4q.jpg"
-          ],
-          "description": "Lead a cult and prepare for the end of the world in Join Us, the upcoming co-op, open-world survival experience. Ride bears, build up your perfect base, and prepare for the apocalypse.",
-          "year": 2027,
-          "name": "JOIN US",
-          "plan_added_dates": {},
-          "leaving_dates": {},
-          "developer": "Wolf Haus Games",
-          "publisher": "Wolf Haus Games",
-          "platforms": [
-            "Xbox Series X|S",
-            "PC (Microsoft Windows)"
-          ],
-          "plan_added_date_sources": {},
-          "plan_added_date_precision": {},
-          "plan_added_date_platforms": {},
-          "essential": false,
-          "pc_game_pass": true,
-          "premium": false,
-          "ultimate": true,
-          "ea_play": false,
-          "ubisoft_classics": false,
-          "new": false,
-          "leaving": false,
-          "availability_date": "TBD",
-          "availability_date_type": "tbd"
-        },
-        {
-          "genres": [
-            "Third-Person",
-            "Fighting",
-            "Puzzle",
-            "Role-Playing",
-            "Adventure"
-          ],
-          "game_modes": [
-            "Single-Player"
-          ],
-          "game_style": [
-            "Action",
-            "Historical",
-            "Open World"
-          ],
-          "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobu6l.jpg",
-          "screenshot_urls": [
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc13ujs.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13ujo.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13ujp.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13uju.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13ujm.jpg"
-          ],
-          "description": "Stranger Than Heaven is an upcoming action-adventure game developed by Ryu Ga Gotoku Studio and published by Sega. The game follows a multi-decade story across five eras and five cities, centered on men searching for a place to belong. It combines close-quarters action with narrative elements, historical urban settings, and activities con...",
-          "year": 2027,
-          "name": "STRANGER THAN HEAVEN",
-          "plan_added_dates": {
-            "ultimate": "Jan 15, 2027"
-          },
-          "leaving_dates": {},
-          "developer": "Ryu Ga Gotoku Studio",
-          "publisher": "SEGA",
-          "platforms": [
-            "Xbox Series X|S"
-          ],
-          "plan_added_date_sources": {
-            "ultimate": "Microsoft PassMetadataByPassProductId"
-          },
-          "plan_added_date_precision": {
-            "ultimate": "day"
-          },
-          "plan_added_date_platforms": {},
-          "essential": false,
-          "pc_game_pass": false,
-          "premium": false,
-          "ultimate": true,
-          "ea_play": false,
-          "ubisoft_classics": false,
-          "new": false,
-          "leaving": false,
-          "availability_date": "Jan 15, 2027",
-          "availability_date_type": "arrives"
-        },
-        {
-          "genres": [
-            "First-Person",
-            "Shooter",
-            "Adventure"
-          ],
-          "game_modes": [
-            "Single-Player",
-            "Co-Op"
-          ],
-          "game_style": [
-            "Action",
-            "Sci-Fi"
-          ],
-          "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobtxi.jpg",
-          "screenshot_urls": [
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc12pm7.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12pm4.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12pm8.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12pm5.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12pm6.jpg"
-          ],
-          "description": "Explore a devastated off-world colony that is ravaged by a cataclysmic mega-storm and overrun by bloodthirsty aliens in Alien Deathstorm, the new sci-fi action horror FPS from Rebellion.",
-          "year": 2027,
-          "name": "Alien Deathstorm",
-          "plan_added_dates": {},
-          "leaving_dates": {},
-          "developer": "Rebellion",
-          "publisher": "Rebellion",
-          "platforms": [
-            "PC (Microsoft Windows)",
-            "Xbox Series X|S"
-          ],
-          "plan_added_date_sources": {},
-          "plan_added_date_precision": {},
-          "plan_added_date_platforms": {},
-          "essential": false,
-          "pc_game_pass": true,
-          "premium": false,
-          "ultimate": true,
-          "ea_play": false,
-          "ubisoft_classics": false,
-          "new": false,
-          "leaving": false,
-          "availability_date": "TBD",
-          "availability_date_type": "tbd"
-        },
-        {
-          "genres": [
-            "Third-Person",
-            "Role-Playing",
-            "Adventure"
-          ],
-          "game_modes": [
-            "Single-Player"
-          ],
-          "game_style": [
-            "Action",
-            "Fantasy",
-            "Open World"
-          ],
-          "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobc6d.jpg",
-          "screenshot_urls": [
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scsoet.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsoeu.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsoew.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsoev.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsoez.jpg"
-          ],
-          "description": "Become the Hero you want to be in an immersive open-world action-RPG where each choice shapes your journey, reputation is everything, and fairytale endings are never guaranteed.",
-          "year": 2027,
-          "name": "Fable",
-          "plan_added_dates": {
-            "pc": "Feb 23, 2027",
-            "ultimate": "Feb 23, 2027"
-          },
-          "leaving_dates": {},
-          "release_date": "February 23rd, 2027",
-          "developer": "Playground Games",
-          "publisher": "Xbox Game Studios",
-          "platforms": [
-            "Xbox Series X|S",
-            "PC (Microsoft Windows)",
-            "Handheld"
-          ],
-          "plan_added_date_sources": {
-            "pc": "Microsoft PassMetadataByPassProductId",
-            "ultimate": "Microsoft PassMetadataByPassProductId"
-          },
-          "plan_added_date_precision": {
-            "pc": "day",
-            "ultimate": "day"
-          },
-          "plan_added_date_platforms": {},
-          "essential": false,
-          "pc_game_pass": true,
-          "premium": false,
-          "ultimate": true,
-          "ea_play": false,
-          "ubisoft_classics": false,
-          "new": false,
-          "leaving": false,
-          "availability_date": "Feb 23, 2027",
           "availability_date_type": "arrives"
         },
         {
@@ -4488,31 +4227,32 @@
             "Adventure"
           ],
           "game_modes": [
-            "Single-Player",
-            "Multiplayer",
-            "Co-Op"
+            "Single-Player"
           ],
           "game_style": [
             "Action",
-            "Fantasy"
+            "Fantasy",
+            "Open World"
           ],
-          "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocjkb.jpg",
+          "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobc6d.jpg",
           "screenshot_urls": [
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc13ppk.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13ppl.jpg",
-            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13ppm.jpg"
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scsoet.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsoeu.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsoew.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsoev.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsoez.jpg"
           ],
-          "description": "Born from war's flames, a Phoenix ascends. In this dark fantasy Three Kingdoms action RPG from Team NINJA, players use offensive and defensive Chinese martial arts to fight back against mighty demons on the battlefields of the Three Kingdoms.",
+          "description": "Become the Hero you want to be in an immersive open-world action-RPG where each choice shapes your journey, reputation is everything, and fairytale endings are never guaranteed.",
           "year": 2027,
-          "name": "Wo Long 2: Wings of Ember",
+          "name": "Fable",
           "plan_added_dates": {
-            "pc": "Mar 4, 2027",
-            "ultimate": "Mar 4, 2027"
+            "pc": "Feb 23, 2027",
+            "ultimate": "Feb 23, 2027"
           },
           "leaving_dates": {},
-          "release_date": "March 4th, 2027",
-          "developer": "KOEI TECMO GAMES",
-          "publisher": "KOEI TECMO AMERICA",
+          "release_date": "February 23rd, 2027",
+          "developer": "Playground Games",
+          "publisher": "Xbox Game Studios",
           "platforms": [
             "Xbox Series X|S",
             "PC (Microsoft Windows)",
@@ -4535,7 +4275,7 @@
           "ubisoft_classics": false,
           "new": false,
           "leaving": false,
-          "availability_date": "Mar 4, 2027",
+          "availability_date": "Feb 23, 2027",
           "availability_date_type": "arrives"
         },
         {
@@ -4595,6 +4335,60 @@
           "new": false,
           "leaving": false,
           "availability_date": "Jan 28, 2027",
+          "availability_date_type": "arrives"
+        },
+        {
+          "genres": [
+            "Third-Person",
+            "Fighting",
+            "Puzzle",
+            "Role-Playing",
+            "Adventure"
+          ],
+          "game_modes": [
+            "Single-Player"
+          ],
+          "game_style": [
+            "Action",
+            "Historical",
+            "Open World"
+          ],
+          "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobu6l.jpg",
+          "screenshot_urls": [
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc13ujs.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13ujo.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13ujp.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13uju.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13ujm.jpg"
+          ],
+          "description": "Stranger Than Heaven is an upcoming action-adventure game developed by Ryu Ga Gotoku Studio and published by Sega. The game follows a multi-decade story across five eras and five cities, centered on men searching for a place to belong. It combines close-quarters action with narrative elements, historical urban settings, and activities con...",
+          "year": 2027,
+          "name": "STRANGER THAN HEAVEN",
+          "plan_added_dates": {
+            "ultimate": "Jan 15, 2027"
+          },
+          "leaving_dates": {},
+          "developer": "Ryu Ga Gotoku Studio",
+          "publisher": "SEGA",
+          "platforms": [
+            "Xbox Series X|S"
+          ],
+          "plan_added_date_sources": {
+            "ultimate": "Microsoft PassMetadataByPassProductId"
+          },
+          "plan_added_date_precision": {
+            "ultimate": "day"
+          },
+          "plan_added_date_platforms": {},
+          "essential": false,
+          "pc_game_pass": false,
+          "premium": false,
+          "ultimate": true,
+          "ea_play": false,
+          "ubisoft_classics": false,
+          "new": false,
+          "leaving": false,
+          "availability_date": "Jan 15, 2027",
           "availability_date_type": "arrives"
         },
         {
@@ -4714,6 +4508,118 @@
             "Adventure"
           ],
           "game_modes": [
+            "Single-Player",
+            "Multiplayer",
+            "Co-Op"
+          ],
+          "game_style": [
+            "Action",
+            "Fantasy"
+          ],
+          "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocjkb.jpg",
+          "screenshot_urls": [
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc13ppk.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13ppl.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13ppm.jpg"
+          ],
+          "description": "Born from war's flames, a Phoenix ascends. In this dark fantasy Three Kingdoms action RPG from Team NINJA, players use offensive and defensive Chinese martial arts to fight back against mighty demons on the battlefields of the Three Kingdoms.",
+          "year": 2027,
+          "name": "Wo Long 2: Wings of Ember",
+          "plan_added_dates": {
+            "pc": "Mar 4, 2027",
+            "ultimate": "Mar 4, 2027"
+          },
+          "leaving_dates": {},
+          "release_date": "March 4th, 2027",
+          "developer": "KOEI TECMO GAMES",
+          "publisher": "KOEI TECMO AMERICA",
+          "platforms": [
+            "Xbox Series X|S",
+            "PC (Microsoft Windows)",
+            "Handheld"
+          ],
+          "plan_added_date_sources": {
+            "pc": "Microsoft PassMetadataByPassProductId",
+            "ultimate": "Microsoft PassMetadataByPassProductId"
+          },
+          "plan_added_date_precision": {
+            "pc": "day",
+            "ultimate": "day"
+          },
+          "plan_added_date_platforms": {},
+          "essential": false,
+          "pc_game_pass": true,
+          "premium": false,
+          "ultimate": true,
+          "ea_play": false,
+          "ubisoft_classics": false,
+          "new": false,
+          "leaving": false,
+          "availability_date": "Mar 4, 2027",
+          "availability_date_type": "arrives"
+        },
+        {
+          "genres": [
+            "Isometric",
+            "Simulator",
+            "Strategy"
+          ],
+          "game_modes": [
+            "Single-Player"
+          ],
+          "game_style": [
+            "Comedy"
+          ],
+          "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coab61.jpg",
+          "screenshot_urls": [
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scymzl.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scymzm.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scymzn.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scymzo.jpg"
+          ],
+          "description": "Get rich or die trying! In Tropico 7, you step into El Presidente’s shiny boots again to build your island nation and – literally – move mountains. As glorious leader you guide your loyal citizens (and your Swiss Bank Account) through the ages toward untold prosperity.",
+          "year": 2027,
+          "name": "Tropico 7",
+          "plan_added_dates": {
+            "pc": "Jan 28, 2027",
+            "ultimate": "Jan 28, 2027"
+          },
+          "leaving_dates": {},
+          "release_date": "January 28th, 2027",
+          "developer": "Gaming Minds Studios",
+          "publisher": "Kalypso Media",
+          "platforms": [
+            "Xbox Series X|S",
+            "PC (Microsoft Windows)",
+            "Handheld"
+          ],
+          "plan_added_date_sources": {
+            "pc": "Microsoft PassMetadataByPassProductId",
+            "ultimate": "Microsoft PassMetadataByPassProductId"
+          },
+          "plan_added_date_precision": {
+            "pc": "day",
+            "ultimate": "day"
+          },
+          "plan_added_date_platforms": {},
+          "essential": false,
+          "pc_game_pass": true,
+          "premium": false,
+          "ultimate": true,
+          "ea_play": false,
+          "ubisoft_classics": false,
+          "new": false,
+          "leaving": false,
+          "availability_date": "Jan 28, 2027",
+          "availability_date_type": "arrives"
+        },
+        {
+          "genres": [
+            "Third-Person",
+            "Role-Playing",
+            "Adventure"
+          ],
+          "game_modes": [
             "Single-Player"
           ],
           "game_style": [
@@ -4762,6 +4668,100 @@
           "leaving": false,
           "availability_date": "Feb 18, 2027",
           "availability_date_type": "arrives"
+        },
+        {
+          "genres": [
+            "First-Person",
+            "Shooter",
+            "Adventure"
+          ],
+          "game_modes": [
+            "Single-Player",
+            "Co-Op"
+          ],
+          "game_style": [
+            "Action",
+            "Sci-Fi"
+          ],
+          "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobtxi.jpg",
+          "screenshot_urls": [
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc12pm7.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12pm4.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12pm8.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12pm5.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12pm6.jpg"
+          ],
+          "description": "Explore a devastated off-world colony that is ravaged by a cataclysmic mega-storm and overrun by bloodthirsty aliens in Alien Deathstorm, the new sci-fi action horror FPS from Rebellion.",
+          "year": 2027,
+          "name": "Alien Deathstorm",
+          "plan_added_dates": {},
+          "leaving_dates": {},
+          "developer": "Rebellion",
+          "publisher": "Rebellion",
+          "platforms": [
+            "PC (Microsoft Windows)",
+            "Xbox Series X|S"
+          ],
+          "plan_added_date_sources": {},
+          "plan_added_date_precision": {},
+          "plan_added_date_platforms": {},
+          "essential": false,
+          "pc_game_pass": true,
+          "premium": false,
+          "ultimate": true,
+          "ea_play": false,
+          "ubisoft_classics": false,
+          "new": false,
+          "leaving": false,
+          "availability_date": "TBD",
+          "availability_date_type": "tbd"
+        },
+        {
+          "genres": [
+            "Third-Person",
+            "Role-Playing",
+            "Turn-Based Strategy",
+            "Adventure"
+          ],
+          "game_modes": [
+            "Single-Player"
+          ],
+          "game_style": [
+            "Drama",
+            "Mystery"
+          ],
+          "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc7cm.jpg",
+          "screenshot_urls": [
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc13yew.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13yex.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13yey.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13yez.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13yf0.jpg"
+          ],
+          "developer": "P Studio",
+          "publisher": "Atlus",
+          "description": "With over 30 million copies sold worldwide, the Persona series has defined a generation of RPG storytelling. Now, after years of anticipation, the next installment is finally revealed.",
+          "name": "Persona 6",
+          "plan_added_dates": {},
+          "leaving_dates": {},
+          "platforms": [
+            "Xbox Series X|S",
+            "PC (Microsoft Windows)",
+            "Handheld"
+          ],
+          "plan_added_date_sources": {},
+          "plan_added_date_precision": {},
+          "plan_added_date_platforms": {},
+          "essential": false,
+          "pc_game_pass": true,
+          "premium": false,
+          "ultimate": true,
+          "ea_play": false,
+          "ubisoft_classics": false,
+          "new": false,
+          "leaving": false,
+          "availability_date": "TBD",
+          "availability_date_type": "tbd"
         },
         {
           "name": "Mr Magpie's Harmless Card Game",
@@ -8569,8 +8569,8 @@
         "Multi-Player Online Battle Arena"
       ],
       "platforms": [
-        "Xbox Series X|S",
         "PC (Microsoft Windows)",
+        "Xbox Series X|S",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {
@@ -15168,9 +15168,9 @@
         "Shooter"
       ],
       "platforms": [
+        "PC (Microsoft Windows)",
         "Xbox One",
         "Xbox Series X|S",
-        "PC (Microsoft Windows)",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {
@@ -15913,8 +15913,8 @@
       "leaving_plan_order": {},
       "leaving_dates": {},
       "platforms": [
-        "Xbox Series X|S",
         "PC (Microsoft Windows)",
+        "Xbox Series X|S",
         "Cloud Gaming"
       ],
       "essential": true,
@@ -29524,9 +29524,9 @@
         "Racing & flying"
       ],
       "platforms": [
+        "PC (Microsoft Windows)",
         "Xbox One",
         "Xbox Series X|S",
-        "PC (Microsoft Windows)",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {
@@ -30117,9 +30117,9 @@
         "Shooter"
       ],
       "platforms": [
-        "PC (Microsoft Windows)",
         "Xbox One",
         "Xbox Series X|S",
+        "PC (Microsoft Windows)",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {
@@ -32844,8 +32844,8 @@
         "Shooter"
       ],
       "platforms": [
-        "Xbox Series X|S",
         "PC (Microsoft Windows)",
+        "Xbox Series X|S",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {
@@ -40026,8 +40026,8 @@
         "Simulation"
       ],
       "platforms": [
-        "Xbox Series X|S",
         "PC (Microsoft Windows)",
+        "Xbox Series X|S",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {

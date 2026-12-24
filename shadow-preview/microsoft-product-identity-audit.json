@@ -1783,12 +1783,12 @@
           "entry": "2024-11-14T18:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0P85B": {
-          "entry": "2024-11-14T18:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC10QFD": {
           "entry": "2026-12-17T00:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0P85B": {
+          "entry": "2024-11-14T18:00:00Z",
           "exit": null
         },
         "CFQ7TTC0KGQ8": {
@@ -1909,15 +1909,15 @@
           "entry": "2026-04-21T13:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0K5DJ": {
-          "entry": "2025-10-30T16:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0P85B": {
           "entry": "2025-10-30T16:00:00Z",
           "exit": null
         },
         "CFQ7TTC0KGQ8": {
+          "entry": "2025-10-30T16:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
           "entry": "2025-10-30T16:00:00Z",
           "exit": null
         }
@@ -1988,24 +1988,24 @@
         "premium"
       ],
       "pass_dates": {
-        "CFQ7TTC0K5DJ": {
-          "entry": "2023-09-14T12:00:00Z",
+        "CFQ7TTC10QFD": {
+          "entry": "2026-04-23T15:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0P85B": {
+          "entry": "2024-08-12T14:00:00Z",
           "exit": null
         },
         "CFQ7TTC0KGQ8": {
           "entry": "2020-12-17T01:00:00Z",
           "exit": null
         },
-        "CFQ7TTC10QFD": {
-          "entry": "2026-04-23T15:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0K6L8": {
           "entry": "2021-12-14T19:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0P85B": {
-          "entry": "2024-08-12T14:00:00Z",
+        "CFQ7TTC0K5DJ": {
+          "entry": "2023-09-14T12:00:00Z",
           "exit": null
         }
       }
@@ -2042,15 +2042,15 @@
           "entry": "2026-09-16T02:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0K5DJ": {
-          "entry": "2026-09-16T02:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0P85B": {
           "entry": "2026-09-16T02:00:00Z",
           "exit": null
         },
         "CFQ7TTC0KGQ8": {
+          "entry": "2026-09-16T02:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
           "entry": "2026-09-16T02:00:00Z",
           "exit": null
         }
@@ -2121,13 +2121,13 @@
         "ubisoft_classics"
       ],
       "pass_dates": {
-        "CFQ7TTC0KHS0": {
-          "entry": "2026-12-03T10:00:00Z",
-          "exit": "2099-04-26T00:00:00Z"
-        },
         "CFQ7TTC0K6L8": {
           "entry": "2025-05-01T16:00:00Z",
           "exit": null
+        },
+        "CFQ7TTC0KHS0": {
+          "entry": "2026-12-03T10:00:00Z",
+          "exit": "2099-04-26T00:00:00Z"
         },
         "CFQ7TTBZT8K1": {
           "entry": "2026-12-03T10:00:00Z",
@@ -2309,8 +2309,8 @@
       "product_type": "Game",
       "is_ea_play": false,
       "platforms": [
-        "XboxSeriesX",
         "PC",
+        "XboxSeriesX",
         "XCloud"
       ],
       "xbox_title_id": null,
@@ -2469,16 +2469,16 @@
           "entry": "2025-04-02T16:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0K5DJ": {
-          "entry": "2025-10-01T16:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0P85B": {
           "entry": "2025-10-01T16:00:00Z",
           "exit": null
         },
         "CFQ7TTC0KGQ8": {
           "entry": "2025-04-02T16:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
+          "entry": "2025-10-01T16:00:00Z",
           "exit": null
         }
       }
@@ -2538,13 +2538,13 @@
         "ubisoft_classics"
       ],
       "pass_dates": {
-        "CFQ7TTC0KHS0": {
-          "entry": "2026-01-08T10:00:00Z",
-          "exit": "2099-04-26T00:00:00Z"
-        },
         "CFQ7TTC0K6L8": {
           "entry": "2025-10-01T16:00:00Z",
           "exit": null
+        },
+        "CFQ7TTC0KHS0": {
+          "entry": "2026-01-08T10:00:00Z",
+          "exit": "2099-04-26T00:00:00Z"
         },
         "CFQ7TTBZT8K1": {
           "entry": "2026-01-08T10:00:00Z",
@@ -2581,10 +2581,6 @@
         "ubisoft_classics"
       ],
       "pass_dates": {
-        "CFQ7TTC0KGQ8": {
-          "entry": "2022-09-15T16:00:00Z",
-          "exit": null
-        },
         "CFQ7TTBZT8LN": {
           "entry": "2026-11-19T20:00:00Z",
           "exit": null
@@ -2593,16 +2589,20 @@
           "entry": "2026-11-19T20:00:00Z",
           "exit": "2099-04-26T00:00:00Z"
         },
-        "CFQ7TTC0K6L8": {
-          "entry": "2022-09-15T15:00:00Z",
-          "exit": null
-        },
         "CFQ7TTBZT8K1": {
           "entry": "2026-12-03T10:00:00Z",
           "exit": "2099-04-26T00:00:00Z"
         },
         "CFQ7TTC0P85B": {
           "entry": "2024-08-12T14:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0KGQ8": {
+          "entry": "2022-09-15T16:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K6L8": {
+          "entry": "2022-09-15T15:00:00Z",
           "exit": null
         }
       }
@@ -2636,10 +2636,6 @@
         "ubisoft_classics"
       ],
       "pass_dates": {
-        "CFQ7TTC0KGQ8": {
-          "entry": "2022-06-07T00:00:00Z",
-          "exit": null
-        },
         "CFQ7TTBZT8LN": {
           "entry": "2026-11-19T20:00:00Z",
           "exit": null
@@ -2648,16 +2644,20 @@
           "entry": "2026-11-19T20:00:00Z",
           "exit": "2099-04-26T00:00:00Z"
         },
-        "CFQ7TTC0K6L8": {
-          "entry": "2022-06-07T00:00:00Z",
-          "exit": null
-        },
         "CFQ7TTBZT8K1": {
           "entry": "2026-12-03T10:00:00Z",
           "exit": "2099-04-26T00:00:00Z"
         },
         "CFQ7TTC0P85B": {
           "entry": "2024-08-12T14:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0KGQ8": {
+          "entry": "2022-06-07T00:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K6L8": {
+          "entry": "2022-06-07T00:00:00Z",
           "exit": null
         }
       }
@@ -2687,13 +2687,13 @@
         "ubisoft_classics"
       ],
       "pass_dates": {
-        "CFQ7TTC0KHS0": {
-          "entry": "2025-10-01T16:00:00Z",
-          "exit": "2099-04-26T00:00:00Z"
-        },
         "CFQ7TTBZT8LN": {
           "entry": "2025-10-01T16:00:00Z",
           "exit": null
+        },
+        "CFQ7TTC0KHS0": {
+          "entry": "2025-10-01T16:00:00Z",
+          "exit": "2099-04-26T00:00:00Z"
         },
         "CFQ7TTBZT8K1": {
           "entry": "2026-10-08T10:00:00Z",
@@ -2732,10 +2732,6 @@
           "entry": "2025-10-01T16:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0KGQ8": {
-          "entry": "2025-10-01T16:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0KHS0": {
           "entry": "2025-10-01T16:00:00Z",
           "exit": "2099-04-26T00:00:00Z"
@@ -2743,6 +2739,10 @@
         "CFQ7TTBZT8K1": {
           "entry": "2026-12-03T10:00:00Z",
           "exit": "2099-04-26T00:00:00Z"
+        },
+        "CFQ7TTC0KGQ8": {
+          "entry": "2025-10-01T16:00:00Z",
+          "exit": null
         }
       }
     },
@@ -2775,10 +2775,6 @@
         "ubisoft_classics"
       ],
       "pass_dates": {
-        "CFQ7TTC0KGQ8": {
-          "entry": "2024-01-09T16:00:00Z",
-          "exit": null
-        },
         "CFQ7TTBZT8LN": {
           "entry": "2026-11-19T20:00:00Z",
           "exit": null
@@ -2787,16 +2783,20 @@
           "entry": "2026-11-19T20:00:00Z",
           "exit": "2028-07-01T10:00:00Z"
         },
-        "CFQ7TTC0K6L8": {
-          "entry": "2024-01-09T16:00:00Z",
-          "exit": null
-        },
         "CFQ7TTBZT8K1": {
           "entry": "2026-12-03T10:00:00Z",
           "exit": "2028-07-01T10:00:00Z"
         },
         "CFQ7TTC0P85B": {
           "entry": "2024-08-12T14:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0KGQ8": {
+          "entry": "2024-01-09T16:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K6L8": {
+          "entry": "2024-01-09T16:00:00Z",
           "exit": null
         }
       }
@@ -2827,13 +2827,13 @@
         "ubisoft_classics"
       ],
       "pass_dates": {
-        "CFQ7TTC0KHS0": {
-          "entry": "2025-10-01T16:00:00Z",
-          "exit": "2099-04-26T00:00:00Z"
-        },
         "CFQ7TTBZT8LN": {
           "entry": "2025-10-01T16:00:00Z",
           "exit": null
+        },
+        "CFQ7TTC0KHS0": {
+          "entry": "2025-10-01T16:00:00Z",
+          "exit": "2099-04-26T00:00:00Z"
         },
         "CFQ7TTBZT8K1": {
           "entry": "2026-10-08T10:00:00Z",
@@ -2900,13 +2900,13 @@
         "ubisoft_classics"
       ],
       "pass_dates": {
-        "CFQ7TTC0KHS0": {
-          "entry": "2025-10-01T16:00:00Z",
-          "exit": "2099-04-26T00:00:00Z"
-        },
         "CFQ7TTBZT8LN": {
           "entry": "2025-10-01T16:00:00Z",
           "exit": null
+        },
+        "CFQ7TTC0KHS0": {
+          "entry": "2025-10-01T16:00:00Z",
+          "exit": "2099-04-26T00:00:00Z"
         },
         "CFQ7TTBZT8K1": {
           "entry": "2026-10-08T10:00:00Z",
@@ -2946,10 +2946,6 @@
           "entry": "2025-10-01T16:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0KGQ8": {
-          "entry": "2025-10-01T16:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0KHS0": {
           "entry": "2025-10-01T16:00:00Z",
           "exit": "2099-04-26T00:00:00Z"
@@ -2957,6 +2953,10 @@
         "CFQ7TTBZT8K1": {
           "entry": "2026-12-03T10:00:00Z",
           "exit": "2099-04-26T00:00:00Z"
+        },
+        "CFQ7TTC0KGQ8": {
+          "entry": "2025-10-01T16:00:00Z",
+          "exit": null
         }
       }
     },
@@ -3020,14 +3020,6 @@
         "ubisoft_classics"
       ],
       "pass_dates": {
-        "CFQ7TTC0QH5H": {
-          "entry": "2026-12-03T10:00:00Z",
-          "exit": "2099-04-26T00:00:00Z"
-        },
-        "CFQ7TTC0KGQ8": {
-          "entry": "2025-08-07T16:00:00Z",
-          "exit": null
-        },
         "CFQ7TTBZT8LN": {
           "entry": "2026-11-19T20:00:00Z",
           "exit": null
@@ -3036,13 +3028,21 @@
           "entry": "2026-11-19T20:00:00Z",
           "exit": "2099-04-26T00:00:00Z"
         },
-        "CFQ7TTC0K6L8": {
-          "entry": "2025-08-07T16:00:00Z",
-          "exit": null
-        },
         "CFQ7TTBZT8K1": {
           "entry": "2026-12-03T10:00:00Z",
           "exit": "2099-04-26T00:00:00Z"
+        },
+        "CFQ7TTC0QH5H": {
+          "entry": "2026-12-03T10:00:00Z",
+          "exit": "2099-04-26T00:00:00Z"
+        },
+        "CFQ7TTC0KGQ8": {
+          "entry": "2025-08-07T16:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K6L8": {
+          "entry": "2025-08-07T16:00:00Z",
+          "exit": null
         }
       }
     },
@@ -3108,24 +3108,24 @@
         "premium"
       ],
       "pass_dates": {
-        "CFQ7TTC0K5DJ": {
-          "entry": "2023-09-14T12:00:00Z",
+        "CFQ7TTC10QFD": {
+          "entry": "2026-04-23T15:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0P85B": {
+          "entry": "2024-08-12T14:00:00Z",
           "exit": null
         },
         "CFQ7TTC0KGQ8": {
           "entry": "2019-06-09T06:59:00Z",
           "exit": null
         },
-        "CFQ7TTC10QFD": {
-          "entry": "2026-04-23T15:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0K6L8": {
           "entry": "2019-06-09T06:59:00Z",
           "exit": null
         },
-        "CFQ7TTC0P85B": {
-          "entry": "2024-08-12T14:00:00Z",
+        "CFQ7TTC0K5DJ": {
+          "entry": "2023-09-14T12:00:00Z",
           "exit": null
         }
       }
@@ -3156,10 +3156,6 @@
         "ubisoft_classics"
       ],
       "pass_dates": {
-        "CFQ7TTC0KGQ8": {
-          "entry": "2026-02-17T15:00:00Z",
-          "exit": null
-        },
         "CFQ7TTBZT8LN": {
           "entry": "2026-11-19T20:00:00Z",
           "exit": null
@@ -3168,13 +3164,17 @@
           "entry": "2026-11-19T20:00:00Z",
           "exit": "2028-02-16T10:00:00Z"
         },
-        "CFQ7TTC0K6L8": {
-          "entry": "2026-02-17T15:00:00Z",
-          "exit": null
-        },
         "CFQ7TTBZT8K1": {
           "entry": "2026-12-03T10:00:00Z",
           "exit": "2028-02-16T10:00:00Z"
+        },
+        "CFQ7TTC0KGQ8": {
+          "entry": "2026-02-17T15:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K6L8": {
+          "entry": "2026-02-17T15:00:00Z",
+          "exit": null
         }
       }
     },
@@ -3367,12 +3367,12 @@
           "entry": "2017-05-24T00:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0K5DJ": {
-          "entry": "2026-11-15T00:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0P85B": {
           "entry": "2024-08-12T14:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
+          "entry": "2026-11-15T00:00:00Z",
           "exit": null
         }
       }
@@ -3406,12 +3406,12 @@
           "entry": "2017-05-24T00:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0K5DJ": {
-          "entry": "2026-11-15T00:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0P85B": {
           "entry": "2024-08-12T14:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
+          "entry": "2026-11-15T00:00:00Z",
           "exit": null
         }
       }
@@ -3445,12 +3445,12 @@
           "entry": "2017-05-24T00:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0K5DJ": {
-          "entry": "2026-11-15T00:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0P85B": {
           "entry": "2024-08-12T14:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
+          "entry": "2026-11-15T00:00:00Z",
           "exit": null
         }
       }
@@ -3484,24 +3484,24 @@
         "premium"
       ],
       "pass_dates": {
-        "CFQ7TTC0K5DJ": {
-          "entry": "2025-03-26T00:00:00Z",
+        "CFQ7TTC10QFD": {
+          "entry": "2026-04-23T15:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0P85B": {
+          "entry": "2024-08-12T14:00:00Z",
           "exit": null
         },
         "CFQ7TTC0KGQ8": {
           "entry": "2026-05-15T18:00:00Z",
           "exit": null
         },
-        "CFQ7TTC10QFD": {
-          "entry": "2026-04-23T15:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0K6L8": {
           "entry": "2019-06-09T20:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0P85B": {
-          "entry": "2024-08-12T14:00:00Z",
+        "CFQ7TTC0K5DJ": {
+          "entry": "2025-03-26T00:00:00Z",
           "exit": null
         }
       }
@@ -3771,24 +3771,24 @@
         "premium"
       ],
       "pass_dates": {
-        "CFQ7TTC0K5DJ": {
+        "CFQ7TTC10QFD": {
           "entry": "2026-05-08T09:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0P85B": {
+          "entry": "2024-08-12T14:00:00Z",
           "exit": null
         },
         "CFQ7TTC0KGQ8": {
           "entry": "2020-08-20T00:00:00Z",
           "exit": null
         },
-        "CFQ7TTC10QFD": {
-          "entry": "2026-05-08T09:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0K6L8": {
           "entry": "2020-08-20T00:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0P85B": {
-          "entry": "2024-08-12T14:00:00Z",
+        "CFQ7TTC0K5DJ": {
+          "entry": "2026-05-08T09:00:00Z",
           "exit": null
         }
       }
@@ -4294,24 +4294,24 @@
         "premium"
       ],
       "pass_dates": {
-        "CFQ7TTC0K5DJ": {
+        "CFQ7TTC10QFD": {
           "entry": "2026-05-08T23:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0P85B": {
+          "entry": "2024-08-12T14:00:00Z",
           "exit": null
         },
         "CFQ7TTC0KGQ8": {
           "entry": "2026-07-22T16:00:00Z",
           "exit": null
         },
-        "CFQ7TTC10QFD": {
-          "entry": "2026-05-08T23:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0K6L8": {
           "entry": "2021-07-26T00:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0P85B": {
-          "entry": "2024-08-12T14:00:00Z",
+        "CFQ7TTC0K5DJ": {
+          "entry": "2026-05-08T23:00:00Z",
           "exit": null
         }
       }
@@ -4568,19 +4568,19 @@
         "premium"
       ],
       "pass_dates": {
-        "CFQ7TTC0KHS0": {
-          "entry": "2025-12-04T16:00:00Z",
-          "exit": null
-        },
-        "CFQ7TTC0K5DJ": {
-          "entry": "2025-12-04T16:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0KGQ8": {
           "entry": "2025-12-04T16:00:00Z",
           "exit": null
         },
+        "CFQ7TTC0KHS0": {
+          "entry": "2025-12-04T16:00:00Z",
+          "exit": null
+        },
         "CFQ7TTC0P85B": {
+          "entry": "2025-12-04T16:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
           "entry": "2025-12-04T16:00:00Z",
           "exit": null
         }
@@ -4860,9 +4860,9 @@
       "product_type": "Game",
       "is_ea_play": false,
       "platforms": [
+        "PC",
         "XboxOne",
         "XboxSeriesX",
-        "PC",
         "XCloud"
       ],
       "xbox_title_id": null,
@@ -5099,8 +5099,8 @@
       "product_type": "Game",
       "is_ea_play": false,
       "platforms": [
-        "XboxSeriesX",
         "PC",
+        "XboxSeriesX",
         "XCloud"
       ],
       "xbox_title_id": null,
@@ -5121,16 +5121,16 @@
           "entry": "2025-04-09T17:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0K5DJ": {
-          "entry": "2025-10-01T16:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0P85B": {
           "entry": "2025-10-01T16:00:00Z",
           "exit": null
         },
         "CFQ7TTC0KGQ8": {
           "entry": "2025-04-09T17:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
+          "entry": "2025-10-01T16:00:00Z",
           "exit": null
         }
       }
@@ -5348,13 +5348,13 @@
         "ubisoft_classics"
       ],
       "pass_dates": {
-        "CFQ7TTC0KHS0": {
-          "entry": "2025-10-01T16:00:00Z",
-          "exit": "2099-04-26T00:00:00Z"
-        },
         "CFQ7TTBZT8LN": {
           "entry": "2025-10-01T16:00:00Z",
           "exit": null
+        },
+        "CFQ7TTC0KHS0": {
+          "entry": "2025-10-01T16:00:00Z",
+          "exit": "2099-04-26T00:00:00Z"
         },
         "CFQ7TTBZT8K1": {
           "entry": "2026-09-24T00:00:00Z",
@@ -5391,24 +5391,24 @@
         "premium"
       ],
       "pass_dates": {
-        "CFQ7TTC0K5DJ": {
-          "entry": "2023-12-06T00:00:00Z",
+        "CFQ7TTC10QFD": {
+          "entry": "2026-04-23T15:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0P85B": {
+          "entry": "2024-08-12T14:00:00Z",
           "exit": null
         },
         "CFQ7TTC0KGQ8": {
           "entry": "2022-10-04T14:00:00Z",
           "exit": null
         },
-        "CFQ7TTC10QFD": {
-          "entry": "2026-04-23T15:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0K6L8": {
           "entry": "2022-10-04T14:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0P85B": {
-          "entry": "2024-08-12T14:00:00Z",
+        "CFQ7TTC0K5DJ": {
+          "entry": "2023-12-06T00:00:00Z",
           "exit": null
         }
       }
@@ -5441,16 +5441,16 @@
           "entry": "2023-02-15T09:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0K5DJ": {
-          "entry": "2025-10-01T16:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC10QFD": {
           "entry": "2026-04-23T15:00:00Z",
           "exit": null
         },
         "CFQ7TTC0P85B": {
           "entry": "2024-08-12T14:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
+          "entry": "2025-10-01T16:00:00Z",
           "exit": null
         }
       }
@@ -5485,15 +5485,11 @@
         "premium"
       ],
       "pass_dates": {
-        "CFQ7TTC0K5DJ": {
-          "entry": "2024-08-21T00:00:00Z",
+        "CFQ7TTC10QFD": {
+          "entry": "2026-04-23T15:00:00Z",
           "exit": null
         },
         "CFQ7TTC0KGQ8": {
-          "entry": "2020-05-21T00:00:00Z",
-          "exit": null
-        },
-        "CFQ7TTC0K6L8": {
           "entry": "2020-05-21T00:00:00Z",
           "exit": null
         },
@@ -5501,8 +5497,12 @@
           "entry": "2024-08-12T14:00:00Z",
           "exit": null
         },
-        "CFQ7TTC10QFD": {
-          "entry": "2026-04-23T15:00:00Z",
+        "CFQ7TTC0K6L8": {
+          "entry": "2020-05-21T00:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
+          "entry": "2024-08-21T00:00:00Z",
           "exit": null
         }
       }
@@ -5577,7 +5577,11 @@
         "premium"
       ],
       "pass_dates": {
-        "CFQ7TTC0K5DJ": {
+        "CFQ7TTC10QFD": {
+          "entry": "2026-07-22T16:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0P85B": {
           "entry": "2026-07-22T16:00:00Z",
           "exit": null
         },
@@ -5585,15 +5589,11 @@
           "entry": "2026-07-22T16:00:00Z",
           "exit": null
         },
-        "CFQ7TTC10QFD": {
-          "entry": "2026-07-22T16:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0K6L8": {
           "entry": "2026-07-22T16:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0P85B": {
+        "CFQ7TTC0K5DJ": {
           "entry": "2026-07-22T16:00:00Z",
           "exit": null
         }
@@ -5702,16 +5702,16 @@
           "entry": "2024-03-13T00:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0K5DJ": {
-          "entry": "2024-08-21T00:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC10QFD": {
           "entry": "2026-04-23T15:00:00Z",
           "exit": null
         },
         "CFQ7TTC0P85B": {
           "entry": "2024-08-12T14:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
+          "entry": "2024-08-21T00:00:00Z",
           "exit": null
         }
       }
@@ -5744,16 +5744,16 @@
           "entry": "2024-03-13T00:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0K5DJ": {
-          "entry": "2024-08-21T00:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC10QFD": {
           "entry": "2026-04-23T15:00:00Z",
           "exit": null
         },
         "CFQ7TTC0P85B": {
           "entry": "2024-08-12T14:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
+          "entry": "2024-08-21T00:00:00Z",
           "exit": null
         }
       }
@@ -5820,16 +5820,16 @@
           "entry": "2022-10-11T00:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0K5DJ": {
-          "entry": "2026-05-08T09:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC10QFD": {
           "entry": "2026-05-08T09:00:00Z",
           "exit": null
         },
         "CFQ7TTC0P85B": {
           "entry": "2024-07-11T18:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
+          "entry": "2026-05-08T09:00:00Z",
           "exit": null
         }
       }
@@ -5863,16 +5863,16 @@
           "entry": "2017-09-29T00:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0K5DJ": {
-          "entry": "2026-07-01T00:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC10QFD": {
           "entry": "2026-07-01T00:00:00Z",
           "exit": null
         },
         "CFQ7TTC0P85B": {
           "entry": "2024-07-11T18:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
+          "entry": "2026-07-01T00:00:00Z",
           "exit": null
         }
       }
@@ -6059,15 +6059,15 @@
           "entry": "2024-12-04T00:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0K5DJ": {
-          "entry": "2024-12-04T00:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC10QFD": {
           "entry": "2024-12-04T00:00:00Z",
           "exit": null
         },
         "CFQ7TTC0P85B": {
+          "entry": "2024-12-04T00:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
           "entry": "2024-12-04T00:00:00Z",
           "exit": null
         }
@@ -6143,15 +6143,15 @@
         "premium"
       ],
       "pass_dates": {
-        "CFQ7TTC0K5DJ": {
+        "CFQ7TTC10QFD": {
           "entry": "2026-07-22T16:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0P85B": {
+          "entry": "2024-08-12T14:00:00Z",
           "exit": null
         },
         "CFQ7TTC0KGQ8": {
-          "entry": "2026-07-22T16:00:00Z",
-          "exit": null
-        },
-        "CFQ7TTC10QFD": {
           "entry": "2026-07-22T16:00:00Z",
           "exit": null
         },
@@ -6159,8 +6159,8 @@
           "entry": "2021-07-26T00:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0P85B": {
-          "entry": "2024-08-12T14:00:00Z",
+        "CFQ7TTC0K5DJ": {
+          "entry": "2026-07-22T16:00:00Z",
           "exit": null
         }
       }
@@ -6363,24 +6363,24 @@
         "premium"
       ],
       "pass_dates": {
-        "CFQ7TTC0K5DJ": {
-          "entry": "2024-12-04T00:00:00Z",
+        "CFQ7TTC10QFD": {
+          "entry": "2026-04-23T15:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0P85B": {
+          "entry": "2024-08-12T14:00:00Z",
           "exit": null
         },
         "CFQ7TTC0KGQ8": {
           "entry": "2026-04-08T00:00:00Z",
           "exit": null
         },
-        "CFQ7TTC10QFD": {
-          "entry": "2026-04-23T15:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0K6L8": {
           "entry": "2020-05-26T00:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0P85B": {
-          "entry": "2024-08-12T14:00:00Z",
+        "CFQ7TTC0K5DJ": {
+          "entry": "2024-12-04T00:00:00Z",
           "exit": null
         }
       }
@@ -6845,24 +6845,24 @@
         "premium"
       ],
       "pass_dates": {
-        "CFQ7TTC0K5DJ": {
-          "entry": "2023-09-14T12:00:00Z",
+        "CFQ7TTC10QFD": {
+          "entry": "2026-04-23T15:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0P85B": {
+          "entry": "2024-08-12T14:00:00Z",
           "exit": null
         },
         "CFQ7TTC0KGQ8": {
           "entry": "2019-10-24T00:00:00Z",
           "exit": null
         },
-        "CFQ7TTC10QFD": {
-          "entry": "2026-04-23T15:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0K6L8": {
           "entry": "2019-05-07T00:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0P85B": {
-          "entry": "2024-08-12T14:00:00Z",
+        "CFQ7TTC0K5DJ": {
+          "entry": "2023-09-14T12:00:00Z",
           "exit": null
         }
       }
@@ -7181,15 +7181,11 @@
         "premium"
       ],
       "pass_dates": {
-        "CFQ7TTC0K5DJ": {
-          "entry": "2023-09-14T12:00:00Z",
+        "CFQ7TTC10QFD": {
+          "entry": "2020-10-01T00:00:00Z",
           "exit": null
         },
         "CFQ7TTC0KGQ8": {
-          "entry": "2019-10-03T00:00:00Z",
-          "exit": null
-        },
-        "CFQ7TTC0K6L8": {
           "entry": "2019-10-03T00:00:00Z",
           "exit": null
         },
@@ -7197,8 +7193,12 @@
           "entry": "2024-07-11T18:00:00Z",
           "exit": null
         },
-        "CFQ7TTC10QFD": {
-          "entry": "2020-10-01T00:00:00Z",
+        "CFQ7TTC0K6L8": {
+          "entry": "2019-10-03T00:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
+          "entry": "2023-09-14T12:00:00Z",
           "exit": null
         }
       }
@@ -7298,24 +7298,24 @@
         "premium"
       ],
       "pass_dates": {
-        "CFQ7TTC0K5DJ": {
-          "entry": "2025-10-01T16:00:00Z",
+        "CFQ7TTC10QFD": {
+          "entry": "2026-04-23T15:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0P85B": {
+          "entry": "2024-08-12T14:00:00Z",
           "exit": null
         },
         "CFQ7TTC0KGQ8": {
           "entry": "2022-09-06T13:00:00Z",
           "exit": null
         },
-        "CFQ7TTC10QFD": {
-          "entry": "2026-04-23T15:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0K6L8": {
           "entry": "2022-09-06T13:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0P85B": {
-          "entry": "2024-08-12T14:00:00Z",
+        "CFQ7TTC0K5DJ": {
+          "entry": "2025-10-01T16:00:00Z",
           "exit": null
         }
       }
@@ -7665,16 +7665,16 @@
           "entry": "2020-10-01T00:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0K5DJ": {
-          "entry": "2023-08-29T22:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC10QFD": {
           "entry": "2023-08-29T22:00:00Z",
           "exit": null
         },
         "CFQ7TTC0P85B": {
           "entry": "2024-07-11T18:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
+          "entry": "2023-08-29T22:00:00Z",
           "exit": null
         }
       }
@@ -7708,11 +7708,11 @@
           "entry": "2026-12-01T00:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0K5DJ": {
+        "CFQ7TTC0P85B": {
           "entry": "2026-12-01T00:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0P85B": {
+        "CFQ7TTC0K5DJ": {
           "entry": "2026-12-01T00:00:00Z",
           "exit": null
         }
@@ -7747,11 +7747,11 @@
           "entry": "2026-12-01T00:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0K5DJ": {
+        "CFQ7TTC0P85B": {
           "entry": "2026-12-01T00:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0P85B": {
+        "CFQ7TTC0K5DJ": {
           "entry": "2026-12-01T00:00:00Z",
           "exit": null
         }
@@ -8537,16 +8537,16 @@
           "entry": "2025-08-12T16:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0K5DJ": {
-          "entry": "2025-10-01T16:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0P85B": {
           "entry": "2025-10-01T16:00:00Z",
           "exit": null
         },
         "CFQ7TTC0KGQ8": {
           "entry": "2025-08-12T16:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
+          "entry": "2025-10-01T16:00:00Z",
           "exit": null
         }
       }
@@ -8808,16 +8808,16 @@
           "entry": "2018-01-31T00:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0K5DJ": {
-          "entry": "2023-09-14T12:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC10QFD": {
           "entry": "2023-09-14T12:00:00Z",
           "exit": null
         },
         "CFQ7TTC0P85B": {
           "entry": "2024-07-11T18:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
+          "entry": "2023-09-14T12:00:00Z",
           "exit": null
         }
       }
@@ -8950,24 +8950,24 @@
         "premium"
       ],
       "pass_dates": {
-        "CFQ7TTC0K5DJ": {
+        "CFQ7TTC10QFD": {
           "entry": "2023-09-14T12:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0P85B": {
+          "entry": "2024-07-11T18:00:00Z",
           "exit": null
         },
         "CFQ7TTC0KGQ8": {
           "entry": "2025-11-10T16:00:00Z",
           "exit": null
         },
-        "CFQ7TTC10QFD": {
-          "entry": "2023-09-14T12:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0K6L8": {
           "entry": "2021-03-12T00:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0P85B": {
-          "entry": "2024-07-11T18:00:00Z",
+        "CFQ7TTC0K5DJ": {
+          "entry": "2023-09-14T12:00:00Z",
           "exit": null
         }
       }
@@ -9001,16 +9001,16 @@
           "entry": "2020-07-09T00:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0K5DJ": {
-          "entry": "2023-09-14T12:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC10QFD": {
           "entry": "2023-09-14T12:00:00Z",
           "exit": null
         },
         "CFQ7TTC0P85B": {
           "entry": "2024-07-11T18:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
+          "entry": "2023-09-14T12:00:00Z",
           "exit": null
         }
       }
@@ -9108,10 +9108,6 @@
         "ubisoft_classics"
       ],
       "pass_dates": {
-        "CFQ7TTC0KGQ8": {
-          "entry": "2025-10-01T16:00:00Z",
-          "exit": null
-        },
         "CFQ7TTBZT8LN": {
           "entry": "2026-11-19T20:00:00Z",
           "exit": null
@@ -9120,13 +9116,17 @@
           "entry": "2026-11-19T20:00:00Z",
           "exit": "2099-04-26T00:00:00Z"
         },
-        "CFQ7TTC0K6L8": {
-          "entry": "2025-10-01T16:00:00Z",
-          "exit": null
-        },
         "CFQ7TTBZT8K1": {
           "entry": "2026-12-03T10:00:00Z",
           "exit": "2099-04-26T00:00:00Z"
+        },
+        "CFQ7TTC0KGQ8": {
+          "entry": "2025-10-01T16:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K6L8": {
+          "entry": "2025-10-01T16:00:00Z",
+          "exit": null
         }
       }
     },
@@ -9159,10 +9159,6 @@
         "ubisoft_classics"
       ],
       "pass_dates": {
-        "CFQ7TTC0KGQ8": {
-          "entry": "2025-04-30T16:00:00Z",
-          "exit": null
-        },
         "CFQ7TTBZT8LN": {
           "entry": "2026-11-19T20:00:00Z",
           "exit": null
@@ -9171,15 +9167,19 @@
           "entry": "2026-11-19T20:00:00Z",
           "exit": "2028-05-01T10:00:00Z"
         },
-        "CFQ7TTC0K6L8": {
-          "entry": "2025-04-30T16:00:00Z",
-          "exit": null
-        },
         "CFQ7TTBZT8K1": {
           "entry": "2026-12-03T10:00:00Z",
           "exit": "2028-05-01T10:00:00Z"
         },
         "CFQ7TTC0P85B": {
+          "entry": "2025-04-30T16:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0KGQ8": {
+          "entry": "2025-04-30T16:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K6L8": {
           "entry": "2025-04-30T16:00:00Z",
           "exit": null
         }
@@ -9214,10 +9214,6 @@
         "ubisoft_classics"
       ],
       "pass_dates": {
-        "CFQ7TTC0KGQ8": {
-          "entry": "2022-07-01T15:00:00Z",
-          "exit": null
-        },
         "CFQ7TTBZT8LN": {
           "entry": "2026-11-19T20:00:00Z",
           "exit": null
@@ -9226,16 +9222,20 @@
           "entry": "2026-11-19T20:00:00Z",
           "exit": "2099-04-26T00:00:00Z"
         },
-        "CFQ7TTC0K6L8": {
-          "entry": "2022-07-01T15:00:00Z",
-          "exit": null
-        },
         "CFQ7TTBZT8K1": {
           "entry": "2026-12-03T10:00:00Z",
           "exit": "2099-04-26T00:00:00Z"
         },
         "CFQ7TTC0P85B": {
           "entry": "2024-08-12T14:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0KGQ8": {
+          "entry": "2022-07-01T15:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K6L8": {
+          "entry": "2022-07-01T15:00:00Z",
           "exit": null
         }
       }
@@ -9269,10 +9269,6 @@
         "ubisoft_classics"
       ],
       "pass_dates": {
-        "CFQ7TTC0KGQ8": {
-          "entry": "2025-02-04T00:00:00Z",
-          "exit": null
-        },
         "CFQ7TTBZT8LN": {
           "entry": "2026-11-19T20:00:00Z",
           "exit": null
@@ -9281,15 +9277,19 @@
           "entry": "2026-11-19T20:00:00Z",
           "exit": "2028-02-01T10:00:00Z"
         },
-        "CFQ7TTC0K6L8": {
-          "entry": "2025-02-04T00:00:00Z",
-          "exit": null
-        },
         "CFQ7TTBZT8K1": {
           "entry": "2026-12-03T10:00:00Z",
           "exit": "2028-02-01T10:00:00Z"
         },
         "CFQ7TTC0P85B": {
+          "entry": "2025-02-04T00:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0KGQ8": {
+          "entry": "2025-02-04T00:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K6L8": {
           "entry": "2025-02-04T00:00:00Z",
           "exit": null
         }
@@ -9318,13 +9318,13 @@
         "ubisoft_classics"
       ],
       "pass_dates": {
-        "CFQ7TTC0KHS0": {
-          "entry": "2026-12-03T10:00:00Z",
-          "exit": "2099-06-26T00:00:00Z"
-        },
         "CFQ7TTC0K6L8": {
           "entry": "2025-10-01T16:00:00Z",
           "exit": null
+        },
+        "CFQ7TTC0KHS0": {
+          "entry": "2026-12-03T10:00:00Z",
+          "exit": "2099-06-26T00:00:00Z"
         },
         "CFQ7TTBZT8K1": {
           "entry": "2026-12-03T10:00:00Z",
@@ -9361,16 +9361,16 @@
           "entry": "2026-12-03T10:00:00Z",
           "exit": "2028-07-01T10:00:00Z"
         },
-        "CFQ7TTC0K6L8": {
-          "entry": "2023-12-14T16:00:00Z",
-          "exit": null
-        },
         "CFQ7TTBZT8K1": {
           "entry": "2026-12-03T10:00:00Z",
           "exit": "2028-07-01T10:00:00Z"
         },
         "CFQ7TTC0P85B": {
           "entry": "2024-08-12T14:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K6L8": {
+          "entry": "2023-12-14T16:00:00Z",
           "exit": null
         }
       }
@@ -9983,24 +9983,24 @@
         "ubisoft_classics"
       ],
       "pass_dates": {
-        "CFQ7TTC0QH5H": {
-          "entry": "2026-12-03T10:00:00Z",
-          "exit": "2099-04-17T00:00:00Z"
-        },
         "CFQ7TTC0KHS0": {
           "entry": "2026-12-03T10:00:00Z",
           "exit": "2099-04-17T00:00:00Z"
-        },
-        "CFQ7TTC0K6L8": {
-          "entry": "2022-06-01T00:00:00Z",
-          "exit": null
         },
         "CFQ7TTBZT8K1": {
           "entry": "2026-12-03T10:00:00Z",
           "exit": "2099-04-17T00:00:00Z"
         },
+        "CFQ7TTC0QH5H": {
+          "entry": "2026-12-03T10:00:00Z",
+          "exit": "2099-04-17T00:00:00Z"
+        },
         "CFQ7TTC0P85B": {
           "entry": "2024-08-12T14:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K6L8": {
+          "entry": "2022-06-01T00:00:00Z",
           "exit": null
         }
       }
@@ -10109,9 +10109,9 @@
       "product_type": "Game",
       "is_ea_play": false,
       "platforms": [
+        "PC",
         "XboxOne",
         "XboxSeriesX",
-        "PC",
         "XCloud"
       ],
       "xbox_title_id": null,
@@ -10243,16 +10243,16 @@
           "entry": "2025-07-30T16:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0K5DJ": {
-          "entry": "2025-10-09T16:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0P85B": {
           "entry": "2025-10-09T16:00:00Z",
           "exit": null
         },
         "CFQ7TTC0KGQ8": {
           "entry": "2025-07-30T16:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
+          "entry": "2025-10-09T16:00:00Z",
           "exit": null
         }
       }
@@ -10353,15 +10353,15 @@
         "premium"
       ],
       "pass_dates": {
-        "CFQ7TTC0K5DJ": {
+        "CFQ7TTC10QFD": {
           "entry": "2026-07-22T16:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0P85B": {
+          "entry": "2024-08-12T14:00:00Z",
           "exit": null
         },
         "CFQ7TTC0KGQ8": {
-          "entry": "2026-07-22T16:00:00Z",
-          "exit": null
-        },
-        "CFQ7TTC10QFD": {
           "entry": "2026-07-22T16:00:00Z",
           "exit": null
         },
@@ -10369,8 +10369,8 @@
           "entry": "2017-12-29T00:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0P85B": {
-          "entry": "2024-08-12T14:00:00Z",
+        "CFQ7TTC0K5DJ": {
+          "entry": "2026-07-22T16:00:00Z",
           "exit": null
         }
       }
@@ -10404,24 +10404,24 @@
         "premium"
       ],
       "pass_dates": {
-        "CFQ7TTC0K5DJ": {
-          "entry": "2023-09-14T12:00:00Z",
+        "CFQ7TTC10QFD": {
+          "entry": "2026-04-23T15:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0P85B": {
+          "entry": "2024-08-12T14:00:00Z",
           "exit": null
         },
         "CFQ7TTC0KGQ8": {
           "entry": "2021-07-01T00:00:00Z",
           "exit": null
         },
-        "CFQ7TTC10QFD": {
-          "entry": "2026-04-23T15:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0K6L8": {
           "entry": "2021-07-01T00:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0P85B": {
-          "entry": "2024-08-12T14:00:00Z",
+        "CFQ7TTC0K5DJ": {
+          "entry": "2023-09-14T12:00:00Z",
           "exit": null
         }
       }
@@ -10435,9 +10435,9 @@
       "product_type": "Game",
       "is_ea_play": false,
       "platforms": [
-        "PC",
         "XboxOne",
         "XboxSeriesX",
+        "PC",
         "XCloud"
       ],
       "xbox_title_id": null,
@@ -10454,28 +10454,28 @@
         "premium"
       ],
       "pass_dates": {
-        "CFQ7TTC0K5DJ": {
-          "entry": "2023-09-14T12:00:00Z",
-          "exit": null
-        },
-        "CFQ7TTC0KGQ8": {
-          "entry": "2022-01-03T00:00:00Z",
+        "CFQ7TTC0KHS0": {
+          "entry": "2020-12-15T18:00:00Z",
           "exit": null
         },
         "CFQ7TTC10QFD": {
           "entry": "2023-09-14T12:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0KHS0": {
-          "entry": "2020-12-15T18:00:00Z",
+        "CFQ7TTC0P85B": {
+          "entry": "2024-07-11T18:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0KGQ8": {
+          "entry": "2022-01-03T00:00:00Z",
           "exit": null
         },
         "CFQ7TTC0K6L8": {
           "entry": "2022-01-03T00:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0P85B": {
-          "entry": "2024-07-11T18:00:00Z",
+        "CFQ7TTC0K5DJ": {
+          "entry": "2023-09-14T12:00:00Z",
           "exit": null
         }
       }
@@ -10682,12 +10682,12 @@
           "entry": "2017-05-24T00:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0K5DJ": {
-          "entry": "2026-11-15T00:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0P85B": {
           "entry": "2024-08-12T14:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
+          "entry": "2026-11-15T00:00:00Z",
           "exit": null
         }
       }
@@ -10866,11 +10866,11 @@
           "entry": "2024-11-20T02:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0K5DJ": {
+        "CFQ7TTC0P85B": {
           "entry": "2026-01-14T16:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0P85B": {
+        "CFQ7TTC0K5DJ": {
           "entry": "2026-01-14T16:00:00Z",
           "exit": null
         }
@@ -10948,15 +10948,15 @@
           "entry": "2026-06-04T14:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0K5DJ": {
-          "entry": "2026-06-04T14:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0P85B": {
           "entry": "2026-06-04T14:00:00Z",
           "exit": null
         },
         "CFQ7TTC0KGQ8": {
+          "entry": "2026-06-04T14:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
           "entry": "2026-06-04T14:00:00Z",
           "exit": null
         }
@@ -11102,15 +11102,15 @@
           "entry": "2026-11-12T21:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0K5DJ": {
-          "entry": "2026-11-12T21:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0P85B": {
           "entry": "2026-11-12T21:00:00Z",
           "exit": null
         },
         "CFQ7TTC0KGQ8": {
+          "entry": "2026-11-12T21:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
           "entry": "2026-11-12T21:00:00Z",
           "exit": null
         }
@@ -11258,24 +11258,24 @@
         "premium"
       ],
       "pass_dates": {
-        "CFQ7TTC0K5DJ": {
-          "entry": "2023-09-14T12:00:00Z",
+        "CFQ7TTC10QFD": {
+          "entry": "2026-04-23T15:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0P85B": {
+          "entry": "2024-07-11T18:00:00Z",
           "exit": null
         },
         "CFQ7TTC0KGQ8": {
           "entry": "2020-07-28T17:00:00Z",
           "exit": null
         },
-        "CFQ7TTC10QFD": {
-          "entry": "2026-04-23T15:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0K6L8": {
           "entry": "2020-07-28T17:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0P85B": {
-          "entry": "2024-07-11T18:00:00Z",
+        "CFQ7TTC0K5DJ": {
+          "entry": "2023-09-14T12:00:00Z",
           "exit": null
         }
       }
@@ -11349,24 +11349,24 @@
         "premium"
       ],
       "pass_dates": {
-        "CFQ7TTC0K5DJ": {
-          "entry": "2025-10-01T16:00:00Z",
+        "CFQ7TTC10QFD": {
+          "entry": "2026-04-23T15:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0P85B": {
+          "entry": "2025-09-19T00:00:00Z",
           "exit": null
         },
         "CFQ7TTC0KGQ8": {
           "entry": "2025-09-19T00:00:00Z",
           "exit": null
         },
-        "CFQ7TTC10QFD": {
-          "entry": "2026-04-23T15:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0K6L8": {
           "entry": "2025-09-19T00:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0P85B": {
-          "entry": "2025-09-19T00:00:00Z",
+        "CFQ7TTC0K5DJ": {
+          "entry": "2025-10-01T16:00:00Z",
           "exit": null
         }
       }
@@ -11480,16 +11480,16 @@
           "entry": "2017-05-24T00:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0K5DJ": {
-          "entry": "2023-09-14T12:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC10QFD": {
           "entry": "2023-09-14T12:00:00Z",
           "exit": null
         },
         "CFQ7TTC0P85B": {
           "entry": "2024-07-11T18:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
+          "entry": "2023-09-14T12:00:00Z",
           "exit": null
         }
       }
@@ -11563,7 +11563,7 @@
         "premium"
       ],
       "pass_dates": {
-        "CFQ7TTC0K5DJ": {
+        "CFQ7TTC10QFD": {
           "entry": "2023-09-14T12:00:00Z",
           "exit": null
         },
@@ -11571,15 +11571,15 @@
           "entry": "2019-06-09T06:59:00Z",
           "exit": null
         },
-        "CFQ7TTC0K6L8": {
-          "entry": "2018-01-31T00:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0P85B": {
           "entry": "2024-07-11T18:00:00Z",
           "exit": null
         },
-        "CFQ7TTC10QFD": {
+        "CFQ7TTC0K6L8": {
+          "entry": "2018-01-31T00:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
           "entry": "2023-09-14T12:00:00Z",
           "exit": null
         }
@@ -11636,8 +11636,8 @@
       "product_type": "Game",
       "is_ea_play": false,
       "platforms": [
-        "XboxSeriesX",
         "PC",
+        "XboxSeriesX",
         "XCloud"
       ],
       "xbox_title_id": null,
@@ -11695,16 +11695,16 @@
           "entry": "2017-05-24T00:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0K5DJ": {
-          "entry": "2026-11-15T00:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0KGQ8": {
           "entry": "2019-06-09T06:59:00Z",
           "exit": null
         },
         "CFQ7TTC0P85B": {
           "entry": "2024-07-11T18:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
+          "entry": "2026-11-15T00:00:00Z",
           "exit": null
         }
       }
@@ -11926,24 +11926,24 @@
         "premium"
       ],
       "pass_dates": {
-        "CFQ7TTC0K5DJ": {
-          "entry": "2023-06-29T00:00:00Z",
+        "CFQ7TTC10QFD": {
+          "entry": "2025-10-01T16:00:00Z",
           "exit": null
         },
         "CFQ7TTC0KGQ8": {
           "entry": "2019-06-09T06:59:00Z",
           "exit": null
         },
-        "CFQ7TTC0K6L8": {
-          "entry": "2018-12-17T00:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0P85B": {
           "entry": "2024-08-12T14:00:00Z",
           "exit": null
         },
-        "CFQ7TTC10QFD": {
-          "entry": "2025-10-01T16:00:00Z",
+        "CFQ7TTC0K6L8": {
+          "entry": "2018-12-17T00:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
+          "entry": "2023-06-29T00:00:00Z",
           "exit": null
         }
       }
@@ -12378,24 +12378,24 @@
         "premium"
       ],
       "pass_dates": {
-        "CFQ7TTC0K5DJ": {
-          "entry": "2023-09-14T12:00:00Z",
+        "CFQ7TTC10QFD": {
+          "entry": "2026-04-23T15:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0P85B": {
+          "entry": "2024-08-12T14:00:00Z",
           "exit": null
         },
         "CFQ7TTC0KGQ8": {
           "entry": "2021-05-27T00:00:00Z",
           "exit": null
         },
-        "CFQ7TTC10QFD": {
-          "entry": "2026-04-23T15:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0K6L8": {
           "entry": "2018-07-01T00:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0P85B": {
-          "entry": "2024-08-12T14:00:00Z",
+        "CFQ7TTC0K5DJ": {
+          "entry": "2023-09-14T12:00:00Z",
           "exit": null
         }
       }
@@ -12426,13 +12426,13 @@
         "ubisoft_classics"
       ],
       "pass_dates": {
-        "CFQ7TTC0KHS0": {
-          "entry": "2025-10-01T16:00:00Z",
-          "exit": "2099-04-17T00:00:00Z"
-        },
         "CFQ7TTBZT8LN": {
           "entry": "2025-10-01T16:00:00Z",
           "exit": null
+        },
+        "CFQ7TTC0KHS0": {
+          "entry": "2025-10-01T16:00:00Z",
+          "exit": "2099-04-17T00:00:00Z"
         },
         "CFQ7TTBZT8K1": {
           "entry": "2026-09-24T00:00:00Z",
@@ -12469,10 +12469,6 @@
         "ubisoft_classics"
       ],
       "pass_dates": {
-        "CFQ7TTC0KGQ8": {
-          "entry": "2022-08-30T15:00:00Z",
-          "exit": null
-        },
         "CFQ7TTBZT8LN": {
           "entry": "2026-11-19T20:00:00Z",
           "exit": null
@@ -12481,16 +12477,20 @@
           "entry": "2026-11-19T20:00:00Z",
           "exit": "2099-04-22T00:00:00Z"
         },
-        "CFQ7TTC0K6L8": {
-          "entry": "2022-08-30T15:00:00Z",
-          "exit": null
-        },
         "CFQ7TTBZT8K1": {
           "entry": "2026-12-03T10:00:00Z",
           "exit": "2099-04-22T00:00:00Z"
         },
         "CFQ7TTC0P85B": {
           "entry": "2024-08-12T14:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0KGQ8": {
+          "entry": "2022-08-30T15:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K6L8": {
+          "entry": "2022-08-30T15:00:00Z",
           "exit": null
         }
       }
@@ -12722,24 +12722,24 @@
         "premium"
       ],
       "pass_dates": {
-        "CFQ7TTC0K5DJ": {
-          "entry": "2023-09-14T12:00:00Z",
+        "CFQ7TTC10QFD": {
+          "entry": "2026-04-23T15:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0P85B": {
+          "entry": "2024-08-12T14:00:00Z",
           "exit": null
         },
         "CFQ7TTC0KGQ8": {
           "entry": "2022-07-28T16:00:00Z",
           "exit": null
         },
-        "CFQ7TTC10QFD": {
-          "entry": "2026-04-23T15:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0K6L8": {
           "entry": "2022-07-28T16:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0P85B": {
-          "entry": "2024-08-12T14:00:00Z",
+        "CFQ7TTC0K5DJ": {
+          "entry": "2023-09-14T12:00:00Z",
           "exit": null
         }
       }
@@ -12773,16 +12773,16 @@
           "entry": "2023-04-06T00:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0K5DJ": {
-          "entry": "2026-05-08T22:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC10QFD": {
           "entry": "2026-05-08T09:00:00Z",
           "exit": null
         },
         "CFQ7TTC0P85B": {
           "entry": "2024-08-12T14:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
+          "entry": "2026-05-08T22:00:00Z",
           "exit": null
         }
       }
@@ -12845,16 +12845,16 @@
           "entry": "2017-05-24T00:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0K5DJ": {
-          "entry": "2026-05-08T22:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC10QFD": {
           "entry": "2026-05-08T09:00:00Z",
           "exit": null
         },
         "CFQ7TTC0P85B": {
           "entry": "2024-08-12T14:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
+          "entry": "2026-05-08T22:00:00Z",
           "exit": null
         }
       }
@@ -13076,16 +13076,16 @@
           "entry": "2017-05-24T00:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0K5DJ": {
-          "entry": "2026-05-08T22:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC10QFD": {
           "entry": "2026-05-08T09:00:00Z",
           "exit": null
         },
         "CFQ7TTC0P85B": {
           "entry": "2024-08-12T14:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
+          "entry": "2026-05-08T22:00:00Z",
           "exit": null
         }
       }
@@ -13580,15 +13580,11 @@
         "premium"
       ],
       "pass_dates": {
-        "CFQ7TTC0K5DJ": {
-          "entry": "2023-09-14T12:00:00Z",
+        "CFQ7TTC10QFD": {
+          "entry": "2026-04-23T15:00:00Z",
           "exit": null
         },
         "CFQ7TTC0KGQ8": {
-          "entry": "2023-08-09T00:00:00Z",
-          "exit": null
-        },
-        "CFQ7TTC0K6L8": {
           "entry": "2023-08-09T00:00:00Z",
           "exit": null
         },
@@ -13596,8 +13592,12 @@
           "entry": "2024-08-12T14:00:00Z",
           "exit": null
         },
-        "CFQ7TTC10QFD": {
-          "entry": "2026-04-23T15:00:00Z",
+        "CFQ7TTC0K6L8": {
+          "entry": "2023-08-09T00:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
+          "entry": "2023-09-14T12:00:00Z",
           "exit": null
         }
       }
@@ -14095,16 +14095,16 @@
           "entry": "2023-05-25T00:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0K5DJ": {
-          "entry": "2026-05-08T22:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC10QFD": {
           "entry": "2026-05-08T22:00:00Z",
           "exit": null
         },
         "CFQ7TTC0P85B": {
           "entry": "2024-07-11T18:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
+          "entry": "2026-05-08T22:00:00Z",
           "exit": null
         }
       }
@@ -14178,16 +14178,16 @@
           "entry": "2017-05-24T00:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0K5DJ": {
-          "entry": "2026-05-08T23:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC10QFD": {
           "entry": "2026-05-08T23:00:00Z",
           "exit": null
         },
         "CFQ7TTC0P85B": {
           "entry": "2024-08-12T14:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
+          "entry": "2026-05-08T23:00:00Z",
           "exit": null
         }
       }
@@ -14337,24 +14337,24 @@
         "premium"
       ],
       "pass_dates": {
-        "CFQ7TTC0K5DJ": {
-          "entry": "2025-12-03T00:00:00Z",
+        "CFQ7TTC10QFD": {
+          "entry": "2026-04-23T15:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0P85B": {
+          "entry": "2024-08-12T14:00:00Z",
           "exit": null
         },
         "CFQ7TTC0KGQ8": {
           "entry": "2021-06-17T18:00:00Z",
           "exit": null
         },
-        "CFQ7TTC10QFD": {
-          "entry": "2026-04-23T15:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0K6L8": {
           "entry": "2022-10-06T10:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0P85B": {
-          "entry": "2024-08-12T14:00:00Z",
+        "CFQ7TTC0K5DJ": {
+          "entry": "2025-12-03T00:00:00Z",
           "exit": null
         }
       }
@@ -14388,16 +14388,16 @@
           "entry": "2023-04-20T15:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0K5DJ": {
-          "entry": "2025-12-03T00:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC10QFD": {
           "entry": "2026-04-23T15:00:00Z",
           "exit": null
         },
         "CFQ7TTC0P85B": {
           "entry": "2024-08-12T14:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
+          "entry": "2025-12-03T00:00:00Z",
           "exit": null
         }
       }
@@ -14450,8 +14450,8 @@
       "product_type": "Game",
       "is_ea_play": false,
       "platforms": [
-        "XboxSeriesX",
         "PC",
+        "XboxSeriesX",
         "XCloud"
       ],
       "xbox_title_id": null,
@@ -14901,13 +14901,13 @@
         "ubisoft_classics"
       ],
       "pass_dates": {
-        "CFQ7TTC0KHS0": {
-          "entry": "2025-10-01T16:00:00Z",
-          "exit": "2099-04-22T00:00:00Z"
-        },
         "CFQ7TTBZT8LN": {
           "entry": "2025-10-01T16:00:00Z",
           "exit": null
+        },
+        "CFQ7TTC0KHS0": {
+          "entry": "2025-10-01T16:00:00Z",
+          "exit": "2099-04-22T00:00:00Z"
         },
         "CFQ7TTBZT8K1": {
           "entry": "2026-09-24T00:00:00Z",
@@ -15304,16 +15304,16 @@
           "entry": "2025-03-26T16:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0K5DJ": {
-          "entry": "2025-10-01T16:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0P85B": {
           "entry": "2025-10-01T16:00:00Z",
           "exit": null
         },
         "CFQ7TTC0KGQ8": {
           "entry": "2025-03-26T16:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
+          "entry": "2025-10-01T16:00:00Z",
           "exit": null
         }
       }
@@ -15573,10 +15573,6 @@
         "ubisoft_classics"
       ],
       "pass_dates": {
-        "CFQ7TTC0KGQ8": {
-          "entry": "2025-10-01T16:00:00Z",
-          "exit": null
-        },
         "CFQ7TTBZT8LN": {
           "entry": "2026-09-24T00:00:00Z",
           "exit": null
@@ -15585,12 +15581,16 @@
           "entry": "2026-09-24T00:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0K6L8": {
+        "CFQ7TTBZT8K1": {
+          "entry": "2026-09-24T00:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0KGQ8": {
           "entry": "2025-10-01T16:00:00Z",
           "exit": null
         },
-        "CFQ7TTBZT8K1": {
-          "entry": "2026-09-24T00:00:00Z",
+        "CFQ7TTC0K6L8": {
+          "entry": "2025-10-01T16:00:00Z",
           "exit": null
         }
       }
@@ -16033,24 +16033,24 @@
         "premium"
       ],
       "pass_dates": {
-        "CFQ7TTC0K5DJ": {
+        "CFQ7TTC10QFD": {
           "entry": "2026-09-11T19:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0P85B": {
+          "entry": "2024-08-12T14:00:00Z",
           "exit": null
         },
         "CFQ7TTC0KGQ8": {
           "entry": "2020-06-17T13:00:00Z",
           "exit": null
         },
-        "CFQ7TTC10QFD": {
-          "entry": "2026-09-11T19:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0K6L8": {
           "entry": "2020-06-11T13:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0P85B": {
-          "entry": "2024-08-12T14:00:00Z",
+        "CFQ7TTC0K5DJ": {
+          "entry": "2026-09-11T19:00:00Z",
           "exit": null
         }
       }
@@ -16081,11 +16081,11 @@
         "ubisoft_classics"
       ],
       "pass_dates": {
-        "CFQ7TTC0KHS0": {
+        "CFQ7TTBZT8LN": {
           "entry": "2025-10-01T16:00:00Z",
           "exit": null
         },
-        "CFQ7TTBZT8LN": {
+        "CFQ7TTC0KHS0": {
           "entry": "2025-10-01T16:00:00Z",
           "exit": null
         },
@@ -16127,15 +16127,15 @@
           "entry": "2026-08-25T18:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0K5DJ": {
-          "entry": "2026-08-25T18:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0P85B": {
           "entry": "2026-08-25T18:00:00Z",
           "exit": null
         },
         "CFQ7TTC0KGQ8": {
+          "entry": "2026-08-25T18:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
           "entry": "2026-08-25T18:00:00Z",
           "exit": null
         }
@@ -16212,24 +16212,24 @@
         "premium"
       ],
       "pass_dates": {
-        "CFQ7TTC0K5DJ": {
+        "CFQ7TTC10QFD": {
           "entry": "2023-09-14T12:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0P85B": {
+          "entry": "2024-07-11T18:00:00Z",
           "exit": null
         },
         "CFQ7TTC0KGQ8": {
           "entry": "2020-04-11T00:00:00Z",
           "exit": null
         },
-        "CFQ7TTC10QFD": {
-          "entry": "2023-09-14T12:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0K6L8": {
           "entry": "2020-04-11T00:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0P85B": {
-          "entry": "2024-07-11T18:00:00Z",
+        "CFQ7TTC0K5DJ": {
+          "entry": "2023-09-14T12:00:00Z",
           "exit": null
         }
       }
@@ -16297,24 +16297,24 @@
         "premium"
       ],
       "pass_dates": {
-        "CFQ7TTC0K5DJ": {
-          "entry": "2023-09-14T12:00:00Z",
+        "CFQ7TTC10QFD": {
+          "entry": "2026-04-23T15:00:00Z",
           "exit": null
         },
         "CFQ7TTC0KGQ8": {
           "entry": "2020-04-02T00:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0K6L8": {
-          "entry": "2019-12-12T00:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0P85B": {
           "entry": "2024-08-12T14:00:00Z",
           "exit": null
         },
-        "CFQ7TTC10QFD": {
-          "entry": "2026-04-23T15:00:00Z",
+        "CFQ7TTC0K6L8": {
+          "entry": "2019-12-12T00:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
+          "entry": "2023-09-14T12:00:00Z",
           "exit": null
         }
       }
@@ -16388,11 +16388,11 @@
           "entry": "2024-09-17T18:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0K5DJ": {
+        "CFQ7TTC0P85B": {
           "entry": "2025-10-01T18:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0P85B": {
+        "CFQ7TTC0K5DJ": {
           "entry": "2025-10-01T18:00:00Z",
           "exit": null
         }
@@ -16653,12 +16653,12 @@
           "entry": "2020-07-01T10:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0K5DJ": {
-          "entry": "2026-11-15T00:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0P85B": {
           "entry": "2024-08-12T14:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
+          "entry": "2026-11-15T00:00:00Z",
           "exit": null
         }
       }
@@ -16692,16 +16692,16 @@
           "entry": "2017-05-24T00:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0K5DJ": {
-          "entry": "2026-05-08T22:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC10QFD": {
           "entry": "2026-05-08T09:00:00Z",
           "exit": null
         },
         "CFQ7TTC0P85B": {
           "entry": "2024-08-12T14:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
+          "entry": "2026-05-08T22:00:00Z",
           "exit": null
         }
       }
@@ -17281,21 +17281,21 @@
           "entry": "2026-11-19T20:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0KGQ8": {
-          "entry": "2025-10-01T16:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0KHS0": {
           "entry": "2026-11-19T20:00:00Z",
           "exit": "2099-04-22T00:00:00Z"
         },
-        "CFQ7TTC0K6L8": {
-          "entry": "2025-10-01T16:00:00Z",
-          "exit": null
-        },
         "CFQ7TTBZT8K1": {
           "entry": "2026-12-03T10:00:00Z",
           "exit": "2099-04-22T00:00:00Z"
+        },
+        "CFQ7TTC0KGQ8": {
+          "entry": "2025-10-01T16:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K6L8": {
+          "entry": "2025-10-01T16:00:00Z",
+          "exit": null
         }
       }
     },
@@ -17361,24 +17361,24 @@
         "premium"
       ],
       "pass_dates": {
-        "CFQ7TTC0K5DJ": {
-          "entry": "2023-06-29T00:00:00Z",
+        "CFQ7TTC10QFD": {
+          "entry": "2024-07-11T18:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0P85B": {
+          "entry": "2024-07-11T18:00:00Z",
           "exit": null
         },
         "CFQ7TTC0KGQ8": {
           "entry": "2021-08-25T00:00:00Z",
           "exit": null
         },
-        "CFQ7TTC10QFD": {
-          "entry": "2024-07-11T18:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0K6L8": {
           "entry": "2021-08-25T00:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0P85B": {
-          "entry": "2024-07-11T18:00:00Z",
+        "CFQ7TTC0K5DJ": {
+          "entry": "2023-06-29T00:00:00Z",
           "exit": null
         }
       }
@@ -17604,13 +17604,13 @@
         "ubisoft_classics"
       ],
       "pass_dates": {
-        "CFQ7TTC0KHS0": {
-          "entry": "2025-10-01T16:00:00Z",
-          "exit": "2099-04-22T00:00:00Z"
-        },
         "CFQ7TTBZT8LN": {
           "entry": "2025-10-01T16:00:00Z",
           "exit": null
+        },
+        "CFQ7TTC0KHS0": {
+          "entry": "2025-10-01T16:00:00Z",
+          "exit": "2099-04-22T00:00:00Z"
         },
         "CFQ7TTBZT8K1": {
           "entry": "2026-09-24T00:00:00Z",
@@ -17742,13 +17742,13 @@
         "ubisoft_classics"
       ],
       "pass_dates": {
-        "CFQ7TTC0KHS0": {
-          "entry": "2025-10-01T16:00:00Z",
-          "exit": "2099-04-22T00:00:00Z"
-        },
         "CFQ7TTBZT8LN": {
           "entry": "2025-10-01T16:00:00Z",
           "exit": null
+        },
+        "CFQ7TTC0KHS0": {
+          "entry": "2025-10-01T16:00:00Z",
+          "exit": "2099-04-22T00:00:00Z"
         },
         "CFQ7TTBZT8K1": {
           "entry": "2026-11-18T00:00:00Z",
@@ -17909,16 +17909,16 @@
           "entry": "2025-06-19T10:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0K5DJ": {
-          "entry": "2026-09-25T00:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0P85B": {
           "entry": "2026-01-07T00:00:00Z",
           "exit": null
         },
         "CFQ7TTC0KGQ8": {
           "entry": "2025-06-19T10:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
+          "entry": "2026-09-25T00:00:00Z",
           "exit": null
         }
       }
@@ -18223,7 +18223,11 @@
         "premium"
       ],
       "pass_dates": {
-        "CFQ7TTC0K5DJ": {
+        "CFQ7TTC10QFD": {
+          "entry": "2025-05-21T15:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0P85B": {
           "entry": "2025-05-21T15:00:00Z",
           "exit": null
         },
@@ -18235,15 +18239,11 @@
           "entry": "2025-06-27T00:00:00Z",
           "exit": null
         },
-        "CFQ7TTC10QFD": {
-          "entry": "2025-05-21T15:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0K6L8": {
           "entry": "2025-05-21T15:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0P85B": {
+        "CFQ7TTC0K5DJ": {
           "entry": "2025-05-21T15:00:00Z",
           "exit": null
         }
@@ -18274,23 +18274,23 @@
         "ubisoft_classics"
       ],
       "pass_dates": {
-        "CFQ7TTC0QH5H": {
-          "entry": "2026-12-03T10:00:00Z",
-          "exit": "2099-04-22T00:00:00Z"
-        },
         "CFQ7TTC0KHS0": {
           "entry": "2026-12-03T10:00:00Z",
           "exit": "2099-04-22T00:00:00Z"
-        },
-        "CFQ7TTC0K6L8": {
-          "entry": "2024-09-11T01:00:00Z",
-          "exit": null
         },
         "CFQ7TTBZT8K1": {
           "entry": "2026-12-03T10:00:00Z",
           "exit": "2099-04-22T00:00:00Z"
         },
+        "CFQ7TTC0QH5H": {
+          "entry": "2026-12-03T10:00:00Z",
+          "exit": "2099-04-22T00:00:00Z"
+        },
         "CFQ7TTC0P85B": {
+          "entry": "2024-09-11T01:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K6L8": {
           "entry": "2024-09-11T01:00:00Z",
           "exit": null
         }
@@ -18925,7 +18925,7 @@
         "premium"
       ],
       "pass_dates": {
-        "CFQ7TTC0K5DJ": {
+        "CFQ7TTC10QFD": {
           "entry": "2026-07-01T00:00:00Z",
           "exit": null
         },
@@ -18933,15 +18933,15 @@
           "entry": "2023-05-09T08:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0K6L8": {
-          "entry": "2022-06-21T16:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0P85B": {
           "entry": "2024-08-12T14:00:00Z",
           "exit": null
         },
-        "CFQ7TTC10QFD": {
+        "CFQ7TTC0K6L8": {
+          "entry": "2022-06-21T16:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
           "entry": "2026-07-01T00:00:00Z",
           "exit": null
         }
@@ -18977,7 +18977,7 @@
         "premium"
       ],
       "pass_dates": {
-        "CFQ7TTC0K5DJ": {
+        "CFQ7TTC10QFD": {
           "entry": "2026-07-01T00:00:00Z",
           "exit": null
         },
@@ -18985,15 +18985,15 @@
           "entry": "2023-05-09T08:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0K6L8": {
-          "entry": "2022-06-21T16:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0P85B": {
           "entry": "2024-08-12T14:00:00Z",
           "exit": null
         },
-        "CFQ7TTC10QFD": {
+        "CFQ7TTC0K6L8": {
+          "entry": "2022-06-21T16:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
           "entry": "2026-07-01T00:00:00Z",
           "exit": null
         }
@@ -19029,7 +19029,7 @@
         "premium"
       ],
       "pass_dates": {
-        "CFQ7TTC0K5DJ": {
+        "CFQ7TTC10QFD": {
           "entry": "2026-07-01T00:00:00Z",
           "exit": null
         },
@@ -19037,15 +19037,15 @@
           "entry": "2023-05-09T08:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0K6L8": {
-          "entry": "2022-06-21T16:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0P85B": {
           "entry": "2024-08-12T14:00:00Z",
           "exit": null
         },
-        "CFQ7TTC10QFD": {
+        "CFQ7TTC0K6L8": {
+          "entry": "2022-06-21T16:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
           "entry": "2026-07-01T00:00:00Z",
           "exit": null
         }
@@ -19254,10 +19254,6 @@
           "entry": "2026-12-16T20:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0KGQ8": {
-          "entry": "2025-10-01T16:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0KHS0": {
           "entry": "2026-12-03T10:00:00Z",
           "exit": "2099-04-23T00:00:00Z"
@@ -19265,6 +19261,10 @@
         "CFQ7TTBZT8K1": {
           "entry": "2026-12-03T10:00:00Z",
           "exit": "2099-04-23T00:00:00Z"
+        },
+        "CFQ7TTC0KGQ8": {
+          "entry": "2025-10-01T16:00:00Z",
+          "exit": null
         }
       }
     },
@@ -19334,16 +19334,16 @@
           "entry": "2025-03-26T16:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0K5DJ": {
-          "entry": "2025-10-01T16:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0P85B": {
           "entry": "2025-10-01T16:00:00Z",
           "exit": null
         },
         "CFQ7TTC0KGQ8": {
           "entry": "2025-03-26T16:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
+          "entry": "2025-10-01T16:00:00Z",
           "exit": null
         }
       }
@@ -19418,16 +19418,16 @@
           "entry": "2021-05-18T12:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0K5DJ": {
-          "entry": "2024-08-21T00:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC10QFD": {
           "entry": "2026-04-23T15:00:00Z",
           "exit": null
         },
         "CFQ7TTC0P85B": {
           "entry": "2024-08-12T14:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
+          "entry": "2024-08-21T00:00:00Z",
           "exit": null
         }
       }
@@ -19535,10 +19535,6 @@
         "ubisoft_classics"
       ],
       "pass_dates": {
-        "CFQ7TTC0KGQ8": {
-          "entry": "2024-10-16T16:00:00Z",
-          "exit": null
-        },
         "CFQ7TTBZT8LN": {
           "entry": "2026-11-19T20:00:00Z",
           "exit": null
@@ -19547,15 +19543,19 @@
           "entry": "2026-11-19T20:00:00Z",
           "exit": "2099-04-23T00:00:00Z"
         },
-        "CFQ7TTC0K6L8": {
-          "entry": "2024-10-16T16:00:00Z",
-          "exit": null
-        },
         "CFQ7TTBZT8K1": {
           "entry": "2026-12-03T10:00:00Z",
           "exit": "2099-04-23T00:00:00Z"
         },
         "CFQ7TTC0P85B": {
+          "entry": "2024-10-16T16:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0KGQ8": {
+          "entry": "2024-10-16T16:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K6L8": {
           "entry": "2024-10-16T16:00:00Z",
           "exit": null
         }
@@ -19593,10 +19593,6 @@
           "entry": "2025-10-01T16:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0KGQ8": {
-          "entry": "2025-10-01T16:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0KHS0": {
           "entry": "2025-10-01T16:00:00Z",
           "exit": "2099-04-23T00:00:00Z"
@@ -19604,6 +19600,10 @@
         "CFQ7TTBZT8K1": {
           "entry": "2026-12-03T10:00:00Z",
           "exit": "2099-04-23T00:00:00Z"
+        },
+        "CFQ7TTC0KGQ8": {
+          "entry": "2025-10-01T16:00:00Z",
+          "exit": null
         }
       }
     },
@@ -19781,16 +19781,16 @@
           "entry": "2023-06-08T00:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0K5DJ": {
-          "entry": "2026-05-08T22:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC10QFD": {
           "entry": "2026-05-08T09:00:00Z",
           "exit": null
         },
         "CFQ7TTC0P85B": {
           "entry": "2024-07-11T18:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
+          "entry": "2026-05-08T22:00:00Z",
           "exit": null
         }
       }
@@ -19898,14 +19898,6 @@
         "ubisoft_classics"
       ],
       "pass_dates": {
-        "CFQ7TTC0QH5H": {
-          "entry": "2026-12-03T10:00:00Z",
-          "exit": "2028-01-16T10:00:00Z"
-        },
-        "CFQ7TTC0KGQ8": {
-          "entry": "2026-01-13T00:00:00Z",
-          "exit": null
-        },
         "CFQ7TTBZT8LN": {
           "entry": "2026-11-19T20:00:00Z",
           "exit": null
@@ -19914,13 +19906,21 @@
           "entry": "2026-11-19T20:00:00Z",
           "exit": "2028-01-16T10:00:00Z"
         },
-        "CFQ7TTC0K6L8": {
-          "entry": "2026-01-13T00:00:00Z",
-          "exit": null
-        },
         "CFQ7TTBZT8K1": {
           "entry": "2026-12-03T10:00:00Z",
           "exit": "2028-01-16T10:00:00Z"
+        },
+        "CFQ7TTC0QH5H": {
+          "entry": "2026-12-03T10:00:00Z",
+          "exit": "2028-01-16T10:00:00Z"
+        },
+        "CFQ7TTC0KGQ8": {
+          "entry": "2026-01-13T00:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K6L8": {
+          "entry": "2026-01-13T00:00:00Z",
+          "exit": null
         }
       }
     },
@@ -20049,15 +20049,11 @@
         "premium"
       ],
       "pass_dates": {
-        "CFQ7TTC0K5DJ": {
-          "entry": "2023-09-14T12:00:00Z",
+        "CFQ7TTC10QFD": {
+          "entry": "2026-04-23T15:00:00Z",
           "exit": null
         },
         "CFQ7TTC0KGQ8": {
-          "entry": "2021-12-02T00:00:00Z",
-          "exit": null
-        },
-        "CFQ7TTC0K6L8": {
           "entry": "2021-12-02T00:00:00Z",
           "exit": null
         },
@@ -20065,8 +20061,12 @@
           "entry": "2024-08-12T14:00:00Z",
           "exit": null
         },
-        "CFQ7TTC10QFD": {
-          "entry": "2026-04-23T15:00:00Z",
+        "CFQ7TTC0K6L8": {
+          "entry": "2021-12-02T00:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
+          "entry": "2023-09-14T12:00:00Z",
           "exit": null
         }
       }
@@ -20137,6 +20137,10 @@
         "ubisoft_classics"
       ],
       "pass_dates": {
+        "CFQ7TTBZT8LN": {
+          "entry": "2025-10-01T16:00:00Z",
+          "exit": null
+        },
         "CFQ7TTC0KHS0": {
           "entry": "2025-10-01T16:00:00Z",
           "exit": "2099-04-26T00:00:00Z"
@@ -20144,10 +20148,6 @@
         "CFQ7TTBZT8K1": {
           "entry": "2025-10-01T16:00:00Z",
           "exit": "2099-04-26T00:00:00Z"
-        },
-        "CFQ7TTBZT8LN": {
-          "entry": "2025-10-01T16:00:00Z",
-          "exit": null
         }
       }
     },
@@ -20253,24 +20253,24 @@
         "premium"
       ],
       "pass_dates": {
-        "CFQ7TTC0K5DJ": {
+        "CFQ7TTC10QFD": {
           "entry": "2023-09-14T12:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0P85B": {
+          "entry": "2024-07-11T18:00:00Z",
           "exit": null
         },
         "CFQ7TTC0KGQ8": {
           "entry": "2019-06-09T06:59:00Z",
           "exit": null
         },
-        "CFQ7TTC10QFD": {
-          "entry": "2023-09-14T12:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0K6L8": {
           "entry": "2019-12-03T10:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0P85B": {
-          "entry": "2024-07-11T18:00:00Z",
+        "CFQ7TTC0K5DJ": {
+          "entry": "2023-09-14T12:00:00Z",
           "exit": null
         }
       }
@@ -20335,10 +20335,6 @@
         "ubisoft_classics"
       ],
       "pass_dates": {
-        "CFQ7TTC0KGQ8": {
-          "entry": "2025-10-01T16:00:00Z",
-          "exit": null
-        },
         "CFQ7TTBZT8LN": {
           "entry": "2026-09-24T00:00:00Z",
           "exit": null
@@ -20347,13 +20343,17 @@
           "entry": "2026-09-24T00:00:00Z",
           "exit": "2099-04-26T00:00:00Z"
         },
-        "CFQ7TTC0K6L8": {
-          "entry": "2025-10-01T16:00:00Z",
-          "exit": null
-        },
         "CFQ7TTBZT8K1": {
           "entry": "2026-12-16T20:00:00Z",
           "exit": "2099-04-26T00:00:00Z"
+        },
+        "CFQ7TTC0KGQ8": {
+          "entry": "2025-10-01T16:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K6L8": {
+          "entry": "2025-10-01T16:00:00Z",
+          "exit": null
         }
       }
     },
@@ -20612,24 +20612,24 @@
         "premium"
       ],
       "pass_dates": {
-        "CFQ7TTC0K5DJ": {
-          "entry": "2024-04-23T00:00:00Z",
+        "CFQ7TTC10QFD": {
+          "entry": "2026-04-23T15:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0P85B": {
+          "entry": "2024-08-12T14:00:00Z",
           "exit": null
         },
         "CFQ7TTC0KGQ8": {
           "entry": "2024-04-02T00:00:00Z",
           "exit": null
         },
-        "CFQ7TTC10QFD": {
-          "entry": "2026-04-23T15:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0K6L8": {
           "entry": "2024-04-02T00:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0P85B": {
-          "entry": "2024-08-12T14:00:00Z",
+        "CFQ7TTC0K5DJ": {
+          "entry": "2024-04-23T00:00:00Z",
           "exit": null
         }
       }
@@ -21160,28 +21160,28 @@
         "premium"
       ],
       "pass_dates": {
-        "CFQ7TTC0K5DH": {
-          "entry": "2024-08-29T19:00:00Z",
+        "CFQ7TTC10QFD": {
+          "entry": "2026-07-16T19:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0K5DJ": {
-          "entry": "2026-07-16T19:00:00Z",
+        "CFQ7TTC0P85B": {
+          "entry": "2024-07-11T18:00:00Z",
           "exit": null
         },
         "CFQ7TTC0KGQ8": {
           "entry": "2019-08-13T15:00:00Z",
           "exit": null
         },
-        "CFQ7TTC10QFD": {
-          "entry": "2026-07-16T19:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0K6L8": {
           "entry": "2019-08-13T15:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0P85B": {
-          "entry": "2024-07-11T18:00:00Z",
+        "CFQ7TTC0K5DH": {
+          "entry": "2024-08-29T19:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
+          "entry": "2026-07-16T19:00:00Z",
           "exit": null
         }
       }
@@ -21243,12 +21243,12 @@
         "ubisoft_classics"
       ],
       "pass_dates": {
-        "CFQ7TTC0KHS0": {
-          "entry": "2023-06-12T18:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0K6L8": {
           "entry": "2025-11-20T15:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0KHS0": {
+          "entry": "2023-06-12T18:00:00Z",
           "exit": null
         },
         "CFQ7TTBZT8K1": {
@@ -21282,13 +21282,13 @@
         "ubisoft_classics"
       ],
       "pass_dates": {
-        "CFQ7TTC0KHS0": {
-          "entry": "2026-10-08T10:00:00Z",
-          "exit": "2099-04-24T00:00:00Z"
-        },
         "CFQ7TTBZT8LN": {
           "entry": "2026-11-19T20:00:00Z",
           "exit": null
+        },
+        "CFQ7TTC0KHS0": {
+          "entry": "2026-10-08T10:00:00Z",
+          "exit": "2099-04-24T00:00:00Z"
         },
         "CFQ7TTBZT8K1": {
           "entry": "2026-10-08T10:00:00Z",
@@ -21438,24 +21438,24 @@
         "premium"
       ],
       "pass_dates": {
-        "CFQ7TTC0K5DJ": {
+        "CFQ7TTC10QFD": {
           "entry": "2023-09-14T12:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0P85B": {
+          "entry": "2024-07-11T18:00:00Z",
           "exit": null
         },
         "CFQ7TTC0KGQ8": {
           "entry": "2026-06-02T14:00:00Z",
           "exit": null
         },
-        "CFQ7TTC10QFD": {
-          "entry": "2023-09-14T12:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0K6L8": {
           "entry": "2020-06-11T00:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0P85B": {
-          "entry": "2024-07-11T18:00:00Z",
+        "CFQ7TTC0K5DJ": {
+          "entry": "2023-09-14T12:00:00Z",
           "exit": null
         }
       }
@@ -21590,16 +21590,16 @@
           "entry": "2025-03-26T16:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0K5DJ": {
-          "entry": "2025-10-01T16:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0P85B": {
           "entry": "2025-10-01T16:00:00Z",
           "exit": null
         },
         "CFQ7TTC0KGQ8": {
           "entry": "2025-03-26T16:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
+          "entry": "2025-10-01T16:00:00Z",
           "exit": null
         }
       }
@@ -21637,15 +21637,15 @@
           "entry": "2026-02-05T16:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0K5DJ": {
-          "entry": "2026-02-05T16:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0P85B": {
           "entry": "2026-02-05T16:00:00Z",
           "exit": null
         },
         "CFQ7TTC0KGQ8": {
+          "entry": "2026-02-05T16:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
           "entry": "2026-02-05T16:00:00Z",
           "exit": null
         }
@@ -22034,10 +22034,6 @@
         "ubisoft_classics"
       ],
       "pass_dates": {
-        "CFQ7TTC0KGQ8": {
-          "entry": "2025-08-20T14:00:00Z",
-          "exit": null
-        },
         "CFQ7TTBZT8LN": {
           "entry": "2026-11-19T20:00:00Z",
           "exit": null
@@ -22046,12 +22042,16 @@
           "entry": "2026-11-19T20:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0K6L8": {
+        "CFQ7TTBZT8K1": {
+          "entry": "2026-12-16T20:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0KGQ8": {
           "entry": "2025-08-20T14:00:00Z",
           "exit": null
         },
-        "CFQ7TTBZT8K1": {
-          "entry": "2026-12-16T20:00:00Z",
+        "CFQ7TTC0K6L8": {
+          "entry": "2025-08-20T14:00:00Z",
           "exit": null
         }
       }
@@ -22162,6 +22162,10 @@
         "ubisoft_classics"
       ],
       "pass_dates": {
+        "CFQ7TTBZT8LN": {
+          "entry": "2025-10-01T16:00:00Z",
+          "exit": null
+        },
         "CFQ7TTC0KHS0": {
           "entry": "2025-10-01T16:00:00Z",
           "exit": "2099-04-24T00:00:00Z"
@@ -22169,10 +22173,6 @@
         "CFQ7TTBZT8K1": {
           "entry": "2026-09-24T00:00:00Z",
           "exit": "2099-04-24T00:00:00Z"
-        },
-        "CFQ7TTBZT8LN": {
-          "entry": "2025-10-01T16:00:00Z",
-          "exit": null
         }
       }
     },
@@ -22488,7 +22488,7 @@
         "premium"
       ],
       "pass_dates": {
-        "CFQ7TTC0K5DJ": {
+        "CFQ7TTC10QFD": {
           "entry": "2026-09-11T19:00:00Z",
           "exit": null
         },
@@ -22496,15 +22496,15 @@
           "entry": "2021-11-30T10:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0K6L8": {
-          "entry": "2018-04-01T00:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0P85B": {
           "entry": "2024-08-12T14:00:00Z",
           "exit": null
         },
-        "CFQ7TTC10QFD": {
+        "CFQ7TTC0K6L8": {
+          "entry": "2018-04-01T00:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
           "entry": "2026-09-11T19:00:00Z",
           "exit": null
         }
@@ -22685,10 +22685,6 @@
         "ubisoft_classics"
       ],
       "pass_dates": {
-        "CFQ7TTC0KGQ8": {
-          "entry": "2025-10-01T16:00:00Z",
-          "exit": null
-        },
         "CFQ7TTBZT8LN": {
           "entry": "2026-11-19T20:00:00Z",
           "exit": null
@@ -22697,13 +22693,17 @@
           "entry": "2026-11-19T20:00:00Z",
           "exit": "2099-04-24T00:00:00Z"
         },
-        "CFQ7TTC0K6L8": {
-          "entry": "2025-10-01T16:00:00Z",
-          "exit": null
-        },
         "CFQ7TTBZT8K1": {
           "entry": "2026-12-16T20:00:00Z",
           "exit": "2099-04-24T00:00:00Z"
+        },
+        "CFQ7TTC0KGQ8": {
+          "entry": "2025-10-01T16:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K6L8": {
+          "entry": "2025-10-01T16:00:00Z",
+          "exit": null
         }
       }
     },
@@ -22736,10 +22736,6 @@
         "ubisoft_classics"
       ],
       "pass_dates": {
-        "CFQ7TTC0KGQ8": {
-          "entry": "2022-08-02T15:00:00Z",
-          "exit": null
-        },
         "CFQ7TTBZT8LN": {
           "entry": "2026-11-19T20:00:00Z",
           "exit": null
@@ -22748,16 +22744,20 @@
           "entry": "2026-11-19T20:00:00Z",
           "exit": "2099-04-24T00:00:00Z"
         },
-        "CFQ7TTC0K6L8": {
-          "entry": "2022-08-02T15:00:00Z",
-          "exit": null
-        },
         "CFQ7TTBZT8K1": {
           "entry": "2026-12-16T20:00:00Z",
           "exit": "2099-04-24T00:00:00Z"
         },
         "CFQ7TTC0P85B": {
           "entry": "2024-08-12T14:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0KGQ8": {
+          "entry": "2022-08-02T15:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K6L8": {
+          "entry": "2022-08-02T15:00:00Z",
           "exit": null
         }
       }
@@ -22791,14 +22791,6 @@
         "ubisoft_classics"
       ],
       "pass_dates": {
-        "CFQ7TTC0QH5H": {
-          "entry": "2026-12-16T20:00:00Z",
-          "exit": "2028-07-01T10:00:00Z"
-        },
-        "CFQ7TTC0KGQ8": {
-          "entry": "2025-10-15T14:00:00Z",
-          "exit": null
-        },
         "CFQ7TTBZT8LN": {
           "entry": "2026-11-19T20:00:00Z",
           "exit": null
@@ -22807,15 +22799,23 @@
           "entry": "2026-11-19T20:00:00Z",
           "exit": "2028-07-01T10:00:00Z"
         },
-        "CFQ7TTC0K6L8": {
-          "entry": "2025-06-10T14:00:00Z",
-          "exit": null
-        },
         "CFQ7TTBZT8K1": {
           "entry": "2026-12-16T20:00:00Z",
           "exit": "2028-07-01T10:00:00Z"
         },
+        "CFQ7TTC0QH5H": {
+          "entry": "2026-12-16T20:00:00Z",
+          "exit": "2028-07-01T10:00:00Z"
+        },
         "CFQ7TTC0P85B": {
+          "entry": "2025-06-10T14:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0KGQ8": {
+          "entry": "2025-10-15T14:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K6L8": {
           "entry": "2025-06-10T14:00:00Z",
           "exit": null
         }
@@ -22846,13 +22846,13 @@
         "ubisoft_classics"
       ],
       "pass_dates": {
-        "CFQ7TTC0KHS0": {
-          "entry": "2026-10-08T10:00:00Z",
-          "exit": "2099-04-24T00:00:00Z"
-        },
         "CFQ7TTBZT8LN": {
           "entry": "2026-10-08T10:00:00Z",
           "exit": null
+        },
+        "CFQ7TTC0KHS0": {
+          "entry": "2026-10-08T10:00:00Z",
+          "exit": "2099-04-24T00:00:00Z"
         },
         "CFQ7TTBZT8K1": {
           "entry": "2026-10-08T10:00:00Z",
@@ -22886,13 +22886,13 @@
         "ubisoft_classics"
       ],
       "pass_dates": {
-        "CFQ7TTC0KHS0": {
-          "entry": "2025-10-01T16:00:00Z",
-          "exit": "2099-04-24T00:00:00Z"
-        },
         "CFQ7TTBZT8LN": {
           "entry": "2025-10-01T16:00:00Z",
           "exit": null
+        },
+        "CFQ7TTC0KHS0": {
+          "entry": "2025-10-01T16:00:00Z",
+          "exit": "2099-04-24T00:00:00Z"
         },
         "CFQ7TTBZT8K1": {
           "entry": "2026-12-16T20:00:00Z",
@@ -22929,10 +22929,6 @@
         "ubisoft_classics"
       ],
       "pass_dates": {
-        "CFQ7TTC0KGQ8": {
-          "entry": "2025-05-27T15:00:00Z",
-          "exit": null
-        },
         "CFQ7TTBZT8LN": {
           "entry": "2026-11-19T20:00:00Z",
           "exit": null
@@ -22941,15 +22937,19 @@
           "entry": "2026-11-19T20:00:00Z",
           "exit": "2028-06-01T10:00:00Z"
         },
-        "CFQ7TTC0K6L8": {
-          "entry": "2025-05-27T15:00:00Z",
-          "exit": null
-        },
         "CFQ7TTBZT8K1": {
           "entry": "2026-12-16T20:00:00Z",
           "exit": "2028-06-01T10:00:00Z"
         },
         "CFQ7TTC0P85B": {
+          "entry": "2025-05-27T15:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0KGQ8": {
+          "entry": "2025-05-27T15:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K6L8": {
           "entry": "2025-05-27T15:00:00Z",
           "exit": null
         }
@@ -23022,7 +23022,7 @@
         "premium"
       ],
       "pass_dates": {
-        "CFQ7TTC0K5DJ": {
+        "CFQ7TTC10QFD": {
           "entry": "2026-07-01T00:00:00Z",
           "exit": "2026-07-01T02:00:00Z"
         },
@@ -23030,15 +23030,15 @@
           "entry": "2019-06-27T00:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0K6L8": {
-          "entry": "2022-07-21T00:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0P85B": {
           "entry": "2024-07-11T18:00:00Z",
           "exit": null
         },
-        "CFQ7TTC10QFD": {
+        "CFQ7TTC0K6L8": {
+          "entry": "2022-07-21T00:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
           "entry": "2026-07-01T00:00:00Z",
           "exit": "2026-07-01T02:00:00Z"
         }
@@ -23151,13 +23151,13 @@
         "ubisoft_classics"
       ],
       "pass_dates": {
-        "CFQ7TTC0KHS0": {
-          "entry": "2025-10-01T16:00:00Z",
-          "exit": "2099-04-24T00:00:00Z"
-        },
         "CFQ7TTBZT8LN": {
           "entry": "2025-10-01T16:00:00Z",
           "exit": null
+        },
+        "CFQ7TTC0KHS0": {
+          "entry": "2025-10-01T16:00:00Z",
+          "exit": "2099-04-24T00:00:00Z"
         },
         "CFQ7TTBZT8K1": {
           "entry": "2026-09-24T00:00:00Z",
@@ -23231,13 +23231,13 @@
         "ubisoft_classics"
       ],
       "pass_dates": {
-        "CFQ7TTC0KHS0": {
-          "entry": "2026-08-20T09:00:00Z",
-          "exit": "2099-04-24T00:00:00Z"
-        },
         "CFQ7TTBZT8LN": {
           "entry": "2026-08-20T09:00:00Z",
           "exit": null
+        },
+        "CFQ7TTC0KHS0": {
+          "entry": "2026-08-20T09:00:00Z",
+          "exit": "2099-04-24T00:00:00Z"
         },
         "CFQ7TTBZT8K1": {
           "entry": "2026-09-24T00:00:00Z",
@@ -23311,13 +23311,13 @@
         "ubisoft_classics"
       ],
       "pass_dates": {
-        "CFQ7TTC0KHS0": {
-          "entry": "2025-10-01T16:00:00Z",
-          "exit": "2099-04-24T00:00:00Z"
-        },
         "CFQ7TTBZT8LN": {
           "entry": "2025-10-01T16:00:00Z",
           "exit": null
+        },
+        "CFQ7TTC0KHS0": {
+          "entry": "2025-10-01T16:00:00Z",
+          "exit": "2099-04-24T00:00:00Z"
         },
         "CFQ7TTBZT8K1": {
           "entry": "2026-09-24T00:00:00Z",
@@ -23423,13 +23423,13 @@
         "ubisoft_classics"
       ],
       "pass_dates": {
-        "CFQ7TTC0KHS0": {
-          "entry": "2025-10-01T16:00:00Z",
-          "exit": "2099-04-26T00:00:00Z"
-        },
         "CFQ7TTBZT8LN": {
           "entry": "2025-10-01T16:00:00Z",
           "exit": null
+        },
+        "CFQ7TTC0KHS0": {
+          "entry": "2025-10-01T16:00:00Z",
+          "exit": "2099-04-26T00:00:00Z"
         },
         "CFQ7TTBZT8K1": {
           "entry": "2026-09-24T00:00:00Z",
@@ -23466,24 +23466,24 @@
         "premium"
       ],
       "pass_dates": {
-        "CFQ7TTC0K5DJ": {
-          "entry": "2025-03-26T00:00:00Z",
+        "CFQ7TTC10QFD": {
+          "entry": "2026-04-23T15:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0P85B": {
+          "entry": "2024-08-12T14:00:00Z",
           "exit": null
         },
         "CFQ7TTC0KGQ8": {
           "entry": "2022-03-16T17:00:00Z",
           "exit": null
         },
-        "CFQ7TTC10QFD": {
-          "entry": "2026-04-23T15:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0K6L8": {
           "entry": "2022-03-16T17:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0P85B": {
-          "entry": "2024-08-12T14:00:00Z",
+        "CFQ7TTC0K5DJ": {
+          "entry": "2025-03-26T00:00:00Z",
           "exit": null
         }
       }
@@ -23649,13 +23649,13 @@
         "ubisoft_classics"
       ],
       "pass_dates": {
-        "CFQ7TTC0KHS0": {
-          "entry": "2025-10-01T16:00:00Z",
-          "exit": "2099-04-26T00:00:00Z"
-        },
         "CFQ7TTBZT8LN": {
           "entry": "2025-10-01T16:00:00Z",
           "exit": null
+        },
+        "CFQ7TTC0KHS0": {
+          "entry": "2025-10-01T16:00:00Z",
+          "exit": "2099-04-26T00:00:00Z"
         },
         "CFQ7TTBZT8K1": {
           "entry": "2026-11-09T14:00:00Z",
@@ -23764,13 +23764,13 @@
         "ubisoft_classics"
       ],
       "pass_dates": {
-        "CFQ7TTC0KHS0": {
-          "entry": "2025-10-01T16:00:00Z",
-          "exit": "2099-04-26T00:00:00Z"
-        },
         "CFQ7TTBZT8LN": {
           "entry": "2025-10-01T16:00:00Z",
           "exit": null
+        },
+        "CFQ7TTC0KHS0": {
+          "entry": "2025-10-01T16:00:00Z",
+          "exit": "2099-04-26T00:00:00Z"
         },
         "CFQ7TTBZT8K1": {
           "entry": "2026-12-16T20:00:00Z",
@@ -23839,11 +23839,11 @@
           "entry": "2024-07-26T16:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0K5DJ": {
+        "CFQ7TTC0P85B": {
           "entry": "2025-10-01T16:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0P85B": {
+        "CFQ7TTC0K5DJ": {
           "entry": "2025-10-01T16:00:00Z",
           "exit": null
         }
@@ -23918,24 +23918,24 @@
         "premium"
       ],
       "pass_dates": {
-        "CFQ7TTC0K5DJ": {
-          "entry": "2023-09-14T12:00:00Z",
+        "CFQ7TTC10QFD": {
+          "entry": "2026-04-23T15:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0P85B": {
+          "entry": "2024-08-12T14:00:00Z",
           "exit": null
         },
         "CFQ7TTC0KGQ8": {
           "entry": "2022-05-19T00:00:00Z",
           "exit": null
         },
-        "CFQ7TTC10QFD": {
-          "entry": "2026-04-23T15:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0K6L8": {
           "entry": "2022-11-10T08:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0P85B": {
-          "entry": "2024-08-12T14:00:00Z",
+        "CFQ7TTC0K5DJ": {
+          "entry": "2023-09-14T12:00:00Z",
           "exit": null
         }
       }
@@ -24083,12 +24083,12 @@
           "entry": "2017-05-24T00:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0K5DJ": {
-          "entry": "2026-11-15T00:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0P85B": {
           "entry": "2024-08-12T14:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
+          "entry": "2026-11-15T00:00:00Z",
           "exit": null
         }
       }
@@ -24122,12 +24122,12 @@
           "entry": "2017-05-24T00:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0K5DJ": {
-          "entry": "2026-11-15T00:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0P85B": {
           "entry": "2024-08-12T14:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
+          "entry": "2026-11-15T00:00:00Z",
           "exit": null
         }
       }
@@ -24245,16 +24245,16 @@
           "entry": "2025-08-12T16:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0K5DJ": {
-          "entry": "2025-10-01T16:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0P85B": {
           "entry": "2025-10-01T16:00:00Z",
           "exit": null
         },
         "CFQ7TTC0KGQ8": {
           "entry": "2025-08-12T16:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
+          "entry": "2025-10-01T16:00:00Z",
           "exit": null
         }
       }
@@ -24286,24 +24286,24 @@
         "premium"
       ],
       "pass_dates": {
-        "CFQ7TTC0K5DJ": {
-          "entry": "2025-10-01T16:00:00Z",
+        "CFQ7TTC10QFD": {
+          "entry": "2026-04-23T15:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0P85B": {
+          "entry": "2024-08-12T14:00:00Z",
           "exit": null
         },
         "CFQ7TTC0KGQ8": {
           "entry": "2022-11-30T18:00:00Z",
           "exit": null
         },
-        "CFQ7TTC10QFD": {
-          "entry": "2026-04-23T15:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0K6L8": {
           "entry": "2023-10-03T22:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0P85B": {
-          "entry": "2024-08-12T14:00:00Z",
+        "CFQ7TTC0K5DJ": {
+          "entry": "2025-10-01T16:00:00Z",
           "exit": null
         }
       }
@@ -24451,16 +24451,16 @@
           "entry": "2025-05-13T00:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0K5DJ": {
-          "entry": "2026-04-08T00:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC10QFD": {
           "entry": "2026-04-23T15:00:00Z",
           "exit": null
         },
         "CFQ7TTC0P85B": {
           "entry": "2025-05-13T00:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
+          "entry": "2026-04-08T00:00:00Z",
           "exit": null
         }
       }
@@ -24609,10 +24609,6 @@
         "ubisoft_classics"
       ],
       "pass_dates": {
-        "CFQ7TTC0KGQ8": {
-          "entry": "2025-02-25T19:00:00Z",
-          "exit": null
-        },
         "CFQ7TTBZT8LN": {
           "entry": "2026-11-19T20:00:00Z",
           "exit": null
@@ -24621,15 +24617,19 @@
           "entry": "2026-11-19T20:00:00Z",
           "exit": "2028-07-01T10:00:00Z"
         },
-        "CFQ7TTC0K6L8": {
-          "entry": "2025-02-25T20:00:00Z",
-          "exit": null
-        },
         "CFQ7TTBZT8K1": {
           "entry": "2026-12-16T20:00:00Z",
           "exit": "2028-07-01T10:00:00Z"
         },
         "CFQ7TTC0P85B": {
+          "entry": "2025-02-25T20:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0KGQ8": {
+          "entry": "2025-02-25T19:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K6L8": {
           "entry": "2025-02-25T20:00:00Z",
           "exit": null
         }
@@ -24664,10 +24664,6 @@
         "ubisoft_classics"
       ],
       "pass_dates": {
-        "CFQ7TTC0KGQ8": {
-          "entry": "2022-07-19T15:00:00Z",
-          "exit": null
-        },
         "CFQ7TTBZT8LN": {
           "entry": "2026-09-24T00:00:00Z",
           "exit": null
@@ -24676,16 +24672,20 @@
           "entry": "2026-09-24T00:00:00Z",
           "exit": "2099-04-26T00:00:00Z"
         },
-        "CFQ7TTC0K6L8": {
-          "entry": "2022-07-19T15:00:00Z",
-          "exit": null
-        },
         "CFQ7TTBZT8K1": {
           "entry": "2026-11-09T14:00:00Z",
           "exit": "2099-04-26T00:00:00Z"
         },
         "CFQ7TTC0P85B": {
           "entry": "2024-08-12T14:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0KGQ8": {
+          "entry": "2022-07-19T15:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K6L8": {
+          "entry": "2022-07-19T15:00:00Z",
           "exit": null
         }
       }
@@ -24722,10 +24722,6 @@
           "entry": "2025-10-01T16:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0KGQ8": {
-          "entry": "2025-10-01T16:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0KHS0": {
           "entry": "2025-10-01T16:00:00Z",
           "exit": "2099-04-26T00:00:00Z"
@@ -24733,6 +24729,10 @@
         "CFQ7TTBZT8K1": {
           "entry": "2026-10-08T10:00:00Z",
           "exit": "2099-04-26T00:00:00Z"
+        },
+        "CFQ7TTC0KGQ8": {
+          "entry": "2025-10-01T16:00:00Z",
+          "exit": null
         }
       }
     },
@@ -24917,15 +24917,15 @@
           "entry": "2026-06-07T18:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0K5DJ": {
-          "entry": "2026-06-07T18:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0P85B": {
           "entry": "2026-06-07T18:00:00Z",
           "exit": null
         },
         "CFQ7TTC0KGQ8": {
+          "entry": "2026-06-07T18:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
           "entry": "2026-06-07T18:00:00Z",
           "exit": null
         }
@@ -25283,11 +25283,11 @@
           "entry": "2026-07-07T16:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0K5DJ": {
+        "CFQ7TTC0P85B": {
           "entry": "2026-07-07T16:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0P85B": {
+        "CFQ7TTC0K5DJ": {
           "entry": "2026-07-07T16:00:00Z",
           "exit": null
         }
@@ -25325,15 +25325,15 @@
           "entry": "2026-05-26T07:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0K5DJ": {
-          "entry": "2026-05-26T07:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0P85B": {
           "entry": "2026-05-26T07:00:00Z",
           "exit": null
         },
         "CFQ7TTC0KGQ8": {
+          "entry": "2026-05-26T07:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
           "entry": "2026-05-26T07:00:00Z",
           "exit": null
         }
@@ -25372,15 +25372,15 @@
           "entry": "2026-05-04T16:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0K5DJ": {
-          "entry": "2026-05-04T16:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0P85B": {
           "entry": "2026-05-04T16:00:00Z",
           "exit": null
         },
         "CFQ7TTC0KGQ8": {
+          "entry": "2026-05-04T16:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
           "entry": "2026-05-04T16:00:00Z",
           "exit": null
         }
@@ -25414,24 +25414,24 @@
         "premium"
       ],
       "pass_dates": {
-        "CFQ7TTC0K5DJ": {
-          "entry": "2025-12-03T00:00:00Z",
+        "CFQ7TTC10QFD": {
+          "entry": "2026-04-23T15:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0P85B": {
+          "entry": "2024-08-12T14:00:00Z",
           "exit": null
         },
         "CFQ7TTC0KGQ8": {
           "entry": "2026-06-01T00:00:00Z",
           "exit": null
         },
-        "CFQ7TTC10QFD": {
-          "entry": "2026-04-23T15:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0K6L8": {
           "entry": "2023-12-05T00:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0P85B": {
-          "entry": "2024-08-12T14:00:00Z",
+        "CFQ7TTC0K5DJ": {
+          "entry": "2025-12-03T00:00:00Z",
           "exit": null
         }
       }
@@ -25509,15 +25509,15 @@
           "entry": "2026-07-09T20:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0K5DJ": {
-          "entry": "2026-07-09T20:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0P85B": {
           "entry": "2026-07-09T20:00:00Z",
           "exit": null
         },
         "CFQ7TTC0KGQ8": {
+          "entry": "2026-07-09T20:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
           "entry": "2026-07-09T20:00:00Z",
           "exit": null
         }
@@ -25596,16 +25596,16 @@
           "entry": "2025-06-06T03:00:00Z",
           "exit": null
         },
-        "CFQ7TTC0K5DJ": {
-          "entry": "2026-01-14T16:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0P85B": {
           "entry": "2026-01-14T16:00:00Z",
           "exit": null
         },
         "CFQ7TTC0KGQ8": {
           "entry": "2026-07-29T00:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
+          "entry": "2026-01-14T16:00:00Z",
           "exit": null
         }
       }
@@ -25636,11 +25636,11 @@
         "ubisoft_classics"
       ],
       "pass_dates": {
-        "CFQ7TTC0KHS0": {
+        "CFQ7TTBZT8LN": {
           "entry": "2025-10-01T16:00:00Z",
           "exit": null
         },
-        "CFQ7TTBZT8LN": {
+        "CFQ7TTC0KHS0": {
           "entry": "2025-10-01T16:00:00Z",
           "exit": null
         },
@@ -26334,11 +26334,11 @@
         "ubisoft_classics"
       ],
       "pass_dates": {
-        "CFQ7TTC0KHS0": {
+        "CFQ7TTBZT8LN": {
           "entry": "2026-11-19T20:00:00Z",
           "exit": null
         },
-        "CFQ7TTBZT8LN": {
+        "CFQ7TTC0KHS0": {
           "entry": "2026-11-19T20:00:00Z",
           "exit": null
         },
@@ -26440,11 +26440,11 @@
         "ubisoft_classics"
       ],
       "pass_dates": {
-        "CFQ7TTC0KHS0": {
+        "CFQ7TTBZT8LN": {
           "entry": "2025-10-01T16:00:00Z",
           "exit": null
         },
-        "CFQ7TTBZT8LN": {
+        "CFQ7TTC0KHS0": {
           "entry": "2025-10-01T16:00:00Z",
           "exit": null
         },
@@ -26475,11 +26475,11 @@
         "ubisoft_classics"
       ],
       "pass_dates": {
-        "CFQ7TTC0KHS0": {
+        "CFQ7TTBZT8LN": {
           "entry": "2025-10-01T16:00:00Z",
           "exit": null
         },
-        "CFQ7TTBZT8LN": {
+        "CFQ7TTC0KHS0": {
           "entry": "2025-10-01T16:00:00Z",
           "exit": null
         }
@@ -26505,11 +26505,11 @@
         "ubisoft_classics"
       ],
       "pass_dates": {
-        "CFQ7TTC0KHS0": {
+        "CFQ7TTBZT8LN": {
           "entry": "2025-10-01T16:00:00Z",
           "exit": null
         },
-        "CFQ7TTBZT8LN": {
+        "CFQ7TTC0KHS0": {
           "entry": "2025-10-01T16:00:00Z",
           "exit": null
         }
@@ -26535,11 +26535,11 @@
         "ubisoft_classics"
       ],
       "pass_dates": {
-        "CFQ7TTC0KHS0": {
+        "CFQ7TTBZT8LN": {
           "entry": "2025-10-01T16:00:00Z",
           "exit": null
         },
-        "CFQ7TTBZT8LN": {
+        "CFQ7TTC0KHS0": {
           "entry": "2025-10-01T16:00:00Z",
           "exit": null
         }
@@ -26565,11 +26565,11 @@
         "ubisoft_classics"
       ],
       "pass_dates": {
-        "CFQ7TTC0KHS0": {
+        "CFQ7TTBZT8LN": {
           "entry": "2025-10-01T16:00:00Z",
           "exit": null
         },
-        "CFQ7TTBZT8LN": {
+        "CFQ7TTC0KHS0": {
           "entry": "2025-10-01T16:00:00Z",
           "exit": null
         }
@@ -26597,11 +26597,11 @@
         "ubisoft_classics"
       ],
       "pass_dates": {
-        "CFQ7TTC0KHS0": {
+        "CFQ7TTBZT8LN": {
           "entry": "2026-07-21T14:00:00Z",
           "exit": null
         },
-        "CFQ7TTBZT8LN": {
+        "CFQ7TTC0KHS0": {
           "entry": "2026-07-21T14:00:00Z",
           "exit": null
         },
@@ -27164,20 +27164,20 @@
         "premium"
       ],
       "pass_dates": {
-        "CFQ7TTC0K5DJ": {
-          "entry": "2025-10-01T16:00:00Z",
+        "CFQ7TTC10QFD": {
+          "entry": "2026-04-23T15:00:00Z",
           "exit": null
         },
         "CFQ7TTC0P85B": {
           "entry": "2025-10-01T16:00:00Z",
           "exit": null
         },
-        "CFQ7TTC10QFD": {
-          "entry": "2026-04-23T15:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0KGQ8": {
           "entry": "2024-03-13T00:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
+          "entry": "2025-10-01T16:00:00Z",
           "exit": null
         }
       }
@@ -27600,7 +27600,7 @@
         "premium"
       ],
       "pass_dates": {
-        "CFQ7TTC0K5DJ": {
+        "CFQ7TTC10QFD": {
           "entry": "2025-10-01T16:00:00Z",
           "exit": null
         },
@@ -27608,12 +27608,12 @@
           "entry": "2025-10-01T16:00:00Z",
           "exit": null
         },
-        "CFQ7TTC10QFD": {
-          "entry": "2025-10-01T16:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0KGQ8": {
           "entry": "2020-12-03T16:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
+          "entry": "2025-10-01T16:00:00Z",
           "exit": null
         }
       }
@@ -27643,15 +27643,15 @@
         "premium"
       ],
       "pass_dates": {
-        "CFQ7TTC0K5DJ": {
-          "entry": "2026-12-01T00:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0P85B": {
           "entry": "2026-12-01T00:00:00Z",
           "exit": null
         },
         "CFQ7TTC0KGQ8": {
+          "entry": "2026-12-01T00:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
           "entry": "2026-12-01T00:00:00Z",
           "exit": null
         }
@@ -27682,15 +27682,15 @@
         "premium"
       ],
       "pass_dates": {
-        "CFQ7TTC0K5DJ": {
-          "entry": "2026-12-01T00:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0P85B": {
           "entry": "2026-12-01T00:00:00Z",
           "exit": null
         },
         "CFQ7TTC0KGQ8": {
+          "entry": "2026-12-01T00:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
           "entry": "2026-12-01T00:00:00Z",
           "exit": null
         }
@@ -28077,7 +28077,7 @@
         "premium"
       ],
       "pass_dates": {
-        "CFQ7TTC0K5DJ": {
+        "CFQ7TTC10QFD": {
           "entry": "2025-10-01T16:00:00Z",
           "exit": null
         },
@@ -28085,12 +28085,12 @@
           "entry": "2025-10-01T16:00:00Z",
           "exit": null
         },
-        "CFQ7TTC10QFD": {
-          "entry": "2025-10-01T16:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0KGQ8": {
           "entry": "2020-07-09T16:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
+          "entry": "2025-10-01T16:00:00Z",
           "exit": null
         }
       }
@@ -28183,11 +28183,11 @@
         "ubisoft_classics"
       ],
       "pass_dates": {
-        "CFQ7TTC0KHS0": {
+        "CFQ7TTBZT8LN": {
           "entry": "2026-11-19T20:00:00Z",
           "exit": null
         },
-        "CFQ7TTBZT8LN": {
+        "CFQ7TTC0KHS0": {
           "entry": "2026-11-19T20:00:00Z",
           "exit": null
         },
@@ -28217,11 +28217,11 @@
         "ubisoft_classics"
       ],
       "pass_dates": {
-        "CFQ7TTC0KHS0": {
+        "CFQ7TTBZT8LN": {
           "entry": "2026-11-19T20:00:00Z",
           "exit": null
         },
-        "CFQ7TTBZT8LN": {
+        "CFQ7TTC0KHS0": {
           "entry": "2026-11-19T20:00:00Z",
           "exit": null
         }
@@ -28251,11 +28251,11 @@
         "ubisoft_classics"
       ],
       "pass_dates": {
-        "CFQ7TTC0KHS0": {
+        "CFQ7TTBZT8LN": {
           "entry": "2026-11-19T20:00:00Z",
           "exit": null
         },
-        "CFQ7TTBZT8LN": {
+        "CFQ7TTC0KHS0": {
           "entry": "2026-11-19T20:00:00Z",
           "exit": null
         },
@@ -28383,11 +28383,11 @@
         "ubisoft_classics"
       ],
       "pass_dates": {
-        "CFQ7TTC0KHS0": {
+        "CFQ7TTBZT8LN": {
           "entry": "2026-12-03T10:00:00Z",
           "exit": null
         },
-        "CFQ7TTBZT8LN": {
+        "CFQ7TTC0KHS0": {
           "entry": "2026-12-03T10:00:00Z",
           "exit": null
         },
@@ -28610,16 +28610,16 @@
         "premium"
       ],
       "pass_dates": {
-        "CFQ7TTC0K5DJ": {
-          "entry": "2025-10-01T16:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0P85B": {
           "entry": "2025-10-01T16:00:00Z",
           "exit": null
         },
         "CFQ7TTC0KGQ8": {
           "entry": "2025-03-26T16:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
+          "entry": "2025-10-01T16:00:00Z",
           "exit": null
         }
       }
@@ -28706,16 +28706,16 @@
         "premium"
       ],
       "pass_dates": {
-        "CFQ7TTC0K5DJ": {
-          "entry": "2025-10-01T16:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0P85B": {
           "entry": "2025-10-01T16:00:00Z",
           "exit": null
         },
         "CFQ7TTC0KGQ8": {
           "entry": "2022-12-12T19:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
+          "entry": "2025-10-01T16:00:00Z",
           "exit": null
         }
       }
@@ -28745,16 +28745,16 @@
         "premium"
       ],
       "pass_dates": {
-        "CFQ7TTC0K5DJ": {
-          "entry": "2025-10-01T16:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0P85B": {
           "entry": "2025-10-01T16:00:00Z",
           "exit": null
         },
         "CFQ7TTC0KGQ8": {
           "entry": "2022-12-12T19:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
+          "entry": "2025-10-01T16:00:00Z",
           "exit": null
         }
       }
@@ -28931,15 +28931,15 @@
         "premium"
       ],
       "pass_dates": {
-        "CFQ7TTC0K5DJ": {
-          "entry": "2026-03-31T17:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0P85B": {
           "entry": "2026-03-31T17:00:00Z",
           "exit": null
         },
         "CFQ7TTC0KGQ8": {
+          "entry": "2026-03-31T17:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
           "entry": "2026-03-31T17:00:00Z",
           "exit": null
         }
@@ -28970,15 +28970,15 @@
         "premium"
       ],
       "pass_dates": {
-        "CFQ7TTC0K5DJ": {
-          "entry": "2026-05-26T16:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0P85B": {
           "entry": "2026-05-26T16:00:00Z",
           "exit": null
         },
         "CFQ7TTC0KGQ8": {
+          "entry": "2026-05-26T16:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
           "entry": "2026-05-26T16:00:00Z",
           "exit": null
         }
@@ -29009,15 +29009,15 @@
         "premium"
       ],
       "pass_dates": {
-        "CFQ7TTC0K5DJ": {
-          "entry": "2026-02-24T16:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0P85B": {
           "entry": "2026-02-24T16:00:00Z",
           "exit": null
         },
         "CFQ7TTC0KGQ8": {
+          "entry": "2026-02-24T16:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
           "entry": "2026-02-24T16:00:00Z",
           "exit": null
         }
@@ -29048,16 +29048,16 @@
         "premium"
       ],
       "pass_dates": {
-        "CFQ7TTC0K5DJ": {
-          "entry": "2025-10-01T16:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0P85B": {
           "entry": "2025-10-01T16:00:00Z",
           "exit": null
         },
         "CFQ7TTC0KGQ8": {
           "entry": "2021-08-17T00:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
+          "entry": "2025-10-01T16:00:00Z",
           "exit": null
         }
       }
@@ -29088,15 +29088,15 @@
         "premium"
       ],
       "pass_dates": {
-        "CFQ7TTC0K5DJ": {
-          "entry": "2026-11-10T16:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0P85B": {
           "entry": "2026-11-10T16:00:00Z",
           "exit": null
         },
         "CFQ7TTC0KGQ8": {
+          "entry": "2026-11-10T16:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
           "entry": "2026-11-10T16:00:00Z",
           "exit": null
         }
@@ -29125,12 +29125,12 @@
         "premium"
       ],
       "pass_dates": {
-        "CFQ7TTC0P85B": {
-          "entry": "2025-10-01T16:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC10QFD": {
           "entry": "2026-10-01T00:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0P85B": {
+          "entry": "2025-10-01T16:00:00Z",
           "exit": null
         },
         "CFQ7TTC0KGQ8": {
@@ -29409,16 +29409,16 @@
         "premium"
       ],
       "pass_dates": {
-        "CFQ7TTC0K5DJ": {
-          "entry": "2025-10-01T16:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0P85B": {
           "entry": "2025-10-01T16:00:00Z",
           "exit": null
         },
         "CFQ7TTC0KGQ8": {
           "entry": "2024-09-17T18:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
+          "entry": "2025-10-01T16:00:00Z",
           "exit": null
         }
       }
@@ -29935,11 +29935,11 @@
         "ubisoft_classics"
       ],
       "pass_dates": {
-        "CFQ7TTC0KHS0": {
+        "CFQ7TTBZT8LN": {
           "entry": "2026-12-03T10:00:00Z",
           "exit": null
         },
-        "CFQ7TTBZT8LN": {
+        "CFQ7TTC0KHS0": {
           "entry": "2026-12-03T10:00:00Z",
           "exit": null
         },
@@ -30185,20 +30185,20 @@
         "premium"
       ],
       "pass_dates": {
-        "CFQ7TTC0K5DJ": {
-          "entry": "2025-10-01T16:00:00Z",
+        "CFQ7TTC10QFD": {
+          "entry": "2026-04-23T15:00:00Z",
           "exit": null
         },
         "CFQ7TTC0P85B": {
           "entry": "2025-10-01T16:00:00Z",
           "exit": null
         },
-        "CFQ7TTC10QFD": {
-          "entry": "2026-04-23T15:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0KGQ8": {
           "entry": "2021-05-18T00:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
+          "entry": "2025-10-01T16:00:00Z",
           "exit": null
         }
       }
@@ -30314,16 +30314,16 @@
         "premium"
       ],
       "pass_dates": {
-        "CFQ7TTC0K5DJ": {
-          "entry": "2025-10-01T16:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0P85B": {
           "entry": "2025-10-01T16:00:00Z",
           "exit": null
         },
         "CFQ7TTC0KGQ8": {
           "entry": "2024-11-04T18:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
+          "entry": "2025-10-01T16:00:00Z",
           "exit": null
         }
       }
@@ -30353,16 +30353,16 @@
         "premium"
       ],
       "pass_dates": {
-        "CFQ7TTC0K5DJ": {
-          "entry": "2025-10-01T16:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0P85B": {
           "entry": "2025-10-01T16:00:00Z",
           "exit": null
         },
         "CFQ7TTC0KGQ8": {
           "entry": "2024-11-04T18:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
+          "entry": "2025-10-01T16:00:00Z",
           "exit": null
         }
       }
@@ -30392,16 +30392,16 @@
         "premium"
       ],
       "pass_dates": {
-        "CFQ7TTC0K5DJ": {
-          "entry": "2025-10-01T16:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0P85B": {
           "entry": "2025-10-01T16:00:00Z",
           "exit": null
         },
         "CFQ7TTC0KGQ8": {
           "entry": "2022-12-12T19:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
+          "entry": "2025-10-01T16:00:00Z",
           "exit": null
         }
       }
@@ -30456,11 +30456,11 @@
         "ubisoft_classics"
       ],
       "pass_dates": {
-        "CFQ7TTC0KHS0": {
+        "CFQ7TTBZT8LN": {
           "entry": "2026-11-19T20:00:00Z",
           "exit": null
         },
-        "CFQ7TTBZT8LN": {
+        "CFQ7TTC0KHS0": {
           "entry": "2026-11-19T20:00:00Z",
           "exit": null
         },
@@ -30864,16 +30864,16 @@
         "premium"
       ],
       "pass_dates": {
-        "CFQ7TTC0K5DJ": {
-          "entry": "2025-10-01T16:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0P85B": {
           "entry": "2025-10-01T16:00:00Z",
           "exit": null
         },
         "CFQ7TTC0KGQ8": {
           "entry": "2022-12-12T19:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
+          "entry": "2025-10-01T16:00:00Z",
           "exit": null
         }
       }
@@ -31200,15 +31200,15 @@
         "premium"
       ],
       "pass_dates": {
-        "CFQ7TTC0K5DJ": {
-          "entry": "2026-12-01T16:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0P85B": {
           "entry": "2026-12-01T16:00:00Z",
           "exit": null
         },
         "CFQ7TTC0KGQ8": {
+          "entry": "2026-12-01T16:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
           "entry": "2026-12-01T16:00:00Z",
           "exit": null
         }
@@ -31239,15 +31239,15 @@
         "premium"
       ],
       "pass_dates": {
-        "CFQ7TTC0K5DJ": {
-          "entry": "2026-04-09T16:00:00Z",
-          "exit": null
-        },
         "CFQ7TTC0P85B": {
           "entry": "2026-04-09T16:00:00Z",
           "exit": null
         },
         "CFQ7TTC0KGQ8": {
+          "entry": "2026-04-09T16:00:00Z",
+          "exit": null
+        },
+        "CFQ7TTC0K5DJ": {
           "entry": "2026-04-09T16:00:00Z",
           "exit": null
         }
@@ -39814,14 +39814,14 @@
       ],
       "platforms": [
         [
+          "PC",
           "XboxOne",
           "XboxSeriesX",
-          "PC",
           "XCloud"
         ],
         [
-          "XboxSeriesX",
           "PC",
+          "XboxSeriesX",
           "XCloud"
         ]
       ],

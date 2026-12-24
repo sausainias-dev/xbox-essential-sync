@@ -1,7 +1,7 @@
 # Microsoft catalog shadow comparison
 
 - Baseline: **GameScriptions** (2026-12-22T22:42:21.527069+00:00)
-- Candidate: **Microsoft Xbox Game Pass public catalog** (2026-12-24T02:12:31.870433+00:00)
+- Candidate: **Microsoft Xbox Game Pass public catalog** (2026-12-24T02:20:09.677119+00:00)
 - Unique games: **685 → 777**
 - Matched normalized titles: **580**
 - Baseline-only / candidate-only: **104 / 197**
