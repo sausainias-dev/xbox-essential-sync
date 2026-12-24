@@ -87,6 +87,135 @@ def sha256(path: Path) -> str:
     return digest.hexdigest()
 
 
+def normalize_dlc_title(value: object) -> str:
+    import re
+    import unicodedata
+    text = str(value or "").casefold()
+    text = re.sub(r"\\s*\\(\\s*pc\\s*\\)$", "", text)
+    text = re.sub(r"[™®©]", "", text)
+    text = unicodedata.normalize("NFKD", text)
+    text = "".join(ch for ch in text if not unicodedata.combining(ch))
+    return " ".join(re.sub(r"[^a-z0-9]+", " ", text).split())
+
+
+def merge_recovered_dlc_assets(editorial_dir: Path) -> dict:
+    """Import only rows explicitly marked is_dlc=true; preserve curated rows."""
+    import re
+
+    index_path = editorial_dir / "xbox-catalogue-dlc-index.json"
+    if index_path.exists():
+        index = json.loads(index_path.read_text(encoding="utf-8"))
+    else:
+        index = {"schema_version": 1, "records": []}
+    if not isinstance(index, dict) or not isinstance(index.get("records"), list):
+        raise SystemExit("Local DLC index is invalid; refusing to publish.")
+
+    records = index["records"]
+    by_title = {}
+    for record in records:
+        if not isinstance(record, dict):
+            continue
+        for alias in [record.get("name"), *(record.get("aliases") or [])]:
+            key = normalize_dlc_title(alias)
+            if key:
+                by_title[key] = record
+
+    metadata_path = editorial_dir / "xbox-catalogue-local-metadata.json"
+    playtime_path = editorial_dir / "xbox-catalogue-playtime.json"
+    metadata = json.loads(metadata_path.read_text(encoding="utf-8"))
+    playtime = json.loads(playtime_path.read_text(encoding="utf-8"))
+
+    metadata_rows = metadata.get("games", [])
+    playtime_rows = playtime.get("games", [])
+    playtime_by_title = {}
+    for position, row in enumerate(playtime_rows):
+        if isinstance(row, dict) and row.get("is_dlc") is True:
+            key = (normalize_dlc_title(row.get("name")), str(row.get("year") or ""))
+            playtime_by_title.setdefault(key, []).append((position, row))
+
+    imported = 0
+    for position, row in enumerate(metadata_rows):
+        if not isinstance(row, dict) or row.get("is_dlc") is not True:
+            continue
+        name = str(row.get("name") or "").strip()
+        if not name:
+            continue
+        year = str(row.get("year") or "")
+        title_key = normalize_dlc_title(name)
+        record = by_title.get(title_key)
+        if record is None:
+            slug = re.sub(r"[^a-z0-9]+", "-", title_key).strip("-") or "unknown"
+            canonical_id = "dlc:" + slug + ("-" + year if year else "")
+            record = {
+                "canonical_content_id": canonical_id,
+                "name": name.removesuffix(" (PC)").strip(),
+                "year": int(year) if year.isdigit() else None,
+                "entity_type": "dlc",
+                "is_game": False,
+                "is_dlc": True,
+                "aliases": [],
+                "playtime": {},
+                "sources": [],
+            }
+            records.append(record)
+            by_title[title_key] = record
+
+        aliases = record.setdefault("aliases", [])
+        if name not in aliases:
+            aliases.append(name)
+        record.setdefault("entity_type", "dlc")
+        record["is_game"] = False
+        record["is_dlc"] = True
+
+        # Preserve the complete recovered local metadata row, not just playtime.
+        local_data = record.setdefault("local_data", {})
+        if not isinstance(local_data, dict):
+            local_data = {}
+            record["local_data"] = local_data
+        for field, value in row.items():
+            local_data.setdefault(field, value)
+
+        record_sources = record.setdefault("sources", [])
+        metadata_source = {"file": metadata_path.name, "row": position, "kind": "explicit_dlc_metadata"}
+        if metadata_source not in record_sources:
+            record_sources.append(metadata_source)
+
+        matches = playtime_by_title.get((title_key, year), [])
+        if not matches:
+            matches = playtime_by_title.get((title_key, ""), [])
+        if matches:
+            playtime_row_index, playtime_row = matches[0]
+            playtime_data = record.setdefault("playtime", {})
+            for field in (
+                "main_story_hours", "main_story_hours_type", "main_story_hours_estimate_type",
+                "main_plus_extras_hours", "main_plus_extras_hours_type",
+                "completionist_hours", "completionist_hours_type",
+                "playtime_category", "playtime_hours",
+            ):
+                if field in playtime_row:
+                    playtime_data.setdefault(field, playtime_row[field])
+            source = {"file": playtime_path.name, "row": playtime_row_index, "kind": "explicit_dlc_playtime"}
+            if source not in record_sources:
+                record_sources.append(source)
+
+        # The local metadata row already carries the explicit DLC marker. Do not
+        # infer parent-game relationships where the source has none.
+        record.setdefault("base_game_id", None)
+        record.setdefault("base_game_name", None)
+        record.setdefault("requires_base_game", None)
+        imported += 1
+
+    index["record_count"] = len(records)
+    index["updated_at"] = index.get("updated_at") or metadata.get("updated_at")
+    index["recovery"] = {
+        "source": "SellAuth recovered local metadata and playtime",
+        "explicit_dlc_rows_imported": imported,
+        "policy": "Only explicit is_dlc=true flags are classified; no parent-game relationship is fabricated.",
+    }
+    index_path.write_text(json.dumps(index, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+    return index["recovery"]
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--theme-dir", required=True, type=Path)
@@ -166,6 +295,8 @@ def main() -> None:
             + ". Refusing to publish a reduced local catalogue."
         )
 
+    dlc_recovery = merge_recovered_dlc_assets(args.output)
+
     manifest_path = args.output / "import-manifest.json"
     if not manifest_path.exists():
         manifest_path.write_text(
@@ -173,6 +304,7 @@ def main() -> None:
                 "schema_version": 1,
                 "policy": "Import once; repository copies are authoritative afterwards.",
                 "assets": manifest,
+                "dlc_recovery": dlc_recovery,
                 "missing_optional_assets": sorted(set(missing) - REQUIRED),
             }, ensure_ascii=False, indent=2) + "\n",
             encoding="utf-8",
