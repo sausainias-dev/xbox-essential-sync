@@ -139,6 +139,28 @@ class LocalCatalogueTests(unittest.TestCase):
             self.assertIn("dlc:dishonored-death-of-the-outsider-2017", db["dlc"])
             self.assertIn("dlc-1", db["dlc"])
 
+    def test_microsoft_non_game_products_are_stored_separately_from_games_and_dlc(self):
+        previous = self.make_catalogue([self.game("AAAA1111AAAA", "Example Game")])
+        fresh = self.make_catalogue([self.game("AAAA1111AAAA", "Example Game")])
+
+        with tempfile.TemporaryDirectory() as temp:
+            path = Path(temp) / "catalogue.local.json"
+            _, db = merge_local_catalogue(
+                fresh,
+                previous,
+                path,
+                "2026-12-25T02:30:00+00:00",
+                non_game_products={"DLC99999": "Durable", "APP99999": "Application"},
+                excluded_count=12,
+            )
+            stats = validate_local_database(db)
+            self.assertEqual(stats["game_records"], 1)
+            self.assertEqual(stats["dlc_records"], 3)
+            self.assertEqual(stats["non_game_product_records"], 2)
+            self.assertEqual(db["non_game_products"]["DLC99999"]["classification_status"], "needs_manual_classification")
+            self.assertEqual(db["non_game_product_audit"]["excluded_count_reported"], 12)
+            self.assertFalse(db["non_game_product_audit"]["sample_is_complete"])
+
     def test_empty_snapshot_is_refused_without_deleting_local_records(self):
         previous = self.make_catalogue([self.game("AAAA1111AAAA", "Example Game")])
         empty = self.make_catalogue([])
