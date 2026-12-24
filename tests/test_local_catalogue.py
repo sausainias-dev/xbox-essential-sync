@@ -99,6 +99,16 @@ class LocalCatalogueTests(unittest.TestCase):
             saved = json.loads(path.read_text(encoding="utf-8"))
             self.assertEqual(saved["games"]["AAAA1111AAAA"]["data"]["playtime_hours"], "40-55 Hours")
 
+    def test_candidate_can_be_validated_without_persisting_database(self):
+        previous = self.make_catalogue([self.game("AAAA1111AAAA", "Example Game")])
+        fresh = self.make_catalogue([self.game("AAAA1111AAAA", "Example Game")])
+        with tempfile.TemporaryDirectory() as temp:
+            path = Path(temp) / "catalogue.local.json"
+            merged, candidate = merge_local_catalogue(fresh, previous, path, persist=False)
+            self.assertEqual(len(merged["games"]), 1)
+            self.assertEqual(validate_local_database(candidate)["active_game_records"], 1)
+            self.assertFalse(path.exists())
+
     def test_games_missing_from_microsoft_are_retained_not_deleted(self):
         previous = self.make_catalogue([
             self.game(
