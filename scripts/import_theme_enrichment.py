@@ -131,7 +131,7 @@ def main() -> None:
                 existing.extend(added)
                 target_payload["record_count"] = len(existing)
                 target_payload["updated_at"] = source_payload.get("updated_at") or target_payload.get("updated_at")
-                target.write_text(json.dumps(target_payload, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+                target.write_text(json.dumps(target_payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
                 imported.append(name + " (merged additions)")
             else:
                 retained.append(name)
