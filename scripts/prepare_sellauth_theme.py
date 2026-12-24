@@ -73,14 +73,14 @@ def patch_core(core_path: Path) -> None:
     # The previously preferred GitHub Pages date index is removed. The theme's
     # local historical date index remains the only browser data source.
     added_dates_replacement = (
-        "  const addedDatesPromise = catalogueAssetBase\\n"
-        "    ? requestJson(new URL('xbox-catalogue-added-dates.json', catalogueAssetBase).href, { cache: 'force-cache' }, 9000)\\n"
-        "        .catch(() => ({ games: {} }))\\n"
+        "  const addedDatesPromise = catalogueAssetBase\n"
+        "    ? requestJson(new URL('xbox-catalogue-added-dates.json', catalogueAssetBase).href, { cache: 'force-cache' }, 9000)\n"
+        "        .catch(() => ({ games: {} }))\n"
         "    : Promise.resolve({ games: {} });"
     )
     if added_dates_replacement not in text:
         start = text.find("  const addedDatesPromise = requestJson(")
-        end = text.find("\\n\\n  function mergeVerifiedAddedDates", start)
+        end = text.find("\n\n  function mergeVerifiedAddedDates", start)
         if start < 0 or end < 0:
             raise RuntimeError("Could not locate the added-dates block in the catalogue core.")
         text = text[:start] + added_dates_replacement + text[end:]
