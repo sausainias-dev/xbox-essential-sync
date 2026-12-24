@@ -269,6 +269,22 @@ def merge_local_catalogue(
     if not isinstance(db.get("dlc", {}), dict):
         raise RuntimeError("Local DB DLC collection is invalid.")
 
+    # Seed only missing records from the recovered, explicitly curated DLC index.
+    # Existing manual DLC records always win and are never overwritten here.
+    dlc_index_path = ROOT / "data" / "editorial" / "xbox-catalogue-dlc-index.json"
+    if dlc_index_path.is_file():
+        try:
+            dlc_index = json.loads(dlc_index_path.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError) as exc:
+            raise RuntimeError(f"Cannot read local DLC index: {exc}") from exc
+        for dlc in dlc_index.get("records", []) if isinstance(dlc_index, dict) else []:
+            if not isinstance(dlc, dict) or not dlc.get("is_dlc"):
+                continue
+            dlc_key = str(dlc.get("canonical_content_id") or "").strip()
+            if not dlc_key:
+                continue
+            db["dlc"].setdefault(dlc_key, copy.deepcopy(dlc))
+
     fresh_games = fresh_catalog.get("games")
     if not isinstance(fresh_games, list) or not fresh_games:
         raise RuntimeError("Refusing to merge an empty Microsoft catalogue.")
