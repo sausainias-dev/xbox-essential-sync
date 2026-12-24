@@ -486,8 +486,8 @@ class MicrosoftCatalog:
 
         for plan in PLAN_ORDER:
             active_ids = set(canonical_services.get(plan, []))
-            canonical_new[plan] &= active_ids
-            canonical_leaving[plan] &= active_ids
+            canonical_new[plan] = canonical_new.get(plan, set()) & active_ids
+            canonical_leaving[plan] = canonical_leaving.get(plan, set()) & active_ids
 
         services = {
             plan: {"count": len(canonical_services.get(plan, [])), "product_ids": canonical_services.get(plan, [])}
