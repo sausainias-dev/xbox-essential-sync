@@ -57,16 +57,16 @@ class SellAuthPublisherTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as temp:
             path = Path(temp) / "sync-theme.js"
             path.write_text(
-                "  // Deleted locally\\n"
-                "  for (const file in remoteFiles) {\\n"
-                "    if (!localFiles[file]) {\\n"
-                "      deletes.push(file);\\n"
-                "    }\\n"
-                "  }\\n"
-                "  // Upload changed/new\\n"
-                "  for (const file of uploads) {\\n"
-                "    await api.updateFile(file);\\n"
-                "  }\\n",
+                "  // Deleted locally\n"
+                "  for (const file in remoteFiles) {\n"
+                "    if (!localFiles[file]) {\n"
+                "      deletes.push(file);\n"
+                "    }\n"
+                "  }\n"
+                "  // Upload changed/new\n"
+                "  for (const file of uploads) {\n"
+                "    await api.updateFile(file);\n"
+                "  }\n",
                 encoding="utf-8",
             )
             PATCH_CLI.patch_cli(path)
