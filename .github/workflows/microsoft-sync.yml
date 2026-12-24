@@ -1,0 +1,70 @@
+name: Microsoft Xbox Game Pass production sync
+
+on:
+  workflow_dispatch:
+  pull_request:
+    branches: [main]
+    paths:
+      - "microsoft_catalog.py"
+      - "microsoft_compat.py"
+      - "catalogue_helpers.py"
+      - "microsoft_sync.py"
+      - "requirements.txt"
+      - "tests/**"
+      - ".github/workflows/microsoft-sync.yml"
+  push:
+    branches: [main]
+    paths:
+      - "microsoft_catalog.py"
+      - "microsoft_compat.py"
+      - "catalogue_helpers.py"
+      - "microsoft_sync.py"
+      - "requirements.txt"
+      - "tests/**"
+      - ".github/workflows/microsoft-sync.yml"
+  schedule:
+    - cron: "0 */6 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: xbox-game-pass-microsoft-production
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Run unit tests
+        run: python -m unittest discover -s tests -v
+      - name: Fetch and validate Microsoft catalogue (PR, no writes)
+        if: github.event_name == 'pull_request'
+        run: python microsoft_sync.py --check
+      - name: Build and publish Microsoft catalogue files
+        if: github.event_name != 'pull_request'
+        run: python microsoft_sync.py
+      - name: Commit and publish validated production data
+        if: github.event_name != 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add xbox-essential.json xbox-essential-added-dates.json upcoming-game-pass-games.json upcoming-game-pass-games.html
+          if git diff --cached --quiet; then
+            echo "Microsoft production catalogue is unchanged."
+            exit 0
+          fi
+          git commit -m "Publish validated Microsoft Xbox Game Pass catalogue"
+          git push origin HEAD
