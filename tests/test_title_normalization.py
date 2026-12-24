@@ -1,13 +1,13 @@
 import unittest
 
-import sync
+import catalogue_helpers as helpers
 from microsoft_catalog import _normalised_title
 
 
 class TitleNormalizationTests(unittest.TestCase):
     def test_trademark_symbols_are_removed_before_unicode_decomposition(self):
         self.assertEqual(
-            sync.normalize_history_title("Spyro: A Realm Beyond™"),
+            helpers.normalize_history_title("Spyro: A Realm Beyond™"),
             sync.normalize_history_title("Spyro: A Realm Beyond"),
         )
         self.assertEqual(
