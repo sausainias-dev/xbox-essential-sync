@@ -1,0 +1,117 @@
+import contextlib
+import importlib.util
+import io
+import json
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+from unittest.mock import patch
+
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def load_script(name, filename):
+    spec = importlib.util.spec_from_file_location(name, ROOT / "scripts" / filename)
+    module = importlib.util.module_from_spec(spec)
+    assert spec and spec.loader
+    sys.modules[name] = module
+    spec.loader.exec_module(module)
+    return module
+
+
+PREPARE = load_script("prepare_sellauth_theme_test", "prepare_sellauth_theme.py")
+
+
+class SellAuthPublisherTests(unittest.TestCase):
+    def make_core(self):
+        return """const endpoint = 'https://raw.githubusercontent.com/sausainias-dev/xbox-essential-sync/main/xbox-essential.json?v=old';
+  const addedDatesPromise = requestJson(
+    'https://sausainias-dev.github.io/xbox-essential-sync/xbox-essential-added-dates.json?v=old',
+    { cache: 'no-cache' },
+    9000
+  ).catch(() => {
+    if (!catalogueAssetBase) return { games: {} };
+    return requestJson(
+      catalogueAssetBase + 'xbox-catalogue-added-dates.json?v=old',
+      { cache: 'no-cache' },
+      9000
+    ).catch(() => ({ games: {} }));
+  });
+
+  function mergeVerifiedAddedDates(gameList, datePayload) {
+    return gameList;
+  }
+"""
+
+    def make_upcoming(self):
+        return """const endpoint = root.dataset.feedUrl ||
+    'https://raw.githubusercontent.com/sausainias-dev/xbox-essential-sync/main/upcoming-game-pass-games.json?v=old';
+const grid = root.querySelector('[data-upcoming-grid]');
+"""
+
+    def test_patch_core_removes_external_catalogue_and_date_urls(self):
+        with tempfile.TemporaryDirectory() as temp:
+            path = Path(temp) / "xbox-catalogue-core.js"
+            path.write_text(self.make_core(), encoding="utf-8")
+            PREPARE.patch_core(path)
+            result = path.read_text(encoding="utf-8")
+            self.assertNotIn("raw.githubusercontent.com", result)
+            self.assertNotIn("sausainias-dev.github.io", result)
+            self.assertIn("new URL('xbox-essential.json'", result)
+            self.assertIn("new URL('xbox-catalogue-added-dates.json'", result)
+
+    def test_patch_upcoming_scripts_reads_sibling_sell_auth_asset(self):
+        with tempfile.TemporaryDirectory() as temp:
+            for name in ("upcoming-game-pass-games.js", "upcoming-game-pass-games-lt.js"):
+                path = Path(temp) / name
+                path.write_text(self.make_upcoming(), encoding="utf-8")
+                PREPARE.patch_upcoming(path)
+                result = path.read_text(encoding="utf-8")
+                self.assertNotIn("raw.githubusercontent.com", result)
+                self.assertIn("new URL('upcoming-game-pass-games.json'", result)
+
+    def test_prepare_adds_local_and_versioned_feeds_without_removing_theme_files(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            theme = root / "themes" / "123"
+            assets = theme / "assets"
+            (theme / "layouts").mkdir(parents=True)
+            assets.mkdir(parents=True)
+            (theme / "layouts" / "master.njk").write_text("theme layout", encoding="utf-8")
+            (assets / "keep-existing.css").write_text("body{}", encoding="utf-8")
+            (assets / "xbox-catalogue-core.js").write_text(self.make_core(), encoding="utf-8")
+            for name in ("upcoming-game-pass-games.js", "upcoming-game-pass-games-lt.js"):
+                (assets / name).write_text(self.make_upcoming(), encoding="utf-8")
+
+            (root / "data").mkdir()
+            (root / "xbox-essential.json").write_text(json.dumps({
+                "updated_at": "2026-12-25T01:00:00+00:00",
+                "games": [{"name": "Example Game"}],
+                "local_catalogue": {"record_count": 1}
+            }), encoding="utf-8")
+            (root / "upcoming-game-pass-games.json").write_text(json.dumps({
+                "updated_at": "2026-12-25T01:00:00+00:00",
+                "games": [{"name": "Upcoming Game"}]
+            }), encoding="utf-8")
+
+            with patch.object(PREPARE, "ROOT", root), patch.object(
+                sys, "argv", ["prepare_sellauth_theme.py", "--theme-dir", str(theme)]
+            ), contextlib.redirect_stdout(io.StringIO()):
+                PREPARE.main()
+
+            self.assertTrue((assets / "keep-existing.css").is_file())
+            self.assertTrue((assets / "xbox-essential.json").is_file())
+            self.assertTrue((assets / "upcoming-game-pass-games.json").is_file())
+            immutable_catalogues = list(assets.glob("xbox-essential-*.json"))
+            immutable_upcoming = list(assets.glob("upcoming-game-pass-games-*.json"))
+            self.assertTrue(immutable_catalogues)
+            self.assertTrue(immutable_upcoming)
+            self.assertTrue((assets / "xbox-catalogue-publish-manifest.json").is_file())
+            self.assertNotIn("raw.githubusercontent.com", (assets / "xbox-catalogue-core.js").read_text(encoding="utf-8"))
+            self.assertNotIn("raw.githubusercontent.com", (assets / "upcoming-game-pass-games.js").read_text(encoding="utf-8"))
+
+
+if __name__ == "__main__":
+    unittest.main()
