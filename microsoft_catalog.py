@@ -130,13 +130,13 @@ def filter_game_products(
 
 
 def _normalised_title(value: Any) -> str:
-    """Conservative title key used only when platform SKU sets do not overlap."""
+    """Normalize store titles without retaining decomposed trademark suffixes."""
     if not isinstance(value, str):
         return ""
-    text = unicodedata.normalize("NFKD", value)
+    text = re.sub(r"[™®©]", "", value)
+    text = unicodedata.normalize("NFKD", text)
     text = "".join(ch for ch in text if not unicodedata.combining(ch))
     text = text.casefold().replace("&", " and ")
-    text = re.sub(r"[™®©]", "", text)
     text = re.sub(r"[^a-z0-9]+", " ", text)
     return " ".join(text.split())
 
@@ -274,16 +274,6 @@ def _merge_products(items: list[tuple[str, dict[str, Any]]]) -> tuple[str, dict[
     # ProductType is the safety boundary between games and non-game store SKUs.
     # If any SKU in a canonical group is a real game, keep the group as a game;
     # if every SKU is known to be a non-game, retain that type so snapshot() filters it.
-    product_types = [
-        product.get("ProductType")
-        for _, product in items
-        if isinstance(product.get("ProductType"), str) and product.get("ProductType").strip()
-    ]
-    if "Game" in product_types:
-        merged["ProductType"] = "Game"
-    elif product_types:
-        merged["ProductType"] = product_types[0]
-
     product_types = [
         product.get("ProductType")
         for _, product in items

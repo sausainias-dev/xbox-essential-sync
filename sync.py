@@ -942,11 +942,15 @@ GAME_PASS_HISTORY_URL = "https://thedigitalplaylab.com/subscriptions/xbox-game-p
 
 
 def normalize_history_title(value: str) -> str:
-    """Normalize game titles conservatively for exact historical matching."""
-    value = unicodedata.normalize("NFKD", clean(value))
+    """Normalize titles while removing trademark glyphs before Unicode decomposition.
+
+    NFKD expands the trademark glyph ™ into the letters "TM"; stripping the
+    glyph afterwards is too late and causes duplicate editions/cards to survive.
+    """
+    value = re.sub(r"[™®©]", "", clean(value))
+    value = unicodedata.normalize("NFKD", value)
     value = "".join(ch for ch in value if not unicodedata.combining(ch))
     value = value.casefold().replace("&", " and ")
-    value = re.sub(r"[™®©]", "", value)
     value = re.sub(r"[^a-z0-9]+", " ", value)
     return " ".join(value.split())
 
@@ -1205,7 +1209,9 @@ def render_upcoming_html(feed: dict) -> str:
             ("Gameplay", game.get("gameplay_url")),
         ]
         title = name + (f" ({year})" if year else "")
-        tags = " ".join(esc(x) for x in genres)
+        # Store genres as a JSON array, not a space-delimited string. Genre
+        # labels such as "Turn-Based Strategy" must remain one filter value.
+        tags = esc(json.dumps([str(x).casefold() for x in genres], ensure_ascii=False))
         details = []
         if genres:
             details.append("<p><strong>Genres:</strong> " + ", ".join(esc(x) for x in genres) + "</p>")
@@ -1249,7 +1255,7 @@ def render_upcoming_html(feed: dict) -> str:
             else:
                 media += f'<p><a href="{esc(video_url)}" rel="noopener" target="_blank">{esc(video_label)}</a></p>'
         cards.append(
-            f'<article class="game-card" data-title="{name.lower()}" data-genres="{tags.lower()}">'
+            f'<article class="game-card" data-title="{name.lower()}" data-genres="{tags}">'
             f'<div class="game-media">{media}</div><div class="game-info">'
             f'<h2>{title}</h2><p>{description}</p>'
             f'<p><strong>Original release:</strong> {release}</p>'
@@ -1308,7 +1314,7 @@ main{{max-width:1180px;margin:auto;padding:36px 20px 64px}}h1{{font-size:clamp(2
 <footer>Last data refresh: <time>{updated}</time>. Game information is provided for discovery purposes and may be updated as release plans change.</footer>
 </main><script>
 (()=>{{const q=document.getElementById('search'),g=document.getElementById('genre'),cards=[...document.querySelectorAll('.game-card')],count=document.getElementById('count');
-function filter(){{let n=0;const term=q.value.trim().toLowerCase(),genre=g.value;cards.forEach(c=>{{const ok=c.dataset.title.includes(term)&&(!genre||c.dataset.genres.split(' ').includes(genre));c.hidden=!ok;if(ok)n++}});count.textContent=n+' of '+cards.length+' games shown · Data updated {updated}'}}
+function filter(){{let n=0;const term=q.value.trim().toLowerCase(),genre=g.value;cards.forEach(c=>{{const genres=JSON.parse(c.dataset.genres||"[]");const ok=c.dataset.title.includes(term)&&(!genre||genres.includes(genre));c.hidden=!ok;if(ok)n++}});count.textContent=n+' of '+cards.length+' games shown · Data updated {updated}'}}
 q.addEventListener('input',filter);g.addEventListener('change',filter)}})();
 </script></body></html>"""
 
