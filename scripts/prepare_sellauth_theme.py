@@ -149,6 +149,58 @@ def patch_theme_templates(theme_dir: Path) -> None:
             path.write_text(text, encoding="utf-8")
 
 
+def version_asset_references(theme_dir: Path) -> None:
+    """Use content hashes for JSON/JS asset URLs so unchanged files stay cached."""
+    assets_dir = theme_dir / "assets"
+    sources = list(theme_dir.rglob("*.js")) + list(theme_dir.rglob("*.njk"))
+
+    json_hashes = {
+        path.name: hashlib.sha256(path.read_bytes()).hexdigest()[:16]
+        for path in assets_dir.rglob("*.json")
+    }
+
+    def replace_asset_url(text: str, filename: str, digest: str) -> str:
+        # Nunjucks assetUrl expression, with or without an existing version.
+        expression = re.escape("{{ '" + filename + "' | assetUrl }}")
+        pattern = re.compile("(" + expression + r")(?:\?v=[^\"'\s]*)?")
+        text = pattern.sub(lambda match: match.group(1) + "?v=" + digest, text)
+
+        # JavaScript strings that build a URL relative to the current theme asset base.
+        url_pattern = re.compile(r"(new URL\(\s*['\"])" + re.escape(filename) + r"(['\"]\s*,)")
+        text = url_pattern.sub(lambda match: match.group(1) + filename + "?v=" + digest + match.group(2), text)
+
+        # Existing relative filename?v=... references in JS and Nunjucks.
+        query_pattern = re.compile(
+            r"(" + re.escape(filename) + r"\?v=)[^'\"\s)]+"
+        )
+        text = query_pattern.sub(lambda match: match.group(1) + digest, text)
+        return text
+
+    for source in sources:
+        text = source.read_text(encoding="utf-8")
+        original = text
+        for filename, digest in json_hashes.items():
+            text = replace_asset_url(text, filename, digest)
+        if text != original:
+            source.write_text(text, encoding="utf-8")
+
+    # Script URLs in templates are versioned from the final script content,
+    # after their JSON dependencies already have their own hashes.
+    script_hashes = {
+        path.name: hashlib.sha256(path.read_bytes()).hexdigest()[:16]
+        for path in assets_dir.rglob("*.js")
+    }
+    for source in theme_dir.rglob("*.njk"):
+        text = source.read_text(encoding="utf-8")
+        original = text
+        for filename, digest in script_hashes.items():
+            expression = re.escape("{{ '" + filename + "' | assetUrl }}")
+            pattern = re.compile("(" + expression + r")(?:\?v=[^\"'\s]*)?")
+            text = pattern.sub(lambda match: match.group(1) + "?v=" + digest, text)
+        if text != original:
+            source.write_text(text, encoding="utf-8")
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--theme-dir", required=True, type=Path)
@@ -190,6 +242,7 @@ def main() -> None:
     patch_upcoming(assets / "upcoming-game-pass-games-lt.js")
     patch_custom_js(assets / "custom.js")
     patch_theme_templates(theme_dir)
+    version_asset_references(theme_dir)
 
     # Final hard gate: all browser catalogue feeds must resolve to theme assets.
     for source in list(theme_dir.rglob("*.js")) + list(theme_dir.rglob("*.njk")):
