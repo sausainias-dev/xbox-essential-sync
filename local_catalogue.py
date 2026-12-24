@@ -252,6 +252,8 @@ def merge_local_catalogue(
     previous_catalog: dict,
     db_path: Path | None = None,
     now: str | None = None,
+    non_game_products: dict | None = None,
+    excluded_count: int | None = None,
 ) -> tuple[dict, dict]:
     """Upsert current Microsoft games into the durable local DB and return site view.
 
@@ -291,7 +293,7 @@ def merge_local_catalogue(
     # Microsoft's API explicitly identifies some non-game product types, but
     # only a sample is exposed in the snapshot. Keep an append-only audit
     # registry; do not pretend this sample is a complete DLC catalogue.
-    excluded = fresh_catalog.get("product_type_excluded_sample") or {}
+    excluded = non_game_products or fresh_catalog.get("product_type_excluded_sample") or {}
     if isinstance(excluded, dict):
         for product_id, product_type in excluded.items():
             pid = str(product_id).strip().upper()
@@ -310,11 +312,17 @@ def merge_local_catalogue(
             db["non_game_products"][pid] = existing
     db["non_game_product_audit"] = {
         "last_seen_at": timestamp,
-        "excluded_count_reported": fresh_catalog.get("product_type_excluded_count", 0),
+        "excluded_count_reported": (
+            excluded_count if excluded_count is not None
+            else fresh_catalog.get("product_type_excluded_count", 0)
+        ),
         "sample_count_received": len(excluded) if isinstance(excluded, dict) else 0,
         "sample_is_complete": bool(
             isinstance(excluded, dict)
-            and len(excluded) == fresh_catalog.get("product_type_excluded_count", -1)
+            and len(excluded) == (
+                excluded_count if excluded_count is not None
+                else fresh_catalog.get("product_type_excluded_count", -1)
+            )
         ),
     }
 
