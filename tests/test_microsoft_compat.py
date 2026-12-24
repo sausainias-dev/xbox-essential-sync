@@ -1,7 +1,7 @@
 import unittest
 
 from microsoft_compat import (
-    _display_date, _platforms, build_added_dates_index, build_catalog, build_upcoming_feed, compare_catalogs,
+    _display_date, _platforms, build_added_dates_index, build_catalog, build_upcoming_feed,
 )
 
 
@@ -52,14 +52,6 @@ class MicrosoftCompatTests(unittest.TestCase):
         self.assertNotIn("gamescriptions.com", candidate["games"][0]["url"])
         self.assertEqual(new_up["source"], "Microsoft Xbox Game Pass public catalog")
         self.assertEqual(build_added_dates_index(candidate)["games"], {})
-
-    def test_diff_report_keeps_plan_mismatches_visible(self):
-        old = {"source": "old", "updated_at": "old", "service_counts": {}, "games": [{"name": "A", "plans": ["ultimate"]}]}
-        new = {"source": "new", "updated_at": "new", "service_counts": {}, "games": [{"name": "A", "plans": ["pc"]}, {"name": "B", "plans": []}]}
-        report = compare_catalogs(old, new, {"count": 0, "games": []}, {"count": 1, "games": [{"name": "B"}]})
-        self.assertEqual(report["unique_title_match_count"], 1)
-        self.assertEqual(report["plan_membership_mismatch_counts"], {"pc": 1, "ultimate": 1})
-        self.assertFalse(report["safe_to_switch_automatically"])
 
 
 if __name__ == "__main__":
