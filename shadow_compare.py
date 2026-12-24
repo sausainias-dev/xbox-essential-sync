@@ -250,8 +250,9 @@ def main():
         title_key(game.get("name", "")): game
         for game in candidate.get("games", [])
     }
-    product_audit_by_id = {
-        item["product_id"]: item for item in identity_audit["products"]
+    product_audit_by_name = {
+        title_key(item.get("canonical_name", "")): item
+        for item in identity_audit["products"]
     }
     plan_mismatch_details = {plan: [] for plan in ("pc", "ea_play", "ubisoft_classics")}
     for old_game in baseline_catalog.get("games", []):
@@ -259,7 +260,9 @@ def main():
         new_game = candidate_by_key.get(key)
         if not new_game:
             continue
-        product_audit = product_audit_by_id.get(new_game.get("product_id"), {})
+        product_audit = product_audit_by_name.get(
+            title_key(new_game.get("name", "")), {}
+        )
         for plan in plan_mismatch_details:
             old_has = plan in old_game.get("plans", [])
             new_has = plan in new_game.get("plans", [])

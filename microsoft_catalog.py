@@ -101,10 +101,13 @@ for _plan, _catalog in (
 
 SIDE_LISTS = {
     "ea_play": {
-        "ultimate": (_EA_PLAY_CONSOLE, "console", "ultimate"),
+        # The site aggregates Xbox and PC availability into one plan filter.
+        "ultimate_console": (_EA_PLAY_CONSOLE, "console", "ultimate"),
+        "ultimate_pc": (_EA_PLAY_PC, "pc", "ultimate"),
     },
     "ubisoft_classics": {
-        "ultimate": (_UBISOFT, "console", "ultimate"),
+        "ultimate_console": (_UBISOFT, "console", "ultimate"),
+        "ultimate_pc": (_UBISOFT, "pc", "ultimate"),
     },
 }
 PLAN_ORDER = ("essential", "pc", "premium", "ultimate", "ea_play", "ubisoft_classics")

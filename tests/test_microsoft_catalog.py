@@ -236,6 +236,10 @@ class MicrosoftCatalogTests(unittest.TestCase):
     def test_plan_mappings_cover_six_services(self):
         self.assertEqual(set(PLAN_LISTS), {"ultimate", "pc", "premium", "essential"})
         self.assertEqual(set(SIDE_LISTS), {"ea_play", "ubisoft_classics"})
+        self.assertEqual(set(SIDE_LISTS["ea_play"]), {"ultimate_console", "ultimate_pc"})
+        self.assertEqual(set(SIDE_LISTS["ubisoft_classics"]), {"ultimate_console", "ultimate_pc"})
+        self.assertEqual(SIDE_LISTS["ea_play"]["ultimate_pc"][1:], ("pc", "ultimate"))
+        self.assertEqual(SIDE_LISTS["ubisoft_classics"]["ultimate_pc"][1:], ("pc", "ultimate"))
         self.assertEqual(len(PASS_IDS), 6)
 
 
