@@ -6,6 +6,9 @@ on:
     branches: [feature/microsoft-catalog-source]
     paths:
       - "microsoft_catalog.py"
+      - "sync.py"
+      - "tests/test_title_normalization.py"
+      - "tests/test_upcoming_render.py"
       - "tests/test_microsoft_catalog.py"
       - ".github/workflows/test-microsoft-catalog.yml"
       - "requirements.txt"

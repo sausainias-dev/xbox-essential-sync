@@ -5,6 +5,9 @@ on:
   push:
     branches: [feature/microsoft-catalog-source]
     paths:
+      - "sync.py"
+      - "tests/test_title_normalization.py"
+      - "tests/test_upcoming_render.py"
       - "microsoft_catalog.py"
       - "microsoft_compat.py"
       - "shadow_compare.py"
