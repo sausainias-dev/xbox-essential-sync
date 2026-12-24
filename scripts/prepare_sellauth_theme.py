@@ -138,7 +138,7 @@ def patch_theme_templates(theme_dir: Path) -> None:
         )
         # GitHub Pages preconnect is unnecessary when feeds are SellAuth-local.
         text = re.sub(
-            r"\\s*\\{% if _usesXboxFeed %\\}.*?<link rel=\"preconnect\" href=\"https://sausainias-dev[.]github[.]io\" crossorigin\\s*/>.*?\\{% endif %\\}\\s*",
+            r"\s*\{% if _usesXboxFeed %\}.*?<link rel=\"preconnect\" href=\"https://sausainias-dev[.]github[.]io\" crossorigin\s*/>.*?\{% endif %\}\s*",
             "",
             text,
             flags=re.DOTALL,
