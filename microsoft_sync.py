@@ -12,7 +12,13 @@ from urllib.parse import urlparse
 from catalogue_helpers import PLAN_ORDER, render_upcoming_html
 from microsoft_catalog import MicrosoftCatalog
 from microsoft_compat import build_added_dates_index, build_catalog, build_upcoming_feed, title_key
-from local_catalogue import merge_local_catalogue, save_local_database, validate_local_database
+from local_catalogue import (
+    filter_dlc_from_upcoming,
+    merge_local_catalogue,
+    save_local_database,
+    validate_local_database,
+    validate_storefront_catalogue,
+)
 
 ROOT = Path(__file__).resolve().parent
 CATALOG_PATH = ROOT / "xbox-essential.json"
@@ -176,20 +182,37 @@ def main() -> None:
     previous_catalog = load_previous_catalog()
     snapshot = MicrosoftCatalog(args.market, args.language).snapshot()
     upcoming = build_upcoming_feed(snapshot, previous_catalog)
-    catalog = build_catalog(snapshot, previous_catalog, upcoming)
+    source_catalog = build_catalog(snapshot, previous_catalog, upcoming)
+
+    # First validate the complete upstream snapshot before any local mutation.
+    # This still checks the exact Microsoft plan counts and source consistency.
+    summary = validate_outputs(snapshot, source_catalog, upcoming)
+
     # The persistent local database is the source of truth for all data that
     # Microsoft does not own. Sync updates only explicit Microsoft fields;
     # previously known games are retained as unavailable records, never deleted.
     catalog, local_db = merge_local_catalogue(
-        catalog,
+        source_catalog,
         previous_catalog,
         non_game_products=snapshot.get("product_type_excluded_sample"),
         excluded_count=snapshot.get("product_type_excluded_count"),
         persist=False,
     )
-    added_dates = build_added_dates_index(catalog)
-    summary = validate_outputs(snapshot, catalog, upcoming)
+    upcoming = filter_dlc_from_upcoming(upcoming, local_db)
+    ultimate_page = (catalog.get("service_pages") or {}).get("ultimate")
+    if isinstance(ultimate_page, dict):
+        ultimate_page["upcoming_games"] = upcoming.get("games", [])
+        ultimate_page["coming_soon"] = [
+            {"name": game.get("name", ""),
+             **({"year": game["year"]} if game.get("year") else {}),
+             "date_label": game.get("availability_date", "TBD"),
+             "date_type": game.get("availability_date_type", "tbd")}
+            for game in upcoming.get("games", [])
+        ]
+
+    summary["storefront"] = validate_storefront_catalogue(catalog)
     summary["local_database"] = validate_local_database(local_db)
+    added_dates = build_added_dates_index(catalog)
 
     print("Microsoft catalogue validated.")
     print(json.dumps({
