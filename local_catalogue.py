@@ -92,6 +92,11 @@ def product_id_from_game(game: dict) -> str | None:
     return None
 
 
+def _dlc_alias_key(value: object) -> str:
+    """Normalize explicit DLC aliases, collapsing only the known PC suffix."""
+    return re.sub(r"\\s+pc$", "", _normal_title(value))
+
+
 def _stable_key(game: dict) -> str:
     product_id = product_id_from_game(game)
     if product_id:
@@ -291,6 +296,71 @@ def merge_local_catalogue(
             if not dlc_key:
                 continue
             db["dlc"].setdefault(dlc_key, copy.deepcopy(dlc))
+
+    # Index aliases only from the manually reviewed DLC registry or explicit
+    # local is_dlc metadata. No title-based guess is allowed to create a DLC.
+    dlc_alias_lookup: dict[str, str] = {}
+    for dlc_key, dlc_record in db["dlc"].items():
+        if not isinstance(dlc_record, dict):
+            continue
+        dlc_record.setdefault("entity_type", "dlc")
+        dlc_record["is_game"] = False
+        dlc_record["is_dlc"] = True
+        aliases = [dlc_record.get("name"), *(dlc_record.get("aliases") or [])]
+        local_data = dlc_record.get("local_data")
+        if isinstance(local_data, dict):
+            aliases.append(local_data.get("name"))
+        for alias in aliases:
+            alias_key = _dlc_alias_key(alias)
+            if alias_key:
+                dlc_alias_lookup[alias_key] = dlc_key
+
+    # A recovered record may have been counted as a game by an older feed.
+    # Reclassify it into the DLC collection while preserving the complete old
+    # record under former_game_records for audit and data continuity.
+    for old_key, old_record in list(records.items()):
+        if not isinstance(old_record, dict) or not isinstance(old_record.get("data"), dict):
+            continue
+        old_data = old_record["data"]
+        alias_key = _dlc_alias_key(old_data.get("name"))
+        if old_data.get("is_dlc") is not True and alias_key not in dlc_alias_lookup:
+            continue
+        dlc_key = dlc_alias_lookup.get(alias_key)
+        if not dlc_key:
+            # Explicit local is_dlc=true is sufficient to create a distinct DLC
+            # identity, even when it has not yet been added to the curated index.
+            identity = _stable_key(old_data)
+            dlc_key = "dlc:" + identity.removeprefix("legacy-")
+            db["dlc"].setdefault(dlc_key, {
+                "canonical_content_id": dlc_key,
+                "name": old_data.get("name"),
+                "year": old_data.get("year"),
+                "entity_type": "dlc",
+                "is_game": False,
+                "is_dlc": True,
+                "aliases": [old_data.get("name")],
+                "sources": [{"kind": "local_catalogue_explicit_is_dlc"}],
+            })
+            dlc_alias_lookup[alias_key] = dlc_key
+
+        dlc_record = db["dlc"][dlc_key]
+        former = dlc_record.setdefault("former_game_records", {})
+        former.setdefault(str(old_key), copy.deepcopy(old_record))
+        pid = old_record.get("product_id") or product_id_from_game(old_data)
+        if pid:
+            product_ids = dlc_record.setdefault("microsoft_product_ids", [])
+            if pid not in product_ids:
+                product_ids.append(pid)
+        old_availability = old_record.get("availability")
+        if isinstance(old_availability, dict) and old_availability.get("is_current"):
+            dlc_record["availability"] = {
+                "status": "active",
+                "is_current": True,
+                "plans": list(old_availability.get("plans") or old_data.get("plans") or []),
+                "first_imported_at": old_availability.get("first_imported_at"),
+                "last_seen_at": old_availability.get("last_seen_at"),
+            }
+        records.pop(old_key, None)
 
     # Microsoft's API explicitly identifies some non-game product types, but
     # only a sample is exposed in the snapshot. Keep an append-only audit
