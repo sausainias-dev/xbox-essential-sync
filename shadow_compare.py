@@ -159,7 +159,7 @@ def main():
 
     report = compare_catalogs(baseline_catalog, candidate, baseline_upcoming, upcoming)
     report["microsoft_lists_audit"] = snapshot["lists_audit"]
-    report["microsoft_product_count"] = len(snapshot["products"])
+    report["microsoft_product_count"] = len(snapshot.get("raw_products", snapshot["products"]))
     report["microsoft_upcoming_product_count"] = len(snapshot["upcoming_games"])
     report["market"] = market
     report["language"] = language

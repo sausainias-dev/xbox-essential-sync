@@ -97,7 +97,7 @@ class MicrosoftCatalogTests(unittest.TestCase):
         self.assertEqual(mapping["BETA_XBOX"], mapping["BETA_PC"])
         self.assertNotEqual(mapping["SAME_PLATFORM_1"], mapping["SAME_PLATFORM_2"])
         self.assertNotEqual(mapping["BASE"], mapping["ADDON"])
-        self.assertEqual(len(merged), 5)
+        self.assertEqual(len(merged), 6)
         combined = merged[mapping["CONSOLE"]]
         self.assertEqual(set(combined["AvailablePlatforms"]), {"XboxSeriesX", "PC"})
         self.assertEqual(

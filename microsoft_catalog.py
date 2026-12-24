@@ -144,7 +144,7 @@ def _best_product_record(items: list[tuple[str, dict[str, Any]]]) -> tuple[str, 
         product_id, product = entry
         title = _product_title(product)
         suffix = bool(re.search(
-            r"(?:\\s*\\(\\s*pc\\s*\\)|\\s+(?:pc|windows(?:\\s+\\d+)?|xbox one version|xbox series x\\|s))$",
+            r"(?:\s*\(\s*pc\s*\)|\s+(?:pc|windows(?:\s+\d+)?|xbox one version|xbox series x\|s))$",
             title, re.I,
         ))
         metadata = sum(bool(product.get(key)) for key in (
@@ -484,6 +484,11 @@ class MicrosoftCatalog:
                         position, canonical_leaving_order[plan].get(canonical_id, position)
                     )
 
+        for plan in PLAN_ORDER:
+            active_ids = set(canonical_services.get(plan, []))
+            canonical_new[plan] &= active_ids
+            canonical_leaving[plan] &= active_ids
+
         services = {
             plan: {"count": len(canonical_services.get(plan, [])), "product_ids": canonical_services.get(plan, [])}
             for plan in PLAN_ORDER
@@ -559,17 +564,25 @@ def _product_title(product: dict[str, Any]) -> str:
 
 
 def _entry_date(product: dict[str, Any], plan: str) -> str | None:
-    pass_id = PASS_IDS.get(plan)
     metadata = product.get("PassMetadataByPassProductId") or {}
-    dates = metadata.get(pass_id, {}) if isinstance(metadata, dict) and pass_id else {}
-    entry = dates.get("EntryDateUTC") if isinstance(dates, dict) else None
-    if not isinstance(entry, str) or not entry.strip():
-        if plan == "ultimate":
-            console = metadata.get(PASS_CONSOLE, {}) if isinstance(metadata, dict) else {}
-            entry = console.get("EntryDateUTC") if isinstance(console, dict) else None
-    if not isinstance(entry, str) or not entry.strip():
+    if not isinstance(metadata, dict):
         return None
-    try:
-        return datetime.fromisoformat(entry.replace("Z", "+00:00")).astimezone(timezone.utc).date().isoformat()
-    except ValueError:
-        return None
+    relevant_passes = (
+        (PASS_CONSOLE, PASS_IDS["pc"], PASS_IDS["ultimate"])
+        if plan == "ultimate"
+        else (PASS_IDS[plan],) if plan in PASS_IDS
+        else ()
+    )
+    dates = []
+    for pass_id in relevant_passes:
+        info = metadata.get(pass_id, {})
+        value = info.get("EntryDateUTC") if isinstance(info, dict) else None
+        if not isinstance(value, str) or not value.strip():
+            continue
+        try:
+            parsed = datetime.fromisoformat(value.replace("Z", "+00:00"))
+        except ValueError:
+            continue
+        if parsed.year < 9990:
+            dates.append(parsed.astimezone(timezone.utc))
+    return min(dates).date().isoformat() if dates else None
