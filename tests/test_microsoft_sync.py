@@ -10,7 +10,7 @@ class MicrosoftProductionPipelineTests(unittest.TestCase):
         counts = {plan: (1 if plan == "ultimate" else 0) for plan in PLAN_ORDER}
         product = {
             "ProductTitle": "Example Game",
-            "ProductDescriptionShort": "A verified Microsoft catalogue description.",
+            "ProductDescriptionShort": "Microsoft verified product description",
             "ProductType": "Game",
             "AvailablePlatforms": ["XboxSeriesX", "PC"],
             "LocalizedCategories": ["Action"],
@@ -43,7 +43,7 @@ class MicrosoftProductionPipelineTests(unittest.TestCase):
                 "name": "Example Game",
                 "url": "https://gamescriptions.com/game/old-id",
                 "plans": ["ultimate"],
-                "description": "Previously curated description.",
+                "description": "Microsoft verified product description",
                 "plan_added_dates": {"ultimate": "Dec 1, 2025"},
                 "plan_added_date_sources": {
                     "ultimate": "https://gamescriptions.com/subscription/service/xbox_ultimate"
