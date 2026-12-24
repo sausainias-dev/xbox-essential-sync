@@ -1,7 +1,7 @@
 # Microsoft catalog shadow comparison
 
 - Baseline: **GameScriptions** (2026-12-22T22:42:21.527069+00:00)
-- Candidate: **Microsoft Xbox Game Pass public catalog** (2026-12-24T01:28:50.436522+00:00)
+- Candidate: **Microsoft Xbox Game Pass public catalog** (2026-12-24T01:32:36.559865+00:00)
 - Unique games: **685 → 913**
 - Matched normalized titles: **496**
 - Baseline-only / candidate-only: **188 / 309**
@@ -20,8 +20,8 @@
 ## Membership and upcoming
 
 - Plan membership mismatches: {'pc': 90, 'ubisoft_classics': 28, 'ea_play': 3, 'premium': 1}
-- Upcoming titles: **63 → 14**
-- Matched upcoming titles: **12**
+- Upcoming titles: **63 → 65**
+- Matched upcoming titles: **63**
 
 ## Metadata coverage
 
