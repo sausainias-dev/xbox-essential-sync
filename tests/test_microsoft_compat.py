@@ -1,7 +1,7 @@
 import unittest
 
 from microsoft_compat import (
-    _display_date, _platforms, build_legacy_catalog, build_upcoming_feed, compare_catalogs,
+    _display_date, _platforms, build_added_dates_index, build_catalog, build_upcoming_feed, compare_catalogs,
 )
 
 
@@ -25,13 +25,19 @@ class MicrosoftCompatTests(unittest.TestCase):
             "upcoming_games": [],
         }
         old = {
-            "source": "GameScriptions", "updated_at": "2026-12-22",
-            "service_counts": counts, "games": [],
+            "source": "Previous published catalogue", "updated_at": "2026-12-22",
+            "service_counts": counts,
+            "games": [{
+                "name": "Test Game", "url": "https://gamescriptions.com/game/123",
+                "plans": ["essential", "pc", "premium", "ultimate"],
+                "description": "Previously curated description",
+                "plan_added_dates": {"ultimate": "Dec 1, 2025"},
+                "plan_added_date_sources": {"ultimate": "https://gamescriptions.com/subscription/service/xbox_ultimate"},
+            }],
             "service_pages": {"ultimate": {"description": "Keep me", "available_games": []}},
         }
-        old_up = {"source": "Subli.one Xbox Game Pass Ultimate", "updated_at": "old", "count": 0, "games": []}
-        new_up = build_upcoming_feed(snapshot, old_up, old)
-        candidate = build_legacy_catalog(snapshot, old, new_up)
+        new_up = build_upcoming_feed(snapshot, old)
+        candidate = build_catalog(snapshot, old, new_up)
         self.assertEqual(set(candidate), {
             "source", "source_pages", "updated_at", "service_counts", "genre_counts",
             "service_pages", "game_count_unique", "games", "addition_date_coverage"
@@ -40,6 +46,12 @@ class MicrosoftCompatTests(unittest.TestCase):
         self.assertTrue(candidate["games"][0]["pc_game_pass"])
         self.assertTrue(candidate["games"][0]["essential"])
         self.assertEqual(candidate["service_pages"]["ultimate"]["description"], "Keep me")
+        self.assertEqual(candidate["games"][0]["url"].split("/")[2], "www.xbox.com")
+        self.assertEqual(candidate["games"][0]["description"], "Previously curated description")
+        self.assertEqual(candidate["games"][0]["plan_added_dates"], {})
+        self.assertNotIn("gamescriptions.com", candidate["games"][0]["url"])
+        self.assertEqual(new_up["source"], "Microsoft Xbox Game Pass public catalog")
+        self.assertEqual(build_added_dates_index(candidate)["games"], {})
 
     def test_diff_report_keeps_plan_mismatches_visible(self):
         old = {"source": "old", "updated_at": "old", "service_counts": {}, "games": [{"name": "A", "plans": ["ultimate"]}]}
