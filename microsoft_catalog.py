@@ -245,13 +245,16 @@ def _merge_products(items: list[tuple[str, dict[str, Any]]]) -> tuple[str, dict[
         if isinstance(metadata, dict):
             pass_ids.update(metadata.keys())
     for pass_id in pass_ids:
-        entry_dates, exit_dates = [], []
+        entry_dates, entry_tba_values, exit_dates = [], [], []
         for _, product in items:
             metadata = product.get("PassMetadataByPassProductId") or {}
             dates = metadata.get(pass_id, {}) if isinstance(metadata, dict) else {}
             if not isinstance(dates, dict):
                 continue
-            for field, target in (("EntryDateUTC", entry_dates), ("ExitDateUTC", exit_dates)):
+            for field, target in (
+                ("EntryDateUTC", entry_dates),
+                ("ExitDateUTC", exit_dates),
+            ):
                 value = dates.get(field)
                 if not isinstance(value, str):
                     continue
@@ -259,11 +262,15 @@ def _merge_products(items: list[tuple[str, dict[str, Any]]]) -> tuple[str, dict[
                     parsed = datetime.fromisoformat(value.replace("Z", "+00:00"))
                 except ValueError:
                     continue
-                if parsed.year < 9990:
+                if parsed.year >= 9990 and field == "EntryDateUTC":
+                    entry_tba_values.append(value)
+                elif parsed.year < 9990:
                     target.append((parsed, value))
         result = {}
         if entry_dates:
             result["EntryDateUTC"] = min(entry_dates, key=lambda pair: pair[0])[1]
+        elif entry_tba_values:
+            result["EntryDateUTC"] = entry_tba_values[0]
         if exit_dates:
             result["ExitDateUTC"] = max(exit_dates, key=lambda pair: pair[0])[1]
         if result:
@@ -361,6 +368,89 @@ def canonicalize_products(products: dict[str, dict[str, Any]]) -> tuple[
 
     # Keep a canonical ID stable where possible and make the operation auditable.
     return canonical_products, product_to_canonical, identity_groups
+
+
+
+
+ULTIMATE_EXIT_PASSES = (
+    PASS_CONSOLE,
+    PASS_IDS["pc"],
+    PASS_IDS["ultimate"],
+    PASS_IDS["ea_play"],
+    PASS_IDS["ubisoft_classics"],
+    PASS_UBISOFT_PC,
+)
+
+
+def _parsed_pass_date(value: Any) -> tuple[datetime | None, bool]:
+    """Return a real date and whether Microsoft's sentinel means date TBA."""
+    if not isinstance(value, str) or not value.strip():
+        return None, False
+    try:
+        parsed = datetime.fromisoformat(value.replace("Z", "+00:00")).astimezone(timezone.utc)
+    except ValueError:
+        return None, False
+    if parsed.year >= 9990:
+        return None, True
+    return parsed, False
+
+
+def derive_pass_memberships(
+    product: dict[str, Any], now: datetime | None = None
+) -> dict[str, Any]:
+    """Mirror Microsoft's pass-date membership rules used by the HA Game Pass model.
+
+    This deliberately keeps store-list membership separate from plan eligibility:
+    PC Game Pass requires both an active/announced PC pass and PC platform support.
+    """
+    now = now or datetime.now(timezone.utc)
+    metadata = product.get("PassMetadataByPassProductId") or {}
+    if not isinstance(metadata, dict):
+        metadata = {}
+
+    parsed: dict[str, tuple[datetime | None, bool, datetime | None]] = {}
+    for pass_id, dates in metadata.items():
+        if not isinstance(dates, dict):
+            continue
+        entry, entry_tba = _parsed_pass_date(dates.get("EntryDateUTC"))
+        exit_date, _ = _parsed_pass_date(dates.get("ExitDateUTC"))
+        parsed[str(pass_id)] = (entry, entry_tba, exit_date)
+
+    own_passes = [parsed[pid] for pid in ULTIMATE_EXIT_PASSES if pid in parsed]
+    coming = bool(own_passes) and not any(
+        entry is not None and entry <= now
+        for entry, _entry_tba, _exit_date in own_passes
+    )
+    platform_values = product.get("AvailablePlatforms") or []
+    has_platform_data = isinstance(platform_values, list) and bool(platform_values)
+    has_pc = not has_platform_data or "PC" in platform_values
+
+    plans = []
+    for plan in ("essential", "pc", "premium"):
+        pass_id = PASS_IDS[plan]
+        dates = parsed.get(pass_id)
+        if dates is None or (plan == "pc" and not has_pc):
+            continue
+        entry, entry_tba, exit_date = dates
+        if exit_date is not None and exit_date <= now:
+            continue
+        started = entry is not None and entry <= now
+        announced = not started and (entry is not None or entry_tba)
+        if started or (coming and announced):
+            plans.append(plan)
+
+    ea_play = bool(product.get("IsEAPlay")) or PASS_IDS["ea_play"] in parsed
+    ubisoft_pass_ids = (PASS_IDS["ubisoft_classics"], PASS_UBISOFT_PC)
+    ubisoft_classics = any(pass_id in parsed for pass_id in ubisoft_pass_ids)
+
+    return {
+        "plans": plans,
+        "ea_play": ea_play,
+        "ubisoft_classics": ubisoft_classics,
+        "coming": coming,
+        "has_pc_platform": has_pc,
+        "pass_ids": sorted(parsed),
+    }
 
 
 

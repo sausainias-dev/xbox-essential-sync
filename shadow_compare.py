@@ -54,11 +54,15 @@ def validate_candidate(candidate, upcoming, baseline):
 
 
 def build_product_identity_audit(snapshot):
-    """Report raw Microsoft SKUs and the canonical groups used by the site."""
+    """Report SKU relationships, raw list membership and pass-date membership evidence."""
+    from microsoft_catalog import derive_pass_memberships
+
     raw_products = snapshot.get("raw_products", snapshot.get("products", {}))
     raw_membership = snapshot.get("raw_membership", {})
     product_to_canonical = snapshot.get("product_to_canonical", {})
     identity_groups = snapshot.get("identity_groups", [])
+    products = snapshot.get("products", {})
+    game_by_id = {game["product_id"]: game for game in snapshot.get("games", [])}
 
     def duplicate_groups(key_fn):
         groups = {}
@@ -67,11 +71,8 @@ def build_product_identity_audit(snapshot):
             if not key:
                 continue
             groups.setdefault(key, []).append(product_id)
-        result = []
-        for key, ids in groups.items():
-            if len(ids) < 2:
-                continue
-            result.append({
+        return [
+            {
                 "key": key,
                 "titles": [
                     raw_products[pid].get("ProductTitle") or raw_products[pid].get("StoreTitle")
@@ -82,16 +83,79 @@ def build_product_identity_audit(snapshot):
                 "plans": [raw_membership.get(pid, []) for pid in ids],
                 "xbox_title_ids": [raw_products[pid].get("XboxTitleId") for pid in ids],
                 "xcloud_title_ids": [raw_products[pid].get("XCloudTitleId") for pid in ids],
-            })
-        return result
+            }
+            for key, ids in groups.items() if len(ids) > 1
+        ]
 
-    canonical_counts = {
-        plan: sum(
-            plan in game.get("plans", [])
-            for game in snapshot.get("games", [])
-        )
-        for plan in ("essential", "pc", "premium", "ultimate", "ea_play", "ubisoft_classics")
+    list_membership = {}
+    for canonical_id, product in products.items():
+        list_membership[canonical_id] = sorted({
+            plan
+            for product_id, mapped_id in product_to_canonical.items()
+            if mapped_id == canonical_id
+            for plan in raw_membership.get(product_id, [])
+        })
+
+    product_records = []
+    derived_counts = {
+        "essential": 0, "pc": 0, "premium": 0, "ea_play": 0, "ubisoft_classics": 0
     }
+    source_list_counts = dict(snapshot.get("service_counts", {}))
+    pass_vs_list_mismatches = {
+        plan: {"list_only": 0, "pass_only": 0, "samples": []}
+        for plan in derived_counts
+    }
+
+    for product_id, product in products.items():
+        derived = derive_pass_memberships(product)
+        list_plans = set(list_membership.get(product_id, []))
+        pass_plans = set(derived["plans"])
+        if derived["ea_play"]:
+            pass_plans.add("ea_play")
+        if derived["ubisoft_classics"]:
+            pass_plans.add("ubisoft_classics")
+        for plan in derived_counts:
+            if plan in pass_plans:
+                derived_counts[plan] += 1
+            if (plan in list_plans) != (plan in pass_plans):
+                kind = "list_only" if plan in list_plans else "pass_only"
+                pass_vs_list_mismatches[plan][kind] += 1
+                if len(pass_vs_list_mismatches[plan]["samples"]) < 40:
+                    pass_vs_list_mismatches[plan]["samples"].append({
+                        "name": _normalised_title_for_audit(
+                            product.get("ProductTitle") or product.get("StoreTitle")
+                        ),
+                        "product_id": product_id,
+                        "list_plans": sorted(list_plans),
+                        "pass_plans": sorted(pass_plans),
+                        "platforms": product.get("AvailablePlatforms", []),
+                        "product_type": product.get("ProductType"),
+                        "is_ea_play": bool(product.get("IsEAPlay")),
+                        "pass_ids": derived["pass_ids"],
+                    })
+        game = game_by_id.get(product_id, {})
+        pass_metadata = product.get("PassMetadataByPassProductId") or {}
+        pass_dates = {}
+        for pass_id, dates in pass_metadata.items():
+            if isinstance(dates, dict):
+                pass_dates[pass_id] = {
+                    "entry": dates.get("EntryDateUTC"),
+                    "exit": dates.get("ExitDateUTC"),
+                }
+        product_records.append({
+            "product_id": product_id,
+            "canonical_name": game.get("name") or product.get("ProductTitle") or product.get("StoreTitle"),
+            "source_titles": product.get("SourceProductIds", [product_id]),
+            "product_type": product.get("ProductType"),
+            "is_ea_play": bool(product.get("IsEAPlay")),
+            "platforms": product.get("AvailablePlatforms", []),
+            "xbox_title_id": product.get("XboxTitleId"),
+            "xcloud_title_id": product.get("XCloudTitleId"),
+            "list_plans": sorted(list_plans),
+            "pass_derived_plans": sorted(pass_plans),
+            "pass_dates": pass_dates,
+        })
+
     canonical_groups = [
         {
             "canonical_product_id": next(
@@ -120,7 +184,10 @@ def build_product_identity_audit(snapshot):
         "canonical_game_count": len(snapshot.get("games", [])),
         "canonical_group_count": len(identity_groups),
         "raw_product_to_canonical_count": len(product_to_canonical),
-        "plan_counts_after_canonicalization": canonical_counts,
+        "source_list_plan_counts": source_list_counts,
+        "pass_derived_plan_counts": derived_counts,
+        "pass_vs_list_membership_mismatches": pass_vs_list_mismatches,
+        "products": product_records,
         "multi_sku_group_count": len(canonical_groups),
         "multi_sku_groups": canonical_groups,
         "duplicate_normalized_title_groups": duplicate_groups(
@@ -135,6 +202,7 @@ def build_product_identity_audit(snapshot):
             lambda product_id, product: str(product.get("XCloudTitleId") or "")
         ),
     }
+
 
 
 def _normalised_title_for_audit(value):
@@ -170,6 +238,11 @@ def main():
     report["microsoft_canonical_plan_counts"] = identity_audit["plan_counts_after_canonicalization"]
     report["microsoft_multi_sku_group_count"] = identity_audit["multi_sku_group_count"]
     report["microsoft_product_type_excluded_count"] = identity_audit["product_type_excluded_count"]
+    report["microsoft_pass_derived_plan_counts"] = identity_audit["pass_derived_plan_counts"]
+    report["microsoft_pass_vs_list_membership_mismatches"] = {
+        plan: {key: value for key, value in details.items() if key != "samples"}
+        for plan, details in identity_audit["pass_vs_list_membership_mismatches"].items()
+    }
     report["microsoft_xbox_title_id_duplicate_groups"] = len(identity_audit["duplicate_xbox_title_id_groups"])
     report["microsoft_title_duplicate_groups"] = len(identity_audit["duplicate_normalized_title_groups"])
 

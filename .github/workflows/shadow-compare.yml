@@ -36,7 +36,7 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
       - name: Run adapter and compatibility tests
-        run: python -m unittest tests.test_microsoft_catalog tests.test_microsoft_compat -v
+        run: python -m unittest tests.test_microsoft_catalog tests.test_microsoft_compat tests.test_title_normalization tests.test_upcoming_render tests.test_section_flags -v
       - name: Fetch Microsoft catalog and build shadow comparison
         run: python shadow_compare.py
       - name: Publish preview files to feature branch only
