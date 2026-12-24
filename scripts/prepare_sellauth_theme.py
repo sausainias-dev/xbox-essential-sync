@@ -219,6 +219,17 @@ def main() -> None:
             shutil.copy2(source, assets / name)
             copied_editorial.append(name)
 
+    # Interface locale files live outside assets/ in SellAuth themes. Git is the
+    # authority after the one-time importer, so restore those files on every push.
+    editorial_locales = editorial_dir / "locales"
+    theme_locales = theme_dir / "locales"
+    copied_locales = []
+    if editorial_locales.is_dir():
+        theme_locales.mkdir(parents=True, exist_ok=True)
+        for source in sorted(editorial_locales.glob("*.json")):
+            shutil.copy2(source, theme_locales / source.name)
+            copied_locales.append(source.name)
+
     catalogue_path = ROOT / "xbox-essential.json"
     upcoming_path = ROOT / "upcoming-game-pass-games.json"
     if not catalogue_path.is_file() or not upcoming_path.is_file():
@@ -270,6 +281,7 @@ def main() -> None:
             "game_count": len(upcoming.get("games", [])),
         },
         "editorial_assets_copied": copied_editorial,
+        "interface_locales_copied": copied_locales,
         "retention_policy": "Immutable versioned snapshots are never removed by automated publishing.",
     }
     (assets / "xbox-catalogue-publish-manifest.json").write_text(
@@ -285,6 +297,7 @@ def main() -> None:
         "catalogue_bytes": len(catalogue_text.encode("utf-8")),
         "upcoming_bytes": len(upcoming_text.encode("utf-8")),
         "editorial_assets_copied": copied_editorial,
+        "interface_locales_copied": copied_locales,
         "immutable_snapshots_added": 2,
         "remote_data_feeds": "disabled; all catalogue JSON is read from SellAuth theme assets",
     }, ensure_ascii=False, indent=2))
