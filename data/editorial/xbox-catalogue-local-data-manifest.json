@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "catalogue_id": "subli-xbox-game-pass-local-data",
+  "generated_at": "2026-12-25",
+  "ownership": {
+    "microsoft": [
+      "product_id",
+      "source_product_ids",
+      "current plans",
+      "new/leaving plan flags",
+      "official plan dates"
+    ],
+    "local": [
+      "editorial descriptions",
+      "translations",
+      "playtime estimates",
+      "DLC classification and relationships",
+      "community data",
+      "local notes",
+      "manual SEO fields",
+      "curated artwork"
+    ]
+  },
+  "deletion_policy": "Never hard-delete local game, DLC, translation, playtime or editorial records because one Microsoft snapshot omits them.",
+  "migration_baselines": {
+    "xbox-catalogue-local-metadata.json": 1392,
+    "xbox-catalogue-playtime.json": 468,
+    "xbox-catalogue-fallback.json": 690,
+    "xbox-game-pass-ultimate-lt-catalog.json": 660,
+    "xbox-catalogue-added-dates.json": 431,
+    "xbox-game-pass-ultimate-lt-descriptions.json": 721,
+    "xbox-game-pass-ultimate-en-descriptions.json": 701,
+    "xbox-game-pass-ultimate-de-descriptions.json": 721,
+    "xbox-game-pass-ultimate-fr-descriptions.json": 725,
+    "xbox-game-pass-ultimate-es-descriptions.json": 726,
+    "upcoming-game-pass-games-lt-descriptions.json": 112,
+    "upcoming-translations-en.json": 2,
+    "upcoming-translations-de.json": 112,
+    "upcoming-translations-fr.json": 112,
+    "upcoming-translations-es.json": 112
+  },
+  "locale_status": {
+    "available": [
+      "lt",
+      "en",
+      "de",
+      "fr",
+      "es"
+    ],
+    "placeholder_files": [
+      "pl",
+      "it",
+      "nl",
+      "pt"
+    ],
+    "note": "Placeholder language files are retained but are not treated as complete translations."
+  },
+  "runtime_policy": "SellAuth storefront JavaScript reads only local theme assets for catalogue JSON. Microsoft requests are server-side in GitHub Actions."
+}
