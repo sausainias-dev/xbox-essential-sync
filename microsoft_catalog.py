@@ -9,6 +9,8 @@ from __future__ import annotations
 from collections import defaultdict
 from datetime import datetime, timezone
 from typing import Any
+import re
+import unicodedata
 
 import requests
 
@@ -108,6 +110,216 @@ SIDE_LISTS = {
 PLAN_ORDER = ("essential", "pc", "premium", "ultimate", "ea_play", "ubisoft_classics")
 
 
+def _normalised_title(value: Any) -> str:
+    """Conservative title key used only when platform SKU sets do not overlap."""
+    if not isinstance(value, str):
+        return ""
+    text = unicodedata.normalize("NFKD", value)
+    text = "".join(ch for ch in text if not unicodedata.combining(ch))
+    text = text.casefold().replace("&", " and ")
+    text = re.sub(r"[™®©]", "", text)
+    text = re.sub(r"[^a-z0-9]+", " ", text)
+    return " ".join(text.split())
+
+
+def _platform_set(product: dict[str, Any]) -> set[str]:
+    value = product.get("AvailablePlatforms")
+    return {item for item in value if isinstance(item, str)} if isinstance(value, list) else set()
+
+
+def _safe_title_sku_group(items: list[tuple[str, dict[str, Any]]]) -> bool:
+    """Only join same-title SKUs when every product has disjoint platform coverage."""
+    platform_sets = [_platform_set(product) for _, product in items]
+    if any(not platforms for platforms in platform_sets):
+        return False
+    for index, platforms in enumerate(platform_sets):
+        for other in platform_sets[index + 1:]:
+            if platforms & other:
+                return False
+    return True
+
+
+def _best_product_record(items: list[tuple[str, dict[str, Any]]]) -> tuple[str, dict[str, Any]]:
+    def score(entry):
+        product_id, product = entry
+        title = _product_title(product)
+        suffix = bool(re.search(
+            r"(?:\\s*\\(\\s*pc\\s*\\)|\\s+(?:pc|windows(?:\\s+\\d+)?|xbox one version|xbox series x\\|s))$",
+            title, re.I,
+        ))
+        metadata = sum(bool(product.get(key)) for key in (
+            "ProductDescriptionShort", "ProductDescription", "DeveloperName",
+            "PublisherName", "Image_Poster", "Image_Tile", "Screenshots",
+            "LocalizedCategories", "Categories",
+        ))
+        platform = _platform_set(product)
+        console_preference = 0 if platform & {"XboxOne", "XboxSeriesX", "XboxSeriesS"} else 1
+        return (int(suffix), -metadata, len(title), console_preference, product_id)
+    return min(items, key=score)
+
+
+def _merge_products(items: list[tuple[str, dict[str, Any]]]) -> tuple[str, dict[str, Any]]:
+    """Fuse platform SKUs for one game while retaining original Store IDs."""
+    representative_id, representative = _best_product_record(items)
+    merged = dict(representative)
+    merged["SourceProductIds"] = [product_id for product_id, _ in items]
+
+    # Aggregate platform coverage and categories without introducing duplicates.
+    for field in ("AvailablePlatforms", "Categories", "LocalizedCategories"):
+        values = []
+        for _, product in items:
+            for value in product.get(field) or []:
+                if isinstance(value, str) and value and value not in values:
+                    values.append(value)
+        if values:
+            merged[field] = values
+
+    # Preserve the richest metadata from any edition/SKU.
+    for field in (
+        "ProductDescriptionShort", "ProductDescription", "DeveloperName",
+        "PublisherName", "Image_Tile", "Image_Poster", "Image_Hero",
+        "Image_TitledHero", "XboxTitleId", "XCloudTitleId",
+        "OriginalReleaseDate",
+    ):
+        candidates = [product.get(field) for _, product in items if product.get(field)]
+        if candidates:
+            if field == "OriginalReleaseDate":
+                parsed = []
+                for value in candidates:
+                    if not isinstance(value, str):
+                        continue
+                    try:
+                        dt = datetime.fromisoformat(value.replace("Z", "+00:00"))
+                    except ValueError:
+                        continue
+                    if dt.year < 9990:
+                        parsed.append((dt, value))
+                if parsed:
+                    merged[field] = min(parsed, key=lambda pair: pair[0])[1]
+                else:
+                    merged[field] = candidates[0]
+            elif field in {"ProductDescriptionShort", "ProductDescription"}:
+                merged[field] = max(candidates, key=lambda value: len(str(value)))
+            else:
+                merged[field] = candidates[0]
+
+    screenshots = []
+    trailers = []
+    for _, product in items:
+        for field, target in (("Screenshots", screenshots), ("Trailers", trailers)):
+            for entry in product.get(field) or []:
+                if isinstance(entry, dict) and entry not in target:
+                    target.append(entry)
+    if screenshots:
+        merged["Screenshots"] = screenshots
+    if trailers:
+        merged["Trailers"] = trailers
+
+    # An aggregated game is available for a pass until its latest platform SKU exit.
+    pass_metadata: dict[str, dict[str, str]] = {}
+    pass_ids = set()
+    for _, product in items:
+        metadata = product.get("PassMetadataByPassProductId") or {}
+        if isinstance(metadata, dict):
+            pass_ids.update(metadata.keys())
+    for pass_id in pass_ids:
+        entry_dates, exit_dates = [], []
+        for _, product in items:
+            metadata = product.get("PassMetadataByPassProductId") or {}
+            dates = metadata.get(pass_id, {}) if isinstance(metadata, dict) else {}
+            if not isinstance(dates, dict):
+                continue
+            for field, target in (("EntryDateUTC", entry_dates), ("ExitDateUTC", exit_dates)):
+                value = dates.get(field)
+                if not isinstance(value, str):
+                    continue
+                try:
+                    parsed = datetime.fromisoformat(value.replace("Z", "+00:00"))
+                except ValueError:
+                    continue
+                if parsed.year < 9990:
+                    target.append((parsed, value))
+        result = {}
+        if entry_dates:
+            result["EntryDateUTC"] = min(entry_dates, key=lambda pair: pair[0])[1]
+        if exit_dates:
+            result["ExitDateUTC"] = max(exit_dates, key=lambda pair: pair[0])[1]
+        if result:
+            pass_metadata[pass_id] = result
+    if pass_metadata:
+        merged["PassMetadataByPassProductId"] = pass_metadata
+
+    return representative_id, merged
+
+
+def canonicalize_products(products: dict[str, dict[str, Any]]) -> tuple[
+    dict[str, dict[str, Any]], dict[str, str], list[list[str]]
+]:
+    """Group platform SKUs by XboxTitleId or exact title with non-overlapping platforms.
+
+    XCloudTitleId is deliberately not used as an identity key: Microsoft's own
+    catalog reuses some XCloud IDs for a base game and its DLC/expansions.
+    """
+    ids = list(products)
+    parent = list(range(len(ids)))
+
+    def find(index: int) -> int:
+        while parent[index] != index:
+            parent[index] = parent[parent[index]]
+            index = parent[index]
+        return index
+
+    def union(first: int, second: int) -> None:
+        first_root, second_root = find(first), find(second)
+        if first_root != second_root:
+            parent[second_root] = first_root
+
+    xbox_groups: dict[str, list[int]] = defaultdict(list)
+    title_groups: dict[str, list[int]] = defaultdict(list)
+    for index, product_id in enumerate(ids):
+        product = products[product_id]
+        xbox_title_id = product.get("XboxTitleId")
+        if xbox_title_id:
+            xbox_groups[str(xbox_title_id)].append(index)
+        title = _normalised_title(product.get("ProductTitle") or product.get("StoreTitle"))
+        if title:
+            title_groups[title].append(index)
+
+    for indices in xbox_groups.values():
+        for index in indices[1:]:
+            union(indices[0], index)
+
+    safe_title_merges = 0
+    for indices in title_groups.values():
+        if len(indices) < 2:
+            continue
+        entries = [(ids[index], products[ids[index]]) for index in indices]
+        if _safe_title_sku_group(entries):
+            for index in indices[1:]:
+                union(indices[0], index)
+            safe_title_merges += 1
+
+    groups: dict[int, list[str]] = defaultdict(list)
+    for index, product_id in enumerate(ids):
+        groups[find(index)].append(product_id)
+
+    canonical_products: dict[str, dict[str, Any]] = {}
+    product_to_canonical: dict[str, str] = {}
+    identity_groups: list[list[str]] = []
+    for product_ids in groups.values():
+        entries = [(product_id, products[product_id]) for product_id in product_ids]
+        canonical_id, merged = _merge_products(entries)
+        canonical_products[canonical_id] = merged
+        identity_groups.append(sorted(product_ids))
+        for product_id in product_ids:
+            product_to_canonical[product_id] = canonical_id
+
+    # Keep a canonical ID stable where possible and make the operation auditable.
+    return canonical_products, product_to_canonical, identity_groups
+
+
+
+
 class MicrosoftCatalogError(RuntimeError):
     """The Microsoft catalogue response is incomplete or has an unexpected shape."""
 
@@ -183,7 +395,7 @@ class MicrosoftCatalog:
         return products
 
     def snapshot(self) -> dict[str, Any]:
-        """Build an in-memory source snapshot; no output files are changed."""
+        """Build a canonical in-memory snapshot; no output files are changed."""
         service_ids: dict[str, list[str]] = defaultdict(list)
         new_ids: dict[str, set[str]] = defaultdict(set)
         leaving_ids: dict[str, set[str]] = defaultdict(set)
@@ -230,19 +442,50 @@ class MicrosoftCatalog:
                     "count": len(ids),
                 }
 
-        service_ids = {
+        raw_service_ids = {
             key: list(dict.fromkeys(value)) for key, value in service_ids.items()
         }
-        membership = {plan: set(ids) for plan, ids in service_ids.items()}
-        for plan in PLAN_ORDER:
-            new_ids[plan] &= membership.get(plan, set())
-            leaving_ids[plan] &= membership.get(plan, set())
+        raw_membership: dict[str, list[str]] = defaultdict(list)
+        for plan, product_ids in raw_service_ids.items():
+            for product_id in product_ids:
+                raw_membership[product_id].append(plan)
 
         all_ids.extend(product_id for values in coming_ids.values() for product_id in values)
-        products = self.get_products(all_ids)
+        raw_products = self.get_products(all_ids)
+        products, product_to_canonical, identity_groups = canonicalize_products(raw_products)
+
+        def remap_ids(values):
+            return list(dict.fromkeys(product_to_canonical[value] for value in values if value in product_to_canonical))
+
+        def remap_set(values):
+            return set(product_to_canonical[value] for value in values if value in product_to_canonical)
+
+        canonical_services = {
+            plan: remap_ids(values) for plan, values in raw_service_ids.items()
+        }
+        canonical_new = {plan: remap_set(values) for plan, values in new_ids.items()}
+        canonical_leaving = {plan: remap_set(values) for plan, values in leaving_ids.items()}
+        canonical_coming = {plan: remap_set(values) for plan, values in coming_ids.items()}
+
+        canonical_new_order: dict[str, dict[str, int]] = defaultdict(dict)
+        canonical_leaving_order: dict[str, dict[str, int]] = defaultdict(dict)
+        for plan, order in new_order.items():
+            for product_id, position in order.items():
+                canonical_id = product_to_canonical.get(product_id)
+                if canonical_id is not None:
+                    canonical_new_order[plan][canonical_id] = min(
+                        position, canonical_new_order[plan].get(canonical_id, position)
+                    )
+        for plan, order in leaving_order.items():
+            for product_id, position in order.items():
+                canonical_id = product_to_canonical.get(product_id)
+                if canonical_id is not None:
+                    canonical_leaving_order[plan][canonical_id] = min(
+                        position, canonical_leaving_order[plan].get(canonical_id, position)
+                    )
 
         services = {
-            plan: {"count": len(service_ids.get(plan, [])), "product_ids": service_ids.get(plan, [])}
+            plan: {"count": len(canonical_services.get(plan, [])), "product_ids": canonical_services.get(plan, [])}
             for plan in PLAN_ORDER
         }
         games: dict[str, dict[str, Any]] = {}
@@ -251,6 +494,7 @@ class MicrosoftCatalog:
                 product = products[product_id]
                 game = games.setdefault(product_id, {
                     "product_id": product_id,
+                    "product_ids": product.get("SourceProductIds", [product_id]),
                     "name": _product_title(product),
                     "plans": [],
                     "new_plans": [],
@@ -259,30 +503,31 @@ class MicrosoftCatalog:
                     "leaving_plan_order": {},
                 })
                 game["plans"].append(plan)
-                if product_id in new_ids.get(plan, set()):
+                if product_id in canonical_new.get(plan, set()):
                     game["new_plans"].append(plan)
-                    game["new_plan_order"][plan] = new_order[plan].get(product_id, 0)
-                if product_id in leaving_ids.get(plan, set()):
+                    game["new_plan_order"][plan] = canonical_new_order[plan].get(product_id, 0)
+                if product_id in canonical_leaving.get(plan, set()):
                     game["leaving_plans"].append(plan)
-                    game["leaving_plan_order"][plan] = leaving_order[plan].get(product_id, 0)
+                    game["leaving_plan_order"][plan] = canonical_leaving_order[plan].get(product_id, 0)
         for game in games.values():
             for key in ("plans", "new_plans", "leaving_plans"):
                 game[key] = [plan for plan in PLAN_ORDER if plan in set(game[key])]
 
         upcoming: dict[str, dict[str, Any]] = {}
-        for plan, ids in coming_ids.items():
+        for plan, ids in canonical_coming.items():
             for product_id in ids:
                 product = products[product_id]
                 date = _entry_date(product, plan)
                 item = upcoming.setdefault(product_id, {
                     "product_id": product_id,
+                    "product_ids": product.get("SourceProductIds", [product_id]),
                     "name": _product_title(product),
                     "plans": [],
                     "availability_date": date,
                     "availability_date_type": "arrives" if date else "tbd",
                 })
                 item["plans"].append(plan)
-                if not item["availability_date"] and date:
+                if date and (not item["availability_date"] or date < item["availability_date"]):
                     item["availability_date"] = date
                     item["availability_date_type"] = "arrives"
         for item in upcoming.values():
@@ -298,6 +543,10 @@ class MicrosoftCatalog:
             "games": list(games.values()),
             "upcoming_games": list(upcoming.values()),
             "products": products,
+            "raw_products": raw_products,
+            "raw_membership": dict(raw_membership),
+            "product_to_canonical": product_to_canonical,
+            "identity_groups": identity_groups,
             "lists_audit": lists_audit,
         }
 
