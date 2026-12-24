@@ -183,10 +183,14 @@ def _microsoft_item(source_game, product, old, language):
     return legacy.normalise(item)
 
 def build_upcoming_feed(snapshot, old_feed, previous_catalog):
-    old_index = _index_previous(old_feed.get("games", []))
+    old_games = list(old_feed.get("games", []))
+    old_index = _index_previous(old_games)
     catalog_index = _index_previous(previous_catalog.get("games", []))
     used_old, used_catalog = set(), set()
     products, games = snapshot["products"], []
+    seen = set()
+
+    # Microsoft is authoritative for the entries it currently announces.
     for source_game in snapshot.get("upcoming_games", []):
         if "ultimate" not in source_game.get("plans", []):
             continue
@@ -202,8 +206,21 @@ def build_upcoming_feed(snapshot, old_feed, previous_catalog):
         converted["availability_date_type"] = "arrives" if converted["availability_date"] != "TBD" else "tbd"
         for key in ("url", "plans", "new_plans", "leaving_plans", "new_plan_order", "leaving_plan_order"):
             converted.pop(key, None)
-        games.append(converted)
-    games.sort(key=lambda g:(g.get("availability_date")=="TBD", g.get("availability_date",""), g.get("name","").casefold()))
+        key = title_key(converted.get("name", ""))
+        if key and key not in seen:
+            seen.add(key)
+            games.append(converted)
+
+    # Microsoft's Coming Soon API intentionally contains only the currently
+    # official list. Keep the existing extended forecast cache for titles it does
+    # not expose yet; otherwise a source switch would silently delete predictions.
+    for old in old_games:
+        key = title_key(str(old.get("name", "")))
+        if not key or key in seen:
+            continue
+        games.append(copy.deepcopy(old))
+        seen.add(key)
+
     return {
         "source": old_feed.get("source", "Subli.one Xbox Game Pass Ultimate"),
         "updated_at": snapshot["updated_at"], "count": len(games), "games": games,
