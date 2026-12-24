@@ -12,6 +12,7 @@ from urllib.parse import urlparse
 from catalogue_helpers import PLAN_ORDER, render_upcoming_html
 from microsoft_catalog import MicrosoftCatalog
 from microsoft_compat import build_added_dates_index, build_catalog, build_upcoming_feed, title_key
+from local_catalogue import merge_local_catalogue, validate_local_database
 
 ROOT = Path(__file__).resolve().parent
 CATALOG_PATH = ROOT / "xbox-essential.json"
@@ -176,8 +177,13 @@ def main() -> None:
     snapshot = MicrosoftCatalog(args.market, args.language).snapshot()
     upcoming = build_upcoming_feed(snapshot, previous_catalog)
     catalog = build_catalog(snapshot, previous_catalog, upcoming)
+    # The persistent local database is the source of truth for all data that
+    # Microsoft does not own. Sync updates only explicit Microsoft fields;
+    # previously known games are retained as unavailable records, never deleted.
+    catalog, local_db = merge_local_catalogue(catalog, previous_catalog)
     added_dates = build_added_dates_index(catalog)
     summary = validate_outputs(snapshot, catalog, upcoming)
+    summary["local_database"] = validate_local_database(local_db)
 
     print("Microsoft catalogue validated.")
     print(json.dumps({
