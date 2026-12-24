@@ -12,7 +12,7 @@ from urllib.parse import urlparse
 from catalogue_helpers import PLAN_ORDER, render_upcoming_html
 from microsoft_catalog import MicrosoftCatalog
 from microsoft_compat import build_added_dates_index, build_catalog, build_upcoming_feed, title_key
-from local_catalogue import merge_local_catalogue, validate_local_database
+from local_catalogue import merge_local_catalogue, save_local_database, validate_local_database
 
 ROOT = Path(__file__).resolve().parent
 CATALOG_PATH = ROOT / "xbox-essential.json"
@@ -185,6 +185,7 @@ def main() -> None:
         previous_catalog,
         non_game_products=snapshot.get("product_type_excluded_sample"),
         excluded_count=snapshot.get("product_type_excluded_count"),
+        persist=False,
     )
     added_dates = build_added_dates_index(catalog)
     summary = validate_outputs(snapshot, catalog, upcoming)
@@ -216,6 +217,8 @@ def main() -> None:
             continue
         _atomic_write(path, content)
         changed.append(path.name)
+    # Commit the durable DB only after all rendered outputs have been written.
+    save_local_database(local_db)
     print("Updated production outputs: " + (", ".join(changed) if changed else "no changes"))
 
 
