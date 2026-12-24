@@ -295,32 +295,39 @@ def build_catalog(snapshot, previous_catalog, upcoming_feed):
     for plan in PLAN_ORDER:
         values = Counter(genre for game in converted_games if plan in game["plans"] for genre in game.get("genres", []))
         genre_counts[plan] = dict(sorted(values.items(), key=lambda p:(-p[1], p[0].casefold())))
-    service_pages = copy.deepcopy(previous_catalog.get("service_pages", {}))
-    ultimate = service_pages.setdefault("ultimate", {})
     ultimate_games = [g for g in converted_games if "ultimate" in g["plans"]]
-    ultimate["available_count"] = counts["ultimate"]
-    ultimate["genre_counts"] = genre_counts["ultimate"]
-    ultimate["available_games"] = [
-        {"name":g["name"], **({"year":g["year"]} if g.get("year") else {})} for g in ultimate_games
-    ]
-    ultimate["upcoming_games"] = copy.deepcopy(upcoming_feed["games"])
-    ultimate["coming_soon"] = [
-        {"name":g["name"], **({"year":g["year"]} if g.get("year") else {}),
-         "date_label":g.get("availability_date","TBD"), "date_type":g.get("availability_date_type","tbd")}
-        for g in upcoming_feed["games"]
-    ]
-    ultimate["new_releases"] = [
-        {"name":g["name"], **({"year":g["year"]} if g.get("year") else {}),
-         "date_label":g.get("plan_added_dates",{}).get("ultimate",""), "date_type":"added"}
-        for g in converted_games if "ultimate" in g.get("new_plans",[])
-    ]
-    ultimate["leaving_soon"] = [
-        {"name":g["name"], **({"year":g["year"]} if g.get("year") else {}),
-         "date_label":g.get("leaving_dates",{}).get("ultimate",""), "date_type":"leaves"}
-        for g in converted_games if "ultimate" in g.get("leaving_plans",[])
-    ]
-    coverage = dict(previous_catalog.get("addition_date_coverage",{}))
-    coverage["microsoft_pass_date_games"] = sum(bool(g.get("plan_added_dates")) for g in converted_games)
+    ultimate = {
+        "slug": "ultimate",
+        "name": "Game Pass Ultimate",
+        "url": f"https://www.xbox.com/{snapshot['language']}/xbox-game-pass/games",
+        "description": "Official Xbox Game Pass Ultimate game catalogue from Microsoft.",
+        "available_count": counts["ultimate"],
+        "genre_counts": genre_counts["ultimate"],
+        "available_games": [
+            {"name":g["name"], **({"year":g["year"]} if g.get("year") else {})} for g in ultimate_games
+        ],
+        "upcoming_games": copy.deepcopy(upcoming_feed["games"]),
+        "coming_soon": [
+            {"name":g["name"], **({"year":g["year"]} if g.get("year") else {}),
+             "date_label":g.get("availability_date","TBD"), "date_type":g.get("availability_date_type","tbd")}
+            for g in upcoming_feed["games"]
+        ],
+        "new_releases": [
+            {"name":g["name"], **({"year":g["year"]} if g.get("year") else {}),
+             "date_label":g.get("plan_added_dates",{}).get("ultimate",""), "date_type":"added"}
+            for g in converted_games if "ultimate" in g.get("new_plans",[])
+        ],
+        "leaving_soon": [
+            {"name":g["name"], **({"year":g["year"]} if g.get("year") else {}),
+             "date_label":g.get("leaving_dates",{}).get("ultimate",""), "date_type":"leaves"}
+            for g in converted_games if "ultimate" in g.get("leaving_plans",[])
+        ],
+    }
+    service_pages = {"ultimate": ultimate}
+    coverage = {
+        "microsoft_pass_date_games": sum(bool(g.get("plan_added_dates")) for g in converted_games),
+        "catalogue_games": len(converted_games),
+    }
     return {
         "source":"Microsoft Xbox Game Pass public catalog",
         "source_pages":{p:f"https://www.xbox.com/{snapshot['language']}/xbox-game-pass/games" for p in PLAN_ORDER},
