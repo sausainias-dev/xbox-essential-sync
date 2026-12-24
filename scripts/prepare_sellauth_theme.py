@@ -122,20 +122,26 @@ def patch_theme_templates(theme_dir: Path) -> None:
     for path in theme_dir.rglob("*.njk"):
         text = path.read_text(encoding="utf-8")
         original = text
+
+        feed_replacement = 'data-feed-url="' + "{{ 'upcoming-game-pass-games.json' | assetUrl }}" + '"'
+        live_replacement = 'data-live-url="' + "{{ 'xbox-essential.json' | assetUrl }}" + '"'
+
         text = re.sub(
             r'data-feed-url="https://raw[.]githubusercontent[.]com/sausainias-dev/xbox-essential-sync/main/upcoming-game-pass-games[.]json[^"]*"',
-            "data-feed-url=\"{{ 'upcoming-game-pass-games.json' | assetUrl }}\"",
+            lambda _match: feed_replacement,
             text,
         )
         text = re.sub(
             r'data-live-url="https://raw[.]githubusercontent[.]com/sausainias-dev/xbox-essential-sync/main/xbox-essential[.]json[^"]*"',
-            "data-live-url=\"{{ 'xbox-essential.json' | assetUrl }}\"",
+            lambda _match: live_replacement,
             text,
         )
+        # GitHub Pages preconnect is unnecessary when feeds are SellAuth-local.
         text = re.sub(
-            r'\s*\{% if _usesXboxFeed %\}\s*<link rel="preconnect" href="https://sausainias-dev[.]github[.]io" crossorigin\s*/>\s*\{% endif %\}',
-            '',
+            r"\\s*\\{% if _usesXboxFeed %\\}.*?<link rel=\"preconnect\" href=\"https://sausainias-dev[.]github[.]io\" crossorigin\\s*/>.*?\\{% endif %\\}\\s*",
+            "",
             text,
+            flags=re.DOTALL,
         )
         if "raw.githubusercontent.com/sausainias-dev/xbox-essential-sync" in text:
             raise RuntimeError(f"External GitHub data URL remains in SellAuth template: {path}")
