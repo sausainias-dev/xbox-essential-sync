@@ -1201,7 +1201,7 @@ def render_upcoming_html(feed: dict) -> str:
             return parsed.date().isoformat()
         except ValueError:
             pass
-        normalized = re.sub(r"(\\d{1,2})(st|nd|rd|th)", r"\\1", raw, flags=re.I)
+        normalized = re.sub(r"(\d{1,2})(st|nd|rd|th)", r"\1", raw, flags=re.I)
         for date_format in ("%b %d, %Y", "%B %d, %Y"):
             try:
                 return datetime.strptime(normalized, date_format).date().isoformat()
