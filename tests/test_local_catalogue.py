@@ -1,0 +1,166 @@
+import json
+import tempfile
+import unittest
+from pathlib import Path
+
+from local_catalogue import merge_local_catalogue, validate_local_database
+
+
+class LocalCatalogueTests(unittest.TestCase):
+    def make_catalogue(self, games):
+        counts = {"essential": 0, "pc": 0, "premium": 0, "ultimate": 0, "ea_play": 0, "ubisoft_classics": 0}
+        for game in games:
+            for plan in game.get("plans", []):
+                counts[plan] += 1
+        return {
+            "source": "Microsoft Xbox Game Pass public catalog",
+            "updated_at": "2026-12-25T00:00:00+00:00",
+            "service_counts": counts,
+            "game_count_unique": len(games),
+            "games": games,
+        }
+
+    def game(self, pid, name, plans=None, **extra):
+        value = {
+            "product_id": pid,
+            "source_product_ids": [pid],
+            "name": name,
+            "url": f"https://www.xbox.com/en-US/games/store/{name.lower().replace(' ', '-')}/{pid}",
+            "plans": list(plans or ["ultimate"]),
+            "new_plans": [],
+            "leaving_plans": [],
+            "new_plan_order": {},
+            "leaving_plan_order": {},
+            "plan_added_dates": {},
+            "leaving_dates": {},
+            "genres": ["Action"],
+            "platforms": ["Xbox Series X|S"],
+            "release_date": "2025-01-01",
+            "year": 2025,
+        }
+        value.update(extra)
+        return value
+
+    def test_bootstrap_and_sync_preserve_all_local_editorial_fields(self):
+        previous = self.make_catalogue([
+            self.game(
+                "AAAA1111AAAA",
+                "Example Game",
+                playtime_category="Long Adventure",
+                playtime_hours="40-55 Hours",
+                main_story_hours="35",
+                completionist_hours="75",
+                description="Locally written description",
+                game_modes=["Single-Player", "Co-Op"],
+                trailer_url="https://video.example/trailer",
+                community_rating=4.5,
+                localized_descriptions={"lt": "Lietuviškas tekstas", "de": "Deutscher Text"},
+                is_dlc=False,
+                local_notes="Do not overwrite this note",
+                manual={"reviewed": True},
+            )
+        ])
+        fresh = self.make_catalogue([
+            self.game(
+                "AAAA1111AAAA",
+                "Example Game",
+                plans=["pc", "ultimate"],
+                description="New provider description",
+                genres=[],
+                platforms=[],
+            ),
+            self.game("BBBB2222BBBB", "New Game", plans=["ultimate"]),
+        ])
+
+        with tempfile.TemporaryDirectory() as temp:
+            path = Path(temp) / "catalogue.local.json"
+            merged, db = merge_local_catalogue(fresh, previous, path, "2026-12-25T01:00:00+00:00")
+
+            self.assertEqual(len(merged["games"]), 2)
+            preserved = next(x for x in merged["games"] if x["product_id"] == "AAAA1111AAAA")
+            self.assertEqual(preserved["playtime_category"], "Long Adventure")
+            self.assertEqual(preserved["playtime_hours"], "40-55 Hours")
+            self.assertEqual(preserved["main_story_hours"], "35")
+            self.assertEqual(preserved["completionist_hours"], "75")
+            self.assertEqual(preserved["description"], "Locally written description")
+            self.assertEqual(preserved["game_modes"], ["Single-Player", "Co-Op"])
+            self.assertEqual(preserved["trailer_url"], "https://video.example/trailer")
+            self.assertEqual(preserved["community_rating"], 4.5)
+            self.assertEqual(preserved["localized_descriptions"]["lt"], "Lietuviškas tekstas")
+            self.assertEqual(preserved["localized_descriptions"]["de"], "Deutscher Text")
+            self.assertEqual(preserved["local_notes"], "Do not overwrite this note")
+            self.assertEqual(preserved["manual"], {"reviewed": True})
+            self.assertEqual(preserved["plans"], ["pc", "ultimate"])
+            self.assertEqual(preserved["genres"], ["Action"])
+            stats = validate_local_database(db)
+            self.assertEqual(stats["game_records"], 2)
+            self.assertEqual(stats["active_game_records"], 2)
+
+            saved = json.loads(path.read_text(encoding="utf-8"))
+            self.assertEqual(saved["games"]["AAAA1111AAAA"]["data"]["playtime_hours"], "40-55 Hours")
+
+    def test_games_missing_from_microsoft_are_retained_not_deleted(self):
+        previous = self.make_catalogue([
+            self.game(
+                "AAAA1111AAAA",
+                "Removed Game",
+                playtime_hours="12-15 Hours",
+                manual={"curated": True},
+            )
+        ])
+        fresh = self.make_catalogue([self.game("BBBB2222BBBB", "Current Game")])
+
+        with tempfile.TemporaryDirectory() as temp:
+            path = Path(temp) / "catalogue.local.json"
+            _, db = merge_local_catalogue(fresh, previous, path, "2026-12-25T02:00:00+00:00")
+            removed = db["games"]["AAAA1111AAAA"]
+            self.assertFalse(removed["availability"]["is_current"])
+            self.assertEqual(removed["availability"]["status"], "not_currently_in_game_pass")
+            self.assertEqual(removed["data"]["playtime_hours"], "12-15 Hours")
+            self.assertEqual(removed["data"]["manual"], {"curated": True})
+            self.assertIn("AAAA1111AAAA", db["games"])
+
+    def test_dlc_collection_is_kept_separate_from_game_collection(self):
+        previous = self.make_catalogue([self.game("AAAA1111AAAA", "Example Game")])
+        fresh = self.make_catalogue([self.game("AAAA1111AAAA", "Example Game")])
+
+        with tempfile.TemporaryDirectory() as temp:
+            path = Path(temp) / "catalogue.local.json"
+            _, db = merge_local_catalogue(fresh, previous, path, "2026-12-25T03:00:00+00:00")
+            db["dlc"]["dlc-1"] = {
+                "entity_type": "dlc",
+                "name": "Example Expansion",
+                "base_game_product_id": "AAAA1111AAAA",
+                "manual": {"reviewed": True},
+            }
+            stats = validate_local_database(db)
+            self.assertEqual(stats["dlc_records"], 1)
+            self.assertEqual(stats["game_records"], 1)
+
+    def test_empty_snapshot_is_refused_without_deleting_local_records(self):
+        previous = self.make_catalogue([self.game("AAAA1111AAAA", "Example Game")])
+        empty = self.make_catalogue([])
+        with tempfile.TemporaryDirectory() as temp:
+            path = Path(temp) / "catalogue.local.json"
+            with self.assertRaisesRegex(RuntimeError, "empty Microsoft catalogue"):
+                merge_local_catalogue(empty, previous, path)
+
+    def test_ambiguous_title_does_not_collapse_two_local_editions(self):
+        previous = self.make_catalogue([
+            self.game("AAAA1111AAAA", "Example Game", year=2024),
+            self.game("BBBB2222BBBB", "Example Game", year=2025),
+        ])
+        fresh = self.make_catalogue([
+            self.game("CCCC3333CCCC", "Example Game", year=2026),
+        ])
+        with tempfile.TemporaryDirectory() as temp:
+            path = Path(temp) / "catalogue.local.json"
+            merged, db = merge_local_catalogue(fresh, previous, path, "2026-12-25T04:00:00+00:00")
+            self.assertEqual(merged["games"][0]["product_id"], "CCCC3333CCCC")
+            self.assertIn("AAAA1111AAAA", db["games"])
+            self.assertIn("BBBB2222BBBB", db["games"])
+            self.assertIn("CCCC3333CCCC", db["games"])
+
+
+if __name__ == "__main__":
+    unittest.main()
