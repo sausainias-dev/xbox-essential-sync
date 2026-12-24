@@ -167,8 +167,6 @@ def main():
     identity_audit = build_product_identity_audit(snapshot)
     report["microsoft_canonical_plan_counts"] = identity_audit["plan_counts_after_canonicalization"]
     report["microsoft_multi_sku_group_count"] = identity_audit["multi_sku_group_count"]
-    identity_audit = build_product_identity_audit(snapshot)
-    report["microsoft_identity_group_counts"] = identity_audit["plan_counts_after_identity_grouping"]
     report["microsoft_xbox_title_id_duplicate_groups"] = len(identity_audit["duplicate_xbox_title_id_groups"])
     report["microsoft_title_duplicate_groups"] = len(identity_audit["duplicate_normalized_title_groups"])
 
@@ -181,9 +179,6 @@ def main():
     )
     (OUT / "upcoming-game-pass-games.shadow.html").write_text(
         render_upcoming_html(upcoming), encoding="utf-8"
-    )
-    (OUT / "microsoft-product-identity-audit.json").write_text(
-        json.dumps(identity_audit, ensure_ascii=False, indent=2), encoding="utf-8"
     )
     (OUT / "microsoft-product-identity-audit.json").write_text(
         json.dumps(identity_audit, ensure_ascii=False, indent=2), encoding="utf-8"
