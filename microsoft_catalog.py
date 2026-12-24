@@ -110,6 +110,25 @@ SIDE_LISTS = {
 PLAN_ORDER = ("essential", "pc", "premium", "ultimate", "ea_play", "ubisoft_classics")
 
 
+def filter_game_products(
+    products: dict[str, dict[str, Any]]
+) -> tuple[dict[str, dict[str, Any]], dict[str, str]]:
+    """Exclude products Microsoft explicitly marks as non-game; retain unknown types."""
+    excluded = {
+        product_id: str(product["ProductType"])
+        for product_id, product in products.items()
+        if isinstance(product.get("ProductType"), str)
+        and product["ProductType"].strip()
+        and product["ProductType"] != "Game"
+    }
+    included = {
+        product_id: product
+        for product_id, product in products.items()
+        if product_id not in excluded
+    }
+    return included, excluded
+
+
 def _normalised_title(value: Any) -> str:
     """Conservative title key used only when platform SKU sets do not overlap."""
     if not isinstance(value, str):
@@ -255,6 +274,16 @@ def _merge_products(items: list[tuple[str, dict[str, Any]]]) -> tuple[str, dict[
     # ProductType is the safety boundary between games and non-game store SKUs.
     # If any SKU in a canonical group is a real game, keep the group as a game;
     # if every SKU is known to be a non-game, retain that type so snapshot() filters it.
+    product_types = [
+        product.get("ProductType")
+        for _, product in items
+        if isinstance(product.get("ProductType"), str) and product.get("ProductType").strip()
+    ]
+    if "Game" in product_types:
+        merged["ProductType"] = "Game"
+    elif product_types:
+        merged["ProductType"] = product_types[0]
+
     product_types = [
         product.get("ProductType")
         for _, product in items
@@ -560,18 +589,7 @@ class MicrosoftCatalog:
         all_ids.extend(product_id for values in coming_ids.values() for product_id in values)
         raw_products = self.get_products(all_ids)
 
-        non_game_products = {
-            product_id: product.get("ProductType")
-            for product_id, product in raw_products.items()
-            if isinstance(product.get("ProductType"), str)
-            and product.get("ProductType").strip()
-            and product.get("ProductType") != "Game"
-        }
-        game_raw_products = {
-            product_id: product
-            for product_id, product in raw_products.items()
-            if product_id not in non_game_products
-        }
+        game_raw_products, non_game_products = filter_game_products(raw_products)
         products, product_to_canonical, identity_groups = canonicalize_products(game_raw_products)
 
         def remap_ids(values):

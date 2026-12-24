@@ -1,7 +1,7 @@
 import unittest
 from unittest.mock import Mock
 
-from microsoft_catalog import BATCH_SIZE, PLAN_LISTS, SIDE_LISTS, MicrosoftCatalog, MicrosoftCatalogError, PASS_IDS, canonicalize_products
+from microsoft_catalog import BATCH_SIZE, PLAN_LISTS, SIDE_LISTS, MicrosoftCatalog, MicrosoftCatalogError, PASS_IDS, canonicalize_products, filter_game_products
 
 
 class FakeResponse:
@@ -148,6 +148,17 @@ class MicrosoftCatalogTests(unittest.TestCase):
         ])
         self.assertEqual(merged["ProductType"], "Durable")
         self.assertEqual(merged_id, "DLC")
+
+    def test_filter_known_non_games_and_retain_unknown_product_types(self):
+        products = {
+            "GAME": {"ProductTitle": "Game", "ProductType": "Game"},
+            "DLC": {"ProductTitle": "Game Add-on", "ProductType": "Durable"},
+            "UNKNOWN": {"ProductTitle": "Unknown Type"},
+            "APPLICATION": {"ProductTitle": "App", "ProductType": "Application"},
+        }
+        included, excluded = filter_game_products(products)
+        self.assertEqual(set(included), {"GAME", "UNKNOWN"})
+        self.assertEqual(excluded, {"DLC": "Durable", "APPLICATION": "Application"})
 
     def test_plan_mappings_cover_six_services(self):
         self.assertEqual(set(PLAN_LISTS), {"ultimate", "pc", "premium", "essential"})

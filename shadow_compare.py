@@ -115,6 +115,8 @@ def build_product_identity_audit(snapshot):
     ]
     return {
         "raw_product_count": len(raw_products),
+        "product_type_excluded_count": snapshot.get("product_type_excluded_count", 0),
+        "product_type_excluded_sample": snapshot.get("product_type_excluded_sample", {}),
         "canonical_game_count": len(snapshot.get("games", [])),
         "canonical_group_count": len(identity_groups),
         "raw_product_to_canonical_count": len(product_to_canonical),
@@ -167,6 +169,7 @@ def main():
     identity_audit = build_product_identity_audit(snapshot)
     report["microsoft_canonical_plan_counts"] = identity_audit["plan_counts_after_canonicalization"]
     report["microsoft_multi_sku_group_count"] = identity_audit["multi_sku_group_count"]
+    report["microsoft_product_type_excluded_count"] = identity_audit["product_type_excluded_count"]
     report["microsoft_xbox_title_id_duplicate_groups"] = len(identity_audit["duplicate_xbox_title_id_groups"])
     report["microsoft_title_duplicate_groups"] = len(identity_audit["duplicate_normalized_title_groups"])
 

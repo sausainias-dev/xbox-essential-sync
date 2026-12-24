@@ -91,12 +91,21 @@ def _platforms(product):
     return list(dict.fromkeys(mapping[v] for v in source if v in mapping))
 
 def _image(product, *keys):
+    aliases = {
+        "Image_Tile": "ImageTile",
+        "Image_Poster": "ImagePoster",
+        "Image_Hero": "ImageHero",
+        "Image_TitledHero": "ImageTitledHero",
+    }
     for key in keys:
-        value = product.get(key)
-        if isinstance(value, dict):
-            url = value.get("URL") or value.get("URI")
-            if isinstance(url, str) and url:
-                return "https:" + url if url.startswith("//") else url
+        for candidate in (key, aliases.get(key)):
+            if not candidate:
+                continue
+            value = product.get(candidate)
+            if isinstance(value, dict):
+                url = value.get("URL") or value.get("URI")
+                if isinstance(url, str) and url:
+                    return "https:" + url if url.startswith("//") else url
     return None
 
 def _screenshots(product):
