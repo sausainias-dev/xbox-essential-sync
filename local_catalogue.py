@@ -151,7 +151,7 @@ def _legacy_record(game: dict, now: str) -> dict:
     }
 
 
-def bootstrap_database(previous_catalog: dict, db_path: Path | None = None) -> dict:
+def bootstrap_database(previous_catalog: dict, db_path: Path | None = None, persist: bool = True) -> dict:
     """One-time migration from the last published catalogue; no fields are discarded."""
     path = db_path or DEFAULT_DB_PATH
     existing = _load_json(path)
@@ -188,7 +188,8 @@ def bootstrap_database(previous_catalog: dict, db_path: Path | None = None) -> d
         "manual_records": {},
         "sync_history": [],
     }
-    _atomic_json(path, db)
+    if persist:
+        _atomic_json(path, db)
     return db
 
 
@@ -265,7 +266,7 @@ def merge_local_catalogue(
     timestamp = now or utc_now()
     db = _load_json(path)
     if db is None:
-        db = bootstrap_database(previous_catalog, path)
+        db = bootstrap_database(previous_catalog, path, persist=persist)
 
     records = db.get("games")
     if not isinstance(records, dict):
