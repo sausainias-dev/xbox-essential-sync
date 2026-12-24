@@ -22,6 +22,7 @@ def load_script(name, filename):
 
 
 PREPARE = load_script("prepare_sellauth_theme_test", "prepare_sellauth_theme.py")
+PATCH_CLI = load_script("patch_sellauth_cli_test", "patch_sellauth_cli.py")
 
 
 class SellAuthPublisherTests(unittest.TestCase):
@@ -50,6 +51,35 @@ class SellAuthPublisherTests(unittest.TestCase):
     'https://raw.githubusercontent.com/sausainias-dev/xbox-essential-sync/main/upcoming-game-pass-games.json?v=old';
   const grid = root.querySelector('[data-upcoming-grid]');
 """
+
+    def test_sellauth_cli_guard_fails_before_deletion_when_remote_file_is_missing_locally(self):
+        with tempfile.TemporaryDirectory() as temp:
+            path = Path(temp) / "sync-theme.js"
+            path.write_text(
+                "  // Deleted locally\\n"
+                "  for (const file in remoteFiles) {\\n"
+                "    if (!localFiles[file]) {\\n"
+                "      deletes.push(file);\\n"
+                "    }\\n"
+                "  }\\n"
+                "  // Upload changed/new\\n"
+                "  for (const file of uploads) {\\n"
+                "    await api.updateFile(file);\\n"
+                "  }\\n",
+                encoding="utf-8",
+            )
+            PATCH_CLI.patch_cli(path)
+            patched = path.read_text(encoding="utf-8")
+            self.assertIn("remote SellAuth file is missing locally", patched)
+            self.assertNotIn("deletes.push(file)", patched)
+            self.assertIn("// Upload changed/new", patched)
+
+    def test_sellauth_cli_guard_refuses_unknown_cli_source(self):
+        with tempfile.TemporaryDirectory() as temp:
+            path = Path(temp) / "sync-theme.js"
+            path.write_text("export function syncTheme() { return true; }", encoding="utf-8")
+            with self.assertRaisesRegex(RuntimeError, "changed"):
+                PATCH_CLI.patch_cli(path)
 
     def test_patch_core_removes_external_catalogue_and_date_urls(self):
         with tempfile.TemporaryDirectory() as temp:
