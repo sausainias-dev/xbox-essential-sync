@@ -1,0 +1,187 @@
+#!/usr/bin/env python3
+"""Prepare a pulled SellAuth theme with the validated local catalogue snapshot.
+
+The script only adds/updates catalogue assets and local-feed URLs. It never
+removes theme files. Theme CLI push is run separately after a successful pull.
+"""
+from __future__ import annotations
+
+import argparse
+import hashlib
+import json
+import re
+from datetime import datetime, timezone
+from pathlib import Path
+import shutil
+
+ROOT = Path(__file__).resolve().parents[1]
+EDITORIAL_ASSETS = (
+    "xbox-catalogue-local-metadata.json",
+    "xbox-catalogue-playtime.json",
+    "xbox-catalogue-fallback.json",
+    "xbox-catalogue-added-dates.json",
+    "xbox-ea-play-verified-overlay.json",
+    "xbox-catalogue-dlc-index.json",
+    "xbox-catalogue-data-contract.json",
+    "xbox-catalogue-local-data-manifest.json",
+    "xbox-game-pass-ultimate-lt-catalog.json",
+    "xbox-game-pass-ultimate-lt-descriptions.json",
+    "xbox-game-pass-ultimate-en-descriptions.json",
+    "xbox-game-pass-ultimate-de-descriptions.json",
+    "xbox-game-pass-ultimate-fr-descriptions.json",
+    "xbox-game-pass-ultimate-es-descriptions.json",
+    "xbox-game-pass-ultimate-pl-descriptions.json",
+    "xbox-game-pass-ultimate-it-descriptions.json",
+    "xbox-game-pass-ultimate-nl-descriptions.json",
+    "xbox-game-pass-ultimate-pt-descriptions.json",
+    "xbox-game-pass-ultimate-de-descriptions.js",
+    "xbox-game-pass-ultimate-es-descriptions.js",
+    "xbox-game-pass-ultimate-fr-descriptions.js",
+    "upcoming-game-pass-games-lt-descriptions.json",
+    "upcoming-translations-en.json",
+    "upcoming-translations-de.json",
+    "upcoming-translations-fr.json",
+    "upcoming-translations-es.json",
+)
+
+
+def compact_json(path: Path) -> tuple[str, str, dict]:
+    payload = json.loads(path.read_text(encoding="utf-8"))
+    text = json.dumps(payload, ensure_ascii=False, separators=(",", ":")) + "\n"
+    digest = hashlib.sha256(text.encode("utf-8")).hexdigest()
+    return text, digest, payload
+
+
+def replace_one(text: str, pattern: str, replacement: str, label: str) -> str:
+    updated, count = re.subn(pattern, replacement, text, count=1, flags=re.MULTILINE)
+    if count == 1:
+        return updated
+    if replacement in text:
+        return text
+    raise RuntimeError(f"Could not safely patch {label}: expected exactly one matching source expression.")
+
+
+def patch_core(core_path: Path) -> None:
+    text = core_path.read_text(encoding="utf-8")
+    text = replace_one(
+        text,
+        r"const endpoint\s*=\s*'https://raw\\.githubusercontent\\.com/sausainias-dev/xbox-essential-sync/main/xbox-essential\\.json[^']*'\s*;",
+        "const endpoint = new URL('xbox-essential.json', catalogueAssetBase || window.location.href).href;",
+        "Xbox catalogue endpoint",
+    )
+
+    # The previously preferred GitHub Pages date index is removed. The theme's
+    # local historical date index remains the only browser data source.
+    text = re.sub(
+        r"  const addedDatesPromise = requestJson\(\n    'https://sausainias-dev\\.github\\.io/xbox-essential-sync/xbox-essential-added-dates\\.json[^']*',\n    \{ cache: 'no-cache' \},\n    9000\n  \)\.catch\(\(\) => \{\n    if \(!catalogueAssetBase\) return \{ games: \{\} \};\n    return requestJson\(\n      catalogueAssetBase \+ 'xbox-catalogue-added-dates\\.json[^']*',\n      \{ cache: 'no-cache' \},\n      9000\n    \)\.catch\(\(\) => \(\{ games: \{\} \}\)\);\n  \}\);",
+        "  const addedDatesPromise = catalogueAssetBase\n"
+        "    ? requestJson(new URL('xbox-catalogue-added-dates.json', catalogueAssetBase).href, { cache: 'force-cache' }, 9000)\n"
+        "        .catch(() => ({ games: {} }))\n"
+        "    : Promise.resolve({ games: {} });",
+        text,
+        count=1,
+    )
+    if "sausainias-dev.github.io/xbox-essential-sync/xbox-essential-added-dates.json" in text:
+        raise RuntimeError("External GitHub Pages data URL remains in catalogue core.")
+    if "raw.githubusercontent.com/sausainias-dev/xbox-essential-sync/main/xbox-essential.json" in text:
+        raise RuntimeError("External GitHub catalogue URL remains in catalogue core.")
+    core_path.write_text(text, encoding="utf-8")
+
+
+def patch_upcoming(path: Path) -> None:
+    text = path.read_text(encoding="utf-8")
+    pattern = r"  const endpoint = root\.dataset\.feedUrl \|\|\s*'https://raw\\.githubusercontent\\.com/sausainias-dev/xbox-essential-sync/main/upcoming-game-pass-games\\.json[^']*';"
+    replacement = (
+        "  const currentUpcomingScript = document.currentScript || "
+        "Array.from(document.scripts || []).reverse().find(script => "
+        "/upcoming-game-pass-games(?:-lt)?\\.js(?:[?#]|$)/i.test(script.src || ''));\n"
+        "  const endpoint = currentUpcomingScript && currentUpcomingScript.src\n"
+        "    ? new URL('upcoming-game-pass-games.json', currentUpcomingScript.src).href\n"
+        "    : new URL('/assets/upcoming-game-pass-games.json', window.location.origin).href;"
+    )
+    text = replace_one(text, pattern, replacement, f"upcoming feed endpoint in {path.name}")
+    if "raw.githubusercontent.com/sausainias-dev/xbox-essential-sync/main/upcoming-game-pass-games.json" in text:
+        raise RuntimeError(f"External GitHub upcoming feed remains in {path.name}.")
+    path.write_text(text, encoding="utf-8")
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--theme-dir", required=True, type=Path)
+    args = parser.parse_args()
+
+    theme_dir = args.theme_dir
+    assets = theme_dir / "assets"
+    if not (theme_dir / "layouts" / "master.njk").is_file() or not assets.is_dir():
+        raise SystemExit(f"SellAuth theme was not pulled completely: {theme_dir}")
+
+    editorial_dir = ROOT / "data" / "editorial"
+    copied_editorial = []
+    for name in EDITORIAL_ASSETS:
+        source = editorial_dir / name
+        if source.is_file():
+            shutil.copy2(source, assets / name)
+            copied_editorial.append(name)
+
+    catalogue_path = ROOT / "xbox-essential.json"
+    upcoming_path = ROOT / "upcoming-game-pass-games.json"
+    if not catalogue_path.is_file() or not upcoming_path.is_file():
+        raise SystemExit("Validated local catalogue output files are missing.")
+
+    catalogue_text, catalogue_sha, catalogue = compact_json(catalogue_path)
+    upcoming_text, upcoming_sha, upcoming = compact_json(upcoming_path)
+    updated_at = catalogue.get("updated_at") or datetime.now(timezone.utc).isoformat()
+    digits = re.sub(r"[^0-9]", "", str(updated_at))[:14] or datetime.now(timezone.utc).strftime("%Y%m%d%H%M%S")
+    version = digits.ljust(14, "0")
+
+    # Stable aliases are used by the current front end. Immutable snapshots are
+    # also retained on SellAuth for rollback; this script never deletes old files.
+    (assets / "xbox-essential.json").write_text(catalogue_text, encoding="utf-8")
+    (assets / "upcoming-game-pass-games.json").write_text(upcoming_text, encoding="utf-8")
+    (assets / f"xbox-essential-{version}.json").write_text(catalogue_text, encoding="utf-8")
+    (assets / f"upcoming-game-pass-games-{version}.json").write_text(upcoming_text, encoding="utf-8")
+
+    patch_core(assets / "xbox-catalogue-core.js")
+    patch_upcoming(assets / "upcoming-game-pass-games.js")
+    patch_upcoming(assets / "upcoming-game-pass-games-lt.js")
+
+    manifest = {
+        "schema_version": 1,
+        "catalogue_source": "Subli.one persistent local catalogue",
+        "published_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        "catalogue": {
+            "file": "xbox-essential.json",
+            "immutable_file": f"xbox-essential-{version}.json",
+            "sha256": catalogue_sha,
+            "game_count": len(catalogue.get("games", [])),
+            "record_count": catalogue.get("local_catalogue", {}).get("record_count"),
+        },
+        "upcoming": {
+            "file": "upcoming-game-pass-games.json",
+            "immutable_file": f"upcoming-game-pass-games-{version}.json",
+            "sha256": upcoming_sha,
+            "game_count": len(upcoming.get("games", [])),
+        },
+        "editorial_assets_copied": copied_editorial,
+        "retention_policy": "Immutable versioned snapshots are never removed by automated publishing.",
+    }
+    (assets / "xbox-catalogue-publish-manifest.json").write_text(
+        json.dumps(manifest, ensure_ascii=False, indent=2) + "\n",
+        encoding="utf-8",
+    )
+
+    print(json.dumps({
+        "theme_dir": str(theme_dir),
+        "version": version,
+        "catalogue_games": len(catalogue.get("games", [])),
+        "upcoming_games": len(upcoming.get("games", [])),
+        "catalogue_bytes": len(catalogue_text.encode("utf-8")),
+        "upcoming_bytes": len(upcoming_text.encode("utf-8")),
+        "editorial_assets_copied": copied_editorial,
+        "immutable_snapshots_added": 2,
+        "remote_data_feeds": "disabled; all catalogue JSON is read from SellAuth theme assets",
+    }, ensure_ascii=False, indent=2))
+
+
+if __name__ == "__main__":
+    main()
