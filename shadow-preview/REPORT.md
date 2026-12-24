@@ -1,25 +1,25 @@
 # Microsoft catalog shadow comparison
 
 - Baseline: **GameScriptions** (2026-12-22T22:42:21.527069+00:00)
-- Candidate: **Microsoft Xbox Game Pass public catalog** (2026-12-24T01:41:04.586760+00:00)
-- Unique games: **685 → 794**
+- Candidate: **Microsoft Xbox Game Pass public catalog** (2026-12-24T01:45:15.294879+00:00)
+- Unique games: **685 → 788**
 - Matched normalized titles: **496**
-- Baseline-only / candidate-only: **188 / 298**
+- Baseline-only / candidate-only: **188 / 292**
 
 ## Service counts
 
 | Plan | Baseline | Microsoft | Delta |
 |---|---:|---:|---:|
 | essential | 109 | 118 | +9 |
-| pc | 606 | 578 | -28 |
-| premium | 458 | 520 | +62 |
-| ultimate | 684 | 794 | +110 |
-| ea_play | 98 | 153 | +55 |
+| pc | 606 | 575 | -31 |
+| premium | 458 | 514 | +56 |
+| ultimate | 684 | 788 | +104 |
+| ea_play | 98 | 98 | +0 |
 | ubisoft_classics | 64 | 63 | -1 |
 
 ## Membership and upcoming
 
-- Plan membership mismatches: {'pc': 72, 'ubisoft_classics': 7, 'ea_play': 3}
+- Plan membership mismatches: {'pc': 72, 'ea_play': 7, 'ubisoft_classics': 7}
 - Upcoming titles: **63 → 64**
 - Matched upcoming titles: **63**
 
@@ -27,14 +27,14 @@
 
 | Field | Filled |
 |---|---:|
-| description | 794 / 794 |
-| cover_url | 794 / 794 |
-| screenshot_urls | 789 / 794 |
-| genres | 794 / 794 |
-| game_modes | 493 / 794 |
-| game_style | 478 / 794 |
-| playtime_hours | 433 / 794 |
-| community_rating | 248 / 794 |
+| description | 788 / 788 |
+| cover_url | 788 / 788 |
+| screenshot_urls | 788 / 788 |
+| genres | 788 / 788 |
+| game_modes | 493 / 788 |
+| game_style | 478 / 788 |
+| playtime_hours | 433 / 788 |
+| community_rating | 248 / 788 |
 
 ## Cutover status
 

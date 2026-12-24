@@ -1,17 +1,17 @@
 {
   "raw_product_count": 927,
-  "canonical_game_count": 794,
-  "canonical_group_count": 807,
-  "raw_product_to_canonical_count": 927,
+  "canonical_game_count": 788,
+  "canonical_group_count": 801,
+  "raw_product_to_canonical_count": 919,
   "plan_counts_after_canonicalization": {
     "essential": 118,
-    "pc": 578,
-    "premium": 520,
-    "ultimate": 794,
-    "ea_play": 153,
+    "pc": 575,
+    "premium": 514,
+    "ultimate": 788,
+    "ea_play": 98,
     "ubisoft_classics": 63
   },
-  "multi_sku_group_count": 119,
+  "multi_sku_group_count": 117,
   "multi_sku_groups": [
     {
       "canonical_product_id": "9P698GM5GR3W",
@@ -1742,31 +1742,6 @@
       ]
     },
     {
-      "canonical_product_id": "9MSVGC96BBHP",
-      "product_ids": [
-        "9MSVGC96BBHP",
-        "BZMZ7NTDW331"
-      ],
-      "titles": [
-        "Prey®: Mooncrash (Add-On)",
-        "Prey®: Mooncrash (Add-On)"
-      ],
-      "platforms": [
-        [
-          "PC"
-        ],
-        [
-          "XboxOne",
-          "XboxSeriesX"
-        ]
-      ],
-      "plans": [
-        "pc",
-        "premium",
-        "ultimate"
-      ]
-    },
-    {
       "canonical_product_id": "9P4LSLG7B8CT",
       "product_ids": [
         "9P4LSLG7B8CT",
@@ -3065,31 +3040,6 @@
       ]
     },
     {
-      "canonical_product_id": "9NQT9MRSFSZ5",
-      "product_ids": [
-        "9NQT9MRSFSZ5",
-        "BRTZ2V76K66M"
-      ],
-      "titles": [
-        "Wolfenstein II: The Freedom Chronicles Season Pass",
-        "Wolfenstein® II: The Freedom Chronicles Season Pass"
-      ],
-      "platforms": [
-        [
-          "PC"
-        ],
-        [
-          "XboxOne",
-          "XboxSeriesX"
-        ]
-      ],
-      "plans": [
-        "pc",
-        "premium",
-        "ultimate"
-      ]
-    },
-    {
       "canonical_product_id": "9N6WN0ZHZQ6W",
       "product_ids": [
         "9N6WN0ZHZQ6W",
@@ -3190,8 +3140,7 @@
         ],
         [
           "ultimate",
-          "pc",
-          "ea_play"
+          "pc"
         ]
       ],
       "xbox_title_ids": [
@@ -3667,8 +3616,7 @@
         ],
         [
           "ultimate",
-          "pc",
-          "ea_play"
+          "pc"
         ]
       ],
       "xbox_title_ids": [
@@ -3788,8 +3736,7 @@
         ],
         [
           "ultimate",
-          "pc",
-          "ea_play"
+          "pc"
         ]
       ],
       "xbox_title_ids": [
@@ -3948,8 +3895,7 @@
         ],
         [
           "ultimate",
-          "pc",
-          "ea_play"
+          "pc"
         ]
       ],
       "xbox_title_ids": [
@@ -3988,8 +3934,7 @@
         ],
         [
           "ultimate",
-          "pc",
-          "ea_play"
+          "pc"
         ]
       ],
       "xbox_title_ids": [
@@ -4028,8 +3973,7 @@
         ],
         [
           "ultimate",
-          "pc",
-          "ea_play"
+          "pc"
         ]
       ],
       "xbox_title_ids": [
@@ -4069,8 +4013,7 @@
         ],
         [
           "ultimate",
-          "pc",
-          "ea_play"
+          "pc"
         ]
       ],
       "xbox_title_ids": [
@@ -4152,8 +4095,7 @@
         ],
         [
           "ultimate",
-          "pc",
-          "ea_play"
+          "pc"
         ]
       ],
       "xbox_title_ids": [
@@ -4192,8 +4134,7 @@
         ],
         [
           "ultimate",
-          "pc",
-          "ea_play"
+          "pc"
         ]
       ],
       "xbox_title_ids": [
@@ -4232,8 +4173,7 @@
         ],
         [
           "ultimate",
-          "pc",
-          "ea_play"
+          "pc"
         ]
       ],
       "xbox_title_ids": [
@@ -4272,8 +4212,7 @@
         ],
         [
           "ultimate",
-          "pc",
-          "ea_play"
+          "pc"
         ]
       ],
       "xbox_title_ids": [
@@ -4312,8 +4251,7 @@
         ],
         [
           "ultimate",
-          "pc",
-          "ea_play"
+          "pc"
         ]
       ],
       "xbox_title_ids": [
@@ -4514,8 +4452,7 @@
         ],
         [
           "ultimate",
-          "pc",
-          "ea_play"
+          "pc"
         ]
       ],
       "xbox_title_ids": [
@@ -4555,8 +4492,7 @@
         ],
         [
           "ultimate",
-          "pc",
-          "ea_play"
+          "pc"
         ]
       ],
       "xbox_title_ids": [
@@ -4844,8 +4780,7 @@
         ],
         [
           "ultimate",
-          "pc",
-          "ea_play"
+          "pc"
         ]
       ],
       "xbox_title_ids": [
@@ -5009,8 +4944,7 @@
         ],
         [
           "ultimate",
-          "pc",
-          "ea_play"
+          "pc"
         ]
       ],
       "xbox_title_ids": [
@@ -5050,8 +4984,7 @@
         ],
         [
           "ultimate",
-          "pc",
-          "ea_play"
+          "pc"
         ]
       ],
       "xbox_title_ids": [
@@ -5091,8 +5024,7 @@
         ],
         [
           "ultimate",
-          "pc",
-          "ea_play"
+          "pc"
         ]
       ],
       "xbox_title_ids": [
@@ -5170,8 +5102,7 @@
         ],
         [
           "ultimate",
-          "pc",
-          "ea_play"
+          "pc"
         ]
       ],
       "xbox_title_ids": [
@@ -5210,8 +5141,7 @@
         ],
         [
           "ultimate",
-          "pc",
-          "ea_play"
+          "pc"
         ]
       ],
       "xbox_title_ids": [
@@ -5251,8 +5181,7 @@
         ],
         [
           "ultimate",
-          "pc",
-          "ea_play"
+          "pc"
         ]
       ],
       "xbox_title_ids": [
@@ -5291,8 +5220,7 @@
         ],
         [
           "ultimate",
-          "pc",
-          "ea_play"
+          "pc"
         ]
       ],
       "xbox_title_ids": [
@@ -5492,8 +5420,7 @@
         ],
         [
           "ultimate",
-          "pc",
-          "ea_play"
+          "pc"
         ]
       ],
       "xbox_title_ids": [
@@ -5532,8 +5459,7 @@
         ],
         [
           "ultimate",
-          "pc",
-          "ea_play"
+          "pc"
         ]
       ],
       "xbox_title_ids": [
@@ -5849,8 +5775,7 @@
         ],
         [
           "ultimate",
-          "pc",
-          "ea_play"
+          "pc"
         ]
       ],
       "xbox_title_ids": [
@@ -6010,8 +5935,7 @@
         ],
         [
           "ultimate",
-          "pc",
-          "ea_play"
+          "pc"
         ]
       ],
       "xbox_title_ids": [
@@ -6050,8 +5974,7 @@
         ],
         [
           "ultimate",
-          "pc",
-          "ea_play"
+          "pc"
         ]
       ],
       "xbox_title_ids": [
@@ -6129,8 +6052,7 @@
         ],
         [
           "ultimate",
-          "pc",
-          "ea_play"
+          "pc"
         ]
       ],
       "xbox_title_ids": [
@@ -6330,8 +6252,7 @@
         ],
         [
           "ultimate",
-          "pc",
-          "ea_play"
+          "pc"
         ]
       ],
       "xbox_title_ids": [
@@ -6371,8 +6292,7 @@
         ],
         [
           "ultimate",
-          "pc",
-          "ea_play"
+          "pc"
         ]
       ],
       "xbox_title_ids": [
@@ -6411,8 +6331,7 @@
         ],
         [
           "ultimate",
-          "pc",
-          "ea_play"
+          "pc"
         ]
       ],
       "xbox_title_ids": [
@@ -6646,8 +6565,7 @@
         ],
         [
           "ultimate",
-          "pc",
-          "ea_play"
+          "pc"
         ]
       ],
       "xbox_title_ids": [
@@ -7124,8 +7042,7 @@
         ],
         [
           "ultimate",
-          "pc",
-          "ea_play"
+          "pc"
         ]
       ],
       "xbox_title_ids": [
@@ -7165,8 +7082,7 @@
         ],
         [
           "ultimate",
-          "pc",
-          "ea_play"
+          "pc"
         ]
       ],
       "xbox_title_ids": [
@@ -8377,8 +8293,8 @@
           "XCloud"
         ],
         [
-          "XboxSeriesX",
           "PC",
+          "XboxSeriesX",
           "XCloud"
         ]
       ],

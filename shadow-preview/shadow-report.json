@@ -2,12 +2,12 @@
   "baseline_source": "GameScriptions",
   "candidate_source": "Microsoft Xbox Game Pass public catalog",
   "baseline_updated_at": "2026-12-22T22:42:21.527069+00:00",
-  "candidate_updated_at": "2026-12-24T01:41:04.586760+00:00",
+  "candidate_updated_at": "2026-12-24T01:45:15.294879+00:00",
   "baseline_game_count_unique": 685,
-  "candidate_game_count_unique": 794,
+  "candidate_game_count_unique": 788,
   "unique_title_match_count": 496,
   "baseline_only_title_count": 188,
-  "candidate_only_title_count": 298,
+  "candidate_only_title_count": 292,
   "baseline_only_titles": [
     "A Game About Digging A Hole Together",
     "Age of Empires IV",
@@ -405,7 +405,6 @@
     "Populous™",
     "Populous™ II: Trials of the Olympian Gods",
     "Populous™: The Beginning",
-    "Prey®: Mooncrash (Add-On)",
     "Psychonauts (Windows 10)",
     "RAGE 2 (PC)",
     "Remnant II® - Standard Edition",
@@ -441,7 +440,6 @@
     "STAR WARS™ Battlefront™ II: Celebration Edition",
     "STAR WARS™ Battlefront™ Ultimate Edition",
     "STAR WARS™: Squadrons",
-    "Starfield: Shattered Space",
     "Starlink: Battle for Atlas™",
     "STARSEEKER: Astroneer Expeditions (Game Preview)",
     "State of Decay: Year-One",
@@ -457,12 +455,10 @@
     "The Elder Scrolls Online: Standard Edition",
     "The Elder Scrolls V: Skyrim Special Edition (PC)",
     "The Evil Within (PC)",
-    "The Evil Within Season Pass",
     "The Evil Within® 2 (PC)",
     "The Planet Crafter",
     "The Rogue Prince of Persia™",
     "The Saboteur™",
-    "The Scorchers",
     "The Sims™ 2 Legacy Collection",
     "The Sims™ 3 Starter Pack",
     "The Sims™ 4 EA Play Edition",
@@ -485,7 +481,6 @@
     "Viva Piñata: TIP",
     "Warhammer 40,000: Space Marine 2",
     "Wasteland 3 (PC)",
-    "Wasteland Sewer Missions",
     "Watch Dogs®2",
     "WATCH_DOGS™",
     "WILD HEARTS™",
@@ -494,7 +489,6 @@
     "Wolfenstein: The New Order (PC)",
     "Wolfenstein: The Old Blood (PC)",
     "Wolfenstein: Youngblood (PC)",
-    "Wolfenstein® II: The Freedom Chronicles Season Pass",
     "Wolfenstein® II: The New Colossus™",
     "World War Z: Year 1 Edition"
   ],
@@ -508,61 +502,65 @@
   },
   "candidate_service_counts": {
     "essential": 118,
-    "pc": 578,
-    "premium": 520,
-    "ultimate": 794,
-    "ea_play": 153,
+    "pc": 575,
+    "premium": 514,
+    "ultimate": 788,
+    "ea_play": 98,
     "ubisoft_classics": 63
   },
   "service_count_deltas": {
     "essential": 9,
-    "pc": -28,
-    "premium": 62,
-    "ultimate": 110,
-    "ea_play": 55,
+    "pc": -31,
+    "premium": 56,
+    "ultimate": 104,
+    "ea_play": 0,
     "ubisoft_classics": -1
   },
   "plan_membership_mismatch_counts": {
     "pc": 72,
-    "ubisoft_classics": 7,
-    "ea_play": 3
+    "ea_play": 7,
+    "ubisoft_classics": 7
   },
   "plan_membership_mismatch_samples": {
     "pc": [
-      "Medal of Honor Airborne",
-      "Plants vs. Zombies",
-      "RAGE 2",
-      "Call of Duty®: WWII",
+      "Wolfenstein: The Old Blood",
+      "MONOPOLY Madness",
+      "Assassin's Creed® Chronicles: China",
+      "Battlefield 4",
+      "Trackmania Turbo",
       "Wolfenstein: The New Order",
-      "Mass Effect 2",
-      "SnowRunner",
-      "DOOM Eternal: The Ancient Gods - Part One",
-      "Wolfenstein: Youngblood",
-      "Genshin Impact",
-      "The Elder Scrolls IV: Oblivion",
-      "The Settlers: New Allies",
-      "Assassin's Creed® Chronicles: Russia",
-      "The Evil Within",
       "Psychonauts",
-      "Wasteland 3",
+      "DOOM Eternal: The Ancient Gods - Part One",
       "Mass Effect",
-      "Rocket League®",
-      "Dragon Age: Origins",
-      "Dead by Daylight"
-    ],
-    "ubisoft_classics": [
-      "South Park: The Stick of Truth",
-      "WATCH_DOGS",
-      "Far Cry® 6",
-      "The Crew Motorfest",
-      "Avatar: Frontiers of Pandora",
-      "UNO®",
-      "Transference"
+      "Cooking Simulator",
+      "Minecraft Dungeons",
+      "Titanfall® 2",
+      "Control",
+      "Assassin's Creed Rogue",
+      "The Crew® 2",
+      "Assassin's Creed Brotherhood",
+      "Valiant Hearts: The Great War",
+      "Wolfenstein: Youngblood",
+      "Diablo III: Reaper of Souls – Ultimate Evil Edition",
+      "Pillars of Eternity: Complete Edition"
     ],
     "ea_play": [
-      "Peggle® Nights",
+      "Madden NFL 25",
       "Mass Effect",
-      "The Bard's Tale Trilogy"
+      "It Takes Two",
+      "Mirror's Edge",
+      "Dead Space 2",
+      "The Bard's Tale Trilogy",
+      "Dead Space 3"
+    ],
+    "ubisoft_classics": [
+      "Avatar: Frontiers of Pandora",
+      "UNO®",
+      "The Crew Motorfest",
+      "WATCH_DOGS",
+      "Transference",
+      "Far Cry® 6",
+      "South Park: The Stick of Truth"
     ]
   },
   "duplicate_normalized_titles": {
@@ -577,10 +575,10 @@
     "Spyro: A Realm Beyond™"
   ],
   "candidate_metadata_coverage": {
-    "description": 794,
-    "cover_url": 794,
-    "screenshot_urls": 789,
-    "genres": 794,
+    "description": 788,
+    "cover_url": 788,
+    "screenshot_urls": 788,
+    "genres": 788,
     "game_modes": 493,
     "game_style": 478,
     "playtime_hours": 433,
@@ -805,12 +803,6 @@
       "subscription": "ultimate",
       "count": 99
     },
-    "ea_play.pc": {
-      "sigl": "1d33fbb9-b895-4732-a8ca-a55c8b99fa2c",
-      "context": "pc",
-      "subscription": "pc",
-      "count": 89
-    },
     "ubisoft_classics.ultimate": {
       "sigl": "66ec875c-a391-44f5-9a54-a28bd6f976ce",
       "context": "console",
@@ -824,13 +816,13 @@
   "language": "en-US",
   "microsoft_canonical_plan_counts": {
     "essential": 118,
-    "pc": 578,
-    "premium": 520,
-    "ultimate": 794,
-    "ea_play": 153,
+    "pc": 575,
+    "premium": 514,
+    "ultimate": 788,
+    "ea_play": 98,
     "ubisoft_classics": 63
   },
-  "microsoft_multi_sku_group_count": 119,
+  "microsoft_multi_sku_group_count": 117,
   "microsoft_xbox_title_id_duplicate_groups": 21,
   "microsoft_title_duplicate_groups": 108
 }
