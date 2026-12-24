@@ -2,7 +2,7 @@
   "baseline_source": "GameScriptions",
   "candidate_source": "Microsoft Xbox Game Pass public catalog",
   "baseline_updated_at": "2026-12-22T22:42:21.527069+00:00",
-  "candidate_updated_at": "2026-12-24T01:57:20.486074+00:00",
+  "candidate_updated_at": "2026-12-24T02:00:21.882016+00:00",
   "baseline_game_count_unique": 685,
   "candidate_game_count_unique": 777,
   "unique_title_match_count": 580,
@@ -338,47 +338,47 @@
     "ubisoft_classics": -1
   },
   "plan_membership_mismatch_counts": {
+    "ea_play": 7,
     "pc": 92,
-    "ubisoft_classics": 4,
-    "ea_play": 7
+    "ubisoft_classics": 4
   },
   "plan_membership_mismatch_samples": {
+    "ea_play": [
+      "WILD HEARTS™",
+      "Madden NFL 25",
+      "It Takes Two",
+      "Battlefield™ 2042",
+      "Dragon Age™ II",
+      "Mass Effect",
+      "The Bard's Tale Trilogy"
+    ],
     "pc": [
-      "Rabbids®: Party of Legends",
-      "Trials Fusion",
-      "Need for Speed™",
-      "Assassin's Creed® Chronicles: Russia",
-      "Mass Effect 2",
-      "Minecraft Dungeons",
-      "Wolfenstein: The New Order",
-      "VALORANT",
-      "Assassin's Creed IV Black Flag",
-      "UNO™",
-      "Assassin's Creed® Chronicles: India",
-      "Genshin Impact",
-      "Tom Clancy's The Division",
-      "Plants vs. Zombies™ Garden Warfare 2",
-      "Assassin's Creed Brotherhood",
-      "Psychonauts",
-      "Riders Republic™",
+      "Far Cry 3 Blood Dragon Classic Edition",
+      "Transference",
       "The Settlers: New Allies",
-      "DOOM Eternal: The Ancient Gods - Part Two",
-      "Dead by Daylight"
+      "Diablo III: Reaper of Souls – Ultimate Evil Edition",
+      "Need for Speed™ Payback",
+      "RAYMAN LEGENDS",
+      "STAR WARS™ Battlefront™",
+      "Call of Duty®: WWII",
+      "Rabbids®: Party of Legends",
+      "Farming Simulator 25",
+      "The Crew® 2",
+      "Need for Speed™ Heat",
+      "Plants vs. Zombies",
+      "Tom Clancy's The Division",
+      "Wolfenstein: The New Order",
+      "Plants vs. Zombies™ Garden Warfare 2",
+      "Wasteland 3",
+      "OddBallers™",
+      "Battlefield™ 6",
+      "Assassin's Creed IV Black Flag"
     ],
     "ubisoft_classics": [
       "Far Cry® 6",
       "The Rogue Prince of Persia™",
-      "Anno 1800™",
-      "The Crew Motorfest"
-    ],
-    "ea_play": [
-      "The Bard's Tale Trilogy",
-      "It Takes Two",
-      "Battlefield™ 2042",
-      "Mass Effect",
-      "WILD HEARTS™",
-      "Dragon Age™ II",
-      "Madden NFL 25"
+      "The Crew Motorfest",
+      "Anno 1800™"
     ]
   },
   "duplicate_normalized_titles": {
@@ -640,6 +640,2018 @@
   },
   "microsoft_multi_sku_group_count": 128,
   "microsoft_product_type_excluded_count": 8,
+  "microsoft_pass_derived_plan_counts": {
+    "essential": 119,
+    "pc": 587,
+    "premium": 515,
+    "ea_play": 149,
+    "ubisoft_classics": 77
+  },
+  "microsoft_pass_vs_list_membership_mismatches": {
+    "essential": {
+      "list_only": 0,
+      "pass_only": 1
+    },
+    "pc": {
+      "list_only": 0,
+      "pass_only": 12
+    },
+    "premium": {
+      "list_only": 0,
+      "pass_only": 1
+    },
+    "ea_play": {
+      "list_only": 0,
+      "pass_only": 51
+    },
+    "ubisoft_classics": {
+      "list_only": 0,
+      "pass_only": 14
+    }
+  },
   "microsoft_xbox_title_id_duplicate_groups": 21,
-  "microsoft_title_duplicate_groups": 108
+  "microsoft_title_duplicate_groups": 108,
+  "plan_membership_mismatch_details": {
+    "pc": [
+      {
+        "baseline_name": "Assassin's Creed Brotherhood",
+        "microsoft_name": "Assassin's Creed Brotherhood",
+        "baseline_plans": [
+          "pc",
+          "ultimate"
+        ],
+        "microsoft_plans": [
+          "ultimate"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Assassin's Creed Chronicles: China",
+        "microsoft_name": "Assassin's Creed® Chronicles: China",
+        "baseline_plans": [
+          "pc",
+          "ultimate",
+          "ubisoft_classics"
+        ],
+        "microsoft_plans": [
+          "ultimate",
+          "ubisoft_classics"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Assassin's Creed Chronicles: India",
+        "microsoft_name": "Assassin's Creed® Chronicles: India",
+        "baseline_plans": [
+          "pc",
+          "ultimate",
+          "ubisoft_classics"
+        ],
+        "microsoft_plans": [
+          "ultimate",
+          "ubisoft_classics"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Assassin's Creed Chronicles: Russia",
+        "microsoft_name": "Assassin's Creed® Chronicles: Russia",
+        "baseline_plans": [
+          "pc",
+          "ultimate",
+          "ubisoft_classics"
+        ],
+        "microsoft_plans": [
+          "ultimate",
+          "ubisoft_classics"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Assassin's Creed IV Black Flag",
+        "microsoft_name": "Assassin's Creed IV Black Flag",
+        "baseline_plans": [
+          "pc",
+          "ultimate",
+          "ubisoft_classics"
+        ],
+        "microsoft_plans": [
+          "ultimate",
+          "ubisoft_classics"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Assassin's Creed Revelations",
+        "microsoft_name": "Assassin's Creed Revelations",
+        "baseline_plans": [
+          "pc",
+          "ultimate"
+        ],
+        "microsoft_plans": [
+          "ultimate"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Assassin's Creed Rogue",
+        "microsoft_name": "Assassin's Creed Rogue",
+        "baseline_plans": [
+          "pc",
+          "ultimate"
+        ],
+        "microsoft_plans": [
+          "ultimate"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Assassin's Creed Syndicate",
+        "microsoft_name": "Assassin's Creed Syndicate",
+        "baseline_plans": [
+          "pc",
+          "ultimate",
+          "ubisoft_classics"
+        ],
+        "microsoft_plans": [
+          "ultimate",
+          "ubisoft_classics"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Battlefield 3",
+        "microsoft_name": "Battlefield 3™",
+        "baseline_plans": [
+          "pc",
+          "ultimate",
+          "ea_play"
+        ],
+        "microsoft_plans": [
+          "ultimate",
+          "ea_play"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Battlefield 4",
+        "microsoft_name": "Battlefield 4",
+        "baseline_plans": [
+          "pc",
+          "ultimate",
+          "ea_play"
+        ],
+        "microsoft_plans": [
+          "ultimate",
+          "ea_play"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Battlefield 6",
+        "microsoft_name": "Battlefield™ 6",
+        "baseline_plans": [
+          "pc",
+          "ultimate",
+          "ea_play"
+        ],
+        "microsoft_plans": [
+          "ultimate",
+          "ea_play"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Battlefield Hardline",
+        "microsoft_name": "Battlefield™ Hardline",
+        "baseline_plans": [
+          "pc",
+          "ultimate",
+          "ea_play"
+        ],
+        "microsoft_plans": [
+          "ultimate",
+          "ea_play"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Battlefield V",
+        "microsoft_name": "Battlefield™ V",
+        "baseline_plans": [
+          "pc",
+          "ultimate",
+          "ea_play"
+        ],
+        "microsoft_plans": [
+          "ultimate",
+          "ea_play"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Blizzard Arcade Collection",
+        "microsoft_name": "Blizzard® Arcade Collection",
+        "baseline_plans": [
+          "pc",
+          "premium",
+          "ultimate"
+        ],
+        "microsoft_plans": [
+          "premium",
+          "ultimate"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Call of Duty: WWII",
+        "microsoft_name": "Call of Duty®: WWII",
+        "baseline_plans": [
+          "pc",
+          "premium",
+          "ultimate"
+        ],
+        "microsoft_plans": [
+          "premium",
+          "ultimate"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Child of Light",
+        "microsoft_name": "Child of Light",
+        "baseline_plans": [
+          "pc",
+          "ultimate",
+          "ubisoft_classics"
+        ],
+        "microsoft_plans": [
+          "ultimate",
+          "ubisoft_classics"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Control",
+        "microsoft_name": "Control",
+        "baseline_plans": [
+          "essential",
+          "pc",
+          "premium",
+          "ultimate"
+        ],
+        "microsoft_plans": [
+          "essential",
+          "premium",
+          "ultimate"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Cooking Simulator",
+        "microsoft_name": "Cooking Simulator",
+        "baseline_plans": [
+          "pc",
+          "premium",
+          "ultimate"
+        ],
+        "microsoft_plans": [
+          "premium",
+          "ultimate"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Crash Bandicoot 4: It's About Time",
+        "microsoft_name": "Crash Bandicoot™ 4: It’s About Time",
+        "baseline_plans": [
+          "pc",
+          "premium",
+          "ultimate"
+        ],
+        "microsoft_plans": [
+          "premium",
+          "ultimate"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Crysis 2",
+        "microsoft_name": "Crysis 2",
+        "baseline_plans": [
+          "pc",
+          "ultimate",
+          "ea_play"
+        ],
+        "microsoft_plans": [
+          "ultimate",
+          "ea_play"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Dead by Daylight",
+        "microsoft_name": "Dead by Daylight",
+        "baseline_plans": [
+          "pc",
+          "premium",
+          "ultimate"
+        ],
+        "microsoft_plans": [
+          "premium",
+          "ultimate"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Dead Island 2",
+        "microsoft_name": "Dead Island 2",
+        "baseline_plans": [
+          "pc",
+          "premium",
+          "ultimate"
+        ],
+        "microsoft_plans": [
+          "premium",
+          "ultimate"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Diablo II: Resurrected",
+        "microsoft_name": "Diablo® II: Resurrected™",
+        "baseline_plans": [
+          "pc",
+          "premium",
+          "ultimate"
+        ],
+        "microsoft_plans": [
+          "premium",
+          "ultimate"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Diablo III: Reaper of Souls - Ultimate Evil Edition",
+        "microsoft_name": "Diablo III: Reaper of Souls – Ultimate Evil Edition",
+        "baseline_plans": [
+          "pc",
+          "premium",
+          "ultimate"
+        ],
+        "microsoft_plans": [
+          "premium",
+          "ultimate"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Dishonored: Death of the Outsider",
+        "microsoft_name": "Dishonored®: Death of the Outsider™",
+        "baseline_plans": [
+          "pc",
+          "premium",
+          "ultimate"
+        ],
+        "microsoft_plans": [
+          "premium",
+          "ultimate"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Dishonored: Definitive Edition",
+        "microsoft_name": "Dishonored® Definitive Edition",
+        "baseline_plans": [
+          "pc",
+          "premium",
+          "ultimate"
+        ],
+        "microsoft_plans": [
+          "premium",
+          "ultimate"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Doom Eternal: The Ancient Gods - Part One",
+        "microsoft_name": "DOOM Eternal: The Ancient Gods - Part One",
+        "baseline_plans": [
+          "essential",
+          "pc",
+          "premium",
+          "ultimate"
+        ],
+        "microsoft_plans": [
+          "essential",
+          "premium",
+          "ultimate"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Doom Eternal: The Ancient Gods - Part Two",
+        "microsoft_name": "DOOM Eternal: The Ancient Gods - Part Two",
+        "baseline_plans": [
+          "essential",
+          "pc",
+          "premium",
+          "ultimate"
+        ],
+        "microsoft_plans": [
+          "essential",
+          "premium",
+          "ultimate"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Dragon Age: Inquisition",
+        "microsoft_name": "Dragon Age™: Inquisition",
+        "baseline_plans": [
+          "pc",
+          "ultimate",
+          "ea_play"
+        ],
+        "microsoft_plans": [
+          "ultimate",
+          "ea_play"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Dragon Age: Origins",
+        "microsoft_name": "Dragon Age: Origins",
+        "baseline_plans": [
+          "pc",
+          "ultimate",
+          "ea_play"
+        ],
+        "microsoft_plans": [
+          "ultimate",
+          "ea_play"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Dragon Age: The Veilguard",
+        "microsoft_name": "Dragon Age™: The Veilguard",
+        "baseline_plans": [
+          "pc",
+          "ultimate",
+          "ea_play"
+        ],
+        "microsoft_plans": [
+          "ultimate",
+          "ea_play"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Fallout 3",
+        "microsoft_name": "Fallout 3",
+        "baseline_plans": [
+          "pc",
+          "premium",
+          "ultimate"
+        ],
+        "microsoft_plans": [
+          "premium",
+          "ultimate"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Fallout 76",
+        "microsoft_name": "Fallout 76",
+        "baseline_plans": [
+          "essential",
+          "pc",
+          "premium",
+          "ultimate"
+        ],
+        "microsoft_plans": [
+          "essential",
+          "premium",
+          "ultimate"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Fallout: New Vegas",
+        "microsoft_name": "Fallout: New Vegas",
+        "baseline_plans": [
+          "pc",
+          "premium",
+          "ultimate"
+        ],
+        "microsoft_plans": [
+          "premium",
+          "ultimate"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Far Cry 3: Blood Dragon - Classic Edition",
+        "microsoft_name": "Far Cry 3 Blood Dragon Classic Edition",
+        "baseline_plans": [
+          "pc",
+          "ultimate",
+          "ubisoft_classics"
+        ],
+        "microsoft_plans": [
+          "ultimate",
+          "ubisoft_classics"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Farming Simulator 25",
+        "microsoft_name": "Farming Simulator 25",
+        "baseline_plans": [
+          "pc",
+          "premium",
+          "ultimate"
+        ],
+        "microsoft_plans": [
+          "premium",
+          "ultimate"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Fortnite",
+        "microsoft_name": "Fortnite",
+        "baseline_plans": [
+          "pc",
+          "ultimate"
+        ],
+        "microsoft_plans": [
+          "ultimate"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Gears of War: Ultimate Edition",
+        "microsoft_name": "Gears of War: Ultimate Edition",
+        "baseline_plans": [
+          "pc",
+          "premium",
+          "ultimate"
+        ],
+        "microsoft_plans": [
+          "premium",
+          "ultimate"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Genesis Noir",
+        "microsoft_name": "Genesis Noir",
+        "baseline_plans": [
+          "pc",
+          "premium",
+          "ultimate"
+        ],
+        "microsoft_plans": [
+          "premium",
+          "ultimate"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Genshin Impact",
+        "microsoft_name": "Genshin Impact",
+        "baseline_plans": [
+          "essential",
+          "pc",
+          "premium",
+          "ultimate"
+        ],
+        "microsoft_plans": [
+          "essential",
+          "premium",
+          "ultimate"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Hungry Shark World",
+        "microsoft_name": "Hungry Shark World",
+        "baseline_plans": [
+          "pc",
+          "ultimate",
+          "ubisoft_classics"
+        ],
+        "microsoft_plans": [
+          "ultimate",
+          "ubisoft_classics"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Mass Effect 2",
+        "microsoft_name": "Mass Effect 2",
+        "baseline_plans": [
+          "pc",
+          "ultimate",
+          "ea_play"
+        ],
+        "microsoft_plans": [
+          "ultimate",
+          "ea_play"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Mass Effect 3",
+        "microsoft_name": "Mass Effect™ 3",
+        "baseline_plans": [
+          "pc",
+          "ultimate",
+          "ea_play"
+        ],
+        "microsoft_plans": [
+          "ultimate",
+          "ea_play"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Mass Effect: Andromeda",
+        "microsoft_name": "Mass Effect™: Andromeda",
+        "baseline_plans": [
+          "pc",
+          "ultimate",
+          "ea_play"
+        ],
+        "microsoft_plans": [
+          "ultimate",
+          "ea_play"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Minecraft",
+        "microsoft_name": "Minecraft",
+        "baseline_plans": [
+          "pc",
+          "premium",
+          "ultimate"
+        ],
+        "microsoft_plans": [
+          "premium",
+          "ultimate"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Minecraft Dungeons",
+        "microsoft_name": "Minecraft Dungeons",
+        "baseline_plans": [
+          "pc",
+          "premium",
+          "ultimate"
+        ],
+        "microsoft_plans": [
+          "premium",
+          "ultimate"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Minecraft: Legends",
+        "microsoft_name": "Minecraft Legends",
+        "baseline_plans": [
+          "pc",
+          "premium",
+          "ultimate"
+        ],
+        "microsoft_plans": [
+          "premium",
+          "ultimate"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Monopoly Madness",
+        "microsoft_name": "MONOPOLY Madness",
+        "baseline_plans": [
+          "pc",
+          "ultimate",
+          "ubisoft_classics"
+        ],
+        "microsoft_plans": [
+          "ultimate",
+          "ubisoft_classics"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Need for Speed",
+        "microsoft_name": "Need for Speed™",
+        "baseline_plans": [
+          "pc",
+          "ultimate",
+          "ea_play"
+        ],
+        "microsoft_plans": [
+          "ultimate",
+          "ea_play"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Need for Speed: Heat",
+        "microsoft_name": "Need for Speed™ Heat",
+        "baseline_plans": [
+          "pc",
+          "ultimate",
+          "ea_play"
+        ],
+        "microsoft_plans": [
+          "ultimate",
+          "ea_play"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Need for Speed: Payback",
+        "microsoft_name": "Need for Speed™ Payback",
+        "baseline_plans": [
+          "pc",
+          "ultimate",
+          "ea_play"
+        ],
+        "microsoft_plans": [
+          "ultimate",
+          "ea_play"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Need for Speed: Rivals",
+        "microsoft_name": "Need for Speed Rivals",
+        "baseline_plans": [
+          "pc",
+          "ultimate",
+          "ea_play"
+        ],
+        "microsoft_plans": [
+          "ultimate",
+          "ea_play"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "OddBallers",
+        "microsoft_name": "OddBallers™",
+        "baseline_plans": [
+          "pc",
+          "ultimate",
+          "ubisoft_classics"
+        ],
+        "microsoft_plans": [
+          "ultimate",
+          "ubisoft_classics"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Overwatch",
+        "microsoft_name": "Overwatch®",
+        "baseline_plans": [
+          "essential",
+          "pc",
+          "premium",
+          "ultimate"
+        ],
+        "microsoft_plans": [
+          "essential",
+          "premium",
+          "ultimate"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Pillars of Eternity: Complete Edition",
+        "microsoft_name": "Pillars of Eternity: Complete Edition",
+        "baseline_plans": [
+          "pc",
+          "premium",
+          "ultimate"
+        ],
+        "microsoft_plans": [
+          "premium",
+          "ultimate"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Plants vs. Zombies",
+        "microsoft_name": "Plants vs. Zombies",
+        "baseline_plans": [
+          "pc",
+          "ultimate",
+          "ea_play"
+        ],
+        "microsoft_plans": [
+          "ultimate",
+          "ea_play"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Plants vs. Zombies: Battle for Neighborville",
+        "microsoft_name": "Plants vs. Zombies: Battle for Neighborville™",
+        "baseline_plans": [
+          "pc",
+          "ultimate",
+          "ea_play"
+        ],
+        "microsoft_plans": [
+          "ultimate",
+          "ea_play"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Plants vs. Zombies: Garden Warfare 2",
+        "microsoft_name": "Plants vs. Zombies™ Garden Warfare 2",
+        "baseline_plans": [
+          "pc",
+          "ultimate",
+          "ea_play"
+        ],
+        "microsoft_plans": [
+          "ultimate",
+          "ea_play"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Plants vs. Zombies: Replanted",
+        "microsoft_name": "Plants vs. Zombies™: Replanted",
+        "baseline_plans": [
+          "pc",
+          "ultimate",
+          "ea_play"
+        ],
+        "microsoft_plans": [
+          "ultimate",
+          "ea_play"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Psychonauts",
+        "microsoft_name": "Psychonauts",
+        "baseline_plans": [
+          "pc",
+          "premium",
+          "ultimate"
+        ],
+        "microsoft_plans": [
+          "premium",
+          "ultimate"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Rabbids: Party of Legends",
+        "microsoft_name": "Rabbids®: Party of Legends",
+        "baseline_plans": [
+          "pc",
+          "ultimate",
+          "ubisoft_classics"
+        ],
+        "microsoft_plans": [
+          "ultimate",
+          "ubisoft_classics"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Rage 2",
+        "microsoft_name": "RAGE 2",
+        "baseline_plans": [
+          "pc",
+          "premium",
+          "ultimate"
+        ],
+        "microsoft_plans": [
+          "premium",
+          "ultimate"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Rayman Legends",
+        "microsoft_name": "RAYMAN LEGENDS",
+        "baseline_plans": [
+          "pc",
+          "ultimate",
+          "ubisoft_classics"
+        ],
+        "microsoft_plans": [
+          "ultimate",
+          "ubisoft_classics"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Riders Republic",
+        "microsoft_name": "Riders Republic™",
+        "baseline_plans": [
+          "pc",
+          "premium",
+          "ultimate",
+          "ubisoft_classics"
+        ],
+        "microsoft_plans": [
+          "premium",
+          "ultimate",
+          "ubisoft_classics"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Rocket League",
+        "microsoft_name": "Rocket League®",
+        "baseline_plans": [
+          "pc",
+          "ultimate"
+        ],
+        "microsoft_plans": [
+          "ultimate"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "SnowRunner",
+        "microsoft_name": "SnowRunner",
+        "baseline_plans": [
+          "essential",
+          "pc",
+          "premium",
+          "ultimate"
+        ],
+        "microsoft_plans": [
+          "essential",
+          "premium",
+          "ultimate"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Star Wars Battlefront",
+        "microsoft_name": "STAR WARS™ Battlefront™",
+        "baseline_plans": [
+          "pc",
+          "ultimate",
+          "ea_play"
+        ],
+        "microsoft_plans": [
+          "ultimate",
+          "ea_play"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Star Wars Battlefront II",
+        "microsoft_name": "STAR WARS™ Battlefront™ II",
+        "baseline_plans": [
+          "pc",
+          "ultimate",
+          "ea_play"
+        ],
+        "microsoft_plans": [
+          "ultimate",
+          "ea_play"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Starlink: Battle for Atlas",
+        "microsoft_name": "Starlink: Battle for Atlas™",
+        "baseline_plans": [
+          "pc",
+          "ultimate",
+          "ubisoft_classics"
+        ],
+        "microsoft_plans": [
+          "ultimate",
+          "ubisoft_classics"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "The Crew 2",
+        "microsoft_name": "The Crew® 2",
+        "baseline_plans": [
+          "pc",
+          "ultimate",
+          "ubisoft_classics"
+        ],
+        "microsoft_plans": [
+          "ultimate",
+          "ubisoft_classics"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "The Elder Scrolls IV: Oblivion",
+        "microsoft_name": "The Elder Scrolls IV: Oblivion",
+        "baseline_plans": [
+          "pc",
+          "premium",
+          "ultimate"
+        ],
+        "microsoft_plans": [
+          "premium",
+          "ultimate"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "The Elder Scrolls V: Skyrim - Special Edition",
+        "microsoft_name": "The Elder Scrolls V: Skyrim Special Edition",
+        "baseline_plans": [
+          "pc",
+          "premium",
+          "ultimate"
+        ],
+        "microsoft_plans": [
+          "premium",
+          "ultimate"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "The Evil Within",
+        "microsoft_name": "The Evil Within",
+        "baseline_plans": [
+          "pc",
+          "premium",
+          "ultimate"
+        ],
+        "microsoft_plans": [
+          "premium",
+          "ultimate"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "The Evil Within 2",
+        "microsoft_name": "The Evil Within® 2",
+        "baseline_plans": [
+          "pc",
+          "premium",
+          "ultimate"
+        ],
+        "microsoft_plans": [
+          "premium",
+          "ultimate"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "The Outer Worlds",
+        "microsoft_name": "The Outer Worlds",
+        "baseline_plans": [
+          "pc",
+          "premium",
+          "ultimate"
+        ],
+        "microsoft_plans": [
+          "premium",
+          "ultimate"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "The Settlers: New Allies",
+        "microsoft_name": "The Settlers: New Allies",
+        "baseline_plans": [
+          "pc",
+          "ultimate",
+          "ubisoft_classics"
+        ],
+        "microsoft_plans": [
+          "ultimate",
+          "ubisoft_classics"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Titanfall 2",
+        "microsoft_name": "Titanfall® 2",
+        "baseline_plans": [
+          "pc",
+          "ultimate",
+          "ea_play"
+        ],
+        "microsoft_plans": [
+          "ultimate",
+          "ea_play"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Tom Clancy's Rainbow Six Extraction",
+        "microsoft_name": "Tom Clancy’s Rainbow Six® Extraction",
+        "baseline_plans": [
+          "pc",
+          "ultimate",
+          "ubisoft_classics"
+        ],
+        "microsoft_plans": [
+          "ultimate",
+          "ubisoft_classics"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Tom Clancy's The Division",
+        "microsoft_name": "Tom Clancy's The Division",
+        "baseline_plans": [
+          "pc",
+          "ultimate",
+          "ubisoft_classics"
+        ],
+        "microsoft_plans": [
+          "ultimate",
+          "ubisoft_classics"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "TrackMania Turbo",
+        "microsoft_name": "Trackmania Turbo",
+        "baseline_plans": [
+          "pc",
+          "ultimate",
+          "ubisoft_classics"
+        ],
+        "microsoft_plans": [
+          "ultimate",
+          "ubisoft_classics"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Transference",
+        "microsoft_name": "Transference",
+        "baseline_plans": [
+          "pc",
+          "ultimate",
+          "ubisoft_classics"
+        ],
+        "microsoft_plans": [
+          "ultimate",
+          "ubisoft_classics"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Trials Fusion",
+        "microsoft_name": "Trials Fusion",
+        "baseline_plans": [
+          "pc",
+          "ultimate",
+          "ubisoft_classics"
+        ],
+        "microsoft_plans": [
+          "ultimate",
+          "ubisoft_classics"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Trials Rising",
+        "microsoft_name": "Trials Rising",
+        "baseline_plans": [
+          "pc",
+          "ultimate",
+          "ubisoft_classics"
+        ],
+        "microsoft_plans": [
+          "ultimate",
+          "ubisoft_classics"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Uno",
+        "microsoft_name": "UNO™",
+        "baseline_plans": [
+          "pc",
+          "ultimate",
+          "ubisoft_classics"
+        ],
+        "microsoft_plans": [
+          "ultimate",
+          "ubisoft_classics"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Valiant Hearts: The Great War",
+        "microsoft_name": "Valiant Hearts: The Great War",
+        "baseline_plans": [
+          "pc",
+          "ultimate",
+          "ubisoft_classics"
+        ],
+        "microsoft_plans": [
+          "ultimate",
+          "ubisoft_classics"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Valorant",
+        "microsoft_name": "VALORANT",
+        "baseline_plans": [
+          "essential",
+          "pc",
+          "premium",
+          "ultimate"
+        ],
+        "microsoft_plans": [
+          "essential",
+          "premium",
+          "ultimate"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Wasteland 3",
+        "microsoft_name": "Wasteland 3",
+        "baseline_plans": [
+          "pc",
+          "premium",
+          "ultimate"
+        ],
+        "microsoft_plans": [
+          "premium",
+          "ultimate"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Wolfenstein II: The New Colossus",
+        "microsoft_name": "Wolfenstein® II: The New Colossus™",
+        "baseline_plans": [
+          "pc",
+          "premium",
+          "ultimate"
+        ],
+        "microsoft_plans": [
+          "premium",
+          "ultimate"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Wolfenstein: The New Order",
+        "microsoft_name": "Wolfenstein: The New Order",
+        "baseline_plans": [
+          "pc",
+          "premium",
+          "ultimate"
+        ],
+        "microsoft_plans": [
+          "premium",
+          "ultimate"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Wolfenstein: The Old Blood",
+        "microsoft_name": "Wolfenstein: The Old Blood",
+        "baseline_plans": [
+          "pc",
+          "premium",
+          "ultimate"
+        ],
+        "microsoft_plans": [
+          "premium",
+          "ultimate"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Wolfenstein: Youngblood",
+        "microsoft_name": "Wolfenstein: Youngblood",
+        "baseline_plans": [
+          "pc",
+          "premium",
+          "ultimate"
+        ],
+        "microsoft_plans": [
+          "premium",
+          "ultimate"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Zombi",
+        "microsoft_name": "ZOMBI",
+        "baseline_plans": [
+          "pc",
+          "ultimate",
+          "ubisoft_classics"
+        ],
+        "microsoft_plans": [
+          "ultimate",
+          "ubisoft_classics"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      }
+    ],
+    "ea_play": [
+      {
+        "baseline_name": "Battlefield 2042",
+        "microsoft_name": "Battlefield™ 2042",
+        "baseline_plans": [
+          "pc",
+          "ultimate",
+          "ea_play"
+        ],
+        "microsoft_plans": [
+          "pc",
+          "ultimate"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Dragon Age II",
+        "microsoft_name": "Dragon Age™ II",
+        "baseline_plans": [
+          "pc",
+          "ultimate",
+          "ea_play"
+        ],
+        "microsoft_plans": [
+          "pc",
+          "ultimate"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "It Takes Two",
+        "microsoft_name": "It Takes Two",
+        "baseline_plans": [
+          "pc",
+          "ultimate",
+          "ea_play"
+        ],
+        "microsoft_plans": [
+          "pc",
+          "ultimate"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Madden NFL 25",
+        "microsoft_name": "Madden NFL 25",
+        "baseline_plans": [
+          "pc",
+          "ultimate",
+          "ea_play"
+        ],
+        "microsoft_plans": [
+          "pc",
+          "ultimate"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Mass Effect",
+        "microsoft_name": "Mass Effect",
+        "baseline_plans": [
+          "pc",
+          "premium",
+          "ultimate",
+          "ea_play"
+        ],
+        "microsoft_plans": [
+          "pc",
+          "premium",
+          "ultimate"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "The Bard's Tale Trilogy",
+        "microsoft_name": "The Bard's Tale Trilogy",
+        "baseline_plans": [
+          "essential",
+          "pc",
+          "premium",
+          "ultimate",
+          "ea_play"
+        ],
+        "microsoft_plans": [
+          "essential",
+          "pc",
+          "premium",
+          "ultimate"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Wild Hearts",
+        "microsoft_name": "WILD HEARTS™",
+        "baseline_plans": [
+          "pc",
+          "ultimate",
+          "ea_play"
+        ],
+        "microsoft_plans": [
+          "pc",
+          "ultimate"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      }
+    ],
+    "ubisoft_classics": [
+      {
+        "baseline_name": "Anno 1800",
+        "microsoft_name": "Anno 1800™",
+        "baseline_plans": [
+          "pc",
+          "premium",
+          "ultimate",
+          "ubisoft_classics"
+        ],
+        "microsoft_plans": [
+          "pc",
+          "premium",
+          "ultimate"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "Far Cry 6",
+        "microsoft_name": "Far Cry® 6",
+        "baseline_plans": [
+          "pc",
+          "premium",
+          "ultimate",
+          "ubisoft_classics"
+        ],
+        "microsoft_plans": [
+          "pc",
+          "premium",
+          "ultimate"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "The Crew: Motorfest",
+        "microsoft_name": "The Crew Motorfest",
+        "baseline_plans": [
+          "pc",
+          "ultimate",
+          "ubisoft_classics"
+        ],
+        "microsoft_plans": [
+          "pc",
+          "ultimate"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      },
+      {
+        "baseline_name": "The Rogue Prince of Persia",
+        "microsoft_name": "The Rogue Prince of Persia™",
+        "baseline_plans": [
+          "pc",
+          "ultimate",
+          "ubisoft_classics"
+        ],
+        "microsoft_plans": [
+          "pc",
+          "ultimate"
+        ],
+        "product_id": null,
+        "platforms": [],
+        "product_type": null,
+        "is_ea_play": false,
+        "pass_derived_plans": [],
+        "pass_dates": {}
+      }
+    ]
+  }
 }
