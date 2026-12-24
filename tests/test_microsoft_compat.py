@@ -20,7 +20,7 @@ class MicrosoftCompatTests(unittest.TestCase):
         snapshot = {
             "market": "US", "language": "en-US", "updated_at": "2026-12-24T00:00:00+00:00",
             "service_counts": counts,
-            "products": {"PID1": {"ProductTitle": "Test Game", "AvailablePlatforms": ["PC"], "OriginalReleaseDate": "2025-01-02T00:00:00Z"}},
+            "products": {"PID1": {"ProductTitle": "Test Game", "ProductDescriptionShort": "Microsoft verified product description", "ProductType": "Game", "AvailablePlatforms": ["PC"], "OriginalReleaseDate": "2025-01-02T00:00:00Z"}},
             "games": [{"product_id": "PID1", "name": "Test Game", "plans": ["essential", "pc", "premium", "ultimate"], "new_plans": [], "leaving_plans": [], "new_plan_order": {}, "leaving_plan_order": {}}],
             "upcoming_games": [],
         }
@@ -28,7 +28,7 @@ class MicrosoftCompatTests(unittest.TestCase):
             "source": "Previous published catalogue", "updated_at": "2026-12-22",
             "service_counts": counts,
             "games": [{
-                "name": "Test Game", "url": "https://gamescriptions.com/game/123",
+                "name": "Test Game", "year": 2025, "url": "https://gamescriptions.com/game/123",
                 "plans": ["essential", "pc", "premium", "ultimate"],
                 "description": "Previously curated description",
                 "plan_added_dates": {"ultimate": "Dec 1, 2025"},
