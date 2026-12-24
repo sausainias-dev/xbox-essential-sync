@@ -108,6 +108,41 @@ def patch_upcoming(path: Path) -> None:
     path.write_text(text, encoding="utf-8")
 
 
+def patch_custom_js(path: Path) -> None:
+    text = path.read_text(encoding="utf-8")
+    pattern = r"const endpoint\s*=\s*'https://raw[.]githubusercontent[.]com/sausainias-dev/xbox-essential-sync/main/xbox-essential[.]json[^']*'\s*;"
+    replacement = "const endpoint = new URL('xbox-essential.json', window.subliAssetBase || window.location.href).href;"
+    text = replace_one(text, pattern, replacement, "custom.js catalogue refresh endpoint")
+    if "raw.githubusercontent.com/sausainias-dev/xbox-essential-sync/main/xbox-essential.json" in text:
+        raise RuntimeError("External GitHub catalogue refresh URL remains in custom.js.")
+    path.write_text(text, encoding="utf-8")
+
+
+def patch_theme_templates(theme_dir: Path) -> None:
+    for path in theme_dir.rglob("*.njk"):
+        text = path.read_text(encoding="utf-8")
+        original = text
+        text = re.sub(
+            r'data-feed-url="https://raw[.]githubusercontent[.]com/sausainias-dev/xbox-essential-sync/main/upcoming-game-pass-games[.]json[^"]*"',
+            'data-feed-url="{{ \\'upcoming-game-pass-games.json\\' | assetUrl }}"',
+            text,
+        )
+        text = re.sub(
+            r'data-live-url="https://raw[.]githubusercontent[.]com/sausainias-dev/xbox-essential-sync/main/xbox-essential[.]json[^"]*"',
+            'data-live-url="{{ \\'xbox-essential.json\\' | assetUrl }}"',
+            text,
+        )
+        text = re.sub(
+            r'\\s*\\{% if _usesXboxFeed %\\}\\s*<link rel="preconnect" href="https://sausainias-dev[.]github[.]io" crossorigin\\s*/>\\s*\\{% endif %\\}',
+            '',
+            text,
+        )
+        if "raw.githubusercontent.com/sausainias-dev/xbox-essential-sync" in text:
+            raise RuntimeError(f"External GitHub data URL remains in SellAuth template: {path}")
+        if text != original:
+            path.write_text(text, encoding="utf-8")
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--theme-dir", required=True, type=Path)
@@ -147,6 +182,16 @@ def main() -> None:
     patch_core(assets / "xbox-catalogue-core.js")
     patch_upcoming(assets / "upcoming-game-pass-games.js")
     patch_upcoming(assets / "upcoming-game-pass-games-lt.js")
+    patch_custom_js(assets / "custom.js")
+    patch_theme_templates(theme_dir)
+
+    # Final hard gate: all browser catalogue feeds must resolve to theme assets.
+    for source in list(theme_dir.rglob("*.js")) + list(theme_dir.rglob("*.njk")):
+        body = source.read_text(encoding="utf-8")
+        if "raw.githubusercontent.com/sausainias-dev/xbox-essential-sync" in body:
+            raise RuntimeError(f"External GitHub catalogue URL remains in SellAuth theme: {source}")
+        if "sausainias-dev.github.io/xbox-essential-sync" in body:
+            raise RuntimeError(f"External GitHub Pages catalogue URL remains in SellAuth theme: {source}")
 
     manifest = {
         "schema_version": 1,
