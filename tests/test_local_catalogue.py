@@ -134,8 +134,10 @@ class LocalCatalogueTests(unittest.TestCase):
                 "manual": {"reviewed": True},
             }
             stats = validate_local_database(db)
-            self.assertEqual(stats["dlc_records"], 1)
+            self.assertEqual(stats["dlc_records"], 4)
             self.assertEqual(stats["game_records"], 1)
+            self.assertIn("dlc:dishonored-death-of-the-outsider-2017", db["dlc"])
+            self.assertIn("dlc-1", db["dlc"])
 
     def test_empty_snapshot_is_refused_without_deleting_local_records(self):
         previous = self.make_catalogue([self.game("AAAA1111AAAA", "Example Game")])
