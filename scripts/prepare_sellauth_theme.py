@@ -72,15 +72,17 @@ def patch_core(core_path: Path) -> None:
 
     # The previously preferred GitHub Pages date index is removed. The theme's
     # local historical date index remains the only browser data source.
-    text = re.sub(
-        r"  const addedDatesPromise = requestJson\(\n    'https://sausainias-dev\\.github\\.io/xbox-essential-sync/xbox-essential-added-dates\\.json[^']*',\n    \{ cache: 'no-cache' \},\n    9000\n  \)\.catch\(\(\) => \{\n    if \(!catalogueAssetBase\) return \{ games: \{\} \};\n    return requestJson\(\n      catalogueAssetBase \+ 'xbox-catalogue-added-dates\\.json[^']*',\n      \{ cache: 'no-cache' \},\n      9000\n    \)\.catch\(\(\) => \(\{ games: \{\} \}\)\);\n  \}\);",
+    start = text.find("  const addedDatesPromise = requestJson(")
+    end = text.find("\n\n  function mergeVerifiedAddedDates", start)
+    if start < 0 or end < 0:
+        raise RuntimeError("Could not locate the added-dates block in the catalogue core.")
+    replacement = (
         "  const addedDatesPromise = catalogueAssetBase\n"
         "    ? requestJson(new URL('xbox-catalogue-added-dates.json', catalogueAssetBase).href, { cache: 'force-cache' }, 9000)\n"
         "        .catch(() => ({ games: {} }))\n"
-        "    : Promise.resolve({ games: {} });",
-        text,
-        count=1,
+        "    : Promise.resolve({ games: {} });"
     )
+    text = text[:start] + replacement + text[end:]
     if "sausainias-dev.github.io/xbox-essential-sync/xbox-essential-added-dates.json" in text:
         raise RuntimeError("External GitHub Pages data URL remains in catalogue core.")
     if "raw.githubusercontent.com/sausainias-dev/xbox-essential-sync/main/xbox-essential.json" in text:
