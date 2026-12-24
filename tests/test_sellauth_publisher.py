@@ -113,6 +113,10 @@ class SellAuthPublisherTests(unittest.TestCase):
             (theme / "layouts" / "master.njk").write_text("theme layout", encoding="utf-8")
             (assets / "keep-existing.css").write_text("body{}", encoding="utf-8")
             (assets / "xbox-catalogue-core.js").write_text(self.make_core(), encoding="utf-8")
+            (assets / "custom.js").write_text(
+                "const endpoint = 'https://raw.githubusercontent.com/sausainias-dev/xbox-essential-sync/main/xbox-essential.json?v=old';",
+                encoding="utf-8",
+            )
             for name in ("upcoming-game-pass-games.js", "upcoming-game-pass-games-lt.js"):
                 (assets / name).write_text(self.make_upcoming(), encoding="utf-8")
 
