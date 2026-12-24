@@ -62,7 +62,7 @@ class MicrosoftProductionPipelineTests(unittest.TestCase):
         self.assertEqual(result["game_count"], 1)
         self.assertEqual(catalog["source"], "Microsoft Xbox Game Pass public catalog")
         self.assertIn("www.xbox.com", catalog["games"][0]["url"])
-        self.assertEqual(catalog["games"][0]["description"], "Previously curated description.")
+        self.assertEqual(catalog["games"][0]["description"], "Microsoft verified product description")
         self.assertEqual(catalog["games"][0]["plan_added_dates"], {})
         self.assertEqual(build_added_dates_index(catalog)["games"], {})
 
