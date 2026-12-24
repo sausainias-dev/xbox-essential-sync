@@ -17,6 +17,8 @@ from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import unquote, urlparse
 
+from catalogue_helpers import PLAN_ORDER
+
 ROOT = Path(__file__).resolve().parent
 DEFAULT_DB_PATH = ROOT / "data" / "catalogue.local.json"
 
@@ -404,6 +406,7 @@ def merge_local_catalogue(
 
     used: set[str] = set()
     active_rows: list[dict] = []
+    active_dlc_keys: set[str] = set()
     new_count = 0
 
     for fresh in fresh_games:
@@ -412,6 +415,42 @@ def merge_local_catalogue(
         pid = product_id_from_game(fresh)
         if not pid:
             raise RuntimeError(f"Microsoft game has no stable product ID: {fresh.get('name')!r}")
+
+        dlc_key = dlc_alias_lookup.get(_dlc_alias_key(fresh.get("name")))
+        if dlc_key:
+            dlc_record = db["dlc"][dlc_key]
+            product_ids = dlc_record.setdefault("microsoft_product_ids", [])
+            if pid not in product_ids:
+                product_ids.append(pid)
+            old_dlc_availability = dlc_record.get("availability")
+            first_dlc_seen = (
+                old_dlc_availability.get("first_imported_at")
+                if isinstance(old_dlc_availability, dict) else None
+            ) or timestamp
+            dlc_record["availability"] = {
+                "status": "active",
+                "is_current": True,
+                "plans": list(fresh.get("plans") or []),
+                "first_imported_at": first_dlc_seen,
+                "last_seen_at": timestamp,
+                "last_sync_source": "Microsoft Xbox Game Pass public catalog",
+            }
+            dlc_record["microsoft"] = {
+                field: copy.deepcopy(fresh[field])
+                for field in (
+                    "product_id", "source_product_ids", "name", "url",
+                    "plans", "new_plans", "leaving_plans",
+                    "plan_added_dates", "leaving_dates",
+                    "release_date", "year", "developer", "publisher",
+                    "genres", "platforms",
+                )
+                if field in fresh
+            }
+            dlc_record["entity_type"] = "dlc"
+            dlc_record["is_game"] = False
+            dlc_record["is_dlc"] = True
+            active_dlc_keys.add(dlc_key)
+            continue
 
         key = pid
         old_key = key if key in records else None
@@ -455,6 +494,22 @@ def merge_local_catalogue(
         used.add(record_key)
         active_rows.append(merged)
 
+    # DLC is retained separately and only marked inactive when Microsoft no longer
+    # lists it. Its editorial metadata and playtime are never removed.
+    for dlc_key, dlc_record in db["dlc"].items():
+        if not isinstance(dlc_record, dict):
+            continue
+        availability = dlc_record.get("availability")
+        if dlc_key in active_dlc_keys:
+            continue
+        if isinstance(availability, dict) and availability.get("is_current"):
+            availability.update({
+                "status": "not_currently_in_game_pass",
+                "is_current": False,
+                "last_known_plans": list(availability.get("plans") or []),
+                "removed_from_current_feed_at": timestamp,
+            })
+
     current_keys = set(used)
     removed_count = 0
     for key, record in list(records.items()):
@@ -492,12 +547,53 @@ def merge_local_catalogue(
 
     site_view = copy.deepcopy(fresh_catalog)
     site_view["games"] = active_rows
+
+    # Recalculate storefront counts after explicit DLC rows are excluded.
+    site_counts = {
+        plan: sum(plan in (game.get("plans") or []) for game in active_rows)
+        for plan in PLAN_ORDER
+    }
+    site_genre_counts = {}
+    for plan in PLAN_ORDER:
+        values: dict[str, int] = {}
+        for game in active_rows:
+            if plan not in (game.get("plans") or []):
+                continue
+            for genre in game.get("genres") or []:
+                values[genre] = values.get(genre, 0) + 1
+        site_genre_counts[plan] = dict(sorted(values.items(), key=lambda item: (-item[1], item[0].casefold())))
+    site_view["service_counts"] = site_counts
+    site_view["genre_counts"] = site_genre_counts
+
+    ultimate_page = (site_view.get("service_pages") or {}).get("ultimate")
+    if isinstance(ultimate_page, dict):
+        ultimate_games = [game for game in active_rows if "ultimate" in (game.get("plans") or [])]
+        ultimate_page["available_count"] = site_counts["ultimate"]
+        ultimate_page["genre_counts"] = site_genre_counts["ultimate"]
+        ultimate_page["available_games"] = [
+            {"name": game.get("name", ""), **({"year": game["year"]} if game.get("year") else {})}
+            for game in ultimate_games
+        ]
+        ultimate_page["new_releases"] = [
+            {"name": game.get("name", ""), **({"year": game["year"]} if game.get("year") else {}),
+             "date_label": (game.get("plan_added_dates") or {}).get("ultimate", ""), "date_type": "added"}
+            for game in active_rows if "ultimate" in (game.get("new_plans") or [])
+        ]
+        ultimate_page["leaving_soon"] = [
+            {"name": game.get("name", ""), **({"year": game["year"]} if game.get("year") else {}),
+             "date_label": (game.get("leaving_dates") or {}).get("ultimate", ""), "date_type": "leaves"}
+            for game in active_rows if "ultimate" in (game.get("leaving_plans") or [])
+        ]
+
     site_view["game_count_unique"] = len(active_rows)
     site_view["local_catalogue"] = {
         "source": "Subli.one persistent local catalogue",
         "generated_at": timestamp,
         "record_count": len(records),
         "active_count": len(active_rows),
+        "dlc_record_count": len(db["dlc"]),
+        "active_dlc_count": len(active_dlc_keys),
+        "non_game_product_count": len(db.get("non_game_products") or {}),
         "retained_unavailable_count": sum(
             1 for value in records.values()
             if isinstance(value, dict) and not (value.get("availability") or {}).get("is_current")
