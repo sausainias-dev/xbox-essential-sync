@@ -1,9 +1,13 @@
 {
   "source": "Microsoft Xbox Game Pass public catalog",
-  "updated_at": "2026-12-24T21:35:30.997929+00:00",
+  "updated_at": "2026-12-24T23:45:39.232293+00:00",
   "count": 13,
   "games": [
     {
+      "product_id": "9NCSJFWKWCDV",
+      "source_product_ids": [
+        "9NCSJFWKWCDV"
+      ],
       "name": "Alien Deathstorm",
       "plan_added_dates": {},
       "leaving_dates": {},
@@ -46,6 +50,10 @@
       "availability_date_type": "tbd"
     },
     {
+      "product_id": "9NQPJ4M6SMDF",
+      "source_product_ids": [
+        "9NQPJ4M6SMDF"
+      ],
       "name": "Armatus",
       "plan_added_dates": {
         "pc": "Jan 7, 2027",
@@ -102,6 +110,10 @@
       "availability_date_type": "arrives"
     },
     {
+      "product_id": "9PMN4DGRT1LN",
+      "source_product_ids": [
+        "9PMN4DGRT1LN"
+      ],
       "name": "Fable",
       "plan_added_dates": {
         "pc": "Feb 23, 2027",
@@ -162,6 +174,10 @@
       "availability_date_type": "arrives"
     },
     {
+      "product_id": "9NX56NK9S550",
+      "source_product_ids": [
+        "9NX56NK9S550"
+      ],
       "name": "JOIN US",
       "plan_added_dates": {},
       "leaving_dates": {},
@@ -213,6 +229,10 @@
       "availability_date_type": "tbd"
     },
     {
+      "product_id": "9N5NPMGBPCCR",
+      "source_product_ids": [
+        "9N5NPMGBPCCR"
+      ],
       "name": "Nubby's Number Factory",
       "plan_added_dates": {
         "pc": "Jan 14, 2027",
@@ -273,6 +293,10 @@
       "availability_date_type": "arrives"
     },
     {
+      "product_id": "9N40DK5N4LD4",
+      "source_product_ids": [
+        "9N40DK5N4LD4"
+      ],
       "name": "Persona 4 Revival",
       "plan_added_dates": {
         "pc": "Feb 18, 2027",
@@ -321,6 +345,10 @@
       "availability_date_type": "arrives"
     },
     {
+      "product_id": "9N6H2WJRZF39",
+      "source_product_ids": [
+        "9N6H2WJRZF39"
+      ],
       "name": "Persona 6",
       "plan_added_dates": {},
       "leaving_dates": {},
@@ -360,6 +388,10 @@
       "availability_date_type": "tbd"
     },
     {
+      "product_id": "9PHJCLJPZWX4",
+      "source_product_ids": [
+        "9PHJCLJPZWX4"
+      ],
       "name": "Spyro: A Realm Beyond™",
       "plan_added_dates": {
         "pc": "Apr 2, 2027",
@@ -411,6 +443,10 @@
       "availability_date_type": "arrives"
     },
     {
+      "product_id": "9P8XK6X57GBF",
+      "source_product_ids": [
+        "9P8XK6X57GBF"
+      ],
       "name": "STRANGER THAN HEAVEN",
       "plan_added_dates": {
         "ultimate": "Jan 15, 2027"
@@ -459,6 +495,10 @@
       "availability_date_type": "arrives"
     },
     {
+      "product_id": "9MSR3D5MXXTK",
+      "source_product_ids": [
+        "9MSR3D5MXXTK"
+      ],
       "name": "The Expanse: Osiris Reborn",
       "plan_added_dates": {},
       "leaving_dates": {},
@@ -489,9 +529,9 @@
         "Role playing"
       ],
       "platforms": [
+        "PC (Microsoft Windows)",
         "Xbox One",
-        "Xbox Series X|S",
-        "PC (Microsoft Windows)"
+        "Xbox Series X|S"
       ],
       "plan_added_date_sources": {},
       "plan_added_date_precision": {},
@@ -510,6 +550,11 @@
       "availability_date_type": "tbd"
     },
     {
+      "product_id": "9NW6JK0ZC9J6",
+      "source_product_ids": [
+        "9NW6JK0ZC9J6",
+        "9NVSNWWJCJZV"
+      ],
       "name": "Tropico 7",
       "plan_added_dates": {
         "pc": "Jan 28, 2027",
@@ -573,6 +618,10 @@
       "availability_date_type": "arrives"
     },
     {
+      "product_id": "9P54Q8W3TF4W",
+      "source_product_ids": [
+        "9P54Q8W3TF4W"
+      ],
       "name": "Witchbrook",
       "plan_added_dates": {
         "pc": "Jan 28, 2027",
@@ -629,6 +678,10 @@
       "availability_date_type": "arrives"
     },
     {
+      "product_id": "9NFW93G1GFXG",
+      "source_product_ids": [
+        "9NFW93G1GFXG"
+      ],
       "name": "Wo Long 2: Wings of Ember",
       "plan_added_dates": {
         "pc": "Mar 4, 2027",
@@ -682,5 +735,9 @@
       "availability_date": "Mar 4, 2027",
       "availability_date_type": "arrives"
     }
-  ]
+  ],
+  "local_classification": {
+    "excluded_dlc_count": 0,
+    "source": "Subli.one local DLC registry"
+  }
 }
