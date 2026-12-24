@@ -11,7 +11,7 @@ PLAN_ORDER = ("essential", "pc", "premium", "ultimate", "ea_play", "ubisoft_clas
 
 
 def clean(value: str | None) -> str:
-    return re.sub(r"\\s+", " ", value or "").strip()
+    return re.sub(r"\s+", " ", value or "").strip()
 
 
 def normalize_history_title(value: str) -> str:
@@ -27,10 +27,10 @@ def normalize_history_title(value: str) -> str:
 def short_description(text: str) -> str:
     """Keep up to three concise sentences from a trusted source description."""
     text = clean(text)
-    text = re.sub(r"\\s*(Read More|Game Trailer|Share Game)\\s*$", "", text, flags=re.I)
+    text = re.sub(r"\s*(Read More|Game Trailer|Share Game)\s*$", "", text, flags=re.I)
     if not text:
         return ""
-    sentences = re.split(r"(?<=[.!?])\\s+", text)
+    sentences = re.split(r"(?<=[.!?])\s+", text)
     chosen = " ".join(sentences[:3]).strip()
     if len(chosen) > 480:
         chosen = chosen[:477].rsplit(" ", 1)[0] + "..."
