@@ -1,40 +1,40 @@
 # Microsoft catalog shadow comparison
 
 - Baseline: **GameScriptions** (2026-12-22T22:42:21.527069+00:00)
-- Candidate: **Microsoft Xbox Game Pass public catalog** (2026-12-24T01:32:36.559865+00:00)
-- Unique games: **685 → 913**
+- Candidate: **Microsoft Xbox Game Pass public catalog** (2026-12-24T01:41:04.586760+00:00)
+- Unique games: **685 → 794**
 - Matched normalized titles: **496**
-- Baseline-only / candidate-only: **188 / 309**
+- Baseline-only / candidate-only: **188 / 298**
 
 ## Service counts
 
 | Plan | Baseline | Microsoft | Delta |
 |---|---:|---:|---:|
-| essential | 109 | 132 | +23 |
+| essential | 109 | 118 | +9 |
 | pc | 606 | 578 | -28 |
-| premium | 458 | 570 | +112 |
-| ultimate | 684 | 913 | +229 |
-| ea_play | 98 | 188 | +90 |
-| ubisoft_classics | 64 | 64 | +0 |
+| premium | 458 | 520 | +62 |
+| ultimate | 684 | 794 | +110 |
+| ea_play | 98 | 153 | +55 |
+| ubisoft_classics | 64 | 63 | -1 |
 
 ## Membership and upcoming
 
-- Plan membership mismatches: {'pc': 90, 'ubisoft_classics': 28, 'ea_play': 3, 'premium': 1}
-- Upcoming titles: **63 → 65**
+- Plan membership mismatches: {'pc': 72, 'ubisoft_classics': 7, 'ea_play': 3}
+- Upcoming titles: **63 → 64**
 - Matched upcoming titles: **63**
 
 ## Metadata coverage
 
 | Field | Filled |
 |---|---:|
-| description | 913 / 913 |
-| cover_url | 913 / 913 |
-| screenshot_urls | 906 / 913 |
-| genres | 913 / 913 |
-| game_modes | 494 / 913 |
-| game_style | 479 / 913 |
-| playtime_hours | 434 / 913 |
-| community_rating | 249 / 913 |
+| description | 794 / 794 |
+| cover_url | 794 / 794 |
+| screenshot_urls | 789 / 794 |
+| genres | 794 / 794 |
+| game_modes | 493 / 794 |
+| game_style | 478 / 794 |
+| playtime_hours | 433 / 794 |
+| community_rating | 248 / 794 |
 
 ## Cutover status
 
@@ -96,7 +96,6 @@ Baseline is last successful GameScriptions snapshot, not a live scrape: GitHub A
 - Call of Duty®: Warzone™
 - Call of Duty®: WWII (Windows)
 - Call of the Wild: The Angler™
-- Cities: Skylines - Windows 10 Edition
 - Cities: Skylines - Xbox One Edition
 - Cities: Skylines II - PC Edition
 - Command & Conquer™ Remastered Collection
@@ -151,7 +150,6 @@ Baseline is last successful GameScriptions snapshot, not a live scrape: GitHub A
 - EA SPORTS™ PGA TOUR™
 - EA SPORTS™ WRC
 - Elite Dangerous Standard Edition
-- Enlisted Xbox One
 - Fallout
 - Fallout 3: Game of the Year Edition
 - Fallout 76 (PC)
@@ -164,6 +162,8 @@ Baseline is last successful GameScriptions snapshot, not a live scrape: GitHub A
 - Farming Simulator 25 (PC)
 - Feeding Frenzy 2
 - FOR HONOR - Standard Edition
+- FOR HONOR : MARCHING FIRE EDITION
+- For Honor Standard
 
 ## Baseline-only titles (first 120)
 
