@@ -50,7 +50,7 @@ DATE_MAP_FIELDS = {
 }
 
 LOCAL_ENRICHMENT_FIELDS = {
-    "description", "localized_descriptions", "locales",
+    "localized_descriptions", "locales",
     "playtime_category", "playtime_hours", "playtime",
     "main_story_hours", "main_story_with_extras_hours",
     "completionist_hours", "completion_100_hours",
