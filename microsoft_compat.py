@@ -20,8 +20,7 @@ PRESERVED_FIELDS = (
     "trailer_url", "gameplay_url", "playtime_category", "playtime_hours",
     "community_rating", "community_sentiment", "community_rating_count",
     "community_total", "community_status_counts", "release_date", "developer",
-    "publisher", "description", "year", "plan_added_dates", "plan_added_date_sources",
-    "plan_added_date_precision", "plan_added_date_platforms",
+    "publisher", "description", "year",
 )
 
 def title_key(value: str) -> str:
