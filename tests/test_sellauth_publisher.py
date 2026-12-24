@@ -86,8 +86,10 @@ const grid = root.querySelector('[data-upcoming-grid]');
             )
             PREPARE.patch_theme_templates(root)
             result = snippet.read_text(encoding="utf-8")
-            self.assertIn("data-feed-url=\\"{{ 'upcoming-game-pass-games.json' | assetUrl }}\\"", result)
-            self.assertIn("data-live-url=\\"{{ 'xbox-essential.json' | assetUrl }}\\"", result)
+            expected_feed = 'data-feed-url="' + "{{ 'upcoming-game-pass-games.json' | assetUrl }}" + '"'
+            expected_live = 'data-live-url="' + "{{ 'xbox-essential.json' | assetUrl }}" + '"'
+            self.assertIn(expected_feed, result)
+            self.assertIn(expected_live, result)
             self.assertNotIn("raw.githubusercontent.com", result)
             self.assertNotIn("sausainias-dev.github.io", result)
 
