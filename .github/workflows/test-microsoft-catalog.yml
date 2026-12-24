@@ -26,4 +26,4 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
       - name: Run Microsoft adapter unit tests
-        run: python -m unittest tests.test_microsoft_catalog -v
+        run: python -m unittest tests.test_microsoft_catalog tests.test_microsoft_compat -v
