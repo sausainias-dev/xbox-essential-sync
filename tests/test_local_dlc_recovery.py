@@ -96,6 +96,33 @@ class LocalDlcRecoveryTests(unittest.TestCase):
             self.assertEqual(dlc["base_game_id"], None)
             self.assertEqual(result["explicit_dlc_rows_imported"], 2)
 
+    def test_sell_auth_interface_locales_are_imported_once_without_overwrite(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            theme = root / "theme"
+            locales = theme / "locales"
+            editorial = root / "editorial"
+            locales.mkdir(parents=True)
+            editorial.mkdir()
+            for locale, content in (
+                ("lt", {"hello": "Labas"}),
+                ("en", {"hello": "Hello"}),
+                ("de", {"hello": "Hallo"}),
+            ):
+                self.write_json(locales / f"{locale}.json", content)
+
+            first = IMPORTER.import_theme_locales(theme, editorial)
+            self.assertEqual(len(first["imported"]), 3)
+            self.assertEqual(json.loads((editorial / "locales" / "lt.json").read_text())["hello"], "Labas")
+
+            (editorial / "locales" / "lt.json").write_text(
+                json.dumps({"hello": "Manually edited"}),
+                encoding="utf-8",
+            )
+            second = IMPORTER.import_theme_locales(theme, editorial)
+            self.assertEqual(second["imported"], [])
+            self.assertEqual(json.loads((editorial / "locales" / "lt.json").read_text())["hello"], "Manually edited")
+
     def test_only_explicit_is_dlc_true_rows_are_classified(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)
