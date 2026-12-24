@@ -53,93 +53,96 @@ def validate_candidate(candidate, upcoming, baseline):
 
 
 def build_product_identity_audit(snapshot):
-    """Report SKU relationships using Microsoft's product identity fields."""
-    from collections import defaultdict
-    from sync import normalize_history_title
+    """Report raw Microsoft SKUs and the canonical groups used by the site."""
+    raw_products = snapshot.get("raw_products", snapshot.get("products", {}))
+    raw_membership = snapshot.get("raw_membership", {})
+    product_to_canonical = snapshot.get("product_to_canonical", {})
+    identity_groups = snapshot.get("identity_groups", [])
 
-    memberships = {
-        game["product_id"]: set(game.get("plans", []))
-        for game in snapshot.get("games", [])
-    }
-    by_title = defaultdict(list)
-    by_xbox_id = defaultdict(list)
-    by_xcloud_id = defaultdict(list)
-    by_identity = defaultdict(list)
-    products = snapshot.get("products", {})
+    def duplicate_groups(key_fn):
+        groups = {}
+        for product_id, product in raw_products.items():
+            key = key_fn(product_id, product)
+            if not key:
+                continue
+            groups.setdefault(key, []).append(product_id)
+        result = []
+        for key, ids in groups.items():
+            if len(ids) < 2:
+                continue
+            result.append({
+                "key": key,
+                "titles": [
+                    raw_products[pid].get("ProductTitle") or raw_products[pid].get("StoreTitle")
+                    for pid in ids
+                ],
+                "product_ids": ids,
+                "platforms": [raw_products[pid].get("AvailablePlatforms", []) for pid in ids],
+                "plans": [raw_membership.get(pid, []) for pid in ids],
+                "xbox_title_ids": [raw_products[pid].get("XboxTitleId") for pid in ids],
+                "xcloud_title_ids": [raw_products[pid].get("XCloudTitleId") for pid in ids],
+            })
+        return result
 
-    for product_id, product in products.items():
-        title = product.get("ProductTitle") or product.get("StoreTitle") or ""
-        title_key = normalize_history_title(title)
-        xbox_id = product.get("XboxTitleId")
-        xcloud_id = product.get("XCloudTitleId")
-        record = {
-            "product_id": product_id,
-            "title": title,
-            "title_key": title_key,
-            "xbox_title_id": xbox_id,
-            "xcloud_title_id": xcloud_id,
-            "platforms": product.get("AvailablePlatforms", []),
-            "product_type": product.get("ProductType"),
-            "plans": sorted(memberships.get(product_id, set())),
-            "pass_metadata": product.get("PassMetadataByPassProductId", {}),
-        }
-        if title_key:
-            by_title[title_key].append(record)
-        if xbox_id:
-            by_xbox_id[str(xbox_id)].append(record)
-        if xcloud_id:
-            by_xcloud_id[str(xcloud_id)].append(record)
-        identity = (
-            "xbox:" + str(xbox_id) if xbox_id
-            else "xcloud:" + str(xcloud_id) if xcloud_id
-            else "name:" + title_key
-        )
-        by_identity[identity].append(record)
-
-    grouped_counts = {
+    canonical_counts = {
         plan: sum(
-            any(plan in record["plans"] for record in group)
-            for group in by_identity.values()
+            plan in game.get("plans", [])
+            for game in snapshot.get("games", [])
         )
         for plan in ("essential", "pc", "premium", "ultimate", "ea_play", "ubisoft_classics")
     }
-
-    def duplicate_groups(mapping):
-        return [
-            {
-                "key": key,
-                "titles": [record["title"] for record in values],
-                "product_ids": [record["product_id"] for record in values],
-                "platforms": [record["platforms"] for record in values],
-                "plans": [record["plans"] for record in values],
-                "xbox_title_ids": [record["xbox_title_id"] for record in values],
-                "xcloud_title_ids": [record["xcloud_title_id"] for record in values],
-            }
-            for key, values in mapping.items() if len(values) > 1
-        ]
-
+    canonical_groups = [
+        {
+            "canonical_product_id": next(
+                (pid for pid, canonical in product_to_canonical.items() if canonical == group[0]),
+                group[0],
+            ),
+            "product_ids": group,
+            "titles": [
+                raw_products[pid].get("ProductTitle") or raw_products[pid].get("StoreTitle")
+                for pid in group if pid in raw_products
+            ],
+            "platforms": [
+                raw_products[pid].get("AvailablePlatforms", [])
+                for pid in group if pid in raw_products
+            ],
+            "plans": sorted({
+                plan for pid in group for plan in raw_membership.get(pid, [])
+            }),
+        }
+        for group in identity_groups if len(group) > 1
+    ]
     return {
-        "product_count": len(products),
-        "title_group_count": len(by_title),
-        "xbox_title_id_group_count": len(by_xbox_id),
-        "xcloud_title_id_group_count": len(by_xcloud_id),
-        "identity_group_count": len(by_identity),
-        "plan_counts_after_identity_grouping": grouped_counts,
-        "duplicate_normalized_title_groups": duplicate_groups(by_title),
-        "duplicate_xbox_title_id_groups": duplicate_groups(by_xbox_id),
-        "duplicate_xcloud_title_id_groups": duplicate_groups(by_xcloud_id),
-        "products": [
-            {
-                "product_id": product_id,
-                "title": product.get("ProductTitle") or product.get("StoreTitle"),
-                "xbox_title_id": product.get("XboxTitleId"),
-                "xcloud_title_id": product.get("XCloudTitleId"),
-                "platforms": product.get("AvailablePlatforms", []),
-                "plans": sorted(memberships.get(product_id, set())),
-            }
-            for product_id, product in products.items()
-        ],
+        "raw_product_count": len(raw_products),
+        "canonical_game_count": len(snapshot.get("games", [])),
+        "canonical_group_count": len(identity_groups),
+        "raw_product_to_canonical_count": len(product_to_canonical),
+        "plan_counts_after_canonicalization": canonical_counts,
+        "multi_sku_group_count": len(canonical_groups),
+        "multi_sku_groups": canonical_groups,
+        "duplicate_normalized_title_groups": duplicate_groups(
+            lambda product_id, product: _normalised_title_for_audit(
+                product.get("ProductTitle") or product.get("StoreTitle")
+            )
+        ),
+        "duplicate_xbox_title_id_groups": duplicate_groups(
+            lambda product_id, product: str(product.get("XboxTitleId") or "")
+        ),
+        "duplicate_xcloud_title_id_groups": duplicate_groups(
+            lambda product_id, product: str(product.get("XCloudTitleId") or "")
+        ),
     }
+
+
+def _normalised_title_for_audit(value):
+    import unicodedata
+    text = unicodedata.normalize("NFKD", str(value or ""))
+    text = "".join(ch for ch in text if not unicodedata.combining(ch))
+    text = text.casefold().replace("&", " and ")
+    text = re.sub(r"[™®©]", "", text)
+    text = re.sub(r"[^a-z0-9]+", " ", text)
+    return " ".join(text.split())
+
 
 
 def main():
@@ -161,6 +164,9 @@ def main():
     report["market"] = market
     report["language"] = language
     identity_audit = build_product_identity_audit(snapshot)
+    report["microsoft_canonical_plan_counts"] = identity_audit["plan_counts_after_canonicalization"]
+    report["microsoft_multi_sku_group_count"] = identity_audit["multi_sku_group_count"]
+    identity_audit = build_product_identity_audit(snapshot)
     report["microsoft_identity_group_counts"] = identity_audit["plan_counts_after_identity_grouping"]
     report["microsoft_xbox_title_id_duplicate_groups"] = len(identity_audit["duplicate_xbox_title_id_groups"])
     report["microsoft_title_duplicate_groups"] = len(identity_audit["duplicate_normalized_title_groups"])
@@ -174,6 +180,9 @@ def main():
     )
     (OUT / "upcoming-game-pass-games.shadow.html").write_text(
         render_upcoming_html(upcoming), encoding="utf-8"
+    )
+    (OUT / "microsoft-product-identity-audit.json").write_text(
+        json.dumps(identity_audit, ensure_ascii=False, indent=2), encoding="utf-8"
     )
     (OUT / "microsoft-product-identity-audit.json").write_text(
         json.dumps(identity_audit, ensure_ascii=False, indent=2), encoding="utf-8"

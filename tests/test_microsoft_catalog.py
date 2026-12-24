@@ -1,7 +1,7 @@
 import unittest
 from unittest.mock import Mock
 
-from microsoft_catalog import BATCH_SIZE, PLAN_LISTS, SIDE_LISTS, MicrosoftCatalog, MicrosoftCatalogError, PASS_IDS
+from microsoft_catalog import BATCH_SIZE, PLAN_LISTS, SIDE_LISTS, MicrosoftCatalog, MicrosoftCatalogError, PASS_IDS, canonicalize_products
 
 
 class FakeResponse:
@@ -53,6 +53,59 @@ class MicrosoftCatalogTests(unittest.TestCase):
         self.session.post.return_value = FakeResponse({"Products": {"A": {"ProductTitle": "A"}}})
         with self.assertRaisesRegex(MicrosoftCatalogError, "omitted 1 of 2"):
             self.client.get_products(["A", "B"])
+
+
+    def test_canonicalize_groups_same_xbox_title_id_across_platform_skus(self):
+        products = {
+            "CONSOLE": {
+                "ProductTitle": "Game Alpha", "XboxTitleId": "123",
+                "AvailablePlatforms": ["XboxSeriesX"],
+                "PassMetadataByPassProductId": {"PASS": {"EntryDateUTC": "2024-01-01T00:00:00Z"}},
+            },
+            "PC": {
+                "ProductTitle": "Game Alpha for PC", "XboxTitleId": "123",
+                "AvailablePlatforms": ["PC"],
+                "PassMetadataByPassProductId": {"PASS": {"EntryDateUTC": "2024-02-01T00:00:00Z"}},
+            },
+            "BETA_XBOX": {
+                "ProductTitle": "Game Beta", "XboxTitleId": "456",
+                "AvailablePlatforms": ["XboxSeriesX"],
+            },
+            "BETA_PC": {
+                "ProductTitle": "Game Beta", "XboxTitleId": "789",
+                "AvailablePlatforms": ["PC"],
+            },
+            "SAME_PLATFORM_1": {
+                "ProductTitle": "Game Gamma", "XboxTitleId": "111",
+                "AvailablePlatforms": ["XboxSeriesX"],
+            },
+            "SAME_PLATFORM_2": {
+                "ProductTitle": "Game Gamma", "XboxTitleId": "222",
+                "AvailablePlatforms": ["XboxSeriesX"],
+            },
+            "BASE": {
+                "ProductTitle": "Game Delta", "XCloudTitleId": "SHARED",
+                "AvailablePlatforms": ["XboxSeriesX"],
+            },
+            "ADDON": {
+                "ProductTitle": "Game Delta Expansion", "XCloudTitleId": "SHARED",
+                "AvailablePlatforms": ["XboxSeriesX"],
+            },
+        }
+        merged, mapping, groups = canonicalize_products(products)
+        self.assertEqual(mapping["CONSOLE"], mapping["PC"])
+        self.assertEqual(mapping["BETA_XBOX"], mapping["BETA_PC"])
+        self.assertNotEqual(mapping["SAME_PLATFORM_1"], mapping["SAME_PLATFORM_2"])
+        self.assertNotEqual(mapping["BASE"], mapping["ADDON"])
+        self.assertEqual(len(merged), 5)
+        combined = merged[mapping["CONSOLE"]]
+        self.assertEqual(set(combined["AvailablePlatforms"]), {"XboxSeriesX", "PC"})
+        self.assertEqual(
+            combined["PassMetadataByPassProductId"]["PASS"]["EntryDateUTC"],
+            "2024-01-01T00:00:00Z",
+        )
+        self.assertEqual(set(combined["SourceProductIds"]), {"CONSOLE", "PC"})
+
 
     def test_plan_mappings_cover_six_services(self):
         self.assertEqual(set(PLAN_LISTS), {"ultimate", "pc", "premium", "essential"})
