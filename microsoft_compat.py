@@ -16,11 +16,12 @@ DATE_PASSES = {
     "ubisoft_classics": (PASS_IDS["ubisoft_classics"], PASS_UBISOFT_PC),
 }
 PRESERVED_FIELDS = (
-    "genres", "game_modes", "game_style", "cover_url", "screenshot_urls",
-    "trailer_url", "gameplay_url", "playtime_category", "playtime_hours",
-    "community_rating", "community_sentiment", "community_rating_count",
-    "community_total", "community_status_counts", "release_date", "developer",
-    "publisher", "description", "year",
+    # Editorial/research enrichment not currently exposed by Microsoft's API.
+    # All catalogue identity, membership and core product metadata comes from Microsoft.
+    "game_modes", "game_style", "trailer_url", "gameplay_url",
+    "playtime_category", "playtime_hours", "community_rating",
+    "community_sentiment", "community_rating_count", "community_total",
+    "community_status_counts",
 )
 
 def title_key(value: str) -> str:
@@ -33,11 +34,48 @@ def _index_previous(items):
             result[title_key(str(item["name"]))].append(item)
     return result
 
-def _match_previous(item, index, used):
+def _match_previous(item, index, used, product=None):
+    """Reuse research metadata only for an unambiguous same-title/year match."""
     candidates = [x for x in index.get(title_key(str(item.get("name", ""))), []) if id(x) not in used]
     if not candidates:
         return None
-    selected = max(candidates, key=lambda x: len(set(item.get("plans", [])) & set(x.get("plans", []))))
+
+    source_year = item.get("year") if isinstance(item.get("year"), int) else None
+    if source_year is None and isinstance(product, dict):
+        raw_date = product.get("OriginalReleaseDate")
+        if isinstance(raw_date, str):
+            match = re.match(r"^(\d{4})-", raw_date.strip())
+            if match and int(match.group(1)) < 9990:
+                source_year = int(match.group(1))
+    if source_year is not None:
+        same_year = [x for x in candidates if int(x.get("year") or x.get("release_year") or 0) == source_year]
+        if len(same_year) == 1:
+            selected = same_year[0]
+            used.add(id(selected))
+            return selected
+        if same_year:
+            candidates = same_year
+        else:
+            # Do not let an old edition's researched data leak onto another year.
+            return None
+
+    if len(candidates) == 1:
+        selected = candidates[0]
+        used.add(id(selected))
+        return selected
+
+    scored = []
+    source_plans = set(item.get("plans", []))
+    source_platforms = {str(x).casefold() for x in item.get("platforms", [])}
+    for candidate in candidates:
+        overlap = len(source_plans & set(candidate.get("plans", [])))
+        candidate_platforms = {str(x).casefold() for x in candidate.get("platforms", [])}
+        platform_overlap = len(source_platforms & candidate_platforms)
+        scored.append(((overlap, platform_overlap), candidate))
+    scored.sort(key=lambda pair: pair[0], reverse=True)
+    if len(scored) > 1 and scored[0][0] == scored[1][0]:
+        return None
+    selected = scored[0][1]
     used.add(id(selected))
     return selected
 
@@ -144,29 +182,40 @@ def _microsoft_item(source_game, product, old, language):
         "plan_added_dates": dict(item.get("plan_added_dates", {})),
         "leaving_dates": {},
     })
+    # Microsoft is authoritative for core product facts. The previous published
+    # snapshot is only a research-metadata cache and never overrides fresh API data.
     release, year = _release_date(product.get("OriginalReleaseDate"))
-    if release and not item.get("release_date"):
+    if release:
         item["release_date"] = release
-    if year and not item.get("year"):
+    if year:
         item["year"] = year
-    if not item.get("description"):
-        description = product.get("ProductDescriptionShort") or product.get("ProductDescription")
-        if isinstance(description, str) and description.strip():
-            item["description"] = helpers.short_description(description)
-    if not item.get("developer") and isinstance(product.get("DeveloperName"), str):
-        item["developer"] = product["DeveloperName"].strip() or None
-    if not item.get("publisher") and isinstance(product.get("PublisherName"), str):
-        item["publisher"] = product["PublisherName"].strip() or None
-    if not item.get("cover_url"):
-        item["cover_url"] = _image(product, "Image_Poster", "Image_Tile")
-    if not item.get("screenshot_urls"):
-        shots = _screenshots(product)
-        if shots:
-            item["screenshot_urls"] = shots
-    if not item.get("genres"):
-        categories = product.get("LocalizedCategories") or product.get("Categories") or []
-        if isinstance(categories, list):
-            item["genres"] = list(dict.fromkeys(v.strip() for v in categories if isinstance(v, str) and v.strip()))
+
+    description = product.get("ProductDescriptionShort") or product.get("ProductDescription")
+    if isinstance(description, str) and description.strip():
+        item["description"] = helpers.short_description(description)
+    elif old and old.get("description"):
+        item["description"] = old["description"]
+
+    for field, source_field in (("developer", "DeveloperName"), ("publisher", "PublisherName")):
+        current = product.get(source_field)
+        cached = old.get(field) if old else None
+        value = current.strip() if isinstance(current, str) else ""
+        if not value and isinstance(cached, str):
+            value = cached.strip()
+        value = re.sub(r"^\(\s*\d{4}\s*\)\s*", "", value).strip()
+        if value:
+            item[field] = value
+
+    cover = _image(product, "Image_Poster", "Image_Tile")
+    if cover:
+        item["cover_url"] = cover
+    shots = _screenshots(product)
+    if shots:
+        item["screenshot_urls"] = shots
+
+    categories = product.get("LocalizedCategories") or product.get("Categories") or []
+    if isinstance(categories, list) and categories:
+        item["genres"] = list(dict.fromkeys(v.strip() for v in categories if isinstance(v, str) and v.strip()))
     platforms = _platforms(product)
     if platforms:
         item["platforms"] = platforms
@@ -205,7 +254,7 @@ def build_upcoming_feed(snapshot, previous_catalog):
         product = products.get(product_id)
         if not product:
             raise RuntimeError(f"Microsoft upcoming product {product_id!r} has no hydrated record.")
-        old = _match_previous(source_game, catalog_index, used_catalog)
+        old = _match_previous(source_game, catalog_index, used_catalog, product)
         converted = _microsoft_item(
             dict(source_game, new_plans=[], leaving_plans=[]),
             product, old, snapshot["language"],
@@ -234,7 +283,7 @@ def build_catalog(snapshot, previous_catalog, upcoming_feed):
     used, converted_games = set(), []
     products = snapshot["products"]
     for source_game in snapshot.get("games", []):
-        old = _match_previous(source_game, old_index, used)
+        old = _match_previous(source_game, old_index, used, products.get(source_game.get('product_id')))
         converted_games.append(_microsoft_item(
             source_game, products[source_game["product_id"]], old, snapshot["language"]
         ))
