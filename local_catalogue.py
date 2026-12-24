@@ -350,13 +350,15 @@ def merge_local_catalogue(
         availability = record.get("availability") or {}
         if availability.get("is_current"):
             removed_count += 1
+        was_current = bool(availability.get("is_current", True))
         availability.update({
             "status": "not_currently_in_game_pass",
             "is_current": False,
-            "removed_from_current_feed_at": timestamp,
             "last_known_plans": list(availability.get("plans") or
                 (record.get("data", {}).get("plans", []) if isinstance(record.get("data"), dict) else [])),
         })
+        if was_current:
+            availability["removed_from_current_feed_at"] = timestamp
         record["availability"] = availability
         records[key] = record
 
@@ -371,7 +373,7 @@ def merge_local_catalogue(
         "new_local_records": new_count,
         "marked_not_current": removed_count,
     })
-    db["sync_history"] = history[-500:]
+    db["sync_history"] = history
     db["updated_at"] = timestamp
     db["games"] = records
 
