@@ -180,7 +180,12 @@ def main() -> None:
     # The persistent local database is the source of truth for all data that
     # Microsoft does not own. Sync updates only explicit Microsoft fields;
     # previously known games are retained as unavailable records, never deleted.
-    catalog, local_db = merge_local_catalogue(catalog, previous_catalog)
+    catalog, local_db = merge_local_catalogue(
+        catalog,
+        previous_catalog,
+        non_game_products=snapshot.get("product_type_excluded_sample"),
+        excluded_count=snapshot.get("product_type_excluded_count"),
+    )
     added_dates = build_added_dates_index(catalog)
     summary = validate_outputs(snapshot, catalog, upcoming)
     summary["local_database"] = validate_local_database(local_db)
