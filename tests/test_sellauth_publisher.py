@@ -46,9 +46,9 @@ class SellAuthPublisherTests(unittest.TestCase):
 """
 
     def make_upcoming(self):
-        return """const endpoint = root.dataset.feedUrl ||
+        return """  const endpoint = root.dataset.feedUrl ||
     'https://raw.githubusercontent.com/sausainias-dev/xbox-essential-sync/main/upcoming-game-pass-games.json?v=old';
-const grid = root.querySelector('[data-upcoming-grid]');
+  const grid = root.querySelector('[data-upcoming-grid]');
 """
 
     def test_patch_core_removes_external_catalogue_and_date_urls(self):
