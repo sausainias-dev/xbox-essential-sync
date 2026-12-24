@@ -94,7 +94,7 @@ def product_id_from_game(game: dict) -> str | None:
 
 def _dlc_alias_key(value: object) -> str:
     """Normalize explicit DLC aliases, collapsing only the known PC suffix."""
-    return re.sub(r"\\s+pc$", "", _normal_title(value))
+    return re.sub(r"\s+pc$", "", _normal_title(value))
 
 
 def _stable_key(game: dict) -> str:
