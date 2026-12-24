@@ -62,6 +62,35 @@ const grid = root.querySelector('[data-upcoming-grid]');
             self.assertIn("new URL('xbox-essential.json'", result)
             self.assertIn("new URL('xbox-catalogue-added-dates.json'", result)
 
+    def test_custom_js_uses_local_sell_auth_asset(self):
+        with tempfile.TemporaryDirectory() as temp:
+            path = Path(temp) / "custom.js"
+            path.write_text(
+                "const endpoint = 'https://raw.githubusercontent.com/sausainias-dev/xbox-essential-sync/main/xbox-essential.json?v=old';",
+                encoding="utf-8",
+            )
+            PREPARE.patch_custom_js(path)
+            result = path.read_text(encoding="utf-8")
+            self.assertNotIn("raw.githubusercontent.com", result)
+            self.assertIn("new URL('xbox-essential.json', window.subliAssetBase", result)
+
+    def test_nunjucks_feed_attributes_are_local_assets(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            snippet = root / "upcoming.njk"
+            snippet.write_text(
+                '<section data-feed-url="https://raw.githubusercontent.com/sausainias-dev/xbox-essential-sync/main/upcoming-game-pass-games.json?v=old"></section>\\n'
+                '<section data-live-url="https://raw.githubusercontent.com/sausainias-dev/xbox-essential-sync/main/xbox-essential.json?v=old"></section>\\n'
+                '{% if _usesXboxFeed %}<link rel="preconnect" href="https://sausainias-dev.github.io" crossorigin />{% endif %}',
+                encoding="utf-8",
+            )
+            PREPARE.patch_theme_templates(root)
+            result = snippet.read_text(encoding="utf-8")
+            self.assertIn("data-feed-url=\\"{{ 'upcoming-game-pass-games.json' | assetUrl }}\\"", result)
+            self.assertIn("data-live-url=\\"{{ 'xbox-essential.json' | assetUrl }}\\"", result)
+            self.assertNotIn("raw.githubusercontent.com", result)
+            self.assertNotIn("sausainias-dev.github.io", result)
+
     def test_patch_upcoming_scripts_reads_sibling_sell_auth_asset(self):
         with tempfile.TemporaryDirectory() as temp:
             for name in ("upcoming-game-pass-games.js", "upcoming-game-pass-games-lt.js"):
