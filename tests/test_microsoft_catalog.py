@@ -1,7 +1,7 @@
 import unittest
 from unittest.mock import Mock
 
-from microsoft_catalog import BATCH_SIZE, PLAN_LISTS, SIDE_LISTS, MicrosoftCatalog, MicrosoftCatalogError, PASS_IDS, canonicalize_products, filter_game_products
+from microsoft_catalog import BATCH_SIZE, PLAN_LISTS, SIDE_LISTS, MicrosoftCatalog, MicrosoftCatalogError, PASS_IDS, PASS_UBISOFT_PC, canonicalize_products, derive_pass_memberships, filter_game_products
 
 
 class FakeResponse:
@@ -159,6 +159,79 @@ class MicrosoftCatalogTests(unittest.TestCase):
         included, excluded = filter_game_products(products)
         self.assertEqual(set(included), {"GAME", "UNKNOWN"})
         self.assertEqual(excluded, {"DLC": "Durable", "APPLICATION": "Application"})
+
+    def test_pass_metadata_derives_plan_membership_and_respects_pc_platform(self):
+        from datetime import datetime, timezone
+        now = datetime(2026, 12, 24, tzinfo=timezone.utc)
+        product = {
+            "AvailablePlatforms": ["PC", "XboxSeriesX"],
+            "IsEAPlay": False,
+            "PassMetadataByPassProductId": {
+                PASS_IDS["pc"]: {
+                    "EntryDateUTC": "2025-01-01T00:00:00Z",
+                    "ExitDateUTC": "2027-01-01T00:00:00Z",
+                },
+                PASS_IDS["premium"]: {"EntryDateUTC": "2025-02-01T00:00:00Z"},
+                PASS_IDS["ultimate"]: {"EntryDateUTC": "2025-03-01T00:00:00Z"},
+                PASS_IDS["essential"]: {"EntryDateUTC": "2025-04-01T00:00:00Z"},
+                PASS_IDS["ea_play"]: {"EntryDateUTC": "2025-05-01T00:00:00Z"},
+                PASS_IDS["ubisoft_classics"]: {"EntryDateUTC": "2025-06-01T00:00:00Z"},
+            },
+        }
+        membership = derive_pass_memberships(product, now)
+        self.assertEqual(set(membership["plans"]), {"pc", "premium", "essential"})
+        self.assertTrue(membership["ea_play"])
+        self.assertTrue(membership["ubisoft_classics"])
+
+        console_only = dict(product)
+        console_only["AvailablePlatforms"] = ["XboxSeriesX"]
+        self.assertNotIn("pc", derive_pass_memberships(console_only, now)["plans"])
+
+    def test_pass_membership_handles_future_tba_and_expired_entries(self):
+        from datetime import datetime, timezone
+        now = datetime(2026, 12, 24, tzinfo=timezone.utc)
+        future = {
+            "AvailablePlatforms": ["PC"],
+            "PassMetadataByPassProductId": {
+                PASS_IDS["ultimate"]: {"EntryDateUTC": "9999-12-30T00:00:00Z"},
+                PASS_IDS["pc"]: {"EntryDateUTC": "9999-12-30T00:00:00Z"},
+            },
+        }
+        future_membership = derive_pass_memberships(future, now)
+        self.assertTrue(future_membership["coming"])
+        self.assertIn("pc", future_membership["plans"])
+
+        expired = {
+            "AvailablePlatforms": ["PC"],
+            "PassMetadataByPassProductId": {
+                PASS_IDS["pc"]: {
+                    "EntryDateUTC": "2025-01-01T00:00:00Z",
+                    "ExitDateUTC": "2026-01-01T00:00:00Z",
+                }
+            },
+        }
+        self.assertNotIn("pc", derive_pass_memberships(expired, now)["plans"])
+
+    def test_merge_preserves_a_tba_pass_entry(self):
+        from microsoft_catalog import _merge_products
+        _, product = _merge_products([
+            ("A", {
+                "ProductTitle": "Future Game",
+                "PassMetadataByPassProductId": {
+                    PASS_IDS["pc"]: {"EntryDateUTC": "9999-12-30T00:00:00Z"}
+                },
+            }),
+            ("B", {
+                "ProductTitle": "Future Game",
+                "PassMetadataByPassProductId": {
+                    PASS_IDS["pc"]: {"EntryDateUTC": "9999-12-30T00:00:00Z"}
+                },
+            }),
+        ])
+        self.assertEqual(
+            product["PassMetadataByPassProductId"][PASS_IDS["pc"]]["EntryDateUTC"],
+            "9999-12-30T00:00:00Z",
+        )
 
     def test_plan_mappings_cover_six_services(self):
         self.assertEqual(set(PLAN_LISTS), {"ultimate", "pc", "premium", "essential"})

@@ -8,7 +8,7 @@ from pathlib import Path
 
 from microsoft_catalog import MicrosoftCatalog
 from microsoft_compat import (
-    build_legacy_catalog, build_upcoming_feed, compare_catalogs, render_report,
+    build_legacy_catalog, build_upcoming_feed, compare_catalogs, render_report, title_key,
 )
 from sync import render_upcoming_html
 
@@ -245,6 +245,39 @@ def main():
     }
     report["microsoft_xbox_title_id_duplicate_groups"] = len(identity_audit["duplicate_xbox_title_id_groups"])
     report["microsoft_title_duplicate_groups"] = len(identity_audit["duplicate_normalized_title_groups"])
+
+    candidate_by_key = {
+        title_key(game.get("name", "")): game
+        for game in candidate.get("games", [])
+    }
+    product_audit_by_id = {
+        item["product_id"]: item for item in identity_audit["products"]
+    }
+    plan_mismatch_details = {plan: [] for plan in ("pc", "ea_play", "ubisoft_classics")}
+    for old_game in baseline_catalog.get("games", []):
+        key = title_key(old_game.get("name", ""))
+        new_game = candidate_by_key.get(key)
+        if not new_game:
+            continue
+        product_audit = product_audit_by_id.get(new_game.get("product_id"), {})
+        for plan in plan_mismatch_details:
+            old_has = plan in old_game.get("plans", [])
+            new_has = plan in new_game.get("plans", [])
+            if old_has == new_has:
+                continue
+            plan_mismatch_details[plan].append({
+                "baseline_name": old_game.get("name"),
+                "microsoft_name": new_game.get("name"),
+                "baseline_plans": old_game.get("plans", []),
+                "microsoft_plans": new_game.get("plans", []),
+                "product_id": new_game.get("product_id"),
+                "platforms": product_audit.get("platforms", []),
+                "product_type": product_audit.get("product_type"),
+                "is_ea_play": product_audit.get("is_ea_play", False),
+                "pass_derived_plans": product_audit.get("pass_derived_plans", []),
+                "pass_dates": product_audit.get("pass_dates", {}),
+            })
+    report["plan_membership_mismatch_details"] = plan_mismatch_details
 
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / "xbox-essential.shadow.json").write_text(
