@@ -165,6 +165,12 @@ class SellAuthPublisherTests(unittest.TestCase):
                 "updated_at": "2026-12-25T01:00:00+00:00",
                 "games": [{"name": "Upcoming Game"}]
             }), encoding="utf-8")
+            editorial_locales = root / "data" / "editorial" / "locales"
+            editorial_locales.mkdir(parents=True)
+            for locale in ("lt", "en", "de"):
+                (editorial_locales / f"{locale}.json").write_text(
+                    json.dumps({"locale": locale}), encoding="utf-8"
+                )
 
             with patch.object(PREPARE, "ROOT", root), patch.object(
                 sys, "argv", ["prepare_sellauth_theme.py", "--theme-dir", str(theme)]
@@ -179,6 +185,14 @@ class SellAuthPublisherTests(unittest.TestCase):
             self.assertTrue(immutable_catalogues)
             self.assertTrue(immutable_upcoming)
             self.assertTrue((assets / "xbox-catalogue-publish-manifest.json").is_file())
+            self.assertEqual(
+                json.loads((theme / "locales" / "lt.json").read_text(encoding="utf-8"))["locale"],
+                "lt",
+            )
+            self.assertEqual(
+                json.loads((theme / "locales" / "en.json").read_text(encoding="utf-8"))["locale"],
+                "en",
+            )
             self.assertNotIn("raw.githubusercontent.com", (assets / "xbox-catalogue-core.js").read_text(encoding="utf-8"))
             self.assertNotIn("raw.githubusercontent.com", (assets / "upcoming-game-pass-games.js").read_text(encoding="utf-8"))
 
