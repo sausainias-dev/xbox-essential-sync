@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-25",
+  "policy": "Explicit local is_dlc records only. This index classifies content; it does not create or delete catalogue rows.",
+  "record_count": 3,
+  "records": [
+    {
+      "canonical_content_id": "dlc:dishonored-death-of-the-outsider-2017",
+      "name": "Dishonored: Death of the Outsider",
+      "year": 2017,
+      "entity_type": "dlc",
+      "is_game": false,
+      "is_dlc": true,
+      "base_game_id": null,
+      "base_game_name": null,
+      "requires_base_game": null,
+      "standalone_expansion": true,
+      "aliases": ["Dishonored: Death of the Outsider"],
+      "platforms": ["PC", "Xbox"],
+      "playtime": {
+        "main_story_hours": 6.5,
+        "main_story_hours_type": "main_story",
+        "main_plus_extras_hours": 11.5,
+        "completionist_hours": 18.0,
+        "completionist_hours_type": "community_average"
+      },
+      "sources": [
+        {"file": "xbox-catalogue-local-metadata.json", "row": 276},
+        {"file": "xbox-catalogue-local-metadata.json", "row": 877},
+        {"file": "xbox-catalogue-playtime.json", "row": 122},
+        {"file": "xbox-catalogue-fallback.json", "row": 298},
+        {"file": "xbox-game-pass-ultimate-lt-catalog.json", "row": 210}
+      ]
+    },
+    {
+      "canonical_content_id": "dlc:doom-eternal-the-ancient-gods-part-one-2020",
+      "name": "DOOM Eternal: The Ancient Gods - Part One",
+      "year": 2020,
+      "entity_type": "dlc",
+      "is_game": false,
+      "is_dlc": true,
+      "base_game_id": null,
+      "base_game_name": null,
+      "requires_base_game": null,
+      "standalone_expansion": false,
+      "aliases": [
+        "DOOM Eternal: The Ancient Gods - Part One",
+        "DOOM Eternal: The Ancient Gods - Part One (PC)"
+      ],
+      "platforms": ["PC"],
+      "playtime": {
+        "main_story_hours": 5.0,
+        "main_story_hours_type": "main_story",
+        "main_plus_extras_hours": 6.5,
+        "completionist_hours": 7.5,
+        "completionist_hours_type": "community_average"
+      },
+      "sources": [
+        {"file": "xbox-catalogue-local-metadata.json", "row": 1388},
+        {"file": "xbox-catalogue-local-metadata.json", "row": 1390},
+        {"file": "xbox-catalogue-playtime.json", "row": 464},
+        {"file": "xbox-catalogue-playtime.json", "row": 466}
+      ]
+    },
+    {
+      "canonical_content_id": "dlc:doom-eternal-the-ancient-gods-part-two-2021",
+      "name": "DOOM Eternal: The Ancient Gods - Part Two",
+      "year": 2021,
+      "entity_type": "dlc",
+      "is_game": false,
+      "is_dlc": true,
+      "base_game_id": null,
+      "base_game_name": null,
+      "requires_base_game": null,
+      "standalone_expansion": false,
+      "aliases": [
+        "DOOM Eternal: The Ancient Gods - Part Two",
+        "DOOM Eternal: The Ancient Gods - Part Two (PC)"
+      ],
+      "platforms": ["PC"],
+      "playtime": {
+        "main_story_hours": 4.0,
+        "main_story_hours_type": "main_story",
+        "main_plus_extras_hours": 4.0,
+        "completionist_hours": 5.0,
+        "completionist_hours_type": "community_average"
+      },
+      "sources": [
+        {"file": "xbox-catalogue-local-metadata.json", "row": 1389},
+        {"file": "xbox-catalogue-local-metadata.json", "row": 1391},
+        {"file": "xbox-catalogue-playtime.json", "row": 465},
+        {"file": "xbox-catalogue-playtime.json", "row": 467}
+      ]
+    }
+  ]
+}
