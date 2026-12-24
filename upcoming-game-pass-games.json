@@ -1,1942 +1,686 @@
 {
-  "source": "Subli.one Xbox Game Pass Ultimate",
-  "updated_at": "2026-12-24T18:54:22.668205+00:00",
-  "count": 63,
+  "source": "Microsoft Xbox Game Pass public catalog",
+  "updated_at": "2026-12-24T21:35:30.997929+00:00",
+  "count": 13,
   "games": [
     {
+      "name": "Alien Deathstorm",
+      "plan_added_dates": {},
+      "leaving_dates": {},
+      "description": "Explore a devastated off-world colony that is ravaged by a cataclysmic mega-storm and overrun by bloodthirsty aliens in a desperate fight to survive.",
+      "developer": "Rebellion",
+      "publisher": "Rebellion",
+      "cover_url": "https://store-images.s-microsoft.com/image/apps.60822.13561971669109153.93d30f7b-f745-4d96-830c-7e9fad9ee280.b2df7f97-23f2-4b56-aebb-a60d24c44037",
+      "screenshot_urls": [
+        "https://store-images.s-microsoft.com/image/apps.13271.13561971669109153.544c09c5-8e13-4892-bf43-9eb97d779697.3baf3c76-e2c7-487a-b45e-29d6c1ef7f00",
+        "https://store-images.s-microsoft.com/image/apps.23862.13561971669109153.544c09c5-8e13-4892-bf43-9eb97d779697.e81268dc-91f2-4bc3-a053-ae7557a20dbb",
+        "https://store-images.s-microsoft.com/image/apps.7636.13561971669109153.544c09c5-8e13-4892-bf43-9eb97d779697.0cc5e28b-8e43-4f6b-a967-477a1c991279",
+        "https://store-images.s-microsoft.com/image/apps.27117.13561971669109153.544c09c5-8e13-4892-bf43-9eb97d779697.6d6c9cf7-0ff1-4ebe-b8df-d7a18ef9b10a",
+        "https://store-images.s-microsoft.com/image/apps.54850.13561971669109153.544c09c5-8e13-4892-bf43-9eb97d779697.5d4108ce-590a-40cb-bacf-65a64161594e",
+        "https://store-images.s-microsoft.com/image/apps.40980.13561971669109153.544c09c5-8e13-4892-bf43-9eb97d779697.575dc815-8535-4041-a1a0-8caff92abcec",
+        "https://store-images.s-microsoft.com/image/apps.6380.13561971669109153.544c09c5-8e13-4892-bf43-9eb97d779697.be949bfc-9af7-4d36-99b9-e33b355d6917",
+        "https://store-images.s-microsoft.com/image/apps.46318.13561971669109153.544c09c5-8e13-4892-bf43-9eb97d779697.0052747c-91a2-4cb6-896f-bcc6d8f63a66"
+      ],
+      "genres": [
+        "Shooter",
+        "Action & adventure"
+      ],
+      "platforms": [
+        "PC (Microsoft Windows)",
+        "Xbox Series X|S"
+      ],
+      "plan_added_date_sources": {},
+      "plan_added_date_precision": {},
+      "plan_added_date_platforms": {},
+      "game_modes": [],
+      "game_style": [],
+      "essential": false,
+      "pc_game_pass": true,
+      "premium": false,
+      "ultimate": true,
+      "ea_play": false,
+      "ubisoft_classics": false,
+      "new": false,
+      "leaving": false,
+      "availability_date": "TBD",
+      "availability_date_type": "tbd"
+    },
+    {
       "name": "Armatus",
+      "plan_added_dates": {
+        "pc": "Jan 7, 2027",
+        "ultimate": "Jan 7, 2027"
+      },
+      "leaving_dates": {},
+      "release_date": "January 7th, 2027",
       "year": 2027,
-      "availability_date": "Jan 7",
-      "availability_date_type": "arrives",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coave0.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc10flm.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10flk.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10fln.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10fll.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10flj.jpg"
-      ],
       "description": "ARMATUS is a third-person roguelite shooter set in the demon-infested ruins of Paris. As the last supernatural warrior of an ancient order, armed with powerful firearms and incredible celestial powers, scour the city in search of a lost gateway to heaven - the Sunless Gate.",
-      "genres": [
-        "Third-Person",
-        "Role-Playing",
-        "Adventure"
-      ],
-      "game_modes": [
-        "Single-Player"
-      ],
-      "game_style": [
-        "Action"
-      ],
-      "platforms": [
-        "Xbox Series X|S",
-        "PC (Microsoft Windows)"
-      ]
-    },
-    {
-      "name": "Nubby's Number Factory",
-      "year": 2025,
-      "availability_date": "Jan 13",
-      "availability_date_type": "arrives",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co946o.jpg",
+      "developer": "Counterplay Games",
+      "publisher": "Fictions",
+      "cover_url": "https://store-images.s-microsoft.com/image/apps.62290.13769921059881190.e5d31f81-4180-4e28-8f45-8e4ea469adc6.c7e5a862-cbe8-4a3f-9be4-b8263783607b",
       "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scxgi1.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxgi5.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxgi2.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxgi3.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxgi4.jpg"
+        "https://store-images.s-microsoft.com/image/apps.37509.13769921059881190.e5d31f81-4180-4e28-8f45-8e4ea469adc6.d130d435-ae13-46eb-8ae7-39f2ed2ad73b",
+        "https://store-images.s-microsoft.com/image/apps.28548.13769921059881190.e5d31f81-4180-4e28-8f45-8e4ea469adc6.a6636a82-26b6-4240-b389-32f6751919cc",
+        "https://store-images.s-microsoft.com/image/apps.19095.13769921059881190.e5d31f81-4180-4e28-8f45-8e4ea469adc6.1a73dc48-9610-498f-9d99-b0528df6fa31",
+        "https://store-images.s-microsoft.com/image/apps.36243.13769921059881190.e5d31f81-4180-4e28-8f45-8e4ea469adc6.62b4939c-1d73-42c9-b20b-66fd21f4fb20",
+        "https://store-images.s-microsoft.com/image/apps.1900.13769921059881190.e5d31f81-4180-4e28-8f45-8e4ea469adc6.fe01c9c7-6fbc-4707-942d-81dc3f3d9d46",
+        "https://store-images.s-microsoft.com/image/apps.31782.13769921059881190.e5d31f81-4180-4e28-8f45-8e4ea469adc6.826759a8-9d12-4ab3-82bb-ee2b2f5580e1",
+        "https://store-images.s-microsoft.com/image/apps.53549.13769921059881190.8436dd7a-b751-4c85-8b88-53acd9f5c826.47cb7dc5-9bad-41d1-ac5b-e699d90a420f",
+        "https://store-images.s-microsoft.com/image/apps.62878.13769921059881190.8436dd7a-b751-4c85-8b88-53acd9f5c826.d296775d-fcfc-4e04-a3db-b0347188ed52",
+        "https://store-images.s-microsoft.com/image/apps.14454.13769921059881190.8436dd7a-b751-4c85-8b88-53acd9f5c826.a64f9b0f-4de2-4126-9220-c2cdd8ef7c5e",
+        "https://store-images.s-microsoft.com/image/apps.48243.13769921059881190.8436dd7a-b751-4c85-8b88-53acd9f5c826.f027dfb7-8d13-45a1-9be3-24f09440790a"
       ],
-      "release_date": "March 7th, 2025",
-      "developer": "MogDogBlog Productions",
-      "description": "A plinko-style roguelike where you work at a number factory. Launch your spherical friend, Nubby, down a pegboard to make bigger and bigger numbers! But beware, if you fail to meet your number quota, the sun will explode.",
       "genres": [
-        "Side-View",
-        "Puzzle",
-        "Strategy",
-        "Indie",
-        "Arcade"
-      ],
-      "game_modes": [
-        "Single-Player"
-      ],
-      "game_style": [
-        "Comedy"
+        "Shooter",
+        "Action & adventure"
       ],
       "platforms": [
         "Xbox Series X|S",
-        "Xbox One",
-        "PC (Microsoft Windows)"
-      ]
-    },
-    {
-      "name": "Stranger Than Heaven",
-      "year": 2027,
-      "availability_date": "Jan 15",
-      "availability_date_type": "arrives",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobu6l.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc13ujs.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13ujo.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13ujp.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13uju.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13ujm.jpg"
+        "PC (Microsoft Windows)",
+        "Handheld"
       ],
-      "description": "Stranger Than Heaven is an upcoming action-adventure game developed by Ryu Ga Gotoku Studio and published by Sega. The game follows a multi-decade story across five eras and five cities, centered on men searching for a place to belong. It combines close-quarters action with narrative elements, historical urban settings, and activities con...",
-      "genres": [
-        "Third-Person",
-        "Fighting",
-        "Puzzle",
-        "Role-Playing",
-        "Adventure"
-      ],
-      "game_modes": [
-        "Single-Player"
-      ],
-      "game_style": [
-        "Action",
-        "Historical",
-        "Open World"
-      ],
-      "platforms": [
-        "Xbox Series X|S",
-        "PC (Microsoft Windows)"
-      ]
-    },
-    {
-      "name": "Tropico 7",
-      "year": 2027,
-      "availability_date": "Jan 28",
-      "availability_date_type": "arrives",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coab61.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scymzl.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scymzm.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scymzn.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scymzo.jpg"
-      ],
-      "description": "Get rich or die trying! In Tropico 7, you step into El Presidente’s shiny boots again to build your island nation and – literally – move mountains. As glorious leader you guide your loyal citizens (and your Swiss Bank Account) through the ages toward untold prosperity.",
-      "genres": [
-        "Isometric",
-        "Simulator",
-        "Strategy"
-      ],
-      "game_modes": [
-        "Single-Player"
-      ],
-      "game_style": [
-        "Comedy"
-      ],
-      "platforms": [
-        "Xbox Series X|S",
-        "PC (Microsoft Windows)"
-      ]
-    },
-    {
-      "name": "Witchbrook",
-      "year": 2027,
-      "availability_date": "Jan 28",
-      "availability_date_type": "arrives",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocce4.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/izgkcqt4yazm0wziegfe.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/lxtibsujznw42wnuondo.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc82ye.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc82yg.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc82yf.jpg"
-      ],
-      "description": "Experience the thrills and pitfalls of school-life in Witchbrook! Discover a spellbinding isometric pixel art world full of charm and intrigue in this richly detailed magical school and town life simulator.",
-      "genres": [
-        "Isometric",
-        "Role-Playing",
-        "Simulator",
-        "Indie"
-      ],
-      "game_modes": [
-        "Single-Player",
-        "Multiplayer",
-        "Co-Op"
-      ],
-      "game_style": [
-        "Fantasy"
-      ],
-      "platforms": [
-        "Xbox Series X|S",
-        "Xbox One",
-        "PC (Microsoft Windows)"
-      ]
-    },
-    {
-      "name": "Mr Magpie's Harmless Card Game",
-      "year": 2027,
-      "availability_date": "Feb 18",
-      "availability_date_type": "arrives",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9yqq.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scxg2v.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxg2u.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxg2t.jpg"
-      ],
-      "description": "A push-your-luck roguelike deckbuilder. Set in a corporate backrooms. Played against a creepy puppet.",
-      "genres": [
-        "First-Person",
-        "Strategy",
-        "Turn-Based Strategy",
-        "Indie"
-      ],
-      "game_modes": [
-        "Single-Player"
-      ],
-      "game_style": [
-        "Horror"
-      ],
-      "platforms": [
-        "Xbox Series X|S",
-        "PC (Microsoft Windows)"
-      ]
-    },
-    {
-      "name": "Persona 4 Revival",
-      "year": 2027,
-      "availability_date": "Feb 18",
-      "availability_date_type": "arrives",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc7iu.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc13qdr.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13qds.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13qdt.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13qdu.jpg"
-      ],
-      "description": "Who’s on Air? Legend has it that a mysterious broadcast known as the \"Midnight Channel\" appears only on rainy nights. The day after it airs, a corpse is found in Inaba, a quiet and peaceful town in rural Japan suddenly thrown into turmoil.",
-      "genres": [
-        "Third-Person",
-        "Role-Playing",
-        "Adventure"
-      ],
-      "game_modes": [
-        "Single-Player"
-      ],
-      "game_style": [
-        "Fantasy",
-        "Drama",
-        "Mystery"
-      ],
-      "platforms": [
-        "Xbox Series X|S",
-        "PC (Microsoft Windows)"
-      ]
+      "plan_added_date_sources": {
+        "pc": "Microsoft PassMetadataByPassProductId",
+        "ultimate": "Microsoft PassMetadataByPassProductId"
+      },
+      "plan_added_date_precision": {
+        "pc": "day",
+        "ultimate": "day"
+      },
+      "plan_added_date_platforms": {},
+      "game_modes": [],
+      "game_style": [],
+      "essential": false,
+      "pc_game_pass": true,
+      "premium": false,
+      "ultimate": true,
+      "ea_play": false,
+      "ubisoft_classics": false,
+      "new": false,
+      "leaving": false,
+      "availability_date": "Jan 7, 2027",
+      "availability_date_type": "arrives"
     },
     {
       "name": "Fable",
+      "plan_added_dates": {
+        "pc": "Feb 23, 2027",
+        "ultimate": "Feb 23, 2027"
+      },
+      "leaving_dates": {},
+      "release_date": "February 23rd, 2027",
       "year": 2027,
-      "availability_date": "Feb 23",
-      "availability_date_type": "arrives",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobc6d.jpg",
+      "description": "Become the Hero you want to be in an immersive open-world action-RPG where each choice shapes your journey, reputation is everything, and fairytale endings are never guaranteed. Customize your Hero’s appearance, master style-weaving combat, and build relationships in a richly detailed open world brimming with eccentric villagers and twisted fairytale creatures. Want to settle down after slaying a troll?",
+      "developer": "Playground Games",
+      "publisher": "Xbox Game Studios",
+      "cover_url": "https://store-images.s-microsoft.com/image/apps.56021.14290525987645563.8ba4ca8a-8b94-47d0-8e18-118d652b84b5.b5f92b08-52e2-44cd-a105-0de1d8ed3a8a",
       "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scsoet.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsoeu.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsoew.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsoev.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsoez.jpg"
+        "https://store-images.s-microsoft.com/image/apps.49433.14290525987645563.e2805e7f-29e9-4174-910d-8af0c5ede5c7.6ecd8977-3dba-4820-9230-84c4c738ccf2",
+        "https://store-images.s-microsoft.com/image/apps.43309.14290525987645563.602884c5-009f-4dd4-bdb5-5ea73caa8dfb.8836ffc4-d427-4718-8a4d-1e3d110680de",
+        "https://store-images.s-microsoft.com/image/apps.40040.14290525987645563.602884c5-009f-4dd4-bdb5-5ea73caa8dfb.79da3545-e9a2-444b-8ddf-7dbd5f720b65",
+        "https://store-images.s-microsoft.com/image/apps.567.14290525987645563.602884c5-009f-4dd4-bdb5-5ea73caa8dfb.9fd6a9f0-0b7d-469f-bd82-2a0a093c6412",
+        "https://store-images.s-microsoft.com/image/apps.62206.14290525987645563.602884c5-009f-4dd4-bdb5-5ea73caa8dfb.abb308da-6aea-4e41-a6da-7a42e418364f",
+        "https://store-images.s-microsoft.com/image/apps.974.14290525987645563.e2805e7f-29e9-4174-910d-8af0c5ede5c7.66bfa34c-226e-4eab-a219-961eacdd9bbb",
+        "https://store-images.s-microsoft.com/image/apps.62093.14290525987645563.e2805e7f-29e9-4174-910d-8af0c5ede5c7.1832189c-7373-4eea-9105-23ac1918e925",
+        "https://store-images.s-microsoft.com/image/apps.30167.14290525987645563.602884c5-009f-4dd4-bdb5-5ea73caa8dfb.eff2a39d-7f22-41ba-9e27-1e7635130cdd",
+        "https://store-images.s-microsoft.com/image/apps.65040.14290525987645563.602884c5-009f-4dd4-bdb5-5ea73caa8dfb.64755c22-3152-4ddc-a8f9-66d6eec0b97d",
+        "https://store-images.s-microsoft.com/image/apps.26928.14290525987645563.602884c5-009f-4dd4-bdb5-5ea73caa8dfb.eea98c7c-41a3-44fe-9e79-4f105b99cfa3",
+        "https://store-images.s-microsoft.com/image/apps.25994.14290525987645563.602884c5-009f-4dd4-bdb5-5ea73caa8dfb.f76a741b-aa7a-40fa-a189-d65eb1ea8c16",
+        "https://store-images.s-microsoft.com/image/apps.23326.14290525987645563.602884c5-009f-4dd4-bdb5-5ea73caa8dfb.08d7f9e0-f4ab-4338-bafe-e2b209de5efa",
+        "https://store-images.s-microsoft.com/image/apps.21851.14290525987645563.602884c5-009f-4dd4-bdb5-5ea73caa8dfb.4131c3d7-75e1-4624-9e95-934e802aaf3a",
+        "https://store-images.s-microsoft.com/image/apps.21785.14290525987645563.602884c5-009f-4dd4-bdb5-5ea73caa8dfb.9296e850-0bd8-4922-81d7-cdf3d5ddc9ab",
+        "https://store-images.s-microsoft.com/image/apps.3515.14290525987645563.602884c5-009f-4dd4-bdb5-5ea73caa8dfb.bda6c07b-9071-4ede-9eb7-01a2c79c59fc"
       ],
-      "description": "Become the Hero you want to be in an immersive open-world action-RPG where each choice shapes your journey, reputation is everything, and fairytale endings are never guaranteed.",
       "genres": [
-        "Third-Person",
-        "Role-Playing",
-        "Adventure"
-      ],
-      "game_modes": [
-        "Single-Player"
-      ],
-      "game_style": [
-        "Action",
-        "Fantasy",
-        "Open World"
+        "Action & adventure"
       ],
       "platforms": [
         "Xbox Series X|S",
-        "PC (Microsoft Windows)"
-      ]
-    },
-    {
-      "name": "Wo Long 2: Wings of Ember",
-      "year": 2027,
-      "availability_date": "Mar 4",
-      "availability_date_type": "arrives",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocjkb.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc13ppk.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13ppl.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13ppm.jpg"
-      ],
-      "description": "Born from war's flames, a Phoenix ascends. In this dark fantasy Three Kingdoms action RPG from Team NINJA, players use offensive and defensive Chinese martial arts to fight back against mighty demons on the battlefields of the Three Kingdoms.",
-      "genres": [
-        "Third-Person",
-        "Role-Playing",
-        "Adventure"
-      ],
-      "game_modes": [
-        "Single-Player",
-        "Multiplayer",
-        "Co-Op"
-      ],
-      "game_style": [
-        "Action",
-        "Fantasy"
-      ],
-      "platforms": [
-        "Xbox Series X|S",
-        "PC (Microsoft Windows)"
-      ]
-    },
-    {
-      "name": "Grave Seasons",
-      "year": 2027,
-      "availability_date": "Mar 9",
-      "availability_date_type": "arrives",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobtwq.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scso24.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scso25.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scso27.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scso28.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scso26.jpg"
-      ],
-      "description": "Grave Seasons is a supernatural murder-mystery farming simulator. Play as the new farmer in Ashenridge as you harvest crops, fish and mine, meet and romance townsfolk, build up the community... and maybe stop the murders.",
-      "genres": [
-        "Isometric",
-        "Role-Playing",
-        "Simulator",
-        "Indie"
-      ],
-      "game_modes": [
-        "Single-Player"
-      ],
-      "game_style": [
-        "Mystery",
-        "Romance"
-      ],
-      "platforms": [
-        "Xbox Series X|S",
-        "PC (Microsoft Windows)"
-      ]
-    },
-    {
-      "name": "Croak",
-      "year": 2027,
-      "availability_date": "Mar 31",
-      "availability_date_type": "arrives",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8pqa.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sctoxc.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sctoxd.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sctoxf.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sctoxg.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sctoxb.jpg"
-      ],
-      "description": "Croak is a nimble -and challenging- precision platformer featuring an innovative grapple mechanic. Use the prince’s tongue to dash and bounce around through hundreds of hand-crafted rooms. Manipulate the environment as you traverse distinct biomes, each with unique gameplay mechanics and bosses.",
-      "genres": [
-        "Side-View",
-        "Platform",
-        "Indie"
-      ],
-      "game_modes": [
-        "Single-Player"
-      ],
-      "game_style": [
-        "Action"
-      ],
-      "platforms": [
-        "Xbox Series X|S",
-        "PC (Microsoft Windows)"
-      ]
-    },
-    {
-      "name": "Join Us",
-      "year": 2027,
-      "availability_date": "Mar 31",
-      "availability_date_type": "arrives",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coakyl.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc15ao0.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc15ao1.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sczfjb.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sczfjc.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14m4q.jpg"
-      ],
-      "description": "Lead a cult and prepare for the end of the world in Join Us, the upcoming co-op, open-world survival experience. Ride bears, build up your perfect base, and prepare for the apocalypse.",
-      "genres": [
-        "Third-Person",
-        "Simulator",
-        "Adventure"
-      ],
-      "game_modes": [
-        "Single-Player",
-        "Multiplayer",
-        "Co-Op"
-      ],
-      "game_style": [
-        "Action",
-        "Survival"
-      ],
-      "platforms": [
-        "Xbox Series X|S",
-        "PC (Microsoft Windows)"
-      ]
-    },
-    {
-      "name": "Erosion",
-      "year": 2027,
-      "availability_date": "Apr 2",
-      "availability_date_type": "arrives",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coav92.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc10fme.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10fmg.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10fmi.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10fmf.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10fmk.jpg"
-      ],
-      "description": "Your daughter's been kidnapped. Every death costs you a decade. Explore a roguelike open world where your actions reshape the timeline.",
-      "genres": [
-        "Isometric",
-        "Adventure"
-      ],
-      "game_modes": [
-        "Single-Player"
-      ],
-      "game_style": [
-        "Action"
-      ],
-      "platforms": [
-        "Xbox Series X|S",
-        "PC (Microsoft Windows)"
-      ]
-    },
-    {
-      "name": "Spyro: A Realm Beyond",
-      "year": 2027,
-      "availability_date": "Apr 2",
-      "availability_date_type": "arrives",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxdc.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc13pdl.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13pdi.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13pdj.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13pdk.jpg"
-      ],
-      "description": "Take flight in a brand-new journey through a strange and wondrous realm. When Spyro finds himself stranded, his journey to discover a way home is interrupted by the arrival of a vicious invading force known as the Scavs.",
-      "genres": [
-        "Third-Person",
-        "Platform",
-        "Adventure"
-      ],
-      "game_modes": [
-        "Single-Player"
-      ],
-      "game_style": [
-        "Action"
-      ],
-      "platforms": [
-        "Xbox Series X|S",
-        "PC (Microsoft Windows)"
-      ]
-    },
-    {
-      "name": "Mariachi Legends",
-      "year": 2027,
-      "availability_date": "Apr 27",
-      "availability_date_type": "arrives",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co93lp.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scmwxy.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmwxz.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scosjj.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scosjh.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scosji.jpg"
-      ],
-      "description": "Mariachi Legends is an action-packed mystery Metroidvania game. In Mariachi Legends, Join fantastical festivities at the Day of the Dead carnival alongside Detective Pablo Cruz, currently masquerading as a mariachi player to investigate an evil curse looming over the serene town of Santa Mascota.",
-      "genres": [
-        "Side-View",
-        "Platform",
-        "Adventure",
-        "Indie"
-      ],
-      "game_modes": [
-        "Single-Player"
-      ],
-      "game_style": [
-        "Action",
-        "Mystery"
-      ],
-      "platforms": [
-        "Xbox Series X|S",
-        "PC (Microsoft Windows)"
-      ]
-    },
-    {
-      "name": "Everbloom",
-      "year": 2027,
-      "availability_date": "Jun 30",
-      "availability_date_type": "arrives",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa0oj.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sctrqv.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sctrqt.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sctrqr.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sctrqs.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sctrqu.jpg"
-      ],
-      "description": "Everbloom is a cute and cozy farming social sim set in a world of whimsy - grow buckets of popcorn right on the plant and make chocolate milk by feeding your cows candy bars. Grow, care, build, decorate, and explore the world of Everbloom solo or with your friends.",
-      "genres": [
-        "Third-Person",
-        "Role-Playing",
-        "Simulator",
-        "Adventure",
-        "Indie"
-      ],
-      "game_modes": [
-        "Single-Player",
-        "Multiplayer",
-        "Co-Op"
-      ],
-      "game_style": [
-        "Fantasy"
-      ],
-      "platforms": [
-        "Xbox Series X|S",
-        "PC (Microsoft Windows)"
-      ]
-    },
-    {
-      "name": "Drill Keeper",
-      "year": 2027,
-      "availability_date": "Sep 30",
-      "availability_date_type": "arrives",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7frw.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scmynl.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmynm.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmynp.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmyns.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmynv.jpg"
-      ],
-      "description": "Drill Keeper combines roguelite deckbuilding and tower defense into a strategic battle for survival. Dig through completely destructible worlds to strip them of their riches and build an impenetrable fortress of mining.",
-      "genres": [
-        "Isometric",
-        "Simulator",
-        "Strategy",
-        "Indie",
-        "Card & Board Game"
-      ],
-      "game_modes": [
-        "Single-Player"
-      ],
-      "game_style": [
-        "Sci-Fi",
-        "Survival"
-      ],
-      "platforms": [
-        "PC (Microsoft Windows)"
-      ]
-    },
-    {
-      "name": "Alien Deathstorm",
-      "year": 2027,
-      "availability_date": "TBD",
-      "availability_date_type": "tbd",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobtxi.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc12pm7.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12pm4.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12pm8.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12pm5.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12pm6.jpg"
-      ],
-      "description": "Explore a devastated off-world colony that is ravaged by a cataclysmic mega-storm and overrun by bloodthirsty aliens in Alien Deathstorm, the new sci-fi action horror FPS from Rebellion.",
-      "genres": [
-        "First-Person",
-        "Shooter",
-        "Adventure"
-      ],
-      "game_modes": [
-        "Single-Player",
-        "Co-Op"
-      ],
-      "game_style": [
-        "Action",
-        "Sci-Fi"
-      ],
-      "platforms": [
-        "Xbox Series X|S",
-        "PC (Microsoft Windows)"
-      ]
-    },
-    {
-      "name": "At Fate's End",
-      "year": 2027,
-      "availability_date": "TBD",
-      "availability_date_type": "tbd",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9xwy.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scxbbk.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxbbh.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxbbi.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxbbj.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxbbl.jpg"
-      ],
-      "description": "At Fate’s End is an action-adventure game where you fight the ones you love and your skill tree is your family tree. Explore a lush fantasy world, defeat the foul creatures of the realm, and face your estranged siblings in intense, emotional duels to decide your family’s fate.",
-      "genres": [
-        "Side-View",
-        "Adventure",
-        "Indie"
-      ],
-      "game_modes": [
-        "Single-Player"
-      ],
-      "game_style": [
-        "Action"
-      ],
-      "platforms": [
-        "Xbox Series X|S",
-        "Xbox One",
-        "PC (Microsoft Windows)"
-      ]
-    },
-    {
-      "name": "Awaysis",
-      "availability_date": "TBD",
-      "availability_date_type": "tbd",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coarga.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scxba7.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxba8.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxba9.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxbaa.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxbab.jpg"
-      ],
-      "developer": "17-BIT",
-      "publisher": "Cult Games",
-      "description": "The ultimate dungeon brawler. A revolutionary, physics-fueled throwdown where you’ll jump, slide, and collide on your adventure to restore peace to the Awaysis - an ancient floating relic under attack by forces of great darkness!",
-      "genres": [
-        "Third-Person",
-        "Role-Playing",
-        "Adventure",
-        "Indie"
-      ],
-      "game_modes": [
-        "Single-Player",
-        "Multiplayer",
-        "Co-Op",
-        "Split-Screen"
-      ],
-      "game_style": [
-        "Action",
-        "Fantasy"
-      ],
-      "platforms": [
-        "Xbox Series X|S",
-        "Xbox One",
-        "PC (Microsoft Windows)"
-      ]
-    },
-    {
-      "name": "Bad Magpie",
-      "year": 2027,
-      "availability_date": "TBD",
-      "availability_date_type": "tbd",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc73f.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc13p6d.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13p6g.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13p6f.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13p6c.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13p6j.jpg"
-      ],
-      "description": "You are a magpie with one wing, a missing flock, and an unhealthy obsession with a fallen star. Steal shiny trinkets, cause chaos, and stick your beak where it doesn’t belong.",
-      "genres": [
-        "Isometric",
-        "Puzzle",
-        "Adventure"
-      ],
-      "game_modes": [
-        "Single-Player"
-      ],
-      "game_style": [
-        "Action"
-      ],
-      "platforms": [
-        "Xbox Series X|S",
-        "PC (Microsoft Windows)"
-      ]
-    },
-    {
-      "name": "Bushiden",
-      "availability_date": "TBD",
-      "availability_date_type": "tbd",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1jya.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc6boe.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc6bog.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc6bof.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc6boc.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc6bod.jpg"
-      ],
-      "developer": "Pixel Arc Studios",
-      "description": "Your sister has vanished and rumors swirl that Gaoh has been resurrected with an evil army at his command. Explore for cybernetic upgrades until you are powerful enough to defeat the diabolic Gaoh and his cybergentic army once and for all in this futuristic, action platformer!",
-      "genres": [
-        "Side-View",
-        "Adventure",
-        "Indie"
-      ],
-      "game_modes": [
-        "Single-Player"
-      ],
-      "game_style": [
-        "Action"
-      ],
-      "platforms": [
-        "Xbox One",
-        "PC (Microsoft Windows)"
-      ]
-    },
-    {
-      "name": "Clockwork Revolution",
-      "year": 2027,
-      "availability_date": "TBD",
-      "availability_date_type": "tbd",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9xwq.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scmwnw.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmwnx.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmwns.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmwnt.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scmwnu.jpg"
-      ],
-      "description": "Clockwork Revolution is a time-bending steampunk first-person RPG. After stumbling across an incredible invention that allows you to travel into the past, you discover the city you call home—the vibrant steam-powered metropolis of Avalon—has been carefully crafted through the alteration of historical events. By traveling back to key momen...",
-      "genres": [
-        "First-Person",
-        "Role-Playing"
-      ],
-      "game_modes": [
-        "Single-Player"
-      ],
-      "game_style": [
-        "Action"
-      ],
-      "platforms": [
-        "Xbox Series X|S",
-        "PC (Microsoft Windows)"
-      ]
-    },
-    {
-      "name": "Crowsworn",
-      "availability_date": "TBD",
-      "availability_date_type": "tbd",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coave6.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc9fc9.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc9fcb.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc9fcc.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc9fca.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc9fcd.jpg"
-      ],
-      "developer": "Mongoose Rodeo",
-      "description": "Explore a dark world inhabited by men and monsters in this action packed platformer. Lay waste to the monsters that stand in your way with a wide array of stylish combat maneuvers, as you attempt to unravel the truth behind the curse of Fearanndal.",
-      "genres": [
-        "Side-View",
-        "Platform",
-        "Simulator",
-        "Adventure",
-        "Indie"
-      ],
-      "game_modes": [
-        "Single-Player"
-      ],
-      "game_style": [
-        "Action",
-        "Fantasy",
-        "Mystery"
-      ],
-      "platforms": [
-        "Xbox Series X|S",
-        "PC (Microsoft Windows)"
-      ]
-    },
-    {
-      "name": "Darkwood II",
-      "availability_date": "TBD",
-      "availability_date_type": "tbd",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coarfu.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc103k3.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc103k1.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc103k2.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc103jv.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc103jw.jpg"
-      ],
-      "developer": "Ice-Pick Lodge",
-      "publisher": "Hooded Horse",
-      "description": "Roam freely around the scorched deserts of a dying sea as you secure resources and explore the mysteries of Darkwood. But beware nightfall – seek shelter, shore up your defenses, and pray for the morning light as the horrors of the world hunt the ill-prepared.",
-      "genres": [
-        "Isometric",
-        "Role-Playing",
-        "Adventure"
-      ],
-      "game_modes": [
-        "Single-Player"
-      ],
-      "game_style": [
-        "Action",
-        "Horror",
-        "Survival"
-      ],
-      "platforms": [
-        "PC (Microsoft Windows)"
-      ]
-    },
-    {
-      "name": "Don't Fret",
-      "year": 2026,
-      "availability_date": "TBD",
-      "availability_date_type": "tbd",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc6xj.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scqwgh.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scqwgi.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scqwgd.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scqwgf.jpg"
-      ],
-      "release_date": "December 8th, 2026",
-      "developer": "Scary Kid Studios",
-      "publisher": "Digital Pajamas",
-      "description": "Don't! Fret is stylized first-person psychological mascot-horror game set in a musically themed world. Play as a guitar named Fret to solve puzzles, escape from foes, and uncover the mystery behind Harmonic Heights.",
-      "genres": [
-        "First-Person",
-        "Music",
-        "Puzzle",
-        "Strategy",
-        "Adventure",
-        "Indie"
-      ],
-      "game_modes": [
-        "Single-Player"
-      ],
-      "game_style": [
-        "Action",
-        "Horror"
-      ],
-      "platforms": [
-        "Xbox Series X|S",
-        "PC (Microsoft Windows)"
-      ]
-    },
-    {
-      "name": "Harmonium: The Musical",
-      "availability_date": "TBD",
-      "availability_date_type": "tbd",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7hik.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scpv9i.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scpv9j.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scpv9k.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scpv9l.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scpv9m.jpg"
-      ],
-      "developer": "The Odd Gentlemen",
-      "publisher": "Netflix",
-      "description": "Harmonium is an interactive sign language musical and adventure/narrative game that follows Melody Macato, an energetic 10-year-old Filipina-American musician who became Deaf at a young age. For her upcoming debut show, she wants to create a new type of music that can be felt, seen, and is accessible to her friends.",
-      "genres": [
-        "Third-Person",
-        "Music",
-        "Platform",
-        "Adventure"
-      ],
-      "game_modes": [
-        "Single-Player"
-      ],
+        "PC (Microsoft Windows)",
+        "Handheld"
+      ],
+      "plan_added_date_sources": {
+        "pc": "Microsoft PassMetadataByPassProductId",
+        "ultimate": "Microsoft PassMetadataByPassProductId"
+      },
+      "plan_added_date_precision": {
+        "pc": "day",
+        "ultimate": "day"
+      },
+      "plan_added_date_platforms": {},
+      "game_modes": [],
       "game_style": [],
-      "platforms": []
+      "essential": false,
+      "pc_game_pass": true,
+      "premium": false,
+      "ultimate": true,
+      "ea_play": false,
+      "ubisoft_classics": false,
+      "new": false,
+      "leaving": false,
+      "availability_date": "Feb 23, 2027",
+      "availability_date_type": "arrives"
     },
     {
-      "name": "Holstin",
+      "name": "JOIN US",
+      "plan_added_dates": {},
+      "leaving_dates": {},
+      "description": "Start a doomsday cult of your very own! Recruit followers, build your compound, customize your cult’s beliefs, and defeat enemies in this 1-4 player co-op, action-packed, open-world survival experience. Can you survive the Apocalypse?",
+      "developer": "Wolf Haus Games",
+      "publisher": "Wolf Haus Games",
+      "cover_url": "https://store-images.s-microsoft.com/image/apps.10499.14432151404377533.388ff169-7994-4b2e-9729-0d3005ea3260.2de6ab81-b868-4aac-b993-5681a2e8ec37",
+      "screenshot_urls": [
+        "https://store-images.s-microsoft.com/image/apps.64442.14432151404377533.388ff169-7994-4b2e-9729-0d3005ea3260.ac2b4b2b-a133-4174-8115-a772a06cbc72",
+        "https://store-images.s-microsoft.com/image/apps.29311.14432151404377533.388ff169-7994-4b2e-9729-0d3005ea3260.26248b04-c0f7-4d83-a280-108cea0466b2",
+        "https://store-images.s-microsoft.com/image/apps.16288.14432151404377533.388ff169-7994-4b2e-9729-0d3005ea3260.ea9b82bb-b983-42d3-a7ae-7ade3d40bcb0",
+        "https://store-images.s-microsoft.com/image/apps.5606.14432151404377533.388ff169-7994-4b2e-9729-0d3005ea3260.5cc80a8e-88cf-49c2-bd53-4234ded7e9b4",
+        "https://store-images.s-microsoft.com/image/apps.43560.14432151404377533.388ff169-7994-4b2e-9729-0d3005ea3260.fa7dcfb8-3adc-4a16-a88b-8bd0b9a841c8",
+        "https://store-images.s-microsoft.com/image/apps.15676.14432151404377533.388ff169-7994-4b2e-9729-0d3005ea3260.0c832371-3ee2-4356-ae0b-6987adee5401",
+        "https://store-images.s-microsoft.com/image/apps.65321.14432151404377533.388ff169-7994-4b2e-9729-0d3005ea3260.6c4a9ff2-f69a-41fd-92e9-ae70624df91b",
+        "https://store-images.s-microsoft.com/image/apps.26330.14432151404377533.388ff169-7994-4b2e-9729-0d3005ea3260.2fc02e4e-6f54-4f11-b20c-8559005d49c9",
+        "https://store-images.s-microsoft.com/image/apps.39506.14432151404377533.388ff169-7994-4b2e-9729-0d3005ea3260.e27bece8-5337-404c-9947-eebf1859e3ca",
+        "https://store-images.s-microsoft.com/image/apps.25626.14432151404377533.388ff169-7994-4b2e-9729-0d3005ea3260.56e3479f-0a1c-4c74-a633-18ee13fed72b",
+        "https://store-images.s-microsoft.com/image/apps.46984.14432151404377533.388ff169-7994-4b2e-9729-0d3005ea3260.16b77806-d4f0-4acf-80ae-427475921f35",
+        "https://store-images.s-microsoft.com/image/apps.53638.14432151404377533.388ff169-7994-4b2e-9729-0d3005ea3260.db0dac7c-fac0-48c8-8595-e40bd4b3cb3d",
+        "https://store-images.s-microsoft.com/image/apps.33027.14432151404377533.388ff169-7994-4b2e-9729-0d3005ea3260.ff4df25c-2719-4af5-b5e7-9228f77e4c06",
+        "https://store-images.s-microsoft.com/image/apps.25386.14432151404377533.388ff169-7994-4b2e-9729-0d3005ea3260.f2cb040c-482b-4086-b92d-20e43ec8f8b2",
+        "https://store-images.s-microsoft.com/image/apps.25065.14432151404377533.388ff169-7994-4b2e-9729-0d3005ea3260.937fecbe-13a3-44c4-a125-4434424fa6ef"
+      ],
+      "genres": [
+        "Simulation",
+        "Action & adventure",
+        "Role playing",
+        "Shooter"
+      ],
+      "platforms": [
+        "Xbox Series X|S",
+        "PC (Microsoft Windows)"
+      ],
+      "plan_added_date_sources": {},
+      "plan_added_date_precision": {},
+      "plan_added_date_platforms": {},
+      "game_modes": [],
+      "game_style": [],
+      "essential": false,
+      "pc_game_pass": true,
+      "premium": false,
+      "ultimate": true,
+      "ea_play": false,
+      "ubisoft_classics": false,
+      "new": false,
+      "leaving": false,
+      "availability_date": "TBD",
+      "availability_date_type": "tbd"
+    },
+    {
+      "name": "Nubby's Number Factory",
+      "plan_added_dates": {
+        "pc": "Jan 14, 2027",
+        "premium": "Jan 14, 2027",
+        "ultimate": "Jan 14, 2027"
+      },
+      "leaving_dates": {},
+      "release_date": "January 14th, 2027",
       "year": 2027,
-      "availability_date": "TBD",
-      "availability_date_type": "tbd",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocu3g.jpg",
+      "description": "A plinko-style roguelike where you work at a number factory. Launch your spherical friend, Nubby, down a pegboard to make bigger and bigger numbers! But beware, if you fail to meet your number quota, the sun will explode.",
+      "developer": "MogDogBlog Productions",
+      "publisher": "PolyCrunch Games",
+      "cover_url": "https://store-images.s-microsoft.com/image/apps.13949.14030266842823522.e5da8c18-e284-4327-a678-f462f616ccbd.df2b0402-5fe5-448d-ab1f-b8fc88ddc565",
       "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scl3fr.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scl3fs.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scl3fu.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scl3ft.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scl3fv.jpg"
+        "https://store-images.s-microsoft.com/image/apps.60532.14030266842823522.e5da8c18-e284-4327-a678-f462f616ccbd.ad84c8f6-5492-4fb5-8d9c-fac56518d37f",
+        "https://store-images.s-microsoft.com/image/apps.28506.14030266842823522.e5da8c18-e284-4327-a678-f462f616ccbd.6563de3e-1972-4622-9551-d7a2f730ef19",
+        "https://store-images.s-microsoft.com/image/apps.13074.14030266842823522.e5da8c18-e284-4327-a678-f462f616ccbd.e9f98d96-5c93-497d-b183-da853c033470",
+        "https://store-images.s-microsoft.com/image/apps.19668.14030266842823522.e5da8c18-e284-4327-a678-f462f616ccbd.cee6df91-a5f3-47b4-9512-1ae7a0e6d843",
+        "https://store-images.s-microsoft.com/image/apps.5466.14030266842823522.e5da8c18-e284-4327-a678-f462f616ccbd.356dbeab-18bd-4c6d-b4d7-759ebb96e7eb",
+        "https://store-images.s-microsoft.com/image/apps.27261.14030266842823522.e5da8c18-e284-4327-a678-f462f616ccbd.3c7403d4-f69b-4dfb-87f4-aef1bef1b0b2",
+        "https://store-images.s-microsoft.com/image/apps.3938.14030266842823522.e5da8c18-e284-4327-a678-f462f616ccbd.6a6c8935-4cf7-4287-8243-b6b4dd45b72a",
+        "https://store-images.s-microsoft.com/image/apps.25570.14030266842823522.e5da8c18-e284-4327-a678-f462f616ccbd.98e64600-2dcd-4b8d-8b37-d0ccfa1de665",
+        "https://store-images.s-microsoft.com/image/apps.62594.14030266842823522.e5da8c18-e284-4327-a678-f462f616ccbd.40d6cae2-5f9a-4d7d-8c15-09f72ef0eab0"
       ],
-      "description": "A psychological survival horror game set in an eerie, isolated 90s Polish town consumed by an ominous presence. You’ve come looking for answers, but everyone seems possessed by something foul. Explore the festering town, interrogate locals and fight ungodly manifestations to get to the truth.",
       "genres": [
-        "First-Person",
-        "Third-Person",
-        "Isometric",
-        "Adventure"
-      ],
-      "game_modes": [
-        "Single-Player"
-      ],
-      "game_style": [
-        "Action",
-        "Horror",
-        "Survival"
+        "Strategy",
+        "Puzzle & trivia",
+        "Family & kids"
       ],
       "platforms": [
-        "Xbox Series X|S",
-        "PC (Microsoft Windows)"
-      ]
-    },
-    {
-      "name": "Magicians: The Devil's Deal",
-      "year": 2027,
-      "availability_date": "TBD",
-      "availability_date_type": "tbd",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc75l.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc13pbj.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13pbk.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13pbn.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13pbi.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13pbo.jpg"
-      ],
-      "description": "Magicians: The Devils Deal is a narrative driven FPS where stage magic becomes real. You play as Jacob Menteuro, a fallen illusionist bound by a pact with The Devil and cast into Hell. Master deadly tricks, steal the powers of rival magicians, and escape the infernal world of Theatreland.",
-      "genres": [
-        "First-Person",
-        "Adventure"
-      ],
-      "game_modes": [
-        "Single-Player"
-      ],
-      "game_style": [
-        "Action"
-      ],
-      "platforms": [
-        "Xbox Series X|S",
-        "PC (Microsoft Windows)"
-      ]
-    },
-    {
-      "name": "Marauders",
-      "year": 2022,
-      "availability_date": "TBD",
-      "availability_date_type": "tbd",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co548c.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scg9bm.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scg9bq.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scg9bo.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc8gvq.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scg9bn.jpg"
-      ],
-      "release_date": "October 3rd, 2022",
-      "developer": "Small Impact Games",
-      "publisher": "Team17",
-      "description": "Become a space pirate and work solo, or in a squad of up to 3 other players to navigate a hostile battleground, survive intense combat encounters with other teams and AI opponents for invaluable loot, craft new weapons and gear, and salvage what you’ll need to survive.",
-      "genres": [
-        "First-Person",
-        "Shooter",
-        "Tactical"
-      ],
-      "game_modes": [
-        "Multiplayer",
-        "Co-Op"
-      ],
-      "game_style": [
-        "Action",
-        "Sci-Fi",
-        "Survival"
-      ],
-      "platforms": [
-        "PC (Microsoft Windows)"
-      ]
-    },
-    {
-      "name": "Marvel's Blade",
-      "availability_date": "TBD",
-      "availability_date_type": "tbd",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7hku.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scpvdp.jpg"
-      ],
-      "developer": "Arkane Studios",
-      "publisher": "Bethesda Softworks",
-      "description": "In Marvel’s Blade, Eric Brooks is the legendary Daywalker, half-man, half-vampire torn between the warm society of the living and the rushing power of the undead. From Bethesda and Arkane Lyon, Marvel’s Blade is a mature, single-player, third-person game set in the heart of Paris, now in development in collaboration with Marvel Games.",
-      "genres": [
-        "Third-Person"
-      ],
-      "game_modes": [
-        "Single-Player"
-      ],
-      "game_style": [
-        "Action"
-      ],
-      "platforms": [
-        "Xbox Series X|S",
-        "PC (Microsoft Windows)"
-      ]
-    },
-    {
-      "name": "Militsioner",
-      "year": 2027,
-      "availability_date": "TBD",
-      "availability_date_type": "tbd",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coadnd.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc91gs.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyu7y.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyu7z.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyu80.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyu81.jpg"
-      ],
-      "description": "Every move you make is being followed by a Colossal Policeman. Anger, flatter, disappoint, deceive or even romance him to escape in this kafkaesque immersive sim.",
-      "genres": [
-        "First-Person",
-        "Puzzle",
-        "Adventure",
-        "Indie"
-      ],
-      "game_modes": [
-        "Single-Player"
-      ],
-      "game_style": [
-        "Action",
-        "Stealth",
-        "Sandbox",
-        "Open World",
-        "Mystery",
-        "Romance"
-      ],
-      "platforms": [
-        "Xbox Series X|S",
         "Xbox One",
-        "PC (Microsoft Windows)"
-      ]
+        "Xbox Series X|S",
+        "PC (Microsoft Windows)",
+        "Handheld"
+      ],
+      "plan_added_date_sources": {
+        "pc": "Microsoft PassMetadataByPassProductId",
+        "premium": "Microsoft PassMetadataByPassProductId",
+        "ultimate": "Microsoft PassMetadataByPassProductId"
+      },
+      "plan_added_date_precision": {
+        "pc": "day",
+        "premium": "day",
+        "ultimate": "day"
+      },
+      "plan_added_date_platforms": {},
+      "game_modes": [],
+      "game_style": [],
+      "essential": false,
+      "pc_game_pass": true,
+      "premium": true,
+      "ultimate": true,
+      "ea_play": false,
+      "ubisoft_classics": false,
+      "new": false,
+      "leaving": false,
+      "availability_date": "Jan 14, 2027",
+      "availability_date_type": "arrives"
     },
     {
-      "name": "Moosa: Dirty Fate",
-      "year": 2027,
-      "availability_date": "TBD",
-      "availability_date_type": "tbd",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobtwx.jpg",
+      "name": "Persona 4 Revival",
+      "plan_added_dates": {
+        "pc": "Feb 18, 2027",
+        "ultimate": "Feb 18, 2027"
+      },
+      "leaving_dates": {},
+      "description": "Step into a Supernatural Turn-Based RPG Adventure Solve Mysteries, Strengthen Bonds, and Awaken Your Persona Who’s on Air? Legend has it that a mysterious broadcast known as the \"Midnight Channel\" appears only on rainy nights. The day after it airs, a corpse is found in Inaba, a quiet and peaceful town in rural Japan suddenly thrown into turmoil.",
+      "developer": "ATLUS",
+      "publisher": "SEGA",
+      "cover_url": "https://store-images.s-microsoft.com/image/apps.3243.13997265158724115.da7e9054-83e4-4e3b-a886-38b4e41a4a71.71b704d3-3f57-473e-974f-34360bd5656f",
       "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc12q8l.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12q8m.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12q8n.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12q8o.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12q8p.jpg"
+        "https://store-images.s-microsoft.com/image/apps.59218.13997265158724115.da7e9054-83e4-4e3b-a886-38b4e41a4a71.80ccb1d8-fd94-4d52-bed3-0a77b9422998",
+        "https://store-images.s-microsoft.com/image/apps.42998.13997265158724115.da7e9054-83e4-4e3b-a886-38b4e41a4a71.255ccf06-645f-4331-a5e1-1c42a273c4ee",
+        "https://store-images.s-microsoft.com/image/apps.54075.13997265158724115.da7e9054-83e4-4e3b-a886-38b4e41a4a71.bde6f0d2-3612-4307-8ef6-483dd470bbef",
+        "https://store-images.s-microsoft.com/image/apps.37615.13997265158724115.da7e9054-83e4-4e3b-a886-38b4e41a4a71.421c04c7-bd06-4115-8f7d-6713d143e2c7",
+        "https://store-images.s-microsoft.com/image/apps.55884.13997265158724115.da7e9054-83e4-4e3b-a886-38b4e41a4a71.c059cc30-6467-45a7-866c-adaf12fc1fdb"
       ],
-      "description": "MOOSA: Dirty Fate is a dark action game inspired by Korean history. \"MOOSA\" meaning is a person who has mastered martial arts and works in that field. MOOSA: Dirty Fate is an action game based on the story of MOOSAs' revenge, responsibility, and ambition, centered on 17th-century Korea.",
       "genres": [
-        "Adventure"
-      ],
-      "game_modes": [
-        "Single-Player"
-      ],
-      "game_style": [
-        "Action",
-        "Fantasy",
-        "Historical"
+        "Role playing"
       ],
       "platforms": [
         "Xbox Series X|S",
-        "PC (Microsoft Windows)"
-      ]
-    },
-    {
-      "name": "Nirvana Noir",
-      "availability_date": "TBD",
-      "availability_date_type": "tbd",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7h68.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scptpg.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scptpd.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scptpe.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scptpf.jpg"
+        "PC (Microsoft Windows)",
+        "Handheld"
       ],
-      "developer": "Feral Cat Den",
-      "publisher": "Fellow Traveller",
-      "description": "Nirvana Noir, the sequel to 2021's \"Genesis Noir,\" is a cosmic adventure beyond time and space. Become your own existential threat and put out the fires of eternity. Dual noir adventures beyond time and space; one where the Big Bang was never fired, the other an explosion of color and sin.",
-      "genres": [
-        "Third-Person",
-        "Point-and-Click",
-        "Adventure",
-        "Indie"
-      ],
-      "game_modes": [
-        "Single-Player"
-      ],
-      "game_style": [
-        "Mystery"
-      ],
-      "platforms": [
-        "Xbox Series X|S",
-        "PC (Microsoft Windows)"
-      ]
-    },
-    {
-      "name": "No, I'm Not A Human",
-      "year": 2025,
-      "availability_date": "TBD",
-      "availability_date_type": "tbd",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coajvh.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scu3on.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scu3om.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scu3oo.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scu3oi.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scu3oj.jpg"
-      ],
-      "release_date": "September 15th, 2025",
-      "developer": "Trioskaz",
-      "publisher": "Critical Reflex",
-      "description": "An intimate story about a disaster and guests from underground. People are breaking into your home, but not all of them are true people.",
-      "genres": [
-        "First-Person",
-        "Simulator",
-        "Indie"
-      ],
-      "game_modes": [
-        "Single-Player"
-      ],
-      "game_style": [
-        "Horror"
-      ],
-      "platforms": [
-        "Xbox Series X|S",
-        "PC (Microsoft Windows)"
-      ]
+      "plan_added_date_sources": {
+        "pc": "Microsoft PassMetadataByPassProductId",
+        "ultimate": "Microsoft PassMetadataByPassProductId"
+      },
+      "plan_added_date_precision": {
+        "pc": "day",
+        "ultimate": "day"
+      },
+      "plan_added_date_platforms": {},
+      "game_modes": [],
+      "game_style": [],
+      "essential": false,
+      "pc_game_pass": true,
+      "premium": false,
+      "ultimate": true,
+      "ea_play": false,
+      "ubisoft_classics": false,
+      "new": false,
+      "leaving": false,
+      "availability_date": "Feb 18, 2027",
+      "availability_date_type": "arrives"
     },
     {
       "name": "Persona 6",
-      "availability_date": "TBD",
-      "availability_date_type": "tbd",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc7cm.jpg",
+      "plan_added_dates": {},
+      "leaving_dates": {},
+      "description": "With over 30 million copies sold worldwide, the Persona series has defined a generation of RPG storytelling. Now, after years of anticipation, the next installment is finally revealed. Persona 6 brings everything beloved about the series into a bold new story.",
+      "developer": "ATLUS",
+      "publisher": "SEGA",
+      "cover_url": "https://store-images.s-microsoft.com/image/apps.37218.14014240657828280.0e8d040d-3489-4fa2-90d3-60d1b5e6e395.d606758e-d970-4f4d-b013-c2d07d8a6c08",
       "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc13yew.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13yex.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13yey.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13yez.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13yf0.jpg"
+        "https://store-images.s-microsoft.com/image/apps.55423.14014240657828280.0e8d040d-3489-4fa2-90d3-60d1b5e6e395.37fa5dbb-880b-4a9c-882a-aa257a1291cb",
+        "https://store-images.s-microsoft.com/image/apps.50027.14014240657828280.0e8d040d-3489-4fa2-90d3-60d1b5e6e395.473a8a51-c2d0-4745-8691-c10830f7ab08",
+        "https://store-images.s-microsoft.com/image/apps.28254.14014240657828280.0e8d040d-3489-4fa2-90d3-60d1b5e6e395.de94c9a8-1477-43bf-a8ab-e9ddf5b13d25",
+        "https://store-images.s-microsoft.com/image/apps.42208.14014240657828280.0e8d040d-3489-4fa2-90d3-60d1b5e6e395.8977f1e9-1a68-43fe-a9a5-f23412562620",
+        "https://store-images.s-microsoft.com/image/apps.46510.14014240657828280.0e8d040d-3489-4fa2-90d3-60d1b5e6e395.01597eaa-c9c9-4da9-9815-3ead6250c78a"
       ],
-      "developer": "P Studio",
-      "publisher": "Atlus",
-      "description": "With over 30 million copies sold worldwide, the Persona series has defined a generation of RPG storytelling. Now, after years of anticipation, the next installment is finally revealed.",
       "genres": [
-        "Third-Person",
-        "Role-Playing",
-        "Turn-Based Strategy",
-        "Adventure"
-      ],
-      "game_modes": [
-        "Single-Player"
-      ],
-      "game_style": [
-        "Drama",
-        "Mystery"
+        "Role playing"
       ],
       "platforms": [
         "Xbox Series X|S",
-        "PC (Microsoft Windows)"
-      ]
-    },
-    {
-      "name": "Raji: Kaliyuga",
-      "availability_date": "TBD",
-      "availability_date_type": "tbd",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaved.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc10fmw.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10fms.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10fmt.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10fmu.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10fmv.jpg"
-      ],
-      "developer": "Nodding Heads Games",
-      "description": "Six years after the great war, destiny bleeds into prophecy as gods and mortals blur. Raji, the warrior of faith, and Darsh, the dreamwalker, face Mahabalasuras wrath as he tears open heavens gates, unleashing Kaliyuga-an age where every choice can unmake the universe.",
-      "genres": [
-        "Third-Person",
-        "Role-Playing",
-        "Adventure",
-        "Indie"
-      ],
-      "game_modes": [
-        "Single-Player"
-      ],
-      "game_style": [
-        "Action",
-        "Fantasy"
-      ],
-      "platforms": [
-        "Xbox Series X|S",
-        "PC (Microsoft Windows)"
-      ]
-    },
-    {
-      "name": "Red Kiss",
-      "year": 2027,
-      "availability_date": "TBD",
-      "availability_date_type": "tbd",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc76a.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc13pd2.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13pd1.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13pd4.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13pd3.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13pcx.jpg"
-      ],
-      "description": "Dispatch a team of vampire spies through the tense and fractured streets of Cold War Berlin. Fulfill your darkest impulses as you tap into their powers, gain their trust, and manipulate your way through this (blood)thirsty Tactical Narrative RPG.",
-      "genres": [
-        "Role-Playing",
-        "Strategy",
-        "Visual Novel"
-      ],
-      "game_modes": [
-        "Single-Player"
-      ],
-      "game_style": [],
-      "platforms": [
-        "Xbox Series X|S",
-        "PC (Microsoft Windows)"
-      ]
-    },
-    {
-      "name": "Rogue Carrier",
-      "availability_date": "TBD",
-      "availability_date_type": "tbd",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocl1p.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc148dw.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc148dx.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc148dy.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc148dz.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc148e0.jpg"
-      ],
-      "developer": "Wild Fields",
-      "publisher": "Hooded Horse",
-      "description": "Lead a perilous expedition to study the mysteries of a sentient world in this roguelite colony management game. Build and manage a city atop an ocean-faring ship, and try to survive as the planet fights back!",
-      "genres": [
-        "Simulator",
-        "Strategy"
-      ],
-      "game_modes": [
-        "Single-Player"
-      ],
-      "game_style": [],
-      "platforms": [
-        "PC (Microsoft Windows)"
-      ]
-    },
-    {
-      "name": "Screenbound",
-      "availability_date": "TBD",
-      "availability_date_type": "tbd",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobyys.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scrhfh.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scrhfi.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scrhfj.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scrhfk.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scrhfl.jpg"
-      ],
-      "developer": "Radical Forge",
-      "publisher": "Crescent Moon Games",
-      "description": "Screenbound is a platformer unlike any other. You move in first-person view at the same time while playing in 2d on the screen of your Qboy. Mind-bending environmental puzzles will force you to test the limits of dimensional space.",
-      "genres": [
-        "First-Person",
-        "Adventure",
-        "Indie"
-      ],
-      "game_modes": [
-        "Single-Player"
-      ],
-      "game_style": [
-        "Action"
-      ],
-      "platforms": [
-        "Xbox Series X|S",
-        "PC (Microsoft Windows)"
-      ]
-    },
-    {
-      "name": "Senua",
-      "year": 2027,
-      "availability_date": "TBD",
-      "availability_date_type": "tbd",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc77k.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc13p78.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13p79.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13p7a.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13p7b.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13p7c.jpg"
-      ],
-      "description": "A Celtic warrior is trapped between life and death in a fractured vision of purgatory. In an action‑adventure set in the Hellblade universe, Senua fights to reach the afterlife and reunite with those she loved and lost, battling forces that threaten all she believes in.",
-      "genres": [
-        "Third-Person",
-        "Adventure"
-      ],
-      "game_modes": [
-        "Single-Player"
-      ],
-      "game_style": [
-        "Action",
-        "Fantasy",
-        "Horror"
-      ],
-      "platforms": [
-        "Xbox Series X|S",
-        "PC (Microsoft Windows)"
-      ]
-    },
-    {
-      "name": "She Dreams Elsewhere",
-      "availability_date": "TBD",
-      "availability_date_type": "tbd",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2gfb.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/my0inpixg7ykf4j58fiv.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/rasuoswrhhlafdtdpiav.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/e2rxaw6zioqcdmgpalnl.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/f5s1fnllaro2jlb2jkwn.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/v7hy4auvpgkn7bfe7rt7.jpg"
-      ],
-      "developer": "Studio Zevere",
-      "description": "She Dreams Elsewhere is a surreal adventure RPG about dreams and the extent to which they mirror reality. You play as Thalia, an anxiety-ridden, comatose woman on a journey to defeat the nightmares preventing her from awakening, while also finding out how exactly this mess happened in the first place.",
-      "genres": [
-        "Isometric",
-        "Side-View",
-        "Role-Playing",
-        "Adventure",
-        "Indie"
-      ],
-      "game_modes": [
-        "Single-Player"
-      ],
-      "game_style": [
-        "Fantasy",
-        "Mystery"
-      ],
-      "platforms": [
-        "Xbox Series X|S",
-        "Xbox One",
-        "PC (Microsoft Windows)"
-      ]
-    },
-    {
-      "name": "Sleight of Hand",
-      "availability_date": "TBD",
-      "availability_date_type": "tbd",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7uny.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scv7bb.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scv7bd.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scv7bg.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scv7bf.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scv7be.jpg"
-      ],
-      "developer": "RiffRaff Games",
-      "description": "Infiltrate a hardboiled, rain-slicked city of taboo, where ritual magic and cursed artefacts set apart those with power from those without. Sleight of Hand is a 3rd-person Stealth-Action Deckbuilder about taking down the coven you used to run with.",
-      "genres": [
-        "Third-Person",
-        "Tactical",
-        "Adventure"
-      ],
-      "game_modes": [
-        "Single-Player"
-      ],
-      "game_style": [
-        "Action",
-        "Stealth"
-      ],
-      "platforms": [
-        "Xbox Series X|S",
-        "PC (Microsoft Windows)"
-      ]
-    },
-    {
-      "name": "Snap & Grab",
-      "year": 2026,
-      "availability_date": "TBD",
-      "availability_date_type": "tbd",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9xi4.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scx9pg.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scx9pf.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scx9pe.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scx9ph.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scx9pc.jpg"
-      ],
-      "release_date": "April 24th, 2026",
-      "developer": "No Goblin",
-      "description": "Do crimes using only your camera and your crew! In Snap & Grab, any photo you take could be the key to cool crime success. Travel to exotic sandbox locations, photograph treasures and reveal threats, then combine your photos in unique ways to create a rad heist plan.",
-      "genres": [
-        "Third-Person",
-        "Strategy",
-        "Adventure",
-        "Indie"
-      ],
-      "game_modes": [
-        "Single-Player"
-      ],
-      "game_style": [
-        "Action"
-      ],
-      "platforms": [
-        "PC (Microsoft Windows)"
-      ]
-    },
-    {
-      "name": "Son of Thanjai",
-      "year": 2027,
-      "availability_date": "TBD",
-      "availability_date_type": "tbd",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coab96.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scyn6d.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyn6e.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyn6f.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyn6g.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyn6h.jpg"
-      ],
-      "description": "Son of Thanjai is a cinematic action-adventure epic set in the culturally rich 11th-century South India. As a Chola king burdened by legacy, you must embark on a personal journey that blurs the line between duty and destiny. Will you rise as a legend–or be forgotten?",
-      "genres": [
-        "Third-Person",
-        "Adventure"
-      ],
-      "game_modes": [
-        "Single-Player"
-      ],
-      "game_style": [
-        "Action"
-      ],
-      "platforms": [
-        "Xbox Series X|S",
-        "PC (Microsoft Windows)"
-      ]
-    },
-    {
-      "name": "State of Decay 3",
-      "year": 2027,
-      "availability_date": "TBD",
-      "availability_date_type": "tbd",
-      "cover_url": "https://images.gamescriptions.com/cdn-cgi/image/width=250,format=auto/games/135993_State_of_Decay_3.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scsoe6.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsodv.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsods.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsodt.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scsoe1.jpg"
-      ],
-      "description": "Unite to survive: push back the blood plague to reclaim the land's resources and carve out a life in the zombie apocalypse.",
-      "genres": [
-        "Third-Person",
-        "Adventure"
-      ],
-      "game_modes": [
-        "Single-Player",
-        "Multiplayer",
-        "Co-Op"
-      ],
-      "game_style": [
-        "Action"
-      ],
-      "platforms": [
-        "Xbox Series X|S",
-        "PC (Microsoft Windows)"
-      ]
-    },
-    {
-      "name": "The Eternal Life of Goldman",
-      "availability_date": "TBD",
-      "availability_date_type": "tbd",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coblro.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scthgd.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scthg9.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyjc9.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scthga.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scthgb.jpg"
-      ],
-      "developer": "Weappy Studio",
-      "publisher": "THQ Nordic",
-      "description": "The Eternal Life of Goldman is a vibrant yet dark platformer adventure that weaves together legends, fairy tales and myths. Explore a vast hand-drawn Archipelago, inspired by ancient fables and depicted in classic frame-by-frame animation, and defeat a mysterious Deity!",
-      "genres": [
-        "Side-View",
-        "Platform",
-        "Adventure"
-      ],
-      "game_modes": [
-        "Single-Player"
-      ],
-      "game_style": [
-        "Fantasy"
-      ],
-      "platforms": [
-        "Xbox Series X|S",
-        "PC (Microsoft Windows)"
-      ]
-    },
-    {
-      "name": "The Expanse: Osiris Reborn",
-      "year": 2027,
-      "availability_date": "TBD",
-      "availability_date_type": "tbd",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9xoa.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scxaf7.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxaf8.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxaez.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxaf0.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scxaf1.jpg"
-      ],
-      "description": "The Expanse: Osiris Reborn is a third-person Action RPG set in The Expanse universe. You’re no hero — just a merc caught in the wrong place at the wrong time, trying to hold your crew together and keep the ship up and running. Your choices will shape your story.",
-      "genres": [
-        "Third-Person",
-        "Shooter",
-        "Role-Playing",
-        "Adventure"
-      ],
-      "game_modes": [
-        "Single-Player"
-      ],
-      "game_style": [
-        "Action",
-        "Sci-Fi"
-      ],
-      "platforms": [
-        "Xbox Series X|S",
-        "PC (Microsoft Windows)"
-      ]
-    },
-    {
-      "name": "The Last Caretaker",
-      "year": 2025,
-      "availability_date": "TBD",
-      "availability_date_type": "tbd",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod67m.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scvkg1.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scvkg2.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scvkg6.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scvkg3.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scvkg4.jpg"
-      ],
-      "release_date": "November 6th, 2025",
-      "developer": "Channel37",
-      "description": "The Last Caretaker is a thoughtful take on the survival-crafting genre, where every decision you make and every action has a consequence. Immerse yourself in a meticulously crafted world where the fate of humanity rests in your hands. Your mission is clear: recover human seeds, reactivate the Lazarus Complex, and launch the last of humani...",
-      "genres": [
-        "First-Person",
-        "Simulator",
-        "Adventure",
-        "Indie"
-      ],
-      "game_modes": [
-        "Single-Player"
-      ],
-      "game_style": [
-        "Action",
-        "Sci-Fi",
-        "Survival",
-        "Open World"
-      ],
-      "platforms": [
-        "Xbox Series X|S",
-        "PC (Microsoft Windows)"
-      ]
-    },
-    {
-      "name": "Treetopians",
-      "availability_date": "TBD",
-      "availability_date_type": "tbd",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coazpv.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc10rp7.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10rp8.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10rp9.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10rpa.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc10rpb.jpg"
-      ],
-      "description": "Treetopians is a cozy colony simulator where players build vertical villages in the treetops and care for a growing community of villagers with unique needs and personalities.",
-      "genres": [
-        "Simulator",
-        "Strategy"
-      ],
-      "game_modes": [
-        "Single-Player"
-      ],
-      "game_style": [],
-      "platforms": [
-        "PC (Microsoft Windows)"
-      ]
-    },
-    {
-      "name": "Vaunted",
-      "availability_date": "TBD",
-      "availability_date_type": "tbd",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobtwp.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc12pkk.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12pkl.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12pkm.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12pkn.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc12pko.jpg"
-      ],
-      "developer": "Hooded Horse",
-      "description": "The score of a lifetime hangs in the balance – can three cut-throat criminals look past their differences to pull it off? A story of bullets, bravado, and brazen lies unfolds across a galaxy of treasure hunters and crime syndicates in this sci-fi tactical RPG.",
-      "genres": [
-        "Role-Playing",
-        "Strategy",
-        "Turn-Based Strategy"
-      ],
-      "game_modes": [
-        "Single-Player"
-      ],
-      "game_style": [
-        "Action",
-        "Sci-Fi"
-      ],
-      "platforms": [
-        "PC (Microsoft Windows)"
-      ]
-    },
-    {
-      "name": "Vivarium",
-      "year": 2027,
-      "availability_date": "TBD",
-      "availability_date_type": "tbd",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc75a.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc13pb2.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13pb7.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13pb3.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13pb4.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc13pb6.jpg"
-      ],
-      "description": "You wake up and find yourself in an enormous terrarium. Explore, meet characters, and grow your escape - and along the way, uncover the mysteries of the terrarium as well. Vivarium is an adventure game about finding where you belong while surviving in a familiar yet alien environment.",
-      "genres": [
-        "Isometric",
-        "Adventure"
-      ],
-      "game_modes": [
-        "Single-Player"
-      ],
-      "game_style": [],
-      "platforms": [
-        "Xbox Series X|S",
-        "PC (Microsoft Windows)"
-      ]
-    },
-    {
-      "name": "Way to the Woods",
-      "availability_date": "TBD",
-      "availability_date_type": "tbd",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2t6z.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/zfysy45cw8aqo7z5pc8i.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/aphcijrx0kuybrv4o25i.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/mnxqyuol90a7znwokrkv.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/wuxfhnh2tklbs50qb88e.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/y2kizrvid7yk9blrxnen.jpg"
-      ],
-      "developer": "Studio Happy Bee",
-      "publisher": "Team17",
-      "description": "Two deer in a strange, abandoned world without humans must find their way home. Find food, shelter, safety, and answers on your way to the woods. Way to the Woods is being created by solo developer Anthony Tan.",
-      "genres": [
-        "Third-Person",
-        "Adventure",
-        "Indie"
-      ],
-      "game_modes": [
-        "Single-Player"
-      ],
-      "game_style": [],
-      "platforms": [
-        "Xbox One",
-        "PC (Microsoft Windows)"
-      ]
-    },
-    {
-      "name": "What Goes Up",
-      "year": 2026,
-      "availability_date": "TBD",
-      "availability_date_type": "tbd",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocryr.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc14z9z.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14z9n.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14z9o.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14z9p.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc14z9q.jpg"
-      ],
-      "description": "A chaotic co-op physics-building game where you stack, balance and jury rig gigantic junk towers to ridiculous heights for collection using the power of grav guns and friendship before the clock runs out",
-      "genres": [
-        "Third-Person",
-        "Puzzle"
-      ],
-      "game_modes": [
-        "Single-Player",
-        "Multiplayer",
-        "Co-Op"
-      ],
-      "game_style": [],
-      "platforms": [
-        "Xbox Series X|S",
-        "PC (Microsoft Windows)"
-      ]
-    },
-    {
-      "name": "Wildekin",
-      "availability_date": "TBD",
-      "availability_date_type": "tbd",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coabgi.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scyntq.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyntt.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyntr.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scynts.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scyntu.jpg"
-      ],
-      "developer": "Cute Newt",
-      "publisher": "Chucklefish Games",
-      "description": "Wildekin is a 3D pixel-art adventure where up to 4 friends can build, explore, survive and thrive—or at least try to before some creature tries to turn you into a light snack!",
-      "genres": [
-        "Isometric",
-        "Adventure",
-        "Indie"
-      ],
-      "game_modes": [
-        "Single-Player",
-        "Multiplayer",
-        "Co-Op"
-      ],
-      "game_style": [
-        "Action",
-        "Survival"
-      ],
-      "platforms": [
-        "Xbox Series X|S",
-        "Xbox One",
-        "PC (Microsoft Windows)"
-      ]
-    },
-    {
-      "name": "Ark II",
-      "year": 2028,
-      "availability_date": "TBD",
-      "availability_date_type": "tbd",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4v2q.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/schds0.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/schds1.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/schds2.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc8v4i.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/sc8v4j.jpg"
-      ],
-      "description": "Suddenly awakened on a strange primal world filled with dinosaurs and humans struggling for dominance; you must piece together the history of how you arrived there, team-up with legendary heroes, and confront powerful dark forces seeking to control the fate of all life. Saddle up, and join the definitive next-generation survival experienc...",
-      "genres": [
-        "First-Person",
-        "Third-Person",
-        "Adventure",
-        "Indie"
-      ],
-      "game_modes": [
-        "Single-Player",
-        "Multiplayer",
-        "Co-Op",
-        "MMO"
-      ],
-      "game_style": [
-        "Action",
-        "Sci-Fi",
-        "Survival",
-        "Open World"
-      ],
-      "platforms": [
-        "Xbox Series X|S",
-        "PC (Microsoft Windows)"
-      ]
-    },
-    {
-      "name": "Fallout 3: Remaster",
-      "availability_date": "TBD",
-      "availability_date_type": "tbd",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocj2i.jpg",
-      "developer": "Bethesda Game Studios",
-      "publisher": "Bethesda Softworks",
-      "description": "A remaster of Fallout 3 announced on July 17, 2026.",
-      "genres": [
-        "First-Person",
-        "Third-Person",
-        "Shooter",
-        "Role-Playing"
-      ],
-      "game_modes": [
-        "Single-Player"
-      ],
-      "game_style": [
-        "Action",
-        "Sci-Fi",
-        "Survival",
-        "Stealth",
-        "Sandbox",
-        "Open World"
-      ],
-      "platforms": [
-        "PC (Microsoft Windows)"
-      ]
-    },
-    {
-      "name": "Fallout: New Vegas Remaster",
-      "availability_date": "TBD",
-      "availability_date_type": "tbd",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cockkx.jpg",
-      "developer": "Bethesda Game Studios",
-      "publisher": "Bethesda Softworks",
-      "description": "A remaster of Fallout: New Vegas announced on July 17, 2026.",
-      "genres": [
-        "First-Person",
-        "Third-Person",
-        "Shooter",
-        "Role-Playing"
-      ],
-      "game_modes": [
-        "Single-Player"
-      ],
-      "game_style": [
-        "Action",
-        "Sci-Fi",
-        "Survival",
-        "Stealth",
-        "Sandbox",
-        "Open World"
-      ],
-      "platforms": []
-    },
-    {
-      "name": "OD: Knock",
-      "availability_date": "TBD",
-      "availability_date_type": "tbd",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coajod.jpg",
-      "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scpv8m.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scpv8l.jpg",
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_med/scpv8n.jpg"
-      ],
-      "developer": "Kojima Productions",
-      "publisher": "Xbox Game Studios",
-      "description": "OD explores the concept of testing your fear threshold, and what it means to OD on fear – while blurring the boundaries of gaming and film.",
-      "genres": [],
+        "PC (Microsoft Windows)",
+        "Handheld"
+      ],
+      "plan_added_date_sources": {},
+      "plan_added_date_precision": {},
+      "plan_added_date_platforms": {},
       "game_modes": [],
-      "game_style": [
-        "Horror"
+      "game_style": [],
+      "essential": false,
+      "pc_game_pass": true,
+      "premium": false,
+      "ultimate": true,
+      "ea_play": false,
+      "ubisoft_classics": false,
+      "new": false,
+      "leaving": false,
+      "availability_date": "TBD",
+      "availability_date_type": "tbd"
+    },
+    {
+      "name": "Spyro: A Realm Beyond™",
+      "plan_added_dates": {
+        "pc": "Apr 2, 2027",
+        "ultimate": "Apr 2, 2027"
+      },
+      "leaving_dates": {},
+      "release_date": "June 7th, 2026",
+      "year": 2026,
+      "description": "Soar to new heights as Spyro™ the Dragon and explore Emestria, an enchanting realm filled with ancient mysteries to solve, magical gems to collect, charming characters to befriend and an all-new epic adventure to experience.",
+      "publisher": "Activision Publishing Inc.",
+      "cover_url": "https://store-images.s-microsoft.com/image/apps.5199.14235317625552967.947f5add-0668-4746-80b0-d632e37c229c.17981b36-5b84-4bfd-9c64-83f9d9a12683",
+      "screenshot_urls": [
+        "https://store-images.s-microsoft.com/image/apps.56756.14235317625552967.947f5add-0668-4746-80b0-d632e37c229c.436eebb7-9d12-4188-9df7-7d64b53852e1",
+        "https://store-images.s-microsoft.com/image/apps.44189.14235317625552967.947f5add-0668-4746-80b0-d632e37c229c.0a48613e-2c6f-40a9-a542-4ab77ba10fa2",
+        "https://store-images.s-microsoft.com/image/apps.34995.14235317625552967.947f5add-0668-4746-80b0-d632e37c229c.f5a124a5-2dbf-4c19-b585-80b0a8244bfb",
+        "https://store-images.s-microsoft.com/image/apps.24203.14235317625552967.947f5add-0668-4746-80b0-d632e37c229c.db5f71d7-9813-4d8e-95cb-6bb30f1d423e",
+        "https://store-images.s-microsoft.com/image/apps.23026.14235317625552967.947f5add-0668-4746-80b0-d632e37c229c.08334776-100a-4db5-ab3e-72583097058f",
+        "https://store-images.s-microsoft.com/image/apps.6331.14235317625552967.947f5add-0668-4746-80b0-d632e37c229c.fbaab1e7-c2a7-461d-a9ef-b704fc3b9256",
+        "https://store-images.s-microsoft.com/image/apps.562.14235317625552967.947f5add-0668-4746-80b0-d632e37c229c.ef5d3170-2647-4074-b0b7-6154fc23f935",
+        "https://store-images.s-microsoft.com/image/apps.11228.14235317625552967.947f5add-0668-4746-80b0-d632e37c229c.40c2d69d-027c-4415-9933-1dae59acbde7"
+      ],
+      "genres": [
+        "Action & adventure"
+      ],
+      "platforms": [
+        "Xbox Series X|S",
+        "PC (Microsoft Windows)"
+      ],
+      "plan_added_date_sources": {
+        "pc": "Microsoft PassMetadataByPassProductId",
+        "ultimate": "Microsoft PassMetadataByPassProductId"
+      },
+      "plan_added_date_precision": {
+        "pc": "day",
+        "ultimate": "day"
+      },
+      "plan_added_date_platforms": {},
+      "game_modes": [],
+      "game_style": [],
+      "essential": false,
+      "pc_game_pass": true,
+      "premium": false,
+      "ultimate": true,
+      "ea_play": false,
+      "ubisoft_classics": false,
+      "new": false,
+      "leaving": false,
+      "availability_date": "Apr 2, 2027",
+      "availability_date_type": "arrives"
+    },
+    {
+      "name": "STRANGER THAN HEAVEN",
+      "plan_added_dates": {
+        "ultimate": "Jan 15, 2027"
+      },
+      "leaving_dates": {},
+      "description": "■FACE DOWN FATE A fifty-year saga of those with nowhere to go and their desperate struggle to find a home. San Francisco, 1915. Our story begins as a young boy sneaks aboard a mysterious ship in the dead of night.",
+      "developer": "Ryu Ga Gotoku Studio",
+      "publisher": "SEGA",
+      "cover_url": "https://store-images.s-microsoft.com/image/apps.18571.14079022428011502.e067f712-d657-4566-b910-743112de5a54.c13a4ae4-f23d-49f1-9965-c08a918ad608",
+      "screenshot_urls": [
+        "https://store-images.s-microsoft.com/image/apps.736.14079022428011502.f7c76b1a-6626-4fcf-aa4b-1ca0471da0c7.440bb392-f038-4622-bd86-a906f8df74a1",
+        "https://store-images.s-microsoft.com/image/apps.32010.14079022428011502.f7c76b1a-6626-4fcf-aa4b-1ca0471da0c7.71394159-e7da-4f16-991d-1e2843905a1e",
+        "https://store-images.s-microsoft.com/image/apps.32953.14079022428011502.f7c76b1a-6626-4fcf-aa4b-1ca0471da0c7.44304e1c-68d3-454b-82eb-040219ad7063",
+        "https://store-images.s-microsoft.com/image/apps.19577.14079022428011502.f7c76b1a-6626-4fcf-aa4b-1ca0471da0c7.fef2291a-6f57-45d7-bd27-17418a8802f6",
+        "https://store-images.s-microsoft.com/image/apps.26550.14079022428011502.f7c76b1a-6626-4fcf-aa4b-1ca0471da0c7.f46a1886-868b-4758-b796-ac77c9efd485",
+        "https://store-images.s-microsoft.com/image/apps.45506.14079022428011502.f7c76b1a-6626-4fcf-aa4b-1ca0471da0c7.69b4efaa-6348-43c1-9d88-ce5904826f55",
+        "https://store-images.s-microsoft.com/image/apps.11806.14079022428011502.f7c76b1a-6626-4fcf-aa4b-1ca0471da0c7.fb957e6b-77ff-494f-9d5f-b57799e51c88",
+        "https://store-images.s-microsoft.com/image/apps.57733.14079022428011502.f7c76b1a-6626-4fcf-aa4b-1ca0471da0c7.2d6dd3c0-d2d8-48d4-9a38-c696d7d33ff0",
+        "https://store-images.s-microsoft.com/image/apps.3666.14079022428011502.f7c76b1a-6626-4fcf-aa4b-1ca0471da0c7.d73e45a6-4188-43ef-a83a-1984ad0b2688",
+        "https://store-images.s-microsoft.com/image/apps.606.14079022428011502.f7c76b1a-6626-4fcf-aa4b-1ca0471da0c7.8891bae4-9415-48fe-8ac1-4f660e2ced60"
+      ],
+      "genres": [
+        "Action & adventure"
       ],
       "platforms": [
         "Xbox Series X|S"
-      ]
+      ],
+      "plan_added_date_sources": {
+        "ultimate": "Microsoft PassMetadataByPassProductId"
+      },
+      "plan_added_date_precision": {
+        "ultimate": "day"
+      },
+      "plan_added_date_platforms": {},
+      "game_modes": [],
+      "game_style": [],
+      "essential": false,
+      "pc_game_pass": false,
+      "premium": false,
+      "ultimate": true,
+      "ea_play": false,
+      "ubisoft_classics": false,
+      "new": false,
+      "leaving": false,
+      "availability_date": "Jan 15, 2027",
+      "availability_date_type": "arrives"
     },
     {
-      "name": "The Elder Scrolls VI: Sentinel",
-      "availability_date": "TBD",
-      "availability_date_type": "tbd",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/codako.jpg",
+      "name": "The Expanse: Osiris Reborn",
+      "plan_added_dates": {},
+      "leaving_dates": {},
+      "description": "The Expanse: Osiris Reborn is a third-person Action RPG set in The Expanse universe. You’re no hero — just a merc caught in the wrong place at the wrong time. Now it is time to gather a crew and find your own path through the web of lies to leave your mark on the solar system.",
+      "developer": "Owlcat Games",
+      "publisher": "Owlcat Games",
+      "cover_url": "https://store-images.s-microsoft.com/image/apps.41970.13827430416006392.813bce4e-b06b-449d-a04f-c4033a066b63.4db1458b-ee6a-4d86-818c-04314947c55c",
       "screenshot_urls": [
-        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc144sh.jpg"
+        "https://store-images.s-microsoft.com/image/apps.22477.13827430416006392.c3a41aaa-2b19-4b2d-8d02-26986326e093.dbc5fe73-e7de-412d-9512-e2fb823e6df6",
+        "https://store-images.s-microsoft.com/image/apps.36175.13827430416006392.c3a41aaa-2b19-4b2d-8d02-26986326e093.9dff1d44-9e4f-4be6-91f2-9ccfb6cd65cd",
+        "https://store-images.s-microsoft.com/image/apps.19265.13827430416006392.c3a41aaa-2b19-4b2d-8d02-26986326e093.63f845d7-b031-4cbc-b737-5c247d5d83bb",
+        "https://store-images.s-microsoft.com/image/apps.27423.13827430416006392.c3a41aaa-2b19-4b2d-8d02-26986326e093.5a4bf3ae-e599-4e54-ba91-f26d7159975b",
+        "https://store-images.s-microsoft.com/image/apps.34290.13827430416006392.c3a41aaa-2b19-4b2d-8d02-26986326e093.ed5fdad9-7a94-47a5-803d-9b444d296e80",
+        "https://store-images.s-microsoft.com/image/apps.17746.13827430416006392.c3a41aaa-2b19-4b2d-8d02-26986326e093.7cd3c0c1-8a76-42c6-bf5d-7c0ac5829391",
+        "https://store-images.s-microsoft.com/image/apps.16871.13827430416006392.c3a41aaa-2b19-4b2d-8d02-26986326e093.b41469a3-d89c-4782-8b17-98c50e666073",
+        "https://store-images.s-microsoft.com/image/apps.14381.13827430416006392.c3a41aaa-2b19-4b2d-8d02-26986326e093.96a76503-2c2f-4ca6-bef4-535c08695a7c",
+        "https://store-images.s-microsoft.com/image/apps.49760.13827430416006392.c3a41aaa-2b19-4b2d-8d02-26986326e093.3ad5d92f-d529-4548-966c-61931980e620",
+        "https://store-images.s-microsoft.com/image/apps.55604.13827430416006392.c3a41aaa-2b19-4b2d-8d02-26986326e093.b59a1403-30d4-4d82-b401-8243d1455d74",
+        "https://store-images.s-microsoft.com/image/apps.38578.13827430416006392.c3a41aaa-2b19-4b2d-8d02-26986326e093.fa77febc-89e4-4ac8-a695-88938ce20bdc",
+        "https://store-images.s-microsoft.com/image/apps.57091.13827430416006392.c3a41aaa-2b19-4b2d-8d02-26986326e093.fc020297-b34d-4a18-ab88-f4a5dd5cf875",
+        "https://store-images.s-microsoft.com/image/apps.4019.13827430416006392.c3a41aaa-2b19-4b2d-8d02-26986326e093.cc08da48-3df0-4c4c-b028-9a2198b5e66c",
+        "https://store-images.s-microsoft.com/image/apps.60490.13827430416006392.c3a41aaa-2b19-4b2d-8d02-26986326e093.d8fc3c80-807f-486b-888e-0c15a3725fc3",
+        "https://store-images.s-microsoft.com/image/apps.5025.13827430416006392.c3a41aaa-2b19-4b2d-8d02-26986326e093.7c413174-2aa1-4341-8ea2-569e87dbe438"
       ],
-      "developer": "Bethesda Game Studios",
-      "publisher": "Bethesda Softworks",
-      "description": "The Elder Scrolls VI: Sentinel is an upcoming single-player action RPG from Bethesda Game Studios, serving as the sixth main entry in The Elder Scrolls series and the follow-up to 2011's Skyrim. The game is built on Creation Engine 3 and entered active production in 2023 following the completion of Starfield. Director Todd Howard has desc...",
       "genres": [
-        "First-Person",
-        "Third-Person",
-        "Role-Playing",
-        "Adventure"
+        "Action & adventure",
+        "Shooter",
+        "Role playing"
       ],
-      "game_modes": [
-        "Single-Player"
+      "platforms": [
+        "Xbox One",
+        "Xbox Series X|S",
+        "PC (Microsoft Windows)"
       ],
-      "game_style": [
-        "Action",
-        "Fantasy",
-        "Open World"
+      "plan_added_date_sources": {},
+      "plan_added_date_precision": {},
+      "plan_added_date_platforms": {},
+      "game_modes": [],
+      "game_style": [],
+      "essential": false,
+      "pc_game_pass": true,
+      "premium": false,
+      "ultimate": true,
+      "ea_play": false,
+      "ubisoft_classics": false,
+      "new": false,
+      "leaving": false,
+      "availability_date": "TBD",
+      "availability_date_type": "tbd"
+    },
+    {
+      "name": "Tropico 7",
+      "plan_added_dates": {
+        "pc": "Jan 28, 2027",
+        "ultimate": "Jan 28, 2027"
+      },
+      "leaving_dates": {},
+      "release_date": "January 28th, 2027",
+      "year": 2027,
+      "description": "Get rich or die trying! In Tropico 7, you step into El Presidente’s shiny boots again to build your island nation and – literally – move mountains. As glorious leader you guide your loyal citizens (and your Swiss Bank Account) through the ages toward untold prosperity.",
+      "developer": "Gaming Minds Studios",
+      "publisher": "Kalypso Media",
+      "cover_url": "https://store-images.s-microsoft.com/image/apps.48110.14455119713035941.84e0350f-81fd-4391-bcff-5b99fe504c0c.949dd08d-c35f-435a-9d49-e6ffb9dc015a",
+      "screenshot_urls": [
+        "https://store-images.s-microsoft.com/image/apps.55216.14455119713035941.3e200651-7b81-4a03-b4d3-527f1c357b94.9380aed9-1888-4edd-a8bd-6074d215dc77",
+        "https://store-images.s-microsoft.com/image/apps.52734.14455119713035941.3e200651-7b81-4a03-b4d3-527f1c357b94.9967bc42-e157-4107-a19c-3f38a6bba8a9",
+        "https://store-images.s-microsoft.com/image/apps.9807.14455119713035941.3e200651-7b81-4a03-b4d3-527f1c357b94.8df37a26-a22d-4fd7-ac2f-78e321379988",
+        "https://store-images.s-microsoft.com/image/apps.2429.14455119713035941.3e200651-7b81-4a03-b4d3-527f1c357b94.a6f06062-9b86-44c6-badb-325f147080ba",
+        "https://store-images.s-microsoft.com/image/apps.53727.14455119713035941.3e200651-7b81-4a03-b4d3-527f1c357b94.2b06bed2-8816-4b06-a03d-1e30616bd083",
+        "https://store-images.s-microsoft.com/image/apps.12142.14455119713035941.3e200651-7b81-4a03-b4d3-527f1c357b94.0ebe82cf-5008-4ebc-bd21-9bc5cf642dd9",
+        "https://store-images.s-microsoft.com/image/apps.10155.14455119713035941.3e200651-7b81-4a03-b4d3-527f1c357b94.f54f8c46-60a8-48de-8af7-d91edb44c3ed",
+        "https://store-images.s-microsoft.com/image/apps.32746.14455119713035941.3e200651-7b81-4a03-b4d3-527f1c357b94.263aacbd-2401-4d3d-8cd7-d947955b9e59",
+        "https://store-images.s-microsoft.com/image/apps.55216.14392770344682799.7d1f6bdb-501e-48cc-b073-d5de5ad8a87e.2806ef6f-a3d6-47ff-ba58-91530502f2fe",
+        "https://store-images.s-microsoft.com/image/apps.52734.14392770344682799.7d1f6bdb-501e-48cc-b073-d5de5ad8a87e.01b9e13f-545a-4afd-a601-b690297d5358",
+        "https://store-images.s-microsoft.com/image/apps.9807.14392770344682799.7d1f6bdb-501e-48cc-b073-d5de5ad8a87e.0bf080c5-9b9d-4ea1-baae-97c1e4c1ee8b",
+        "https://store-images.s-microsoft.com/image/apps.2429.14392770344682799.7d1f6bdb-501e-48cc-b073-d5de5ad8a87e.f8460a68-8d34-4dea-ba7d-525b5e2c4631",
+        "https://store-images.s-microsoft.com/image/apps.53727.14392770344682799.7d1f6bdb-501e-48cc-b073-d5de5ad8a87e.82d6f230-bdc8-4426-860b-f77351f79bdc",
+        "https://store-images.s-microsoft.com/image/apps.12142.14392770344682799.7d1f6bdb-501e-48cc-b073-d5de5ad8a87e.b25e0139-d822-44fb-872e-a34c24fde55b",
+        "https://store-images.s-microsoft.com/image/apps.10155.14392770344682799.7d1f6bdb-501e-48cc-b073-d5de5ad8a87e.ebf89718-4f12-4513-8be1-54663951718e",
+        "https://store-images.s-microsoft.com/image/apps.32746.14392770344682799.7d1f6bdb-501e-48cc-b073-d5de5ad8a87e.4a75463d-96d7-48e3-8967-aa49faf5cfc7"
+      ],
+      "genres": [
+        "Simulation",
+        "Strategy",
+        "Other"
       ],
       "platforms": [
         "Xbox Series X|S",
-        "PC (Microsoft Windows)"
-      ]
-    },
-    {
-      "name": "Fallout 5",
-      "availability_date": "TBD",
-      "availability_date_type": "tbd",
-      "cover_url": "https://images.gamescriptions.com/cdn-cgi/image/width=250,format=auto/games/missing_boxart.png",
-      "developer": "Bethesda Game Studios",
-      "publisher": "Bethesda Softworks",
-      "description": "Bethesda announced that Fallout 5 is currently in pre-production and will release after The Elder Scrolls VI.",
-      "genres": [
-        "First-Person",
-        "Third-Person",
-        "Shooter",
-        "Role-Playing"
+        "PC (Microsoft Windows)",
+        "Handheld"
       ],
-      "game_modes": [
-        "Single-Player"
-      ],
-      "game_style": [
-        "Action",
-        "Sci-Fi",
-        "Survival",
-        "Stealth",
-        "Sandbox",
-        "Open World"
-      ],
-      "platforms": []
-    },
-    {
-      "name": "Wolfenstein 3",
-      "availability_date": "TBD",
-      "availability_date_type": "tbd",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/codd8p.jpg",
-      "developer": "MachineGames",
-      "publisher": "Bethesda Softworks",
-      "genres": [
-        "Shooter",
-        "Adventure"
-      ],
-      "game_modes": [
-        "Single-Player"
-      ],
+      "plan_added_date_sources": {
+        "pc": "Microsoft PassMetadataByPassProductId",
+        "ultimate": "Microsoft PassMetadataByPassProductId"
+      },
+      "plan_added_date_precision": {
+        "pc": "day",
+        "ultimate": "day"
+      },
+      "plan_added_date_platforms": {},
+      "game_modes": [],
       "game_style": [],
-      "platforms": []
+      "essential": false,
+      "pc_game_pass": true,
+      "premium": false,
+      "ultimate": true,
+      "ea_play": false,
+      "ubisoft_classics": false,
+      "new": false,
+      "leaving": false,
+      "availability_date": "Jan 28, 2027",
+      "availability_date_type": "arrives"
     },
     {
-      "name": "Diablo V",
-      "year": 2029,
-      "availability_date": "Mar 31",
-      "availability_date_type": "arrives",
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocw4k.jpg",
-      "description": "For three decades, Sanctuary has stood on the edge of oblivion, and we’ve managed to push the darkness back… until now. The next era of Diablo is now in development. Revealed during the BlizzCon 2026 Opening Ceremony, Diablo V takes players into a Sanctuary that has fallen.",
+      "name": "Witchbrook",
+      "plan_added_dates": {
+        "pc": "Jan 28, 2027",
+        "ultimate": "Jan 28, 2027"
+      },
+      "leaving_dates": {},
+      "description": "A spellbinding witch life-sim for up to 4 players!",
+      "developer": "Chucklefish, Robotality",
+      "publisher": "Chucklefish",
+      "cover_url": "https://store-images.s-microsoft.com/image/apps.42134.14576195458012072.94076868-8c06-4dc3-8ba8-3fa8de681ca5.b86f129e-fb8e-4c58-8c94-376e4461ad39",
+      "screenshot_urls": [
+        "https://store-images.s-microsoft.com/image/apps.47823.14576195458012072.94076868-8c06-4dc3-8ba8-3fa8de681ca5.1db69732-cd57-49fb-9375-f82c3d4dbf8a",
+        "https://store-images.s-microsoft.com/image/apps.3913.14576195458012072.94076868-8c06-4dc3-8ba8-3fa8de681ca5.6d6a4b5c-0bc0-423b-9175-232e99cf4e71",
+        "https://store-images.s-microsoft.com/image/apps.25275.14576195458012072.e78cc198-ae6e-488d-9acd-312b5327dc63.19a7809b-2c5a-4050-8be1-454fecaa2cea",
+        "https://store-images.s-microsoft.com/image/apps.21040.14576195458012072.94076868-8c06-4dc3-8ba8-3fa8de681ca5.5eaa11d1-8794-46a1-bf77-09abef7ad6fd",
+        "https://store-images.s-microsoft.com/image/apps.38766.14576195458012072.94076868-8c06-4dc3-8ba8-3fa8de681ca5.b36daa73-13b3-40bb-bd4d-922a5d1b6bb2",
+        "https://store-images.s-microsoft.com/image/apps.46927.14576195458012072.e78cc198-ae6e-488d-9acd-312b5327dc63.12503aca-db03-4ebd-b38e-3a136f51236f",
+        "https://store-images.s-microsoft.com/image/apps.54258.14576195458012072.94076868-8c06-4dc3-8ba8-3fa8de681ca5.705031b0-18b0-4688-ba46-50d3bcb38a41",
+        "https://store-images.s-microsoft.com/image/apps.6309.14576195458012072.94076868-8c06-4dc3-8ba8-3fa8de681ca5.477e5e6c-35e7-42f4-a3a7-22845d0286f7",
+        "https://store-images.s-microsoft.com/image/apps.24687.14576195458012072.94076868-8c06-4dc3-8ba8-3fa8de681ca5.23f36e75-2057-4327-962b-95f9f34c09b5",
+        "https://store-images.s-microsoft.com/image/apps.45711.14576195458012072.94076868-8c06-4dc3-8ba8-3fa8de681ca5.b1d6201a-9ff5-4d93-9be3-ecaf720c811c"
+      ],
       "genres": [
-        "Isometric",
-        "Role-Playing",
-        "Hack and Slash"
-      ],
-      "game_modes": [
-        "Single-Player",
-        "Multiplayer",
-        "Co-Op"
-      ],
-      "game_style": [
-        "Action",
-        "Fantasy",
-        "Horror"
+        "Role playing",
+        "Action & adventure",
+        "Simulation"
       ],
       "platforms": [
-        "PC (Microsoft Windows)"
-      ]
+        "PC (Microsoft Windows)",
+        "Xbox One",
+        "Xbox Series X|S",
+        "Handheld"
+      ],
+      "plan_added_date_sources": {
+        "pc": "Microsoft PassMetadataByPassProductId",
+        "ultimate": "Microsoft PassMetadataByPassProductId"
+      },
+      "plan_added_date_precision": {
+        "pc": "day",
+        "ultimate": "day"
+      },
+      "plan_added_date_platforms": {},
+      "game_modes": [],
+      "game_style": [],
+      "essential": false,
+      "pc_game_pass": true,
+      "premium": false,
+      "ultimate": true,
+      "ea_play": false,
+      "ubisoft_classics": false,
+      "new": false,
+      "leaving": false,
+      "availability_date": "Jan 28, 2027",
+      "availability_date_type": "arrives"
+    },
+    {
+      "name": "Wo Long 2: Wings of Ember",
+      "plan_added_dates": {
+        "pc": "Mar 4, 2027",
+        "ultimate": "Mar 4, 2027"
+      },
+      "leaving_dates": {},
+      "release_date": "March 4th, 2027",
+      "year": 2027,
+      "description": "Born from war's flames, a Phoenix ascends.",
+      "developer": "KOEI TECMO GAMES",
+      "publisher": "KOEI TECMO AMERICA",
+      "cover_url": "https://store-images.s-microsoft.com/image/apps.50577.13586768751060045.59b53a42-487d-46fa-9a75-05c79afc9f2d.203fd2fd-d7ed-473f-90d6-0da8a9d35979",
+      "screenshot_urls": [
+        "https://store-images.s-microsoft.com/image/apps.31622.13669779461150889.312a0566-3362-4b6e-baff-d7498fc314ca.56bd20ac-2e36-42cd-ae7b-af8010649bf1",
+        "https://store-images.s-microsoft.com/image/apps.39273.13669779461150889.312a0566-3362-4b6e-baff-d7498fc314ca.7141bf13-88d6-4216-922c-83f546d99af4",
+        "https://store-images.s-microsoft.com/image/apps.35118.13669779461150889.312a0566-3362-4b6e-baff-d7498fc314ca.6c99f1ee-6fb7-4ed5-a096-75bea622042a",
+        "https://store-images.s-microsoft.com/image/apps.29058.13669779461150889.312a0566-3362-4b6e-baff-d7498fc314ca.d4429aaa-da94-4719-8fa0-0ac8caa15039",
+        "https://store-images.s-microsoft.com/image/apps.22356.13669779461150889.312a0566-3362-4b6e-baff-d7498fc314ca.192a9106-6afe-4f9f-8338-320102d30667",
+        "https://store-images.s-microsoft.com/image/apps.9716.13669779461150889.312a0566-3362-4b6e-baff-d7498fc314ca.4d7269c8-e2ee-4d25-99b9-0bed65dd8597",
+        "https://store-images.s-microsoft.com/image/apps.18696.13669779461150889.312a0566-3362-4b6e-baff-d7498fc314ca.91c7aa3c-7175-440a-9ee3-000cbfcbd512"
+      ],
+      "genres": [
+        "Action & adventure",
+        "Role playing",
+        "Other"
+      ],
+      "platforms": [
+        "Xbox Series X|S",
+        "PC (Microsoft Windows)",
+        "Handheld"
+      ],
+      "plan_added_date_sources": {
+        "pc": "Microsoft PassMetadataByPassProductId",
+        "ultimate": "Microsoft PassMetadataByPassProductId"
+      },
+      "plan_added_date_precision": {
+        "pc": "day",
+        "ultimate": "day"
+      },
+      "plan_added_date_platforms": {},
+      "game_modes": [],
+      "game_style": [],
+      "essential": false,
+      "pc_game_pass": true,
+      "premium": false,
+      "ultimate": true,
+      "ea_play": false,
+      "ubisoft_classics": false,
+      "new": false,
+      "leaving": false,
+      "availability_date": "Mar 4, 2027",
+      "availability_date_type": "arrives"
     }
   ]
 }
