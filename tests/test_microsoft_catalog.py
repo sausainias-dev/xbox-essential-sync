@@ -1,5 +1,5 @@
 import unittest
-from unittest.mock import Mock
+from unittest.mock import Mock, patch
 
 from microsoft_catalog import BATCH_SIZE, PLAN_LISTS, SIDE_LISTS, MicrosoftCatalog, MicrosoftCatalogError, PASS_IDS, PASS_UBISOFT_PC, canonicalize_products, derive_pass_memberships, filter_game_products
 
@@ -57,6 +57,31 @@ class MicrosoftCatalogTests(unittest.TestCase):
         hydratations = [call.kwargs["params"]["hydration"] for call in self.session.post.call_args_list]
         self.assertEqual(hydratations.count("RemoteHighSapphire0"), 2)
         self.assertEqual(hydratations.count("MobileDetailsForConsole"), 2)
+
+    @patch("microsoft_catalog.time.sleep")
+    def test_transient_504_retries_and_returns_complete_response(self, sleep):
+        self.session.post.side_effect = [
+            FakeResponse({"Products": {}}, status_code=504),
+            FakeResponse({"Products": {"A": {"ProductTitle": "A"}}}),
+            FakeResponse({"Products": {"A": {"ProductType": "Game"}}}),
+        ]
+        result = self.client.get_products(["A"])
+        self.assertEqual(result["A"]["ProductTitle"], "A")
+        self.assertEqual(result["A"]["ProductType"], "Game")
+        self.assertEqual(self.session.post.call_count, 3)
+        sleep.assert_called_once()
+
+    @patch("microsoft_catalog.time.sleep")
+    def test_retry_after_rate_limit_then_fail_closed_after_attempt_limit(self, sleep):
+        self.session.get.side_effect = [
+            FakeResponse({}, status_code=503),
+            FakeResponse({}, status_code=504),
+            FakeResponse({}, status_code=504),
+        ]
+        with self.assertRaises(RuntimeError):
+            self.client.get_list("sigl", "console", "ultimate")
+        self.assertEqual(self.session.get.call_count, 3)
+        self.assertEqual(sleep.call_count, 2)
 
     def test_missing_product_metadata_fails_closed(self):
         self.session.post.return_value = FakeResponse({"Products": {"A": {"ProductTitle": "A"}}})

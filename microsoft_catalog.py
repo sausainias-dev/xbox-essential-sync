@@ -10,6 +10,7 @@ from collections import defaultdict
 from datetime import datetime, timezone
 from typing import Any
 import re
+import time
 import unicodedata
 
 import requests
@@ -20,6 +21,9 @@ HYDRATION_REMOTE = "RemoteHighSapphire0"
 HYDRATION_MOBILE = "MobileDetailsForConsole"
 BATCH_SIZE = 40
 TIMEOUT = (10, 45)
+MAX_HTTP_ATTEMPTS = 3
+RETRYABLE_STATUSES = {429, 500, 502, 503, 504}
+RETRY_BACKOFF_SECONDS = 0.75
 HEADERS = {"User-Agent": "Subli.one-XboxCatalog/1.0", "Accept": "application/json"}
 
 PASS_IDS = {
@@ -481,18 +485,45 @@ class MicrosoftCatalog:
         self.session = session or requests.Session()
         self.session.headers.update(HEADERS)
 
+    def _request_with_retry(self, method: str, url: str, **kwargs):
+        """Retry transient Microsoft gateway/rate-limit failures, never accept partial JSON."""
+        requester = getattr(self.session, method)
+        for attempt in range(1, MAX_HTTP_ATTEMPTS + 1):
+            try:
+                response = requester(url, timeout=TIMEOUT, **kwargs)
+            except (requests.exceptions.Timeout, requests.exceptions.ConnectionError):
+                if attempt >= MAX_HTTP_ATTEMPTS:
+                    raise
+                time.sleep(RETRY_BACKOFF_SECONDS * (2 ** (attempt - 1)))
+                continue
+
+            if response.status_code in RETRYABLE_STATUSES and attempt < MAX_HTTP_ATTEMPTS:
+                retry_after = None
+                try:
+                    retry_after = float(response.headers.get("Retry-After", ""))
+                except (AttributeError, TypeError, ValueError):
+                    retry_after = None
+                delay = retry_after if retry_after is not None else (
+                    RETRY_BACKOFF_SECONDS * (2 ** (attempt - 1))
+                )
+                time.sleep(min(max(delay, 0), 5))
+                continue
+            return response
+
+        raise RuntimeError("HTTP retry loop exited without a response")
+
     def get_list(
         self, sigl_id: str, platform: str, plan: str, *, allow_empty: bool = False
     ) -> list[str]:
         if platform not in PLATFORM_CONTEXT or plan not in PASS_IDS:
             raise MicrosoftCatalogError(f"Unsupported list context: {platform}/{plan}")
-        response = self.session.get(SIGL_URL, params={
+        response = self._request_with_retry("get", SIGL_URL, params={
             "id": sigl_id,
             "market": self.market,
             "language": self.language.lower(),
             "platformContext": PLATFORM_CONTEXT[platform],
             "subscriptionContext": PASS_IDS[plan].lower(),
-        }, timeout=TIMEOUT)
+        })
         data = _json_response(response, f"SIGL {sigl_id}/{platform}/{plan}")
         if not isinstance(data, list):
             raise MicrosoftCatalogError(f"SIGL {sigl_id}: expected a JSON array")
@@ -513,11 +544,11 @@ class MicrosoftCatalog:
         products: dict[str, dict[str, Any]] = {}
         for offset in range(0, len(ids), BATCH_SIZE):
             batch = ids[offset:offset + BATCH_SIZE]
-            response = self.session.post(PRODUCTS_URL, params={
+            response = self._request_with_retry("post", PRODUCTS_URL, params={
                 "market": self.market,
                 "language": self.language,
                 "hydration": hydration,
-            }, json={"Products": batch}, timeout=TIMEOUT)
+            }, json={"Products": batch})
             data = _json_response(
                 response, f"{hydration} product batch {offset // BATCH_SIZE + 1}"
             )
