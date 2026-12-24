@@ -130,6 +130,56 @@ class LocalCatalogueTests(unittest.TestCase):
             self.assertEqual(removed["data"]["manual"], {"curated": True})
             self.assertIn("AAAA1111AAAA", db["games"])
 
+    def test_explicit_dlc_is_excluded_from_game_cards_and_counts(self):
+        previous = self.make_catalogue([
+            self.game("AAAA1111AAAA", "Example Game"),
+        ])
+        fresh = self.make_catalogue([
+            self.game("AAAA1111AAAA", "Example Game"),
+            self.game(
+                "DLC99999AAAA",
+                "Dishonored: Death of the Outsider",
+                playtime_hours="6-7 Hours",
+                is_dlc=True,
+            ),
+        ])
+        with tempfile.TemporaryDirectory() as temp:
+            path = Path(temp) / "catalogue.local.json"
+            storefront, db = merge_local_catalogue(
+                fresh, previous, path, "2026-12-25T05:00:00+00:00"
+            )
+            self.assertEqual([game["name"] for game in storefront["games"]], ["Example Game"])
+            self.assertEqual(storefront["service_counts"]["ultimate"], 1)
+            self.assertEqual(storefront["game_count_unique"], 1)
+            dlc = db["dlc"]["dlc:dishonored-death-of-the-outsider-2017"]
+            self.assertTrue(dlc["availability"]["is_current"])
+            self.assertIn("DLC99999AAAA", dlc["microsoft_product_ids"])
+            self.assertEqual(dlc["playtime"]["main_story_hours"], 6.5)
+            self.assertNotIn("DLC99999AAAA", [row.get("product_id") for row in db["games"].values()])
+            from local_catalogue import validate_storefront_catalogue
+            self.assertEqual(validate_storefront_catalogue(storefront)["storefront_game_count"], 1)
+
+    def test_dlc_is_also_filtered_from_upcoming_feed(self):
+        previous = self.make_catalogue([self.game("AAAA1111AAAA", "Example Game")])
+        fresh = self.make_catalogue([self.game("AAAA1111AAAA", "Example Game")])
+        from local_catalogue import filter_dlc_from_upcoming
+        with tempfile.TemporaryDirectory() as temp:
+            _, db = merge_local_catalogue(
+                fresh, previous, Path(temp) / "catalogue.local.json",
+                "2026-12-25T05:30:00+00:00"
+            )
+            upcoming = {
+                "count": 2,
+                "games": [
+                    {"name": "Dishonored: Death of the Outsider"},
+                    {"name": "An Upcoming Game"},
+                ]
+            }
+            result = filter_dlc_from_upcoming(upcoming, db)
+            self.assertEqual(result["count"], 1)
+            self.assertEqual(result["games"][0]["name"], "An Upcoming Game")
+            self.assertEqual(result["local_classification"]["excluded_dlc_count"], 1)
+
     def test_dlc_collection_is_kept_separate_from_game_collection(self):
         previous = self.make_catalogue([self.game("AAAA1111AAAA", "Example Game")])
         fresh = self.make_catalogue([self.game("AAAA1111AAAA", "Example Game")])
