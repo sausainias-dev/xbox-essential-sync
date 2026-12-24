@@ -41,12 +41,12 @@ KNOWN_ASSETS = (
     "upcoming-translations-es.json",
 )
 
-REQUIRED = {
-    "xbox-catalogue-local-metadata.json",
-    "xbox-catalogue-playtime.json",
-    "xbox-catalogue-fallback.json",
-    "xbox-game-pass-ultimate-lt-catalog.json",
-    "xbox-game-pass-ultimate-lt-descriptions.json",
+REQUIRED = set(KNOWN_ASSETS) - {
+    # These three files were introduced by the local-catalogue migration,
+    # so they are created in Git and are not expected in the pre-existing theme.
+    "xbox-catalogue-dlc-index.json",
+    "xbox-catalogue-data-contract.json",
+    "xbox-catalogue-local-data-manifest.json",
 }
 
 MINIMUM_GAME_COUNTS = {
