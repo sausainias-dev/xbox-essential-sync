@@ -216,6 +216,45 @@ def merge_recovered_dlc_assets(editorial_dir: Path) -> dict:
     return index["recovery"]
 
 
+def import_theme_locales(theme_dir: Path, editorial_dir: Path) -> dict:
+    """Import SellAuth UI locale JSON non-destructively into the local editorial store."""
+    source_dir = theme_dir / "locales"
+    target_dir = editorial_dir / "locales"
+    required = {"lt.json", "en.json", "de.json"}
+    if not source_dir.is_dir():
+        raise SystemExit("Required SellAuth locales/ directory is missing.")
+    source_files = sorted(source_dir.glob("*.json"))
+    missing = required - {path.name for path in source_files}
+    if missing:
+        raise SystemExit("Required SellAuth locale files are missing: " + ", ".join(sorted(missing)))
+    target_dir.mkdir(parents=True, exist_ok=True)
+
+    imported, retained, manifest = [], [], {}
+    for source in source_files:
+        try:
+            payload = json.loads(source.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError) as exc:
+            raise SystemExit(f"Locale file is invalid JSON: {source.name}: {exc}") from exc
+        target = target_dir / source.name
+        if not target.exists():
+            shutil.copy2(source, target)
+            imported.append(source.name)
+        else:
+            retained.append(source.name)
+        current = target if target.exists() else source
+        manifest[source.name] = {
+            "sha256": sha256(current),
+            "bytes": current.stat().st_size,
+            "keys": len(payload) if isinstance(payload, dict) else None,
+            "origin": "SellAuth theme bootstrap" if source.name in imported else "Git local editorial store",
+        }
+    return {
+        "imported": imported,
+        "retained_existing": retained,
+        "files": manifest,
+    }
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--theme-dir", required=True, type=Path)
@@ -296,6 +335,7 @@ def main() -> None:
         )
 
     dlc_recovery = merge_recovered_dlc_assets(args.output)
+    locale_import = import_theme_locales(args.theme_dir, args.output)
 
     manifest_path = args.output / "import-manifest.json"
     if not manifest_path.exists():
@@ -305,6 +345,7 @@ def main() -> None:
                 "policy": "Import once; repository copies are authoritative afterwards.",
                 "assets": manifest,
                 "dlc_recovery": dlc_recovery,
+                "locales": locale_import,
                 "missing_optional_assets": sorted(set(missing) - REQUIRED),
             }, ensure_ascii=False, indent=2) + "\n",
             encoding="utf-8",
@@ -314,6 +355,7 @@ def main() -> None:
         "imported": imported,
         "retained_existing": retained,
         "missing_optional": sorted(set(missing) - REQUIRED),
+        "locales": locale_import,
         "editorial_directory": str(args.output),
     }, ensure_ascii=False, indent=2))
 
