@@ -1,4 +1,4 @@
-name: Microsoft Xbox Game Pass production sync
+name: Subli.one local Xbox catalogue sync and SellAuth publish
 
 on:
   workflow_dispatch:
@@ -8,7 +8,10 @@ on:
       - "microsoft_catalog.py"
       - "microsoft_compat.py"
       - "catalogue_helpers.py"
+      - "local_catalogue.py"
       - "microsoft_sync.py"
+      - "scripts/**"
+      - "data/**"
       - "requirements.txt"
       - "tests/**"
       - ".github/workflows/microsoft-sync.yml"
@@ -18,7 +21,10 @@ on:
       - "microsoft_catalog.py"
       - "microsoft_compat.py"
       - "catalogue_helpers.py"
+      - "local_catalogue.py"
       - "microsoft_sync.py"
+      - "scripts/**"
+      - "data/**"
       - "requirements.txt"
       - "tests/**"
       - ".github/workflows/microsoft-sync.yml"
@@ -29,31 +35,105 @@ permissions:
   contents: write
 
 concurrency:
-  group: xbox-game-pass-microsoft-production
+  group: subli-local-xbox-catalogue
   cancel-in-progress: false
 
 jobs:
   sync:
+    if: github.event_name != 'push' || github.actor != 'github-actions[bot]'
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
-      - name: Checkout
+      - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Install dependencies
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Install Python dependencies
         run: pip install -r requirements.txt
-      - name: Run unit tests
+
+      - name: Run unit tests before sync
         run: python -m unittest discover -s tests -v
-      - name: Fetch and validate Microsoft catalogue (PR, no writes)
-        if: github.event_name == 'pull_request'
-        run: python microsoft_sync.py --check
-      - name: Build and publish Microsoft catalogue files
-        if: github.event_name != 'pull_request'
+
+      - name: Detect SellAuth publishing credentials
+        id: sellauth
+        shell: bash
+        env:
+          SELLAUTH_API_KEY: ${{ secrets.SELLAUTH_API_KEY }}
+          SELLAUTH_SHOP_ID: ${{ secrets.SELLAUTH_SHOP_ID }}
+          SELLAUTH_THEME_ID: ${{ secrets.SELLAUTH_THEME_ID }}
+        run: |
+          if [ -n "$SELLAUTH_API_KEY" ] && [ -n "$SELLAUTH_SHOP_ID" ] && [ -n "$SELLAUTH_THEME_ID" ]; then
+            echo "enabled=true" >> "$GITHUB_OUTPUT"
+            echo "SellAuth publishing is configured."
+          else
+            echo "enabled=false" >> "$GITHUB_OUTPUT"
+            echo "SellAuth publishing is not configured; local Git database sync will still run."
+          fi
+
+      - name: Pull current SellAuth theme without changing the live theme
+        if: steps.sellauth.outputs.enabled == 'true' && github.event_name != 'pull_request'
+        shell: bash
+        env:
+          SELLAUTH_API_KEY: ${{ secrets.SELLAUTH_API_KEY }}
+          SELLAUTH_SHOP_ID: ${{ secrets.SELLAUTH_SHOP_ID }}
+          SELLAUTH_THEME_ID: ${{ secrets.SELLAUTH_THEME_ID }}
+        run: |
+          set -euo pipefail
+          mkdir -p "$HOME/.sellauth"
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          path = Path.home() / ".sellauth" / "config.json"
+          path.write_text(json.dumps({"apiKey": os.environ["SELLAUTH_API_KEY"]}), encoding="utf-8")
+          path.chmod(0o600)
+          PY
+          npm install --global sellauth-theme-cli@0.1.41
+          python scripts/patch_sellauth_cli.py "$(npm root -g)/sellauth-theme-cli/lib/sync-theme.js"
+          rm -rf "themes/$SELLAUTH_THEME_ID"
+          output="$(sellauth-theme pull --theme "$SELLAUTH_THEME_ID" --shop "$SELLAUTH_SHOP_ID" 2>&1)"
+          echo "$output"
+          if ! grep -q "Theme downloaded successfully" <<< "$output"; then
+            echo "::error::SellAuth theme pull did not confirm a complete download. Sync and publishing stopped."
+            exit 1
+          fi
+          test -f "themes/$SELLAUTH_THEME_ID/layouts/master.njk"
+          test -d "themes/$SELLAUTH_THEME_ID/assets"
+
+      - name: Import existing local editorial data from SellAuth once
+        if: steps.sellauth.outputs.enabled == 'true' && github.event_name != 'pull_request'
+        run: |
+          python scripts/import_theme_enrichment.py \
+            --theme-dir "themes/$SELLAUTH_THEME_ID" \
+            --output data/editorial
+        env:
+          SELLAUTH_THEME_ID: ${{ secrets.SELLAUTH_THEME_ID }}
+
+      - name: Fetch Microsoft facts and merge into persistent local database
         run: python microsoft_sync.py
-      - name: Commit and publish validated production data
+
+      - name: Validate code, local data and synchronization rules
+        run: |
+          python -m unittest discover -s tests -v
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from local_catalogue import validate_local_database
+          db = json.loads(Path("data/catalogue.local.json").read_text(encoding="utf-8"))
+          print(json.dumps(validate_local_database(db), ensure_ascii=False, indent=2))
+          PY
+
+      - name: Commit local database, editorial data and validated feeds
         if: github.event_name != 'pull_request'
         env:
           GH_TOKEN: ${{ github.token }}
@@ -61,10 +141,35 @@ jobs:
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add xbox-essential.json xbox-essential-added-dates.json upcoming-game-pass-games.json upcoming-game-pass-games.html
+          git add local_catalogue.py microsoft_catalog.py microsoft_compat.py microsoft_sync.py
+          git add scripts data tests .github/workflows/microsoft-sync.yml
+          git add xbox-essential.json xbox-essential-added-dates.json
+          git add upcoming-game-pass-games.json upcoming-game-pass-games.html
           if git diff --cached --quiet; then
-            echo "Microsoft production catalogue is unchanged."
+            echo "Local catalogue and editorial data are unchanged."
             exit 0
           fi
-          git commit -m "Publish validated Microsoft Xbox Game Pass catalogue"
+          git commit -m "Update persistent local Xbox catalogue"
           git push origin HEAD
+
+
+      - name: Prepare local-only feeds and publish the theme to SellAuth
+        if: steps.sellauth.outputs.enabled == 'true' && github.event_name != 'pull_request'
+        shell: bash
+        env:
+          SELLAUTH_SHOP_ID: ${{ secrets.SELLAUTH_SHOP_ID }}
+          SELLAUTH_THEME_ID: ${{ secrets.SELLAUTH_THEME_ID }}
+        run: |
+          set -euo pipefail
+          python scripts/prepare_sellauth_theme.py --theme-dir "themes/$SELLAUTH_THEME_ID"
+          output="$(sellauth-theme push --theme "$SELLAUTH_THEME_ID" --shop "$SELLAUTH_SHOP_ID" 2>&1)"
+          echo "$output"
+          if ! grep -q "Sync complete" <<< "$output"; then
+            echo "::error::SellAuth theme push did not confirm completion."
+            exit 1
+          fi
+          if ! grep -Eq 'Deleted:[[:space:]]*0([^0-9]|$)' <<< "$output"; then
+            echo "::error::SellAuth reported a delete or did not confirm zero deletions. Review the theme sync log."
+            exit 1
+          fi
+

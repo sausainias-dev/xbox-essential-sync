@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "canonical_id": "Stable local identity. Prefer Microsoft product ID mapping; never use mutable title alone for identity.",
+  "entity_types": [
+    "game",
+    "dlc",
+    "expansion",
+    "bundle",
+    "non_game_product"
+  ],
+  "ownership": {
+    "microsoft_sync": [
+      "product_id",
+      "source_product_ids",
+      "plans",
+      "new_plans",
+      "leaving_plans",
+      "plan_added_dates",
+      "leaving_dates",
+      "availability_status"
+    ],
+    "local_manual": [
+      "descriptions_by_locale",
+      "playtime",
+      "DLC classification",
+      "base-game relation",
+      "community aggregates",
+      "game modes/style",
+      "trailer",
+      "gameplay",
+      "screenshots",
+      "curated cover",
+      "editorial notes",
+      "SEO copy"
+    ]
+  },
+  "sync_rules": [
+    "Match stable Microsoft product ID first; title plus year is a fallback only for one unambiguous legacy record.",
+    "Update only Microsoft-owned facts from a complete, validated snapshot.",
+    "Preserve all unknown fields and all locally owned fields.",
+    "Never hard-delete a local record because it disappears from a single Microsoft snapshot.",
+    "Mark unavailable records while retaining their last known plan membership and editorial data.",
+    "DLC and non-game products live in separate collections and are excluded from game counts.",
+    "New games enter with needs_enrichment status; do not fabricate playtime, translation, DLC or editorial facts.",
+    "Never replace an existing local translation or playtime value with Microsoft metadata."
+  ],
+  "publication": {
+    "canonical_store": "data/catalogue.local.json",
+    "editorial_store": "data/editorial/",
+    "storefront": "SellAuth theme assets",
+    "strategy": "Pull current theme, validate and prepare local assets, push with zero deletions, retain immutable versioned snapshots."
+  }
+}

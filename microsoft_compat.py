@@ -172,6 +172,8 @@ def _microsoft_item(source_game, product, old, language):
     name = str(source_game["name"]).strip()
     product_id = str(source_game["product_id"])
     item.update({
+        "product_id": product_id,
+        "source_product_ids": list(product.get("SourceProductIds") or [product_id]),
         "name": name,
         "url": _store_url(name, product_id, language),
         "plans": list(source_game.get("plans", [])),

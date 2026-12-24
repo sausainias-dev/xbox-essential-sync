@@ -1,0 +1,7 @@
+# SellAuth theme files are pulled in each Actions run, never committed here.
+themes/
+.sellauth/
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/

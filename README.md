@@ -1,62 +1,101 @@
-# Xbox Game Pass production catalogue for Subli.one
+# Subli.one — Persistent local Xbox catalogue
 
-The production catalogue is sourced exclusively from Microsoft's public Xbox Game Pass catalogue API.
+The Microsoft feed is **not** the website's database. It is an upstream change source used by the server-side synchronization job.
 
-## Production data flow
+The durable source of truth is the Git-tracked local catalogue and its editorial assets in this repository. SellAuth receives a validated, versioned copy of those local files. Visitors' browsers read only the files published in the SellAuth theme; they do not call Microsoft catalogue APIs or GitHub raw feeds.
 
-1. `microsoft_catalog.py` reads Microsoft's public SIGL lists and hydrates product metadata.
-2. `microsoft_compat.py` converts Microsoft product IDs, plan membership, platform availability, New Releases, Leaving Soon and Coming Soon into the stable Subli.one JSON contract.
-3. `microsoft_sync.py` validates the complete result before writing the production files.
-4. GitHub Actions publishes the validated files on the default `main` branch.
+## Data ownership
 
-The production runtime files are:
+| Data | Owner | Automatic sync behavior |
+| --- | --- | --- |
+| Stable local game identity and Microsoft product IDs | Local catalogue | Match by product ID first; title/year only as an unambiguous migration fallback |
+| Current Game Pass plans, new/leaving state and official membership dates | Microsoft sync | Refresh from a complete, validated Microsoft snapshot |
+| Local descriptions and all translations | Local editorial data | Never overwritten by Microsoft |
+| Playtime estimates (main story, main + extras, completionist, early access) | Local editorial data | Never overwritten |
+| DLC / expansion classification and base-game relationships | Local DLC registry | Never automatically deleted or inferred from a title |
+| Community ratings, status totals, game modes/style, trailers, notes and SEO copy | Local editorial data | Never overwritten |
+| Artwork and screenshots | Local editorial/theme data | Microsoft may fill an empty value; an existing curated value is retained |
 
-- `xbox-essential.json` — the single authoritative catalogue for all six services.
-- `upcoming-game-pass-games.json` and `upcoming-game-pass-games.html` — Microsoft's official Coming Soon list for Game Pass Ultimate.
-- `xbox-essential-added-dates.json` — a compact index derived only from Microsoft's `PassMetadataByPassProductId`.
+Unknown fields are preserved by default. To introduce a new locally owned field, add it to the relevant local record or editorial file; do not add it to the Microsoft-owned field set.
 
-The old GameScriptions scraper and its scheduled workflows are retired. There is no fallback to the old provider. If Microsoft's feed is incomplete, inconsistent or unavailable during a sync, validation fails and the last successfully published Microsoft-backed catalogue remains in place.
+## Persistent local database
 
-## Metadata continuity
+- `data/catalogue.local.json` is the canonical record store.
+- `data/catalogue.local.json` keeps active games and games no longer present in the current Game Pass snapshot.
+- Removed games receive `availability.status = "not_currently_in_game_pass"`; their local data, translations, DLC links and playtime are retained.
+- `data/editorial/` contains the existing separate local research files and localized description files: metadata, playtime, fallback, historical added dates, EA Play verification and language-specific game descriptions.
+- `data/editorial/locales/` contains SellAuth interface locale JSON files (currently LT, EN and DE). These are imported once and then Git-owned, just like the editorial data.
+- The recovered Game Pass description sets are retained for LT, EN, DE, FR and ES. PL, IT, NL and PT placeholder files are preserved as placeholders and are not represented as completed translations.
+- `data/editorial/xbox-catalogue-dlc-index.json` is a separate, manually owned DLC registry. During the first import, only rows explicitly marked `is_dlc=true` are recovered from the original metadata and playtime files. PC-name variants are grouped as aliases, and all playtime fields are kept. Unknown parent-game relationships remain blank rather than being guessed.
+- `data/catalogue.local.json` retains Microsoft non-game product types in a separate audit collection; partial API samples are marked as partial and never assumed to be a complete DLC feed.
+- Git history retains previous versions. SellAuth also receives immutable, versioned catalogue snapshot files alongside the current stable aliases, with content-hash cache versions for changed assets.
 
-On the first Microsoft publication, the previous published JSON is read only as a one-time metadata cache for fields Microsoft does not expose consistently (for example, editorial descriptions, playtime estimates and community aggregates). Microsoft remains authoritative for all live game identities, product links, plan membership, plan counts, platforms, new/leaving flags and arrival dates.
+The first successful SellAuth-enabled run bootstraps the editorial files from the currently installed theme. It imports each file only when the repository copy does not already exist. Once imported, the Git repository is authoritative; the workflow never overwrites repository editorial files from the theme.
 
-The previous catalogue is never fetched from an external provider. After the first successful cutover, subsequent runs use the last published Microsoft-backed JSON as the metadata cache.
+## Microsoft synchronization behavior
 
-Old provider URLs are never emitted in the production game records. All game links are canonical Microsoft Store URLs.
+1. Fetch all plan and product facts server-side.
+2. Validate the snapshot and plan counts before changing local data.
+3. Match each product by its stable product ID.
+4. Update Microsoft-owned membership and official facts only.
+5. Preserve every local-only field and every previously known record.
+6. Mark absent records unavailable; never hard-delete them.
+7. Save a complete local database and the backward-compatible site JSON.
+8. Validate the local database, editorial assets and generated feeds.
+9. Publish the checked local data into SellAuth only after the current theme has been pulled successfully.
 
-## Validation and fail-safe behavior
+An empty, malformed or partial catalogue fails closed. It cannot replace the last valid local catalogue or trigger mass removals.
 
-Before writing production data, the publisher checks:
+## SellAuth publishing
 
-- non-empty Microsoft source and hydrated product IDs;
-- exact plan counts against the Microsoft API response;
-- valid and internally consistent plan/new/leaving membership;
-- unique product IDs, canonical titles and Microsoft Store URLs;
-- valid field types and Microsoft-only source links;
-- minimum description, cover, screenshot and genre coverage;
-- count consistency for the official upcoming list.
+The official SellAuth Theme CLI pulls the current remote theme before each update. This is deliberate: the CLI compares the local and remote theme trees and can delete remote files that are absent locally. Publishing from a fresh pull prevents unrelated theme files from being removed.
 
-Files are written atomically only after all checks pass. A failed run cannot overwrite the last good catalogue.
+The publishing step:
+- uploads the validated local catalogue and upcoming feed to `assets/`;
+- keeps immutable versioned JSON copies for rollback;
+- copies the Git-owned editorial JSON assets to the theme;
+- changes `xbox-catalogue-core.js`, `custom.js`, both Upcoming scripts and Nunjucks `data-feed-url` / `data-live-url` attributes to read sibling SellAuth theme assets;
+- removes the obsolete GitHub Pages preconnect;
+- patches the installed Theme CLI with a preflight guard: if any remote file is missing from the freshly pulled local theme, the CLI aborts **before any upload or deletion**;
+- verifies that Theme CLI reports a completed push with **zero deletions**.
 
-## Development
+The no-delete guard is fail-closed. If SellAuth changes the CLI implementation and the known sync block cannot be safely patched, the workflow stops rather than publishing with deletion behavior.
 
-Run the offline unit tests:
+It does not apply or activate a different theme.
+
+### GitHub Actions secrets
+
+In GitHub → Settings → Secrets and variables → Actions, add:
+
+- `SELLAUTH_API_KEY` — scoped SellAuth API key (keep it secret; never add it to source files).
+- `SELLAUTH_SHOP_ID` — numeric SellAuth Shop ID.
+- `SELLAUTH_THEME_ID` — ID of the theme currently used by subli.one.
+
+If these three secrets are absent, the Microsoft-to-local-database sync still runs and commits the local catalogue, but publishing to SellAuth is skipped. When all three are present, the workflow pulls the theme, imports any missing editorial assets, syncs the local database and publishes the local copy.
+
+The official CLI documents the Theme ID in Storefront → Themes → Edit theme, and its pull/push commands in [sellauth-theme-cli](https://github.com/sellauth-com/sellauth-theme-cli).
+
+## Manual enrichment workflow
+
+Edit the appropriate file in `data/editorial/` or the matching game's `data` object in `data/catalogue.local.json`, then commit the change to `main`.
+
+Recommended manual fields:
+- `playtime`: main story, main + extras, completionist, estimate type, source and confidence.
+- `localized_descriptions`: keyed by locale (`lt`, `en`, `de`, `fr`, `es`, etc.).
+- `dlc`: entity type, base game ID/name, standalone status and verified relationship.
+- `seo`: page title, meta description, intro and editorial status.
+- `manual`: reviewer, source, notes and last-reviewed date.
+
+The sync workflow preserves unknown/manual fields. For bulk editorial work, update one asset file at a time and validate its JSON before merging.
+
+## Development and validation
+
+Install dependencies and run:
 
 ```bash
+pip install -r requirements.txt
 python -m unittest discover -s tests -v
-```
-
-Fetch and validate the current Microsoft catalogue without changing files:
-
-```bash
 python microsoft_sync.py --check
 ```
 
-Publish the validated catalogue locally:
-
-```bash
-python microsoft_sync.py
-```
-
-The GitHub Actions workflow runs the check on pull requests and publishes on the default branch, on a six-hour schedule, or through manual dispatch.
+The normal workflow runs every six hours and can also be started manually. Pull requests run validation without writing production data or publishing a SellAuth theme.
