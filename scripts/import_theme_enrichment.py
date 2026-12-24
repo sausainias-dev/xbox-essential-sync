@@ -212,7 +212,7 @@ def merge_recovered_dlc_assets(editorial_dir: Path) -> dict:
         "explicit_dlc_rows_imported": imported,
         "policy": "Only explicit is_dlc=true flags are classified; no parent-game relationship is fabricated.",
     }
-    index_path.write_text(json.dumps(index, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+    index_path.write_text(json.dumps(index, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     return index["recovery"]
 
 
