@@ -184,6 +184,7 @@ def bootstrap_database(previous_catalog: dict, db_path: Path | None = None) -> d
         },
         "games": records,
         "dlc": {},
+        "non_game_products": {},
         "manual_records": {},
         "sync_history": [],
     }
@@ -268,6 +269,8 @@ def merge_local_catalogue(
         raise RuntimeError("Local DB games collection is invalid.")
     if not isinstance(db.get("dlc", {}), dict):
         raise RuntimeError("Local DB DLC collection is invalid.")
+    if not isinstance(db.get("non_game_products", {}), dict):
+        db["non_game_products"] = {}
 
     # Seed only missing records from the recovered, explicitly curated DLC index.
     # Existing manual DLC records always win and are never overwritten here.
@@ -284,6 +287,36 @@ def merge_local_catalogue(
             if not dlc_key:
                 continue
             db["dlc"].setdefault(dlc_key, copy.deepcopy(dlc))
+
+    # Microsoft's API explicitly identifies some non-game product types, but
+    # only a sample is exposed in the snapshot. Keep an append-only audit
+    # registry; do not pretend this sample is a complete DLC catalogue.
+    excluded = fresh_catalog.get("product_type_excluded_sample") or {}
+    if isinstance(excluded, dict):
+        for product_id, product_type in excluded.items():
+            pid = str(product_id).strip().upper()
+            if not pid:
+                continue
+            existing = db["non_game_products"].get(pid, {})
+            if not isinstance(existing, dict):
+                existing = {}
+            existing.update({
+                "product_id": pid,
+                "microsoft_product_type": str(product_type),
+                "last_seen_at": timestamp,
+                "source": "Microsoft product hydration",
+                "classification_status": existing.get("classification_status", "needs_manual_classification"),
+            })
+            db["non_game_products"][pid] = existing
+    db["non_game_product_audit"] = {
+        "last_seen_at": timestamp,
+        "excluded_count_reported": fresh_catalog.get("product_type_excluded_count", 0),
+        "sample_count_received": len(excluded) if isinstance(excluded, dict) else 0,
+        "sample_is_complete": bool(
+            isinstance(excluded, dict)
+            and len(excluded) == fresh_catalog.get("product_type_excluded_count", -1)
+        ),
+    }
 
     fresh_games = fresh_catalog.get("games")
     if not isinstance(fresh_games, list) or not fresh_games:
@@ -400,8 +433,9 @@ def validate_local_database(db: dict) -> dict:
         raise RuntimeError("Unsupported local catalogue schema version.")
     games = db.get("games")
     dlc = db.get("dlc")
-    if not isinstance(games, dict) or not isinstance(dlc, dict):
-        raise RuntimeError("Local catalogue games/DLC collections must be objects.")
+    non_game = db.get("non_game_products", {})
+    if not isinstance(games, dict) or not isinstance(dlc, dict) or not isinstance(non_game, dict):
+        raise RuntimeError("Local catalogue games/DLC/non-game collections must be objects.")
 
     ids = set()
     active = 0
@@ -430,5 +464,6 @@ def validate_local_database(db: dict) -> dict:
         "active_game_records": active,
         "retained_unavailable_records": len(games) - active,
         "dlc_records": len(dlc),
+        "non_game_product_records": len(non_game),
         "manual_records": len(db.get("manual_records") or {}),
     }
