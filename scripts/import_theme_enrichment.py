@@ -82,6 +82,30 @@ def main() -> None:
         if not target.exists():
             shutil.copy2(source, target)
             imported.append(name)
+        elif name == "xbox-catalogue-dlc-index.json":
+            # DLC is an additive registry. Merge missing records from the live
+            # theme into Git without replacing manually edited Git-owned rows.
+            source_payload = json.loads(source.read_text(encoding="utf-8"))
+            target_payload = json.loads(target.read_text(encoding="utf-8"))
+            existing = target_payload.setdefault("records", [])
+            known = {
+                str(row.get("canonical_content_id"))
+                for row in existing if isinstance(row, dict) and row.get("canonical_content_id")
+            }
+            added = [
+                row for row in source_payload.get("records", [])
+                if isinstance(row, dict)
+                and row.get("canonical_content_id")
+                and str(row["canonical_content_id"]) not in known
+            ]
+            if added:
+                existing.extend(added)
+                target_payload["record_count"] = len(existing)
+                target_payload["updated_at"] = source_payload.get("updated_at") or target_payload.get("updated_at")
+                target.write_text(json.dumps(target_payload, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+                imported.append(name + " (merged additions)")
+            else:
+                retained.append(name)
         else:
             retained.append(name)
 
