@@ -40,6 +40,7 @@ concurrency:
 
 jobs:
   sync:
+    if: github.event_name != 'push' || github.actor != 'github-actions[bot]'
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
@@ -132,6 +133,26 @@ jobs:
           print(json.dumps(validate_local_database(db), ensure_ascii=False, indent=2))
           PY
 
+      - name: Commit local database, editorial data and validated feeds
+        if: github.event_name != 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add local_catalogue.py microsoft_catalog.py microsoft_compat.py microsoft_sync.py
+          git add scripts data tests .github/workflows/microsoft-sync.yml
+          git add xbox-essential.json xbox-essential-added-dates.json
+          git add upcoming-game-pass-games.json upcoming-game-pass-games.html
+          if git diff --cached --quiet; then
+            echo "Local catalogue and editorial data are unchanged."
+            exit 0
+          fi
+          git commit -m "Update persistent local Xbox catalogue"
+          git push origin HEAD
+
+
       - name: Prepare local-only feeds and publish the theme to SellAuth
         if: steps.sellauth.outputs.enabled == 'true' && github.event_name != 'pull_request'
         shell: bash
@@ -152,21 +173,3 @@ jobs:
             exit 1
           fi
 
-      - name: Commit local database, editorial data and validated feeds
-        if: github.event_name != 'pull_request'
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          set -euo pipefail
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add local_catalogue.py microsoft_catalog.py microsoft_compat.py microsoft_sync.py
-          git add scripts data tests .github/workflows/microsoft-sync.yml
-          git add xbox-essential.json xbox-essential-added-dates.json
-          git add upcoming-game-pass-games.json upcoming-game-pass-games.html
-          if git diff --cached --quiet; then
-            echo "Local catalogue and editorial data are unchanged."
-            exit 0
-          fi
-          git commit -m "Update persistent local Xbox catalogue"
-          git push origin HEAD
