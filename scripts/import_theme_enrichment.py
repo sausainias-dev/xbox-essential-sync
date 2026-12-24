@@ -49,6 +49,35 @@ REQUIRED = {
     "xbox-game-pass-ultimate-lt-descriptions.json",
 }
 
+MINIMUM_GAME_COUNTS = {
+    "xbox-catalogue-local-metadata.json": 1392,
+    "xbox-catalogue-playtime.json": 468,
+    "xbox-catalogue-fallback.json": 690,
+    "xbox-catalogue-added-dates.json": 431,
+    "xbox-game-pass-ultimate-lt-catalog.json": 660,
+    "xbox-game-pass-ultimate-lt-descriptions.json": 721,
+    "xbox-game-pass-ultimate-en-descriptions.json": 701,
+    "xbox-game-pass-ultimate-de-descriptions.json": 721,
+    "xbox-game-pass-ultimate-fr-descriptions.json": 725,
+    "xbox-game-pass-ultimate-es-descriptions.json": 726,
+    "upcoming-game-pass-games-lt-descriptions.json": 112,
+    "upcoming-translations-en.json": 2,
+    "upcoming-translations-de.json": 112,
+    "upcoming-translations-fr.json": 112,
+    "upcoming-translations-es.json": 112,
+}
+
+
+def payload_count(payload: object) -> int:
+    if isinstance(payload, list):
+        return len(payload)
+    if isinstance(payload, dict):
+        for key in ("games", "records", "descriptions", "items"):
+            value = payload.get(key)
+            if isinstance(value, (list, dict)):
+                return len(value)
+    return 0
+
 
 def sha256(path: Path) -> str:
     digest = hashlib.sha256()
@@ -110,6 +139,19 @@ def main() -> None:
             retained.append(name)
 
         current = target if target.exists() else source
+        if name in MINIMUM_GAME_COUNTS and current.suffix.lower() == ".json":
+            try:
+                payload = json.loads(current.read_text(encoding="utf-8"))
+            except (OSError, json.JSONDecodeError) as exc:
+                raise SystemExit(f"Editorial asset is not valid JSON: {name}: {exc}") from exc
+            actual_count = payload_count(payload)
+            minimum_count = MINIMUM_GAME_COUNTS[name]
+            if actual_count < minimum_count:
+                raise SystemExit(
+                    f"Editorial asset is shorter than its recovered baseline: "
+                    f"{name} has {actual_count}, expected at least {minimum_count}. "
+                    "Refusing to replace or publish a reduced local data set."
+                )
         manifest[name] = {
             "sha256": sha256(current),
             "bytes": current.stat().st_size,
