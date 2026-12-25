@@ -1228,7 +1228,6 @@ SPECIALIZED_PLAYTIME_FIELDS = {
     "early_access_initial_content_hours",
 }
 SPECIALIZED_DLC_LOCAL_FIELDS = SPECIALIZED_LOCAL_FIELDS | {
-    "description", "description_en", "url", "year", "platforms",
     "standalone_expansion", "requires_base_game",
 }
 
@@ -1422,10 +1421,31 @@ def apply_specialized_catalogue_sources(
                 value = row.get(field)
                 if value not in (None, "", [], {}):
                     local_data[field] = copy.deepcopy(value)
-            if isinstance(row.get("playtime"), dict):
-                record["playtime"] = copy.deepcopy(row["playtime"])
-            for field in ("base_game_product_id", "base_game_name", "requires_base_game", "standalone_expansion"):
-                if row.get(field) not in (None, "") and not record.get(field):
+            # The playtime file owns all duration values; the DLC index owns
+            # classification and an optional explicit parent Product ID only.
+            local_parent_id = str(row.get("base_game_product_id") or "").strip().upper()
+            if local_parent_id and not record.get("base_game_product_id"):
+                record["base_game_product_id"] = local_parent_id
+                parent_matches = [
+                    game_key for game_key, game_record in games.items()
+                    if isinstance(game_record, dict)
+                    and (
+                        str(game_record.get("product_id") or game_key).strip().upper() == local_parent_id
+                        or local_parent_id in [
+                            str(value).strip().upper()
+                            for value in (game_record.get("data") or {}).get("source_product_ids", [])
+                        ]
+                    )
+                ]
+                if len(parent_matches) > 1:
+                    raise RuntimeError(f"Local DLC parent Product ID {local_parent_id} matches multiple games.")
+                if len(parent_matches) == 1:
+                    record["base_game_id"] = parent_matches[0]
+                    record["base_game_name"] = games[parent_matches[0]]["data"].get("name")
+                elif _nonempty(row.get("base_game_name")):
+                    record["base_game_name"] = row["base_game_name"]
+            for field in ("requires_base_game", "standalone_expansion"):
+                if row.get(field) not in (None, "") and record.get(field) in (None, ""):
                     record[field] = copy.deepcopy(row[field])
 
     active_by_pid = {
@@ -1451,7 +1471,6 @@ def apply_specialized_catalogue_sources(
         if not isinstance(record, dict):
             continue
         row["playtime"] = copy.deepcopy(record.get("playtime") or {})
-        row["local_data"] = copy.deepcopy(record.get("local_data") or {})
         for field in ("base_game_product_id", "base_game_id", "base_game_name", "requires_base_game", "standalone_expansion"):
             if record.get(field) not in (None, ""):
                 row[field] = copy.deepcopy(record[field])
