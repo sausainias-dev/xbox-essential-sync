@@ -440,6 +440,9 @@ def apply_specialized_editorial_data(catalog: dict, db: dict, editorial_dir: Pat
             dlc["base_game_product_id"] = str(base_id).strip().upper()
             base_data = record_by_pid[dlc["base_game_product_id"]].get("data", {})
             dlc["base_game_name"] = base_data.get("name") or base_name
+            base_game = active_by_pid.get(dlc["base_game_product_id"])
+            if isinstance(base_game, dict) and base_game.get("url"):
+                dlc["base_game_url"] = base_game["url"]
         elif base_name:
             candidates = [
                 game for game in catalog.get("games", [])
@@ -448,6 +451,7 @@ def apply_specialized_editorial_data(catalog: dict, db: dict, editorial_dir: Pat
             if len(candidates) == 1:
                 dlc["base_game_product_id"] = product_id_from_game(candidates[0])
                 dlc["base_game_name"] = candidates[0].get("name")
+                dlc["base_game_url"] = candidates[0].get("url")
 
     return stats
 
