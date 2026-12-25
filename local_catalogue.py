@@ -52,6 +52,9 @@ LOCAL_ENRICHMENT_FIELDS = {
     "playtime_category", "playtime_hours", "playtime",
     "main_story_hours", "main_story_with_extras_hours",
     "completionist_hours", "completion_100_hours",
+    "estimated_average_playtime_hours", "estimated_playtime_min_hours",
+    "estimated_playtime_max_hours", "main_story_hours_display",
+    "early_access_hours", "early_access_initial_content_hours",
     "game_modes", "game_style", "trailer_url", "gameplay_url",
     "community_rating", "community_sentiment", "community_rating_count",
     "community_total", "community_status_counts",
@@ -1219,7 +1222,10 @@ SPECIALIZED_PLAYTIME_FIELDS = {
     "completionist_hours", "completionist_hours_type", "completion_100_hours",
     "playtime_category", "playtime_hours", "playtime_estimate_type",
     "playtime_source_url", "playtime_confidence", "last_verified",
+    "estimated_average_playtime_hours", "estimated_playtime_min_hours",
+    "estimated_playtime_max_hours", "main_story_hours_display",
     "early_access_hours", "early_access_hours_type",
+    "early_access_initial_content_hours",
 }
 SPECIALIZED_DLC_LOCAL_FIELDS = SPECIALIZED_LOCAL_FIELDS | {
     "description", "description_en", "url", "year", "platforms",
