@@ -36,9 +36,9 @@ permissions:
 
 concurrency:
   group: subli-local-xbox-catalogue
-  # Only the newest verified catalogue snapshot should reach the publisher.
-  # A newer push cancels an older run before it can race on generated JSON files.
-  cancel-in-progress: true
+  # Never cancel a running catalogue sync or SellAuth push. A newer event may
+  # wait as the single pending run, but cannot interrupt an in-flight publish.
+  cancel-in-progress: false
 
 jobs:
   sync:
@@ -120,6 +120,10 @@ jobs:
             --output data/editorial
         env:
           SELLAUTH_THEME_ID: 257033
+
+      - name: Migrate the retired enrichment overlay into specialized local sources once
+        if: github.event_name != 'pull_request'
+        run: python scripts/migrate_legacy_enrichment.py
 
       - name: Fetch Microsoft facts and merge into persistent local database
         run: python microsoft_sync.py
