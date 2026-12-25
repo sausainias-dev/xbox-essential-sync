@@ -1,7 +1,7 @@
 import unittest
 from unittest.mock import Mock, patch
 
-from microsoft_catalog import BATCH_SIZE, PLAN_LISTS, SIDE_LISTS, MicrosoftCatalog, MicrosoftCatalogError, PASS_IDS, PASS_UBISOFT_PC, canonicalize_products, derive_pass_memberships, filter_game_products
+from microsoft_catalog import BATCH_SIZE, PLAN_LISTS, SIDE_LISTS, MicrosoftCatalog, MicrosoftCatalogError, PASS_IDS, PASS_UBISOFT_PC, active_game_pass_durable_products, canonicalize_products, derive_pass_memberships, filter_game_products
 
 
 class FakeResponse:
@@ -200,6 +200,29 @@ class MicrosoftCatalogTests(unittest.TestCase):
         self.assertEqual(set(products["GAME"]["AvailablePlatforms"]), {"XboxSeriesX", "XboxOne", "PC"})
         self.assertEqual(products["DLC"]["ProductType"], "Durable")
         self.assertEqual(products["DLC"]["AvailablePlatforms"], ["PC"])
+
+    def test_only_durable_products_in_current_game_pass_plans_enter_dlc_candidates(self):
+        raw_products = {
+            "DLC-ULT": {"ProductTitle": "Ultimate DLC", "ProductType": "Durable"},
+            "DLC-PC": {"ProductTitle": "PC DLC", "ProductType": "Durable"},
+            "DLC-EA": {"ProductTitle": "EA Play Extra", "ProductType": "Durable"},
+            "DLC-COMING": {"ProductTitle": "Coming Soon DLC", "ProductType": "Durable"},
+            "GAME": {"ProductTitle": "Base Game", "ProductType": "Game"},
+        }
+        membership = {
+            "DLC-ULT": ["ultimate"],
+            "DLC-PC": ["pc", "ultimate"],
+            "DLC-EA": ["ea_play"],
+        }
+
+        result = active_game_pass_durable_products(raw_products, membership)
+
+        self.assertEqual(
+            [item["product_id"] for item in result],
+            ["DLC-PC", "DLC-ULT"],
+        )
+        self.assertEqual(result[0]["plans"], ["pc", "ultimate"])
+        self.assertEqual(result[1]["plans"], ["ultimate"])
 
     def test_known_non_game_products_are_excluded_from_game_catalog(self):
         from microsoft_catalog import _merge_products
