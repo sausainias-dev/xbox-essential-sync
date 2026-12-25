@@ -150,11 +150,8 @@ FIXTURE = r"""<!doctype html>
 window.__xboxE2eOpenClicks = [];
 window.__xboxE2eAllClicks = [];
 window.__xboxE2ePointerEvents = [];
-window.__xboxE2eCancelCalls = [];
 window.__xboxE2eWindowEvents = [];
-const __e2eOriginalPreventDefault = Event.prototype.preventDefault;
-Event.prototype.preventDefault = function() {
-  if (["pointerdown","pointerup","pointercancel","mousedown","mouseup","click"].includes(this.type)) {
+["pointerdown","pointerup","pointercancel","mousedown","mouseup","click"].includes(this.type)) {
     const target = this.target instanceof Element ? this.target : null;
     window.__xboxE2eCancelCalls.push({
       type:this.type,
@@ -516,12 +513,14 @@ def main() -> None:
                         f"Mobile page has horizontal overflow: {mobile_metrics}")
                 require(mobile_metrics["panelLeft"] >= -1 and mobile_metrics["panelRight"] <= mobile_metrics["viewport"] + 1,
                         f"Mobile filter panel escapes the viewport: {mobile_metrics}")
-                mobile.screenshot(path=str(args.artifacts / "catalogue-mobile-390.png"), full_page=True)
-                toggle.click()
+                mobile.screenshot(path=str(args.artifacts / "catalogue-mobile-390.png"), full_page=False)
+                mobile.keyboard.press("Escape")
                 mobile.wait_for_function(
                     "() => !document.querySelector('[data-xbox-mobile-filter-controls]')?.classList.contains('is-open')",
                     timeout=5000,
                 )
+                require(toggle.get_attribute("aria-expanded") == "false",
+                        "Escape did not reset the mobile filter toggle aria-expanded state.")
                 mobile.locator("[data-xbox-search]").fill(candidate_name)
                 mobile_card = mobile.locator("[data-xbox-grid] [data-xbox-open]").filter(has_text=candidate_name).first
                 mobile_card.wait_for(state="visible", timeout=30000)
@@ -570,7 +569,6 @@ def main() -> None:
                       clickEvents:window.__xboxE2eOpenClicks || [],
                       allClicks:window.__xboxE2eAllClicks || [],
                       pointerEvents:window.__xboxE2ePointerEvents || [],
-                      cancelCalls:window.__xboxE2eCancelCalls || [],
                       windowEvents:window.__xboxE2eWindowEvents || [],
                       pageErrors:[]
                     })""")
@@ -589,7 +587,7 @@ def main() -> None:
                 }""")
                 require(modal_metrics["left"] >= -1 and modal_metrics["right"] <= modal_metrics["viewport"] + 1,
                         f"Mobile game modal escapes the viewport: {modal_metrics}")
-                mobile.screenshot(path=str(args.artifacts / "catalogue-mobile-modal.png"), full_page=True)
+                mobile.screenshot(path=str(args.artifacts / "catalogue-mobile-modal.png"), full_page=False)
                 mobile.keyboard.press("Escape")
                 mobile.wait_for_function(
                     "() => { const el=document.querySelector('[data-xbox-modal]'); return el && el.hidden; }",
