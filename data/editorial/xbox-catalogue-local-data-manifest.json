@@ -1,67 +1,102 @@
 {
-  "schema_version": 2,
+  "schema_version": 3,
   "catalogue_id": "subli-xbox-game-pass-local-data",
   "generated_at": "2026-12-25",
   "ownership": {
     "microsoft": [
-      "product_id",
-      "source_product_ids",
-      "current plans",
-      "new/leaving plan flags",
-      "official plan dates",
-      "description",
-      "developer",
-      "publisher",
-      "genres",
-      "platforms",
+      "product identity and Microsoft product IDs",
+      "current Game Pass plans and new/leaving flags",
+      "official membership dates",
+      "configured-locale product description",
+      "developer and publisher",
+      "genres and supported platforms",
       "cover and tile artwork",
       "hero and titled hero artwork",
       "screenshots and image gallery",
       "trailers and videos",
       "approximate install size in bytes",
-      "content rating system and rating value"
+      "content-rating system, value and age"
     ],
     "local": [
-      "reviewed translations",
-      "playtime estimates and provenance",
-      "game modes and style",
+      "playtime estimates and source provenance",
+      "game modes and game style",
+      "translations for non-configured Microsoft locales and their provenance",
       "community data",
-      "local notes",
-      "manual SEO fields",
-      "DLC relation hints for DLC already confirmed in Game Pass by Microsoft"
+      "local notes and SEO copy",
+      "optional base-game relation hints for DLC already confirmed in Game Pass by Microsoft"
     ],
-    "removed_from_manual": [
-      "cover_url",
-      "regional_cover_url",
-      "screenshot_urls",
-      "images",
-      "image_hero_url",
-      "image_titled_hero_url",
-      "trailers",
-      "trailer_url",
-      "gameplay_url",
-      "approximate_size_bytes",
-      "content_rating"
-    ],
-    "gamepass_dlc": "Current Game Pass Durable products are generated from Microsoft's Game Pass product lists into xbox-catalogue-gamepass-dlc.json. The DLC index may provide an optional parent-game hint only; it cannot establish membership."
+    "generated": [
+      "xbox-essential.json",
+      "upcoming-game-pass-games.json",
+      "xbox-catalogue-gamepass-dlc.json",
+      "xbox-essential-added-dates.json"
+    ]
   },
-  "deletion_policy": "Never hard-delete local game, DLC, translation, playtime or editorial records because one Microsoft snapshot omits them.",
-  "migration_baselines": {
-    "xbox-catalogue-local-metadata.json": 1392,
-    "xbox-catalogue-playtime.json": 468,
-    "xbox-catalogue-fallback.json": 690,
-    "xbox-game-pass-ultimate-lt-catalog.json": 660,
-    "xbox-catalogue-added-dates.json": 431,
-    "xbox-game-pass-ultimate-lt-descriptions.json": 721,
-    "xbox-game-pass-ultimate-en-descriptions.json": 701,
-    "xbox-game-pass-ultimate-de-descriptions.json": 721,
-    "xbox-game-pass-ultimate-fr-descriptions.json": 725,
-    "xbox-game-pass-ultimate-es-descriptions.json": 726,
-    "upcoming-game-pass-games-lt-descriptions.json": 112,
-    "upcoming-translations-en.json": 2,
-    "upcoming-translations-de.json": 112,
-    "upcoming-translations-fr.json": 112,
-    "upcoming-translations-es.json": 112
+  "domain_sources": {
+    "xbox-catalogue-local-metadata.json": {
+      "records": 430,
+      "product_id_records": 424,
+      "unmatched_legacy_records": 6,
+      "owner": "game_modes and game_style",
+      "join": "product_id first; title/year only when unique"
+    },
+    "xbox-catalogue-playtime.json": {
+      "records": 619,
+      "product_id_records": 363,
+      "unmatched_historical_records": 256,
+      "migrated_from_manual_records": 338,
+      "duplicate_rows_collapsed": 56,
+      "owner": "playtime estimates and provenance",
+      "join": "product_id first; title/year only when unique"
+    },
+    "xbox-game-pass-ultimate-lt-descriptions.json": {
+      "entries": 798,
+      "migrated_product_id_records": 95,
+      "owner": "Lithuanian translations and provenance"
+    },
+    "xbox-game-pass-ultimate-en-descriptions.json": {
+      "entries": 781,
+      "migrated_product_id_records": 98,
+      "owner": "English localized copy and provenance; Microsoft description takes precedence in the configured sync locale"
+    },
+    "xbox-game-pass-ultimate-de-descriptions.json": {
+      "entries": 798,
+      "migrated_product_id_records": 95,
+      "owner": "German translations and provenance"
+    },
+    "xbox-game-pass-ultimate-fr-descriptions.json": {
+      "entries": 801,
+      "migrated_product_id_records": 95,
+      "owner": "French translations and provenance"
+    },
+    "xbox-game-pass-ultimate-es-descriptions.json": {
+      "entries": 802,
+      "migrated_product_id_records": 95,
+      "owner": "Spanish translations and provenance"
+    },
+    "xbox-catalogue-dlc-index.json": {
+      "records": 3,
+      "owner": "optional legacy DLC relation metadata only"
+    }
+  },
+  "retired_sources_pending_cleanup": [
+    "data/editorial/manual-game-enrichment.json",
+    "data/editorial/xbox-catalogue-fallback.json",
+    "scripts/apply_game_enrichment_issue.py",
+    ".github/workflows/manual-game-enrichment.yml",
+    ".github/ISSUE_TEMPLATE/game-enrichment.yml"
+  ],
+  "safety": {
+    "canonical_database": "data/catalogue.local.json",
+    "database_records_at_migration": {
+      "games": 771,
+      "dlc": 3,
+      "non_game_products": 8
+    },
+    "deletion_policy": "Never hard-delete local game, DLC, translation, playtime or editorial records because one Microsoft snapshot omits them.",
+    "identity_policy": "No fuzzy title matching. Stable product ID first; otherwise a unique exact normalized title/year match. Ambiguous source rows stay preserved but are not applied.",
+    "backup_policy": "No generated backup catalogue or per-deploy full-feed snapshots. Git history is the rollback mechanism.",
+    "publication_policy": "No live SellAuth publication during migration or pull-request validation. Publication requires an explicit separately approved run and a zero-deletions check."
   },
   "locale_status": {
     "available": [
@@ -79,5 +114,5 @@
     ],
     "note": "Placeholder language files are retained but are not treated as complete translations."
   },
-  "runtime_policy": "SellAuth storefront JavaScript reads only local theme assets for catalogue JSON. Microsoft requests are server-side in GitHub Actions."
+  "runtime_policy": "Microsoft requests run server-side. The storefront reads only validated JSON assets published to the active SellAuth theme."
 }
