@@ -69,7 +69,7 @@ SellAuth theme 257033      -> naršyklė skaito publikuotus assetus
 - Šaka: `feat/microsoft-details-dlc-gamepass`
 - SellAuth shop ID: `197741`; aktyvios temos ID: `257033`.
 - CI #226 buvo sėkmingas: unit testai, Microsoft sync/validacija, laikinos temos paruošimas ir desktop + 390×844 mobile browser E2E. Mobile E2E tikrino filtrų sąveiką, kortelės touch paspaudimą, modalo atidarymą ir Escape uždarymą. Ekrano nuotraukose po CSS pataisos patvirtintas tvarkingas modalo antraštės ir laikrodžio SVG vaizdas.
-- Po fallback pašalinimo paleistas naujas CI #228; būtina patikrinti jo rezultatą pagal dabartinį PR head prieš merge.
+- Po fallback pašalinimo CI #228 ir vėlesni bandymai buvo atšaukti, kai PR head atsinaujino; galutinis patvirtinimas turi būti pagal paskutinį sėkmingą run ir tiksliai jo tikrintą head SHA.
 - PR dar nesujungtas; gyva SellAuth tema dar nepakeista. E2E vykdomas laikinoje atsisiųstoje kopijoje, ne gyvoje temoje.
 - Prieš merge: palyginti PR su naujausiu `main` (šaka buvo vienu commit'u atsilikusi), patikrinti paskutinio CI sėkmę, PR diff ir workflow.
 - Po merge: paleisti GitHub Actions workflow **Subli.one local Xbox catalogue sync and SellAuth publish** ant `main`, sąmoningai nustatant `publish_sellauth=true`. Prieš tai workflow turi parsisiųsti esamą temą 257033; po push patikrinti, kad temos ID liko tas pats, push patvirtintas ir deleted files = 0.
