@@ -99,6 +99,65 @@ class MicrosoftProductionPipelineTests(unittest.TestCase):
         result = validate_outputs(snapshot, catalog, upcoming, feed)
         self.assertEqual(result["durable_dlc_count"], 1)
 
+    def test_dlc_base_game_link_requires_explicit_microsoft_parent_product_id(self):
+        snapshot, previous, _, upcoming = self.fixture()
+        parent_id = snapshot["games"][0]["product_id"]
+        snapshot["durable_products"] = [{
+            "product_id": "DLC-1",
+            "name": "Example Expansion",
+            "plans": ["ultimate"],
+            "new_plans": [],
+            "leaving_plans": [],
+            "new_plan_order": {},
+            "leaving_plan_order": {},
+        }]
+        snapshot["raw_products"] = {
+            "DLC-1": {
+                "ProductTitle": "Example Expansion",
+                "ProductType": "Durable",
+                "ParentProductId": parent_id,
+            },
+            parent_id: {
+                "ProductTitle": "Example Base Game",
+                "ProductType": "Game",
+            },
+        }
+        snapshot["raw_membership"] = {"DLC-1": ["ultimate"]}
+        feed = build_dlc_feed(snapshot)
+
+        self.assertEqual(feed["products"][0]["base_game_product_id"], parent_id)
+        self.assertEqual(feed["products"][0]["base_game_name"], "Example Base Game")
+        self.assertEqual(feed["products"][0]["base_game_link_status"], "resolved")
+        validate_outputs(snapshot, build_catalog(snapshot, previous, upcoming), upcoming, feed)
+
+    def test_dlc_parent_link_is_not_resolved_to_a_non_game_product(self):
+        snapshot, previous, _, upcoming = self.fixture()
+        snapshot["durable_products"] = [{
+            "product_id": "DLC-1",
+            "name": "Example Expansion",
+            "plans": ["ultimate"],
+            "new_plans": [],
+            "leaving_plans": [],
+            "new_plan_order": {},
+            "leaving_plan_order": {},
+        }]
+        snapshot["raw_products"] = {
+            "DLC-1": {
+                "ProductTitle": "Example Expansion",
+                "ProductType": "Durable",
+                "BaseGameProductId": "APP-1",
+            },
+            "APP-1": {
+                "ProductTitle": "Other Add-on",
+                "ProductType": "Durable",
+            },
+        }
+        snapshot["raw_membership"] = {"DLC-1": ["ultimate"]}
+        feed = build_dlc_feed(snapshot)
+
+        self.assertIsNone(feed["products"][0]["base_game_product_id"])
+        self.assertEqual(feed["products"][0]["base_game_link_status"], "unresolved")
+
     def test_pipeline_rejects_dlc_without_active_game_pass_membership(self):
         snapshot, previous, _, upcoming = self.fixture()
         snapshot["durable_products"] = [{
