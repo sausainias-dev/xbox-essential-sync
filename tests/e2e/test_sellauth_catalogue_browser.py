@@ -25,7 +25,21 @@ FIXTURE = r"""<!doctype html>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>SellAuth Xbox catalogue E2E</title>
+  <!-- Match the catalogue-specific stylesheet stack from the pulled theme's
+       layouts/master.njk and its checked-in e2e-fixture.html. -->
+  <link rel="stylesheet" href="/themes/257033/assets/custom-02-xbox-catalogue.css">
+  <link rel="stylesheet" href="/themes/257033/assets/custom-04-catalogue-design-system.css">
   <link rel="stylesheet" href="/themes/257033/assets/custom.css">
+  <link rel="stylesheet" href="/themes/257033/assets/custom-11-game-card-rhythm.css">
+  <link rel="stylesheet" href="/themes/257033/assets/custom-12-catalogue-experience.css">
+  <link rel="stylesheet" href="/themes/257033/assets/custom-13-xbox-genre-chip-overflow.css">
+  <link rel="stylesheet" href="/themes/257033/assets/custom-14-game-pass-offer-cta.css">
+  <link rel="stylesheet" href="/themes/257033/assets/custom-03-upcoming-games.css">
+  <link rel="stylesheet" href="/themes/257033/assets/custom-16-catalogue-cinematic-cards.css">
+  <link rel="stylesheet" href="/themes/257033/assets/custom-17-catalogue-card-quality.css">
+  <link rel="stylesheet" href="/themes/257033/assets/custom-18-catalogue-premium-finish.css">
+  <link rel="stylesheet" href="/themes/257033/assets/custom-20-catalogue-layout-recovery.css">
+  <link rel="stylesheet" href="/themes/257033/assets/custom-21-catalogue-list-platform-favorites.css">
 </head>
 <body>
 <section class="sa-xbox-essential-page"
