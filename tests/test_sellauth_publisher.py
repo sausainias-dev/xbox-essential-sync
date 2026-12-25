@@ -117,12 +117,71 @@ class SellAuthPublisherTests(unittest.TestCase):
         self.assertIn("failas pašalintas", audit)
         self.assertFalse((ROOT / "data" / "editorial" / "xbox-catalogue-fallback.json").exists())
 
-    def test_mobile_modal_detail_styles_are_readable_and_patch_is_idempotent(self):
+    def test_retired_regional_catalogue_snapshot_is_not_published_or_kept(self):
+        self.assertNotIn("xbox-game-pass-ultimate-lt-catalog.json", PREPARE.EDITORIAL_ASSETS)
+        self.assertFalse((ROOT / "data" / "editorial" / "xbox-game-pass-ultimate-lt-catalog.json").exists())
+
+    def test_legacy_regional_cover_sources_are_removed_from_runtime(self):
+        legacy = """    const regionalCoverIndexPromise = copy.lang === 'lt' && catalogueAssetBase
+      ? requestJson(catalogueAssetBase + 'xbox-game-pass-ultimate-lt-catalog.json?v=old')
+      : Promise.resolve([]);
+        return Promise.all([
+          Promise.resolve(data), regionalCoverIndexPromise,
+          regionalDescriptionsPromise, regionalPlaytimeIndexPromise
+        ]);
+      .then(([data, coverIndex, regionalDescriptions, regionalPlaytime]) => {
+        const coverByName = new Map();
+        if (Array.isArray(coverIndex) && coverIndex.length) {
+          coverIndex.forEach(source => {
+            if (!source || !source.name) return;
+            const cover = String(source.cover_url || source.regional_cover_url || '').trim();
+            if (/^https:\/\//i.test(cover)) coverByName.set(regionalFold(source.name), cover);
+          });
+        }
+        allGames.forEach(game => {
+          if (!game || !game.name) return;
+          const key = regionalFold(game.name);
+          const curatedCover = coverByName.get(key) || regionalCleanCoverByName.get(key) || '';
+          if (curatedCover) game.regional_cover_url = curatedCover;
+          else delete game.regional_cover_url;
+        });
+        allGames.forEach(game => {
+          const platformLabels = regionalPlatformLabelsForGame(game);
+        });
+        if (isLithuanianUltimatePage) {
+          // This artwork already exists in the linked Subli weekend guide.
+          const editorialCoverFallbacks = new Map([
+            ['mouthwashing', 'https://cdn.akamai.steamstatic.com/steam/apps/2475490/library_600x900.jpg']
+          ]);
+          allGames.forEach(game => {
+            if (!game || !game.name) return;
+            const cover = gameCoverUrl(game);
+            const fallbackCover = editorialCoverFallbacks.get(regionalFold(game.name));
+            if (!cover && fallbackCover) { game.cover_url = fallbackCover; game.regional_cover_url = fallbackCover; }
+          });
+          // The source feed controls which games belong to Ultimate.
+        }
+          const basicCard = game => {
+            const name = regionalEscape(game.name);
+            const key = regionalFold(game.name);
+            const cover = String(game.regional_cover_url || game.cover_url || regionalCleanCoverByName.get(key) || '').trim();
+          };
+          const covered = ultimate.filter(game => {
+            const cover = String(game.regional_cover_url || game.cover_url || regionalCleanCoverByName.get(regionalFold(game.name)) || '');
+            return /^https:\/\//i.test(cover);
+          }).sort(byYear);
+        }""";
+
         initial = "/* existing SellAuth styles */"
         patched = PATCH_UI.patch_styles(initial)
         self.assertIn("SUBLI_MOBILE_MODAL_DETAILS_V1", patched)
         self.assertIn("SUBLI_CARD_MICROSOFT_MEDIA_FACTS_V1", patched)
         self.assertIn("label:has([data-xbox-platform-filter])", patched)
+        self.assertIn("SUBLI_FULL_COVER_ART_V1", patched)
+        self.assertIn("object-fit:contain!important", patched)
+        self.assertIn("object-position:center center!important", patched)
+        self.assertIn("transform:none!important", patched)
+        self.assertIn(".gpul-page .sa-regional-game-card .sa-regional-game-cover img", patched)
         self.assertIn(".sa-xbox-details-heading>strong", patched)
         self.assertIn(".sa-xbox-clock-track{fill:none!important", patched)
         self.assertIn(".sa-xbox-clock-hands{fill:none!important", patched)
