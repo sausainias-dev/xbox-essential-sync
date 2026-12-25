@@ -162,8 +162,7 @@ def patch_core(source: str) -> str:
   });
   mobileFilterControls && mobileFilterControls.addEventListener('click', event => {
     if (event.target.closest('[data-xbox-facet-clear]')) {
-      FACET_GROUPS.forEach(group => { facetState[group] = []; });
-      visible = 24; renderFacetPanel(); render(); writeFacetUrl('push');
+      resetCatalogFilters();
     } else if (event.target.closest('[data-xbox-filter]')) queueMicrotask(renderFacetPanel);
   });
 
