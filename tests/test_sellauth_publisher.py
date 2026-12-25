@@ -230,6 +230,108 @@ class SellAuthPublisherTests(unittest.TestCase):
             self.assertNotIn("raw.githubusercontent.com", result)
             self.assertIn("new URL('xbox-essential.json', window.subliAssetBase", result)
 
+
+    def test_chunked_catalogue_assets_preserve_all_game_data_and_respect_upload_limit(self):
+        with tempfile.TemporaryDirectory() as temp:
+            assets = Path(temp)
+            games = [
+                {"name": f"Game {index}", "plans": ["ultimate"], "description": "x" * 170}
+                for index in range(12)
+            ]
+            payload = {
+                "source": "Microsoft Xbox Game Pass public catalog",
+                "updated_at": "2026-12-25T01:00:00+00:00",
+                "service_counts": {"ultimate": len(games)},
+                "games": games,
+            }
+            source_sha = hashlib.sha256(
+                (json.dumps(payload, ensure_ascii=False, separators=(",", ":")) + "\n").encode("utf-8")
+            ).hexdigest()
+            result = PREPARE.write_chunked_catalogue_assets(
+                payload, assets, source_sha, max_chunk_bytes=900
+            )
+
+            manifest = json.loads((assets / "xbox-essential.json").read_text(encoding="utf-8"))
+            self.assertEqual(manifest["catalogue_asset_schema"], "sharded-v1")
+            self.assertEqual(manifest["catalogue_chunk_game_count"], len(games))
+            self.assertEqual(manifest["catalogue_payload_sha256"], source_sha)
+            self.assertEqual(manifest["games"], [])
+            self.assertGreater(len(result["chunks"]), 1)
+
+            restored = []
+            for descriptor in manifest["catalogue_chunks"]:
+                shard_path = assets / descriptor["file"]
+                raw = shard_path.read_bytes()
+                self.assertLessEqual(len(raw), 900)
+                self.assertEqual(hashlib.sha256(raw).hexdigest(), descriptor["sha256"])
+                shard = json.loads(raw.decode("utf-8"))
+                self.assertEqual(len(shard["games"]), descriptor["game_count"])
+                restored.extend(shard["games"])
+            self.assertEqual(restored, games)
+
+    def test_core_catalogue_loader_reassembles_local_shards_and_bumps_cache(self):
+        with tempfile.TemporaryDirectory() as temp:
+            path = Path(temp) / "xbox-catalogue-core.js"
+            path.write_text(
+                "const endpoint = 'https://raw.githubusercontent.com/sausainias-dev/xbox-essential-sync/main/xbox-essential.json?v=old';\n"
+                "  const catalogueDeliveryEndpoints = [\n"
+                "  { url: endpoint, label: 'microsoft-live' },\n"
+                "  { url: endpointMirror, label: 'microsoft-cdn-mirror' }\n"
+                "];\n"
+                "async function refresh() { return await requestJson(delivery.url, { cache: 'default' }, 9000); }\n"
+                "async function load() { return await requestJson(delivery.url, { cache: 'default' }, 9000); }\n"
+                "const CATALOGUE_CACHE_KEY = 'microsoft-xbox-game-pass-v1';\n",
+                encoding="utf-8",
+            )
+            PREPARE.patch_core(path)
+            result = path.read_text(encoding="utf-8")
+            self.assertIn("SUBLI_CATALOGUE_CHUNK_LOADER_V1", result)
+            self.assertEqual(result.count("await requestCataloguePayload(delivery.url, {"), 2)
+            self.assertIn("'microsoft-xbox-game-pass-v2'", result)
+            self.assertNotIn("raw.githubusercontent.com", result)
+
+    def test_custom_js_catalogue_refresh_reassembles_local_shards(self):
+        with tempfile.TemporaryDirectory() as temp:
+            path = Path(temp) / "custom.js"
+            path.write_text(
+                "const endpoint = 'https://raw.githubusercontent.com/sausainias-dev/xbox-essential-sync/main/xbox-essential.json?v=old';\n"
+                "const endpointMirror = 'https://cdn.jsdelivr.net/gh/sausainias-dev/xbox-essential-sync@main/xbox-essential.json';\n"
+                "  const CHECK_KEY = 'subli-microsoft-catalogue-last-check-v1';\n"
+                "async function fetchLatestFeed() {\n"
+                "  const data = await subliFetchJsonWithTimeout(delivery, { cache: 'default' }, 9500);\n"
+                "  return data;\n"
+                "}\n",
+                encoding="utf-8",
+            )
+            PREPARE.patch_custom_js(path)
+            result = path.read_text(encoding="utf-8")
+            self.assertIn("SUBLI_CATALOGUE_CHUNK_REFRESH_V1", result)
+            self.assertEqual(result.count("await subliFetchCataloguePayload(delivery, {"), 1)
+            self.assertIn("subli-microsoft-catalogue-last-check-v2", result)
+            self.assertNotIn("raw.githubusercontent.com", result)
+
+
+    def test_random_picks_template_reassembles_catalogue_shards(self):
+        template = (
+            '<section data-xgp-random data-live-url="{{ \'xbox-essential.json\' | assetUrl }}"></section>\n'
+            '<script>\n'
+            '  function fetchJson(url, timeoutMs) { return Promise.resolve({}); }\n'
+            '  async function loadGames() {\n'
+            '    var payload = await fetchJson(liveUrl, 15000);\n'
+            '    return payload;\n'
+            '  }\n'
+            '  function platformLabels(platforms) { return platforms; }\n'
+            '</script>\n'
+        )
+        patched = PREPARE.patch_random_pick_template(template, Path("custom-page-ka-zaisti-xbox-game-pass.njk"))
+        self.assertIn("SUBLI_XGP_RANDOM_CHUNK_LOADER_V1", patched)
+        self.assertIn("await fetchCatalogueJson(liveUrl, 15000)", patched)
+        self.assertIn("new URL(descriptor.file, url)", patched)
+        self.assertEqual(
+            PREPARE.patch_random_pick_template(patched, Path("custom-page-ka-zaisti-xbox-game-pass.njk")),
+            patched,
+        )
+
     def test_nunjucks_feed_attributes_are_local_assets(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)
@@ -367,6 +469,13 @@ class SellAuthPublisherTests(unittest.TestCase):
             self.assertTrue((assets / "keep-existing.css").is_file())
             self.assertTrue((assets / "xbox-essential.json").is_file())
             self.assertTrue((assets / "upcoming-game-pass-games.json").is_file())
+            catalogue_asset_manifest = json.loads((assets / "xbox-essential.json").read_text(encoding="utf-8"))
+            self.assertEqual(catalogue_asset_manifest["catalogue_asset_schema"], "sharded-v1")
+            self.assertEqual(catalogue_asset_manifest["catalogue_chunk_game_count"], 1)
+            shard = assets / catalogue_asset_manifest["catalogue_chunks"][0]["file"]
+            self.assertEqual(json.loads(shard.read_text(encoding="utf-8"))["games"][0]["name"], "Example Game")
+            self.assertLessEqual((assets / "xbox-essential.json").stat().st_size, PREPARE.MAX_SELLAUTH_THEME_ASSET_BYTES)
+            self.assertLessEqual(shard.stat().st_size, PREPARE.MAX_SELLAUTH_THEME_ASSET_BYTES)
             immutable_catalogues = list(assets.glob("xbox-essential-*.json"))
             immutable_upcoming = list(assets.glob("upcoming-game-pass-games-*.json"))
             self.assertEqual([x.name for x in immutable_catalogues], ["xbox-essential-legacy-backup.json"])
