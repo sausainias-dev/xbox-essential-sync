@@ -411,6 +411,53 @@ def patch_custom_js(path: Path) -> None:
     path.write_text(text, encoding="utf-8")
 
 
+def patch_random_pick_template(text: str, path: Path) -> str:
+    """Teach the editorial random-picks block to read the same sharded feed."""
+    if "data-xgp-random" not in text:
+        return text
+    marker = "SUBLI_XGP_RANDOM_CHUNK_LOADER_V1"
+    if marker in text:
+        return text
+    anchor = "  function platformLabels(platforms) {"
+    call = "var payload = await fetchJson(liveUrl, 15000);"
+    if text.count(anchor) != 1 or text.count(call) != 1:
+        raise RuntimeError(f"Could not safely patch random-picks catalogue loader in {path}.")
+    helper = r"""  /* SUBLI_XGP_RANDOM_CHUNK_LOADER_V1 */
+  async function fetchCatalogueJson(url, timeoutMs) {
+    var payload = await fetchJson(url, timeoutMs);
+    var descriptors = payload && payload.catalogue_chunks;
+    if (!Array.isArray(descriptors) || !descriptors.length) return payload;
+    var groups = await Promise.all(descriptors.map(async function (descriptor, index) {
+      if (!descriptor || typeof descriptor.file !== 'string' ||
+          !/^xbox-catalogue-shard-\d+\.json$/.test(descriptor.file)) {
+        throw new Error('Invalid Microsoft catalogue shard descriptor');
+      }
+      var chunkUrl = new URL(descriptor.file, url);
+      if (descriptor.sha256) chunkUrl.searchParams.set('v', String(descriptor.sha256).slice(0, 16));
+      var chunk = await fetchJson(chunkUrl.href, timeoutMs);
+      if (!chunk || !Array.isArray(chunk.games) || chunk.games.length !== Number(descriptor.game_count)) {
+        throw new Error('Microsoft catalogue shard ' + (index + 1) + ' failed validation');
+      }
+      return chunk.games;
+    }));
+    var games = groups.reduce(function (all, group) { return all.concat(group); }, []);
+    if (games.length !== Number(payload.catalogue_chunk_game_count)) {
+      throw new Error('Microsoft catalogue shards do not match the manifest game count');
+    }
+    var complete = Object.assign({}, payload, { games: games });
+    delete complete.catalogue_chunks;
+    delete complete.catalogue_chunk_game_count;
+    delete complete.catalogue_payload_sha256;
+    delete complete.catalogue_asset_schema;
+    return complete;
+  }
+
+"""
+    text = text.replace(anchor, helper + anchor, 1)
+    text = text.replace(call, "var payload = await fetchCatalogueJson(liveUrl, 15000);", 1)
+    return text
+
+
 def patch_theme_templates(theme_dir: Path) -> None:
     for path in theme_dir.rglob("*.njk"):
         text = path.read_text(encoding="utf-8")
@@ -429,6 +476,7 @@ def patch_theme_templates(theme_dir: Path) -> None:
             lambda _match: live_replacement,
             text,
         )
+        text = patch_random_pick_template(text, path)
         # GitHub Pages preconnect is unnecessary when feeds are SellAuth-local.
         text = re.sub(
             r"\s*\{% if _usesXboxFeed %\}.*?<link rel=\"preconnect\" href=\"https://sausainias-dev[.]github[.]io\" crossorigin\s*/>.*?\{% endif %\}\s*",
