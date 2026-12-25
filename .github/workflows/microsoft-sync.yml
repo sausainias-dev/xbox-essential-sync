@@ -36,7 +36,9 @@ permissions:
 
 concurrency:
   group: subli-local-xbox-catalogue
-  cancel-in-progress: false
+  # Only the newest verified catalogue snapshot should reach the publisher.
+  # A newer push cancels an older run before it can race on generated JSON files.
+  cancel-in-progress: true
 
 jobs:
   sync:
