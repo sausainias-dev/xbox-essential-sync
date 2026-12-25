@@ -470,32 +470,32 @@ class SellAuthPublisherTests(unittest.TestCase):
             (theme / "layouts").mkdir(parents=True)
             template = theme / "layouts" / "master.njk"
             template.write_text(
-                "  const localizedMapUrls = {\n"
-                "    'xbox-game-pass-ultimate-spiele': \\\"{{ 'xbox-game-pass-ultimate-de-descriptions.js' | assetUrl }}?v=old\\\",\n"
-                "    'jeux-xbox-game-pass-ultimate': \\\"{{ 'xbox-game-pass-ultimate-fr-descriptions.js' | assetUrl }}?v=old\\\",\n"
-                "    'juegos-xbox-game-pass-ultimate': \\\"{{ 'xbox-game-pass-ultimate-es-descriptions.js' | assetUrl }}?v=old\\\"\n"
-                "  };\n"
-                "  const coreUrl = \\\"{{ 'xbox-catalogue-core.js' | assetUrl }}?v=old\\\";\n"
-                "  const loadCore = () => {\n"
-                "    if (window.__subliCatalogueCoreRequested) return;\n"
-                "    window.__subliCatalogueCoreRequested = true;\n"
-                "    const script = document.createElement('script');\n"
-                "    script.src = coreUrl;\n"
-                "    script.async = false;\n"
-                "    document.head.appendChild(script);\n"
-  };\n"
-  const localizedMapUrl = localizedMapUrls[path];\n"
-  if (!localizedMapUrl) {\n"
-  loadCore();\n"
-  return;\n"
-  }\n"
-  const mapScript = document.createElement('script');\n"
-  mapScript.src = localizedMapUrl;\n"
-  mapScript.async = false;\n"
-  mapScript.onload = loadCore;\n"
-  mapScript.onerror = loadCore;\n"
-  document.head.appendChild(mapScript);\n"
-})();\n",
+                """  const localizedMapUrls = {
+    'xbox-game-pass-ultimate-spiele': "{{ 'xbox-game-pass-ultimate-de-descriptions.js' | assetUrl }}?v=old",
+    'jeux-xbox-game-pass-ultimate': "{{ 'xbox-game-pass-ultimate-fr-descriptions.js' | assetUrl }}?v=old",
+    'juegos-xbox-game-pass-ultimate': "{{ 'xbox-game-pass-ultimate-es-descriptions.js' | assetUrl }}?v=old"
+  };
+  const coreUrl = "{{ 'xbox-catalogue-core.js' | assetUrl }}?v=old";
+  const loadCore = () => {
+    if (window.__subliCatalogueCoreRequested) return;
+    window.__subliCatalogueCoreRequested = true;
+    const script = document.createElement('script');
+    script.src = coreUrl;
+    script.async = false;
+    document.head.appendChild(script);
+  };
+  const localizedMapUrl = localizedMapUrls[path];
+  if (!localizedMapUrl) {
+    loadCore();
+    return;
+  }
+  const mapScript = document.createElement('script');
+  mapScript.src = localizedMapUrl;
+  mapScript.async = false;
+  mapScript.onload = loadCore;
+  mapScript.onerror = loadCore;
+  document.head.appendChild(mapScript);
+})();""",
                 encoding="utf-8",
             )
             result = PREPARE.patch_localized_description_preload(theme)
@@ -508,6 +508,7 @@ class SellAuthPublisherTests(unittest.TestCase):
             self.assertNotIn("xbox-game-pass-ultimate-fr-descriptions.js", patched)
             self.assertNotIn("xbox-game-pass-ultimate-es-descriptions.js", patched)
             self.assertEqual(PREPARE.patch_localized_description_preload(theme)["patched_templates"], [])
+
     def test_nunjucks_feed_attributes_are_local_assets(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)
