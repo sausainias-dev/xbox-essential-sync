@@ -40,7 +40,7 @@ MICROSOFT_FIELDS = {
     "cover_url", "screenshot_urls", "image_hero_url", "image_titled_hero_url",
     "images", "trailers", "microsoft_trailers_raw", "approximate_size_bytes", "content_rating",
     "content_rating_system", "content_rating_value", "content_rating_age",
-    "microsoft_product_type", "trailer_url", "gameplay_url",
+    "microsoft_product_type", "trailer_url", "gameplay_url", "related_games",
 }
 
 # Microsoft is authoritative for every field in MICROSOFT_FIELDS, including
@@ -56,7 +56,7 @@ LOCAL_ENRICHMENT_FIELDS = {
     "game_modes", "game_style",
     "community_rating", "community_sentiment", "community_rating_count",
     "community_total", "community_status_counts",
-    "is_dlc", "entity_type", "dlc", "dlc_for", "related_games",
+    "is_dlc", "entity_type", "dlc", "dlc_for",
     "editorial", "manual", "seo", "local_notes",
 }
 
