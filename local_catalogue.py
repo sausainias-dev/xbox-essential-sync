@@ -143,7 +143,7 @@ def load_existing_local_database(db_path: Path | None = None) -> dict:
             f"Canonical local database is missing: {path}. "
             "Run the explicit one-time migration; generated catalogue files are not DB backups."
         )
-    validate_local_database(db)
+    validate_local_database(db, allow_legacy_durable=True)
     return db
 
 
@@ -1473,7 +1473,7 @@ def validate_storefront_catalogue(catalogue: dict) -> dict:
     }
 
 
-def validate_local_database(db: dict) -> dict:
+def validate_local_database(db: dict, allow_legacy_durable: bool = False) -> dict:
     if db.get("schema_version") != 1:
         raise RuntimeError("Unsupported local catalogue schema version.")
     games = db.get("games")
@@ -1519,7 +1519,10 @@ def validate_local_database(db: dict) -> dict:
         if availability.get("is_current"):
             active_dlc += 1
             microsoft = record.get("microsoft")
-            if not isinstance(microsoft, dict) or str(microsoft.get("product_type") or "").casefold() != "durable":
+            if not isinstance(microsoft, dict) or (
+                not allow_legacy_durable
+                and str(microsoft.get("product_type") or "").casefold() != "durable"
+            ):
                 raise RuntimeError(f"Active DLC has no validated Microsoft Durable snapshot: {key}")
             plans = availability.get("plans") or []
             if not plans or not set(plans).issubset({"essential", "pc", "premium", "ultimate"}):
@@ -1532,7 +1535,7 @@ def validate_local_database(db: dict) -> dict:
         key for key, row in non_game.items()
         if isinstance(row, dict) and str(row.get("microsoft_product_type") or "").casefold() == "durable"
     ]
-    if durable_leftovers:
+    if durable_leftovers and not allow_legacy_durable:
         raise RuntimeError("Microsoft Durable products remain in the generic non-game collection.")
 
     return {
