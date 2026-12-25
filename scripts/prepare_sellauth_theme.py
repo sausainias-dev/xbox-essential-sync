@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Prepare a pulled SellAuth theme with the validated local catalogue snapshot.
+"""Prepare a pulled SellAuth theme with validated local catalogue assets.
 
-The script only adds/updates catalogue assets and local-feed URLs. It never
-removes theme files. Theme CLI push is run separately after a successful pull.
+The script adds/updates local assets and feed URLs, never removes theme files,
+minifies JSON copies without changing data, and relies on Git history for
+immutable rollback versions rather than duplicating multi-megabyte snapshots.
 """
 from __future__ import annotations
 
@@ -50,6 +51,15 @@ def compact_json(path: Path) -> tuple[str, str, dict]:
     text = json.dumps(payload, ensure_ascii=False, separators=(",", ":")) + "\n"
     digest = hashlib.sha256(text.encode("utf-8")).hexdigest()
     return text, digest, payload
+
+
+def compact_json_asset(path: Path) -> int:
+    """Minify a JSON asset copy, preserving the decoded JSON value exactly."""
+    payload = json.loads(path.read_text(encoding="utf-8"))
+    compact = json.dumps(payload, ensure_ascii=False, separators=(",", ":")) + "\n"
+    previous_size = path.stat().st_size
+    path.write_text(compact, encoding="utf-8")
+    return previous_size - len(compact.encode("utf-8"))
 
 
 def replace_one(text: str, pattern: str, replacement: str, label: str) -> str:
@@ -316,6 +326,13 @@ def main() -> None:
             shutil.copy2(source, assets / name)
             copied_editorial.append(name)
 
+    # The source-of-truth files remain pretty-printed in Git for review.
+    # Minify only the SellAuth copies to reduce the theme's 20 MB storage usage.
+    bytes_saved = 0
+    for name in copied_editorial:
+        if name.endswith(".json"):
+            bytes_saved += compact_json_asset(assets / name)
+
     # Interface locale files live outside assets/ in SellAuth themes. Git is the
     # authority after the one-time importer, so restore those files on every push.
     editorial_locales = editorial_dir / "locales"
@@ -326,6 +343,7 @@ def main() -> None:
         for source in sorted(editorial_locales.glob("*.json")):
             shutil.copy2(source, theme_locales / source.name)
             copied_locales.append(source.name)
+            bytes_saved += compact_json_asset(theme_locales / source.name)
 
     catalogue_path = ROOT / "xbox-essential.json"
     upcoming_path = ROOT / "upcoming-game-pass-games.json"
@@ -338,12 +356,11 @@ def main() -> None:
     digits = re.sub(r"[^0-9]", "", str(updated_at))[:14] or datetime.now(timezone.utc).strftime("%Y%m%d%H%M%S")
     version = digits.ljust(14, "0")
 
-    # Stable aliases are used by the current front end. Immutable snapshots are
-    # also retained on SellAuth for rollback; this script never deletes old files.
+    # Stable aliases are used by the storefront. Previous catalogue versions
+    # remain recoverable from Git history; do not upload another 2.5 MB duplicate
+    # on every sync. Existing SellAuth snapshots are deliberately left untouched.
     (assets / "xbox-essential.json").write_text(catalogue_text, encoding="utf-8")
     (assets / "upcoming-game-pass-games.json").write_text(upcoming_text, encoding="utf-8")
-    (assets / f"xbox-essential-{version}.json").write_text(catalogue_text, encoding="utf-8")
-    (assets / f"upcoming-game-pass-games-{version}.json").write_text(upcoming_text, encoding="utf-8")
 
     patch_core(assets / "xbox-catalogue-core.js")
     patch_upcoming(assets / "upcoming-game-pass-games.js")
@@ -366,20 +383,19 @@ def main() -> None:
         "published_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "catalogue": {
             "file": "xbox-essential.json",
-            "immutable_file": f"xbox-essential-{version}.json",
             "sha256": catalogue_sha,
             "game_count": len(catalogue.get("games", [])),
             "record_count": catalogue.get("local_catalogue", {}).get("record_count"),
         },
         "upcoming": {
             "file": "upcoming-game-pass-games.json",
-            "immutable_file": f"upcoming-game-pass-games-{version}.json",
             "sha256": upcoming_sha,
             "game_count": len(upcoming.get("games", [])),
         },
         "editorial_assets_copied": copied_editorial,
         "interface_locales_copied": copied_locales,
-        "retention_policy": "Immutable versioned snapshots are never removed by automated publishing.",
+        "rollback_source": "GitHub main commit history for xbox-essential.json and upcoming-game-pass-games.json",
+        "retention_policy": "Existing SellAuth snapshots are never removed; new rollback versions are retained in Git history to avoid duplicate theme storage.",
     }
     (assets / "xbox-catalogue-publish-manifest.json").write_text(
         json.dumps(manifest, ensure_ascii=False, indent=2) + "\n",
@@ -395,7 +411,10 @@ def main() -> None:
         "upcoming_bytes": len(upcoming_text.encode("utf-8")),
         "editorial_assets_copied": copied_editorial,
         "interface_locales_copied": copied_locales,
-        "immutable_snapshots_added": 2,
+        "immutable_snapshots_added": 0,
+        "rollback_source": "GitHub main commit history",
+        "editorial_json_bytes_saved": bytes_saved,
+        "theme_assets_bytes": sum(path.stat().st_size for path in assets.rglob("*") if path.is_file()),
         "remote_data_feeds": "disabled; all catalogue JSON is read from SellAuth theme assets",
     }, ensure_ascii=False, indent=2))
 
