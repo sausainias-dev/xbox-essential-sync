@@ -192,22 +192,22 @@ def patch_core(core_path: Path) -> None:
     # the SellAuth-local asset was unavailable. The catalogue must now have one
     # delivery origin: the current SellAuth theme asset.
     text = re.sub(
-        r"(?m)^\\s*// jsDelivr serves the exact same repository file\\.\\n"
-        r"\\s*// It is a delivery mirror,\\n"
-        r"\\s*// not a second source of catalogue data or a separate membership authority\\.\\n",
+        r"(?m)^\s*// jsDelivr serves the exact same repository file\.\n"
+        r"\s*// It is a delivery mirror,\n"
+        r"\s*// not a second source of catalogue data or a separate membership authority\.\n",
         "",
         text,
     )
     text = re.sub(
-        r"(?m)^\\s*const endpointMirror\\s*=\\s*['\"]https://cdn[.]jsdelivr[.]net/gh/sausainias-dev/xbox-essential-sync@main/xbox-essential[.]json[^'\"]*['\"]\\s*;\\s*\\n?",
+        r"(?m)^\s*const endpointMirror\s*=\s*['\"]https://cdn[.]jsdelivr[.]net/gh/sausainias-dev/xbox-essential-sync@main/xbox-essential[.]json[^'\"]*['\"]\s*;\s*\n?",
         "",
         text,
     )
     text, delivery_count = re.subn(
-        r"const catalogueDeliveryEndpoints\\s*=\\s*\\[\\s*"
-        r"\\{\\s*url:\\s*endpoint,\\s*label:\\s*['\"][^'\"]+['\"]\\s*\\},\\s*"
-        r"\\{\\s*url:\\s*endpointMirror,\\s*label:\\s*['\"][^'\"]+['\"]\\s*\\}\\s*\\];",
-        "const catalogueDeliveryEndpoints = [\\n    { url: endpoint, label: 'sellauth-theme-asset' }\\n  ];",
+        r"const catalogueDeliveryEndpoints\s*=\s*\[\s*"
+        r"\{\s*url:\s*endpoint,\s*label:\s*['\"][^'\"]+['\"]\s*\},\s*"
+        r"\{\s*url:\s*endpointMirror,\s*label:\s*['\"][^'\"]+['\"]\s*\}\s*\];",
+        "const catalogueDeliveryEndpoints = [\n    { url: endpoint, label: 'sellauth-theme-asset' }\n  ];",
         text,
         count=1,
     )
@@ -250,12 +250,12 @@ def patch_custom_js(path: Path) -> None:
         raise RuntimeError("External GitHub catalogue refresh URL remains in custom.js.")
 
     text = re.sub(
-        r"(?m)^\\s*const endpointMirror\\s*=\\s*['\"]https://cdn[.]jsdelivr[.]net/gh/sausainias-dev/xbox-essential-sync@main/xbox-essential[.]json[^'\"]*['\"]\\s*;\\s*\\n?",
+        r"(?m)^\s*const endpointMirror\s*=\s*['\"]https://cdn[.]jsdelivr[.]net/gh/sausainias-dev/xbox-essential-sync@main/xbox-essential[.]json[^'\"]*['\"]\s*;\s*\n?",
         "",
         text,
     )
     text, delivery_count = re.subn(
-        r"for\\s*\\(const delivery of \\[endpoint,\\s*endpointMirror\\]\\)",
+        r"for\s*\(const delivery of \[endpoint,\s*endpointMirror\]\)",
         "for (const delivery of [endpoint])",
         text,
         count=1,
