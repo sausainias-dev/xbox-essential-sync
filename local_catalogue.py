@@ -26,7 +26,7 @@ DEFAULT_DB_PATH = ROOT / "data" / "catalogue.local.json"
 # Unknown/new fields are preserved by default, which makes the merge
 # forward-compatible and protects later manual enrichment fields.
 MICROSOFT_FIELDS = {
-    "product_id", "source_product_ids", "name", "url",
+    "product_id", "source_product_ids", "product_type", "name", "url",
     "plans", "new_plans", "leaving_plans",
     "new_plan_order", "leaving_plan_order",
     "plan_added_dates", "leaving_dates",
@@ -791,48 +791,79 @@ def merge_local_catalogue(
     active_dlc_keys: set[str] = set()
     new_count = 0
 
+    fresh_dlc_products = fresh_catalog.get("dlc_products", [])
+    if not isinstance(fresh_dlc_products, list):
+        raise RuntimeError("Microsoft DLC product collection must be an array.")
+    for fresh_dlc in fresh_dlc_products:
+        if not isinstance(fresh_dlc, dict) or not fresh_dlc.get("name"):
+            raise RuntimeError("Microsoft DLC collection contains an invalid product row.")
+        if str(fresh_dlc.get("product_type") or "").casefold() != "durable":
+            raise RuntimeError(f"Microsoft DLC row is not a Durable product: {fresh_dlc.get('name')!r}")
+        pid = product_id_from_game(fresh_dlc)
+        plans = fresh_dlc.get("plans")
+        if (
+            not pid
+            or not isinstance(plans, list)
+            or not plans
+            or not set(plans).issubset({"essential", "pc", "premium", "ultimate"})
+        ):
+            raise RuntimeError(f"Microsoft DLC row has invalid product ID or Game Pass membership: {fresh_dlc.get('name')!r}")
+
+        dlc_key = "microsoft-durable:" + pid
+        existing = db["dlc"].get(dlc_key)
+        if not isinstance(existing, dict):
+            existing = {}
+        old_data = existing.get("data") if isinstance(existing.get("data"), dict) else {}
+        merged_data = _merge_game_data(old_data, fresh_dlc)
+        merged_data["product_type"] = "Durable"
+        merged_data["entity_type"] = "dlc"
+        merged_data["is_game"] = False
+        merged_data["is_dlc"] = True
+
+        first_seen = (
+            (existing.get("availability") or {}).get("first_imported_at")
+            if isinstance(existing.get("availability"), dict) else None
+        ) or timestamp
+        product_ids = list(existing.get("microsoft_product_ids") or [])
+        if pid not in product_ids:
+            product_ids.append(pid)
+        record = copy.deepcopy(existing)
+        record.update({
+            "canonical_content_id": dlc_key,
+            "product_id": pid,
+            "microsoft_product_ids": product_ids,
+            "microsoft_product_type": "Durable",
+            "name": merged_data.get("name") or fresh_dlc["name"],
+            "aliases": list(dict.fromkeys([
+                *(existing.get("aliases") or []),
+                merged_data.get("name") or fresh_dlc["name"],
+            ])),
+            "entity_type": "dlc",
+            "is_game": False,
+            "is_dlc": True,
+            "base_game_product_id": fresh_dlc.get("base_game_product_id"),
+            "base_game_name": fresh_dlc.get("base_game_name"),
+            "base_game_url": fresh_dlc.get("base_game_url"),
+            "base_game_link_status": fresh_dlc.get("base_game_link_status") or "unresolved",
+            "availability": {
+                "status": "active",
+                "is_current": True,
+                "plans": list(plans),
+                "first_imported_at": first_seen,
+                "last_seen_at": timestamp,
+                "last_sync_source": "Microsoft Xbox Game Pass public catalog Durable products",
+            },
+            "data": merged_data,
+        })
+        db["dlc"][dlc_key] = record
+        active_dlc_keys.add(dlc_key)
+
     for fresh in fresh_games:
         if not isinstance(fresh, dict) or not fresh.get("name"):
             raise RuntimeError("Microsoft catalogue contains an invalid game row.")
         pid = product_id_from_game(fresh)
         if not pid:
             raise RuntimeError(f"Microsoft game has no stable product ID: {fresh.get('name')!r}")
-
-        dlc_key = dlc_alias_lookup.get(_dlc_alias_key(fresh.get("name")))
-        if dlc_key:
-            dlc_record = db["dlc"][dlc_key]
-            product_ids = dlc_record.setdefault("microsoft_product_ids", [])
-            if pid not in product_ids:
-                product_ids.append(pid)
-            old_dlc_availability = dlc_record.get("availability")
-            first_dlc_seen = (
-                old_dlc_availability.get("first_imported_at")
-                if isinstance(old_dlc_availability, dict) else None
-            ) or timestamp
-            dlc_record["availability"] = {
-                "status": "active",
-                "is_current": True,
-                "plans": list(fresh.get("plans") or []),
-                "first_imported_at": first_dlc_seen,
-                "last_seen_at": timestamp,
-                "last_sync_source": "Microsoft Xbox Game Pass public catalog",
-            }
-            dlc_record["microsoft"] = {
-                field: copy.deepcopy(fresh[field])
-                for field in (
-                    "product_id", "source_product_ids", "name", "url",
-                    "plans", "new_plans", "leaving_plans",
-                    "plan_added_dates", "leaving_dates",
-                    "release_date", "year", "developer", "publisher",
-                    "genres", "platforms",
-                )
-                if field in fresh
-            }
-            dlc_record["entity_type"] = "dlc"
-            dlc_record["is_game"] = False
-            dlc_record["is_dlc"] = True
-            active_dlc_keys.add(dlc_key)
-            continue
 
         key = pid
         old_key = key if key in records else None
@@ -999,10 +1030,16 @@ def filter_dlc_from_upcoming(upcoming: dict, db: dict) -> dict:
     for record in (db.get("dlc") or {}).values():
         if not isinstance(record, dict):
             continue
+        availability = record.get("availability") or {}
+        if (
+            availability.get("is_current") is not True
+            or str(record.get("microsoft_product_type") or "").casefold() != "durable"
+        ):
+            continue
         values = [record.get("name"), *(record.get("aliases") or [])]
-        local_data = record.get("local_data")
-        if isinstance(local_data, dict):
-            values.append(local_data.get("name"))
+        data = record.get("data")
+        if isinstance(data, dict):
+            values.append(data.get("name"))
         for value in values:
             key = _dlc_alias_key(value)
             if key:
