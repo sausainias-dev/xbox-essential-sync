@@ -155,10 +155,6 @@ class MicrosoftMetadataPipelineTests(unittest.TestCase):
                 "PID-1": {
                     "ProductTitle": "Example Game",
                     "Screenshots": [{"URL": "https://images.example.test/remote.jpg"}],
-                    "Videos": [{
-                        "Uri": "https://video.example.test/remote.mp4",
-                        "VideoPurpose": "trailer",
-                    }],
                 }
             }
             if hydration == "RemoteHighSapphire0"
@@ -170,18 +166,24 @@ class MicrosoftMetadataPipelineTests(unittest.TestCase):
                         {"URL": "https://images.example.test/remote.jpg"},
                         {"URL": "https://images.example.test/mobile.jpg"},
                     ],
-                    "Videos": [{
-                        "Uri": "https://video.example.test/mobile.mp4",
-                        "VideoPurpose": "trailer",
-                    }],
                 }
             }
         )
+        client._get_display_catalog_videos = lambda ids: {
+            "PID-1": [{
+                "Uri": "https://video.example.test/display-catalog.mp4",
+                "VideoPurpose": "trailer",
+            }]
+        }
 
         product = client.get_products(["PID-1"])["PID-1"]
 
         self.assertEqual(len(product["Screenshots"]), 2)
-        self.assertEqual(len(product["Videos"]), 2)
+        self.assertEqual(len(product["Videos"]), 1)
+        self.assertEqual(
+            product["Videos"][0]["Uri"],
+            "https://video.example.test/display-catalog.mp4",
+        )
         self.assertEqual(product["ProductType"], "Game")
         self.assertEqual(
             product["Image_Hero"]["URL"],
