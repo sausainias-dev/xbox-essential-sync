@@ -1330,9 +1330,10 @@ def apply_specialized_catalogue_sources(
                     counts["ambiguous_or_unmatched"] += 1
                     continue
                 record = dlc_records[matches[0]]
-                target_obj = record.setdefault(target, {})
+                target_key = "playtime" if target == "playtime" else "local_data"
+                target_obj = record.setdefault(target_key, {})
                 if not isinstance(target_obj, dict):
-                    raise RuntimeError(f"DLC {matches[0]} has invalid {target} data.")
+                    raise RuntimeError(f"DLC {matches[0]} has invalid {target_key} data.")
                 for field in allowed_fields:
                     value = row.get(field)
                     if value not in (None, "", [], {}):
