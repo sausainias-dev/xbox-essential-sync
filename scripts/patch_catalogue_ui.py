@@ -579,53 +579,7 @@ def patch_core(source: str) -> str:
         "initialize HLS players after modal opens")
     s = one(s,
         "  function card(game) {\n",
-        r"""  function cardMediaPreviewMarkup(game) {
-    const labels = {
-      lt:{photos:'Nuotraukos',video:'Video'},
-      en:{photos:'Photos',video:'Video'},
-      de:{photos:'Bilder',video:'Video'},
-      fr:{photos:'Photos',video:'Vidéo'},
-      es:{photos:'Fotos',video:'Vídeo'},
-      it:{photos:'Foto',video:'Video'},
-      nl:{photos:'Afbeeldingen',video:'Video'},
-      pl:{photos:'Zdjęcia',video:'Wideo'},
-      pt:{photos:'Fotografias',video:'Vídeo'}
-    }[facetLocale] || {photos:'Photos',video:'Video'};
-    const photos = [], seen = new Set([gameCoverUrl(game)]);
-    const addPhoto = value => {
-      const raw = value && typeof value === 'object' ? (value.url || value.URL || value.URI) : value;
-      const url = safeGameMediaUrl(raw);
-      if (!url || seen.has(url)) return;
-      seen.add(url);
-      photos.push(url);
-    };
-    (Array.isArray(game && game.screenshot_urls) ? game.screenshot_urls : []).forEach(addPhoto);
-    if (photos.length < 2) {
-      (Array.isArray(game && game.images) ? game.images : []).forEach(item => {
-        const kind = String(item && (item.kind || item.type || item.ImageType || item.image_type) || '').toLowerCase();
-        if (!/(poster|tile|cover)/.test(kind)) addPhoto(item);
-      });
-    }
-    const trailers = (Array.isArray(game && game.trailers) ? game.trailers : [])
-      .filter(item => item && safeGameMediaUrl(item.url));
-    const photoTiles = photos.slice(0,2).map((url,index) =>
-      '<span class="sa-xbox-card-media-thumb" data-xbox-card-photo><img loading="lazy" decoding="async" src="' +
-      esc(url) + '" alt="' + esc((game.name || '') + ' ' + labels.photos + ' ' + (index + 1)) + '"></span>'
-    ).join('');
-    const video = trailers[0];
-    const videoThumb = video ? safeGameMediaUrl(video.thumbnail_url || video.PreviewImageURL || video.PreviewImageUrl) : '';
-    const videoTile = video
-      ? '<span class="sa-xbox-card-media-thumb sa-xbox-card-media-thumb--video" data-xbox-card-video>' +
-        (videoThumb ? '<img loading="lazy" decoding="async" src="' + esc(videoThumb) + '" alt="' + esc((game.name || '') + ' ' + labels.video) + '">' : '') +
-        '<span class="sa-xbox-card-video-play" aria-hidden="true">▶</span><span class="sa-xbox-card-video-label">' + esc(labels.video) + '</span></span>'
-      : '';
-    if (!photoTiles && !videoTile) return '';
-    return '<div class="sa-xbox-card-media" data-xbox-card-media data-xbox-card-photo-count="' +
-      photos.length + '" data-xbox-card-video-count="' + trailers.length + '"><div class="sa-xbox-card-media-strip">' +
-      photoTiles + videoTile + '</div></div>';
-  }
-
-  function cardFactsMarkup(game) {
+        r"""  function cardFactsMarkup(game) {
     const size = formatMicrosoftSize(game && game.approximate_size_bytes);
     const rating = microsoftRatingLabel(game);
     const age = game && game.content_rating_age !== null && game.content_rating_age !== undefined &&
@@ -659,7 +613,6 @@ def patch_core(source: str) -> str:
     cover_body = """      <div class="sa-xbox-game-cover">${imageMarkup(game)}${badgesMarkup(game)}</div>
         <div class="sa-xbox-game-body">"""
     cover_body_replacement = """      <div class="sa-xbox-game-cover">${imageMarkup(game)}${badgesMarkup(game)}</div>
-        ${cardMediaPreviewMarkup(game)}
         <div class="sa-xbox-game-body">"""
     if s.count(cover_body) != 2:
         raise RuntimeError("Expected card/miniCard cover anchors to occur exactly twice.")
