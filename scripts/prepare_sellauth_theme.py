@@ -96,7 +96,7 @@ RETIRED_THEME_ASSETS = {
 
 MAX_THEME_CATALOGUE_CHUNK_BYTES = 3_000_000
 MAX_SELLAUTH_THEME_ASSET_BYTES = 4_800_000
-MAX_THEME_STORAGE_ESTIMATE_BYTES = 16_500_000
+MAX_THEME_STORAGE_RAW_BYTES = 19_000_000
 PHOTO_WEBP_MARKERS = ("hero", "background", "discover")
 
 
@@ -931,13 +931,13 @@ def main() -> None:
         "retired_asset_cleanup": retired_asset_cleanup,
         "largest_theme_files": largest_theme_files,
     }, ensure_ascii=False, indent=2))
-    if storage_estimate["theme_serialized_estimate_bytes"] > MAX_THEME_STORAGE_ESTIMATE_BYTES:
+    if storage_estimate["theme_raw_bytes"] > MAX_THEME_STORAGE_RAW_BYTES:
         raise RuntimeError(
-            "SellAuth theme is still too close to or above its 20 MB serialized storage limit: "
-            f"{storage_estimate['theme_serialized_estimate_bytes']:,} bytes estimated "
-            f"(raw={storage_estimate['theme_raw_bytes']:,}, "
-            f"binary_base64_overhead={storage_estimate['theme_binary_base64_overhead_bytes']:,}, "
-            f"retired_assets_compacted={retired_asset_cleanup['bytes_saved']:,} bytes). "
+            "SellAuth theme raw files exceed the safe 19 MB upload budget: "
+            f"{storage_estimate['theme_raw_bytes']:,} bytes "
+            f"(binary_base64_overhead={storage_estimate['theme_binary_base64_overhead_bytes']:,} is informational; "
+            "binary files use the official multipart upload path). "
+            f"Retired assets compacted: {retired_asset_cleanup['bytes_saved']:,} bytes. "
             "See the theme_storage_preflight report above for the largest remaining files."
         )
 
