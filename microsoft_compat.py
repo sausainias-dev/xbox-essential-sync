@@ -241,7 +241,7 @@ def _content_rating(product):
     candidates = raw if isinstance(raw, list) else [raw]
     for entry in candidates:
         if isinstance(entry, str):
-            match = re.match(r"^\\s*(ESRB|PEGI|IARC|USK|CERO|ACB)\\s*[:\\-]\\s*(.+?)\\s*$", entry, re.I)
+            match = re.match(r"^\s*(ESRB|PEGI|IARC|USK|CERO|ACB)\s*[:\-]\s*(.+?)\s*$", entry, re.I)
             if match:
                 system = system or match.group(1).upper()
                 value = value or match.group(2)
@@ -267,7 +267,7 @@ def _content_rating(product):
             if isinstance(candidate, (int, float)) and not isinstance(candidate, bool) and candidate >= 0:
                 age = age or int(candidate)
     if value and not system:
-        match = re.match(r"^\\s*(ESRB|PEGI|IARC|USK|CERO|ACB)\\s*[:\\-]\\s*(.+?)\\s*$", value, re.I)
+        match = re.match(r"^\s*(ESRB|PEGI|IARC|USK|CERO|ACB)\s*[:\-]\s*(.+?)\s*$", value, re.I)
         if match:
             system, value = match.group(1).upper(), match.group(2)
     return copy.deepcopy(raw), system, value, age
