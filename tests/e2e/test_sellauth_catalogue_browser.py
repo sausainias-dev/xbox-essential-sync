@@ -422,21 +422,60 @@ def main() -> None:
                 desktop.locator("[data-xbox-search]").fill(candidate_name)
                 matching_card = desktop.locator("[data-xbox-grid] [data-xbox-open]").filter(has_text=candidate_name).first
                 matching_card.wait_for(state="visible", timeout=30000)
-                cover_image = matching_card.locator(".sa-xbox-game-cover img").first
-                require(cover_image.count() == 1, f"Microsoft cover image is missing from the card: {candidate_name}")
-                cover_style = cover_image.evaluate("""image => ({
-                  objectFit:getComputedStyle(image).objectFit,
-                  objectPosition:getComputedStyle(image).objectPosition,
-                  transform:getComputedStyle(image).transform,
-                  naturalWidth:image.naturalWidth,
-                  naturalHeight:image.naturalHeight
-                })""")
-                require(cover_style["objectFit"] == "contain",
-                        f"Microsoft cover is cropped instead of fully contained: {cover_style}")
-                require(cover_style["transform"] == "none",
-                        f"Microsoft cover is zoomed and may be clipped: {cover_style}")
-                require(cover_style["naturalWidth"] > 0 and cover_style["naturalHeight"] > 0,
-                        f"Microsoft cover image did not load: {cover_style}")
+                cover_container = matching_card.locator(".sa-xbox-game-cover")
+                require(cover_container.count() == 1, f"Microsoft cover container is missing from the card: {candidate_name}")
+                desktop.wait_for_function("""container => {
+                  const image = container.querySelector('img');
+                  return !!container.querySelector('[data-xbox-cover-fallback]') ||
+                    !!(image && image.complete && image.naturalWidth > 0);
+                }""", cover_container.element_handle(), timeout=30000)
+                cover_state = cover_container.evaluate("""container => {
+                  const image = container.querySelector('img');
+                  const fallback = container.querySelector('[data-xbox-cover-fallback]');
+                  const style = image ? getComputedStyle(image) : null;
+                  return {
+                    imageLoaded:!!(image && image.naturalWidth > 0),
+                    fallback:!!fallback,
+                    fallbackLabel:fallback && fallback.getAttribute('aria-label'),
+                    objectFit:style && style.objectFit,
+                    objectPosition:style && style.objectPosition,
+                    transform:style && style.transform,
+                    naturalWidth:image && image.naturalWidth || 0,
+                    naturalHeight:image && image.naturalHeight || 0
+                  };
+                }""")
+                require(cover_state["imageLoaded"] or cover_state["fallback"],
+                        f"Microsoft cover has neither a loaded image nor a resilient fallback: {candidate_name}: {cover_state}")
+                if cover_state["imageLoaded"]:
+                    require(cover_state["objectFit"] == "contain",
+                            f"Microsoft cover is cropped instead of fully contained: {cover_state}")
+                    require(cover_state["transform"] == "none",
+                            f"Microsoft cover is zoomed and may be clipped: {cover_state}")
+                else:
+                    require(bool(cover_state["fallbackLabel"]),
+                            f"Microsoft cover fallback is missing an accessible title: {candidate_name}: {cover_state}")
+
+                # Force a deterministic image error to prove an unreachable CDN
+                # image is replaced by a named visual fallback instead of a blank tile.
+                fallback_probe = desktop.evaluate("""() => {
+                  const root = document.querySelector('[data-xbox-essential]');
+                  const fixture = document.createElement('div');
+                  fixture.dataset.xboxOpen = 'fallback-probe';
+                  fixture.innerHTML = '<div class="sa-xbox-game-cover"><img alt="Fallback Probe Game" src="https://invalid.example.test/cover.webp"></div><span class="sa-xbox-game-title">Fallback Probe Game</span>';
+                  root.appendChild(fixture);
+                  fixture.querySelector('img').dispatchEvent(new Event('error', {bubbles:true}));
+                  const node = fixture.querySelector('[data-xbox-cover-fallback]');
+                  const result = {
+                    rendered:!!node,
+                    label:node && node.getAttribute('aria-label'),
+                    mark:node && node.querySelector('.sa-xbox-cover-fallback-mark')?.textContent,
+                    title:node && node.querySelector('.sa-xbox-cover-fallback-title')?.textContent
+                  };
+                  fixture.remove();
+                  return result;
+                }""")
+                require(fallback_probe["rendered"] and fallback_probe["label"] == "Fallback Probe Game",
+                        f"Broken cover image did not produce an accessible fallback: {fallback_probe}")
                 clicked_game_key = matching_card.get_attribute("data-xbox-open") or ""
                 require(matching_card.locator("[data-xbox-card-media]").count() == 0,
                         "Catalogue cards must not render screenshot/video thumbnail strips; media belongs in the detail modal.")
@@ -549,7 +588,7 @@ def main() -> None:
                         "The modal trailer section must contain an embedded/native player.")
                 results.append({"case": "clean cover cards + size/age + modal gallery/video", "title": modal_title,
                                 "gallery_images": gallery_count, "video_sections": modal_video_count,
-                                "card_facts": card_facts})
+                                "card_facts": card_facts, "cover_state": cover_state, "fallback_probe": fallback_probe})
 
                 # Mobile viewport/touch emulation: ensure the real theme CSS and
                 # patched JavaScript keep the controls and modal within 390 px.
@@ -604,13 +643,29 @@ def main() -> None:
                 mobile.locator("[data-xbox-search]").fill(candidate_name)
                 mobile_card = mobile.locator("[data-xbox-grid] [data-xbox-open]").filter(has_text=candidate_name).first
                 mobile_card.wait_for(state="visible", timeout=30000)
-                mobile_cover = mobile_card.locator(".sa-xbox-game-cover img").first
-                require(mobile_cover.count() == 1, "Mobile catalogue card is missing the Microsoft cover.")
-                mobile_cover_style = mobile_cover.evaluate(
-                    "image => ({objectFit:getComputedStyle(image).objectFit, transform:getComputedStyle(image).transform})"
-                )
-                require(mobile_cover_style["objectFit"] == "contain" and mobile_cover_style["transform"] == "none",
-                        f"Mobile Microsoft cover is cropped or zoomed: {mobile_cover_style}")
+                mobile_cover_container = mobile_card.locator(".sa-xbox-game-cover")
+                require(mobile_cover_container.count() == 1, "Mobile catalogue card is missing the cover container.")
+                mobile.wait_for_function("""container => {
+                  const image = container.querySelector('img');
+                  return !!container.querySelector('[data-xbox-cover-fallback]') ||
+                    !!(image && image.complete && image.naturalWidth > 0);
+                }""", mobile_cover_container.element_handle(), timeout=30000)
+                mobile_cover_state = mobile_cover_container.evaluate("""container => {
+                  const image = container.querySelector('img');
+                  const fallback = container.querySelector('[data-xbox-cover-fallback]');
+                  const style = image ? getComputedStyle(image) : null;
+                  return {
+                    imageLoaded:!!(image && image.naturalWidth > 0),
+                    fallback:!!fallback,
+                    objectFit:style && style.objectFit,
+                    transform:style && style.transform
+                  };
+                }""")
+                require(mobile_cover_state["imageLoaded"] or mobile_cover_state["fallback"],
+                        f"Mobile cover has neither an image nor fallback: {mobile_cover_state}")
+                if mobile_cover_state["imageLoaded"]:
+                    require(mobile_cover_state["objectFit"] == "contain" and mobile_cover_state["transform"] == "none",
+                            f"Mobile Microsoft cover is cropped or zoomed: {mobile_cover_state}")
                 require(mobile_card.locator("[data-xbox-card-media]").count() == 0,
                         "Mobile catalogue cards must not render screenshot/video thumbnail strips.")
                 mobile_title = mobile_card.locator(".sa-xbox-game-title")
