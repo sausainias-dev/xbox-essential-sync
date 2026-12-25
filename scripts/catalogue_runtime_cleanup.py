@@ -275,7 +275,7 @@ def optimize_facet_index(source: str) -> str:
 
 def clean_catalogue_runtime(source: str) -> str:
     """Idempotently remove retired catalogue code and improve detail media playback."""
-    if "SUBLI_CATALOGUE_RUNTIME_CLEANUP_V1" in source:
+    if "SUBLI_CATALOGUE_RUNTIME_CLEANUP_V1" in source and "SUBLI_CINEMATIC_MEDIA_PLAYER_V3" in source:
         return optimize_facet_index(source)
 
     source, _ = re.subn(r"\n  function catalogueFallbackTimestamp\(game\) \{.*?\n  \}\n\n(?=  function getPlanSourceOrder)", "\n", source, count=1, flags=re.S)
