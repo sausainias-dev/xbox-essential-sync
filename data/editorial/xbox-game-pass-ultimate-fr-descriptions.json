@@ -1,7 +1,7 @@
 {
   "locale": "fr-FR",
   "updated_at": "2026-12-25T00:00:00+00:00",
-  "description_count": 736,
+  "description_count": 744,
   "games": {
     "1000xResist": {
       "description": "Dans cette aventure de science-fiction narrative, l’humanité a presque disparu après l’arrivée d’envahisseurs extraterrestres et d’une maladie dévastatrice. Mille ans plus tard, explorez les souvenirs de différentes personnes et découvrez les secrets qui entourent la MÈRE-DE-TOUTES. Une histoire ambitieuse sur la mémoire, l’identité et les traumatismes."
@@ -187,7 +187,7 @@
       "description": "Participez à des opérations militaires intenses dans une campagne mettant en scène plusieurs soldats et théâtres d’opération. Le jeu associe combats d’infanterie, véhicules et affrontements multijoueurs sur des cartes destructibles. Coordonnez-vous avec votre équipe pour prendre les objectifs et contrôler le terrain."
     },
     "Battlefield 4": {
-      "description": "Entrez dans un conflit moderne où les environnements destructibles modifient le déroulement des affrontements. Jouez une campagne militaire ou rejoignez des batailles multijoueurs mêlant infanterie, chars, hélicoptères et avions. La coopération et l’adaptation tactique sont essentielles pour prendre l’avantage."
+      "description": "Des forces hostiles prennent le contrôle de Shanghai et l'escouade Tombstone doit extraire des personnalités importantes de la ville. Cette mission marque le début d'un combat pour retrouver le chemin du retour. Battlefield 4 associe de vastes zones de bataille, des environnements destructibles, des véhicules terrestres et maritimes ainsi qu'un multijoueur axé sur l'équipe."
     },
     "Battlefield 6": {
       "description": "Rejoignez des combats modernes à grande échelle dans ce nouvel épisode de la série Battlefield. Choisissez votre rôle, coordonnez-vous avec votre escouade et exploitez les véhicules ainsi que les environnements destructibles. La victoire repose sur le travail d’équipe, la maîtrise des armes et l’adaptation aux conditions du terrain."
@@ -385,7 +385,7 @@
       "description": "Prenez les commandes d’un avion dans une version alternative des années 1930, où des pirates de l’air règnent sur les cieux. Pilotez des appareils audacieux, participez à des combats aériens et améliorez votre flotte au fil de l’aventure. Son univers rétrofuturiste mêle action arcade, aventure pulp et duels spectaculaires."
     },
     "Crysis": {
-      "description": "Incarnez le soldat Nomad, équipé d’une combinaison nanotechnologique aux capacités extraordinaires, sur les îles Lingshan. Alternez camouflage, vitesse, force et protection pour adapter votre approche aux soldats ennemis et à une menace extraterrestre. La liberté tactique et les environnements ouverts ont marqué l’identité de ce jeu de tir signé Crytek."
+      "description": "Le contact avec une équipe de scientifiques disparaît sur une île de la mer de Chine méridionale. Une unité américaine d'élite est envoyée pour enquêter, mais la mission de sauvetage se transforme en affrontement contre les forces nord-coréennes et une menace extraterrestre. La combinaison Nanosuit vous permet d'adapter votre approche avec furtivité, armure renforcée ou puissance offensive."
     },
     "Crysis 2": {
       "description": "New York est ravagée par une invasion extraterrestre et une catastrophe qui menace l’humanité. Équipé du Nanosuit 2.0, adaptez vos pouvoirs et votre arsenal pour progresser dans une ville transformée en champ de bataille. La combinaison permet de passer rapidement de l’infiltration à l’assaut frontal, selon votre style."
@@ -415,7 +415,7 @@
       "description": "Survivez à une épidémie de zombies dans une version dévastée et ensoleillée de Los Angeles, surnommée HELL-A. Choisissez votre survivant, fabriquez des armes improvisées et affrontez des morts-vivants avec un système de dégâts particulièrement détaillé. L’action mêle combats au corps à corps, humour noir et exploration de quartiers emblématiques."
     },
     "Dead Space": {
-      "description": "Incarnez l’ingénieur Isaac Clarke, envoyé réparer le gigantesque vaisseau minier USG Ishimura. À son arrivée, il découvre un équipage massacré et une menace monstrueuse qui rôde dans les couloirs. Ce remake reconstruit le classique de l’horreur spatiale avec une atmosphère sonore travaillée et un monde sans coupures de chargement."
+      "description": "L'ingénieur Isaac Clarke arrive sur le gigantesque vaisseau minier USG Ishimura pour une réparation de routine. Il découvre un équipage massacré et Nicole, sa compagne, introuvable. Des nécromorphes rôdent dans les couloirs et chaque avancée devient un combat pour survivre. Ce remake enrichit l'atmosphère, le son et les détails visuels tout en préservant la tension du jeu original."
     },
     "Dead Space 2": {
       "description": "Retrouvez Isaac Clarke trois ans après les événements de l’Ishimura, alors qu’une nouvelle infestation transforme une station spatiale en cauchemar. Utilisez des outils miniers comme armes, démembrez les Nécromorphes pour les arrêter et gérez vos ressources dans des environnements toujours plus dangereux. Le récit approfondit le passé et les traumatismes d’Isaac."
@@ -2113,7 +2113,7 @@
       "description": "Incarnez l’ingénieur Isaac Clarke, envoyé réparer le gigantesque vaisseau minier USG Ishimura. À son arrivée, il découvre un équipage massacré et une menace monstrueuse qui rôde dans les couloirs. Ce remake reconstruit le classique de l’horreur spatiale avec une atmosphère sonore travaillée et un monde sans coupures de chargement."
     },
     "Dead Space (2008)": {
-      "description": "Dans Dead Space, vous incarnez Isaac Clarke, un ingénieur envoyé réparer les communications du vaisseau minier USG Ishimura. À son arrivée, le bâtiment est dévasté et l’équipage a été transformé en créatures appelées nécromorphes. Parcourez les ponts à la recherche de ressources et d’indices, utilisez vos outils avec précision et démembrez les ennemis pour les neutraliser. Vous devez survivre à bord et découvrir ce qui a provoqué le massacre."
+      "description": "Isaac Clarke est ingénieur, pas soldat, mais il doit survivre au cauchemar qui règne à bord de l'USG Ishimura abandonné. L'équipage est devenu une horde de nécromorphes terrifiants et les armes classiques ne suffisent pas. Utilisez des outils industriels pour les démanteler, gérez des ressources limitées et réfléchissez à chaque déplacement, car le danger peut surgir même pendant une réparation."
     },
     "BioShock: Legacy Edition": {
       "description": "Sous les eaux de l’Atlantique se cache Rapture, une cité conçue comme un refuge pour les esprits les plus ambitieux. Après un accident en mer, vous découvrez ses couloirs Art déco dévastés, ses habitants transformés par les plasmides et les secrets d’un rêve devenu cauchemar. Alternez armes et pouvoirs génétiques pour survivre et comprendre ce qui a conduit la ville à sa perte. Cette édition remastérisée réunit aussi les salles de défi et le pack de plasmides."
@@ -2210,6 +2210,30 @@
     },
     "Assassin's Creed® III Remastered": {
       "description": "En 1775, la révolution gronde dans les colonies américaines et Connor se bat pour la liberté de son peuple et de sa terre. Parcourez des villes historiques, des forêts et des champs de bataille, traquez vos cibles dans l'ombre ou affrontez-les directement. La version remastérisée améliore les graphismes et inclut aussi Assassin's Creed Liberation ainsi que les extensions solo du jeu principal."
+    },
+    "Dragon Age™: Inquisition - Game of the Year Edition": {
+      "description": "Le monde de Thedas sombre dans le chaos tandis que des failles s'ouvrent dans le ciel et libèrent des démons. Les nations et les armées s'opposent, et l'Inquisition devient le dernier espoir de rétablir l'ordre. Incarnez l'Inquisiteur, dirigez une équipe de héros singuliers et parcourez un vaste univers fantastique où vos choix influencent les alliances, les relations et l'issue du conflit. L'édition Game of the Year comprend également les principales extensions narratives."
+    },
+    "Dragon Age™ 2": {
+      "description": "Hawke et sa famille fuient Férelden ravagé par les engeances pour trouver un nouveau départ à Kirkwall. Ce qui commence comme une lutte pour survivre peut devenir une ascension qui bouleversera le destin de la ville. L'histoire s'étend sur dix ans et vos décisions ont des conséquences durables, tandis que vos alliés, les tensions politiques et un conflit grandissant redessinent votre parcours."
+    },
+    "Fallout: New Vegas Ultimate Edition": {
+      "description": "Un coursier chargé de livrer un colis mystérieux à New Vegas est laissé pour mort dans le désert de Mojave. Après avoir survécu à l'attaque, vous partez à la recherche des responsables et vous retrouvez au cœur d'une lutte pour l'avenir de la région. Plusieurs voies s'offrent à vous : soutenir la République de Nouvelle-Californie, la Légion de César, M. House ou tracer votre propre route. L'Ultimate Edition comprend les principales extensions."
+    },
+    "Battlefield 4™ Premium Edition": {
+      "description": "Une mission d'évacuation à Shanghai se transforme en périlleux retour au pays lorsque l'escouade Tombstone se retrouve au cœur d'une crise internationale. La campagne mêle action intense et histoire centrée sur ses personnages. En multijoueur, exploitez les environnements destructibles, les véhicules et les forces de votre équipe pour faire basculer le combat. L'édition Premium ajoute cinq grandes extensions."
+    },
+    "Assassin’s Creed® Rogue Remastered": {
+      "description": "Shay Cormac se retourne contre la Confrérie des Assassins après qu'une mission a détruit sa confiance dans ses méthodes. En rejoignant les Templiers, l'ancien allié devient un chasseur dont les actions bouleversent l'équilibre des forces dans l'Atlantique Nord. Naviguez dans les eaux glacées, explorez vallées et villes, et redécouvrez ce chapitre plus sombre avec des graphismes remastérisés."
+    },
+    "Diablo® III: Reaper of Souls™ – Ultimate Evil Edition PC": {
+      "description": "Sanctuaire fait face à une nouvelle menace lorsque Malthaël, l'Ange de la Mort, s'empare de la Pierre d'Âme noire et dirige ses forces vers Ouestmarche. L'édition Reaper of Souls enrichit Diablo III avec un nouveau chapitre, des ennemis redoutables et la classe du Croisé. Développez votre héros, récupérez de puissants équipements et traversez l'acte V pour empêcher la catastrophe."
+    },
+    "Diablo® II: Resurrected™": {
+      "description": "Les démons primordiaux menacent à nouveau Sanctuaire et le sort du monde des mortels repose sur une nouvelle génération de héros. Choisissez une classe comme l'Amazone, le Barbare ou la Sorcière, parcourez des régions sombres, recherchez un équipement puissant et affinez votre personnage. Resurrected modernise ce classique du jeu de rôle et permet de retrouver à tout moment son apparence d'origine."
+    },
+    "Assassin's Creed Freedom Cry - Standalone": {
+      "description": "Né en esclavage, Adewale profite d'un raid de pirates pour s'échapper à bord du Jackdaw. Il devient ensuite un marin aguerri et un Assassin, puis retourne dans les Caraïbes pour affronter le commerce brutal qui a marqué son passé. Naviguez entre les îles, rassemblez des alliés et cherchez comment aider les personnes réduites en esclavage à retrouver leur liberté."
     }
   }
 }

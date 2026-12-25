@@ -8,7 +8,7 @@
     "ea_play": "https://www.xbox.com/en-US/xbox-game-pass/games",
     "ubisoft_classics": "https://www.xbox.com/en-US/xbox-game-pass/games"
   },
-  "updated_at": "2026-12-25T00:47:10.340203+00:00",
+  "updated_at": "2026-12-25T00:51:06.929265+00:00",
   "service_counts": {
     "essential": 114,
     "pc": 572,
@@ -3729,9 +3729,9 @@
             "Role playing"
           ],
           "platforms": [
-            "PC (Microsoft Windows)",
             "Xbox One",
-            "Xbox Series X|S"
+            "Xbox Series X|S",
+            "PC (Microsoft Windows)"
           ],
           "plan_added_date_sources": {},
           "plan_added_date_precision": {},
@@ -7197,7 +7197,35 @@
       "product_id": "9MZ1GSWX2G53",
       "source_product_ids": [
         "9MZ1GSWX2G53"
-      ]
+      ],
+      "main_story_hours": 4,
+      "main_plus_extras_hours": 6,
+      "completionist_hours": 7.5,
+      "playtime_estimate_type": "HowLongToBeat community average",
+      "playtime_source_url": "https://www.dekudeals.com/items/assassins-creed-freedom-cry?platform=all",
+      "playtime_confidence": "medium",
+      "playtime_last_verified": "2026-12-25",
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average",
+      "playtime_hours": "4-7.5 Hours",
+      "localized_descriptions": {
+        "lt": "Adewale kadaise buvo pavergtas, tačiau piratų išpuolis suteikė jam progą pabėgti ir pradėti naują gyvenimą laive Jackdaw. Tapęs patyrusiu jūrininku ir asasinų nariu, jis grįžta į Karibų jūrą, kur susiduria su vergų prekybos žiaurumu. Plauk per salas, burk įgulą, ieškok išlaisvinimo galimybių ir spręsk, kaip padėti žmonėms atgauti laisvę.",
+        "en": "Adewale was born into slavery, but a pirate raid gave him a chance to escape aboard the Jackdaw. He later becomes a skilled sailor and Assassin, returning to the Caribbean to confront the brutal trade that once controlled his life. Sail between islands, gather allies and look for ways to help enslaved people win back their freedom.",
+        "de": "Adewale wurde in die Sklaverei geboren, doch ein Piratenüberfall gab ihm die Möglichkeit, an Bord der Jackdaw zu fliehen. Später wird er ein erfahrener Seemann und Assassine und kehrt in die Karibik zurück, um sich dem grausamen Handel entgegenzustellen, der einst sein Leben bestimmte. Segle zwischen den Inseln, gewinne Verbündete und hilf versklavten Menschen, ihre Freiheit zurückzuerlangen.",
+        "fr": "Né en esclavage, Adewale profite d'un raid de pirates pour s'échapper à bord du Jackdaw. Il devient ensuite un marin aguerri et un Assassin, puis retourne dans les Caraïbes pour affronter le commerce brutal qui a marqué son passé. Naviguez entre les îles, rassemblez des alliés et cherchez comment aider les personnes réduites en esclavage à retrouver leur liberté.",
+        "es": "Adewale nació esclavizado, pero una incursión pirata le permitió escapar a bordo del Jackdaw. Con el tiempo se convierte en un marinero experimentado y en Asesino, y regresa al Caribe para enfrentarse al cruel comercio que marcó su vida. Navega entre las islas, reúne aliados y busca formas de ayudar a las personas esclavizadas a recuperar su libertad."
+      },
+      "editorial": {
+        "playtime_source_label": "Deku Deals / HowLongToBeat",
+        "playtime_source_url": "https://www.dekudeals.com/items/assassins-creed-freedom-cry?platform=all",
+        "playtime_last_verified": "2026-12-25",
+        "description_source_url": "https://store.ubisoft.com/eu/assassin-s-creed--freedom-cry---standalone-game/57062ebd88a7e316728b45c4.html",
+        "description_last_verified": "2026-12-25",
+        "description_style": "Original multilingual editorial paraphrase based on official developer or publisher materials"
+      },
+      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00"
     },
     {
       "game_modes": [
@@ -8564,7 +8592,7 @@
         "Open World"
       ],
       "playtime_category": "Solid Campaign",
-      "playtime_hours": "15-24 Hours",
+      "playtime_hours": "11-40 Hours",
       "community_rating": 4.0,
       "community_sentiment": "Very Positive",
       "community_rating_count": 1,
@@ -8629,7 +8657,34 @@
       "product_id": "BWT5L9P3L60X",
       "source_product_ids": [
         "BWT5L9P3L60X"
-      ]
+      ],
+      "main_story_hours": 11,
+      "main_plus_extras_hours": 22.5,
+      "completionist_hours": 40,
+      "playtime_estimate_type": "HowLongToBeat community average",
+      "playtime_source_url": "https://xbxprices.com/game/37-assassins-creed-rogue-remastered",
+      "playtime_confidence": "medium",
+      "playtime_last_verified": "2026-12-25",
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average",
+      "localized_descriptions": {
+        "lt": "Šėjus Kormakas išsižada Asasinų ordino po misijos, kuri sugriauna jo tikėjimą Brolijos tikslais. Tapęs tamplieriumi jis pradeda medžioti buvusius sąjungininkus ir keičia jėgų pusiausvyrą Šiaurės Atlante. Plauk laivais lediniuose vandenyse, tyrinėk upių slėnius ir miestus, o patobulintas remasterio vaizdas leidžia dar kartą patirti šį tamsesnį serijos skyrių.",
+        "en": "Shay Cormac turns against the Assassin Brotherhood after a mission shatters his faith in its methods. As he joins the Templars, the former ally becomes a hunter whose actions reshape the balance of power across the North Atlantic. Sail through icy waters, explore river valleys and cities, and revisit this darker chapter of the series with enhanced remastered visuals.",
+        "de": "Shay Cormac wendet sich gegen die Bruderschaft der Assassinen, nachdem eine Mission seinen Glauben an ihre Methoden erschüttert. Als er sich den Templern anschließt, wird aus dem früheren Verbündeten ein Jäger, der das Machtgleichgewicht im Nordatlantik verändert. Segle durch eisige Gewässer, erkunde Flusstäler und Städte und erlebe dieses düstere Kapitel der Reihe mit verbesserter Remaster-Grafik.",
+        "fr": "Shay Cormac se retourne contre la Confrérie des Assassins après qu'une mission a détruit sa confiance dans ses méthodes. En rejoignant les Templiers, l'ancien allié devient un chasseur dont les actions bouleversent l'équilibre des forces dans l'Atlantique Nord. Naviguez dans les eaux glacées, explorez vallées et villes, et redécouvrez ce chapitre plus sombre avec des graphismes remastérisés.",
+        "es": "Shay Cormac se vuelve contra la Hermandad de los Asesinos después de que una misión destruya su confianza en sus métodos. Al unirse a los templarios, el antiguo aliado se convierte en cazador y altera el equilibrio de poder del Atlántico Norte. Navega por aguas heladas, explora valles y ciudades y vuelve a vivir este capítulo más oscuro con gráficos remasterizados."
+      },
+      "editorial": {
+        "playtime_source_label": "XBX Prices / HowLongToBeat",
+        "playtime_source_url": "https://xbxprices.com/game/37-assassins-creed-rogue-remastered",
+        "playtime_last_verified": "2026-12-25",
+        "description_source_url": "https://www.ubisoft.com/en-us/game/assassins-creed/rogue-remastered",
+        "description_last_verified": "2026-12-25",
+        "description_style": "Original multilingual editorial paraphrase based on official developer or publisher materials"
+      },
+      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00"
     },
     {
       "game_modes": [
@@ -9711,7 +9766,7 @@
         "Warfare"
       ],
       "playtime_category": "Tight Campaign",
-      "playtime_hours": "6-9 Hours",
+      "playtime_hours": "6.5-17.5 Hours",
       "community_rating": 4.0,
       "community_sentiment": "Very Positive",
       "community_rating_count": 1,
@@ -9776,7 +9831,34 @@
       "product_id": "BP15SF17LH13",
       "source_product_ids": [
         "BP15SF17LH13"
-      ]
+      ],
+      "main_story_hours": 6.5,
+      "main_plus_extras_hours": 9,
+      "completionist_hours": 17.5,
+      "playtime_estimate_type": "HowLongToBeat community average",
+      "playtime_source_url": "https://www.dekudeals.com/items/battlefield-4",
+      "playtime_confidence": "medium",
+      "playtime_last_verified": "2026-12-25",
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average",
+      "localized_descriptions": {
+        "lt": "Priešiškos pajėgos užveria Šanchajų, o Tombstone būrys gauna užduotį išgabenti svarbius asmenis iš miesto. Tai tik pradžia operacijos, kuri virsta kova dėl saugaus kelio namo. Battlefield 4 išsiskiria plačiomis kovos erdvėmis, sprogstama aplinka, jūrų ir oro technika bei komandiniu daugelio žaidėjų veiksmu.",
+        "en": "Hostile forces tighten their grip on Shanghai and the Tombstone squad is sent to extract key figures from the city. The mission is only the beginning of a fight to find a way home. Battlefield 4 combines large combat spaces, destructible environments, land and sea vehicles, and team-focused multiplayer action.",
+        "de": "Feindliche Kräfte übernehmen die Kontrolle über Shanghai, und das Tombstone-Team soll wichtige Personen aus der Stadt bringen. Der Einsatz ist erst der Anfang eines Kampfes um den Heimweg. Battlefield 4 verbindet weitläufige Gefechtsgebiete, zerstörbare Umgebungen, Land- und Seefahrzeuge sowie teamorientierte Mehrspieleraction.",
+        "fr": "Des forces hostiles prennent le contrôle de Shanghai et l'escouade Tombstone doit extraire des personnalités importantes de la ville. Cette mission marque le début d'un combat pour retrouver le chemin du retour. Battlefield 4 associe de vastes zones de bataille, des environnements destructibles, des véhicules terrestres et maritimes ainsi qu'un multijoueur axé sur l'équipe.",
+        "es": "Las fuerzas hostiles toman el control de Shanghái y el escuadrón Tombstone recibe la misión de evacuar a varias personas clave. La operación es solo el comienzo de una lucha por encontrar el camino de vuelta. Battlefield 4 combina grandes escenarios de combate, entornos destructibles, vehículos terrestres y marítimos y una experiencia multijugador centrada en el trabajo en equipo."
+      },
+      "editorial": {
+        "playtime_source_label": "Deku Deals / HowLongToBeat",
+        "playtime_source_url": "https://www.dekudeals.com/items/battlefield-4",
+        "playtime_last_verified": "2026-12-25",
+        "description_source_url": "https://www.ea.com/games/battlefield/battlefield-4",
+        "description_last_verified": "2026-12-25",
+        "description_style": "Original multilingual editorial paraphrase based on official developer or publisher materials"
+      },
+      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00"
     },
     {
       "name": "Battlefield 4™ Premium Edition",
@@ -9837,7 +9919,35 @@
       "product_id": "9NPSWGMTPRVW",
       "source_product_ids": [
         "9NPSWGMTPRVW"
-      ]
+      ],
+      "main_story_hours": 6.5,
+      "main_plus_extras_hours": 9,
+      "completionist_hours": 17.5,
+      "playtime_estimate_type": "HowLongToBeat community average",
+      "playtime_source_url": "https://www.dekudeals.com/items/battlefield-4",
+      "playtime_confidence": "medium",
+      "playtime_last_verified": "2026-12-25",
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average",
+      "playtime_hours": "6.5-17.5 Hours",
+      "localized_descriptions": {
+        "lt": "Šanchajaus gatvėse prasidedanti evakuacijos operacija greitai virsta pavojinga kelione namo, kai Tombstone būrys įtraukiamas į tarptautinį konfliktą. Vieno žaidėjo kampanijoje laukia dramatiški susidūrimai, o daugelio žaidėjų kovose išnaudok naikinamą aplinką, techniką ir savo komandos stiprybes. Premium leidimas papildomai suteikia penkias dideles išplėtimo pakuotes.",
+        "en": "An evacuation mission in Shanghai turns into a dangerous journey home when the Tombstone squad is caught in an international crisis. The campaign delivers tense, character-driven action, while multiplayer battles let you use destructible environments, vehicles and your team's strengths to change the fight. The Premium edition adds five major expansion packs.",
+        "de": "Ein Evakuierungseinsatz in Shanghai wird zu einer gefährlichen Heimreise, als das Tombstone-Team in eine internationale Krise gerät. Die Kampagne verbindet intensive Gefechte mit einer persönlichen Geschichte. Im Mehrspielermodus nutzt du zerstörbare Umgebungen, Fahrzeuge und die Stärken deines Teams, um den Kampf zu deinen Gunsten zu wenden. Die Premium Edition enthält fünf große Erweiterungspakete.",
+        "fr": "Une mission d'évacuation à Shanghai se transforme en périlleux retour au pays lorsque l'escouade Tombstone se retrouve au cœur d'une crise internationale. La campagne mêle action intense et histoire centrée sur ses personnages. En multijoueur, exploitez les environnements destructibles, les véhicules et les forces de votre équipe pour faire basculer le combat. L'édition Premium ajoute cinq grandes extensions.",
+        "es": "Una misión de evacuación en Shanghái se convierte en un peligroso viaje de regreso cuando el escuadrón Tombstone queda atrapado en una crisis internacional. La campaña combina acción intensa con una historia centrada en sus personajes. En el multijugador, aprovecha los entornos destructibles, los vehículos y las fortalezas de tu equipo para cambiar el rumbo de la batalla. La edición Premium añade cinco grandes expansiones."
+      },
+      "editorial": {
+        "playtime_source_label": "Deku Deals / HowLongToBeat",
+        "playtime_source_url": "https://www.dekudeals.com/items/battlefield-4",
+        "playtime_last_verified": "2026-12-25",
+        "description_source_url": "https://www.ea.com/games/battlefield/battlefield-4",
+        "description_last_verified": "2026-12-25",
+        "description_style": "Original multilingual editorial paraphrase based on official developer or publisher materials"
+      },
+      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00"
     },
     {
       "name": "Battlefield™ 1 Revolution",
@@ -14032,8 +14142,8 @@
         "Shooter"
       ],
       "platforms": [
-        "PC (Microsoft Windows)",
         "Xbox Series X|S",
+        "PC (Microsoft Windows)",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {
@@ -16753,7 +16863,35 @@
       "source_product_ids": [
         "BNN7BPDZ6GQB",
         "9NB993S1TWSH"
-      ]
+      ],
+      "main_story_hours": 9,
+      "main_plus_extras_hours": 11,
+      "completionist_hours": 11.5,
+      "playtime_estimate_type": "HowLongToBeat community average",
+      "playtime_source_url": "https://www.gog.com/en/game/crysis",
+      "playtime_confidence": "medium",
+      "playtime_last_verified": "2026-12-25",
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average",
+      "playtime_hours": "9-11.5 Hours",
+      "localized_descriptions": {
+        "lt": "Pietų Kinijos jūros saloje dingsta ryšys su mokslininkų grupe, o JAV siunčia elitinius karius ištirti, kas nutiko. Atrodžiusi įprasta gelbėjimo misija virsta susidūrimu su Šiaurės Korėjos pajėgomis ir nežemiška grėsme. Nanosuit kostiumas leidžia prisitaikyti prie situacijos, rinktis slaptą judėjimą, šarvų apsaugą ar tiesioginį puolimą.",
+        "en": "Contact is lost with a team of scientists on an island in the South China Sea, and an elite US unit is sent to investigate. What begins as a rescue mission turns into a confrontation with North Korean forces and an alien threat. The Nanosuit gives you options in every encounter, allowing you to rely on stealth, enhanced armour or direct force as the situation changes.",
+        "de": "Auf einer Insel im Südchinesischen Meer bricht der Kontakt zu einem Forscherteam ab, woraufhin eine US-Spezialeinheit zur Aufklärung entsandt wird. Aus einer Rettungsmission wird eine Konfrontation mit nordkoreanischen Truppen und einer außerirdischen Bedrohung. Der Nanosuit passt sich deinem Vorgehen an und ermöglicht Tarnung, verstärkten Schutz oder einen direkten Angriff.",
+        "fr": "Le contact avec une équipe de scientifiques disparaît sur une île de la mer de Chine méridionale. Une unité américaine d'élite est envoyée pour enquêter, mais la mission de sauvetage se transforme en affrontement contre les forces nord-coréennes et une menace extraterrestre. La combinaison Nanosuit vous permet d'adapter votre approche avec furtivité, armure renforcée ou puissance offensive.",
+        "es": "Se pierde el contacto con un equipo de científicos en una isla del mar de China Meridional y una unidad de élite estadounidense recibe la orden de investigar. Lo que parecía una misión de rescate acaba enfrentándote a fuerzas norcoreanas y a una amenaza alienígena. El traje Nanosuit te permite adaptarte con sigilo, protección reforzada o fuerza directa según la situación."
+      },
+      "editorial": {
+        "playtime_source_label": "GOG / HowLongToBeat",
+        "playtime_source_url": "https://www.gog.com/en/game/crysis",
+        "playtime_last_verified": "2026-12-25",
+        "description_source_url": "https://www.ea.com/games/crysis/crysis",
+        "description_last_verified": "2026-12-25",
+        "description_style": "Original multilingual editorial paraphrase based on official developer or publisher materials"
+      },
+      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00"
     },
     {
       "game_modes": [
@@ -17502,7 +17640,7 @@
         "Survival"
       ],
       "playtime_category": "Focused Adventure",
-      "playtime_hours": "10-14 Hours",
+      "playtime_hours": "11-20 Hours",
       "community_rating": 4.5,
       "community_sentiment": "Very Positive",
       "community_rating_count": 2,
@@ -17584,7 +17722,34 @@
       "source_product_ids": [
         "9NLB6V0GNC9P",
         "9P02RMWG3SP9"
-      ]
+      ],
+      "main_story_hours": 11,
+      "main_plus_extras_hours": 13,
+      "completionist_hours": 20,
+      "playtime_estimate_type": "HowLongToBeat community average",
+      "playtime_source_url": "https://www.dekudeals.com/items/dead-space-2023",
+      "playtime_confidence": "medium",
+      "playtime_last_verified": "2026-12-25",
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average",
+      "localized_descriptions": {
+        "lt": "Inžinierius Izaokas Klarkas atvyksta į milžinišką kasybos laivą USG Ishimura atlikti remonto darbų, tačiau vietoje įprastos techninės užduoties randa išžudytą įgulą ir dingusią Nikolę. Laivo koridoriuose klaidžioja nekromorfai, o kiekviena kelionė pirmyn tampa kova dėl išlikimo. Perdirbinys sustiprina atmosferą, garsą ir vizualinį tikslumą, išlaikydamas įtemptą originalo siaubą.",
+        "en": "Engineer Isaac Clarke arrives aboard the vast mining ship USG Ishimura for a routine repair job, only to find the crew slaughtered and Nicole missing. Necromorphs roam the corridors, turning every step deeper into the ship into a fight to stay alive. This ground-up remake heightens the atmosphere, sound and visual detail while preserving the original's nerve-racking survival horror.",
+        "de": "Der Ingenieur Isaac Clarke kommt zu einem Routineeinsatz an Bord des gewaltigen Bergbauschiffs USG Ishimura. Dort findet er eine getötete Besatzung und seine verschwundene Partnerin Nicole. Nekromorphs durchstreifen die Gänge und jeder weitere Schritt wird zum Kampf ums Überleben. Das Remake vertieft Atmosphäre, Klang und Bilddetails und bewahrt zugleich den beklemmenden Horror des Originals.",
+        "fr": "L'ingénieur Isaac Clarke arrive sur le gigantesque vaisseau minier USG Ishimura pour une réparation de routine. Il découvre un équipage massacré et Nicole, sa compagne, introuvable. Des nécromorphes rôdent dans les couloirs et chaque avancée devient un combat pour survivre. Ce remake enrichit l'atmosphère, le son et les détails visuels tout en préservant la tension du jeu original.",
+        "es": "El ingeniero Isaac Clarke llega a la enorme nave minera USG Ishimura para realizar una reparación rutinaria, pero encuentra a la tripulación masacrada y a Nicole desaparecida. Los necromorfos recorren los pasillos y cada paso hacia el interior se convierte en una lucha por sobrevivir. Esta reconstrucción mejora la atmósfera, el sonido y el apartado visual sin perder el terror del original."
+      },
+      "editorial": {
+        "playtime_source_label": "Deku Deals / HowLongToBeat",
+        "playtime_source_url": "https://www.dekudeals.com/items/dead-space-2023",
+        "playtime_last_verified": "2026-12-25",
+        "description_source_url": "https://www.ea.com/games/dead-space/dead-space",
+        "description_last_verified": "2026-12-25",
+        "description_style": "Original multilingual editorial paraphrase based on official developer or publisher materials"
+      },
+      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00"
     },
     {
       "name": "Dead Space (2008)",
@@ -17657,7 +17822,35 @@
       "source_product_ids": [
         "BRJLJ6RPLQTJ",
         "9NZ1BL9SMVG4"
-      ]
+      ],
+      "main_story_hours": 11,
+      "main_plus_extras_hours": 13,
+      "completionist_hours": 20,
+      "playtime_estimate_type": "HowLongToBeat community average",
+      "playtime_source_url": "https://www.gog.com/en/game/dead_space",
+      "playtime_confidence": "medium",
+      "playtime_last_verified": "2026-12-25",
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average",
+      "playtime_hours": "11-20 Hours",
+      "localized_descriptions": {
+        "lt": "Izaokas Klarkas yra inžinierius, o ne karys, tačiau būtent jam tenka išgyventi siaubą apleistame USG Ishimura laive. Įgula virto kraupiais nekromorfais, todėl įprastų ginklų čia nepakanka. Pjaustyk priešus inžineriniais įrankiais, ieškok amunicijos ir kruopščiai planuok kiekvieną žingsnį, nes pavojus gali užklupti net tvarkant įrangą.",
+        "en": "Isaac Clarke is an engineer, not a soldier, yet he must survive the nightmare aboard the abandoned USG Ishimura. The crew has become a mass of terrifying Necromorphs, and conventional weapons are not enough. Cut through the creatures with industrial tools, manage scarce supplies and think carefully before every move, because danger can strike even while you repair equipment.",
+        "de": "Isaac Clarke ist Ingenieur und kein Soldat, doch er muss den Albtraum an Bord der verlassenen USG Ishimura überleben. Die Besatzung wurde zu furchterregenden Nekromorphs, gegen die gewöhnliche Waffen kaum helfen. Setze industrielle Werkzeuge ein, verwalte knappe Vorräte und plane jeden Schritt, denn selbst während du Ausrüstung reparierst, kann Gefahr lauern.",
+        "fr": "Isaac Clarke est ingénieur, pas soldat, mais il doit survivre au cauchemar qui règne à bord de l'USG Ishimura abandonné. L'équipage est devenu une horde de nécromorphes terrifiants et les armes classiques ne suffisent pas. Utilisez des outils industriels pour les démanteler, gérez des ressources limitées et réfléchissez à chaque déplacement, car le danger peut surgir même pendant une réparation.",
+        "es": "Isaac Clarke es ingeniero, no soldado, pero debe sobrevivir a la pesadilla que se ha desatado en la abandonada USG Ishimura. La tripulación se ha convertido en necromorfos aterradores y las armas convencionales no bastan. Desmembra a las criaturas con herramientas industriales, administra recursos escasos y piensa cada movimiento, porque el peligro puede aparecer incluso mientras reparas el equipo."
+      },
+      "editorial": {
+        "playtime_source_label": "GOG / HowLongToBeat",
+        "playtime_source_url": "https://www.gog.com/en/game/dead_space",
+        "playtime_last_verified": "2026-12-25",
+        "description_source_url": "https://www.gog.com/en/game/dead_space",
+        "description_last_verified": "2026-12-25",
+        "description_style": "Original multilingual editorial paraphrase based on official developer or publisher materials"
+      },
+      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00"
     },
     {
       "game_modes": [
@@ -18634,7 +18827,7 @@
         "Party"
       ],
       "playtime_category": "Hearty Journey",
-      "playtime_hours": "25-39 Hours",
+      "playtime_hours": "22-114.5 Hours",
       "community_total": 3,
       "community_status_counts": {
         "completed": 1,
@@ -18703,7 +18896,34 @@
       "product_id": "9NT0PNTL6B79",
       "source_product_ids": [
         "9NT0PNTL6B79"
-      ]
+      ],
+      "main_story_hours": 22,
+      "main_plus_extras_hours": 41.5,
+      "completionist_hours": 114.5,
+      "playtime_estimate_type": "HowLongToBeat community average",
+      "playtime_source_url": "https://www.dekudeals.com/items/diablo-ii-resurrected?platform=all",
+      "playtime_confidence": "medium",
+      "playtime_last_verified": "2026-12-25",
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average",
+      "localized_descriptions": {
+        "lt": "Grėsmė vėl kyla Sanctuary pasaulyje, kur trys Pirminiai blogiai siekia palaužti žmonių pasaulį. Pasirink Amazonę, Barbarą, Burtininkę ar kitą herojų klasę, keliauk per tamsius regionus, rink galingą įrangą ir gilink savo gebėjimus. Resurrected versija atnaujina klasiką šiuolaikine grafika, tačiau leidžia bet kada grįžti prie originalaus vaizdo.",
+        "en": "The Prime Evils threaten Sanctuary once more, and the fate of the mortal world rests with a new band of heroes. Choose from distinct classes such as the Amazon, Barbarian or Sorceress, journey through dark regions, hunt for powerful gear and refine your build. Resurrected renews the classic action RPG with modern visuals while letting you switch back to the original presentation.",
+        "de": "Die Großen Übel bedrohen Sanctuary erneut, und das Schicksal der sterblichen Welt liegt in den Händen neuer Helden. Wähle eine Klasse wie Amazone, Barbar oder Zauberin, durchstreife düstere Regionen, suche mächtige Ausrüstung und verbessere deinen Charakter. Resurrected bringt das klassische Action-Rollenspiel mit moderner Grafik zurück und lässt dich jederzeit zur ursprünglichen Darstellung wechseln.",
+        "fr": "Les démons primordiaux menacent à nouveau Sanctuaire et le sort du monde des mortels repose sur une nouvelle génération de héros. Choisissez une classe comme l'Amazone, le Barbare ou la Sorcière, parcourez des régions sombres, recherchez un équipement puissant et affinez votre personnage. Resurrected modernise ce classique du jeu de rôle et permet de retrouver à tout moment son apparence d'origine.",
+        "es": "Los Males Supremos vuelven a amenazar Santuario y el destino del mundo mortal depende de un nuevo grupo de héroes. Elige entre clases como la Amazona, el Bárbaro o la Hechicera, recorre regiones oscuras, busca equipo poderoso y perfecciona tu personaje. Resurrected actualiza este clásico de acción y rol con gráficos modernos y permite volver a la presentación original en cualquier momento."
+      },
+      "editorial": {
+        "playtime_source_label": "Deku Deals / HowLongToBeat",
+        "playtime_source_url": "https://www.dekudeals.com/items/diablo-ii-resurrected?platform=all",
+        "playtime_last_verified": "2026-12-25",
+        "description_source_url": "https://diablo2.blizzard.com/en-us/",
+        "description_last_verified": "2026-12-25",
+        "description_style": "Original multilingual editorial paraphrase based on official developer or publisher materials"
+      },
+      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00"
     },
     {
       "name": "Diablo® II: Resurrected™ PC",
@@ -18775,7 +18995,25 @@
       "product_id": "9NPSLX5HNN3H",
       "source_product_ids": [
         "9NPSLX5HNN3H"
-      ]
+      ],
+      "main_story_hours": 22,
+      "main_plus_extras_hours": 41.5,
+      "completionist_hours": 114.5,
+      "playtime_estimate_type": "HowLongToBeat community average",
+      "playtime_source_url": "https://www.dekudeals.com/items/diablo-ii-resurrected?platform=all",
+      "playtime_confidence": "medium",
+      "playtime_last_verified": "2026-12-25",
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average",
+      "playtime_hours": "22-114.5 Hours",
+      "editorial": {
+        "playtime_source_label": "Deku Deals / HowLongToBeat",
+        "playtime_source_url": "https://www.dekudeals.com/items/diablo-ii-resurrected?platform=all",
+        "playtime_last_verified": "2026-12-25"
+      },
+      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00"
     },
     {
       "name": "Diablo® III: Reaper of Souls™ – Ultimate Evil Edition PC",
@@ -18837,7 +19075,35 @@
       "product_id": "9N9DKMNL85XZ",
       "source_product_ids": [
         "9N9DKMNL85XZ"
-      ]
+      ],
+      "main_story_hours": 18.7,
+      "main_plus_extras_hours": 36.4,
+      "completionist_hours": 145,
+      "playtime_estimate_type": "HowLongToBeat community average",
+      "playtime_source_url": "https://xgpl.net/game/diablo-iii-reaper-of-souls-ultimate-evil-edition-pc",
+      "playtime_confidence": "medium",
+      "playtime_last_verified": "2026-12-25",
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average",
+      "playtime_hours": "18.7-145 Hours",
+      "localized_descriptions": {
+        "lt": "Sanctuary vėl atsiduria mirties angelo Malthaelio šešėlyje. Po Diablo pralaimėjimo jis užgrobia Juodąjį sielų akmenį ir pasuka į Vakarų miestą, kur prasideda naujas puolimas prieš žmoniją. Rinkis vieną iš herojų arba tapk kryžiuočiu, keliauk per penktąjį aktą, rink naują įrangą ir stiprink veikėją, kad sustabdytum artėjančią katastrofą.",
+        "en": "Sanctuary faces a new threat as Malthael, the Angel of Death, seizes the Black Soulstone and turns his forces toward Westmarch. The Reaper of Souls edition expands Diablo III with a new story chapter, dangerous enemies and the Crusader class. Build your hero, collect powerful gear and push through Act V to stop the coming catastrophe.",
+        "de": "Sanctuary droht neues Unheil, als Malthael, der Engel des Todes, den Schwarzen Seelenstein an sich nimmt und seine Streitkräfte nach Westmark führt. Die Reaper of Souls Edition erweitert Diablo III um ein neues Handlungskapitel, gefährliche Gegner und die Klasse des Kreuzritters. Entwickle deinen Helden, sammle mächtige Ausrüstung und stelle dich in Akt V der drohenden Katastrophe.",
+        "fr": "Sanctuaire fait face à une nouvelle menace lorsque Malthaël, l'Ange de la Mort, s'empare de la Pierre d'Âme noire et dirige ses forces vers Ouestmarche. L'édition Reaper of Souls enrichit Diablo III avec un nouveau chapitre, des ennemis redoutables et la classe du Croisé. Développez votre héros, récupérez de puissants équipements et traversez l'acte V pour empêcher la catastrophe.",
+        "es": "Santuario se enfrenta a una nueva amenaza cuando Malthael, el Ángel de la Muerte, se apodera de la Piedra de Alma Negra y dirige sus fuerzas hacia Westmarch. La edición Reaper of Souls amplía Diablo III con un nuevo capítulo, enemigos peligrosos y la clase del Cruzado. Desarrolla a tu héroe, reúne equipo poderoso y avanza por el acto V para detener la catástrofe."
+      },
+      "editorial": {
+        "playtime_source_label": "XGPL / HowLongToBeat",
+        "playtime_source_url": "https://xgpl.net/game/diablo-iii-reaper-of-souls-ultimate-evil-edition-pc",
+        "playtime_last_verified": "2026-12-25",
+        "description_source_url": "https://news.blizzard.com/en-us/article/13423482/death-awaits-reaper-of-soulstm-is-now-live",
+        "description_last_verified": "2026-12-25",
+        "description_style": "Original multilingual editorial paraphrase based on official developer or publisher materials"
+      },
+      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00"
     },
     {
       "name": "Diablo® IV - Standard Edition",
@@ -20695,7 +20961,35 @@
       "product_id": "C4G76555T4QN",
       "source_product_ids": [
         "C4G76555T4QN"
-      ]
+      ],
+      "main_story_hours": 26.5,
+      "main_plus_extras_hours": 37.5,
+      "completionist_hours": 57.5,
+      "playtime_estimate_type": "HowLongToBeat community average",
+      "playtime_source_url": "https://www.dekudeals.com/items/dragon-age-2?platform=all",
+      "playtime_confidence": "medium",
+      "playtime_last_verified": "2026-12-25",
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average",
+      "playtime_hours": "26.5-57.5 Hours",
+      "localized_descriptions": {
+        "lt": "Hawke šeima bėga nuo tamsos išperų niokojamo Fereldeno ir ieško saugios vietos Kirkuolo mieste. Čia iš pabėgėlio gali tapti žmogumi, nuo kurio priklauso viso miesto ateitis. Istorija aprėpia dešimt metų, todėl tavo pasirinkimai palieka ilgalaikių pasekmių, o sąjungininkai, politinės įtampos ir vis stiprėjantis konfliktas nuolat keičia tavo kelią.",
+        "en": "Hawke and their family flee a Ferelden ravaged by darkspawn and seek a new beginning in the city of Kirkwall. What starts as a struggle to survive can become a rise to power that changes the fate of the entire city. The story unfolds across a decade, and your decisions leave lasting consequences as allies, political tensions and a growing conflict reshape the path ahead.",
+        "de": "Hawke und seine Familie fliehen aus dem von Dunkler Brut verwüsteten Ferelden und suchen in Kirkwall einen Neuanfang. Aus einem Kampf ums Überleben kann ein Aufstieg werden, der das Schicksal der ganzen Stadt verändert. Die Handlung erstreckt sich über zehn Jahre, und deine Entscheidungen haben langfristige Folgen, während Gefährten, politische Spannungen und ein wachsender Konflikt deinen Weg immer wieder verändern.",
+        "fr": "Hawke et sa famille fuient Férelden ravagé par les engeances pour trouver un nouveau départ à Kirkwall. Ce qui commence comme une lutte pour survivre peut devenir une ascension qui bouleversera le destin de la ville. L'histoire s'étend sur dix ans et vos décisions ont des conséquences durables, tandis que vos alliés, les tensions politiques et un conflit grandissant redessinent votre parcours.",
+        "es": "Hawke y su familia huyen de Ferelden, devastado por la ruina, y buscan una nueva oportunidad en Kirkwall. Lo que comienza como una lucha por sobrevivir puede convertirse en un ascenso que cambie el destino de toda la ciudad. La historia abarca diez años y tus decisiones dejan consecuencias duraderas mientras los aliados, las tensiones políticas y un conflicto cada vez mayor transforman tu camino."
+      },
+      "editorial": {
+        "playtime_source_label": "Deku Deals / HowLongToBeat",
+        "playtime_source_url": "https://www.dekudeals.com/items/dragon-age-2?platform=all",
+        "playtime_last_verified": "2026-12-25",
+        "description_source_url": "https://www.ea.com/games/dragon-age/dragon-age-2",
+        "description_last_verified": "2026-12-25",
+        "description_style": "Original multilingual editorial paraphrase based on official developer or publisher materials"
+      },
+      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00"
     },
     {
       "game_modes": [
@@ -20939,7 +21233,35 @@
       "product_id": "9MWLS68W1P7Q",
       "source_product_ids": [
         "9MWLS68W1P7Q"
-      ]
+      ],
+      "main_story_hours": 51,
+      "main_plus_extras_hours": 93.5,
+      "completionist_hours": 146.5,
+      "playtime_estimate_type": "HowLongToBeat community average",
+      "playtime_source_url": "https://xbxprices.com/game/12541-dragon-age-inquisition-game-of-the-year-edition",
+      "playtime_confidence": "medium",
+      "playtime_last_verified": "2026-12-25",
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average",
+      "playtime_hours": "51-146.5 Hours",
+      "localized_descriptions": {
+        "lt": "Thedas pasaulis grimzta į sumaištį, danguje atsiveria plyšiai, iš kurių į žemę plūsta demonai, o skirtingos tautos ir kariuomenės vis labiau tolsta viena nuo kitos. Tapk Inkvizitoriumi, suburk savitą herojų komandą ir keliauk per didžiulį fantasy pasaulį, kuriame tavo sprendimai keičia sąjungas, santykius ir viso konflikto baigtį. Game of the Year leidimas papildomai apima pagrindines istorines plėtras.",
+        "en": "Thedas is falling into turmoil as rifts open in the sky and demons spill into the world. Rival nations and armies are turning against one another, leaving the Inquisition as the force that may restore order. Become the Inquisitor, lead a band of distinctive heroes and travel through a vast fantasy world where your choices shape alliances, relationships and the fate of the conflict. The Game of the Year edition also includes the major story expansions.",
+        "de": "Thedas versinkt im Chaos, während sich Risse am Himmel öffnen und Dämonen in die Welt strömen. Reiche und Armeen geraten aneinander, und die Inquisition soll wieder Ordnung schaffen. Werde zum Inquisitor, führe eine Gruppe außergewöhnlicher Helden und erkunde eine weitläufige Fantasy-Welt, in der deine Entscheidungen Bündnisse, Beziehungen und den Ausgang des Konflikts beeinflussen. Die Game of the Year Edition enthält außerdem die großen Story-Erweiterungen.",
+        "fr": "Le monde de Thedas sombre dans le chaos tandis que des failles s'ouvrent dans le ciel et libèrent des démons. Les nations et les armées s'opposent, et l'Inquisition devient le dernier espoir de rétablir l'ordre. Incarnez l'Inquisiteur, dirigez une équipe de héros singuliers et parcourez un vaste univers fantastique où vos choix influencent les alliances, les relations et l'issue du conflit. L'édition Game of the Year comprend également les principales extensions narratives.",
+        "es": "Thedas cae en el caos mientras se abren grietas en el cielo y los demonios invaden el mundo. Las naciones y sus ejércitos se enfrentan, y la Inquisición se convierte en la esperanza para recuperar el orden. Conviértete en Inquisidor, dirige un grupo de héroes muy distintos y recorre un enorme mundo de fantasía donde tus decisiones afectan a las alianzas, las relaciones y el desenlace del conflicto. La edición Game of the Year también incluye las principales expansiones narrativas."
+      },
+      "editorial": {
+        "playtime_source_label": "XBX Prices / HowLongToBeat",
+        "playtime_source_url": "https://xbxprices.com/game/12541-dragon-age-inquisition-game-of-the-year-edition",
+        "playtime_last_verified": "2026-12-25",
+        "description_source_url": "https://www.ea.com/games/dragon-age/dragon-age-inquisition",
+        "description_last_verified": "2026-12-25",
+        "description_style": "Original multilingual editorial paraphrase based on official developer or publisher materials"
+      },
+      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00"
     },
     {
       "name": "Dragon Age™: Origins - Ultimate Edition",
@@ -24429,7 +24751,35 @@
       "product_id": "9MZR11JRF7BX",
       "source_product_ids": [
         "9MZR11JRF7BX"
-      ]
+      ],
+      "main_story_hours": 33,
+      "main_plus_extras_hours": 77,
+      "completionist_hours": 144,
+      "playtime_estimate_type": "HowLongToBeat community average",
+      "playtime_source_url": "https://isthereanydeal.com/game/fallout-new-vegas-ultimate-edition/stats/",
+      "playtime_confidence": "medium",
+      "playtime_last_verified": "2026-12-25",
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average",
+      "playtime_hours": "33-144 Hours",
+      "localized_descriptions": {
+        "lt": "Kurjeris, turėjęs pristatyti paslaptingą siuntinį į Naująjį Vegasą, paliekamas mirti Mojavės dykumoje. Atsigavęs leiskis ieškoti užpuolikų ir pamažu įsitrauk į kovą dėl viso regiono ateities. Čia nėra vieno teisingo kelio: gali palaikyti Naujosios Kalifornijos Respubliką, Cezario Legioną, Misterį Hausą arba kurti savo taisykles. Ultimate Edition prideda visą svarbiausią papildomą turinį.",
+        "en": "A courier carrying a mysterious package is left for dead in the Mojave. After surviving the attack, you set out to find those responsible and become entangled in a struggle over the future of the region. There is no single path to victory: support the New California Republic, Caesar's Legion or Mr. House, or carve out your own way through the wasteland. The Ultimate Edition includes the major additional content.",
+        "de": "Ein Kurier soll ein geheimnisvolles Paket nach New Vegas bringen, wird jedoch in der Mojave-Wüste überfallen und dem Tod überlassen. Nachdem du überlebt hast, suchst du nach den Verantwortlichen und gerätst in einen Machtkampf um die Zukunft der Region. Es gibt keinen einzigen richtigen Weg: Unterstütze die Neue Kalifornische Republik, Caesars Legion oder Mr. House, oder bestimme selbst die Regeln im Ödland. Die Ultimate Edition enthält die wichtigen Erweiterungen.",
+        "fr": "Un coursier chargé de livrer un colis mystérieux à New Vegas est laissé pour mort dans le désert de Mojave. Après avoir survécu à l'attaque, vous partez à la recherche des responsables et vous retrouvez au cœur d'une lutte pour l'avenir de la région. Plusieurs voies s'offrent à vous : soutenir la République de Nouvelle-Californie, la Légion de César, M. House ou tracer votre propre route. L'Ultimate Edition comprend les principales extensions.",
+        "es": "Un mensajero que transporta un paquete misterioso hacia New Vegas queda abandonado a su suerte en el desierto de Mojave. Tras sobrevivir al ataque, buscas a los responsables y acabas implicado en una lucha por el futuro de la región. Puedes apoyar a la República de Nueva California, a la Legión de César, al señor House o abrirte tu propio camino por el yermo. La Ultimate Edition incluye el contenido adicional principal."
+      },
+      "editorial": {
+        "playtime_source_label": "IsThereAnyDeal / HowLongToBeat",
+        "playtime_source_url": "https://isthereanydeal.com/game/fallout-new-vegas-ultimate-edition/stats/",
+        "playtime_last_verified": "2026-12-25",
+        "description_source_url": "https://fallout.bethesda.net/en-US/games/fallout-new-vegas",
+        "description_last_verified": "2026-12-25",
+        "description_style": "Original multilingual editorial paraphrase based on official developer or publisher materials"
+      },
+      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00"
     },
     {
       "name": "FAR CRY 3",
@@ -27050,9 +27400,9 @@
         "Racing & flying"
       ],
       "platforms": [
+        "PC (Microsoft Windows)",
         "Xbox One",
         "Xbox Series X|S",
-        "PC (Microsoft Windows)",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {
@@ -27118,8 +27468,8 @@
         "Racing & flying"
       ],
       "platforms": [
-        "Xbox Series X|S",
         "PC (Microsoft Windows)",
+        "Xbox Series X|S",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {
@@ -27184,8 +27534,8 @@
         "Racing & flying"
       ],
       "platforms": [
-        "PC (Microsoft Windows)",
         "Xbox Series X|S",
+        "PC (Microsoft Windows)",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {
@@ -27340,8 +27690,8 @@
         "Sports"
       ],
       "platforms": [
-        "Xbox Series X|S",
         "PC (Microsoft Windows)",
+        "Xbox Series X|S",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {
@@ -27668,9 +28018,9 @@
         "Shooter"
       ],
       "platforms": [
-        "PC (Microsoft Windows)",
         "Xbox One",
         "Xbox Series X|S",
+        "PC (Microsoft Windows)",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {
@@ -30012,9 +30362,9 @@
         "Shooter"
       ],
       "platforms": [
+        "PC (Microsoft Windows)",
         "Xbox One",
         "Xbox Series X|S",
-        "PC (Microsoft Windows)",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {
@@ -30247,8 +30597,8 @@
         "Shooter"
       ],
       "platforms": [
-        "PC (Microsoft Windows)",
         "Xbox Series X|S",
+        "PC (Microsoft Windows)",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {
@@ -37205,8 +37555,8 @@
         "Simulation"
       ],
       "platforms": [
-        "Xbox Series X|S",
         "PC (Microsoft Windows)",
+        "Xbox Series X|S",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {
@@ -41397,8 +41747,8 @@
         "Action & adventure"
       ],
       "platforms": [
-        "Xbox Series X|S",
         "PC (Microsoft Windows)",
+        "Xbox Series X|S",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {
@@ -47305,9 +47655,9 @@
         "Action & adventure"
       ],
       "platforms": [
-        "PC (Microsoft Windows)",
         "Xbox One",
-        "Xbox Series X|S"
+        "Xbox Series X|S",
+        "PC (Microsoft Windows)"
       ],
       "plan_added_date_sources": {
         "pc": "Microsoft PassMetadataByPassProductId",
@@ -54110,9 +54460,9 @@
         "Action & adventure"
       ],
       "platforms": [
+        "PC (Microsoft Windows)",
         "Xbox One",
         "Xbox Series X|S",
-        "PC (Microsoft Windows)",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {
@@ -55556,9 +55906,9 @@
         "Role playing"
       ],
       "platforms": [
+        "PC (Microsoft Windows)",
         "Xbox One",
         "Xbox Series X|S",
-        "PC (Microsoft Windows)",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {
@@ -65980,7 +66330,7 @@
   },
   "local_catalogue": {
     "source": "Subli.one persistent local catalogue",
-    "generated_at": "2026-12-25T00:47:10+00:00",
+    "generated_at": "2026-12-25T00:51:07+00:00",
     "record_count": 771,
     "active_count": 771,
     "dlc_record_count": 3,

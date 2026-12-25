@@ -1,7 +1,7 @@
 {
   "locale": "en-US",
   "updated_at": "2026-12-25T00:00:00+00:00",
-  "description_count": 712,
+  "description_count": 720,
   "games": {
     "FreeStyle Football 2": {
       "description_en": "FreeStyle Football 2 brings online football to fast 5v5 matches built around distinct player roles. Choose a character, make use of their individual skills and work with teammates to create openings against the opposition. Official game materials highlight a colourful cast, iconic pitches from around the world and controller feedback that helps bring each match to life. Individual flair matters, but coordinated team play is at the centre of every match."
@@ -832,7 +832,7 @@
       "description_en": "In Battlefield 3, players step into the role of the elite U.S. Marines. As the first boots on the ground, players will experience heart-pounding missions across diverse locations including Paris, Tehran and New York."
     },
     "Battlefield 4": {
-      "description_en": "Battlefield 4 is the genre-defining action blockbuster created by Dice, and made from moments that blur the line between game and glory, moments found only in Battlefield. Go to Boot Camp to learn the basics of Battlefield 4's engaging single player and intense multiplayer mode. Here you'll also find intel on Levolution, Commander Mode, N..."
+      "description_en": "Hostile forces tighten their grip on Shanghai and the Tombstone squad is sent to extract key figures from the city. The mission is only the beginning of a fight to find a way home. Battlefield 4 combines large combat spaces, destructible environments, land and sea vehicles, and team-focused multiplayer action."
     },
     "Battlefield Hardline": {
       "description_en": "Battlefield: Hardline features a whole new variety of gameplay that breaks away from the traditional Battlefield game modes. The new game modes are Heist Mode, Rescue Mode, Hotwire Mode and Bloodmoney Mode. The focus of the game has been shifted to police rather than the millitary background that has spanned the whole series up to now."
@@ -856,7 +856,7 @@
       "description_en": "Contains the complete Tiberian Dawn and Red Alert games, plus all three expansion packs (Covert Operations, Counterstrike, and The Aftermath), completely remastered music and graphics, UI improvements, and tons of bonus features and improvements."
     },
     "Crysis": {
-      "description_en": "From the makers of Far Cry, Crysis offers FPS fans the best-looking, most highly-evolving gameplay, requiring the player to use adaptive tactics and total customization of weapons and armor to survive in dynamic, hostile environments including Zero-G."
+      "description_en": "Contact is lost with a team of scientists on an island in the South China Sea, and an elite US unit is sent to investigate. What begins as a rescue mission turns into a confrontation with North Korean forces and an alien threat. The Nanosuit gives you options in every encounter, allowing you to rely on stealth, enhanced armour or direct force as the situation changes."
     },
     "Crysis 2": {
       "description_en": "Sequel to one of the greatest PC shooters ever, Crysis 2 offers console players their first taste of Crytek's unique shooter gameplay. Featuring futuristic war, gorgeous destruction and the chance to kick alien butt on the grandest stage of all, New York City, Crysis 2 is destined at the least to equal its predecessor, if not surpass it...."
@@ -964,7 +964,7 @@
       "description_en": "Step into the world of D-topia in this gentle-paced puzzle adventure. In D-topia, life is curated by artificial intelligence to maximize happiness. As the newest Facilitator, its up to you to solve puzzles to keep the D-topia residents happy and the facility running."
     },
     "Dead Space (2008)": {
-      "description_en": "Dead Space is a science-fiction survival horror game set aboard the mining ship USG Ishimura. Engineer Isaac Clarke arrives to repair the ship's communications, only to find the vessel devastated and its crew transformed into grotesque Necromorphs. Search the decks for supplies and clues, keep your engineering tools ready, and target the creatures' limbs to stop them. The story follows Isaac as he tries to survive the outbreak and uncover what happened aboard the ship."
+      "description_en": "Isaac Clarke is an engineer, not a soldier, yet he must survive the nightmare aboard the abandoned USG Ishimura. The crew has become a mass of terrifying Necromorphs, and conventional weapons are not enough. Cut through the creatures with industrial tools, manage scarce supplies and think carefully before every move, because danger can strike even while you repair equipment."
     },
     "Denshattack!": {
       "description_en": "Flip, trick and grind your train in a fast-paced, off-the-rails ride through a colourful Japanese dystopia. Outmatch rival gangs, wreck a shady megacorp, and take back the tracks with nothing but skill, speed, and style."
@@ -2104,7 +2104,7 @@
       "description_en": "Conquer over 60 levels by staying sharp and avoiding hidden traps. Slide and hop for smarter shots; hit targets for exotic bonuses; detonate new power-up balls; battle six imposing tiki bosses and guide your agile amphibian to victory in four all new game modes! Will you succumb to the perilous pitfalls, or can you tame the jungle in this..."
     },
     "Dead Space": {
-      "description_en": "Dead Space is a ground-up remake of the science-fiction survival horror classic. Engineer Isaac Clarke arrives at the vast mining ship USG Ishimura to repair its systems, but discovers that the crew has been slaughtered and his partner Nicole is missing. Explore the ship, use engineering tools to fight the Necromorphs, and piece together the mystery behind the disaster. Rebuilt visuals, atmospheric audio and a more interconnected Ishimura make the journey more immersive while preserving the original's core story."
+      "description_en": "Engineer Isaac Clarke arrives aboard the vast mining ship USG Ishimura for a routine repair job, only to find the crew slaughtered and Nicole missing. Necromorphs roam the corridors, turning every step deeper into the ship into a fight to stay alive. This ground-up remake heightens the atmosphere, sound and visual detail while preserving the original's nerve-racking survival horror."
     },
     "Age of Empires IV: Anniversary Edition": {
       "description_en": "Build an empire from its first settlement to a powerful medieval state. Gather resources, grow your towns, shape an army and decide when to negotiate or go to war. Historical campaigns follow the rise of different peoples, while each civilization offers its own strengths and a distinct way to approach the battlefield."
@@ -2138,6 +2138,30 @@
     },
     "Assassin's Creed® III Remastered": {
       "description_en": "In 1775, revolution is gathering across the American colonies and Connor fights for the freedom of his people and his homeland. Travel through historic cities, forests and battlefields, track targets from the shadows or take them on directly. The remastered edition improves the visuals and also includes Assassin's Creed Liberation and the original single-player expansions."
+    },
+    "Dragon Age™: Inquisition - Game of the Year Edition": {
+      "description_en": "Thedas is falling into turmoil as rifts open in the sky and demons spill into the world. Rival nations and armies are turning against one another, leaving the Inquisition as the force that may restore order. Become the Inquisitor, lead a band of distinctive heroes and travel through a vast fantasy world where your choices shape alliances, relationships and the fate of the conflict. The Game of the Year edition also includes the major story expansions."
+    },
+    "Dragon Age™ 2": {
+      "description_en": "Hawke and their family flee a Ferelden ravaged by darkspawn and seek a new beginning in the city of Kirkwall. What starts as a struggle to survive can become a rise to power that changes the fate of the entire city. The story unfolds across a decade, and your decisions leave lasting consequences as allies, political tensions and a growing conflict reshape the path ahead."
+    },
+    "Fallout: New Vegas Ultimate Edition": {
+      "description_en": "A courier carrying a mysterious package is left for dead in the Mojave. After surviving the attack, you set out to find those responsible and become entangled in a struggle over the future of the region. There is no single path to victory: support the New California Republic, Caesar's Legion or Mr. House, or carve out your own way through the wasteland. The Ultimate Edition includes the major additional content."
+    },
+    "Battlefield 4™ Premium Edition": {
+      "description_en": "An evacuation mission in Shanghai turns into a dangerous journey home when the Tombstone squad is caught in an international crisis. The campaign delivers tense, character-driven action, while multiplayer battles let you use destructible environments, vehicles and your team's strengths to change the fight. The Premium edition adds five major expansion packs."
+    },
+    "Assassin’s Creed® Rogue Remastered": {
+      "description_en": "Shay Cormac turns against the Assassin Brotherhood after a mission shatters his faith in its methods. As he joins the Templars, the former ally becomes a hunter whose actions reshape the balance of power across the North Atlantic. Sail through icy waters, explore river valleys and cities, and revisit this darker chapter of the series with enhanced remastered visuals."
+    },
+    "Diablo® III: Reaper of Souls™ – Ultimate Evil Edition PC": {
+      "description_en": "Sanctuary faces a new threat as Malthael, the Angel of Death, seizes the Black Soulstone and turns his forces toward Westmarch. The Reaper of Souls edition expands Diablo III with a new story chapter, dangerous enemies and the Crusader class. Build your hero, collect powerful gear and push through Act V to stop the coming catastrophe."
+    },
+    "Diablo® II: Resurrected™": {
+      "description_en": "The Prime Evils threaten Sanctuary once more, and the fate of the mortal world rests with a new band of heroes. Choose from distinct classes such as the Amazon, Barbarian or Sorceress, journey through dark regions, hunt for powerful gear and refine your build. Resurrected renews the classic action RPG with modern visuals while letting you switch back to the original presentation."
+    },
+    "Assassin's Creed Freedom Cry - Standalone": {
+      "description_en": "Adewale was born into slavery, but a pirate raid gave him a chance to escape aboard the Jackdaw. He later becomes a skilled sailor and Assassin, returning to the Caribbean to confront the brutal trade that once controlled his life. Sail between islands, gather allies and look for ways to help enslaved people win back their freedom."
     }
   }
 }

@@ -1,7 +1,7 @@
 {
   "locale": "lt-LT",
   "updated_at": "2026-12-25T00:00:00+00:00",
-  "description_count": 732,
+  "description_count": 740,
   "games": {
     "1000xResist": {
       "description": "1000xRESIST - tai kvapą gniaužiantis mokslinės fantastikos nuotykis, nukeliantis į nežinomus ateities metus. Žemę užklupo mirtina liga, kurią paskleidė pražūtinga ateivių invazija, privertusi žmonijos likučius slėptis giliuose požemiuose. Šiame tamsiame ir pavojingame pasaulyje jūs tampate Stebėtoju, kurio sprendimai lems išlikimą."
@@ -190,7 +190,7 @@
       "description": "Battlefield 3 žaidime jūs prisiimate elitinio Jungtinių Valstijų jūrų pėstininko vaidmenį. Būdami pačiose pirmosiose linijose, patirsite širdį veriančias ir kvapą gniaužiančias misijas įvairiose pasaulio vietose - nuo siaurų Paryžiaus gatvelių iki Teherano dulkių ir Niujorko betoninių džiunglių. Tai neįtikėtinai realistiška ir įtraukianti karinė patirtis."
     },
     "Battlefield 4": {
-      "description": "Battlefield 4 - tai žanrą apibrėžiantis veiksmo blokbasteris, sukurtas studijos DICE. Šis žaidimas sudarytas iš epinių akimirkų, kurios ištrina ribą tarp vaizdo žaidimo ir tikros šlovės. Pereikite specialią mokymų stovyklą, kad išmoktumėte išgyvenimo pagrindų, pasinerkite į įtraukiančią kampaniją arba išbandykite intensyvų daugelio žaidėjų režimą, kuriame aplinka keičiasi realiuoju laiku."
+      "description": "Priešiškos pajėgos užveria Šanchajų, o Tombstone būrys gauna užduotį išgabenti svarbius asmenis iš miesto. Tai tik pradžia operacijos, kuri virsta kova dėl saugaus kelio namo. Battlefield 4 išsiskiria plačiomis kovos erdvėmis, sprogstama aplinka, jūrų ir oro technika bei komandiniu daugelio žaidėjų veiksmu."
     },
     "Battlefield 6": {
       "description": "Battlefield 6 sujungia kinematografišką vieno žaidėjo kampaniją su didelio masto internetinėmis kovomis. Kampanijoje prisijungiate prie elitinio Marine Raiders būrio ir mėginate sustabdyti pasaulinį konfliktą, o daugelio žaidėjų režimuose susiduria pėstininkai, tankai ir naikintuvai. Klasių vaidmenys skatina veikti komandoje, o griaunama aplinka leidžia keisti mūšio lauką taktiniais sprendimais. Battlefield Portal suteikia įrankius kurti savas žaidimo taisykles ir režimus. Tai intensyvus karo veiksmo žaidimas, kuriame svarbūs judėjimas, aplinkos išnaudojimas ir komandos darbas."
@@ -388,7 +388,7 @@
       "description": "Crimson Skies High Road to Revenge apjungia kvapą gniaužiančias oro kovas su Holivudo veiksmo filmų dvasia. Veiksmas vyksta alternatyviame praėjusio amžiaus ketvirtajame dešimtmetyje. Žaidėjai pilotuoja galingus lėktuvus ir kovoja prieš niekšingus oro piratus bei milžiniškus kovinius cepelinus intriguojančiame ir dinamiškame pasaulyje."
     },
     "Crysis": {
-      "description": "Far Cry kūrėjai pristato Crysis - pirmojo asmens šaudyklę, siūlančią bene geriausią grafiką ir nuolat evoliucionuojantį žaidimo procesą. Žaidėjai privalo naudoti adaptyvią taktiką ir pilnai modifikuoti savo ginklus bei nanokostiumą, kad išgyventų dinamiškoje, atšiaurioje aplinkoje ir net nulinės gravitacijos zonose."
+      "description": "Pietų Kinijos jūros saloje dingsta ryšys su mokslininkų grupe, o JAV siunčia elitinius karius ištirti, kas nutiko. Atrodžiusi įprasta gelbėjimo misija virsta susidūrimu su Šiaurės Korėjos pajėgomis ir nežemiška grėsme. Nanosuit kostiumas leidžia prisitaikyti prie situacijos, rinktis slaptą judėjimą, šarvų apsaugą ar tiesioginį puolimą."
     },
     "Crysis 2": {
       "description": "Tai vienos geriausių visų laikų šaudyklių tęsinys. Crysis 2 siūlo futuristinį karą, stulbinančią aplinkos destrukciją ir galimybę spardyti ateivių užpakalius pačioje didžiausioje pasaulio scenoje - griūvančiame Niujorko mieste. Ši dalis pasižymi dar intensyvesniu veiksmu ir kvapą gniaužiančiais vaizdo efektais."
@@ -1963,7 +1963,7 @@
       "description": "Zuma's Revenge! nukelia vikrią akmeninę varlę į paslaptingą salą, kurioje kelią pastoja piktosios dvasios ir galingi tiki bosai. Šaudykite spalvotus rutuliukus į judančią grandinę ir sudarykite trijų ar daugiau vienodų spalvų derinius, kol rutuliai nepasiekė pražūtingos duobės. Įveikite daugiau nei 60 lygių, venkite spąstų, naudokite specialius šūvius ir išbandykite skirtingus režimus. Taiklumas, greita reakcija ir tinkamas laikas padės įveikti salos iššūkius."
     },
     "Dead Space (2008)": {
-      "description": "Dead Space yra mokslinės fantastikos išgyvenimo siaubo žaidimas, kuriame inžinierius Aizekas Klarkas išsiunčiamas taisyti kalnakasybos laivo USG Ishimura ryšio sistemų. Atvykęs jis randa nusiaubtą laivą, o jo įgulą pavertusius monstrais nekromorfus. Tyrinėk denius, ieškok atsargų ir užuominų, naudok inžinerinius įrankius ir taikykis į priešų galūnes, kad juos sustabdytum. Išgyvenk laive ir atskleisk, kas sukėlė katastrofą."
+      "description": "Izaokas Klarkas yra inžinierius, o ne karys, tačiau būtent jam tenka išgyventi siaubą apleistame USG Ishimura laive. Įgula virto kraupiais nekromorfais, todėl įprastų ginklų čia nepakanka. Pjaustyk priešus inžineriniais įrankiais, ieškok amunicijos ir kruopščiai planuok kiekvieną žingsnį, nes pavojus gali užklupti net tvarkant įrangą."
     },
     "Dead Space (2023)": {
       "description": "Dead Space yra mokslinės fantastikos išgyvenimo siaubo žaidimas. Inžinierius Isaacas Clarke’as atvyksta remontuoti kalnakasybos laivo USG Ishimura, tačiau randa jį užvaldytą nekromorfų ir ieško dingusios partnerės Nicole. Tyrinėk laivo skyrius, rink įrašus ir valdyk ribotus išteklius. Priešus stabdyk taikydamas į galūnes, o inžinerinius įrankius ir laivo sistemas naudok kovai bei keliui pirmyn. Perdirbtoje versijoje Ishimura tyrinėjama vientisai, o Intensity Director keičia aplinkos įvykius ir priešų pasirodymus."
@@ -2005,7 +2005,7 @@
       "description": "Sek Cloud Strife, buvusį elito SOLDIER karį, tapusį samdiniu, kai jis prisijungia prie pasipriešinimo grupės Avalanche kovos su Shinra Electric Power Company mieste Midgare. Istorija pasakoja apie grupės bandymą pabėgti iš miesto, o kovose derinamas veiksmas realiuoju laiku ir taktinės komandos. Intergrade taip pat apima atskirą Yuffie Kisaragi istoriją Episode INTERmission."
     },
     "Dead Space": {
-      "description": "Dead Space yra mokslinės fantastikos išgyvenimo siaubo žaidimas. Inžinierius Isaacas Clarke’as atvyksta remontuoti kalnakasybos laivo USG Ishimura, tačiau randa jį užvaldytą nekromorfų ir ieško dingusios partnerės Nicole. Tyrinėk laivo skyrius, rink įrašus ir valdyk ribotus išteklius. Priešus stabdyk taikydamas į galūnes, o inžinerinius įrankius ir laivo sistemas naudok kovai bei keliui pirmyn. Perdirbtoje versijoje Ishimura tyrinėjama vientisai, o Intensity Director keičia aplinkos įvykius ir priešų pasirodymus."
+      "description": "Inžinierius Izaokas Klarkas atvyksta į milžinišką kasybos laivą USG Ishimura atlikti remonto darbų, tačiau vietoje įprastos techninės užduoties randa išžudytą įgulą ir dingusią Nikolę. Laivo koridoriuose klaidžioja nekromorfai, o kiekviena kelionė pirmyn tampa kova dėl išlikimo. Perdirbinys sustiprina atmosferą, garsą ir vizualinį tikslumą, išlaikydamas įtemptą originalo siaubą."
     },
     "Gravhounds": {
       "description": "Leiskis į priešiškas ateivių planetas su iki keturių žaidėjų komanda. Rink medžiagas, statyk ir gink bazę, o tada pasitrauk su visu grobiu, kurį pajėgi išgabenti. Fizika pagrįsti įrankiai ir statiniai formuoja kiekvieną ekspediciją, o ilgiau pasilikus laukia didesni apdovanojimai ir pavojai. Tik bendradarbiaudami išgyvensite ir pasieksite ištraukimo vietą."
@@ -2198,6 +2198,30 @@
     },
     "Assassin's Creed® III Remastered": {
       "description": "1775 metais Šiaurės Amerikos kolonijose bręsta revoliucija, o Konoras stoja kovoti už savo tautos ir krašto laisvę. Keliauk po istorinius miestus, miškus ir mūšių laukus, slapta persekiok taikinius arba rinkis atvirą kovą. Atnaujintas leidimas suteikia ryškesnį vaizdą ir papildomai apima Assassin's Creed III Liberation bei pagrindinio žaidimo vieno žaidėjo išplėtimus."
+    },
+    "Dragon Age™: Inquisition - Game of the Year Edition": {
+      "description": "Thedas pasaulis grimzta į sumaištį, danguje atsiveria plyšiai, iš kurių į žemę plūsta demonai, o skirtingos tautos ir kariuomenės vis labiau tolsta viena nuo kitos. Tapk Inkvizitoriumi, suburk savitą herojų komandą ir keliauk per didžiulį fantasy pasaulį, kuriame tavo sprendimai keičia sąjungas, santykius ir viso konflikto baigtį. Game of the Year leidimas papildomai apima pagrindines istorines plėtras."
+    },
+    "Dragon Age™ 2": {
+      "description": "Hawke šeima bėga nuo tamsos išperų niokojamo Fereldeno ir ieško saugios vietos Kirkuolo mieste. Čia iš pabėgėlio gali tapti žmogumi, nuo kurio priklauso viso miesto ateitis. Istorija aprėpia dešimt metų, todėl tavo pasirinkimai palieka ilgalaikių pasekmių, o sąjungininkai, politinės įtampos ir vis stiprėjantis konfliktas nuolat keičia tavo kelią."
+    },
+    "Fallout: New Vegas Ultimate Edition": {
+      "description": "Kurjeris, turėjęs pristatyti paslaptingą siuntinį į Naująjį Vegasą, paliekamas mirti Mojavės dykumoje. Atsigavęs leiskis ieškoti užpuolikų ir pamažu įsitrauk į kovą dėl viso regiono ateities. Čia nėra vieno teisingo kelio: gali palaikyti Naujosios Kalifornijos Respubliką, Cezario Legioną, Misterį Hausą arba kurti savo taisykles. Ultimate Edition prideda visą svarbiausią papildomą turinį."
+    },
+    "Battlefield 4™ Premium Edition": {
+      "description": "Šanchajaus gatvėse prasidedanti evakuacijos operacija greitai virsta pavojinga kelione namo, kai Tombstone būrys įtraukiamas į tarptautinį konfliktą. Vieno žaidėjo kampanijoje laukia dramatiški susidūrimai, o daugelio žaidėjų kovose išnaudok naikinamą aplinką, techniką ir savo komandos stiprybes. Premium leidimas papildomai suteikia penkias dideles išplėtimo pakuotes."
+    },
+    "Assassin’s Creed® Rogue Remastered": {
+      "description": "Šėjus Kormakas išsižada Asasinų ordino po misijos, kuri sugriauna jo tikėjimą Brolijos tikslais. Tapęs tamplieriumi jis pradeda medžioti buvusius sąjungininkus ir keičia jėgų pusiausvyrą Šiaurės Atlante. Plauk laivais lediniuose vandenyse, tyrinėk upių slėnius ir miestus, o patobulintas remasterio vaizdas leidžia dar kartą patirti šį tamsesnį serijos skyrių."
+    },
+    "Diablo® III: Reaper of Souls™ – Ultimate Evil Edition PC": {
+      "description": "Sanctuary vėl atsiduria mirties angelo Malthaelio šešėlyje. Po Diablo pralaimėjimo jis užgrobia Juodąjį sielų akmenį ir pasuka į Vakarų miestą, kur prasideda naujas puolimas prieš žmoniją. Rinkis vieną iš herojų arba tapk kryžiuočiu, keliauk per penktąjį aktą, rink naują įrangą ir stiprink veikėją, kad sustabdytum artėjančią katastrofą."
+    },
+    "Diablo® II: Resurrected™": {
+      "description": "Grėsmė vėl kyla Sanctuary pasaulyje, kur trys Pirminiai blogiai siekia palaužti žmonių pasaulį. Pasirink Amazonę, Barbarą, Burtininkę ar kitą herojų klasę, keliauk per tamsius regionus, rink galingą įrangą ir gilink savo gebėjimus. Resurrected versija atnaujina klasiką šiuolaikine grafika, tačiau leidžia bet kada grįžti prie originalaus vaizdo."
+    },
+    "Assassin's Creed Freedom Cry - Standalone": {
+      "description": "Adewale kadaise buvo pavergtas, tačiau piratų išpuolis suteikė jam progą pabėgti ir pradėti naują gyvenimą laive Jackdaw. Tapęs patyrusiu jūrininku ir asasinų nariu, jis grįžta į Karibų jūrą, kur susiduria su vergų prekybos žiaurumu. Plauk per salas, burk įgulą, ieškok išlaisvinimo galimybių ir spręsk, kaip padėti žmonėms atgauti laisvę."
     }
   }
 }

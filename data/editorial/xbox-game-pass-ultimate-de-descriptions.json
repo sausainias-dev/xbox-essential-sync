@@ -1,7 +1,7 @@
 {
   "locale": "de-DE",
   "updated_at": "2026-12-25T00:00:00+00:00",
-  "description_count": 732,
+  "description_count": 740,
   "games": {
     "1000xResist": {
       "description": "1000xRESIST ist ein atmosphärisches Science-Fiction-Abenteuer über Erinnerung, Identität und das Überleben der Menschheit. Eine außerirdische Spezies hat eine tödliche Krankheit auf die Erde gebracht; die wenigen Überlebenden leben tausend Jahre später unter der Führung der unsterblichen ALLMUTTER Iris in unterirdischen Anlagen. Du spielst eine Beobachterin, die Erinnerungen aus verschiedenen Perspektiven erlebt - bis eine verstörende Wahrheit das gesamte Weltbild ins Wanken bringt. Besonders spannend ist die Erzählweise, die Themen wie Trauma, Loyalität und Macht miteinander verknüpft."
@@ -187,7 +187,7 @@
       "description": "Schlüpfe in die Rolle des US-Marines Henry Blackburn und kämpfe dich durch eine internationale Militärkrise. Die Kampagne führt dich unter anderem nach Paris, Teheran und New York; im Mehrspielermodus treffen Infanterie, Panzer und Luftfahrzeuge aufeinander. DICE verbindet intensive Gefechte mit zerstörbaren Umgebungen und einer filmisch inszenierten Handlung."
     },
     "Battlefield 4": {
-      "description": "Eine eskalierende Krise führt dich als Mitglied eines US-Spezialteams in gefährliche Einsätze rund um den Globus. Neben der Einzelspielerkampagne bietet Battlefield 4 umfangreiche Mehrspielerschlachten, in denen Gebäude einstürzen und sich ganze Kampfgebiete verändern können. Nutze Fahrzeuge, Teamwork und die dynamische Umgebung, um das Gefecht zu deinen Gunsten zu wenden."
+      "description": "Feindliche Kräfte übernehmen die Kontrolle über Shanghai, und das Tombstone-Team soll wichtige Personen aus der Stadt bringen. Der Einsatz ist erst der Anfang eines Kampfes um den Heimweg. Battlefield 4 verbindet weitläufige Gefechtsgebiete, zerstörbare Umgebungen, Land- und Seefahrzeuge sowie teamorientierte Mehrspieleraction."
     },
     "Battlefield 6": {
       "description": "Erlebe moderne Gefechte in einer actionreichen Einzelspielerkampagne und in teambasierten Mehrspielermodi. Kämpfe zu Fuß oder steuere Militärfahrzeuge, nutze ein breites Arsenal und passe deine Taktik an zerstörbare Umgebungen an. Der Portal-Modus eröffnet zusätzlich kreative Möglichkeiten, eigene Spielerlebnisse und Regeln zusammenzustellen."
@@ -385,7 +385,7 @@
       "description": "In einer alternativen Version der 1930er-Jahre beherrschen Luftpiraten und waghalsige Piloten den Himmel. Steuere schwer bewaffnete Flugzeuge durch rasante Luftkämpfe und nutze die Umgebung taktisch zu deinem Vorteil: Bringe beispielsweise Gebäude, Brücken oder Wassertürme zum Einsturz, um Gegner aufzuhalten. Die unterschiedlichen Maschinen verfügen über eigene Waffen und Eigenschaften - von Napalmraketen bis zu magnetischen Greifhaken. Neben der actionreichen Einzelspieler-Kampagne kannst du dich in Mehrspieler-Dogfights mit bis zu vier Personen messen. Zusätzliche Geheimnisse und Stuntbereiche belohnen neugierige Piloten mit versteckten Waffen und Boni. Statt einer realistischen Flugsimulation setzt das Spiel auf zugängliche Steuerung und spektakuläre Arcade-Luftkämpfe."
     },
     "Crysis": {
-      "description": "Eine Spezialeinheit wird auf eine abgelegene Insel entsandt, auf der eine unerwartete Bedrohung lauert. Der Nanosuit verleiht dir Fähigkeiten wie Tarnung, erhöhte Stärke und Geschwindigkeit, sodass du Gefechte auf unterschiedliche Weise angehen kannst. Nutze die offene Umgebung, wechsle deine Taktik und entscheide selbst, wie du deine Ziele erreichst."
+      "description": "Auf einer Insel im Südchinesischen Meer bricht der Kontakt zu einem Forscherteam ab, woraufhin eine US-Spezialeinheit zur Aufklärung entsandt wird. Aus einer Rettungsmission wird eine Konfrontation mit nordkoreanischen Truppen und einer außerirdischen Bedrohung. Der Nanosuit passt sich deinem Vorgehen an und ermöglicht Tarnung, verstärkten Schutz oder einen direkten Angriff."
     },
     "Crysis 2": {
       "description": "New York wird von einer außerirdischen Invasion und einer tödlichen Seuche heimgesucht. Im hochentwickelten Nanosuit kämpfst du dich durch die zerstörte Metropole und passt Tarnung, Panzerung und Mobilität an die jeweilige Situation an. Die Mischung aus futuristischer Technologie und urbanen Gefechten macht jeden Einsatz zu einer taktischen Herausforderung."
@@ -415,7 +415,7 @@
       "description": "Ein Zombieausbruch verwandelt Los Angeles - im Spiel liebevoll HELL-A genannt - in ein blutiges Überlebensgebiet. Erkunde unterschiedliche Stadtteile, kämpfe dich durch Horden Infizierter und nutze ein Arsenal aus improvisierten und spezialisierten Waffen. Das FLESH-System stellt Verletzungen und Treffer besonders detailliert dar; Waffen können Zombies auf unterschiedliche Weise verstümmeln. Wähle aus mehreren Überlebenden mit eigenen Persönlichkeiten und Fähigkeiten und kombiniere Nahkampf, Fernwaffen und Umgebungsfallen, um dich durch die chaotischen Straßen zu schlagen."
     },
     "Dead Space": {
-      "description": "Als Ingenieur Isaac Clarke untersuchst du das verlassene Bergbauschiff USG Ishimura, doch an Bord lauern grotesk mutierte Kreaturen. Statt einfach auf den Kopf zu zielen, musst du die Gliedmaßen der Necromorphs gezielt abtrennen, um sie aufzuhalten. Das Remake überarbeitet Grafik, Sound und Atmosphäre des Science-Fiction-Survival-Horrors grundlegend."
+      "description": "Der Ingenieur Isaac Clarke kommt zu einem Routineeinsatz an Bord des gewaltigen Bergbauschiffs USG Ishimura. Dort findet er eine getötete Besatzung und seine verschwundene Partnerin Nicole. Nekromorphs durchstreifen die Gänge und jeder weitere Schritt wird zum Kampf ums Überleben. Das Remake vertieft Atmosphäre, Klang und Bilddetails und bewahrt zugleich den beklemmenden Horror des Originals."
     },
     "Dead Space 2": {
       "description": "Drei Jahre nach den Ereignissen auf der Ishimura erwacht Isaac Clarke auf der Raumstation The Sprawl, die erneut von Necromorphs überrannt wird. Während er versucht, die Ursache des Ausbruchs zu verstehen, wird er von verstörenden Erinnerungen verfolgt. Verbesserte Beweglichkeit und neue Waffen erweitern den intensiven Survival-Horror."
@@ -2107,7 +2107,7 @@
       "description": "Als Ingenieur Isaac Clarke untersuchst du das verlassene Bergbauschiff USG Ishimura, doch an Bord lauern grotesk mutierte Kreaturen. Statt einfach auf den Kopf zu zielen, musst du die Gliedmaßen der Necromorphs gezielt abtrennen, um sie aufzuhalten. Das Remake überarbeitet Grafik, Sound und Atmosphäre des Science-Fiction-Survival-Horrors grundlegend."
     },
     "Dead Space (2008)": {
-      "description": "In Dead Space übernimmst du die Rolle des Ingenieurs Isaac Clarke, der zur Reparatur der Kommunikation auf das Bergbauschiff USG Ishimura geschickt wird. Bei seiner Ankunft ist das Schiff verwüstet und die Besatzung wurde von grotesken Nekromorphs befallen. Durchsuche die Decks nach Vorräten und Hinweisen, setze deine Werkzeuge gezielt ein und trenne die Gliedmaßen der Gegner ab, um sie aufzuhalten. Überlebe an Bord und löse das Rätsel um die Katastrophe."
+      "description": "Isaac Clarke ist Ingenieur und kein Soldat, doch er muss den Albtraum an Bord der verlassenen USG Ishimura überleben. Die Besatzung wurde zu furchterregenden Nekromorphs, gegen die gewöhnliche Waffen kaum helfen. Setze industrielle Werkzeuge ein, verwalte knappe Vorräte und plane jeden Schritt, denn selbst während du Ausrüstung reparierst, kann Gefahr lauern."
     },
     "BioShock: Legacy Edition": {
       "description": "Tief unter dem Atlantik liegt Rapture, eine Stadt, die einst als Zuflucht für Menschen mit grenzenlosen Ambitionen gedacht war. Genetische Experimente und der Wunsch nach Macht haben das Unterwasserparadies jedoch in einen gefährlichen Ort verwandelt. Erkunde verlassene Viertel, sammle Tonaufnahmen, entwickle Fähigkeiten mit Plasmiden und entscheide, wem du vertrauen kannst. Diese Edition enthält die überarbeitete Fassung sowie die nach Veröffentlichung erschienenen Zusatzinhalte."
@@ -2198,6 +2198,30 @@
     },
     "Assassin's Creed® III Remastered": {
       "description": "Im Jahr 1775 steht in den amerikanischen Kolonien eine Revolution bevor. Connor kämpft für die Freiheit seines Volkes und seiner Heimat. Reise durch historische Städte, Wälder und Schlachtfelder, verfolge deine Ziele aus dem Verborgenen oder stelle dich ihnen offen. Die Remastered Edition verbessert die Grafik und enthält außerdem Assassin's Creed Liberation sowie die Einzelspieler-Erweiterungen des Hauptspiels."
+    },
+    "Dragon Age™: Inquisition - Game of the Year Edition": {
+      "description": "Thedas versinkt im Chaos, während sich Risse am Himmel öffnen und Dämonen in die Welt strömen. Reiche und Armeen geraten aneinander, und die Inquisition soll wieder Ordnung schaffen. Werde zum Inquisitor, führe eine Gruppe außergewöhnlicher Helden und erkunde eine weitläufige Fantasy-Welt, in der deine Entscheidungen Bündnisse, Beziehungen und den Ausgang des Konflikts beeinflussen. Die Game of the Year Edition enthält außerdem die großen Story-Erweiterungen."
+    },
+    "Dragon Age™ 2": {
+      "description": "Hawke und seine Familie fliehen aus dem von Dunkler Brut verwüsteten Ferelden und suchen in Kirkwall einen Neuanfang. Aus einem Kampf ums Überleben kann ein Aufstieg werden, der das Schicksal der ganzen Stadt verändert. Die Handlung erstreckt sich über zehn Jahre, und deine Entscheidungen haben langfristige Folgen, während Gefährten, politische Spannungen und ein wachsender Konflikt deinen Weg immer wieder verändern."
+    },
+    "Fallout: New Vegas Ultimate Edition": {
+      "description": "Ein Kurier soll ein geheimnisvolles Paket nach New Vegas bringen, wird jedoch in der Mojave-Wüste überfallen und dem Tod überlassen. Nachdem du überlebt hast, suchst du nach den Verantwortlichen und gerätst in einen Machtkampf um die Zukunft der Region. Es gibt keinen einzigen richtigen Weg: Unterstütze die Neue Kalifornische Republik, Caesars Legion oder Mr. House, oder bestimme selbst die Regeln im Ödland. Die Ultimate Edition enthält die wichtigen Erweiterungen."
+    },
+    "Battlefield 4™ Premium Edition": {
+      "description": "Ein Evakuierungseinsatz in Shanghai wird zu einer gefährlichen Heimreise, als das Tombstone-Team in eine internationale Krise gerät. Die Kampagne verbindet intensive Gefechte mit einer persönlichen Geschichte. Im Mehrspielermodus nutzt du zerstörbare Umgebungen, Fahrzeuge und die Stärken deines Teams, um den Kampf zu deinen Gunsten zu wenden. Die Premium Edition enthält fünf große Erweiterungspakete."
+    },
+    "Assassin’s Creed® Rogue Remastered": {
+      "description": "Shay Cormac wendet sich gegen die Bruderschaft der Assassinen, nachdem eine Mission seinen Glauben an ihre Methoden erschüttert. Als er sich den Templern anschließt, wird aus dem früheren Verbündeten ein Jäger, der das Machtgleichgewicht im Nordatlantik verändert. Segle durch eisige Gewässer, erkunde Flusstäler und Städte und erlebe dieses düstere Kapitel der Reihe mit verbesserter Remaster-Grafik."
+    },
+    "Diablo® III: Reaper of Souls™ – Ultimate Evil Edition PC": {
+      "description": "Sanctuary droht neues Unheil, als Malthael, der Engel des Todes, den Schwarzen Seelenstein an sich nimmt und seine Streitkräfte nach Westmark führt. Die Reaper of Souls Edition erweitert Diablo III um ein neues Handlungskapitel, gefährliche Gegner und die Klasse des Kreuzritters. Entwickle deinen Helden, sammle mächtige Ausrüstung und stelle dich in Akt V der drohenden Katastrophe."
+    },
+    "Diablo® II: Resurrected™": {
+      "description": "Die Großen Übel bedrohen Sanctuary erneut, und das Schicksal der sterblichen Welt liegt in den Händen neuer Helden. Wähle eine Klasse wie Amazone, Barbar oder Zauberin, durchstreife düstere Regionen, suche mächtige Ausrüstung und verbessere deinen Charakter. Resurrected bringt das klassische Action-Rollenspiel mit moderner Grafik zurück und lässt dich jederzeit zur ursprünglichen Darstellung wechseln."
+    },
+    "Assassin's Creed Freedom Cry - Standalone": {
+      "description": "Adewale wurde in die Sklaverei geboren, doch ein Piratenüberfall gab ihm die Möglichkeit, an Bord der Jackdaw zu fliehen. Später wird er ein erfahrener Seemann und Assassine und kehrt in die Karibik zurück, um sich dem grausamen Handel entgegenzustellen, der einst sein Leben bestimmte. Segle zwischen den Inseln, gewinne Verbündete und hilf versklavten Menschen, ihre Freiheit zurückzuerlangen."
     }
   }
 }
