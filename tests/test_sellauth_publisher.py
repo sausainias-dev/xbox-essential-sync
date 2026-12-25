@@ -233,6 +233,58 @@ class SellAuthPublisherTests(unittest.TestCase):
 
 
 
+    def test_localized_description_migration_removes_js_preloads_only_after_json_validation(self):
+        with tempfile.TemporaryDirectory() as temp:
+            theme = Path(temp)
+            assets = theme / "assets"
+            layouts = theme / "layouts"
+            assets.mkdir()
+            layouts.mkdir()
+            template = """  const localizedMapUrls = {
+    'xbox-game-pass-ultimate-spiele': "{{ 'xbox-game-pass-ultimate-de-descriptions.js' | assetUrl }}",
+    'jeux-xbox-game-pass-ultimate': "{{ 'xbox-game-pass-ultimate-fr-descriptions.js' | assetUrl }}",
+    'juegos-xbox-game-pass-ultimate': "{{ 'xbox-game-pass-ultimate-es-descriptions.js' | assetUrl }}"
+  };
+  const coreUrl = "{{ 'xbox-catalogue-core.js' | assetUrl }}";
+  const localizedMapUrl = localizedMapUrls[path];
+  if (!localizedMapUrl) return;
+  const mapScript = document.createElement('script');
+  mapScript.src = localizedMapUrl;
+  mapScript.onload = loadCore;
+  mapScript.onerror = loadCore;
+  document.head.appendChild(mapScript);
+})();"""
+            master = layouts / "master.njk"
+            master.write_text(template, encoding="utf-8")
+            (assets / "xbox-catalogue-core.js").write_text(
+                "const maps = ['xbox-game-pass-ultimate-de-descriptions.json', "
+                "'xbox-game-pass-ultimate-fr-descriptions.json', "
+                "'xbox-game-pass-ultimate-es-descriptions.json'];",
+                encoding="utf-8",
+            )
+            for lang in ("de", "fr", "es"):
+                (assets / f"xbox-game-pass-ultimate-{lang}-descriptions.js").write_text(
+                    "window.subliGameDescriptionMaps = {};", encoding="utf-8"
+                )
+                (assets / f"xbox-game-pass-ultimate-{lang}-descriptions.json").write_text(
+                    json.dumps({"games": {"Example": {"description": f"{lang} description"}}}),
+                    encoding="utf-8",
+                )
+
+            migration = PREPARE.patch_localized_description_preload(theme)
+            validation = PREPARE.validate_localized_description_migration(theme, assets, migration)
+            self.assertTrue(validation["valid"])
+            self.assertEqual(validation["legacy_js_references"], 0)
+            PREPARE.validate_retired_theme_assets_unreferenced(theme)
+            removed = PREPARE.remove_retired_theme_assets(assets)
+            self.assertEqual(removed["removed_files"], 3)
+            for lang in ("de", "fr", "es"):
+                self.assertFalse((assets / f"xbox-game-pass-ultimate-{lang}-descriptions.js").exists())
+                self.assertTrue((assets / f"xbox-game-pass-ultimate-{lang}-descriptions.json").is_file())
+            migrated_template = master.read_text(encoding="utf-8")
+            self.assertIn("SUBLI_LOCALIZED_JSON_MAPS_V1", migrated_template)
+            self.assertNotIn("localizedMapUrls", migrated_template)
+
     def test_retired_theme_database_assets_are_removed_not_backed_up(self):
         with tempfile.TemporaryDirectory() as temp:
             theme = Path(temp)
