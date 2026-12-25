@@ -131,9 +131,9 @@ class SellAuthPublisherTests(unittest.TestCase):
   function gameMediaMarkup(game) {
     const videos = [];
     const url = game.trailer;
-      } else if (/\\.m3u8(?:$|[?#])/i.test(url)) {
+      } else if (/\.m3u8(?:$|[?#])/i.test(url)) {
         videos.push('<p class="sa-xbox-media-link"><a href="' + esc(url) + '">Open trailer stream</a></p>');
-      } else if (/\\.(mp4|webm|ogg)/i.test(url)) {
+      } else if (/\.(mp4|webm|ogg)/i.test(url)) {
         videos.push('<video src="' + esc(url) + '"></video>');
       } else {
         videos.push('<p class="sa-xbox-media-link"><a href="' + esc(url) + '">Open DASH stream</a></p>');
