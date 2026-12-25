@@ -29,6 +29,21 @@ class MicrosoftCatalogTests(unittest.TestCase):
         self.assertEqual(params["platformContext"], "pc")
         self.assertEqual(params["subscriptionContext"], PASS_IDS["ultimate"].lower())
 
+    def test_list_accepts_compact_string_product_ids(self):
+        self.session.get.return_value = FakeResponse([" a ", "B", "A", "B"])
+        ids = self.client.get_list("sigl", "console", "ultimate")
+        self.assertEqual(ids, ["A", "B"])
+
+    def test_list_rejects_malformed_non_string_product_ids(self):
+        self.session.get.return_value = FakeResponse(["A", {"id": 123}])
+        with self.assertRaisesRegex(MicrosoftCatalogError, "invalid product ID"):
+            self.client.get_list("sigl", "console", "ultimate")
+
+    def test_list_rejects_unexpected_product_entry_shapes(self):
+        self.session.get.return_value = FakeResponse(["A", 123])
+        with self.assertRaisesRegex(MicrosoftCatalogError, "invalid product entry"):
+            self.client.get_list("sigl", "console", "ultimate")
+
     def test_optional_lists_may_be_empty_but_catalogs_may_not(self):
         self.session.get.return_value = FakeResponse([])
         self.assertEqual(self.client.get_list("sigl", "console", "ultimate", allow_empty=True), [])
