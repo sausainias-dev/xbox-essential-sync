@@ -111,6 +111,63 @@ PLAYER = r'''  /* SUBLI_CINEMATIC_MEDIA_PLAYER_V2 */
 '''
 
 
+def optimize_facet_index(source: str) -> str:
+    """Cache facet option/count maps per games/DLC collection instead of rebuilding them on every repaint."""
+    if "function buildFacetIndex()" in source:
+        return source
+
+    pattern = re.compile(
+        r"    const maps = Object\.fromEntries\(FACET_GROUPS\.map\(key => \[key, new Map\(\)\]\)\);\n"
+        r"    const add = \(group, value, label\) => \{[\s\S]*?"
+        r"    FACET_GROUPS\.forEach\(group => \{ facetOptions\[group\] = maps\[group\]; \}\);\n"
+    )
+    source, count = pattern.subn("    const maps = buildFacetIndex();\n", source, count=1)
+    if count == 0:
+        return source
+
+    anchor = "  function renderFacetPanel() {\n"
+    if source.count(anchor) != 1:
+        raise RuntimeError("Facet index optimization could not find a unique renderFacetPanel() anchor.")
+
+    builder = r"""  const facetIndexCache = new Map();
+  const facetPlanLabels = {essential:'Essential',pc:'PC Game Pass',premium:'Premium',ultimate:'Ultimate',ea_play:'EA Play',ubisoft_classics:'Ubisoft Classics'};
+  const facetPlaytimeLabels = {under3:'< 3 h','3to10':'3–10 h','10to20':'10–20 h','20to40':'20–40 h',over40:'> 40 h',unknown:facetCopy.unknown};
+  const facetSizeLabels = {under10:'< 10 GB','10to30':'10–30 GB','30to60':'30–60 GB','60to100':'60–100 GB',over100:'> 100 GB',unknown:facetCopy.unknown};
+  function buildFacetIndex() {
+    const cacheKey = filter === 'dlc' ? 'dlc' : 'games';
+    const cached = facetIndexCache.get(cacheKey);
+    if (cached) return cached;
+    const maps = Object.fromEntries(FACET_GROUPS.map(key => [key, new Map()]));
+    const add = (group, value, label) => {
+      const token = facetToken(value);
+      if (!token) return;
+      const item = maps[group].get(token) || {label:String(label || value),count:0};
+      item.count += 1;
+      maps[group].set(token,item);
+    };
+    facetSource().forEach(game => {
+      (Array.isArray(game.plans) ? game.plans : []).forEach(value => add('plans',value,facetPlanLabels[value] || value));
+      const year = catalogueReleaseYear(game) || releaseYear(game) || game.year;
+      if (year) add('years',year,String(year));
+      platformsOf(game).forEach(value => add('platforms',value,value));
+      genresOf(game).forEach(value => add('genres',value,displayGenre(value)));
+      modesOf(game).forEach(value => add('modes',value,localizeCatalogTag(value,'mode') || value));
+      const play = facetPlaytime(game);
+      add('playtime',play,facetPlaytimeLabels[play] || play);
+      const size = facetSize(game);
+      add('sizes',size,facetSizeLabels[size] || size);
+      add('ratings',facetRating(game),facetRatingLabel(game));
+    });
+    FACET_GROUPS.forEach(group => { facetOptions[group] = maps[group]; });
+    facetIndexCache.set(cacheKey,maps);
+    return maps;
+  }
+
+"""
+    source = source.replace(anchor, builder + anchor, 1)
+    return source
+
+
 def clean_catalogue_runtime(source: str) -> str:
     """Idempotently remove retired catalogue code and improve detail media playback."""
     if "SUBLI_CATALOGUE_RUNTIME_CLEANUP_V1" in source:
@@ -208,6 +265,7 @@ def clean_catalogue_runtime(source: str) -> str:
 '''
         source = source[:error_start] + gallery_error + source[error_end:]
 
+    source = optimize_facet_index(source)
     source = source.replace("/* Subli.one Xbox & partner game catalog\n", "/* Subli.one Xbox & partner game catalog\n * SUBLI_CATALOGUE_RUNTIME_CLEANUP_V1\n", 1)
     forbidden = (
         "cardMediaPreviewMarkup", "data-xbox-card-photo", "data-xbox-card-video", "sa-xbox-card-media-thumb",
