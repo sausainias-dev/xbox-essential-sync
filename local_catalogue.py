@@ -944,6 +944,9 @@ def merge_local_catalogue(
             dlc_record["base_game_name"] = (
                 parent_data.get("name") if isinstance(parent_data, dict) else None
             ) or fresh.get("base_game_name")
+            dlc_record["base_game_url"] = (
+                parent_data.get("url") if isinstance(parent_data, dict) else None
+            ) or fresh.get("base_game_url")
             dlc_record["relationship_source"] = fresh.get("relationship_source")
         else:
             # Preserve only a previously explicit/curated relationship. Do not
@@ -1105,6 +1108,7 @@ def merge_local_catalogue(
             "base_game_product_id": record.get("base_game_product_id"),
             "base_game_id": record.get("base_game_id"),
             "base_game_name": record.get("base_game_name"),
+            "base_game_url": record.get("base_game_url"),
             "relationship_source": record.get("relationship_source"),
             "playtime": copy.deepcopy(record.get("playtime") or {}),
         })
@@ -1477,6 +1481,7 @@ def apply_specialized_catalogue_sources(
                 if len(parent_matches) == 1:
                     record["base_game_id"] = parent_matches[0]
                     record["base_game_name"] = games[parent_matches[0]]["data"].get("name")
+                    record["base_game_url"] = games[parent_matches[0]]["data"].get("url")
                 elif _nonempty(row.get("base_game_name")):
                     record["base_game_name"] = row["base_game_name"]
             for field in ("requires_base_game", "standalone_expansion"):
