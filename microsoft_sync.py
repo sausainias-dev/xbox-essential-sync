@@ -97,9 +97,29 @@ def validate_outputs(snapshot: dict, catalog: dict, upcoming: dict) -> dict:
             raise RuntimeError(f"Non-Microsoft game URL found for {name}: {url}")
         urls.append(url)
         normalized_titles.append(title_key(name))
-        for field in ("genres", "game_modes", "game_style", "platforms"):
+        for field in ("genres", "game_modes", "game_style", "platforms", "screenshot_urls", "trailer_urls"):
             if not isinstance(game.get(field, []), list):
                 raise RuntimeError(f"{field} must be an array for {name}.")
+        for field in ("cover_url", "poster_url", "tile_url", "hero_url", "titled_hero_url"):
+            value = game.get(field)
+            if value:
+                parsed_image = urlparse(str(value))
+                if parsed_image.scheme != "https" or not parsed_image.netloc:
+                    raise RuntimeError(f"{field} must be an HTTPS URL for {name}.")
+        for field in ("screenshot_urls", "trailer_urls"):
+            for media_url in game.get(field, []):
+                parsed_media = urlparse(str(media_url))
+                if parsed_media.scheme != "https" or not parsed_media.netloc:
+                    raise RuntimeError(f"{field} contains a non-HTTPS URL for {name}.")
+        size_bytes = game.get("size_bytes")
+        if size_bytes is not None and (
+            isinstance(size_bytes, bool) or not isinstance(size_bytes, int) or size_bytes < 0
+        ):
+            raise RuntimeError(f"size_bytes must be a non-negative integer for {name}.")
+        if game.get("content_rating") is not None and not isinstance(
+            game.get("content_rating"), (dict, list, str, int, float)
+        ):
+            raise RuntimeError(f"content_rating must preserve Microsoft's raw value for {name}.")
         for field in ("plan_added_dates", "plan_added_date_sources", "plan_added_date_precision", "plan_added_date_platforms"):
             if not isinstance(game.get(field, {}), dict):
                 raise RuntimeError(f"{field} must be an object for {name}.")
@@ -131,7 +151,10 @@ def validate_outputs(snapshot: dict, catalog: dict, upcoming: dict) -> dict:
 
     coverage = {
         field: sum(bool(game.get(field)) for game in games)
-        for field in ("description", "cover_url", "screenshot_urls", "genres")
+        for field in (
+            "description", "cover_url", "screenshot_urls", "genres",
+            "hero_url", "titled_hero_url", "trailer_urls", "size_bytes", "content_rating",
+        )
     }
     minimums = {
         "description": 0.90,
