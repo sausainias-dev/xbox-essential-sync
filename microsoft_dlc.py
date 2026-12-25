@@ -127,10 +127,13 @@ def build_gamepass_dlc(
             raise RuntimeError(f"Microsoft Durable product {product_id} has no title.")
         parent_id, relationship_source = _explicit_parent(product)
         verified_parent_id = None
+        parent_name = None
         if parent_id:
             parent = products.get(parent_id) or products.get(parent_id.lower())
             if isinstance(parent, dict) and str(parent.get("ProductType") or "").strip().casefold() == "game":
                 verified_parent_id = parent_id
+                parent_title = parent.get("ProductTitle") or parent.get("StoreTitle")
+                parent_name = parent_title.strip() if isinstance(parent_title, str) and parent_title.strip() else None
         result.append({
             "product_id": product_id,
             "source_product_ids": [product_id],
@@ -138,6 +141,7 @@ def build_gamepass_dlc(
             "product_type": "Durable",
             "plans": plans,
             "base_game_product_id": verified_parent_id,
+            "base_game_name": parent_name,
             "microsoft_parent_product_id": parent_id,
             "relationship_source": relationship_source if verified_parent_id else None,
             "_microsoft_product": copy.deepcopy(product),
