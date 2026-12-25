@@ -74,6 +74,49 @@ class MicrosoftCompatTests(unittest.TestCase):
         self.assertEqual(_platforms({"AvailablePlatforms": ["XboxSeriesX", "XboxOne", "PC", "XCloud"]}),
             ["Xbox Series X|S", "Xbox One", "PC (Microsoft Windows)", "Cloud Gaming"])
 
+    def test_dlc_modal_data_contains_store_link_to_verified_base_game(self):
+        counts = {
+            "essential": 0, "pc": 0, "premium": 0, "ultimate": 0,
+            "ea_play": 0, "ubisoft_classics": 0,
+        }
+        base_product = {
+            "ProductTitle": "Test Game",
+            "ProductType": "Game",
+            "AvailablePlatforms": ["XboxSeriesX"],
+        }
+        dlc_product = {
+            "ProductTitle": "Test Game Expansion",
+            "ProductType": "Durable",
+            "AvailablePlatforms": ["XboxSeriesX"],
+        }
+        snapshot = {
+            "market": "US",
+            "language": "en-US",
+            "updated_at": "2026-12-25T00:00:00+00:00",
+            "service_counts": counts,
+            "products": {"BASE1": base_product},
+            "games": [],
+            "gamepass_dlc": [{
+                "product_id": "DLC1",
+                "name": "Test Game Expansion",
+                "plans": ["ultimate"],
+                "product_type": "Durable",
+                "base_game_product_id": "BASE1",
+                "base_game_name": "Test Game",
+                "product": dlc_product,
+            }],
+        }
+
+        catalog = build_catalog(snapshot, {}, {"games": []})
+        dlc = catalog["gamepass_dlc"][0]
+
+        self.assertEqual(dlc["base_game_product_id"], "BASE1")
+        self.assertEqual(dlc["base_game_name"], "Test Game")
+        self.assertEqual(
+            dlc["base_game_url"],
+            "https://www.xbox.com/en-US/games/store/test-game/BASE1",
+        )
+
     def test_tba_release_dates_are_not_fabricated(self):
         self.assertIsNone(_display_date("9998-12-30T00:00:00Z"))
         self.assertIsNone(_display_date("not-a-date"))
