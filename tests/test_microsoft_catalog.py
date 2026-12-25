@@ -50,6 +50,18 @@ class MicrosoftCatalogTests(unittest.TestCase):
                     payload[pid].update({"ProductType": "Game", "IsEAPlay": False})
             return FakeResponse({"Products": payload})
         self.session.post.side_effect = answer
+        self.session.get.side_effect = lambda *args, **kwargs: FakeResponse({
+            "Products": [
+                {
+                    "ProductId": product_id,
+                    "LocalizedProperties": [{"Videos": [{
+                        "Uri": f"https://video.example.test/{product_id}.mp4",
+                        "VideoPurpose": "trailer",
+                    }]}],
+                }
+                for product_id in kwargs["params"]["bigIds"].split(",")
+            ]
+        })
         result = self.client.get_products(ids)
         self.assertEqual(set(result), set(ids))
         self.assertEqual(self.session.post.call_count, 4)
@@ -65,6 +77,7 @@ class MicrosoftCatalogTests(unittest.TestCase):
             FakeResponse({"Products": {"A": {"ProductTitle": "A"}}}),
             FakeResponse({"Products": {"A": {"ProductType": "Game"}}}),
         ]
+        self.session.get.return_value = FakeResponse({"Products": []})
         result = self.client.get_products(["A"])
         self.assertEqual(result["A"]["ProductTitle"], "A")
         self.assertEqual(result["A"]["ProductType"], "Game")
@@ -141,6 +154,27 @@ class MicrosoftCatalogTests(unittest.TestCase):
         self.assertEqual(set(combined["SourceProductIds"]), {"CONSOLE", "PC"})
 
 
+    def test_display_catalog_reads_videos_from_localized_product_details(self):
+        self.session.get.return_value = FakeResponse({"Products": [{
+            "ProductId": "GAME",
+            "LocalizedProperties": [{
+                "Language": "en-US",
+                "Videos": [{
+                    "Uri": "http://xbox-mbr.xboxlive.com/video/trailer/manifest",
+                    "VideoPurpose": "trailer",
+                    "Caption": "Official trailer",
+                }],
+            }],
+        }]})
+
+        result = self.client._get_display_catalog_videos(["GAME"])
+
+        self.assertEqual(result["GAME"][0]["Caption"], "Official trailer")
+        params = self.session.get.call_args.kwargs["params"]
+        self.assertEqual(params["bigIds"], "GAME")
+        self.assertEqual(params["fieldsTemplate"], "Details")
+        self.assertEqual(params["languages"], "en-US")
+
     def test_mobile_hydration_adds_product_type_and_platform_fallback(self):
         ids = ["GAME", "DLC"]
         def answer(*args, **kwargs):
@@ -159,6 +193,7 @@ class MicrosoftCatalogTests(unittest.TestCase):
                 "DLC": {"ProductType": "Durable", "AllowedPlatforms": ["Windows.Desktop"]},
             }})
         self.session.post.side_effect = answer
+        self.session.get.return_value = FakeResponse({"Products": []})
         products = self.client.get_products(ids)
         self.assertEqual(products["GAME"]["ProductType"], "Game")
         self.assertEqual(products["GAME"]["IsEAPlay"], True)
