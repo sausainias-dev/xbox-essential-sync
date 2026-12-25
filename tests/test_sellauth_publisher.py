@@ -87,6 +87,8 @@ class SellAuthPublisherTests(unittest.TestCase):
         source = Path(PATCH_UI.__file__).read_text(encoding="utf-8")
         self.assertIn("FACET_GROUPS = ['plans','years'", source)
         self.assertIn("plans:'xf-plan'", source)
+        self.assertIn("'xf-plan', 'xf-year'", source)
+        self.assertIn("params.append(({plans:'xf-plan'", source)
         self.assertIn("values = (Array.isArray(game.plans) ? game.plans : []).map(facetToken)", source)
         self.assertIn("function baseGameMarkup(game)", source)
         self.assertIn("baseGameMarkup(game) +", source)
