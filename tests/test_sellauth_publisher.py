@@ -138,6 +138,25 @@ class SellAuthPublisherTests(unittest.TestCase):
             self.assertIn("new URL('xbox-essential.json'", result)
             self.assertNotIn("addedDatesPromise", result)
 
+    def test_core_endpoint_already_local_is_left_unchanged(self):
+        with tempfile.TemporaryDirectory() as temp:
+            path = Path(temp) / "xbox-catalogue-core.js"
+            original = (
+                "const endpoint = new URL('xbox-essential.json', catalogueAssetBase || window.location.href).href;\n"
+                "function loadCatalogue() { return fetch(endpoint); }\n"
+            )
+            path.write_text(original, encoding="utf-8")
+            PREPARE.patch_core(path)
+            self.assertEqual(path.read_text(encoding="utf-8"), original)
+
+    def test_custom_js_endpoint_already_local_is_left_unchanged(self):
+        with tempfile.TemporaryDirectory() as temp:
+            path = Path(temp) / "custom.js"
+            original = "const endpoint = new URL('xbox-essential.json', window.subliAssetBase || window.location.href).href;\n"
+            path.write_text(original, encoding="utf-8")
+            PREPARE.patch_custom_js(path)
+            self.assertEqual(path.read_text(encoding="utf-8"), original)
+
     def test_core_standalone_external_dates_url_is_redirected(self):
         with tempfile.TemporaryDirectory() as temp:
             path = Path(temp) / "xbox-catalogue-core.js"
