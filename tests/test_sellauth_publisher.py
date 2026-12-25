@@ -228,6 +228,60 @@ class SellAuthPublisherTests(unittest.TestCase):
 
 
 
+
+    def test_retired_theme_database_assets_are_compacted_not_deleted(self):
+        with tempfile.TemporaryDirectory() as temp:
+            assets = Path(temp)
+            originals = {}
+            for filename in PREPARE.RETIRED_THEME_JSON_ASSETS:
+                payload = {"games": [{"name": filename, "description": "legacy" * 200}]}
+                raw = json.dumps(payload, ensure_ascii=False).encode("utf-8")
+                (assets / filename).write_bytes(raw)
+                originals[filename] = len(raw)
+
+            result = PREPARE.compact_retired_theme_assets(assets)
+
+            self.assertEqual(result["updated_files"], len(originals))
+            self.assertEqual(result["deletions"], 0)
+            self.assertGreater(result["bytes_saved"], 10_000)
+            for filename in originals:
+                path = assets / filename
+                self.assertTrue(path.is_file(), filename)
+                tombstone = json.loads(path.read_text(encoding="utf-8"))
+                self.assertIs(tombstone["retired"], True)
+                self.assertIn("replacement_asset", tombstone)
+                self.assertLess(path.stat().st_size, 500)
+            second = PREPARE.compact_retired_theme_assets(assets)
+            self.assertEqual(second["updated_files"], 0)
+            self.assertEqual(second["deletions"], 0)
+
+    def test_retired_theme_assets_are_not_referenced_by_active_theme_sources(self):
+        with tempfile.TemporaryDirectory() as temp:
+            theme = Path(temp)
+            assets = theme / "assets"
+            assets.mkdir()
+            (assets / "xbox-catalogue-fallback.json").write_text(
+                '{"schema_version":1,"retired":true}', encoding="utf-8"
+            )
+            (theme / "page.njk").write_text(
+                "{{ 'xbox-catalogue-fallback.json' | assetUrl }}", encoding="utf-8"
+            )
+            with self.assertRaisesRegex(RuntimeError, "still referenced"):
+                PREPARE.validate_retired_theme_assets_unreferenced(theme)
+
+    def test_active_dlc_provenance_no_longer_points_to_retired_catalogue_duplicates(self):
+        payload = json.loads(
+            (ROOT / "data" / "editorial" / "xbox-catalogue-dlc-index.json").read_text(encoding="utf-8")
+        )
+        sources = [
+            source.get("file")
+            for record in payload.get("records", [])
+            for source in record.get("sources", [])
+        ]
+        self.assertNotIn("xbox-catalogue-fallback.json", sources)
+        self.assertNotIn("xbox-game-pass-ultimate-lt-catalog.json", sources)
+
+
     def test_photo_webp_optimization_preserves_dimensions_and_skips_text_screenshots(self):
         with tempfile.TemporaryDirectory() as temp:
             assets = Path(temp)
