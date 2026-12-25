@@ -83,6 +83,10 @@ class LocalCatalogueTests(unittest.TestCase):
                 is_dlc=False,
                 local_notes="Do not overwrite this note",
                 manual={"reviewed": True},
+                plan_added_dates={"ultimate": "2025-01-01"},
+                leaving_dates={"ultimate": "2025-12-31"},
+                plan_added_date_sources={"ultimate": "legacy manual"},
+                plan_added_date_precision={"ultimate": "year"},
             )
         ])
         fresh = self.make_catalogue([
@@ -121,6 +125,10 @@ class LocalCatalogueTests(unittest.TestCase):
             self.assertEqual(preserved["plans"], ["pc", "ultimate"])
             self.assertEqual(preserved["genres"], [])
             self.assertEqual(preserved["platforms"], [])
+            self.assertEqual(preserved["plan_added_dates"], {})
+            self.assertEqual(preserved["leaving_dates"], {})
+            self.assertEqual(preserved["plan_added_date_sources"], {})
+            self.assertEqual(preserved["plan_added_date_precision"], {})
             stats = validate_local_database(db)
             self.assertEqual(stats["game_records"], 2)
             self.assertEqual(stats["active_game_records"], 2)
