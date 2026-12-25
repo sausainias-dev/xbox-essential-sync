@@ -10,6 +10,7 @@ import argparse
 import hashlib
 import json
 import shutil
+import zipfile
 from pathlib import Path
 
 KNOWN_ASSETS = (
@@ -77,6 +78,54 @@ def payload_count(payload: object) -> int:
             if isinstance(value, (list, dict)):
                 return len(value)
     return 0
+
+
+def load_recovery_archive(archive_path: Path | None) -> dict[str, bytes]:
+    """Read verified original editorial files from the optional recovery ZIP."""
+    if archive_path is None or not archive_path.is_file():
+        return {}
+
+    allowed_paths = {f"assets/{name}" for name in KNOWN_ASSETS}
+    allowed_paths.update({"locales/lt.json", "locales/en.json", "locales/de.json"})
+    try:
+        with zipfile.ZipFile(archive_path, "r") as archive:
+            names = set(archive.namelist())
+            if "manifest.json" not in names:
+                raise RuntimeError("Recovery ZIP is missing manifest.json.")
+            manifest = json.loads(archive.read("manifest.json").decode("utf-8"))
+            files = manifest.get("files") if isinstance(manifest, dict) else None
+            if not isinstance(files, dict) or not files:
+                raise RuntimeError("Recovery ZIP manifest has no file checksums.")
+
+            recovered: dict[str, bytes] = {}
+            for path, expected in files.items():
+                if path not in allowed_paths:
+                    raise RuntimeError(f"Recovery ZIP contains a non-approved path: {path}")
+                if path not in names:
+                    raise RuntimeError(f"Recovery ZIP manifest file is missing: {path}")
+                data = archive.read(path)
+                actual_hash = hashlib.sha256(data).hexdigest()
+                if not isinstance(expected, dict) or actual_hash != expected.get("sha256"):
+                    raise RuntimeError(f"Recovery ZIP checksum mismatch: {path}")
+                if expected.get("bytes") != len(data):
+                    raise RuntimeError(f"Recovery ZIP size mismatch: {path}")
+                if path.startswith("assets/") and path.endswith(".json"):
+                    try:
+                        json.loads(data.decode("utf-8"))
+                    except (UnicodeDecodeError, json.JSONDecodeError) as exc:
+                        raise RuntimeError(f"Recovery ZIP JSON is invalid: {path}: {exc}") from exc
+                recovered[path] = data
+
+            required_archive_paths = {f"assets/{name}" for name in REQUIRED}
+            missing = required_archive_paths - set(recovered)
+            if missing:
+                raise RuntimeError(
+                    "Recovery ZIP is missing required original assets: "
+                    + ", ".join(sorted(missing))
+                )
+            return recovered
+    except (OSError, zipfile.BadZipFile, json.JSONDecodeError) as exc:
+        raise RuntimeError(f"Cannot read original editorial recovery ZIP: {exc}") from exc
 
 
 def sha256(path: Path) -> str:
@@ -216,37 +265,59 @@ def merge_recovered_dlc_assets(editorial_dir: Path) -> dict:
     return index["recovery"]
 
 
-def import_theme_locales(theme_dir: Path, editorial_dir: Path) -> dict:
-    """Import SellAuth UI locale JSON non-destructively into the local editorial store."""
+def import_theme_locales(
+    theme_dir: Path,
+    editorial_dir: Path,
+    recovery_files: dict[str, bytes] | None = None,
+) -> dict:
+    """Import original UI locale JSON first, then fall back to the live theme."""
     source_dir = theme_dir / "locales"
     target_dir = editorial_dir / "locales"
     required = {"lt.json", "en.json", "de.json"}
-    if not source_dir.is_dir():
-        raise SystemExit("Required SellAuth locales/ directory is missing.")
-    source_files = sorted(source_dir.glob("*.json"))
-    missing = required - {path.name for path in source_files}
+    recovery_files = recovery_files or {}
+    recovered_names = {
+        path.removeprefix("locales/")
+        for path in recovery_files
+        if path.startswith("locales/")
+    }
+    source_names = {path.name for path in source_dir.glob("*.json")} if source_dir.is_dir() else set()
+    available = recovered_names | source_names
+    missing = required - available
     if missing:
-        raise SystemExit("Required SellAuth locale files are missing: " + ", ".join(sorted(missing)))
+        raise SystemExit("Required interface locale files are missing: " + ", ".join(sorted(missing)))
     target_dir.mkdir(parents=True, exist_ok=True)
 
     imported, retained, manifest = [], [], {}
-    for source in source_files:
-        try:
-            payload = json.loads(source.read_text(encoding="utf-8"))
-        except (OSError, json.JSONDecodeError) as exc:
-            raise SystemExit(f"Locale file is invalid JSON: {source.name}: {exc}") from exc
-        target = target_dir / source.name
+    for name in sorted(available):
+        target = target_dir / name
+        archived = recovery_files.get(f"locales/{name}")
+        source = source_dir / name
         if not target.exists():
-            shutil.copy2(source, target)
-            imported.append(source.name)
+            if archived is not None:
+                target.write_bytes(archived)
+                imported.append(name)
+            elif source.is_file():
+                shutil.copy2(source, target)
+                imported.append(name)
+            else:
+                continue
         else:
-            retained.append(source.name)
-        current = target if target.exists() else source
-        manifest[source.name] = {
+            retained.append(name)
+
+        current = target
+        try:
+            payload = json.loads(current.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError) as exc:
+            raise SystemExit(f"Locale file is invalid JSON: {name}: {exc}") from exc
+        manifest[name] = {
             "sha256": sha256(current),
             "bytes": current.stat().st_size,
             "keys": len(payload) if isinstance(payload, dict) else None,
-            "origin": "SellAuth theme bootstrap" if source.name in imported else "Git local editorial store",
+            "origin": (
+                "original theme recovery ZIP" if archived is not None and name in imported
+                else "SellAuth theme bootstrap" if name in imported
+                else "Git local editorial store"
+            ),
         }
     return {
         "imported": imported,
@@ -259,8 +330,15 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--theme-dir", required=True, type=Path)
     parser.add_argument("--output", default=Path("data/editorial"), type=Path)
+    parser.add_argument(
+        "--recovery-archive",
+        default=Path("data/editorial/subli-original-editorial-recovery.zip"),
+        type=Path,
+        help="Verified original-theme data ZIP; when present it takes precedence over a reduced live-theme copy.",
+    )
     args = parser.parse_args()
 
+    recovery_files = load_recovery_archive(args.recovery_archive)
     source_dir = args.theme_dir / "assets"
     if not (args.theme_dir / "layouts" / "master.njk").is_file():
         raise SystemExit(f"SellAuth theme has not been pulled completely: {args.theme_dir}")
@@ -272,14 +350,22 @@ def main() -> None:
     for name in KNOWN_ASSETS:
         source = source_dir / name
         target = args.output / name
-        if not source.is_file():
+        archived = recovery_files.get(f"assets/{name}")
+        if not target.exists():
+            if archived is not None:
+                target.write_bytes(archived)
+                imported.append(name)
+            elif source.is_file():
+                shutil.copy2(source, target)
+                imported.append(name)
+            else:
+                missing.append(name)
+                continue
+        elif not source.is_file() and archived is None:
             missing.append(name)
             continue
 
-        if not target.exists():
-            shutil.copy2(source, target)
-            imported.append(name)
-        elif name == "xbox-catalogue-dlc-index.json":
+        if name == "xbox-catalogue-dlc-index.json" and source.is_file():
             # DLC is an additive registry. Merge missing records from the live
             # theme into Git without replacing manually edited Git-owned rows.
             source_payload = json.loads(source.read_text(encoding="utf-8"))
@@ -323,7 +409,11 @@ def main() -> None:
         manifest[name] = {
             "sha256": sha256(current),
             "bytes": current.stat().st_size,
-            "origin": "SellAuth theme bootstrap" if name in imported else "Git local editorial store",
+            "origin": (
+                "original theme recovery ZIP" if archived is not None and name in imported
+                else "SellAuth theme bootstrap" if name in imported
+                else "Git local editorial store"
+            ),
         }
 
     absent_required = REQUIRED.intersection(missing)
@@ -335,7 +425,7 @@ def main() -> None:
         )
 
     dlc_recovery = merge_recovered_dlc_assets(args.output)
-    locale_import = import_theme_locales(args.theme_dir, args.output)
+    locale_import = import_theme_locales(args.theme_dir, args.output, recovery_files)
 
     manifest_path = args.output / "import-manifest.json"
     if not manifest_path.exists():
@@ -355,6 +445,8 @@ def main() -> None:
         "imported": imported,
         "retained_existing": retained,
         "missing_optional": sorted(set(missing) - REQUIRED),
+        "recovery_archive_used": bool(recovery_files),
+        "recovery_files_loaded": len(recovery_files),
         "locales": locale_import,
         "editorial_directory": str(args.output),
     }, ensure_ascii=False, indent=2))
