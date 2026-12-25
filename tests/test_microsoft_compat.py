@@ -74,6 +74,60 @@ class MicrosoftCompatTests(unittest.TestCase):
         self.assertEqual(_platforms({"AvailablePlatforms": ["XboxSeriesX", "XboxOne", "PC", "XCloud"]}),
             ["Xbox Series X|S", "Xbox One", "PC (Microsoft Windows)", "Cloud Gaming"])
 
+    def test_related_games_are_attached_only_by_explicit_microsoft_product_ids(self):
+        game_rows = [
+            {
+                "product_id": "GAME1",
+                "name": "Example Game",
+                "plans": ["ultimate"],
+                "new_plans": [],
+                "leaving_plans": [],
+                "new_plan_order": {},
+                "leaving_plan_order": {},
+            },
+            {
+                "product_id": "GAME2",
+                "name": "Related Game",
+                "plans": ["ultimate"],
+                "new_plans": [],
+                "leaving_plans": [],
+                "new_plan_order": {},
+                "leaving_plan_order": {},
+            },
+        ]
+        snapshot = {
+            "market": "US",
+            "language": "en-US",
+            "updated_at": "2026-12-25T00:00:00+00:00",
+            "service_counts": {
+                "essential": 0, "pc": 0, "premium": 0, "ultimate": 2,
+                "ea_play": 0, "ubisoft_classics": 0,
+            },
+            "games": game_rows,
+            "gamepass_dlc": [],
+            "products": {
+                "GAME1": {
+                    "ProductTitle": "Example Game",
+                    "ProductType": "Game",
+                    "RelatedProducts": [{"ProductId": "GAME2"}],
+                },
+                "GAME2": {
+                    "ProductTitle": "Related Game",
+                    "ProductType": "Game",
+                },
+            },
+            "product_to_canonical": {"GAME1": "GAME1", "GAME2": "GAME2"},
+        }
+
+        catalog = build_catalog(snapshot, {}, {"games": []})
+        game = next(item for item in catalog["games"] if item["product_id"] == "GAME1")
+
+        self.assertEqual(game["related_games"], [{
+            "product_id": "GAME2",
+            "name": "Related Game",
+            "url": "https://www.xbox.com/en-US/games/store/related-game/GAME2",
+        }])
+
     def test_dlc_modal_data_contains_store_link_to_verified_base_game(self):
         counts = {
             "essential": 0, "pc": 0, "premium": 0, "ultimate": 0,
