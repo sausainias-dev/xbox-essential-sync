@@ -1034,8 +1034,8 @@ def save_local_database(db: dict, db_path: Path | None = None) -> None:
 
 
 def filter_dlc_from_upcoming(upcoming: dict, db: dict) -> dict:
-    """Remove only currently listed Microsoft Durable products from Upcoming games."""
-    aliases = set()
+    """Remove only upcoming rows whose exact Microsoft product ID is active Durable DLC."""
+    durable_ids = set()
     for record in (db.get("dlc") or {}).values():
         if not isinstance(record, dict):
             continue
@@ -1045,14 +1045,12 @@ def filter_dlc_from_upcoming(upcoming: dict, db: dict) -> dict:
             or str(record.get("microsoft_product_type") or "").casefold() != "durable"
         ):
             continue
-        values = [record.get("name"), *(record.get("aliases") or [])]
-        data = record.get("data")
-        if isinstance(data, dict):
-            values.append(data.get("name"))
-        for value in values:
-            key = _dlc_alias_key(value)
-            if key:
-                aliases.add(key)
+        product_ids = record.get("microsoft_product_ids") or []
+        product_ids = [*product_ids, record.get("product_id")]
+        durable_ids.update(
+            str(pid).strip().upper()
+            for pid in product_ids if isinstance(pid, str) and pid.strip()
+        )
 
     result = copy.deepcopy(upcoming)
     games = result.get("games")
@@ -1060,7 +1058,7 @@ def filter_dlc_from_upcoming(upcoming: dict, db: dict) -> dict:
         raise RuntimeError("Upcoming feed games collection is invalid.")
     result["games"] = [
         game for game in games
-        if not isinstance(game, dict) or _dlc_alias_key(game.get("name")) not in aliases
+        if not isinstance(game, dict) or product_id_from_game(game) not in durable_ids
     ]
     result["count"] = len(result["games"])
     result["local_classification"] = {
