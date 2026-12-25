@@ -36,6 +36,11 @@ PASS_IDS = {
 }
 PASS_CONSOLE = "CFQ7TTC0K6L8"
 PASS_UBISOFT_PC = "CFQ7TTBZT8LN"
+
+# Only these subscriptions qualify for the active Game Pass DLC catalogue.
+# EA Play and Ubisoft Classics are linked service benefits, not standalone
+# Game Pass catalogue membership for Durable products.
+GAMEPASS_DLC_PLANS = ("essential", "pc", "premium", "ultimate")
 PLATFORM_CONTEXT = {"console": "ConsoleGen8;ConsoleGen9", "pc": "pc"}
 
 _ALL_GAMES = "97c6c862-d28a-4907-a3d5-c401f2296a53"
@@ -195,7 +200,7 @@ def build_gamepass_dlc(
             )
 
         plans = [
-            plan for plan in PLAN_ORDER
+            plan for plan in GAMEPASS_DLC_PLANS
             if plan in raw_membership.get(product_id, [])
         ]
         if not plans:
