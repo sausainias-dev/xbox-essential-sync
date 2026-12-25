@@ -56,27 +56,21 @@ class SellAuthPublisherTests(unittest.TestCase):
   const grid = root.querySelector('[data-upcoming-grid]');
 """
 
-    def test_sellauth_cli_guard_fails_before_deletion_when_remote_file_is_missing_locally(self):
+    def test_sellauth_cli_guard_fails_before_deletion_and_uploads_binary_safely(self):
         with tempfile.TemporaryDirectory() as temp:
             path = Path(temp) / "sync-theme.js"
-            path.write_text(
-                "  // Deleted locally\n"
-                "  for (const file in remoteFiles) {\n"
-                "    if (!localFiles[file]) {\n"
-                "      deletes.push(file);\n"
-                "    }\n"
-                "  }\n"
-                "  // Upload changed/new\n"
-                "  for (const file of uploads) {\n"
-                "    await api.updateFile(file);\n"
-                "  }\n",
-                encoding="utf-8",
-            )
+            path.write_text(PATCH_CLI.OLD + "\n" + PATCH_CLI.UPLOAD_OLD, encoding="utf-8")
             PATCH_CLI.patch_cli(path)
             patched = path.read_text(encoding="utf-8")
             self.assertIn("remote SellAuth file is missing locally", patched)
             self.assertNotIn("deletes.push(file)", patched)
-            self.assertIn("// Upload changed/new", patched)
+            self.assertIn("isBinaryAsset", patched)
+            self.assertIn("api.uploadFile(themeId, folderName, fullPath)", patched)
+            self.assertIn("api.updateFile(themeId, folderName, fileName, content)", patched)
+            self.assertIn("fs.readFile(fullPath, 'utf-8')", patched)
+
+            PATCH_CLI.patch_cli(path)
+            self.assertEqual(path.read_text(encoding="utf-8"), patched)
 
     def test_sellauth_cli_guard_refuses_unknown_cli_source(self):
         with tempfile.TemporaryDirectory() as temp:
