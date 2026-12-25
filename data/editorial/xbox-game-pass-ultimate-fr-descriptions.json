@@ -1,7 +1,7 @@
 {
   "locale": "fr-FR",
   "updated_at": "2026-12-25T00:00:00+00:00",
-  "description_count": 769,
+  "description_count": 777,
   "games": {
     "1000xResist": {
       "description": "Dans cette aventure de science-fiction narrative, l’humanité a presque disparu après l’arrivée d’envahisseurs extraterrestres et d’une maladie dévastatrice. Mille ans plus tard, explorez les souvenirs de différentes personnes et découvrez les secrets qui entourent la MÈRE-DE-TOUTES. Une histoire ambitieuse sur la mémoire, l’identité et les traumatismes."
@@ -2309,6 +2309,30 @@
     },
     "Cities: Skylines II - PC Edition": {
       "description": "Partez d'une carte vierge et transformez-la en métropole vivante où chaque décision influence l'économie, la circulation et le quotidien des habitants. Tracez les routes, planifiez les réseaux d'eau et d'électricité, dessinez les quartiers et gérez les services publics au fil des saisons. Chaque citoyen suit son propre parcours de vie : vos choix façonnent donc bien plus que des bâtiments, ils définissent toute une communauté."
+    },
+    "Blizzard® Arcade Collection": {
+      "description": "Retrouvez trois classiques de Blizzard réadaptés pour les plateformes modernes. Guidez trois Vikings ingénieux à travers des énigmes de plateforme, participez à des courses déjantées avec armes ou explorez l'univers sombre de Blackthorne. La collection rassemble les versions originales et des éditions enrichies de fonctions modernes comme la sauvegarde et le retour en arrière, ainsi que des illustrations et des archives."
+    },
+    "Burnout™ Paradise Remastered": {
+      "description": "Paradise City est un terrain de jeu pour les pilotes qui aiment la vitesse, les cascades et les collisions spectaculaires. Parcourez librement la ville, transformez presque chaque rue en circuit et défiez les autres conducteurs à tout moment. Sautez sur les rampes, détruisez les obstacles, collectionnez des voitures et découvrez des raccourcis capables de changer une course. L'édition remastérisée comprend les extensions Year of Paradise, dont Big Surf Island."
+    },
+    "Call of Duty®: WWII": {
+      "description": "L'histoire commence sur les plages de Normandie, où un jeune soldat de la 1re division d'infanterie américaine découvre le combat. La campagne suit son escouade à travers l'Europe, des opérations historiques aux affrontements dans les forêts et sur la route de l'Allemagne. En plus de l'aventure solo, le jeu propose des batailles multijoueur classiques et un mode coopératif Nazi Zombies avec sa propre histoire horrifique."
+    },
+    "Army of Two™": {
+      "description": "Incarnez l'un des deux mercenaires d'une équipe dont la réussite dépend de la coopération. Partez avec votre partenaire en mission, utilisez les abris, coordonnez vos tirs et exploitez des manœuvres tactiques pour venir à bout d'adversaires lourdement armés. Entre les opérations, personnalisez vos armes et vos tenues afin de créer une équipe qui correspond à votre style."
+    },
+    "Crysis® 2 Maximum Edition": {
+      "description": "New York est attaquée par une force extraterrestre et ses rues deviennent un champ de bataille. Le marine Alcatraz reçoit une combinaison Nanosuit avancée qui adapte sa force, son blindage et ses capacités de furtivité à chaque situation. Choisissez l'assaut direct ou progressez discrètement dans la ville dévastée, utilisez le décor à votre avantage et découvrez la vérité derrière l'invasion."
+    },
+    "Anno 1800™ Console Edition": {
+      "description": "La révolution industrielle transforme le quotidien et votre mission consiste à bâtir une ville capable de suivre le rythme des changements. Faites évoluer une petite colonie en grande métropole, planifiez les usines et la logistique, gérez le commerce et répondez aux besoins des habitants. Envoyez des expéditions vers des régions lointaines et étendez votre influence par la diplomatie ou la force. La Console Edition adapte la gestion à la manette."
+    },
+    "Assassin’s Creed IV Black Flag - Gold Edition": {
+      "description": "L'âge d'or de la piraterie dans les Caraïbes sert de décor à l'ascension d'Edward Kenway, corsaire devenu capitaine redouté. Prenez les commandes du Jackdaw, cherchez des trésors, affrontez les Templiers et croisez des pirates légendaires. Parcourez un vaste monde ouvert, attaquez des navires marchands, explorez des épaves sous-marines et visitez des ports animés. L'édition Gold comprend Freedom Cry et des contenus supplémentaires."
+    },
+    "ANNO : Mutationem": {
+      "description": "Ann Flores vit dans une métropole cyberpunk illuminée de néons, où les grandes corporations, les groupes clandestins et des créatures étranges dissimulent de nombreux secrets. Avec sa partenaire hackeuse Ayane, elle part à la recherche de son frère disparu et découvre une intrigue bien plus vaste que prévu. L'aventure alterne sans rupture entre combats et plateformes en 2D et exploration en 3D, tandis que les armes et compétences peuvent être récupérées et améliorées."
     }
   }
 }

@@ -1,7 +1,7 @@
 {
   "locale": "en-US",
   "updated_at": "2026-12-25T00:00:00+00:00",
-  "description_count": 749,
+  "description_count": 757,
   "games": {
     "FreeStyle Football 2": {
       "description_en": "FreeStyle Football 2 brings online football to fast 5v5 matches built around distinct player roles. Choose a character, make use of their individual skills and work with teammates to create openings against the opposition. Official game materials highlight a colourful cast, iconic pitches from around the world and controller feedback that helps bring each match to life. Individual flair matters, but coordinated team play is at the centre of every match."
@@ -2249,6 +2249,30 @@
     },
     "Cities: Skylines II - PC Edition": {
       "description_en": "Begin with an empty map and turn it into a living metropolis where every decision affects the economy, traffic and daily lives of residents. Lay roads, plan water and power networks, shape neighbourhoods and manage public services as the city grows through changing seasons. Citizens follow their own life paths, so your choices influence more than buildings: they shape the community that calls your city home."
+    },
+    "Blizzard® Arcade Collection": {
+      "description_en": "Return to three Blizzard classics rebuilt for modern platforms. Guide three resourceful Vikings through clever platforming puzzles, race through chaotic weapon-filled tracks or explore the dark world of Blackthorne. The collection includes original releases alongside upgraded editions with modern conveniences such as saving and rewinding, plus a library of artwork, interviews and historic materials."
+    },
+    "Burnout™ Paradise Remastered": {
+      "description_en": "Paradise City is a playground for drivers who live for speed, stunts and spectacular crashes. Roam the open city, turn almost any street into a race route and challenge rivals whenever you want. Launch off ramps, smash through barriers, collect new cars and discover shortcuts that can change the outcome of a run. The remastered edition brings together the Year of Paradise add-ons, including the expanded Big Surf Island area."
+    },
+    "Call of Duty®: WWII": {
+      "description_en": "The story begins on the beaches of Normandy, where a young soldier from the US First Infantry Division experiences combat for the first time. The campaign follows his squad across Europe through historic battle locations, forest fighting and the advance toward Germany. Alongside the single-player story, the game offers traditional multiplayer battles and a cooperative Nazi Zombies mode with its own horror narrative."
+    },
+    "Army of Two™": {
+      "description_en": "Play as one half of a two-person mercenary team whose success depends on working together. Join your partner on dangerous operations, use cover, coordinate fire and rely on tactical moves to overcome heavily armed opponents. Between missions, customise weapons and outfits to build a team that fits your preferred approach."
+    },
+    "Crysis® 2 Maximum Edition": {
+      "description_en": "New York City is under attack by an alien force, and its streets are turning into a battlefield. Marine Alcatraz receives an advanced Nanosuit that can adapt to each encounter with enhanced strength, armour and stealth. Choose a direct assault or move quietly through the devastated city, use the environment to your advantage and uncover the truth behind the invasion."
+    },
+    "Anno 1800™ Console Edition": {
+      "description_en": "The Industrial Revolution is transforming everyday life, and your task is to build a city capable of keeping up with rapid change. Grow a small settlement into a major metropolis, plan factories and logistics, manage trade and meet the needs of your citizens. Send expeditions to distant regions and expand your influence through diplomacy or force. The Console Edition adapts the city-building experience for controller play."
+    },
+    "Assassin’s Creed IV Black Flag - Gold Edition": {
+      "description_en": "The Caribbean's Golden Age of Piracy becomes the setting for Edward Kenway's rise from privateer to feared captain. Take command of the Jackdaw, hunt for treasure, confront the Templars and cross paths with legendary pirates. Sail through a broad open world, attack merchant ships, dive to explore wrecks and visit bustling ports where every deal or confrontation can shape your reputation. The Gold Edition includes Freedom Cry and additional content packs."
+    },
+    "ANNO : Mutationem": {
+      "description_en": "Ann Flores lives in a neon-lit cyberpunk metropolis where powerful corporations, underground groups and strange creatures hide secrets behind the city's polished surface. Joined by her hacker partner Ayane, she sets out to find her missing brother and uncovers a mystery far larger than expected. The adventure shifts seamlessly between 2D combat and platforming and 3D exploration, while weapons, gear and abilities can be collected, crafted and upgraded."
     }
   }
 }

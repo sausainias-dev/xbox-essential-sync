@@ -1,7 +1,7 @@
 {
   "locale": "lt-LT",
   "updated_at": "2026-12-25T00:00:00+00:00",
-  "description_count": 766,
+  "description_count": 774,
   "games": {
     "1000xResist": {
       "description": "1000xRESIST - tai kvapą gniaužiantis mokslinės fantastikos nuotykis, nukeliantis į nežinomus ateities metus. Žemę užklupo mirtina liga, kurią paskleidė pražūtinga ateivių invazija, privertusi žmonijos likučius slėptis giliuose požemiuose. Šiame tamsiame ir pavojingame pasaulyje jūs tampate Stebėtoju, kurio sprendimai lems išlikimą."
@@ -2300,6 +2300,30 @@
     },
     "Cities: Skylines II - PC Edition": {
       "description": "Pradėk nuo tuščio žemėlapio ir paversk jį gyvu didmiesčiu, kuriame kiekvienas sprendimas atsiliepia ekonomikai, eismui ir gyventojų kasdienybei. Tiesk kelius, planuok vandentiekį ir elektros tinklus, kurk rajonus, valdyk paslaugas ir stebėk, kaip miestas auga per metų laikus. Kiekvienas gyventojas turi savo gyvenimo kelią, todėl tavo planai formuoja ne tik pastatus, bet ir bendruomenę."
+    },
+    "Blizzard® Arcade Collection": {
+      "description": "Sugrįžk prie trijų Blizzard klasikų, kurios iš naujo parengtos šiuolaikinėms platformoms. Padėk trims vikingams pabėgti iš ateivių nelaisvės, išbandyk laukines lenktynes su ginklais arba leiskis į tamsų veiksmo nuotykį Blackthorne pasaulyje. Rinkinyje yra originalios versijos ir atnaujinti leidimai, o išsaugoti, atsukti veiksmą bei papildomi archyviniai eksponatai leidžia patirti žaidimų istoriją savaip."
+    },
+    "Burnout™ Paradise Remastered": {
+      "description": "Paradise City laukia vairuotojų, kuriems svarbiausia greitis, triukai ir įspūdingos avarijos. Laisvai tyrinėk miestą, pasirink bet kurią gatvę kaip savo lenktynių trasą ir iššauk kitus vairuotojus į dvikovą. Šok per rampas, laužyk kliūtis, rink naujus automobilius ir ieškok trumpiausio kelio į finišą. Remastered leidimas apima papildomą Year of Paradise turinį ir Big Surf Island teritoriją."
+    },
+    "Call of Duty®: WWII": {
+      "description": "Antrojo pasaulinio karo pradžia pasitinka Normandijos paplūdimiuose, kur jaunas pirmosios JAV pėstininkų divizijos karys pirmą kartą išbando tikrą mūšį. Kampanija veda per Europą nuo istorinių nusileidimo operacijų iki sunkių kovų miškuose ir miesteliuose. Be vieno žaidėjo istorijos laukia klasikiniai daugelio žaidėjų mūšiai ir kooperacinė nacių zombių kampanija, kurioje slypi atskira siaubo istorija."
+    },
+    "Army of Two™": {
+      "description": "Esi vienas iš dviejų samdinių, kurių sėkmė priklauso nuo gebėjimo veikti kartu. Kartu su partneriu vykdyk pavojingas operacijas, slėpkis už priedangos, dalinkis ugnimi ir naudok taktinius manevrus, kad įveiktum geriau ginkluotus priešininkus. Tarp misijų tobulink ginklus, keisk aprangą ir pritaikyk savo komandos stilių."
+    },
+    "Crysis® 2 Maximum Edition": {
+      "description": "Niujorką užklumpa ateivių invazija, o miestas pamažu virsta griuvėsiais. Karys Alkatrazas gauna pažangų Nanosuit kostiumą, leidžiantį keisti jėgos, šarvų ir maskuotės galimybes pagal situaciją. Rinkis tiesioginį puolimą ar tylų kelią per griuvėsius, naudok aplinką savo naudai ir atskleisk, kas iš tiesų slypi po svetimosios invazijos paviršiumi."
+    },
+    "Anno 1800™ Console Edition": {
+      "description": "Pramonės revoliucijos laikais nauji išradimai keičia kasdienybę, o tavo užduotis yra sukurti miestą, kuris atlaikytų sparčios pažangos iššūkius. Plėsk gyvenvietę į didžiulį miestą, planuok gamyklas, logistiką ir prekybą, rūpinkis gyventojų poreikiais bei siųsk ekspedicijas į tolimas vietoves. Console Edition pritaikyta valdymui pulteliu, todėl miesto kūrimas ir ekonomikos planavimas vyksta patogiai nuo sofos."
+    },
+    "Assassin’s Creed IV Black Flag - Gold Edition": {
+      "description": "Karibų aukso amžius tampa Edvardo Kenway nuotykių scena. Buvęs privatininkas ir drąsus jūrų plėšikas perima laivą Jackdaw, medžioja lobius, susiduria su Tamplieriais ir kuria savo vardą tarp istorinių piratų. Tyrinėk atvirą jūrų pasaulį, pulk prekybinius laivus, nerk prie nuskendusių nuolaužų ir keliauk į uostus, kuriuose kiekvienas sandoris ar susirėmimas gali pakeisti tavo likimą. Gold Edition apima Freedom Cry ir papildomus rinkinius."
+    },
+    "ANNO : Mutationem": {
+      "description": "Ann Flores gyvena neoninėmis šviesomis apšviestame kiberpanko didmiestyje, kuriame galingos korporacijos, slaptos grupuotės ir keistos būtybės slepia daugiau nei atrodo. Ieškodama dingusio brolio ji kartu su hakerių partnere Ayane leidžiasi į asmeninį tyrimą, kuris išauga į pavojingą sąmokslą. Žaidimas kaitalioja 2D kovą ir platforminius iššūkius su 3D tyrinėjimu, o ginklus gali rinkti, kurti ir tobulinti."
     }
   }
 }

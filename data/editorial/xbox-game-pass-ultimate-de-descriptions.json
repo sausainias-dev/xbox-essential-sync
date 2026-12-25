@@ -1,7 +1,7 @@
 {
   "locale": "de-DE",
   "updated_at": "2026-12-25T00:00:00+00:00",
-  "description_count": 766,
+  "description_count": 774,
   "games": {
     "1000xResist": {
       "description": "1000xRESIST ist ein atmosphärisches Science-Fiction-Abenteuer über Erinnerung, Identität und das Überleben der Menschheit. Eine außerirdische Spezies hat eine tödliche Krankheit auf die Erde gebracht; die wenigen Überlebenden leben tausend Jahre später unter der Führung der unsterblichen ALLMUTTER Iris in unterirdischen Anlagen. Du spielst eine Beobachterin, die Erinnerungen aus verschiedenen Perspektiven erlebt - bis eine verstörende Wahrheit das gesamte Weltbild ins Wanken bringt. Besonders spannend ist die Erzählweise, die Themen wie Trauma, Loyalität und Macht miteinander verknüpft."
@@ -2300,6 +2300,30 @@
     },
     "Cities: Skylines II - PC Edition": {
       "description": "Beginne auf einer leeren Karte und entwickle daraus eine lebendige Metropole, in der jede Entscheidung Wirtschaft, Verkehr und Alltag der Bewohner beeinflusst. Baue Straßen, plane Wasser- und Stromversorgung, gestalte Stadtviertel und verwalte öffentliche Dienste, während sich die Stadt durch wechselnde Jahreszeiten entwickelt. Jeder Einwohner hat einen eigenen Lebensweg, sodass deine Entscheidungen nicht nur Gebäude, sondern eine ganze Gemeinschaft prägen."
+    },
+    "Blizzard® Arcade Collection": {
+      "description": "Erlebe drei Blizzard-Klassiker erneut, die für moderne Plattformen aufbereitet wurden. Führe drei einfallsreiche Wikinger durch knifflige Plattformrätsel, bestreite chaotische Rennen mit Waffen oder erkunde die düstere Welt von Blackthorne. Die Sammlung enthält Originalfassungen und überarbeitete Editionen mit modernen Funktionen wie Speichern und Zurückspulen sowie eine Bibliothek aus Kunstwerken, Interviews und historischen Materialien."
+    },
+    "Burnout™ Paradise Remastered": {
+      "description": "Paradise City ist ein Spielplatz für Fahrer, die Geschwindigkeit, Stunts und spektakuläre Crashs lieben. Erkunde die offene Stadt, verwandle fast jede Straße in eine Rennstrecke und fordere andere Fahrer jederzeit heraus. Springe über Rampen, durchbrich Hindernisse, sammle neue Fahrzeuge und entdecke Abkürzungen, die ein Rennen entscheiden können. Die Remastered Edition enthält die Year-of-Paradise-Erweiterungen einschließlich Big Surf Island."
+    },
+    "Call of Duty®: WWII": {
+      "description": "Die Geschichte beginnt an den Stränden der Normandie, wo ein junger Soldat der US-Ersten Infanteriedivision zum ersten Mal den Kampf erlebt. Die Kampagne begleitet seine Einheit durch Europa, von historischen Landungsoperationen bis zu Gefechten in Wäldern und auf dem Weg nach Deutschland. Neben der Einzelspielergeschichte bietet das Spiel klassische Mehrspielerschlachten und einen Koop-Modus mit Nazi-Zombies und eigener Horrorgeschichte."
+    },
+    "Army of Two™": {
+      "description": "Du spielst eine Hälfte eines zweiköpfigen Söldnerteams, dessen Erfolg von Zusammenarbeit abhängt. Begib dich mit deinem Partner auf gefährliche Einsätze, nutze Deckung, koordiniere das Feuer und setze taktische Manöver ein, um gut bewaffnete Gegner zu besiegen. Zwischen den Missionen kannst du Waffen und Kleidung anpassen und den Stil eures Teams gestalten."
+    },
+    "Crysis® 2 Maximum Edition": {
+      "description": "New York wird von einer außerirdischen Macht angegriffen und die Straßen verwandeln sich in ein Schlachtfeld. Der Marine Alcatraz erhält einen fortschrittlichen Nanosuit, der Stärke, Panzerung und Tarnung an die jeweilige Situation anpasst. Entscheide dich für den direkten Angriff oder bewege dich lautlos durch die zerstörte Stadt, nutze die Umgebung und decke die Hintergründe der Invasion auf."
+    },
+    "Anno 1800™ Console Edition": {
+      "description": "Die Industrielle Revolution verändert den Alltag und deine Aufgabe ist es, eine Stadt zu errichten, die mit dem rasanten Wandel Schritt hält. Entwickle eine kleine Siedlung zu einer großen Metropole, plane Fabriken und Logistik, organisiere Handel und erfülle die Bedürfnisse deiner Bewohner. Sende Expeditionen in ferne Regionen und erweitere deinen Einfluss durch Diplomatie oder militärische Stärke. Die Console Edition ist für die Steuerung mit dem Controller angepasst."
+    },
+    "Assassin’s Creed IV Black Flag - Gold Edition": {
+      "description": "Das Goldene Zeitalter der Piraterie in der Karibik bildet die Bühne für Edward Kenways Aufstieg vom Freibeuter zum gefürchteten Kapitän. Übernimm das Kommando über die Jackdaw, suche nach Schätzen, stelle dich den Templern und begegne legendären Piraten. Erkunde eine offene Meereswelt, überfalle Handelsschiffe, tauche zu Wracks und besuche geschäftige Häfen. Die Gold Edition enthält Freedom Cry und zusätzliche Inhalte."
+    },
+    "ANNO : Mutationem": {
+      "description": "Ann Flores lebt in einer neonbeleuchteten Cyberpunk-Metropole, in der mächtige Konzerne, Untergrundgruppen und seltsame Kreaturen Geheimnisse verbergen. Gemeinsam mit ihrer Hacker-Partnerin Ayane sucht sie nach ihrem verschwundenen Bruder und stößt auf ein weitaus größeres Rätsel. Das Spiel wechselt fließend zwischen 2D-Kämpfen und Plattformpassagen sowie 3D-Erkundung. Waffen, Ausrüstung und Fähigkeiten lassen sich sammeln, herstellen und verbessern."
     }
   }
 }
