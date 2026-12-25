@@ -413,7 +413,6 @@ def build_catalog(snapshot, previous_catalog, upcoming_feed):
         "updated_at":snapshot["updated_at"], "service_counts":counts,
         "genre_counts":genre_counts, "service_pages":service_pages,
         "game_count_unique":len(converted_games), "games":converted_games,
-        "dlc_products":build_dlc_feed(snapshot)["products"],
         "addition_date_coverage":coverage,
     }
 
