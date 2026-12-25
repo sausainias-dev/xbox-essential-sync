@@ -17,6 +17,7 @@ import requests
 
 SIGL_URL = "https://catalog.gamepass.com/sigls/v3"
 PRODUCTS_URL = "https://catalog.gamepass.com/products"
+DISPLAY_CATALOG_URL = "https://displaycatalog.mp.microsoft.com/v7.0/products"
 HYDRATION_REMOTE = "RemoteHighSapphire0"
 HYDRATION_MOBILE = "MobileDetailsForConsole"
 BATCH_SIZE = 40
@@ -573,6 +574,64 @@ class MicrosoftCatalog:
             )
         return products
 
+    def _get_display_catalog_videos(
+        self, product_ids: list[str]
+    ) -> dict[str, list[dict[str, Any]]]:
+        """Read localized video assets from Microsoft's public Display Catalog.
+
+        Game Pass hydration does not consistently return store listing videos.
+        Display Catalog exposes them under Product.LocalizedProperties[].Videos.
+        """
+        ids = list(dict.fromkeys(product_ids))
+        by_id: dict[str, list[dict[str, Any]]] = {}
+        for offset in range(0, len(ids), BATCH_SIZE):
+            batch = ids[offset:offset + BATCH_SIZE]
+            response = self._request_with_retry("get", DISPLAY_CATALOG_URL, params={
+                "market": self.market,
+                "languages": self.language,
+                "bigIds": ",".join(batch),
+                "fieldsTemplate": "Details",
+            })
+            data = _json_response(
+                response, f"Display Catalog product batch {offset // BATCH_SIZE + 1}"
+            )
+            entries = data.get("Products") if isinstance(data, dict) else None
+            if isinstance(entries, dict):
+                iterable = list(entries.values())
+            elif isinstance(entries, list):
+                iterable = entries
+            else:
+                raise MicrosoftCatalogError("Display Catalog response has no Products collection")
+
+            batch_lookup = {product_id.casefold(): product_id for product_id in batch}
+            for entry in iterable:
+                if not isinstance(entry, dict):
+                    continue
+                product_id = entry.get("ProductId") or entry.get("productId") or entry.get("ProductID")
+                if not isinstance(product_id, str):
+                    continue
+                requested_id = batch_lookup.get(product_id.casefold())
+                if not requested_id:
+                    continue
+
+                videos: list[dict[str, Any]] = []
+                top_level = entry.get("Videos")
+                if isinstance(top_level, list):
+                    videos.extend(video for video in top_level if isinstance(video, dict))
+                localized = entry.get("LocalizedProperties")
+                if isinstance(localized, list):
+                    for localized_entry in localized:
+                        if not isinstance(localized_entry, dict):
+                            continue
+                        values = localized_entry.get("Videos")
+                        if isinstance(values, list):
+                            for video in values:
+                                if isinstance(video, dict) and video not in videos:
+                                    videos.append(video)
+                by_id[requested_id] = videos
+
+        return by_id
+
     @staticmethod
     def _apply_mobile_platform_fallback(product: dict[str, Any]) -> None:
         """Use mobile hydration platform flags when remote hydration lacks them."""
@@ -615,9 +674,14 @@ class MicrosoftCatalog:
             "ImageTile", "ImagePoster", "ImageHero", "ImageTitledHero",
         )
         merged: dict[str, dict[str, Any]] = {}
+        display_videos = self._get_display_catalog_videos(ids)
         for product_id in ids:
             product = dict(remote[product_id])
             mobile_product = mobile[product_id]
+            # Only an actual Display Catalog response owns the trailer field.
+            # Missing optional product details must not erase a previously valid URL.
+            if product_id in display_videos:
+                product["Videos"] = display_videos[product_id]
 
             # Keep the original remote value where populated; use mobile hydration
             # as a fallback for overlapping fields and as the source for mobile-only
