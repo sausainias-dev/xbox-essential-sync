@@ -1,12 +1,40 @@
 {
-  "schema_version": 2,
+  "schema_version": 3,
   "updated_at": "2026-12-25",
-  "source": "Local gameplay classification; Microsoft owns product metadata and platform facts.",
-  "ownership": "game_modes and game_style only; match by product_id when present, otherwise unique title and year.",
-  "record_count": 29,
+  "source": "Current durable local catalogue records, migrated to a product-ID-keyed domain source.",
+  "ownership": "game_modes and game_style only; product_id is preferred. Four unmatched historical title/year records are retained and never guessed.",
+  "record_count": 430,
   "games": [
     {
-      "name": "A Game About Digging A Hole Together",
+      "product_id": "9P8LR42PTRGJ",
+      "name": "33 Immortals",
+      "year": 2026,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op",
+        "MMO"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy"
+      ]
+    },
+    {
+      "product_id": "9NNM7PKZN3JF",
+      "name": "9 Kings",
+      "year": 2026,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer"
+      ],
+      "game_style": [
+        "Fantasy"
+      ]
+    },
+    {
+      "product_id": "9NB9DVK9HXVF",
+      "name": "A Game About Digging A Hole™ Together",
       "year": 2026,
       "game_modes": [
         "Single-Player",
@@ -18,6 +46,7 @@
       ]
     },
     {
+      "product_id": "BWVBNCMF22ZK",
       "name": "A Way Out",
       "year": 2018,
       "game_modes": [
@@ -31,6 +60,7 @@
       ]
     },
     {
+      "product_id": "9P4NV23Q6QC2",
       "name": "Abiotic Factor",
       "year": 2025,
       "game_modes": [
@@ -45,6 +75,7 @@
       ]
     },
     {
+      "product_id": "9NR6NJ401NBS",
       "name": "Absolum",
       "year": 2026,
       "game_modes": [
@@ -59,6 +90,18 @@
       ]
     },
     {
+      "product_id": "9P59J86GHDGL",
+      "name": "Aerial_Knight's DropShot",
+      "year": 2026,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action"
+      ]
+    },
+    {
+      "product_id": "9NJWTJSVGVLJ",
       "name": "Age of Empires Definitive Edition",
       "year": 2019,
       "game_modes": [
@@ -73,10 +116,64 @@
       ]
     },
     {
+      "product_id": "9NPKGVXPFRSX",
+      "name": "Age of Mythology: Retold",
+      "year": 2024,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Fantasy"
+      ]
+    },
+    {
+      "product_id": "BSNZHRCKC13J",
+      "name": "Alice: Madness Returns",
+      "year": 2011,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Horror"
+      ]
+    },
+    {
+      "product_id": "9PK8PHLCQDF6",
+      "name": "Aniimo",
+      "year": 2026,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy",
+        "Open World"
+      ]
+    },
+    {
+      "product_id": "9NK8947Z28XL",
+      "name": "Aphelion",
+      "year": 2026,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi",
+        "Stealth",
+        "Drama"
+      ]
+    },
+    {
+      "product_id": "9NDF1F263RZ4",
       "name": "ARC Raiders",
       "year": 2025,
       "game_modes": [
-        "Single-Player",
         "Multiplayer",
         "Co-Op"
       ],
@@ -86,6 +183,25 @@
       ]
     },
     {
+      "product_id": "9P33VJGVPHVP",
+      "name": "ARK: Survival Ascended",
+      "year": 2023,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op",
+        "MMO"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi",
+        "Survival",
+        "Sandbox",
+        "Open World"
+      ]
+    },
+    {
+      "product_id": "9NR7XDNVP5SW",
       "name": "As Dusk Falls",
       "year": 2022,
       "game_modes": [
@@ -99,13 +215,31 @@
       ]
     },
     {
-      "name": "Ascend to Zero",
+      "product_id": "9NHCT85MKHCV",
+      "name": "Ascend to ZERO",
       "year": 2026,
       "game_modes": [
-        "Single player"
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action"
       ]
     },
     {
+      "product_id": "9NZQPT0MWTD0",
+      "name": "Asphalt Legends",
+      "year": 2018,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action"
+      ]
+    },
+    {
+      "product_id": "9PGMNX4HG2C7",
       "name": "Assassin's Creed Brotherhood",
       "year": 2011,
       "game_modes": [
@@ -118,6 +252,7 @@
       ]
     },
     {
+      "product_id": "BRKMHZX1RCF2",
       "name": "Assassin's Creed IV Black Flag",
       "year": 2013,
       "game_modes": [
@@ -131,14 +266,232 @@
       ]
     },
     {
-      "name": "Avatar: Frontiers of Pandora",
-      "year": 2023,
+      "product_id": "9P2CHXX6D861",
+      "name": "Assassin's Creed Origins",
+      "year": 2017,
       "game_modes": [
-        "Single player",
-        "Co-op"
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Historical",
+        "Stealth",
+        "Open World"
       ]
     },
     {
+      "product_id": "9MZG3KH0PVZC",
+      "name": "Assassin's Creed Revelations",
+      "year": 2011,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy",
+        "Historical",
+        "Stealth",
+        "Sandbox",
+        "Open World"
+      ]
+    },
+    {
+      "product_id": "BXVQ8M4J9HNM",
+      "name": "Assassin's Creed Syndicate",
+      "year": 2015,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy",
+        "Sci-Fi",
+        "Historical",
+        "Stealth",
+        "Open World"
+      ]
+    },
+    {
+      "product_id": "BRQH27C9RGXS",
+      "name": "Assassin's Creed Unity",
+      "year": 2014,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy",
+        "Historical",
+        "Stealth",
+        "Open World"
+      ]
+    },
+    {
+      "product_id": "BZQQ7HX8PZ05",
+      "name": "Assassin's Creed® Chronicles: China",
+      "year": 2015,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy",
+        "Historical",
+        "Stealth"
+      ]
+    },
+    {
+      "product_id": "BTMS1PXLQ6P6",
+      "name": "Assassin's Creed® Chronicles: India",
+      "year": 2016,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy",
+        "Historical",
+        "Stealth"
+      ]
+    },
+    {
+      "product_id": "BXQQQQ8HRBSF",
+      "name": "Assassin's Creed® Chronicles: Russia",
+      "year": 2016,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy",
+        "Historical",
+        "Stealth"
+      ]
+    },
+    {
+      "product_id": "BPMJ413V6BB2",
+      "name": "Assassin's Creed® III Remastered",
+      "year": 2019,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Historical",
+        "Stealth",
+        "Sandbox",
+        "Open World"
+      ]
+    },
+    {
+      "product_id": "9PDNF24PP2V2",
+      "name": "Assassin's Creed® Odyssey",
+      "year": 2018,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Historical",
+        "Stealth",
+        "Open World"
+      ]
+    },
+    {
+      "product_id": "BQ9S8ZKCT3Q7",
+      "name": "Assassin's Creed® The Ezio Collection",
+      "year": 2016,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy",
+        "Historical",
+        "Stealth",
+        "Sandbox",
+        "Open World"
+      ]
+    },
+    {
+      "product_id": "9NJ2SFHNCCRV",
+      "name": "Assassin's Creed® Valhalla",
+      "year": 2020,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Historical",
+        "Stealth",
+        "Open World"
+      ]
+    },
+    {
+      "product_id": "9NZCJF5VF1NV",
+      "name": "Assassin’s Creed® Mirage",
+      "year": 2023,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Historical",
+        "Stealth",
+        "Open World"
+      ]
+    },
+    {
+      "product_id": "BWT5L9P3L60X",
+      "name": "Assassin’s Creed® Rogue Remastered",
+      "year": 2018,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Historical",
+        "Stealth",
+        "Open World"
+      ]
+    },
+    {
+      "product_id": "9NBLGGH43KZB",
+      "name": "ASTRONEER",
+      "year": 2019,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Sci-Fi",
+        "Survival",
+        "Sandbox",
+        "Kids",
+        "Open World"
+      ]
+    },
+    {
+      "product_id": "9N21G14CVS5L",
+      "name": "Avatar: Frontiers of Pandora",
+      "year": 2023,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi",
+        "Open World"
+      ]
+    },
+    {
+      "product_id": "9PK087LNGJC5",
       "name": "Balatro",
       "year": 2024,
       "game_modes": [
@@ -151,44 +504,3589 @@
       ]
     },
     {
-      "name": "Barbie: Horse Trails",
-      "year": 2025,
+      "product_id": "9NCNBWZSHZR5",
+      "name": "Baldur's Gate and Baldur's Gate II: Enhanced Editions",
+      "year": 2019,
       "game_modes": [
-        "Single player"
+        "Single-Player"
+      ],
+      "game_style": [
+        "Fantasy",
+        "Historical"
       ]
     },
     {
-      "name": "Beastro",
+      "product_id": "9MWXF3SRD7QN",
+      "name": "BALL x PIT",
+      "year": 2025,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Survival"
+      ]
+    },
+    {
+      "product_id": "BSLX1RNXR6H7",
+      "name": "Batman™: Arkham Knight",
+      "year": 2015,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Thriller",
+        "Stealth",
+        "Drama",
+        "Open World"
+      ]
+    },
+    {
+      "product_id": "BRN6BHDHB58J",
+      "name": "Battlefield 3™",
+      "year": 2011,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Stealth",
+        "Warfare"
+      ]
+    },
+    {
+      "product_id": "BP15SF17LH13",
+      "name": "Battlefield 4",
+      "year": 2013,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer"
+      ],
+      "game_style": [
+        "Action",
+        "Warfare"
+      ]
+    },
+    {
+      "product_id": "9N8C8L9MVQ89",
+      "name": "Battlefield™ 2042",
+      "year": 2021,
+      "game_modes": [
+        "Multiplayer",
+        "Co-Op",
+        "Battle Royale"
+      ],
+      "game_style": [
+        "Action",
+        "Warfare"
+      ]
+    },
+    {
+      "product_id": "9P2FF14JZLL3",
+      "name": "Battlefield™ 6",
+      "year": 2025,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer"
+      ],
+      "game_style": [
+        "Action",
+        "Warfare"
+      ]
+    },
+    {
+      "product_id": "BZKZFMQG2K2K",
+      "name": "Battlefield™ Hardline",
+      "year": 2015,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer"
+      ],
+      "game_style": [
+        "Action",
+        "Stealth",
+        "Warfare"
+      ]
+    },
+    {
+      "product_id": "BZ2N7TQ0XCF2",
+      "name": "Battlefield™ V",
+      "year": 2018,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Historical",
+        "Warfare"
+      ]
+    },
+    {
+      "product_id": "9N7GCF5SGCXC",
+      "name": "Battletoads",
+      "year": 2020,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Comedy"
+      ]
+    },
+    {
+      "product_id": "9NXWSWBM4H6T",
+      "name": "Beast of Reincarnation",
       "year": 2026,
       "game_modes": [
-        "Single player"
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action"
       ]
     },
     {
-      "name": "Buckshot Roulette",
-      "year": 2023,
-      "game_modes": [
-        "Single player",
-        "Multiplayer"
-      ]
-    },
-    {
-      "name": "Date Everything!",
-      "year": 2025,
-      "game_modes": [
-        "Single player"
-      ]
-    },
-    {
-      "name": "Doki Doki Literature Club Plus!",
-      "year": 2021,
+      "product_id": "9NJRSC0B0K88",
+      "name": "Beastro",
+      "year": 2026,
       "game_modes": [
         "Single-Player"
       ]
     },
     {
+      "product_id": "9N4X39HZ1CSQ",
+      "name": "Beatdown City Survivors",
+      "year": 2026,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action"
+      ]
+    },
+    {
+      "product_id": "BR7QJW8V9L2S",
+      "name": "Bejeweled 3",
+      "year": 2011,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Kids"
+      ]
+    },
+    {
+      "product_id": "9NJWFF2KHL6H",
+      "name": "Ben 10: Power Trip",
+      "year": 2020,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op",
+        "Split-Screen"
+      ],
+      "game_style": [
+        "Action",
+        "Comedy",
+        "Kids",
+        "Open World"
+      ]
+    },
+    {
+      "product_id": "9N4ZMKC3GX4M",
+      "name": "Beyond These Stars",
+      "year": 2026,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Fantasy",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "product_id": "9NTXGKBW2HSM",
+      "name": "Black Jacket",
+      "year": 2026,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Horror",
+        "Survival"
+      ]
+    },
+    {
+      "product_id": "9N8H4RRSRV2S",
+      "name": "BlazBlue Entropy Effect X",
+      "year": 2026,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "product_id": "9NX6XGVJ0J3D",
+      "name": "Bleeding Edge",
+      "year": 2020,
+      "game_modes": [
+        "Multiplayer"
+      ],
+      "game_style": [
+        "Action"
+      ]
+    },
+    {
+      "product_id": "9NZP7NKR2QWG",
+      "name": "Blizzard® Arcade Collection",
+      "year": 2021,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action"
+      ]
+    },
+    {
+      "product_id": "9MSVBF0KZFVW",
+      "name": "Blood Dungeon",
+      "year": 2026,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action"
+      ]
+    },
+    {
+      "product_id": "9PFRTPRQ569Q",
+      "name": "Blue Prince",
+      "year": 2025,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Mystery"
+      ]
+    },
+    {
+      "product_id": "9NQVHHW88XW9",
+      "name": "Bluey's Happy Snaps",
+      "year": 2026,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Educational",
+        "Kids"
+      ]
+    },
+    {
+      "product_id": "9N2J0FGV30DX",
+      "name": "Bluey: The Videogame",
+      "year": 2023,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Kids"
+      ]
+    },
+    {
+      "product_id": "9P66TM1HLGLX",
+      "name": "Bounty Star",
+      "year": 2025,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy"
+      ]
+    },
+    {
+      "product_id": "9PPR10S4JNLV",
+      "name": "Brews & Bastards",
+      "year": 2025,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op",
+        "Split-Screen"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy"
+      ]
+    },
+    {
+      "product_id": "C5DZFZ6NC5SQ",
+      "name": "Brütal Legend",
+      "year": 2009,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy",
+        "Comedy",
+        "Open World"
+      ]
+    },
+    {
+      "product_id": "BQMQ3K1BLV1T",
+      "name": "Burnout™ Paradise Remastered",
+      "year": 2018,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Open World"
+      ]
+    },
+    {
+      "product_id": "9NNFG8BQRCXL",
+      "name": "Call of Duty®: Warzone™",
+      "year": 2022,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op",
+        "Battle Royale"
+      ],
+      "game_style": [
+        "Action",
+        "Warfare"
+      ]
+    },
+    {
+      "product_id": "BV0NSD4NN4V4",
+      "name": "Call of Duty®: WWII",
+      "year": 2017,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op",
+        "Split-Screen"
+      ],
+      "game_style": [
+        "Action",
+        "Historical",
+        "Warfare"
+      ]
+    },
+    {
+      "product_id": "9PF697TG7PP7",
+      "name": "Call of the Elder Gods",
+      "year": 2026,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Mystery"
+      ]
+    },
+    {
+      "product_id": "9PKZRN4RJRC9",
+      "name": "Chained Beasts",
+      "year": 2026,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Party"
+      ]
+    },
+    {
+      "product_id": "BQ9Q620NC614",
+      "name": "Child of Light",
+      "year": 2014,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Fantasy"
+      ]
+    },
+    {
+      "product_id": "9N7CJX93ZGWN",
+      "name": "Chivalry 2",
+      "year": 2021,
+      "game_modes": [
+        "Multiplayer"
+      ],
+      "game_style": [
+        "Action",
+        "Historical",
+        "Warfare"
+      ]
+    },
+    {
+      "product_id": "9MZ4GBWX9GND",
+      "name": "Cities: Skylines - Remastered",
+      "year": 2023,
+      "game_modes": [
+        "Single-Player"
+      ]
+    },
+    {
+      "product_id": "9P8V7HR160B4",
+      "name": "CloverPit",
+      "year": 2025,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Horror",
+        "Comedy"
+      ]
+    },
+    {
+      "product_id": "9N0LFRXLDJHZ",
+      "name": "Command & Conquer™ Remastered Collection",
+      "year": 2020,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer"
+      ],
+      "game_style": [
+        "Action"
+      ]
+    },
+    {
+      "product_id": "9NLFZVMSQ7CC",
+      "name": "Construction Simulator",
+      "year": 2022,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Business",
+        "Sandbox",
+        "Open World"
+      ]
+    },
+    {
+      "product_id": "BZ6W9LRPC26W",
+      "name": "Control",
+      "year": 2019,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy",
+        "Sci-Fi",
+        "Horror",
+        "Thriller"
+      ]
+    },
+    {
+      "product_id": "9PHS0189K408",
+      "name": "Corsair Cove",
+      "year": 2026,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Historical",
+        "Business"
+      ]
+    },
+    {
+      "product_id": "BR74RLMH966K",
+      "name": "Costume Quest",
+      "year": 2010,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy",
+        "Comedy",
+        "Kids"
+      ]
+    },
+    {
+      "product_id": "BZ92FB6PWXFJ",
+      "name": "Costume Quest 2",
+      "year": 2014,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Comedy"
+      ]
+    },
+    {
+      "product_id": "9NXR6469DM2P",
+      "name": "Crackdown 3",
+      "year": 2019,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi",
+        "Open World"
+      ]
+    },
+    {
+      "product_id": "9PMXPQ307Z5P",
+      "name": "Crash Bandicoot™ 4: It’s About Time",
+      "year": 2020,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy",
+        "Sci-Fi",
+        "Comedy"
+      ]
+    },
+    {
+      "product_id": "9NJJVQZ3BVPX",
+      "name": "Crashout Crew",
+      "year": 2026,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ]
+    },
+    {
+      "product_id": "BQRB60PW2SDL",
+      "name": "Crash™ Team Racing Nitro-Fueled",
+      "year": 2019,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op",
+        "Split-Screen"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy",
+        "Comedy",
+        "Party"
+      ]
+    },
+    {
+      "product_id": "C4B8XR1LCXR5",
+      "name": "Crimson Skies®: High Road to Revenge™",
+      "year": 2003,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op",
+        "Split-Screen"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy",
+        "Historical",
+        "Comedy"
+      ]
+    },
+    {
+      "product_id": "BQBTGDT4P54J",
+      "name": "Crysis 2",
+      "year": 2011,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi",
+        "Stealth"
+      ]
+    },
+    {
+      "product_id": "9PNRHXZ6ZSS9",
+      "name": "Crysis 3",
+      "year": 2013,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi",
+        "Stealth"
+      ]
+    },
+    {
+      "product_id": "C0X6N5963CTW",
+      "name": "Dante's Inferno™",
+      "year": 2010,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy",
+        "Horror"
+      ]
+    },
+    {
+      "product_id": "9N0CCPMBLJQ8",
+      "name": "Date Everything!",
+      "year": 2025,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Comedy",
+        "Romance"
+      ]
+    },
+    {
+      "product_id": "C3L4J3H7H12R",
+      "name": "Dead Island 2",
+      "year": 2023,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Horror",
+        "Survival",
+        "Comedy",
+        "Open World"
+      ]
+    },
+    {
+      "product_id": "9NLB6V0GNC9P",
+      "name": "Dead Space",
+      "year": 2023,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi",
+        "Horror",
+        "Survival"
+      ]
+    },
+    {
+      "product_id": "9NZ90QLG3H0V",
+      "name": "Dead Space 2",
+      "year": 2011,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi",
+        "Horror",
+        "Survival"
+      ]
+    },
+    {
+      "product_id": "9MTD9ZS1G3CC",
+      "name": "Dead Space 3",
+      "year": 2013,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi",
+        "Horror",
+        "Survival",
+        "Stealth"
+      ]
+    },
+    {
+      "product_id": "C4GQQJJSZSZJ",
+      "name": "Dead Space™ Ignition",
+      "year": 2010,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi",
+        "Horror"
+      ]
+    },
+    {
+      "product_id": "9PD9SZGNCMDZ",
+      "name": "Death Howl",
+      "year": 2025,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Fantasy"
+      ]
+    },
+    {
+      "product_id": "9PPF72ZH6RP8",
+      "name": "Deep Dish Dungeon",
+      "year": 2026,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy",
+        "Horror"
+      ]
+    },
+    {
+      "product_id": "9N18L56XHK8Z",
+      "name": "Denshattack!",
+      "year": 2026,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action"
+      ]
+    },
+    {
+      "product_id": "C37XBX7DCBZ0",
+      "name": "Descenders",
+      "year": 2019,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action"
+      ]
+    },
+    {
+      "product_id": "C2R5R5P2DF3C",
+      "name": "Diablo III: Reaper of Souls – Ultimate Evil Edition",
+      "year": 2014,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op",
+        "Split-Screen"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy",
+        "Horror"
+      ]
+    },
+    {
+      "product_id": "9NT0PNTL6B79",
+      "name": "Diablo® II: Resurrected™",
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy",
+        "Horror",
+        "Party"
+      ]
+    },
+    {
+      "product_id": "9N3NTDPJCD9Z",
+      "name": "Dice A Million",
+      "year": 2026,
+      "game_modes": [
+        "Single-Player"
+      ]
+    },
+    {
+      "product_id": "9PJGM0T0827V",
+      "name": "DIRT 5",
+      "year": 2020,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op",
+        "Split-Screen"
+      ],
+      "game_style": [
+        "Action"
+      ]
+    },
+    {
+      "product_id": "BRPGP6H8P26F",
+      "name": "DiRT Rally 2.0",
+      "year": 2019,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer"
+      ],
+      "game_style": [
+        "Action",
+        "Non-Fiction"
+      ]
+    },
+    {
+      "product_id": "9NTRS771L8HL",
+      "name": "Disco Elysium - The Final Cut",
+      "year": 2021,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Thriller",
+        "Drama",
+        "Mystery"
+      ]
+    },
+    {
+      "product_id": "BSZM480TSWGP",
+      "name": "Dishonored 2",
+      "year": 2016,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Stealth"
+      ]
+    },
+    {
+      "product_id": "C299QVC2BSJF",
+      "name": "Dishonored® Definitive Edition",
+      "year": 2015,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Stealth"
+      ]
+    },
+    {
+      "product_id": "9P7S9F02293J",
+      "name": "Dodo Duckie",
+      "year": 2026,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Comedy"
+      ]
+    },
+    {
+      "product_id": "9MWQ4NQ5WX37",
+      "name": "Doki Doki Literature Club Plus!",
+      "year": 2021,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Horror",
+        "Romance"
+      ]
+    },
+    {
+      "product_id": "C3QH42WRGM3R",
+      "name": "DOOM",
+      "year": 2016,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi",
+        "Horror"
+      ]
+    },
+    {
+      "product_id": "9P46M5JQ2PTF",
+      "name": "DOOM + DOOM II",
+      "year": 2024,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op",
+        "Split-Screen"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi",
+        "Horror"
+      ]
+    },
+    {
+      "product_id": "9NSL68D814GC",
+      "name": "DOOM 3",
+      "year": 2019,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer"
+      ],
+      "game_style": [
+        "Action",
+        "Horror",
+        "Survival"
+      ]
+    },
+    {
+      "product_id": "9MXND4PQLK3W",
+      "name": "DOOM 64",
+      "year": 2020,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi",
+        "Horror"
+      ]
+    },
+    {
+      "product_id": "9PH9X0760B0T",
+      "name": "DOOM: The Dark Ages",
+      "year": 2025,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "product_id": "9P5VB9G9CJ29",
+      "name": "Dragon Age™ II",
+      "year": 2011,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy"
+      ]
+    },
+    {
+      "product_id": "C47GZZBMR5WG",
+      "name": "Dragon Age™: Inquisition",
+      "year": 2014,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy",
+        "Historical",
+        "Open World"
+      ]
+    },
+    {
+      "product_id": "BSDX4FNNC0DK",
+      "name": "Dragon Age™: The Veilguard",
+      "year": 2024,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy"
+      ]
+    },
+    {
+      "product_id": "9MSVVM5NS9L6",
+      "name": "DREDGE",
+      "year": 2023,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Horror",
+        "Open World",
+        "Mystery"
+      ]
+    },
+    {
+      "product_id": "9NT0WK0QG9P2",
       "name": "Dumpster Gang",
       "year": 2026,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action"
+      ]
+    },
+    {
+      "product_id": "9PKDX735TR8K",
+      "name": "Dungeon Keeper™",
+      "year": 1997,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy",
+        "Horror",
+        "Comedy"
+      ]
+    },
+    {
+      "product_id": "9NGL4GBPXM1G",
+      "name": "Dungeon Keeper™ 2",
+      "year": 1999,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy",
+        "Horror",
+        "Comedy"
+      ]
+    },
+    {
+      "product_id": "9NSDM7MBGG8L",
+      "name": "EA SPORTS™ College Football 25",
+      "year": 2024,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Non-Fiction"
+      ]
+    },
+    {
+      "product_id": "9NLKS78C4F3Z",
+      "name": "EA SPORTS™ College Football 26",
+      "year": 2025,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Non-Fiction"
+      ]
+    },
+    {
+      "product_id": "9P822XLW9PB8",
+      "name": "EA SPORTS™ PGA TOUR™",
+      "year": 2023,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Kids"
+      ]
+    },
+    {
+      "product_id": "9N9PDJ7Z8S2R",
+      "name": "EA SPORTS™ WRC",
+      "year": 2023,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer"
+      ],
+      "game_style": [
+        "Kids"
+      ]
+    },
+    {
+      "product_id": "9N17PD34G54M",
+      "name": "Echo Generation 2",
+      "year": 2026,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "product_id": "9N72DFC6GL91",
+      "name": "Echo Weaver",
+      "year": 2026,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "product_id": "9PDKDBQGG2N2",
+      "name": "Egging On",
+      "year": 2025,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action"
+      ]
+    },
+    {
+      "product_id": "9P743P6195Q5",
+      "name": "Escape Academy 2: Back 2 School",
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op",
+        "Split-Screen"
+      ],
+      "game_style": [
+        "Mystery"
+      ]
+    },
+    {
+      "product_id": "9MW15L8FRT9P",
+      "name": "Escape the Backrooms",
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Horror"
+      ]
+    },
+    {
+      "product_id": "9NNKJNRKFT0G",
+      "name": "Eternal Strands",
+      "year": 2025,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy"
+      ]
+    },
+    {
+      "product_id": "9PLVVTDHS1P0",
+      "name": "F1® 24",
+      "year": 2024,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Non-Fiction"
+      ]
+    },
+    {
+      "product_id": "9NWPW7F19FS5",
+      "name": "F1® 25",
+      "year": 2025,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Non-Fiction"
+      ]
+    },
+    {
+      "product_id": "C2Q32JM0BPZL",
+      "name": "Fable Anniversary",
+      "year": 2014,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy",
+        "Historical",
+        "Comedy",
+        "Open World"
+      ]
+    },
+    {
+      "product_id": "BR46KM4D5B9L",
+      "name": "Fable III",
+      "year": 2010,
+      "game_modes": [
+        "Single-Player",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy",
+        "Comedy",
+        "Sandbox",
+        "Open World"
+      ]
+    },
+    {
+      "product_id": "C3KLDKZBHNCZ",
+      "name": "Fallout 4",
+      "year": 2015,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi",
+        "Survival",
+        "Stealth",
+        "Sandbox",
+        "Open World"
+      ]
+    },
+    {
+      "product_id": "BS6WJ2L56B10",
+      "name": "Fallout 76",
+      "year": 2018,
+      "game_modes": [
+        "Multiplayer",
+        "Co-Op",
+        "MMO"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi",
+        "Survival",
+        "Open World"
+      ]
+    },
+    {
+      "product_id": "BX3JNK07Z6QK",
+      "name": "Fallout: New Vegas",
+      "year": 2010,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi",
+        "Survival",
+        "Stealth",
+        "Sandbox",
+        "Open World"
+      ]
+    },
+    {
+      "product_id": "9NVJ4L71DF5Q",
+      "name": "Far Cry 3 Blood Dragon Classic Edition",
+      "year": 2021,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Comedy",
+        "Open World"
+      ]
+    },
+    {
+      "product_id": "9MVV32Z0JPCL",
+      "name": "FAR CRY 4",
+      "year": 2014,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Historical",
+        "Stealth",
+        "Sandbox",
+        "Open World",
+        "Warfare"
+      ]
+    },
+    {
+      "product_id": "9NWX420Z2NLG",
+      "name": "Far Cry New Dawn",
+      "year": 2019,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Open World"
+      ]
+    },
+    {
+      "product_id": "9P1HX8TFF3VW",
+      "name": "FAR CRY PRIMAL",
+      "year": 2016,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Survival",
+        "Historical",
+        "Open World"
+      ]
+    },
+    {
+      "product_id": "BR7X7MVBBQKM",
+      "name": "Far Cry® 5",
+      "year": 2018,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Survival",
+        "Open World"
+      ]
+    },
+    {
+      "product_id": "9NMCDQ6RCJKH",
+      "name": "Farming Simulator 25",
+      "year": 2024,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Business",
+        "Sandbox",
+        "Open World"
+      ]
+    },
+    {
+      "product_id": "9PDCN8Z4HKRN",
+      "name": "FBC: Firebreak",
+      "year": 2025,
+      "game_modes": [
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "product_id": "BZW2R4STVDNK",
+      "name": "Fe",
+      "year": 2018,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy",
+        "Stealth",
+        "Mystery"
+      ]
+    },
+    {
+      "product_id": "9N8RKWJT32L4",
+      "name": "Firefighting Simulator: Ignite",
+      "year": 2025,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action"
+      ]
+    },
+    {
+      "product_id": "9N7MVHP2R7VP",
+      "name": "FixForce",
+      "year": 2026,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action"
+      ]
+    },
+    {
+      "product_id": "9P2PP895LSBJ",
+      "name": "Fogpiercer",
+      "year": 2026,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Sci-Fi"
+      ]
+    },
+    {
+      "product_id": "9N4NKMXDZCX6",
+      "name": "Football Manager 27",
+      "year": 2026,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer"
+      ]
+    },
+    {
+      "product_id": "9N5DDTDLTWCL",
+      "name": "Football Manager 27 Console",
+      "year": 2026,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer"
+      ]
+    },
+    {
+      "product_id": "9NFB47H2SDRX",
+      "name": "Forever Ago",
+      "year": 2026,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Drama"
+      ]
+    },
+    {
+      "product_id": "9MW715J1P29D",
+      "name": "FragPunk",
+      "year": 2025,
+      "game_modes": [
+        "Multiplayer",
+        "Co-Op",
+        "MMO"
+      ],
+      "game_style": [
+        "Action"
+      ]
+    },
+    {
+      "product_id": "9N16RZ0S50V2",
+      "name": "Frog Sqwad",
+      "year": 2026,
+      "game_modes": [
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action"
+      ]
+    },
+    {
+      "product_id": "C2P985H1H42H",
+      "name": "Fuzion Frenzy®",
+      "year": 2001,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op",
+        "Split-Screen"
+      ],
+      "game_style": [
+        "Sci-Fi",
+        "Party"
+      ]
+    },
+    {
+      "product_id": "9NBLGGH4PBBM",
+      "name": "Gears of War 4",
+      "year": 2016,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op",
+        "Split-Screen"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi",
+        "Horror"
+      ]
+    },
+    {
+      "product_id": "9N4PT8HGCDHQ",
+      "name": "Gears of War: E-Day",
+      "year": 2026,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "product_id": "BSHMMGRP84N4",
+      "name": "Gears of War: Judgment",
+      "year": 2013,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op",
+        "Split-Screen"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "product_id": "9P8PS6993LSL",
+      "name": "Gears of War: Reloaded",
+      "year": 2025,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op",
+        "Split-Screen"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi",
+        "Horror"
+      ]
+    },
+    {
+      "product_id": "BQT21VXFS52F",
+      "name": "Gears of War: Ultimate Edition",
+      "year": 2015,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op",
+        "Split-Screen"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi",
+        "Horror"
+      ]
+    },
+    {
+      "product_id": "9NN3HCKW5TPC",
+      "name": "Gears Tactics",
+      "year": 2020,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Warfare"
+      ]
+    },
+    {
+      "product_id": "9PHK9D8CLQCG",
+      "name": "Genesis Noir",
+      "year": 2021,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Mystery"
+      ]
+    },
+    {
+      "product_id": "9PF2ZS4XB4JH",
+      "name": "GOALS",
+      "year": 2026,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Non-Fiction"
+      ]
+    },
+    {
+      "product_id": "9NMB4T25W817",
+      "name": "Goat Simulator 3",
+      "year": 2022,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op",
+        "Split-Screen"
+      ],
+      "game_style": [
+        "Action",
+        "Comedy",
+        "Sandbox"
+      ]
+    },
+    {
+      "product_id": "9N6639H7VGH4",
+      "name": "GoldenEye 007",
+      "year": 2023,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Split-Screen"
+      ],
+      "game_style": [
+        "Action"
+      ]
+    },
+    {
+      "product_id": "BTHC2G28X9H4",
+      "name": "Grabbed by the Ghoulies™",
+      "year": 2003,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Horror",
+        "Survival",
+        "Comedy"
+      ]
+    },
+    {
+      "product_id": "9NCT9L7NFHX7",
+      "name": "GRID Legends",
+      "year": 2022,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Non-Fiction"
+      ]
+    },
+    {
+      "product_id": "9PJTHRNVH62H",
+      "name": "Grounded",
+      "year": 2022,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Survival"
+      ]
+    },
+    {
+      "product_id": "BRRC2BP0G9P0",
+      "name": "Halo 5: Guardians",
+      "year": 2015,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi",
+        "Warfare"
+      ]
+    },
+    {
+      "product_id": "9NP1P1WFS0LB",
+      "name": "Halo Infinite",
+      "year": 2021,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi",
+        "Open World",
+        "Warfare"
+      ]
+    },
+    {
+      "product_id": "BV0K9LMLQ9W5",
+      "name": "Halo: Spartan Assault",
+      "year": 2013,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi",
+        "Warfare"
+      ]
+    },
+    {
+      "product_id": "BZ910SG8ML8X",
+      "name": "Heavy Weapon",
+      "year": 2007,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action"
+      ]
+    },
+    {
+      "product_id": "9NMBDPRKK1XF",
+      "name": "Hela: of Mice & Magic",
+      "year": 2026,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op",
+        "Split-Screen"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy",
+        "Open World"
+      ]
+    },
+    {
+      "product_id": "9N9097G0XZMB",
+      "name": "Hell is Us",
+      "year": 2025,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy",
+        "Sci-Fi",
+        "Horror",
+        "Warfare"
+      ]
+    },
+    {
+      "product_id": "9PMBB7NGHV95",
+      "name": "Hellblade II: Senua's Saga",
+      "year": 2024,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy",
+        "Horror"
+      ]
+    },
+    {
+      "product_id": "9NNHK7K8RV9C",
+      "name": "Herdling",
+      "year": 2025,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Fantasy"
+      ]
+    },
+    {
+      "product_id": "9NC7NRD0CM11",
+      "name": "Heretic + Hexen",
+      "year": 2025,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy"
+      ]
+    },
+    {
+      "product_id": "9PBRN7JS4XPC",
+      "name": "Heroes of the Storm™",
+      "year": 2015,
+      "game_modes": [
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "product_id": "9NFTC552K3GJ",
+      "name": "Hi-Fi RUSH",
+      "year": 2023,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi",
+        "Comedy"
+      ]
+    },
+    {
+      "product_id": "9NL4714VTLRS",
+      "name": "High On Life",
+      "year": 2022,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi",
+        "Comedy"
+      ]
+    },
+    {
+      "product_id": "9NF6XPSBTTGB",
+      "name": "High On Life 2",
+      "year": 2026,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi",
+        "Comedy"
+      ]
+    },
+    {
+      "product_id": "9MT5NJ5W7B8Z",
+      "name": "Hogwarts Legacy",
+      "year": 2023,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy",
+        "Open World"
+      ]
+    },
+    {
+      "product_id": "9N116V0599HB",
+      "name": "Hollow Knight: Silksong",
+      "year": 2025,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy"
+      ]
+    },
+    {
+      "product_id": "9P1S707BPW6W",
+      "name": "Hope in the City",
+      "year": 2026,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Mystery"
+      ]
+    },
+    {
+      "product_id": "C07KJZRH0L7S",
+      "name": "Immortals Fenyx Rising™",
+      "year": 2020,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy",
+        "Open World"
+      ]
+    },
+    {
+      "product_id": "9NSD4HTWM8HT",
+      "name": "Immortals of Aveum™",
+      "year": 2023,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy"
+      ]
+    },
+    {
+      "product_id": "9N8FQ28Z6QX3",
+      "name": "Indiana Jones and the Great Circle",
+      "year": 2024,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Historical",
+        "Stealth"
+      ]
+    },
+    {
+      "product_id": "9N020KFQG301",
+      "name": "INDIKA",
+      "year": 2024,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Mystery"
+      ]
+    },
+    {
+      "product_id": "9NVV0M74W05C",
+      "name": "inKONBINI: One Store. Many Stories",
+      "year": 2026,
+      "game_modes": [
+        "Single-Player"
+      ]
+    },
+    {
+      "product_id": "C17GQF31D617",
+      "name": "INSIDE",
+      "year": 2016,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi",
+        "Horror",
+        "Stealth",
+        "Drama"
+      ]
+    },
+    {
+      "product_id": "9NVQ4ZLJGMDV",
+      "name": "It Takes Two",
+      "year": 2021,
+      "game_modes": [
+        "Multiplayer",
+        "Co-Op",
+        "Split-Screen"
+      ],
+      "game_style": [
+        "Action"
+      ]
+    },
+    {
+      "product_id": "9MTGCZ84M503",
+      "name": "John Carpenter's Toxic Commando",
+      "year": 2026,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Horror"
+      ]
+    },
+    {
+      "product_id": "C1ZWH2BZ9TSF",
+      "name": "Joy Ride Turbo",
+      "year": 2012,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Split-Screen"
+      ],
+      "game_style": [
+        "Action",
+        "Comedy",
+        "Kids",
+        "Party"
+      ]
+    },
+    {
+      "product_id": "9NZPKBFF0CV9",
+      "name": "Junkster",
+      "year": 2026,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Kids"
+      ]
+    },
+    {
+      "product_id": "9NX7HCWL13Z9",
+      "name": "Jurassic World Evolution 3",
+      "year": 2025,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Sandbox"
+      ]
+    },
+    {
+      "product_id": "9NCJWHHMVHR0",
+      "name": "Keeper",
+      "year": 2025,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Fantasy"
+      ]
+    },
+    {
+      "product_id": "9NXSNQR7CM1Q",
+      "name": "Kernel Hearts",
+      "year": 2026,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action"
+      ]
+    },
+    {
+      "product_id": "C2HDBXXNXT7R",
+      "name": "Killer Instinct 2 Classic",
+      "year": 2014,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op",
+        "Split-Screen"
+      ]
+    },
+    {
+      "product_id": "BX8FPDDRCLWT",
+      "name": "Killer Instinct Classic",
+      "year": 2013,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer"
+      ],
+      "game_style": [
+        "Fantasy"
+      ]
+    },
+    {
+      "product_id": "9MW53ZKZH168",
+      "name": "Kiln",
+      "year": 2026,
+      "game_modes": [
+        "Multiplayer"
+      ],
+      "game_style": [
+        "Action",
+        "Party"
+      ]
+    },
+    {
+      "product_id": "BNBWFH89FCF1",
+      "name": "Kingdom Come: Deliverance",
+      "year": 2018,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Historical",
+        "Stealth",
+        "Open World"
+      ]
+    },
+    {
+      "product_id": "9N4W31HSMVVD",
+      "name": "Kingdom Come: Deliverance II",
+      "year": 2025,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Historical",
+        "Open World"
+      ]
+    },
+    {
+      "product_id": "BWT2GPVWCH2F",
+      "name": "Kingdom Two Crowns",
+      "year": 2018,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy",
+        "Survival",
+        "Business",
+        "Mystery"
+      ]
+    },
+    {
+      "product_id": "9P00SVGWDJCP",
+      "name": "Like a Dragon: Infinite Wealth",
+      "year": 2024,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Drama"
+      ]
+    },
+    {
+      "product_id": "9P1303FCXW6X",
+      "name": "Like a Dragon: Pirate Yakuza in Hawaii",
+      "year": 2025,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action"
+      ]
+    },
+    {
+      "product_id": "9NF5S7MLM8XT",
+      "name": "Little Kitty, Big City",
+      "year": 2024,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Comedy",
+        "Kids",
+        "Open World"
+      ]
+    },
+    {
+      "product_id": "9NVRJS95FLM9",
+      "name": "Lost in Random™",
+      "year": 2021,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy"
+      ]
+    },
+    {
+      "product_id": "9PLBH9J0XGR8",
+      "name": "Luna Abyss",
+      "year": 2026,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "product_id": "9N944N1WP67T",
+      "name": "Mad King Redemption",
+      "year": 2026,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op",
+        "Split-Screen"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy"
+      ]
+    },
+    {
+      "product_id": "9P3FG98R5X8F",
+      "name": "Madden NFL 25",
+      "year": 2024,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op",
+        "Split-Screen"
+      ]
+    },
+    {
+      "product_id": "9N79TQTZTQQ4",
+      "name": "MARVEL Cosmic Invasion",
+      "year": 2025,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "product_id": "BV5N90RDT0SH",
+      "name": "Mass Effect",
+      "year": 2007,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi",
+        "Romance"
+      ]
+    },
+    {
+      "product_id": "C0Z1N477W100",
+      "name": "Mass Effect 2",
+      "year": 2010,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "product_id": "C040H652PD98",
+      "name": "Mass Effect™ 3",
+      "year": 2012,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "product_id": "9PKWHT7G60WQ",
+      "name": "Mass Effect™ Legendary Edition",
+      "year": 2021,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi",
+        "Drama",
+        "Open World"
+      ]
+    },
+    {
+      "product_id": "BZPR04V49BMH",
+      "name": "Mass Effect™: Andromeda",
+      "year": 2017,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "product_id": "C2484ZR2BWNQ",
+      "name": "MASSIVE CHALICE",
+      "year": 2015,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy",
+        "Historical"
+      ]
+    },
+    {
+      "product_id": "C0SFCF4PBRSZ",
+      "name": "Max: The Curse of Brotherhood",
+      "year": 2013,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action"
+      ]
+    },
+    {
+      "product_id": "9P9FJCK32PMT",
+      "name": "MechWarrior 5: Clans",
+      "year": 2024,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "product_id": "C43H00X6KZRJ",
+      "name": "Medal of Honor Airborne",
+      "year": 2007,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer"
+      ],
+      "game_style": [
+        "Action",
+        "Historical",
+        "Warfare"
+      ]
+    },
+    {
+      "product_id": "9NM8GHT6CXN4",
+      "name": "Microsoft Bubble",
+      "year": 2026,
+      "game_modes": [
+        "Single-Player"
+      ]
+    },
+    {
+      "product_id": "9WZDNCRFHWCP",
+      "name": "Microsoft Mahjong",
+      "year": 2012,
+      "game_modes": [
+        "Single-Player"
+      ]
+    },
+    {
+      "product_id": "9WZDNCRFHWD2",
+      "name": "Microsoft Solitaire Collection",
+      "year": 2012,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Party"
+      ]
+    },
+    {
+      "product_id": "9N8NJ74FZTG9",
+      "name": "Minecraft Dungeons",
+      "year": 2020,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy"
+      ]
+    },
+    {
+      "product_id": "9PM3J18QM4Q3",
+      "name": "Minecraft Dungeons II",
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op",
+        "Split-Screen"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy"
+      ]
+    },
+    {
+      "product_id": "9NF0D13RPX5L",
+      "name": "Minecraft Legends",
+      "year": 2023,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy",
+        "Sandbox"
+      ]
+    },
+    {
+      "product_id": "9NP86K57SQM3",
+      "name": "MIO: Memories in Orbit",
+      "year": 2026,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "product_id": "9PJPZ1DQD0WM",
+      "name": "Mirror's Edge",
+      "year": 2008,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "product_id": "C48LBRJJCP2L",
+      "name": "Mirror's Edge™ Catalyst",
+      "year": 2016,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer"
+      ],
+      "game_style": [
+        "Action",
+        "Thriller",
+        "Open World"
+      ]
+    },
+    {
+      "product_id": "9P8X6TVW9ZW8",
+      "name": "Mistfall Hunter",
+      "year": 2026,
+      "game_modes": [
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy",
+        "Survival"
+      ]
+    },
+    {
+      "product_id": "9NH0MSG29X6L",
+      "name": "Mixtape",
+      "year": 2026,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Comedy",
+        "Drama"
+      ]
+    },
+    {
+      "product_id": "9MTP0GJ0Q3MG",
+      "name": "MONOPOLY Madness",
+      "year": 2021,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Business",
+        "Party"
+      ]
+    },
+    {
+      "product_id": "9NJC29JG70LM",
+      "name": "Monster Train 2",
+      "year": 2025,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy"
+      ]
+    },
+    {
+      "product_id": "9PJBKF27C16M",
+      "name": "Monsters are Coming!",
+      "year": 2025,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy",
+        "Survival"
+      ]
+    },
+    {
+      "product_id": "9NDJX252Q5BW",
+      "name": "Moonlighter 2: The Endless Vault",
+      "year": 2026,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy",
+        "Business"
+      ]
+    },
+    {
+      "product_id": "9N7271QN4SGB",
+      "name": "Mortal Kombat™ 1",
+      "year": 2023,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy"
+      ]
+    },
+    {
+      "product_id": "9P0073G9FW5Z",
+      "name": "MOTORSLICE",
+      "year": 2026,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "product_id": "9NDJLXD2X2DM",
+      "name": "My Friend Peppa Pig",
+      "year": 2021,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Kids"
+      ]
+    },
+    {
+      "product_id": "9N74KFV7253H",
+      "name": "MySims™",
+      "game_modes": [
+        "Single-Player"
+      ]
+    },
+    {
+      "product_id": "9N8RS7CW8CGL",
+      "name": "MySims™ Kingdom",
+      "game_modes": [
+        "Single-Player"
+      ]
+    },
+    {
+      "product_id": "C3VM0TMWNZ5M",
+      "name": "Need for Speed Rivals",
+      "year": 2013,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Open World"
+      ]
+    },
+    {
+      "product_id": "BXWJNW4170RM",
+      "name": "Need for Speed™",
+      "year": 2015,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Open World"
+      ]
+    },
+    {
+      "product_id": "BRZZLBF5T245",
+      "name": "Need for Speed™ Heat",
+      "year": 2019,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Open World"
+      ]
+    },
+    {
+      "product_id": "9NMBJQ0265ZK",
+      "name": "Need for Speed™ Hot Pursuit Remastered",
+      "year": 2020,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer"
+      ],
+      "game_style": [
+        "Action"
+      ]
+    },
+    {
+      "product_id": "C355T88BBX1S",
+      "name": "Need for Speed™ Payback",
+      "year": 2017,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Open World"
+      ]
+    },
+    {
+      "product_id": "9PP837L3Q75D",
+      "name": "Need for Speed™ Unbound",
+      "year": 2022,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer"
+      ],
+      "game_style": [
+        "Action"
+      ]
+    },
+    {
+      "product_id": "9P5QV5XX8S9H",
+      "name": "Neon Abyss 2",
+      "year": 2026,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action"
+      ]
+    },
+    {
+      "product_id": "9PN0LC4CNLPT",
+      "name": "Nickelodeon All-Star Brawl 2",
+      "year": 2023,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer"
+      ],
+      "game_style": [
+        "Action",
+        "Comedy",
+        "Kids",
+        "Party"
+      ]
+    },
+    {
+      "product_id": "9N3LGKGF3CC2",
+      "name": "Nine Sols",
+      "year": 2024,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "product_id": "9PGFSLP8GWQK",
+      "name": "NINJA GAIDEN: Ragebound",
+      "year": 2025,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action"
+      ]
+    },
+    {
+      "product_id": "9PMX3SK2RMG4",
+      "name": "OddBallers™",
+      "year": 2023,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Party"
+      ]
+    },
+    {
+      "product_id": "BW85KQB8Q31M",
+      "name": "Ori and the Blind Forest: Definitive Edition",
+      "year": 2016,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy",
+        "Open World"
+      ]
+    },
+    {
+      "product_id": "9N8CD0XZKLP4",
+      "name": "Ori and the Will of the Wisps",
+      "year": 2020,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy"
+      ]
+    },
+    {
+      "product_id": "9PFWZMT737GG",
+      "name": "Outbound",
+      "year": 2026,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Open World"
+      ]
+    },
+    {
+      "product_id": "BVJLKDG2TX8H",
+      "name": "Overcooked! 2",
+      "year": 2018,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op",
+        "Split-Screen"
+      ],
+      "game_style": [
+        "Action",
+        "Comedy",
+        "Kids",
+        "Party"
+      ]
+    },
+    {
+      "product_id": "9MT5KSV3RCWD",
+      "name": "Overthrown",
+      "year": 2026,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Fantasy",
+        "Business",
+        "Sandbox"
+      ]
+    },
+    {
+      "product_id": "9N3P3TRJGWV0",
+      "name": "PAW Patrol™: Dino World",
+      "year": 2026,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op",
+        "Split-Screen"
+      ],
+      "game_style": [
+        "Action",
+        "Open World"
+      ]
+    },
+    {
+      "product_id": "9PHGK0538TXM",
+      "name": "Pax Dei",
+      "year": 2025,
+      "game_modes": [
+        "Multiplayer",
+        "Co-Op",
+        "MMO"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy",
+        "Sandbox",
+        "Open World"
+      ]
+    },
+    {
+      "product_id": "9PJRQHMCFQGS",
+      "name": "PBA Pro Bowling 2026",
+      "year": 2025,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer"
+      ],
+      "game_style": [
+        "Action",
+        "Non-Fiction"
+      ]
+    },
+    {
+      "product_id": "BSCCQL7DZ9KD",
+      "name": "Peggle",
+      "year": 2007,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer"
+      ],
+      "game_style": [
+        "Action",
+        "Comedy"
+      ]
+    },
+    {
+      "product_id": "BNCZHKWRZ7BR",
+      "name": "Peggle 2",
+      "year": 2013,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer"
+      ]
+    },
+    {
+      "product_id": "9NX6K9HN4F4K",
+      "name": "Pentiment",
+      "year": 2022,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Historical",
+        "Mystery"
+      ]
+    },
+    {
+      "product_id": "C0SWGV4560W1",
+      "name": "Perfect Dark",
+      "year": 2010,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op",
+        "Split-Screen"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi",
+        "Thriller",
+        "Stealth"
+      ]
+    },
+    {
+      "product_id": "9P1P5Q3BNM7J",
+      "name": "Phoenix Point",
+      "year": 2019,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Sci-Fi"
+      ]
+    },
+    {
+      "product_id": "BS34VNW7H61F",
+      "name": "Pillars of Eternity: Complete Edition",
+      "year": 2017,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Fantasy"
+      ]
+    },
+    {
+      "product_id": "9MW4MFG0192L",
+      "name": "PIT OF GOBLIN",
+      "year": 2026,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Horror",
+        "Survival"
+      ]
+    },
+    {
+      "product_id": "9PK5WS0HXQKQ",
+      "name": "Planet Coaster 2",
+      "year": 2024,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer"
+      ],
+      "game_style": [
+        "Sandbox"
+      ]
+    },
+    {
+      "product_id": "BTJ0T8C04ZBV",
+      "name": "Plants vs. Zombies Garden Warfare",
+      "year": 2014,
+      "game_modes": [
+        "Multiplayer",
+        "Co-Op",
+        "Split-Screen"
+      ],
+      "game_style": [
+        "Action",
+        "Comedy",
+        "Warfare"
+      ]
+    },
+    {
+      "product_id": "C4HZC7LJG6PX",
+      "name": "Plants vs. Zombies: Battle for Neighborville™",
+      "year": 2019,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op",
+        "Split-Screen"
+      ],
+      "game_style": [
+        "Action",
+        "Comedy",
+        "Warfare"
+      ]
+    },
+    {
+      "product_id": "BNRH7BRC1D02",
+      "name": "Plants vs. Zombies™ Garden Warfare 2",
+      "year": 2016,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Comedy"
+      ]
+    },
+    {
+      "product_id": "9PGSDFM3JD85",
+      "name": "Plants vs. Zombies™: Replanted",
+      "year": 2025,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Fantasy"
+      ]
+    },
+    {
+      "product_id": "9N7LPX50LSCH",
+      "name": "Populous™",
+      "year": 1989,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer"
+      ],
+      "game_style": [
+        "Fantasy",
+        "Sandbox"
+      ]
+    },
+    {
+      "product_id": "9PHNM1C4T968",
+      "name": "Populous™ II: Trials of the Olympian Gods",
+      "year": 1991,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer"
+      ],
+      "game_style": [
+        "Fantasy",
+        "Historical"
+      ]
+    },
+    {
+      "product_id": "9PKZN9K2HXJ9",
+      "name": "Populous™: The Beginning",
+      "year": 1998,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer"
+      ],
+      "game_style": [
+        "Fantasy"
+      ]
+    },
+    {
+      "product_id": "9P45GGDTFNSM",
+      "name": "PowerWash Simulator 2",
+      "year": 2025,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op",
+        "Split-Screen"
+      ],
+      "game_style": [
+        "Sandbox"
+      ]
+    },
+    {
+      "product_id": "BQMVWCMB8P59",
+      "name": "Prey",
+      "year": 2017,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi",
+        "Horror",
+        "Survival",
+        "Stealth"
+      ]
+    },
+    {
+      "product_id": "9P4LSLG7B8CT",
+      "name": "Prince of Persia The Lost Crown",
+      "year": 2024,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy"
+      ]
+    },
+    {
+      "product_id": "C5HHPG1TXDNG",
+      "name": "Psychonauts",
+      "year": 2005,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Comedy"
+      ]
+    },
+    {
+      "product_id": "9NBR2VXT87SJ",
+      "name": "Psychonauts 2",
+      "year": 2021,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Comedy"
+      ]
+    },
+    {
+      "product_id": "9P1Z43KRNQD4",
+      "name": "Quake",
+      "year": 2021,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "product_id": "9P7L9H478GGV",
+      "name": "Quake II",
+      "year": 2023,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi",
+        "Horror"
+      ]
+    },
+    {
+      "product_id": "BPNDKQN84N6L",
+      "name": "Quantum Break",
+      "year": 2016,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "product_id": "9P9446P7D9TZ",
+      "name": "Quarantine Zone: The Last Check",
+      "year": 2026,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi",
+        "Sandbox"
+      ]
+    },
+    {
+      "product_id": "BXZ0JDCPRV6C",
+      "name": "Rabbids Invasion : The Interactive TV Show",
+      "year": 2014,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer"
+      ],
+      "game_style": [
+        "Action",
+        "Comedy",
+        "Kids"
+      ]
+    },
+    {
+      "product_id": "BR27BSZ2M3SR",
+      "name": "RAGE",
+      "year": 2011,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi",
+        "Open World"
+      ]
+    },
+    {
+      "product_id": "C2DCJ95ZXBMS",
+      "name": "RAGE 2",
+      "year": 2019,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi",
+        "Survival",
+        "Stealth",
+        "Open World"
+      ]
+    },
+    {
+      "product_id": "C22T53SQ7FLM",
+      "name": "Rare Replay",
+      "year": 2015,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi",
+        "Comedy"
+      ]
+    },
+    {
+      "product_id": "9NQ4M2DG11L0",
+      "name": "RAYMAN LEGENDS",
+      "year": 2013,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Comedy"
+      ]
+    },
+    {
+      "product_id": "9NBLGGH1Z6FQ",
+      "name": "ReCore",
+      "year": 2016,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "product_id": "9P8JRMWRQP4H",
+      "name": "Redfall",
+      "year": 2023,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy",
+        "Open World"
+      ]
+    },
+    {
+      "product_id": "9PPP5344B3LS",
+      "name": "Relooted",
+      "year": 2026,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action"
+      ]
+    },
+    {
+      "product_id": "9N5K7HWXL4Q6",
+      "name": "REMATCH",
+      "year": 2025,
+      "game_modes": [
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action"
+      ]
+    },
+    {
+      "product_id": "9NV3L234VGXD",
+      "name": "REPLACED",
+      "year": 2026,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "product_id": "BWMH951M3G3P",
+      "name": "RESIDENT EVIL 2",
+      "year": 2019,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Horror",
+        "Survival"
+      ]
+    },
+    {
+      "product_id": "BVFDTJ1XF6CS",
+      "name": "RESIDENT EVIL 7 biohazard",
+      "year": 2017,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Horror",
+        "Survival"
+      ]
+    },
+    {
+      "product_id": "9N2S04LGXXH4",
+      "name": "Resident Evil Village",
+      "year": 2021,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Horror",
+        "Survival",
+        "Stealth"
+      ]
+    },
+    {
+      "product_id": "9PPBNCXP0096",
+      "name": "Resonance: A Plague Tale Legacy",
+      "year": 2026,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Historical",
+        "Drama"
+      ]
+    },
+    {
+      "product_id": "9P1RPXHWZ1C7",
+      "name": "Riders Republic™",
+      "year": 2021,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Open World"
+      ]
+    },
+    {
+      "product_id": "BTDRTXBKDBRR",
+      "name": "Risk: Urban Assault",
+      "year": 2016,
+      "game_modes": [
+        "Multiplayer"
+      ],
+      "game_style": [
+        "Warfare"
+      ]
+    },
+    {
+      "product_id": "9N4J937WLFPZ",
+      "name": "RoadCraft",
+      "year": 2025,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Sandbox"
+      ]
+    },
+    {
+      "product_id": "9PKF2LDFPXTN",
+      "name": "RoboCop: Rogue City",
+      "year": 2023,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi",
+        "Comedy"
+      ]
+    },
+    {
+      "product_id": "9P47S7NJGWZL",
+      "name": "Roboquest",
+      "year": 2023,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action"
+      ]
+    },
+    {
+      "product_id": "9PCJT6TLCGGV",
+      "name": "ROUTINE",
+      "year": 2025,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi",
+        "Horror",
+        "Survival"
+      ]
+    },
+    {
+      "product_id": "9P402RWR63H4",
+      "name": "RuneScape: Dragonwilds",
+      "year": 2026,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy",
+        "Survival"
+      ]
+    },
+    {
+      "product_id": "BQ4M1XWXFKHB",
+      "name": "ScreamRide",
+      "year": 2015,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Sandbox"
+      ]
+    },
+    {
+      "product_id": "C4060P46HH4D",
+      "name": "Sea of Solitude",
+      "year": 2019,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy",
+        "Drama"
+      ]
+    },
+    {
+      "product_id": "9N0WDPMXNHWN",
+      "name": "Shift At Midnight",
+      "year": 2026,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Horror"
+      ]
+    },
+    {
+      "product_id": "9NFZSND3LPPN",
+      "name": "SimCity 2000™ Special Edition",
+      "year": 1995,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Business",
+        "Sandbox"
+      ]
+    },
+    {
+      "product_id": "9NGDQGHWZX13",
+      "name": "SimCity™ 4 Deluxe Edition",
+      "year": 2003,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer"
+      ],
+      "game_style": [
+        "Business",
+        "Sandbox"
+      ]
+    },
+    {
+      "product_id": "BXF9VWKCD6QW",
+      "name": "Skull and Bones",
+      "year": 2024,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Open World",
+        "Warfare"
+      ]
+    },
+    {
+      "product_id": "9N9C1TB18R3B",
+      "name": "Sledding Game",
       "game_modes": [
         "Single-Player",
         "Multiplayer",
@@ -200,17 +4098,1580 @@
       ]
     },
     {
-      "name": "Forever Ago",
+      "product_id": "9NV8BWGH15GN",
+      "name": "Sniper Ghost Warrior Contracts 2",
+      "year": 2021,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Stealth",
+        "Warfare"
+      ]
+    },
+    {
+      "product_id": "9N8BRH7PGJMJ",
+      "name": "Solarpunk",
       "year": 2026,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Survival",
+        "Sandbox"
+      ]
+    },
+    {
+      "product_id": "9NJCVGS6T30K",
+      "name": "South of Midnight",
+      "year": 2025,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy"
+      ]
+    },
+    {
+      "product_id": "9NQ26CN8MZ1R",
+      "name": "South Park: The Stick of Truth",
+      "year": 2014,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy",
+        "Comedy",
+        "Open World"
+      ]
+    },
+    {
+      "product_id": "9PPKR9N31BW6",
+      "name": "SpeedRunners 2: King of Speed",
+      "year": 2026,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op",
+        "Split-Screen"
+      ],
+      "game_style": [
+        "Action"
+      ]
+    },
+    {
+      "product_id": "9NMF3KXT4P4G",
+      "name": "SpongeBob SquarePants™: The Patrick Star Game",
+      "year": 2024,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Kids"
+      ]
+    },
+    {
+      "product_id": "9P6ZKL905TMT",
+      "name": "SPORE™",
+      "year": 2008,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi",
+        "Comedy",
+        "Open World",
+        "4X"
+      ]
+    },
+    {
+      "product_id": "BWHFZNSL0PB5",
+      "name": "Spyro™ Reignited Trilogy",
+      "year": 2018,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy"
+      ]
+    },
+    {
+      "product_id": "BWK0Q0RQMH7V",
+      "name": "SSX",
+      "year": 2012,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Split-Screen"
+      ],
+      "game_style": [
+        "Action"
+      ]
+    },
+    {
+      "product_id": "C042M8GWKS34",
+      "name": "Stacking",
+      "year": 2011,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Historical",
+        "Comedy"
+      ]
+    },
+    {
+      "product_id": "C2CSDTSCBZ0C",
+      "name": "STAR WARS Jedi: Fallen Order™",
+      "year": 2019,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "product_id": "9PGC82V0DXFS",
+      "name": "STAR WARS Jedi: Survivor™",
+      "year": 2023,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "product_id": "9NLHVWSFB0FC",
+      "name": "Star Wars Outlaws",
+      "year": 2024,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi",
+        "Open World"
+      ]
+    },
+    {
+      "product_id": "BRXTM276DLPR",
+      "name": "STAR WARS™ Battlefront™",
+      "year": 2015,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi",
+        "Warfare"
+      ]
+    },
+    {
+      "product_id": "C0GWTPD0S8S1",
+      "name": "STAR WARS™ Battlefront™ II",
+      "year": 2017,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy",
+        "Sci-Fi",
+        "Warfare"
+      ]
+    },
+    {
+      "product_id": "BV9CWVQWNS4P",
+      "name": "STAR WARS™: Squadrons",
+      "year": 2020,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi",
+        "Warfare"
+      ]
+    },
+    {
+      "product_id": "9N2GWLMCHJTN",
+      "name": "StarCraft® Remastered",
+      "year": 2017,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer"
+      ],
+      "game_style": [
+        "Sci-Fi"
+      ]
+    },
+    {
+      "product_id": "C3D891Z6TNQM",
+      "name": "Stardew Valley",
+      "year": 2016,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op",
+        "Split-Screen"
+      ],
+      "game_style": [
+        "Fantasy",
+        "Business",
+        "Sandbox",
+        "Romance"
+      ]
+    },
+    {
+      "product_id": "9NCJSXWZTP88",
+      "name": "Starfield",
+      "year": 2023,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi",
+        "Sandbox",
+        "Open World"
+      ]
+    },
+    {
+      "product_id": "BT3KQ8HLLZ6K",
+      "name": "Starlink: Battle for Atlas™",
+      "year": 2018,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op",
+        "Split-Screen"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "product_id": "9P86LLDCL5CC",
+      "name": "Starsand Island",
+      "year": 2026,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer"
+      ],
+      "game_style": [
+        "Sandbox",
+        "Romance"
+      ]
+    },
+    {
+      "product_id": "C350VBGGCL6P",
+      "name": "STEEP",
+      "year": 2016,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Open World"
+      ]
+    },
+    {
+      "product_id": "BRZHFR5XBLQS",
+      "name": "Sunset Overdrive",
+      "year": 2014,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Comedy",
+        "Open World"
+      ]
+    },
+    {
+      "product_id": "9PLMGFWCFZ9G",
+      "name": "Super Lucky's Tale",
+      "year": 2017,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy"
+      ]
+    },
+    {
+      "product_id": "9NJ67TQQ51Z0",
+      "name": "Super Meat Boy 3D",
+      "year": 2026,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action"
+      ]
+    },
+    {
+      "product_id": "9NP6V9LFVJ87",
+      "name": "Super Mega Baseball 3",
+      "year": 2020,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Kids"
+      ]
+    },
+    {
+      "product_id": "9N93V5M3TG4N",
+      "name": "Super Mega Baseball™ 4",
+      "year": 2023,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Kids"
+      ]
+    },
+    {
+      "product_id": "9NRH78B682L8",
+      "name": "SUPERHOT: MIND CONTROL DELETE",
+      "year": 2020,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "product_id": "9NR0GCBSLDW4",
+      "name": "Supermarket Simulator",
+      "year": 2025,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Business"
+      ]
+    },
+    {
+      "product_id": "9NNNMBXFFG4W",
+      "name": "Tales of Kenzera™: ZAU",
+      "year": 2024,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy"
+      ]
+    },
+    {
+      "product_id": "9P43RGDPJ62T",
+      "name": "Tamashika",
+      "year": 2026,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action"
+      ]
+    },
+    {
+      "product_id": "9NRBW3FJSJWT",
+      "name": "TANUKI: Pon's Summer",
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Open World"
+      ]
+    },
+    {
+      "product_id": "9P9GX5D8H9DW",
+      "name": "TCG Card Shop Simulator",
+      "year": 2026,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Business"
+      ]
+    },
+    {
+      "product_id": "9P6X0VL8BXZF",
+      "name": "Tempopo",
+      "year": 2025,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Kids"
+      ]
+    },
+    {
+      "product_id": "9NG66K0Z31LH",
+      "name": "TerraTech Legion",
+      "year": 2026,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action"
+      ]
+    },
+    {
+      "product_id": "9PKFL1XJT73S",
+      "name": "Terrible Lizards",
+      "year": 2026,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Horror"
+      ]
+    },
+    {
+      "product_id": "9N0P25WJHM8C",
+      "name": "The Alters",
+      "year": 2025,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Sci-Fi",
+        "Survival"
+      ]
+    },
+    {
+      "product_id": "C2B4T86TXLRS",
+      "name": "The Bard's Tale IV: Director's Cut",
+      "year": 2019,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Fantasy"
+      ]
+    },
+    {
+      "product_id": "BTBWBGKPKS97",
+      "name": "The Cave",
+      "year": 2013,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy",
+        "Comedy"
+      ]
+    },
+    {
+      "product_id": "BV05F8VT7JJ4",
+      "name": "The Crew® 2",
+      "year": 2018,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op",
+        "MMO"
+      ],
+      "game_style": [
+        "Action",
+        "Open World"
+      ]
+    },
+    {
+      "product_id": "9NQR437K7PQH",
+      "name": "The Elder Scrolls IV: Oblivion Remastered",
+      "year": 2025,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy",
+        "Sandbox",
+        "Open World"
+      ]
+    },
+    {
+      "product_id": "BQ1W1T1FC14W",
+      "name": "The Elder Scrolls V: Skyrim Special Edition",
+      "year": 2016,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy",
+        "Historical",
+        "Sandbox",
+        "Open World"
+      ]
+    },
+    {
+      "product_id": "C2M8HBNVPT1T",
+      "name": "The Evil Within",
+      "year": 2014,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Horror",
+        "Survival",
+        "Stealth"
+      ]
+    },
+    {
+      "product_id": "C40860J5R2MP",
+      "name": "The Evil Within® 2",
+      "year": 2017,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Horror",
+        "Survival",
+        "Stealth"
+      ]
+    },
+    {
+      "product_id": "9PGD71CMDS0Z",
+      "name": "THE FINALS",
+      "year": 2023,
+      "game_modes": [
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action"
+      ]
+    },
+    {
+      "product_id": "9P8FBXKMCLWC",
+      "name": "The First Descendant",
+      "year": 2024,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "product_id": "9NH5JM5SM6Z9",
+      "name": "The Grinch 2: Saving Christmas",
+      "year": 2026,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Kids"
+      ]
+    },
+    {
+      "product_id": "9P008L2LS87F",
+      "name": "The Gunk",
+      "year": 2021,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action"
+      ]
+    },
+    {
+      "product_id": "C41ZDFQ82M1G",
+      "name": "The Long Dark",
+      "year": 2017,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Survival",
+        "Sandbox",
+        "Open World"
+      ]
+    },
+    {
+      "product_id": "BVTKN6CQ8W5F",
+      "name": "The Outer Worlds",
+      "year": 2019,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi",
+        "Open World"
+      ]
+    },
+    {
+      "product_id": "9P8RMKXRML7D",
+      "name": "The Outer Worlds 2",
+      "year": 2025,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "product_id": "9NM50L0DXX1W",
+      "name": "The Outer Worlds: Spacer's Choice Edition",
+      "year": 2023,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi",
+        "Open World"
+      ]
+    },
+    {
+      "product_id": "9NR13RF1V2WV",
+      "name": "The Outlast Trials",
+      "year": 2024,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Horror",
+        "Survival"
+      ]
+    },
+    {
+      "product_id": "9MVJTC8JZ348",
+      "name": "The Precinct",
+      "year": 2025,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Sandbox",
+        "Open World"
+      ]
+    },
+    {
+      "product_id": "9P7M1VCXKQVD",
+      "name": "The Rogue Prince of Persia™",
+      "year": 2025,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy",
+        "Historical"
+      ]
+    },
+    {
+      "product_id": "9PMVJR05PFJW",
+      "name": "The Saboteur™",
+      "year": 2009,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Historical",
+        "Stealth",
+        "Sandbox",
+        "Open World",
+        "Warfare"
+      ]
+    },
+    {
+      "product_id": "9N10HHMXFFC5",
+      "name": "The Settlers: New Allies",
+      "year": 2023,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Historical"
+      ]
+    },
+    {
+      "product_id": "9N613NPQ9JJH",
+      "name": "The Sims™ 2 Legacy Collection",
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Fantasy",
+        "Comedy",
+        "Sandbox",
+        "Romance"
+      ]
+    },
+    {
+      "product_id": "9PDZ14P56XRD",
+      "name": "The Sims™ Legacy Collection",
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Fantasy",
+        "Comedy",
+        "Sandbox",
+        "Romance"
+      ]
+    },
+    {
+      "product_id": "9MZZZCHZ26NK",
+      "name": "The Thaumaturge",
+      "year": 2024,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Fantasy",
+        "Mystery"
+      ]
+    },
+    {
+      "product_id": "BXBJQ1932138",
+      "name": "theHunter: Call of the Wild™",
+      "year": 2017,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Open World"
+      ]
+    },
+    {
+      "product_id": "C0X2HNVH08FB",
+      "name": "Titanfall® 2",
+      "year": 2016,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "product_id": "9NM6NMBJ7ZK4",
+      "name": "to a T",
+      "year": 2025,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Comedy"
+      ]
+    },
+    {
+      "product_id": "9PKJ0532DTCW",
+      "name": "Tom Clancy's Ghost Recon® Breakpoint",
+      "year": 2019,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Stealth",
+        "Open World",
+        "Warfare"
+      ]
+    },
+    {
+      "product_id": "9NDJPHS21XXG",
+      "name": "Tom Clancy's The Division",
+      "year": 2016,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op",
+        "MMO"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi",
+        "Survival",
+        "Sandbox",
+        "Open World",
+        "Warfare"
+      ]
+    },
+    {
+      "product_id": "9P85NL6T3DHP",
+      "name": "Tom Clancy’s Ghost Recon Wildlands",
+      "year": 2017,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Stealth",
+        "Open World"
+      ]
+    },
+    {
+      "product_id": "BXRB4ZH2GJHK",
+      "name": "Tom Clancy’s Rainbow Six® Extraction",
+      "year": 2022,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Warfare"
+      ]
+    },
+    {
+      "product_id": "BVQ3V30ZXVT5",
+      "name": "Tom Clancy’s The Division 2",
+      "year": 2019,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op",
+        "MMO"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi",
+        "Open World"
+      ]
+    },
+    {
+      "product_id": "BQND4NQXFFV2",
+      "name": "Torment: Tides of Numenera",
+      "year": 2017,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Fantasy",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "product_id": "9N2SB04LKPFP",
+      "name": "Trackmania Turbo",
+      "year": 2016,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op",
+        "Split-Screen",
+        "MMO"
+      ],
+      "game_style": [
+        "Action",
+        "Sandbox",
+        "Open World"
+      ]
+    },
+    {
+      "product_id": "9NSFGM8J6MBJ",
+      "name": "Trailmakers",
+      "year": 2019,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Sandbox"
+      ]
+    },
+    {
+      "product_id": "9NKDZ44LZR2R",
+      "name": "Transference",
+      "year": 2018,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Horror",
+        "Thriller"
+      ]
+    },
+    {
+      "product_id": "9NCDMPCPDTQF",
+      "name": "Trepang2",
+      "year": 2023,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi",
+        "Horror"
+      ]
+    },
+    {
+      "product_id": "BVCRSR6XSDW5",
+      "name": "Trials Fusion",
+      "year": 2014,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer"
+      ],
+      "game_style": [
+        "Non-Fiction"
+      ]
+    },
+    {
+      "product_id": "BPPR6D5C2GLF",
+      "name": "Trials of the Blood Dragon",
+      "year": 2016,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy",
+        "Comedy",
+        "Sandbox"
+      ]
+    },
+    {
+      "product_id": "9N3F9256SF8K",
+      "name": "Trials Rising",
+      "year": 2019,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action"
+      ]
+    },
+    {
+      "product_id": "9NLRT31Z4RWM",
+      "name": "TUNIC",
+      "year": 2022,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy"
+      ]
+    },
+    {
+      "product_id": "9P1H8K2V0NNP",
+      "name": "Ultimate Sheep Raccoon",
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Party"
+      ]
+    },
+    {
+      "product_id": "9NQ6Z171XZX8",
+      "name": "Undisputed",
+      "year": 2024,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer"
+      ],
+      "game_style": [
+        "Action",
+        "Non-Fiction"
+      ]
+    },
+    {
+      "product_id": "BNSDHDK45KBR",
+      "name": "UNO™",
+      "year": 2016,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Kids",
+        "Party"
+      ]
+    },
+    {
+      "product_id": "C11KKHB5H7QJ",
+      "name": "Unravel",
+      "year": 2016,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy",
+        "Kids"
+      ]
+    },
+    {
+      "product_id": "C4VKLMG1HLZW",
+      "name": "Unravel Two",
+      "year": 2018,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy",
+        "Kids"
+      ]
+    },
+    {
+      "product_id": "C0X15TR4NP0B",
+      "name": "Valiant Hearts: The Great War",
+      "year": 2014,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Historical",
+        "Educational",
+        "Warfare"
+      ]
+    },
+    {
+      "product_id": "9P861V1542BL",
+      "name": "Valor Mortis",
+      "year": 2026,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy",
+        "Horror"
+      ]
+    },
+    {
+      "product_id": "9NMPVJ7TCFD0",
+      "name": "Vampire Crawlers: The Turbo Wildcard from Vampire Survivors",
+      "year": 2026,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy"
+      ]
+    },
+    {
+      "product_id": "9PD5BM2Z8C4L",
+      "name": "Vampire Survivors",
+      "year": 2022,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op",
+        "Split-Screen"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy",
+        "Survival"
+      ]
+    },
+    {
+      "product_id": "9NSM674QVLBS",
+      "name": "Virtua Fighter 5 R.E.V.O. World Stage",
+      "year": 2025,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer"
+      ],
+      "game_style": [
+        "Action"
+      ]
+    },
+    {
+      "product_id": "9NJ5WV40PD08",
+      "name": "Visions of Mana",
+      "year": 2024,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy"
+      ]
+    },
+    {
+      "product_id": "9N9K5QP9G3GL",
+      "name": "VOID/BREAKER",
+      "year": 2026,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Stealth"
+      ]
+    },
+    {
+      "product_id": "9NQMVR9WL9FW",
+      "name": "Voidtrain",
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Survival",
+        "Open World"
+      ]
+    },
+    {
+      "product_id": "9PK7TLLPD7GV",
+      "name": "Warcraft® I: Remastered",
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Fantasy"
+      ]
+    },
+    {
+      "product_id": "9NM7J25GMDHP",
+      "name": "Warcraft® II: Remastered",
+      "game_style": [
+        "Fantasy"
+      ]
+    },
+    {
+      "product_id": "9NWB9PL1L2PQ",
+      "name": "Warcraft® III: Reforged",
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer"
+      ],
+      "game_style": [
+        "Fantasy",
+        "Warfare"
+      ]
+    },
+    {
+      "product_id": "9P30BFHZ1BKN",
+      "name": "Warhammer 40,000: Rogue Trader",
+      "year": 2023,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi",
+        "Warfare"
+      ]
+    },
+    {
+      "product_id": "9MZZWGTF7V65",
+      "name": "Warhammer Survivors",
+      "year": 2026,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action"
+      ]
+    },
+    {
+      "product_id": "BXZWT67JBZJH",
+      "name": "Warhammer: Vermintide 2",
+      "year": 2018,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action"
+      ]
+    },
+    {
+      "product_id": "C521HDXRTS7F",
+      "name": "Wasteland 2: Director's Cut",
+      "year": 2015,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Sci-Fi"
+      ]
+    },
+    {
+      "product_id": "BQ9T0JF0D3L4",
+      "name": "Wasteland 3",
+      "year": 2020,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi",
+        "Survival"
+      ]
+    },
+    {
+      "product_id": "9NGH1FK0RJGL",
+      "name": "Wasteland Remastered",
+      "year": 2020,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Sci-Fi"
+      ]
+    },
+    {
+      "product_id": "C1WRX8ZD77M9",
+      "name": "Watch Dogs®: Legion",
+      "year": 2020,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi",
+        "Stealth",
+        "Open World"
+      ]
+    },
+    {
+      "product_id": "C4DMGRPNSHXG",
+      "name": "WATCH_DOGS™",
+      "year": 2014,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi",
+        "Stealth",
+        "Sandbox",
+        "Open World"
+      ]
+    },
+    {
+      "product_id": "BPR2TBS2KMQJ",
+      "name": "We Happy Few",
+      "year": 2018,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy",
+        "Horror",
+        "Survival",
+        "Historical",
+        "Stealth",
+        "Open World"
+      ]
+    },
+    {
+      "product_id": "9PLH7R84GJWP",
+      "name": "Well Dweller",
+      "year": 2026,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy",
+        "Horror"
+      ]
+    },
+    {
+      "product_id": "BR76VBTV0NK0",
+      "name": "Wheel Of Fortune®",
+      "year": 2017,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer"
+      ],
+      "game_style": [
+        "Kids",
+        "Party"
+      ]
+    },
+    {
+      "product_id": "9NGCFDHR2MV3",
+      "name": "Wheel World",
+      "year": 2025,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Open World"
+      ]
+    },
+    {
+      "product_id": "9NFT3TR6MN9W",
+      "name": "WILD HEARTS™",
+      "year": 2023,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action"
+      ]
+    },
+    {
+      "product_id": "9N9X9PC8V9CP",
+      "name": "Wo Long: Fallen Dynasty",
+      "year": 2023,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy"
+      ]
+    },
+    {
+      "product_id": "BT9FFLG51VVG",
+      "name": "Wolfenstein: The New Order",
+      "year": 2014,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy",
+        "Sci-Fi",
+        "Historical",
+        "Stealth",
+        "Warfare"
+      ]
+    },
+    {
+      "product_id": "BPV4GXTDCNSH",
+      "name": "Wolfenstein: The Old Blood",
+      "year": 2015,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy",
+        "Sci-Fi",
+        "Horror",
+        "Historical",
+        "Stealth"
+      ]
+    },
+    {
+      "product_id": "C421ZX7RCG0W",
+      "name": "Wolfenstein: Youngblood",
+      "year": 2019,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "product_id": "C4LLMHFQ1BXQ",
+      "name": "Wolfenstein® II: The New Colossus™",
+      "year": 2017,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy",
+        "Sci-Fi",
+        "Historical"
+      ]
+    },
+    {
+      "product_id": "9N11JM7F5CXK",
+      "name": "World of Tanks: HEAT",
+      "year": 2026,
+      "game_modes": [
+        "Multiplayer",
+        "MMO"
+      ],
+      "game_style": [
+        "Action"
+      ]
+    },
+    {
+      "product_id": "C1ZT6N30L1WH",
+      "name": "World of Warships: Legends",
+      "year": 2019,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op",
+        "MMO"
+      ],
+      "game_style": [
+        "Action",
+        "Warfare"
+      ]
+    },
+    {
+      "product_id": "9NPRHD8GQKQS",
+      "name": "WUCHANG: Fallen Feathers",
+      "year": 2025,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy",
+        "Open World",
+        "Mystery"
+      ]
+    },
+    {
+      "product_id": "BR03N9C6Z9G6",
+      "name": "ZOMBI",
+      "year": 2015,
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Action",
+        "Horror",
+        "Survival"
+      ]
+    },
+    {
+      "product_id": "9PLSCHRN5715",
+      "name": "Zombie Army 4: Dead War",
+      "year": 2020,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Action",
+        "Fantasy",
+        "Horror"
+      ]
+    },
+    {
+      "product_id": "9PJ06TZX4NMH",
+      "name": "Zoo Tycoon: Ultimate Animal Collection",
+      "year": 2017,
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Co-Op"
+      ],
+      "game_style": [
+        "Sandbox",
+        "Kids"
+      ]
+    },
+    {
+      "name": "Barbie: Horse Trails",
+      "year": 2025,
       "game_modes": [
         "Single player"
       ]
     },
     {
-      "name": "Frog Sqwad",
-      "year": 2026,
+      "name": "Buckshot Roulette",
+      "year": 2023,
       "game_modes": [
-        "Co-op",
+        "Single player",
         "Multiplayer"
       ]
     },
@@ -229,15 +5690,6 @@
       ]
     },
     {
-      "name": "Plants vs. Zombies: Replanted",
-      "year": 2025,
-      "game_modes": [
-        "Single player",
-        "Local co-op",
-        "Local multiplayer"
-      ]
-    },
-    {
       "name": "Schedule I",
       "year": 2025,
       "game_modes": [
@@ -247,50 +5699,10 @@
       ]
     },
     {
-      "name": "Star Wars Outlaws",
-      "year": 2024,
-      "game_modes": [
-        "Single player"
-      ]
-    },
-    {
-      "name": "The Grinch 2: Saving Christmas",
-      "year": 2026,
-      "game_modes": [
-        "Single-Player",
-        "Co-Op"
-      ],
-      "game_style": [
-        "Fantasy",
-        "Comedy",
-        "Kids"
-      ]
-    },
-    {
-      "name": "The Precinct",
-      "year": 2025,
-      "game_modes": [
-        "Single-Player"
-      ],
-      "game_style": [
-        "Action",
-        "Open World",
-        "Mystery",
-        "Historical"
-      ]
-    },
-    {
       "name": "There Are No Ghosts at the Grand",
       "year": 2026,
       "game_modes": [
         "Single-Player"
-      ]
-    },
-    {
-      "name": "Valor Mortis",
-      "year": 2026,
-      "game_modes": [
-        "Single player"
       ]
     }
   ]
