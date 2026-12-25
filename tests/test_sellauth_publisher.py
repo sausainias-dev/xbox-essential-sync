@@ -59,11 +59,21 @@ class SellAuthPublisherTests(unittest.TestCase):
     def test_sellauth_cli_guard_fails_before_deletion_and_uploads_binary_safely(self):
         with tempfile.TemporaryDirectory() as temp:
             path = Path(temp) / "sync-theme.js"
-            path.write_text(PATCH_CLI.OLD + "\n" + PATCH_CLI.UPLOAD_OLD, encoding="utf-8")
+            path.write_text(
+                PATCH_CLI.OLD + "\n" + PATCH_CLI.UPLOAD_OLD + "\n" + PATCH_CLI.DELETE_OLD,
+                encoding="utf-8",
+            )
             PATCH_CLI.patch_cli(path)
             patched = path.read_text(encoding="utf-8")
-            self.assertIn("remote SellAuth file is missing locally", patched)
-            self.assertNotIn("deletes.push(file)", patched)
+            self.assertIn("not on the audited delete allowlist", patched)
+            self.assertIn("allowedDeletes", patched)
+            self.assertIn("deletes.push(file)", patched)
+            self.assertIn("uploadPriority", patched)
+            self.assertIn("assets/xbox-essential.json", patched)
+            self.assertIn("xbox-catalogue-shard-", patched)
+            self.assertIn("runtimeUploads", patched)
+            self.assertIn("dataUploads", patched)
+            self.assertIn("api.deleteFile(themeId, folderName, fileName)", patched)
             self.assertIn("isBinaryAsset", patched)
             self.assertIn("api.uploadFile(themeId, folderName, fullPath)", patched)
             self.assertIn("api.updateFile(themeId, folderName, fileName, content)", patched)
@@ -229,9 +239,73 @@ class SellAuthPublisherTests(unittest.TestCase):
 
 
 
-    def test_retired_theme_database_assets_are_compacted_not_deleted(self):
+    def test_localized_description_migration_removes_js_preloads_only_after_json_validation(self):
         with tempfile.TemporaryDirectory() as temp:
-            assets = Path(temp)
+            theme = Path(temp)
+            assets = theme / "assets"
+            layouts = theme / "layouts"
+            assets.mkdir()
+            layouts.mkdir()
+            template = """  const localizedMapUrls = {
+    'xbox-game-pass-ultimate-spiele': "{{ 'xbox-game-pass-ultimate-de-descriptions.js' | assetUrl }}",
+    'jeux-xbox-game-pass-ultimate': "{{ 'xbox-game-pass-ultimate-fr-descriptions.js' | assetUrl }}",
+    'juegos-xbox-game-pass-ultimate': "{{ 'xbox-game-pass-ultimate-es-descriptions.js' | assetUrl }}"
+  };
+  const coreUrl = "{{ 'xbox-catalogue-core.js' | assetUrl }}";
+  const localizedMapUrl = localizedMapUrls[path];
+  if (!localizedMapUrl) return;
+  const mapScript = document.createElement('script');
+  mapScript.src = localizedMapUrl;
+  mapScript.onload = loadCore;
+  mapScript.onerror = loadCore;
+  document.head.appendChild(mapScript);
+})();"""
+            master = layouts / "master.njk"
+            master.write_text(template, encoding="utf-8")
+            (assets / "xbox-catalogue-core.js").write_text(
+                "const maps = ['xbox-game-pass-ultimate-de-descriptions.json', "
+                "'xbox-game-pass-ultimate-fr-descriptions.json', "
+                "'xbox-game-pass-ultimate-es-descriptions.json']; "
+                "const cache = '?v=20261224-phase1-localized-maps-v1';",
+                encoding="utf-8",
+            )
+            for lang in ("de", "fr", "es"):
+                (assets / f"xbox-game-pass-ultimate-{lang}-descriptions.js").write_text(
+                    "window.subliGameDescriptionMaps = {};", encoding="utf-8"
+                )
+                (assets / f"xbox-game-pass-ultimate-{lang}-descriptions.json").write_text(
+                    json.dumps({"games": {"Example": {"description": f"{lang} description"}}}),
+                    encoding="utf-8",
+                )
+
+            migration = PREPARE.patch_localized_description_preload(theme)
+            validation = PREPARE.validate_localized_description_migration(theme, assets, migration)
+            self.assertTrue(validation["valid"])
+            self.assertEqual(validation["legacy_js_references"], 0)
+            PREPARE.version_asset_references(theme)
+            core_after_versioning = (assets / "xbox-catalogue-core.js").read_text(encoding="utf-8")
+            locale_hashes = [
+                hashlib.sha256((assets / f"xbox-game-pass-ultimate-{lang}-descriptions.json").read_bytes()).hexdigest()[:16]
+                for lang in ("de", "fr", "es")
+            ]
+            expected_locale_version = hashlib.sha256("".join(locale_hashes).encode("ascii")).hexdigest()[:16]
+            self.assertIn(expected_locale_version, core_after_versioning)
+            self.assertNotIn("20261224-phase1-localized-maps-v1", core_after_versioning)
+            PREPARE.validate_retired_theme_assets_unreferenced(theme)
+            removed = PREPARE.remove_retired_theme_assets(assets)
+            self.assertEqual(removed["removed_files"], 3)
+            for lang in ("de", "fr", "es"):
+                self.assertFalse((assets / f"xbox-game-pass-ultimate-{lang}-descriptions.js").exists())
+                self.assertTrue((assets / f"xbox-game-pass-ultimate-{lang}-descriptions.json").is_file())
+            migrated_template = master.read_text(encoding="utf-8")
+            self.assertIn("SUBLI_LOCALIZED_JSON_MAPS_V1", migrated_template)
+            self.assertNotIn("localizedMapUrls", migrated_template)
+
+    def test_retired_theme_database_assets_are_removed_not_backed_up(self):
+        with tempfile.TemporaryDirectory() as temp:
+            theme = Path(temp)
+            assets = theme / "assets"
+            assets.mkdir()
             originals = {}
             for filename in PREPARE.RETIRED_THEME_ASSETS:
                 if filename.endswith(".js"):
@@ -245,26 +319,19 @@ class SellAuthPublisherTests(unittest.TestCase):
                 (assets / filename).write_bytes(raw)
                 originals[filename] = len(raw)
 
-            result = PREPARE.compact_retired_theme_assets(assets)
+            PREPARE.validate_retired_theme_assets_unreferenced(theme)
+            result = PREPARE.remove_retired_theme_assets(assets)
 
-            self.assertEqual(result["updated_files"], len(originals))
-            self.assertEqual(result["deletions"], 0)
-            self.assertGreater(result["bytes_saved"], 5_000)
+            self.assertEqual(result["removed_files"], len(originals))
+            self.assertEqual(result["deletions"], len(originals))
+            self.assertEqual(result["bytes_saved"], sum(originals.values()))
             for filename in originals:
-                retired_path = assets / filename
-                self.assertTrue(retired_path.is_file(), filename)
-                if filename.endswith(".js"):
-                    retired = retired_path.read_text(encoding="utf-8")
-                    self.assertIn("SUBLI_RETIRED_LOCALIZED_MAP_V1", retired)
-                    self.assertIn("Canonical replacement:", retired)
-                else:
-                    tombstone = json.loads(retired_path.read_text(encoding="utf-8"))
-                    self.assertIs(tombstone["retired"], True)
-                    self.assertIn("replacement_asset", tombstone)
-                self.assertLess(retired_path.stat().st_size, 500)
-            second = PREPARE.compact_retired_theme_assets(assets)
-            self.assertEqual(second["updated_files"], 0)
+                self.assertFalse((assets / filename).exists(), filename)
+
+            second = PREPARE.remove_retired_theme_assets(assets)
+            self.assertEqual(second["removed_files"], 0)
             self.assertEqual(second["deletions"], 0)
+            self.assertEqual(list(theme.rglob("*backup*")), [])
 
     def test_retired_theme_assets_are_not_referenced_by_active_theme_sources(self):
         with tempfile.TemporaryDirectory() as temp:
@@ -399,6 +466,15 @@ class SellAuthPublisherTests(unittest.TestCase):
                 self.assertEqual(len(shard["games"]), descriptor["game_count"])
                 restored.extend(shard["games"])
             self.assertEqual(restored, games)
+            validation = PREPARE.validate_chunked_catalogue_assets(payload, assets, source_sha)
+            self.assertTrue(validation["valid"])
+            self.assertEqual(validation["game_count"], len(games))
+            self.assertEqual(validation["chunk_count"], len(result["chunks"]))
+
+            first_shard = assets / manifest["catalogue_chunks"][0]["file"]
+            first_shard.write_text('{"games":[]}', encoding="utf-8")
+            with self.assertRaisesRegex(RuntimeError, "byte count mismatch|SHA-256 mismatch"):
+                PREPARE.validate_chunked_catalogue_assets(payload, assets, source_sha)
 
     def test_core_catalogue_loader_reassembles_local_shards_and_bumps_cache(self):
         with tempfile.TemporaryDirectory() as temp:
