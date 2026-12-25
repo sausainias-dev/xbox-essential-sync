@@ -66,6 +66,42 @@ class MicrosoftProductionPipelineTests(unittest.TestCase):
         self.assertEqual(catalog["games"][0]["plan_added_dates"], {})
         self.assertEqual(build_added_dates_index(catalog)["games"], {})
 
+    def test_pipeline_validates_related_game_ids_against_microsoft(self):
+        snapshot, previous, _, upcoming = self.fixture()
+        second_product = {
+            "ProductTitle": "Related Game",
+            "ProductDescriptionShort": "Second Microsoft product description",
+            "ProductType": "Game",
+            "AvailablePlatforms": ["XboxSeriesX"],
+            "LocalizedCategories": ["Adventure"],
+            "Image_Poster": {"URL": "https://images.example.test/related.jpg"},
+            "Screenshots": [],
+            "PassMetadataByPassProductId": {},
+        }
+        second_game = {
+            "product_id": "PID-2",
+            "name": "Related Game",
+            "plans": ["ultimate"],
+            "new_plans": [],
+            "leaving_plans": [],
+            "new_plan_order": {},
+            "leaving_plan_order": {},
+        }
+        snapshot["games"].append(second_game)
+        snapshot["products"]["PID-1"]["RelatedProducts"] = [{"ProductId": "PID-2"}]
+        snapshot["products"]["PID-2"] = second_product
+        snapshot["service_counts"]["ultimate"] = 2
+        catalog = build_catalog(snapshot, previous, upcoming)
+
+        result = validate_outputs(snapshot, catalog, upcoming)
+        self.assertEqual(result["game_count"], 2)
+        first = next(row for row in catalog["games"] if row["product_id"] == "PID-1")
+        self.assertEqual(first["related_games"][0]["product_id"], "PID-2")
+
+        first["related_games"][0]["product_id"] = "UNKNOWN"
+        with self.assertRaisesRegex(RuntimeError, "Related-game Product ID"):
+            validate_outputs(snapshot, catalog, upcoming)
+
     def test_pipeline_rejects_mismatched_plan_counts(self):
         snapshot, _, catalog, upcoming = self.fixture()
         catalog["service_counts"]["ultimate"] = 0
