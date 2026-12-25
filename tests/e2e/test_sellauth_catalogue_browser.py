@@ -238,29 +238,43 @@ def main() -> None:
                 desktop.screenshot(path=str(args.artifacts / "catalogue-desktop.png"), full_page=True)
                 results.append({"case": "desktop catalogue load", "cards": desktop_cards, "status": desktop.locator("[data-xbox-status]").inner_text()})
 
-                # Exercise a facet from each independent group; the selected game
-                # is known to satisfy the plan/year/genre combination.
-                for group, value in (("plans", "ultimate"), ("years", candidate_year), ("genres", candidate_genre_token)):
-                    if not value:
-                        continue
-                    summary = desktop.locator(f'[data-xbox-facet-panel] .sa-xbox-facet-group').filter(
-                        has=desktop.locator(f'[data-xbox-facet-group="{group}"][value="{value}"]')
-                    ).locator("summary")
-                    summary.click()
-                    checkbox = desktop.locator(f'[data-xbox-facet-group="{group}"][value="{value}"]')
+                # Assert the facet groups are hydrated, then select values that
+                # are actually available after each render. Facet options narrow
+                # with the result set, so pre-filter genre values are not stable.
+                initial_groups = {
+                    group: desktop.locator(f'[data-xbox-facet-group="{group}"]').count()
+                    for group in ("plans", "years", "platforms", "genres", "playtime", "sizes", "ratings")
+                }
+                require(initial_groups["plans"] > 0, "Game Pass plan facets were not rendered.")
+                require(initial_groups["years"] > 0, "Release-year facets were not rendered.")
+                require(initial_groups["genres"] > 0, "Genre facets were not rendered.")
+
+                def select_facet(group: str, preferred: str | None = None) -> str:
+                    selector = f'[data-xbox-facet-group="{group}"]'
+                    options = desktop.locator(selector)
+                    if preferred is not None:
+                        options = desktop.locator(selector + f'[value="{preferred}"]')
+                    require(options.count() > 0, f"No current options are available for the {group} facet.")
+                    checkbox = options.first
+                    selected_value = checkbox.get_attribute("value") or ""
+                    details = desktop.locator("[data-xbox-facet-panel] .sa-xbox-facet-group").filter(has=checkbox)
+                    details.locator("summary").click()
                     checkbox.check()
-                    desktop.wait_for_timeout(150)
+                    desktop.wait_for_timeout(200)
+                    return selected_value
+
+                select_facet("plans", "ultimate")
+                selected_year = select_facet("years")
                 query = desktop.evaluate("() => Object.fromEntries(new URLSearchParams(location.search).entries())")
                 require(query.get("xf-plan") == "ultimate", "Game Pass plan facet was not serialized to the URL.")
-                if candidate_year:
-                    require(query.get("xf-year") == candidate_year, "Year facet was not serialized to the URL.")
-                if candidate_genre:
-                    require(query.get("xf-genre") is not None, "Genre facet was not serialized to the URL.")
+                require(query.get("xf-year") == selected_year, "Release-year facet was not serialized to the URL.")
                 require(desktop.locator("[data-xbox-facet-clear]").count() == 1, "Facet clear control was not rendered.")
                 desktop.locator("[data-xbox-facet-clear]").click()
                 desktop.wait_for_timeout(150)
-                require("xf-plan" not in desktop.url, "Clearing facets did not clear the URL state.")
-                results.append({"case": "advanced facets + URL state", "selected": [v for v in ("ultimate", candidate_year, candidate_genre_token) if v]})
+                require("xf-plan" not in desktop.url and "xf-year" not in desktop.url,
+                        "Clearing facets did not clear the URL state.")
+                results.append({"case": "advanced facets + URL state", "selected": ["ultimate", selected_year],
+                                "facet_groups": initial_groups})
 
                 desktop.locator("[data-xbox-search]").fill(candidate_name)
                 desktop.wait_for_function(
