@@ -1434,9 +1434,29 @@ def validate_storefront_catalogue(catalogue: dict) -> dict:
         raise RuntimeError("Storefront plan counts do not match the filtered local game rows.")
     if catalogue.get("game_count_unique") != len(games):
         raise RuntimeError("Storefront unique game count does not match its game rows.")
+
+    dlc_rows = catalogue.get("dlc", [])
+    if not isinstance(dlc_rows, list):
+        raise RuntimeError("Storefront DLC collection must be an array.")
+    seen_dlc_ids = set()
+    for row in dlc_rows:
+        if not isinstance(row, dict) or row.get("entity_type") != "dlc" or row.get("is_dlc") is not True:
+            raise RuntimeError("Storefront DLC contains a non-DLC record.")
+        if str(row.get("product_type") or "").casefold() != "durable":
+            raise RuntimeError(f"Storefront DLC is not a Microsoft Durable product: {row.get('name')!r}")
+        pid = product_id_from_game(row)
+        plans = row.get("plans")
+        if not pid or pid in seen_dlc_ids or pid in ids:
+            raise RuntimeError(f"Storefront DLC has a missing or duplicate product ID: {pid!r}")
+        if not isinstance(plans, list) or not plans or not set(plans).issubset({"essential", "pc", "premium", "ultimate"}):
+            raise RuntimeError(f"Storefront DLC has invalid Game Pass membership: {row.get('name')!r}")
+        seen_dlc_ids.add(pid)
+    if catalogue.get("dlc_count", len(dlc_rows)) != len(dlc_rows):
+        raise RuntimeError("Storefront DLC count does not match the DLC rows.")
     return {
         "storefront_game_count": len(games),
         "storefront_plan_counts": expected_counts,
+        "storefront_dlc_count": len(dlc_rows),
     }
 
 
@@ -1465,17 +1485,49 @@ def validate_local_database(db: dict) -> dict:
         if (record.get("availability") or {}).get("is_current"):
             active += 1
 
+    dlc_product_ids = set()
+    active_dlc = 0
     for key, record in dlc.items():
         if not isinstance(record, dict):
             raise RuntimeError(f"Invalid DLC record: {key}")
-        if record.get("entity_type", "dlc") != "dlc":
+        if record.get("entity_type", "dlc") != "dlc" or record.get("is_game") is True:
             raise RuntimeError(f"Non-DLC record found in DLC collection: {key}")
+        product_ids = record.get("microsoft_product_ids") or []
+        if not isinstance(product_ids, list):
+            raise RuntimeError(f"DLC Microsoft product IDs must be an array: {key}")
+        if len(product_ids) != len(set(str(value).upper() for value in product_ids)):
+            raise RuntimeError(f"DLC contains duplicate Microsoft product IDs: {key}")
+        for raw_pid in product_ids:
+            pid = str(raw_pid).strip().upper()
+            if not pid or pid in ids or pid in dlc_product_ids:
+                raise RuntimeError(f"DLC product ID is missing or duplicated across catalogue entities: {pid!r}")
+            dlc_product_ids.add(pid)
+        availability = record.get("availability") or {}
+        if availability.get("is_current"):
+            active_dlc += 1
+            microsoft = record.get("microsoft")
+            if not isinstance(microsoft, dict) or str(microsoft.get("product_type") or "").casefold() != "durable":
+                raise RuntimeError(f"Active DLC has no validated Microsoft Durable snapshot: {key}")
+            plans = availability.get("plans") or []
+            if not plans or not set(plans).issubset({"essential", "pc", "premium", "ultimate"}):
+                raise RuntimeError(f"Active DLC has invalid Game Pass membership: {key}")
+            parent_key = record.get("base_game_id")
+            if parent_key and parent_key not in games:
+                raise RuntimeError(f"DLC base-game local identity does not exist: {key} -> {parent_key}")
+
+    durable_leftovers = [
+        key for key, row in non_game.items()
+        if isinstance(row, dict) and str(row.get("microsoft_product_type") or "").casefold() == "durable"
+    ]
+    if durable_leftovers:
+        raise RuntimeError("Microsoft Durable products remain in the generic non-game collection.")
 
     return {
         "game_records": len(games),
         "active_game_records": active,
         "retained_unavailable_records": len(games) - active,
         "dlc_records": len(dlc),
+        "active_dlc_records": active_dlc,
         "non_game_product_records": len(non_game),
         "manual_records": len(db.get("manual_records") or {}),
     }
