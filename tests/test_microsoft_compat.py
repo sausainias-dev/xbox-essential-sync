@@ -77,7 +77,7 @@ class MicrosoftCompatTests(unittest.TestCase):
     def test_related_games_are_attached_only_by_explicit_microsoft_product_ids(self):
         game_rows = [
             {
-                "product_id": "GAME1",
+                "product_id": "GAME000001",
                 "name": "Example Game",
                 "plans": ["ultimate"],
                 "new_plans": [],
@@ -86,7 +86,7 @@ class MicrosoftCompatTests(unittest.TestCase):
                 "leaving_plan_order": {},
             },
             {
-                "product_id": "GAME2",
+                "product_id": "GAME000002",
                 "name": "Related Game",
                 "plans": ["ultimate"],
                 "new_plans": [],
@@ -106,24 +106,24 @@ class MicrosoftCompatTests(unittest.TestCase):
             "games": game_rows,
             "gamepass_dlc": [],
             "products": {
-                "GAME1": {
+                "GAME000001": {
                     "ProductTitle": "Example Game",
                     "ProductType": "Game",
-                    "RelatedProducts": [{"ProductId": "GAME2"}],
+                    "RelatedProducts": [{"ProductId": "GAME000002"}],
                 },
-                "GAME2": {
+                "GAME000002": {
                     "ProductTitle": "Related Game",
                     "ProductType": "Game",
                 },
             },
-            "product_to_canonical": {"GAME1": "GAME1", "GAME2": "GAME2"},
+            "product_to_canonical": {"GAME000001": "GAME000001", "GAME000002": "GAME000002"},
         }
 
         catalog = build_catalog(snapshot, {}, {"games": []})
-        game = next(item for item in catalog["games"] if item["product_id"] == "GAME1")
+        game = next(item for item in catalog["games"] if item["product_id"] == "GAME000001")
 
         self.assertEqual(game["related_games"], [{
-            "product_id": "GAME2",
+            "product_id": "GAME000002",
             "name": "Related Game",
             "url": "https://www.xbox.com/en-US/games/store/related-game/GAME2",
         }])
