@@ -507,8 +507,8 @@ def patch_localized_description_preload(theme_dir: Path) -> dict:
     """Use canonical DE/FR/ES JSON maps instead of duplicated preloaded JS maps."""
     marker = "SUBLI_LOCALIZED_JSON_MAPS_V1"
     pattern = re.compile(
-        r"  const localizedMapUrls = \\{[\\s\\S]*?"
-        r"  document\\.head\\.appendChild\\(mapScript\\);\\n\\}\\)\\(\\);"
+        r"  const localizedMapUrls = \{[\\s\S]*?"
+        r"  document\.head\.appendChild\(mapScript\);\n\\}\)\(\);"
     )
     patched_files = []
     for path in theme_dir.rglob("*.njk"):
@@ -525,19 +525,19 @@ def patch_localized_description_preload(theme_dir: Path) -> dict:
                 f"Localized description loader in {path} has no catalogue core URL; refusing to remove JS maps."
             )
         replacement = (
-            "  /* SUBLI_LOCALIZED_JSON_MAPS_V1 */\\n"
-            "  // DE/FR/ES descriptions are fetched from the canonical JSON assets by the core.\\n"
-            "  // This removes older duplicate JS maps while retaining the richer localized text.\\n"
-            "  const coreUrl = " + core_match.group(1) + ";\\n"
-            "  const loadCore = () => {\\n"
-            "    if (window.__subliCatalogueCoreRequested) return;\\n"
-            "    window.__subliCatalogueCoreRequested = true;\\n"
-            "    const script = document.createElement('script');\\n"
-            "    script.src = coreUrl;\\n"
-            "    script.async = false;\\n"
-            "    document.head.appendChild(script);\\n"
-            "  };\\n"
-            "  loadCore();\\n"
+            "  /* SUBLI_LOCALIZED_JSON_MAPS_V1 */\n"
+            "  // DE/FR/ES descriptions are fetched from the canonical JSON assets by the core.\n"
+            "  // This removes older duplicate JS maps while retaining the richer localized text.\n"
+            "  const coreUrl = " + core_match.group(1) + ";\n"
+            "  const loadCore = () => {\n"
+            "    if (window.__subliCatalogueCoreRequested) return;\n"
+            "    window.__subliCatalogueCoreRequested = true;\n"
+            "    const script = document.createElement('script');\n"
+            "    script.src = coreUrl;\n"
+            "    script.async = false;\n"
+            "    document.head.appendChild(script);\n"
+            "  };\n"
+            "  loadCore();\n"
             "})();"
         )
         text = text[:match.start()] + replacement + text[match.end():]
