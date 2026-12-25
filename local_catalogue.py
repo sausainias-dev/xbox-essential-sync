@@ -198,8 +198,11 @@ def bootstrap_database(previous_catalog: dict, db_path: Path | None = None, pers
 
 
 def _find_legacy_match(game: dict, records: dict, used: set[str]) -> str | None:
+    """Match legacy records only on one exact normalized title and equal known year."""
     title = _normal_title(game.get("name"))
     year = game.get("year")
+    if not title or year in (None, ""):
+        return None
     matches = []
     for key, record in records.items():
         if key in used:
@@ -208,7 +211,7 @@ def _find_legacy_match(game: dict, records: dict, used: set[str]) -> str | None:
         if not isinstance(data, dict) or _normal_title(data.get("name")) != title:
             continue
         old_year = data.get("year")
-        if year and old_year and str(year) != str(old_year):
+        if old_year in (None, "") or str(year) != str(old_year):
             continue
         matches.append(key)
     return matches[0] if len(matches) == 1 else None
@@ -294,13 +297,11 @@ def apply_specialized_editorial_data(catalog: dict, db: dict, editorial_dir: Pat
         candidates = by_title.get(title, [])
         year = item.get("year") or item.get("release_year")
         if year:
-            same_year = [
+            candidates = [
                 candidate for candidate in candidates
                 if str(candidate[1].get("data", {}).get("year") or "") == str(year)
             ]
-            if same_year:
-                candidates = same_year
-            elif any(candidate[1].get("data", {}).get("year") for candidate in candidates):
+            if not candidates:
                 return None, None, "unmatched"
         if len(candidates) == 1:
             return candidates[0][0], candidates[0][1], None
@@ -329,21 +330,6 @@ def apply_specialized_editorial_data(catalog: dict, db: dict, editorial_dir: Pat
                 if merged_locales != current:
                     data[field] = merged_locales
                     row[field] = copy.deepcopy(merged_locales)
-                    applied += 1
-                continue
-            if field in DATE_MAP_FIELDS and isinstance(value, dict):
-                current = data.get(field) if isinstance(data.get(field), dict) else {}
-                merged_map = copy.deepcopy(current)
-                for map_key, map_value in value.items():
-                    if map_value in (None, "", [], {}):
-                        continue
-                    # Microsoft owns current plan membership and official dates.
-                    # Legacy/specialized date indexes may only fill missing values.
-                    if map_key not in merged_map or merged_map[map_key] in (None, "", [], {}):
-                        merged_map[map_key] = copy.deepcopy(map_value)
-                if merged_map != current:
-                    data[field] = merged_map
-                    row[field] = copy.deepcopy(merged_map)
                     applied += 1
                 continue
             current = data.get(field)
