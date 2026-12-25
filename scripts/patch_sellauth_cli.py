@@ -17,11 +17,25 @@ OLD = """  // Deleted locally
     }
   }"""
 
-NEW = """  // Non-destructive guard: a missing local file means the theme pull was incomplete.
-  // Stop before uploads or deletes; automated publishing must never delete theme files.
+NEW = """  // Allow deletion only for the exact audited legacy assets below.
+  // Every other missing remote file means the pull was incomplete and aborts before mutation.
+  const allowedDeletes = new Set([
+    'assets/xbox-essential-20261225002310.json',
+    'assets/xbox-catalogue-fallback.json',
+    'assets/xbox-game-pass-ultimate-lt-catalog.json',
+    'assets/upcoming-game-pass-games-20261225002310.json',
+    'assets/upcoming-game-pass-games-20261225004710.json',
+    'assets/upcoming-game-pass-games-20261225005106.json',
+    'assets/xbox-game-pass-ultimate-de-descriptions.js',
+    'assets/xbox-game-pass-ultimate-fr-descriptions.js',
+    'assets/xbox-game-pass-ultimate-es-descriptions.js'
+  ]);
   for (const file in remoteFiles) {
     if (!localFiles[file]) {
-      throw new Error(`Refusing to publish: remote SellAuth file is missing locally: ${file}`);
+      if (!allowedDeletes.has(file)) {
+        throw new Error(`Refusing to publish: remote SellAuth file is missing locally and is not on the audited delete allowlist: ${file}`);
+      }
+      deletes.push(file);
     }
   }"""
 
@@ -44,6 +58,14 @@ UPLOAD_OLD = """  // Upload changed/new
 UPLOAD_NEW = """  // Upload changed/new. Binary files use the official multipart endpoint.
   // Never decode WebP/images/fonts as UTF-8: invalid byte sequences expand to
   // replacement characters and can exceed storage limits or corrupt the asset.
+  const uploadPriority = file => {
+    if (/\\.(?:js|njk|css)$/i.test(file)) return 0;
+    if (file === 'assets/xbox-essential.json') return 1;
+    if (/^assets\\/xbox-catalogue-shard-\\d{3}\\.json$/.test(file)) return 2;
+    return 3;
+  };
+  uploads.sort((a, b) => uploadPriority(a) - uploadPriority(b) || a.localeCompare(b));
+
   for (const file of uploads) {
     const fullPath = path.join(localPath, file);
     const folder = path.dirname(file);
@@ -85,8 +107,8 @@ def patch_cli(path: Path) -> None:
         raise RuntimeError("The SellAuth no-delete preflight guard was not installed.")
     if "api.uploadFile(themeId, folderName, fullPath)" not in text:
         raise RuntimeError("The SellAuth binary-safe multipart upload path was not installed.")
-    if "deletes.push(file)" in text:
-        raise RuntimeError("SellAuth CLI still contains the destructive remote deletion path.")
+    if "allowedDeletes" not in text or "assets/xbox-game-pass-ultimate-de-descriptions.js" not in text:
+        raise RuntimeError("SellAuth CLI exact legacy-asset deletion allowlist was not installed.")
 
     path.write_text(text, encoding="utf-8")
 
