@@ -233,8 +233,11 @@ def _merge_products(items: list[tuple[str, dict[str, Any]]]) -> tuple[str, dict[
 
     screenshots = []
     trailers = []
+    videos = []
     for _, product in items:
-        for field, target in (("Screenshots", screenshots), ("Trailers", trailers)):
+        for field, target in (
+            ("Screenshots", screenshots), ("Trailers", trailers), ("Videos", videos)
+        ):
             for entry in product.get(field) or []:
                 if isinstance(entry, dict) and entry not in target:
                     target.append(entry)
@@ -242,6 +245,8 @@ def _merge_products(items: list[tuple[str, dict[str, Any]]]) -> tuple[str, dict[
         merged["Screenshots"] = screenshots
     if trailers:
         merged["Trailers"] = trailers
+    if videos:
+        merged["Videos"] = videos
 
     # An aggregated game is available for a pass until its latest platform SKU exit.
     pass_metadata: dict[str, dict[str, str]] = {}
@@ -637,7 +642,7 @@ class MicrosoftCatalog:
                 if values:
                     product[field] = values
 
-            for field in ("Screenshots", "Trailers"):
+            for field in ("Screenshots", "Trailers", "Videos"):
                 values = []
                 for source in (remote[product_id], mobile_product):
                     candidate = source.get(field)
