@@ -2,7 +2,7 @@
 
 Microsoft is the authoritative source for Microsoft-owned product facts and media. The repository keeps a durable local database, merges the separate local editorial domains, validates the result and generates the JSON feeds used by the SellAuth storefront.
 
-The browser reads published SellAuth theme assets only; it does not call Microsoft catalogue APIs or GitHub raw feeds.
+The browser reads published SellAuth theme assets only; it does not call Microsoft catalogue APIs or GitHub raw feeds. Runtime code is kept as a single catalogue core: Microsoft product facts and media are authoritative, local JSON domains enrich only their owned fields, and generated storefront feeds are immutable outputs of a validated sync.
 
 ## Source ownership
 
@@ -22,7 +22,7 @@ The browser reads published SellAuth theme assets only; it does not call Microso
 
 The full ownership and identity contract is in [`data-source-ownership.md`](docs/data-source-ownership.md) and `data/editorial/xbox-catalogue-data-contract.json`.
 
-**SellAuth UI integration status:** merged in PR #14. It includes one multi-facet filter panel (Game Pass plan, year, platform, genre, game mode, playtime, install size and age rating), Microsoft screenshot thumbnails and video previews on game cards, plus install size and content-rating/age facts on cards. The game modal retains the full Microsoft screenshot gallery/lightbox and trailer playback, detailed metadata and DLC/base-game links. CI #243 passed on the final PR head, using a freshly pulled disposable copy of theme `257033`, with desktop and 390 × 844 mobile browser E2E. The live SellAuth theme is not yet published; a manual post-merge workflow dispatch with `publish_sellauth=true` is still required.
+**SellAuth storefront status (2026-12-25):** the 777-game sharded catalogue was published successfully to Shop `197741`, Theme `257033` in Actions run [#286](https://github.com/sausainias-dev/xbox-essential-sync/actions/runs/51845019368). The live theme uses one multi-facet filter panel (plan, year, platform, genre, game mode, playtime, install size and age rating), Microsoft-owned cover art, size/age facts, and a modal-only screenshot gallery and trailer player. The detail modal uses HLS with DASH fallback; raw stream links and card-level screenshot/video strips are not part of the target UI. Desktop and 390 × 844 mobile Playwright E2E passed in PR #24 before the live publish. Subsequent catalogue UI refactors are validated in a pull request and require a separate explicit publish-enabled workflow dispatch before they affect SellAuth.
 
 ## Durable database and generated feeds
 
@@ -32,6 +32,7 @@ The full ownership and identity contract is in [`data-source-ownership.md`](docs
 - `xbox-essential.json`, Upcoming feeds and the Game Pass DLC feed are generated outputs. They are not database backups and are never used to bootstrap the local database.
 - No duplicate full-catalogue snapshot is created on each sync or deployment. Git commit history is the rollback mechanism.
 - `data/editorial/locales/` contains SellAuth interface translations; these are separate from game-description data.
+- `theme-assets/subli-game-detail-cinematic.css` is the canonical source for the catalogue detail modal, gallery, responsive video player and focus states. The theme preparer copies it into SellAuth `assets/` and versions its URL from the content hash.
 - The old `xbox-catalogue-fallback.json` duplicate was removed after its audit. The audit report remains at `docs/xbox-catalogue-fallback-audit.md`; the original file is recoverable from Git history, not copied into runtime or SellAuth assets.
 - The previous `manual-game-enrichment.json` overlay has been migrated into the separate playtime, metadata and language-specific sources and is no longer part of the sync pipeline.
 
@@ -58,8 +59,8 @@ A live theme publish is an explicit operation:
 - Start **Subli.one local Xbox catalogue sync and SellAuth publish** manually from GitHub Actions on `main`.
 - Set the `publish_sellauth` input to `true`. Its default is `false`.
 - The workflow pulls the current remote theme before preparing the local assets.
-- The Theme CLI is guarded against deleting remote files that were not present in the pulled theme.
-- The workflow requires a completed push and a confirmed **zero deletions** result.
+- The Theme CLI is guarded by an exact allowlist: any unrecognised remote-only path aborts before mutation.
+- The workflow checks that the completed push reports exactly the number of explicitly audited legacy files prepared for removal. A non-zero deletion count is expected only for those named assets.
 
 Without a publish-enabled manual run, the workflow may update the Git-owned local database and generated feeds, but it does not publish to the live SellAuth theme.
 

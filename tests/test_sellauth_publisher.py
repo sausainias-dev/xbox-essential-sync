@@ -105,16 +105,175 @@ class SellAuthPublisherTests(unittest.TestCase):
         self.assertIn("return /^https:", source)
         self.assertIn("tile.remove();", source)
         self.assertIn("gallery.remove();", source)
-        self.assertIn("const cardTile = image.closest('.sa-xbox-card-media-thumb')", source)
-        self.assertIn("cardTile.classList.contains('sa-xbox-card-media-thumb--video')", source)
-        self.assertIn("cardTile.remove();", source)
-        self.assertIn("function cardMediaPreviewMarkup(game)", source)
-        self.assertIn("data-xbox-card-photo", source)
-        self.assertIn("data-xbox-card-video", source)
         self.assertIn("function cardFactsMarkup(game)", source)
         self.assertIn("data-xbox-card-fact-size", source)
         self.assertIn("data-xbox-card-fact-rating", source)
-        self.assertIn("SUBLI_CARD_MICROSOFT_MEDIA_FACTS_V1", source)
+        self.assertIn("SUBLI_CARD_FACTS_V1", source)
+        self.assertNotIn("cardMediaPreviewMarkup", source)
+        self.assertIn("clean_catalogue_styles(css)", Path(PATCH_UI.__file__).read_text(encoding="utf-8"))
+        from catalogue_runtime_cleanup import clean_catalogue_runtime, clean_catalogue_styles
+        cleanup_source = Path(ROOT / "scripts" / "catalogue_runtime_cleanup.py").read_text(encoding="utf-8")
+        self.assertIn("SUBLI_CATALOGUE_RUNTIME_CLEANUP_V1", cleanup_source)
+        self.assertIn("SUBLI_CINEMATIC_MEDIA_PLAYER_V3", cleanup_source)
+        self.assertIn("loadMicrosoftDashLibrary", cleanup_source)
+        self.assertIn("destroyMicrosoftVideoPlayers", cleanup_source)
+        self.assertNotIn("cardMediaPreviewMarkup", source)
+        cleaned_css = clean_catalogue_styles("/* SUBLI_CARD_MICROSOFT_MEDIA_FACTS_V1 */\n.sa-xbox-card-media-thumb{display:grid}\n.sa-xbox-card-fact{display:flex}\n")
+        self.assertNotIn("sa-xbox-card-media-thumb", cleaned_css)
+        self.assertIn("sa-xbox-card-fact", cleaned_css)
+
+    def test_catalogue_cleanup_removes_dead_helpers_preloads_and_card_media_only(self):
+        from catalogue_runtime_cleanup import clean_catalogue_runtime
+        source = r"""/* Subli.one Xbox & partner game catalog
+  function catalogueFallbackTimestamp(game) {
+    return game.updated_at;
+  }
+
+  function getPlanSourceOrder() { return []; }
+  function uniqueGameScreenshots(values) {
+    return values;
+  }
+
+  function gameMediaMarkup(game) {
+    const videos = [];
+    const url = game.trailer;
+      } else if (/\.m3u8(?:$|[?#])/i.test(url)) {
+        videos.push('<p class="sa-xbox-media-link"><a href="' + esc(url) + '">Open trailer stream</a></p>');
+      } else if (/\.(mp4|webm|ogg)/i.test(url)) {
+        videos.push('<video src="' + esc(url) + '"></video>');
+      } else {
+        videos.push('<p class="sa-xbox-media-link"><a href="' + esc(url) + '">Open DASH stream</a></p>');
+      }
+    return videos.join('');
+  }
+
+  function cardMediaPreviewMarkup(game) { return '<div data-xbox-card-photo></div>'; }
+  function cardFactsMarkup(game) { return '<span data-xbox-card-fact-size></span>'; }
+
+    // The map script is loaded by master.njk before this core script. Prefer it
+    // to fetch(): script delivery works even on theme/CDN hosts that do not send
+    // the CORS headers required for a cross-origin JSON fetch.
+    const preloaded = window.subliGameDescriptionMaps && window.subliGameDescriptionMaps[lang];
+    if (hasDescriptions(preloaded)) {
+      root.dataset.localizedDescriptionMapSource = 'preloaded-script';
+      return Promise.resolve(preloaded);
+    }
+
+      const preloadedLocalizedMap = window.subliGameDescriptionMaps && window.subliGameDescriptionMaps[copy.lang];
+      if (['de', 'fr', 'es'].includes(copy.lang) &&
+          preloadedLocalizedMap && typeof preloadedLocalizedMap === 'object') {
+        return Promise.resolve(normalizeDescriptionPayload(preloadedLocalizedMap));
+      }
+  const MICROSOFT_HLS_JS = 'old player';
+  function openGame(game, trigger = null) {}
+  function closeGame() {
+    modal.hidden = true;
+  }
+  let activeGalleryIndex = 0;
+  root.addEventListener('error', event => {
+    const tile = image.closest('.sa-xbox-card-media-thumb');
+    tile.remove();
+    const gallery = image.closest('.sa-xbox-media-gallery');
+    gallery.remove();
+  }, true);
+  root.addEventListener('click', event => {
+    const open = event.target.closest('[data-xbox-gallery-open]');
+    if (open) openGallery(Number(open.dataset.xboxGalleryOpen));
+  });
+"""
+        cleaned = clean_catalogue_runtime(source)
+        self.assertEqual(cleaned, clean_catalogue_runtime(cleaned))
+        for retired in (
+            "catalogueFallbackTimestamp", "uniqueGameScreenshots",
+            "cardMediaPreviewMarkup", "data-xbox-card-photo", "data-xbox-card-video",
+            "sa-xbox-card-media-thumb", "Open trailer stream", "Open DASH stream",
+            "window.subliGameDescriptionMaps",
+        ):
+            self.assertNotIn(retired, cleaned)
+        self.assertIn("SUBLI_CATALOGUE_RUNTIME_CLEANUP_V1", cleaned)
+        self.assertIn("SUBLI_CINEMATIC_MEDIA_PLAYER_V3", cleaned)
+        self.assertIn("destroyMicrosoftVideoPlayers(modal);", cleaned)
+        self.assertIn("data-xbox-hls-src", cleaned)
+        self.assertIn("data-xbox-dash-src", cleaned)
+        self.assertIn("data-xbox-cover-fallback", cleaned)
+        self.assertIn("sa-xbox-game-cover--fallback", cleaned)
+
+    def test_catalogue_styles_add_accessible_cover_fallback_without_reviving_card_media(self):
+        css = """
+.sa-xbox-essential-page .sa-xbox-card-media-strip{display:flex}
+.sa-xbox-essential-page .sa-xbox-card-media-thumb{width:80px}
+.sa-xbox-essential-page .sa-xbox-game-cover img{object-fit:contain}
+"""
+        cleaned = PATCH_UI.clean_catalogue_styles(css)
+        self.assertIn("SUBLI_CATALOGUE_COVER_FALLBACK_V1", cleaned)
+        self.assertIn(".sa-xbox-cover-fallback-mark", cleaned)
+        self.assertIn(".sa-xbox-cover-fallback-title", cleaned)
+        self.assertNotIn(".sa-xbox-card-media-strip", cleaned)
+        self.assertNotIn(".sa-xbox-card-media-thumb", cleaned)
+
+    def test_facet_index_is_cached_by_source_collection(self):
+        from catalogue_runtime_cleanup import optimize_facet_index
+        source = """  const facetSource = () => filter === 'dlc' ? gamepassDlc : uniquePlanGames;
+  function renderFacetPanel() {
+    if (!mobileFilterControls) return;
+    const maps = Object.fromEntries(FACET_GROUPS.map(key => [key, new Map()]));
+    const add = (group, value, label) => {
+      const token = facetToken(value);
+      if (!token) return;
+      const item = maps[group].get(token) || {label:String(label || value),count:0};
+      item.count += 1;
+      maps[group].set(token,item);
+    };
+    facetSource().forEach(game => {
+      const planLabels = {essential:'Essential'};
+      (Array.isArray(game.plans) ? game.plans : []).forEach(value => add('plans',value,planLabels[value] || value));
+      const year = catalogueReleaseYear(game) || releaseYear(game) || game.year;
+      if (year) add('years',year,String(year));
+      platformsOf(game).forEach(value => add('platforms',value,value));
+      genresOf(game).forEach(value => add('genres',value,displayGenre(value)));
+      modesOf(game).forEach(value => add('modes',value,localizeCatalogTag(value,'mode') || value));
+      const play = facetPlaytime(game);
+      const playLabels = {under3:'< 3 h'};
+      add('playtime',play,playLabels[play] || play);
+      const size = facetSize(game);
+      const sizeLabels = {under10:'< 10 GB'};
+      add('sizes',size,sizeLabels[size] || size);
+      add('ratings',facetRating(game),facetRatingLabel(game));
+    });
+    FACET_GROUPS.forEach(group => { facetOptions[group] = maps[group]; });
+    let panel = mobileFilterControls.querySelector('[data-xbox-facet-panel]');
+  }
+"""
+        optimized = optimize_facet_index(source)
+        self.assertIn("function buildFacetIndex()", optimized)
+        self.assertIn("facetIndexCache.get(cacheKey)", optimized)
+        self.assertIn("facetIndexSources.get(cacheKey) === games", optimized)
+        self.assertIn("const maps = buildFacetIndex();", optimized)
+        self.assertNotIn("facetSource().forEach(game =>", optimized)
+        self.assertIn("facetIndexCache.set(cacheKey,maps)", optimized)
+
+    def test_catalogue_runtime_cleanup_is_idempotent_and_removes_retired_paths(self):
+        from catalogue_runtime_cleanup import clean_catalogue_runtime
+        source = (ROOT / "themes" / "257033" / "assets" / "xbox-catalogue-core.js")
+        if not source.is_file():
+            # The function source is independently exercised below without a remote theme fixture.
+            patcher = Path(PATCH_UI.__file__).read_text(encoding="utf-8")
+            self.assertIn("clean_catalogue_runtime(strip_legacy_cover_sources(source))", patcher)
+            self.assertIn("clean_catalogue_runtime(strip_legacy_cover_sources(s))", patcher)
+            return
+        cleaned = clean_catalogue_runtime(source.read_text(encoding="utf-8"))
+        self.assertEqual(cleaned, clean_catalogue_runtime(cleaned))
+        for retired in (
+            "cardMediaPreviewMarkup", "data-xbox-card-photo", "data-xbox-card-video",
+            "sa-xbox-card-media-thumb", "Open trailer stream", "Open DASH stream",
+            "window.subliGameDescriptionMaps", "catalogueFallbackTimestamp",
+            "uniqueGameScreenshots",
+        ):
+            self.assertNotIn(retired, cleaned)
+        self.assertIn("SUBLI_CINEMATIC_MEDIA_PLAYER_V3", cleaned)
+        self.assertIn("data-xbox-hls-src", cleaned)
+        self.assertIn("data-xbox-dash-src", cleaned)
+        self.assertIn("destroyMicrosoftVideoPlayers(modal);", cleaned)
 
     def test_catalogue_interface_copy_covers_all_localized_catalogue_languages(self):
         source = Path(PATCH_UI.__file__).read_text(encoding="utf-8")
@@ -125,14 +284,14 @@ class SellAuthPublisherTests(unittest.TestCase):
             "nl:{plans:'Game Pass-abonnement'",
             "pl:{plans:'Plan Game Pass'",
             "pt:{plans:'Plano Game Pass'",
-            "it:{photos:'Foto',video:'Video'}",
-            "nl:{photos:'Afbeeldingen',video:'Video'}",
-            "pl:{photos:'Zdjęcia',video:'Wideo'}",
-            "pt:{photos:'Fotografias',video:'Vídeo'}",
             "it:{size:'Dimensione',age:'Età'}",
             "nl:{size:'Grootte',age:'Leeftijd'}",
             "pl:{size:'Rozmiar',age:'Wiek'}",
             "pt:{size:'Tamanho',age:'Idade'}",
+            "galleryOpen:'Apri immagine della galleria'",
+            "galleryOpen:'Galerijafbeelding openen'",
+            "galleryOpen:'Otwórz obraz z galerii'",
+            "galleryOpen:'Abrir imagem da galeria'",
         ):
             self.assertIn(token, source)
 
@@ -201,8 +360,10 @@ class SellAuthPublisherTests(unittest.TestCase):
         initial = "/* existing SellAuth styles */"
         patched = PATCH_UI.patch_styles(initial)
         self.assertIn("SUBLI_MOBILE_MODAL_DETAILS_V1", patched)
-        self.assertIn("SUBLI_CARD_MICROSOFT_MEDIA_FACTS_V1", patched)
-        self.assertIn("label:has([data-xbox-platform-filter])", patched)
+        self.assertIn("SUBLI_CARD_FACTS_V1", patched)
+        self.assertIn(".sa-xbox-essential-controls .sa-xbox-platform-control", patched)
+        self.assertIn(".sa-xbox-essential-controls .sa-xbox-duration-control", patched)
+        self.assertNotIn("label:has([data-xbox-platform-filter])", patched)
         self.assertIn("SUBLI_FULL_COVER_ART_V1", patched)
         self.assertIn("object-fit:contain!important", patched)
         self.assertIn("object-position:center center!important", patched)
@@ -246,6 +407,16 @@ class SellAuthPublisherTests(unittest.TestCase):
             layouts = theme / "layouts"
             assets.mkdir()
             layouts.mkdir()
+            (assets / "xbox-catalogue-local-data-manifest.json").write_text(
+                json.dumps({
+                    "retired_sources_removed": [
+                        "xbox-game-pass-ultimate-de-descriptions.js",
+                        "xbox-game-pass-ultimate-fr-descriptions.js",
+                        "xbox-game-pass-ultimate-es-descriptions.js",
+                    ]
+                }),
+                encoding="utf-8",
+            )
             template = """  const localizedMapUrls = {
     'xbox-game-pass-ultimate-spiele': "{{ 'xbox-game-pass-ultimate-de-descriptions.js' | assetUrl }}",
     'jeux-xbox-game-pass-ultimate': "{{ 'xbox-game-pass-ultimate-fr-descriptions.js' | assetUrl }}",
@@ -660,7 +831,7 @@ class SellAuthPublisherTests(unittest.TestCase):
                 self.assertNotIn("raw.githubusercontent.com", result)
                 self.assertIn("new URL('upcoming-game-pass-games.json'", result)
 
-    def test_prepare_adds_local_feeds_minifies_editorial_json_and_preserves_old_backups(self):
+    def test_prepare_copies_canonical_theme_assets_without_creating_backups(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)
             theme = root / "themes" / "123"
@@ -668,13 +839,12 @@ class SellAuthPublisherTests(unittest.TestCase):
             (theme / "layouts").mkdir(parents=True)
             assets.mkdir(parents=True)
             (theme / "layouts" / "master.njk").write_text(
+                '<link href="{{ \'subli-game-detail-cinematic.css\' | assetUrl }}?v=old" rel="stylesheet"/>\\n'
                 '<script src="{{ \'custom.js\' | assetUrl }}?v=old"></script>\\n'
                 '<script src="{{ \'xbox-catalogue-core.js\' | assetUrl }}?v=old"></script>',
                 encoding="utf-8",
             )
             (assets / "keep-existing.css").write_text("body{}", encoding="utf-8")
-            (assets / "xbox-essential-legacy-backup.json").write_text('{"games":[]}', encoding="utf-8")
-            (assets / "upcoming-game-pass-games-legacy-backup.json").write_text('{"games":[]}', encoding="utf-8")
             (assets / "xbox-catalogue-core.js").write_text(self.make_core(), encoding="utf-8")
             (assets / "custom.js").write_text(
                 "const endpoint = 'https://raw.githubusercontent.com/sausainias-dev/xbox-essential-sync/main/xbox-essential.json?v=old';",
@@ -682,6 +852,10 @@ class SellAuthPublisherTests(unittest.TestCase):
             )
             for name in ("upcoming-game-pass-games.js", "upcoming-game-pass-games-lt.js"):
                 (assets / name).write_text(self.make_upcoming(), encoding="utf-8")
+
+            (root / "theme-assets").mkdir()
+            theme_css_source = root / "theme-assets" / "subli-game-detail-cinematic.css"
+            theme_css_source.write_text("/* canonical cinematic theme css */\\n.sa-xbox-essential-page .sa-xbox-modal{display:grid}", encoding="utf-8")
 
             (root / "data").mkdir()
             editorial_dir = root / "data" / "editorial"
@@ -722,6 +896,10 @@ class SellAuthPublisherTests(unittest.TestCase):
             self.assertTrue((assets / "keep-existing.css").is_file())
             self.assertTrue((assets / "xbox-essential.json").is_file())
             self.assertTrue((assets / "upcoming-game-pass-games.json").is_file())
+            self.assertEqual(
+                (assets / "subli-game-detail-cinematic.css").read_text(encoding="utf-8"),
+                theme_css_source.read_text(encoding="utf-8"),
+            )
             catalogue_asset_manifest = json.loads((assets / "xbox-essential.json").read_text(encoding="utf-8"))
             self.assertEqual(catalogue_asset_manifest["catalogue_asset_schema"], "sharded-v1")
             self.assertEqual(catalogue_asset_manifest["catalogue_chunk_game_count"], 1)
@@ -729,10 +907,12 @@ class SellAuthPublisherTests(unittest.TestCase):
             self.assertEqual(json.loads(shard.read_text(encoding="utf-8"))["games"][0]["name"], "Example Game")
             self.assertLessEqual((assets / "xbox-essential.json").stat().st_size, PREPARE.MAX_SELLAUTH_THEME_ASSET_BYTES)
             self.assertLessEqual(shard.stat().st_size, PREPARE.MAX_SELLAUTH_THEME_ASSET_BYTES)
-            immutable_catalogues = list(assets.glob("xbox-essential-*.json"))
-            immutable_upcoming = list(assets.glob("upcoming-game-pass-games-*.json"))
-            self.assertEqual([x.name for x in immutable_catalogues], ["xbox-essential-legacy-backup.json"])
-            self.assertEqual([x.name for x in immutable_upcoming], ["upcoming-game-pass-games-legacy-backup.json"])
+            self.assertEqual(list(assets.glob("xbox-essential-*.json")), [])
+            self.assertEqual(list(assets.glob("upcoming-game-pass-games-*.json")), [])
+            self.assertEqual(
+                (assets / "subli-game-detail-cinematic.css").read_text(encoding="utf-8"),
+                theme_css_source.read_text(encoding="utf-8"),
+            )
             self.assertTrue((assets / "xbox-catalogue-publish-manifest.json").is_file())
             compact_playtime = assets / "xbox-catalogue-playtime.json"
             self.assertEqual(json.loads(compact_playtime.read_text(encoding="utf-8")), playtime_payload)
@@ -754,6 +934,7 @@ class SellAuthPublisherTests(unittest.TestCase):
             upcoming_hash = hashlib.sha256((assets / "upcoming-game-pass-games.json").read_bytes()).hexdigest()[:16]
             custom_hash = hashlib.sha256((assets / "custom.js").read_bytes()).hexdigest()[:16]
             core_hash = hashlib.sha256((assets / "xbox-catalogue-core.js").read_bytes()).hexdigest()[:16]
+            theme_css_hash = hashlib.sha256((assets / "subli-game-detail-cinematic.css").read_bytes()).hexdigest()[:16]
             core_js = (assets / "xbox-catalogue-core.js").read_text(encoding="utf-8")
             upcoming_js = (assets / "upcoming-game-pass-games.js").read_text(encoding="utf-8")
             master = (theme / "layouts" / "master.njk").read_text(encoding="utf-8")
@@ -761,6 +942,7 @@ class SellAuthPublisherTests(unittest.TestCase):
             self.assertIn("upcoming-game-pass-games.json?v=" + upcoming_hash, upcoming_js)
             self.assertIn("custom.js' | assetUrl }}?v=" + custom_hash, master)
             self.assertIn("xbox-catalogue-core.js' | assetUrl }}?v=" + core_hash, master)
+            self.assertIn("subli-game-detail-cinematic.css' | assetUrl }}?v=" + theme_css_hash, master)
 
 
 if __name__ == "__main__":

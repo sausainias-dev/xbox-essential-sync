@@ -52,6 +52,11 @@ EDITORIAL_ASSETS = (
 )
 
 
+THEME_ASSETS = (
+    "subli-game-detail-cinematic.css",
+)
+
+
 RETIRED_THEME_ASSETS = {
     "xbox-essential-20261225002310.json": {
         "replacement_asset": "xbox-essential.json",
@@ -318,7 +323,12 @@ def validate_localized_description_migration(theme_dir: Path, assets_dir: Path, 
     for source in theme_dir.rglob("*"):
         if not source.is_file() or source.suffix.lower() not in text_extensions:
             continue
-        if source.name == "xbox-catalogue-publish-manifest.json":
+        if source.name in {
+            "xbox-catalogue-publish-manifest.json",
+            "xbox-catalogue-local-data-manifest.json",
+        }:
+            # These manifests are audit/provenance metadata. They may record the
+            # name of a retired source, but do not load or execute it at runtime.
             continue
         try:
             body = source.read_text(encoding="utf-8")
@@ -944,9 +954,12 @@ def validate_retired_theme_assets_unreferenced(theme_dir: Path) -> None:
     for source in theme_dir.rglob("*"):
         if not source.is_file() or source.suffix.lower() not in text_extensions:
             continue
-        # The publish manifest records which assets were retired; that is audit
-        # metadata, not a storefront reference to the old asset contents.
-        if source.name in retired_names or source.name == "xbox-catalogue-publish-manifest.json":
+        # These manifests record source ownership and retirement history.
+        # They are data/provenance documents, not runtime consumers of old assets.
+        if source.name in retired_names or source.name in {
+            "xbox-catalogue-publish-manifest.json",
+            "xbox-catalogue-local-data-manifest.json",
+        }:
             continue
         try:
             content = source.read_text(encoding="utf-8")
@@ -997,6 +1010,15 @@ def main() -> None:
     assets = theme_dir / "assets"
     if not (theme_dir / "layouts" / "master.njk").is_file() or not assets.is_dir():
         raise SystemExit(f"SellAuth theme was not pulled completely: {theme_dir}")
+
+    theme_asset_dir = ROOT / "theme-assets"
+    copied_theme_assets = []
+    for name in THEME_ASSETS:
+        source = theme_asset_dir / name
+        if not source.is_file():
+            raise SystemExit(f"Canonical SellAuth theme asset is missing: {source}")
+        shutil.copy2(source, assets / name)
+        copied_theme_assets.append(name)
 
     editorial_dir = ROOT / "data" / "editorial"
     copied_editorial = []
@@ -1130,6 +1152,7 @@ def main() -> None:
             "game_count": len(upcoming.get("games", [])),
         },
         "editorial_assets_copied": copied_editorial,
+        "theme_assets_copied": copied_theme_assets,
         "retired_theme_assets": retired_asset_cleanup,
         "retired_asset_delete_allowlist": sorted(item["file"] for item in retired_asset_cleanup["files"]),
         "localized_json_migration": localized_json_migration,

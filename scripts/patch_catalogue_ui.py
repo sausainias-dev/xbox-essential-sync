@@ -1,6 +1,13 @@
 """Patch a pulled SellAuth theme with advanced Game Pass filters and Microsoft media."""
 from __future__ import annotations
 from pathlib import Path
+import sys
+
+SCRIPTS_DIR = Path(__file__).resolve().parent
+if str(SCRIPTS_DIR) not in sys.path:
+    sys.path.insert(0, str(SCRIPTS_DIR))
+
+from catalogue_runtime_cleanup import clean_catalogue_runtime, clean_catalogue_styles
 
 
 def one(text: str, old: str, new: str, label: str) -> str:
@@ -101,7 +108,7 @@ def strip_legacy_cover_sources(source: str) -> str:
 def patch_core(source: str) -> str:
     marker = "SUBLI_MICROSOFT_FILTERS_GALLERY_V1"
     if marker in source:
-        return strip_legacy_cover_sources(source)
+        return clean_catalogue_runtime(strip_legacy_cover_sources(source))
     s = source
     s = one(s,
         "  let games = [];\n  let planGames = [];\n  let uniquePlanGames = [];",
@@ -572,53 +579,7 @@ def patch_core(source: str) -> str:
         "initialize HLS players after modal opens")
     s = one(s,
         "  function card(game) {\n",
-        r"""  function cardMediaPreviewMarkup(game) {
-    const labels = {
-      lt:{photos:'Nuotraukos',video:'Video'},
-      en:{photos:'Photos',video:'Video'},
-      de:{photos:'Bilder',video:'Video'},
-      fr:{photos:'Photos',video:'Vidéo'},
-      es:{photos:'Fotos',video:'Vídeo'},
-      it:{photos:'Foto',video:'Video'},
-      nl:{photos:'Afbeeldingen',video:'Video'},
-      pl:{photos:'Zdjęcia',video:'Wideo'},
-      pt:{photos:'Fotografias',video:'Vídeo'}
-    }[facetLocale] || {photos:'Photos',video:'Video'};
-    const photos = [], seen = new Set([gameCoverUrl(game)]);
-    const addPhoto = value => {
-      const raw = value && typeof value === 'object' ? (value.url || value.URL || value.URI) : value;
-      const url = safeGameMediaUrl(raw);
-      if (!url || seen.has(url)) return;
-      seen.add(url);
-      photos.push(url);
-    };
-    (Array.isArray(game && game.screenshot_urls) ? game.screenshot_urls : []).forEach(addPhoto);
-    if (photos.length < 2) {
-      (Array.isArray(game && game.images) ? game.images : []).forEach(item => {
-        const kind = String(item && (item.kind || item.type || item.ImageType || item.image_type) || '').toLowerCase();
-        if (!/(poster|tile|cover)/.test(kind)) addPhoto(item);
-      });
-    }
-    const trailers = (Array.isArray(game && game.trailers) ? game.trailers : [])
-      .filter(item => item && safeGameMediaUrl(item.url));
-    const photoTiles = photos.slice(0,2).map((url,index) =>
-      '<span class="sa-xbox-card-media-thumb" data-xbox-card-photo><img loading="lazy" decoding="async" src="' +
-      esc(url) + '" alt="' + esc((game.name || '') + ' ' + labels.photos + ' ' + (index + 1)) + '"></span>'
-    ).join('');
-    const video = trailers[0];
-    const videoThumb = video ? safeGameMediaUrl(video.thumbnail_url || video.PreviewImageURL || video.PreviewImageUrl) : '';
-    const videoTile = video
-      ? '<span class="sa-xbox-card-media-thumb sa-xbox-card-media-thumb--video" data-xbox-card-video>' +
-        (videoThumb ? '<img loading="lazy" decoding="async" src="' + esc(videoThumb) + '" alt="' + esc((game.name || '') + ' ' + labels.video) + '">' : '') +
-        '<span class="sa-xbox-card-video-play" aria-hidden="true">▶</span><span class="sa-xbox-card-video-label">' + esc(labels.video) + '</span></span>'
-      : '';
-    if (!photoTiles && !videoTile) return '';
-    return '<div class="sa-xbox-card-media" data-xbox-card-media data-xbox-card-photo-count="' +
-      photos.length + '" data-xbox-card-video-count="' + trailers.length + '"><div class="sa-xbox-card-media-strip">' +
-      photoTiles + videoTile + '</div></div>';
-  }
-
-  function cardFactsMarkup(game) {
+        r"""  function cardFactsMarkup(game) {
     const size = formatMicrosoftSize(game && game.approximate_size_bytes);
     const rating = microsoftRatingLabel(game);
     const age = game && game.content_rating_age !== null && game.content_rating_age !== undefined &&
@@ -652,7 +613,6 @@ def patch_core(source: str) -> str:
     cover_body = """      <div class="sa-xbox-game-cover">${imageMarkup(game)}${badgesMarkup(game)}</div>
         <div class="sa-xbox-game-body">"""
     cover_body_replacement = """      <div class="sa-xbox-game-cover">${imageMarkup(game)}${badgesMarkup(game)}</div>
-        ${cardMediaPreviewMarkup(game)}
         <div class="sa-xbox-game-body">"""
     if s.count(cover_body) != 2:
         raise RuntimeError("Expected card/miniCard cover anchors to occur exactly twice.")
@@ -667,7 +627,7 @@ def patch_core(source: str) -> str:
         raise RuntimeError("Expected card/miniCard year anchors to occur exactly twice.")
     s = s.replace(year_description, year_description_replacement)
 
-    return strip_legacy_cover_sources(s)
+    return clean_catalogue_runtime(strip_legacy_cover_sources(s))
 
 
 def patch_styles(css: str) -> str:
@@ -753,39 +713,23 @@ def patch_styles(css: str) -> str:
 """
         css = css.rstrip() + "\n" + detail_improvements + "\n"
 
-    card_marker = "SUBLI_CARD_MICROSOFT_MEDIA_FACTS_V1"
-    if card_marker not in css:
-        card_improvements = """
-/* SUBLI_CARD_MICROSOFT_MEDIA_FACTS_V1 — one filter surface + API media on cards. */
-.sa-xbox-essential-page .sa-xbox-essential-controls label:has([data-xbox-platform-filter]),
-.sa-xbox-essential-page .sa-xbox-essential-controls label:has([data-xbox-duration-filter]),
-.sa-xbox-essential-page .sa-xbox-essential-controls .sa-xbox-platform-control,
-.sa-xbox-essential-page .sa-xbox-essential-controls .sa-xbox-duration-control{display:none!important}
-.sa-xbox-essential-page .sa-xbox-game-card .sa-xbox-card-media,
-.sa-xbox-essential-page .sa-xbox-feature-card .sa-xbox-card-media{display:block;min-width:0;padding:7px 10px 0;background:transparent}
-.sa-xbox-essential-page .sa-xbox-card-media-strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
-.sa-xbox-essential-page .sa-xbox-card-media-thumb{position:relative;display:block;min-width:0;overflow:hidden;aspect-ratio:16/9;border:1px solid rgba(147,171,221,.18);border-radius:8px;background:linear-gradient(145deg,#243957,#101a2d)}
-.sa-xbox-essential-page .sa-xbox-card-media-thumb img{display:block;width:100%;height:100%;object-fit:cover}
-.sa-xbox-essential-page .sa-xbox-card-media-thumb--video{background:linear-gradient(145deg,rgba(43,75,123,.95),rgba(17,26,47,.98))}
-.sa-xbox-essential-page .sa-xbox-card-video-play{position:absolute;inset:0;display:grid;place-items:center;color:#fff;font-size:17px;text-shadow:0 2px 8px rgba(0,0,0,.7)}
-.sa-xbox-essential-page .sa-xbox-card-video-label{position:absolute;right:4px;bottom:4px;padding:2px 5px;border:1px solid rgba(255,255,255,.25);border-radius:5px;background:rgba(5,12,24,.82);color:#fff;font-size:9px;font-weight:800;line-height:1.2}
+    facts_marker = "SUBLI_CARD_FACTS_V1"
+    if facts_marker not in css:
+        facts_styles = """
+/* SUBLI_CARD_FACTS_V1 — compact Microsoft install-size and age-rating facts. */
 .sa-xbox-essential-page .sa-xbox-game-card .sa-xbox-card-facts,
 .sa-xbox-essential-page .sa-xbox-feature-card .sa-xbox-card-facts{display:flex;flex-wrap:wrap;gap:5px;min-width:0}
 .sa-xbox-essential-page .sa-xbox-card-fact{display:inline-flex;align-items:center;gap:4px;max-width:100%;min-width:0;padding:4px 7px;border:1px solid rgba(135,164,218,.18);border-radius:7px;background:rgba(93,126,185,.10);color:#dbe7ff;font-size:.62rem;line-height:1.25}
 .sa-xbox-essential-page .sa-xbox-card-fact small{color:#9eafd0;font-size:.58rem;font-weight:700}
 .sa-xbox-essential-page .sa-xbox-card-fact strong{font-size:.64rem;font-weight:850;overflow-wrap:anywhere}
 @media(max-width:680px){
- .sa-xbox-essential-page .sa-xbox-game-card .sa-xbox-card-media,
- .sa-xbox-essential-page .sa-xbox-feature-card .sa-xbox-card-media{padding:6px 8px 0}
- .sa-xbox-essential-page .sa-xbox-card-media-strip{gap:4px}
  .sa-xbox-essential-page .sa-xbox-card-facts{gap:4px}
  .sa-xbox-essential-page .sa-xbox-card-fact{padding:4px 5px;font-size:.58rem}
  .sa-xbox-essential-page .sa-xbox-card-fact small{font-size:.54rem}
  .sa-xbox-essential-page .sa-xbox-card-fact strong{font-size:.58rem}
 }
 """
-        css = css.rstrip() + "\n" + card_improvements + "\n"
-
+        css = css.rstrip() + "\n" + facts_styles + "\n"
 
     cover_marker = "/* SUBLI_FULL_COVER_ART_V1 */"
     if cover_marker not in css:
@@ -813,7 +757,7 @@ def patch_styles(css: str) -> str:
 """
         css = css.rstrip() + "\n" + cover_improvements + "\n"
 
-    return css
+    return clean_catalogue_styles(css)
 
 
 def patch_catalogue_theme(theme_dir: Path) -> None:

@@ -11,6 +11,7 @@ This document defines which source is authoritative for each catalogue field. It
 | `data/editorial/xbox-catalogue-local-metadata.json` | Game modes and game style | Local gameplay-metadata maintenance |
 | `data/editorial/xbox-game-pass-ultimate-*-descriptions.json` | Per-language localized descriptions and provenance | Translation/editorial maintenance |
 | `data/editorial/xbox-catalogue-dlc-index.json` | Optional DLC metadata and base-game relation hints | DLC-domain maintenance |
+| `theme-assets/subli-game-detail-cinematic.css` | Canonical catalogue detail modal/gallery/video styles | Theme source; copied into SellAuth assets by the publisher |
 | `xbox-essential.json` | Generated active storefront catalogue | Sync pipeline only |
 | `upcoming-game-pass-games.json` and HTML | Generated Upcoming feed | Sync pipeline only |
 | `data/editorial/xbox-catalogue-gamepass-dlc.json` | Generated Microsoft-eligible Game Pass DLC feed | Sync pipeline only |
@@ -33,7 +34,7 @@ The Microsoft API owns:
 
 Local records must not set or restore any of these fields over a Microsoft response. When the API mapper emits an empty value for a Microsoft-owned field, it clears the stale cached value. No hard-coded external cover, gallery or video fallback is an authoritative source.
 
-**SellAuth UI integration:** this PR includes the UI patch for the current theme: one multi-facet filter panel (plans, years, platforms, genres, modes, playtime, install size and rating), Microsoft screenshot/video previews and API-backed size/age facts on game cards, plus the full modal gallery and video playback. The patch is tested against a freshly pulled disposable copy of theme `257033` in desktop and mobile browser E2E. The live theme is changed only by the separate, explicitly approved publish workflow after merge.
+**SellAuth UI integration:** the live theme `257033` was published from the validated sharded catalogue in Actions run #286 on 2026-12-25. The catalogue uses a unified multi-facet filter panel, Microsoft-owned cover artwork and facts, and a detail modal for gallery/video media. Card-level screenshot/video strips and raw HLS/DASH stream links are intentionally excluded. The detail player manages its HLS/DASH engine lifecycle and falls back between supported formats. Later runtime changes are tested on a disposable pulled theme copy; they do not reach the live theme until a separate publish-enabled workflow is explicitly run.
 
 ### Locally owned domains
 
@@ -57,7 +58,7 @@ The previous mixed `manual-game-enrichment.json` input was read and its relevant
 
 - The playtime domain now contains 619 unique title/year rows (down from 675). The 56 duplicate rows were consolidated only after confirming that all overlapping non-empty values agreed. 338 rows received an explicit product ID from the old ID-keyed record; another 25 received an ID only through a unique exact DB match. 256 historical playtime rows remain without a verified ID and are not force-matched.
 - The local metadata domain now contains 430 rows: 424 product-ID-keyed rows sourced from the current durable DB and six older rows retained because their identity could not be established uniquely.
-- The localized descriptions remain in separate LT, EN, DE, FR, ES, PL, IT, NL and PT JSON files. The DE/FR/ES JSON maps are canonical: they contain more entries than the old eagerly preloaded JS maps and are now loaded through the shared JSON loader. The old DE/FR/ES JS maps are retired, while their remote paths are retained as tiny non-executable tombstones so publishing can still report zero deletions. The 95 LT, 98 EN and 95 each DE/FR/ES descriptions migrated from the old overlay match their existing language-file text exactly. Their verified product IDs and per-description source URL, verification date and style are stored beside the description.
+- The localized descriptions remain in separate LT, EN, DE, FR, ES, PL, IT, NL and PT JSON files. The DE/FR/ES JSON maps are canonical: they contain more entries than the old eagerly preloaded JS maps and load through the shared JSON loader with a JSON-fetch fallback. The obsolete DE/FR/ES JS maps were deleted from the live SellAuth theme after the localized template migration and JSON validation succeeded; no executable tombstones or duplicate map copies remain. The 95 LT, 98 EN and 95 each DE/FR/ES descriptions migrated from the old overlay match their existing language-file text exactly. Their verified product IDs and per-description source URL, verification date and style are stored beside the description.
 - The old overlay's playtime and translation provenance was moved into those same domain files. Its DB shadow metadata is removed during the next validated sync after the dedicated sources have been applied.
 
 The legacy `xbox-catalogue-fallback.json` duplicate was removed from the active repository after an audit of its 690 rows. It had no Microsoft Product IDs; Microsoft-owned facts were stale, and its locally owned playtime, gameplay metadata and LT/EN descriptions were checked against their dedicated domain files. Nothing needs to be restored from that file. The audit report remains at `docs/xbox-catalogue-fallback-audit.md`; the original file is recoverable only from Git history and is not copied into runtime or SellAuth assets.
@@ -77,5 +78,5 @@ The DLC metadata index can add a verified parent-game hint after eligibility is 
 - Git history is the rollback mechanism for source, domain data and generated outputs.
 - A pull request must not publish the SellAuth theme.
 - Scheduled synchronization must not publish the SellAuth theme.
-- A live theme publish requires a manual workflow dispatch on `main` with `publish_sellauth=true`.
-- The Theme CLI must pull the current theme and report a completed push with zero deletions.
+- A live theme publish requires a manual workflow dispatch on `main` with `publish_sellauth=true`. The current published release is Actions run #286; the next refactor remains unpublished until a new explicit approval.
+- The Theme CLI must pull the current theme, reject every remote-only path outside the generated audited allowlist, and report a deletion count exactly matching that allowlist. Git history is the rollback mechanism; duplicate backup files are not retained.

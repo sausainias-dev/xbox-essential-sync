@@ -79,9 +79,7 @@
       "owner": "optional legacy DLC relation metadata only"
     }
   },
-  "retired_sources_pending_cleanup": [
-    "scripts/import_theme_enrichment.py and data/editorial/subli-original-editorial-recovery.zip (one-time legacy migration tooling; removed from the scheduled/manual workflow)"
-  ],
+  "retired_sources_pending_cleanup": [],
   "safety": {
     "canonical_database": "data/catalogue.local.json",
     "database_records_at_migration": {
@@ -110,5 +108,13 @@
     ],
     "note": "Placeholder language files are retained but are not treated as complete translations."
   },
-  "runtime_policy": "Microsoft requests run server-side. The storefront reads only validated JSON assets published to the active SellAuth theme."
+  "runtime_policy": "Microsoft requests run server-side. The storefront reads only validated JSON assets published to the active SellAuth theme.",
+  "retired_sources_removed": [
+    "scripts/import_theme_enrichment.py",
+    "tests/test_local_dlc_recovery.py",
+    "data/editorial/subli-original-editorial-recovery.zip",
+    "data/editorial/xbox-game-pass-ultimate-de-descriptions.js",
+    "data/editorial/xbox-game-pass-ultimate-fr-descriptions.js",
+    "data/editorial/xbox-game-pass-ultimate-es-descriptions.js"
+  ]
 }

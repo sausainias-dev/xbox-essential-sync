@@ -17,6 +17,7 @@ on:
       - "local_catalogue.py"
       - "microsoft_sync.py"
       - "scripts/**"
+      - "theme-assets/**"
       - "data/**"
       - "requirements.txt"
       - "tests/**"
