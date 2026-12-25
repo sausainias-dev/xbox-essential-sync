@@ -470,8 +470,6 @@ def patch_core(source: str) -> str:
 
 def patch_styles(css: str) -> str:
     marker = "/* Microsoft media gallery and compact advanced filters */"
-    if marker in css:
-        return css
     additions = """
 /* Microsoft media gallery and compact advanced filters */
 .sa-xbox-essential-page .sa-xbox-essential-toolbar{position:relative;align-items:center}
@@ -519,7 +517,41 @@ def patch_styles(css: str) -> str:
 }
 @media(prefers-reduced-motion:reduce){.sa-xbox-essential-page .sa-xbox-media-gallery-item img{transition:none!important}}
 """
-    return css.rstrip() + "\n" + additions + "\n"
+    if marker not in css:
+        css = css.rstrip() + "\n" + additions + "\n"
+
+    detail_marker = "/* SUBLI_MOBILE_MODAL_DETAILS_V1 */"
+    if detail_marker not in css:
+        detail_improvements = """
+/* SUBLI_MOBILE_MODAL_DETAILS_V1 */
+/* Keep the modal profile heading and game-information title visually distinct. */
+.sa-xbox-essential-page .sa-xbox-details-heading{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px;margin:18px 0 14px;line-height:1.35}
+.sa-xbox-essential-page .sa-xbox-details-heading>span{display:block;font-size:10px;font-weight:700;letter-spacing:.13em;opacity:.68}
+.sa-xbox-essential-page .sa-xbox-details-heading>strong{display:block;font-size:16px;line-height:1.35}
+/* Explicit SVG strokes prevent the clock icon from rendering as a filled black disc. */
+.sa-xbox-essential-page .sa-xbox-playtime{display:grid;grid-template-columns:44px minmax(0,1fr);align-items:center;gap:12px;padding:14px 16px}
+.sa-xbox-essential-page .sa-xbox-playtime-icon{display:grid;place-items:center;width:44px;height:44px;min-width:44px;flex:0 0 44px;border-radius:50%;color:#83d9b8;background:rgba(131,217,184,.12)}
+.sa-xbox-essential-page .sa-xbox-playtime-icon svg{display:block;width:40px;height:40px;overflow:visible}
+.sa-xbox-essential-page .sa-xbox-clock-track{fill:none!important;stroke:rgba(255,255,255,.2)!important;stroke-width:4!important}
+.sa-xbox-essential-page .sa-xbox-clock-progress{fill:none!important;stroke:currentColor!important;stroke-width:4!important;stroke-linecap:round!important;stroke-dasharray:112 151!important;transform:rotate(-90deg);transform-origin:32px 32px}
+.sa-xbox-essential-page .sa-xbox-clock-hands{fill:none!important;stroke:currentColor!important;stroke-width:4!important;stroke-linecap:round!important;stroke-linejoin:round!important}
+.sa-xbox-essential-page .sa-xbox-clock-pin{fill:currentColor!important;stroke:none!important}
+.sa-xbox-essential-page .sa-xbox-playtime-copy{display:grid;gap:3px;min-width:0}
+.sa-xbox-essential-page .sa-xbox-playtime-kicker{font-size:10px;line-height:1.35;letter-spacing:.1em;opacity:.7}
+.sa-xbox-essential-page .sa-xbox-playtime-copy small{font-size:12px;line-height:1.4;opacity:.78}
+.sa-xbox-essential-page .sa-xbox-playtime-copy strong{font-size:18px;line-height:1.25}
+@media(max-width:700px){
+ .sa-xbox-essential-page .sa-xbox-details-heading{gap:4px 10px;margin:16px 0 12px}
+ .sa-xbox-essential-page .sa-xbox-details-heading>span{font-size:9px}
+ .sa-xbox-essential-page .sa-xbox-details-heading>strong{font-size:14px}
+ .sa-xbox-essential-page .sa-xbox-playtime{grid-template-columns:40px minmax(0,1fr);gap:10px;padding:12px}
+ .sa-xbox-essential-page .sa-xbox-playtime-icon{width:40px;height:40px;min-width:40px}
+ .sa-xbox-essential-page .sa-xbox-playtime-icon svg{width:36px;height:36px}
+}
+"""
+        css = css.rstrip() + "\n" + detail_improvements + "\n"
+
+    return css
 
 
 def patch_catalogue_theme(theme_dir: Path) -> None:
