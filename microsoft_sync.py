@@ -18,9 +18,9 @@ from microsoft_compat import (
     _all_images, _content_rating, _image, _screenshots, _size_bytes, _trailers,
 )
 from local_catalogue import (
-    apply_manual_enrichment,
     apply_specialized_editorial_data,
     filter_dlc_from_upcoming,
+    load_local_database,
     merge_local_catalogue,
     save_local_database,
     validate_local_database,
@@ -35,20 +35,6 @@ ADDED_DATES_PATH = ROOT / "xbox-essential-added-dates.json"
 GAMEPASS_DLC_PATH = ROOT / "data" / "editorial" / "xbox-catalogue-gamepass-dlc.json"
 SOURCE_NAME = "Microsoft Xbox Game Pass public catalog"
 LEGACY_HOST = "gamescriptions.com"
-
-
-def load_previous_catalog() -> dict:
-    if not CATALOG_PATH.exists():
-        raise RuntimeError(
-            "The previous published catalogue is missing. Refusing to publish without a metadata cache."
-        )
-    try:
-        payload = json.loads(CATALOG_PATH.read_text(encoding="utf-8"))
-    except (OSError, json.JSONDecodeError) as exc:
-        raise RuntimeError(f"Cannot read the previous published catalogue: {exc}") from exc
-    if not isinstance(payload, dict) or not isinstance(payload.get("games"), list):
-        raise RuntimeError("The previous catalogue does not match the expected site schema.")
-    return payload
 
 
 def _count_plan_rows(games: list[dict]) -> dict[str, int]:
@@ -274,26 +260,23 @@ def main() -> None:
     parser.add_argument("--language", default=os.getenv("XBOX_LANGUAGE", "en-US"))
     args = parser.parse_args()
 
-    previous_catalog = load_previous_catalog()
+    # The durable local DB is the only persistence source. The generated
+    # storefront JSON is an output, never a bootstrap or backup dependency.
+    local_db_seed = load_local_database()
     snapshot = MicrosoftCatalog(args.market, args.language).snapshot()
-    upcoming = build_upcoming_feed(snapshot, previous_catalog)
-    source_catalog = build_catalog(snapshot, previous_catalog, upcoming)
+    upcoming = build_upcoming_feed(snapshot)
+    source_catalog = build_catalog(snapshot, upcoming_feed=upcoming)
 
     # First validate the complete upstream snapshot before any local mutation.
-    # This still checks the exact Microsoft plan counts and source consistency.
     summary = validate_outputs(snapshot, source_catalog, upcoming)
 
-    # The persistent local database is the source of truth for all data that
-    # Microsoft does not own. Sync updates only explicit Microsoft fields;
-    # previously known games are retained as unavailable records, never deleted.
     catalog, local_db = merge_local_catalogue(
         source_catalog,
-        previous_catalog,
         non_game_products=snapshot.get("product_type_excluded_sample"),
         excluded_count=snapshot.get("product_type_excluded_count"),
         persist=False,
+        local_database=local_db_seed,
     )
-    manual_summary = apply_manual_enrichment(catalog, local_db)
     specialized_summary = apply_specialized_editorial_data(catalog, local_db)
     upcoming = filter_dlc_from_upcoming(upcoming, local_db)
     ultimate_page = (catalog.get("service_pages") or {}).get("ultimate")
@@ -308,7 +291,6 @@ def main() -> None:
         ]
 
     summary["storefront"] = validate_storefront_catalogue(catalog)
-    summary["manual_enrichment_legacy_compatibility"] = manual_summary
     summary["specialized_editorial"] = specialized_summary
     summary["local_database"] = validate_local_database(local_db)
     summary["microsoft_field_flow"] = validate_microsoft_field_flow(snapshot, catalog, local_db)
