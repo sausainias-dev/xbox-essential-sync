@@ -91,18 +91,23 @@ The importer verifies the ZIP manifest, hashes, sizes, JSON validity and allowed
 
 On mobile GitHub: open the repository → `data/editorial/` → **Add file** → **Upload files** → select the ZIP and commit it to `main`. That commit starts the workflow again. If the archive is missing or fails a check, publishing stops without changing the live theme.
 
-## Manual enrichment workflow
+## Manual enrichment editor (no JSON editing)
 
-Edit the appropriate file in `data/editorial/` or the matching game's `data` object in `data/catalogue.local.json`, then commit the change to `main`.
+Use the mobile-friendly [Add or edit game data form](https://github.com/sausainias-dev/xbox-essential-sync/issues/new?template=game-enrichment.yml). Enter the Xbox Store Product ID and only the fields you want to add or change.
 
-Recommended manual fields:
-- `playtime`: main story, main + extras, completionist, estimate type, source and confidence.
-- `localized_descriptions`: keyed by locale (`lt`, `en`, `de`, `fr`, `es`, etc.).
-- `dlc`: entity type, base game ID/name, standalone status and verified relationship.
-- `seo`: page title, meta description, intro and editorial status.
-- `manual`: reviewer, source, notes and last-reviewed date.
+The form supports:
+- Main story, main + extras and completionist hours, estimate method, source URL, confidence and verification date.
+- Localized descriptions in LT, EN, DE, FR and ES.
+- DLC/expansion names, URL, year, standalone status and base-game requirement.
+- Game modes, style tags, trailer/gameplay URLs, SEO title/meta description and editorial notes.
 
-The sync workflow preserves unknown/manual fields. For bulk editorial work, update one asset file at a time and validate its JSON before merging.
+Submitting the form as the repository owner validates the data, merges it into `data/editorial/manual-game-enrichment.json`, commits it to Git and starts the normal Microsoft/local-catalogue sync plus SellAuth publish workflow. The form workflow only processes issues created by the repository owner account `sausainias-dev`; other issue authors cannot change the local catalogue.
+
+### Assistant-assisted enrichment
+
+The assistant can update the exact same `manual-game-enrichment.json` file directly through the connected GitHub repository. Give the assistant a game name and its playtime/DLC/description research, or provide the Xbox Store Product ID for an unambiguous match. The assistant resolves the ID against the local catalogue, updates only manual fields, and leaves Microsoft-owned identity, plan membership and dates untouched. The normal sync then merges and publishes those changes.
+
+The manual overlay is authoritative for editor-owned fields. Blank form fields preserve existing content; they never erase previous values. The sync also mirrors manual playtime into `xbox-catalogue-playtime.json`, translations into the five existing language description assets, DLC into the separate local DLC index, and includes the same values in the published catalogue data. Git history retains each revision.
 
 ## Development and validation
 
