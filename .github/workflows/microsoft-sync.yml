@@ -122,7 +122,6 @@ jobs:
           SELLAUTH_THEME_ID: 257033
 
       - name: Migrate the retired enrichment overlay into specialized local sources once
-        if: github.event_name != 'pull_request'
         run: python scripts/migrate_legacy_enrichment.py
 
       - name: Fetch Microsoft facts and merge into persistent local database
