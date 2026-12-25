@@ -35,19 +35,15 @@ MICROSOFT_FIELDS = {
     "essential", "pc_game_pass", "premium", "ultimate",
     "ea_play", "ubisoft_classics", "new", "leaving",
     "release_date", "year",
-    "developer", "publisher", "genres", "platforms",
+    "developer", "publisher", "genres", "platforms", "description",
     "cover_url", "screenshot_urls", "image_hero_url", "image_titled_hero_url",
     "images", "trailers", "microsoft_trailers_raw", "approximate_size_bytes", "content_rating",
     "content_rating_system", "content_rating_value", "content_rating_age",
     "microsoft_product_type", "trailer_url", "gameplay_url",
 }
 
-# Empty API fields must not erase a researched value. Plan membership and
-# flags are intentionally excluded: those are authoritative source facts.
-KEEP_EXISTING_WHEN_EMPTY = {
-    "developer", "publisher", "genres", "platforms", "release_date", "year",
-    "description",
-}
+# Microsoft is authoritative for every field in MICROSOFT_FIELDS, including
+# empty media and rating values. An API omission clears stale cached facts.
 
 DATE_MAP_FIELDS = {
     "plan_added_dates", "leaving_dates",
@@ -197,7 +193,6 @@ def bootstrap_database(previous_catalog: dict, db_path: Path | None = None, pers
         "games": records,
         "dlc": {},
         "non_game_products": {},
-        "manual_records": {},
         "sync_history": [],
     }
     if persist:
@@ -230,34 +225,20 @@ def _merge_date_map(old: object, fresh: object) -> dict:
 
 
 def _merge_game_data(old_data: dict, fresh: dict) -> dict:
+    """Refresh all Microsoft-owned fields, even when the upstream value is empty."""
     merged = copy.deepcopy(old_data)
-
-    # Refresh the explicitly source-owned fields. The default behavior for
-    # every unlisted field is preservation, not replacement.
     for field in MICROSOFT_FIELDS:
         if field not in fresh:
             continue
         value = fresh[field]
-        if field in KEEP_EXISTING_WHEN_EMPTY and (value is None or value == "" or value == []):
-            if merged.get(field) not in (None, "", []):
-                continue
         if field in DATE_MAP_FIELDS:
             merged[field] = _merge_date_map(merged.get(field), value)
         else:
             merged[field] = copy.deepcopy(value)
 
-    # Descriptive fallback is retained only for text fields. Artwork and video
-    # are Microsoft-owned and explicitly cleared when the API no longer returns them.
-    for field in ("description", "developer", "publisher", "genres", "platforms"):
-        value = fresh.get(field)
-        if (merged.get(field) in (None, "", []) or field not in merged) and value not in (None, "", []):
-            merged[field] = copy.deepcopy(value)
-
-    # Preserve the full legacy/local object while ensuring identity is explicit.
     pid = product_id_from_game(fresh) or product_id_from_game(merged)
     if pid:
         merged["product_id"] = pid
-
     return merged
 
 
@@ -925,14 +906,28 @@ def apply_specialized_editorial_data(catalog: dict, db: dict, editorial_dir: Pat
     return stats
 
 
+def load_local_database(db_path: Path | None = None) -> dict:
+    """Load the durable local database; never recover it from generated storefront JSON."""
+    path = db_path or DEFAULT_DB_PATH
+    db = _load_json(path)
+    if db is None:
+        raise RuntimeError(
+            f"Persistent local database is missing: {path}. "
+            "Refusing to bootstrap from a generated storefront catalogue."
+        )
+    validate_local_database(db)
+    return db
+
+
 def merge_local_catalogue(
     fresh_catalog: dict,
-    previous_catalog: dict,
+    previous_catalog: dict | None = None,
     db_path: Path | None = None,
     now: str | None = None,
     non_game_products: dict | None = None,
     excluded_count: int | None = None,
     persist: bool = True,
+    local_database: dict | None = None,
 ) -> tuple[dict, dict]:
     """Upsert current Microsoft games into the durable local DB and return site view.
 
@@ -941,9 +936,14 @@ def merge_local_catalogue(
     """
     path = db_path or DEFAULT_DB_PATH
     timestamp = now or utc_now()
-    db = _load_json(path)
+    db = copy.deepcopy(local_database) if isinstance(local_database, dict) else _load_json(path)
     if db is None:
-        db = bootstrap_database(previous_catalog, path, persist=persist)
+        raise RuntimeError(
+            "Persistent local database is missing. Refusing to regenerate it from xbox-essential.json."
+        )
+    if not isinstance(db, dict):
+        raise RuntimeError("Persistent local database is invalid.")
+    db.pop("manual_records", None)
 
     records = db.get("games")
     if not isinstance(records, dict):
