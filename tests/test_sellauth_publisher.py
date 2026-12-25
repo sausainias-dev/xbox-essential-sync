@@ -259,7 +259,10 @@ class SellAuthPublisherTests(unittest.TestCase):
             copied_dlc = json.loads((assets / "xbox-essential-dlc.json").read_text(encoding="utf-8"))
             self.assertEqual(copied_dlc["count"], 1)
             self.assertEqual(copied_dlc["products"][0]["product_id"], "DLC-123")
-            immutable_catalogues = list(assets.glob("xbox-essential-*.json"))
+            immutable_catalogues = [
+                x for x in assets.glob("xbox-essential-*.json")
+                if x.name != "xbox-essential-dlc.json"
+            ]
             immutable_upcoming = list(assets.glob("upcoming-game-pass-games-*.json"))
             self.assertEqual([x.name for x in immutable_catalogues], ["xbox-essential-legacy-backup.json"])
             self.assertEqual([x.name for x in immutable_upcoming], ["upcoming-game-pass-games-legacy-backup.json"])
