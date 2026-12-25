@@ -278,7 +278,7 @@ def main() -> None:
     ]
     media_candidates = [
         game for game in ultimate_games
-        if game.get("screenshot_urls") and game.get("trailers")
+        if game.get("cover_url") and game.get("screenshot_urls") and game.get("trailers")
     ]
     candidate = next(iter(media_candidates), None)
     require(candidate is not None,
@@ -385,6 +385,21 @@ def main() -> None:
                 desktop.locator("[data-xbox-search]").fill(candidate_name)
                 matching_card = desktop.locator("[data-xbox-grid] [data-xbox-open]").filter(has_text=candidate_name).first
                 matching_card.wait_for(state="visible", timeout=30000)
+                cover_image = matching_card.locator(".sa-xbox-game-cover img").first
+                require(cover_image.count() == 1, f"Microsoft cover image is missing from the card: {candidate_name}")
+                cover_style = cover_image.evaluate("""image => ({
+                  objectFit:getComputedStyle(image).objectFit,
+                  objectPosition:getComputedStyle(image).objectPosition,
+                  transform:getComputedStyle(image).transform,
+                  naturalWidth:image.naturalWidth,
+                  naturalHeight:image.naturalHeight
+                })""")
+                require(cover_style["objectFit"] == "contain",
+                        f"Microsoft cover is cropped instead of fully contained: {cover_style}")
+                require(cover_style["transform"] == "none",
+                        f"Microsoft cover is zoomed and may be clipped: {cover_style}")
+                require(cover_style["naturalWidth"] > 0 and cover_style["naturalHeight"] > 0,
+                        f"Microsoft cover image did not load: {cover_style}")
                 clicked_game_key = matching_card.get_attribute("data-xbox-open") or ""
                 card_media = matching_card.locator("[data-xbox-card-media]")
                 require(card_media.count() == 1, f"Microsoft media previews are missing from the card: {candidate_name}")
@@ -548,6 +563,13 @@ def main() -> None:
                 mobile.locator("[data-xbox-search]").fill(candidate_name)
                 mobile_card = mobile.locator("[data-xbox-grid] [data-xbox-open]").filter(has_text=candidate_name).first
                 mobile_card.wait_for(state="visible", timeout=30000)
+                mobile_cover = mobile_card.locator(".sa-xbox-game-cover img").first
+                require(mobile_cover.count() == 1, "Mobile catalogue card is missing the Microsoft cover.")
+                mobile_cover_style = mobile_cover.evaluate(
+                    "image => ({objectFit:getComputedStyle(image).objectFit, transform:getComputedStyle(image).transform})"
+                )
+                require(mobile_cover_style["objectFit"] == "contain" and mobile_cover_style["transform"] == "none",
+                        f"Mobile Microsoft cover is cropped or zoomed: {mobile_cover_style}")
                 mobile_card_media = mobile_card.locator("[data-xbox-card-media]")
                 require(mobile_card_media.locator("[data-xbox-card-photo]").count() > 0,
                         "Mobile game card did not render Microsoft photo thumbnails.")
