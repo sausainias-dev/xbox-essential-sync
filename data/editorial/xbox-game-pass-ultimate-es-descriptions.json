@@ -1,7 +1,7 @@
 {
   "locale": "es-ES",
   "updated_at": "2026-12-25T00:00:00+00:00",
-  "description_count": 761,
+  "description_count": 770,
   "games": {
     "1000xResist": {
       "description": "1000xRESIST es una aventura narrativa de ciencia ficción ambientada mil años después de que una ocupación alienígena devastara a la humanidad. Una enfermedad mortal obligó a los supervivientes a refugiarse bajo tierra; la única persona inmune, Iris, acabó creando una sociedad de clones que la venera como la ALLMOTHER. Te pones en la piel de WATCHER, encargada de revivir e interpretar sus recuerdos mediante las llamadas Comuniones. Explora momentos clave de distintas épocas, cambia de un instante a otro dentro de los recuerdos para resolver puzles y descubre qué se oculta tras la historia oficial. El juego combina aventura en tercera persona, novela visual y exploración en primera persona. Su relato supera las 10 horas e incluye más de 15.000 líneas de diálogo con voz, una propuesta especialmente atractiva para quienes buscan juegos narrativos, misterios de ciencia ficción e historias sobre memoria e identidad."
@@ -469,7 +469,7 @@
       "description": "Investiga un asesinato en la ciudad decadente de Revachol en Disco Elysium: The Final Cut, un RPG narrativo donde las conversaciones y las decisiones definen al detective que interpretas. Despiertas sin recordar quién eres y debes reconstruir tu identidad mientras investigas un cadáver, interrogas a los habitantes y decides qué clase de policía quieres ser. Tus 24 habilidades funcionan como voces internas que discuten, aconsejan o sabotean tus decisiones, dando forma a diálogos y situaciones inesperadas. The Final Cut añade doblaje completo, nuevas escenas y misiones políticas que amplían las rutas de interpretación. No depende de combates tradicionales: la observación, la persuasión y la forma de pensar son tus herramientas principales. Una experiencia profunda para quienes buscan historias adultas, libertad de rol y decisiones con consecuencias."
     },
     "Dishonored 2": {
-      "description": "Elige cómo recuperar el trono en Dishonored 2, una aventura de acción y sigilo ambientada quince años después de los sucesos del primer juego. Puedes controlar a Emily Kaldwin o a Corvo Attano, y cada protagonista cuenta con poderes sobrenaturales y una perspectiva propia. Recorre la ciudad costera de Karnaca, infiltra mansiones llenas de mecanismos y atraviesa distritos dominados por facciones rivales. Decide si eliminas a tus objetivos o buscas soluciones no letales, y combina habilidades como el teletransporte, la manipulación de enemigos y los vínculos entre objetivos para crear estrategias personales. Las decisiones afectan al mundo y al desenlace, mientras los niveles abiertos recompensan la exploración y la experimentación. Ideal para fans del sigilo inmersivo y los juegos donde cada misión admite múltiples enfoques."
+      "description": "Quince años después de la peste de las ratas, una usurpadora sobrenatural arrebata el trono a la emperatriz Emily Kaldwin. Juega como Emily o Corvo Attano y viaja a Karnaca, una antigua ciudad costera que guarda la clave para recuperar el poder. Avanza en silencio por los tejados o enfréntate a tus enemigos directamente, combinando poderes sobrenaturales, dispositivos y armas mientras tus decisiones afectan a quienes te rodean."
     },
     "Dishonored: Death of the Outsider": {
       "description": "Conviértete en una asesina experta y busca al misterioso Forastero en Dishonored: Death of the Outsider, una aventura independiente ambientada en el universo de Dishonored. Billie Lurk se reúne con su antiguo mentor Daud para llevar a cabo una misión que la conduce a los rincones más oscuros de Karnaca y a los secretos del Vacío. Utiliza habilidades sobrenaturales, herramientas de infiltración y disfraces para entrar en bancos, clubes y lugares protegidos. El diseño de niveles permite elegir rutas, observar patrones de guardias y resolver objetivos mediante fuerza o sigilo. La historia explora el origen de una figura central de la saga y ofrece una nueva perspectiva sobre sus poderes y su influencia. Una experiencia compacta para quienes disfrutan de la acción sigilosa y los mundos de Arkane."
@@ -2285,6 +2285,33 @@
     },
     "DOOM": {
       "description": "Una instalación científica en Marte se convierte en una puerta al Infierno cuando un experimento de la UAC libera hordas de demonios. Eres el único marine capaz de frenar la invasión. No hay tiempo para esconderse ni esperar a recuperar salud. Mantente en movimiento, elige el arma adecuada para cada enemigo y utiliza ataques cuerpo a cuerpo devastadores para sobrevivir."
+    },
+    "Assassin's Creed® Chronicles: China": {
+      "description": "En 1526, la dinastía Ming empieza a derrumbarse y Shao Jun, la última asesina de la Hermandad china, regresa a su tierra para vengarse y reconstruir la orden. Esta aventura de sigilo en 2,5D te anima a estudiar las patrullas, moverte entre distintos planos del escenario y elegir el momento adecuado para atacar. Shao Jun combina artes marciales, una espada poderosa y su hoja oculta."
+    },
+    "Assassin's Creed® Chronicles: India": {
+      "description": "En 1841 crece la tensión entre el Imperio sij y la Compañía de las Indias Orientales. Cuando un maestro templario llega con un artefacto que perteneció a los Asesinos, Arbaaz Mir debe descubrir sus intenciones, recuperar el objeto y proteger a sus seres queridos. Recorre una India colonial llena de color y utiliza disfraces, sigilo y herramientas ingeniosas para evitar a los guardias o sorprenderlos."
+    },
+    "Assassin's Creed® Chronicles: Russia": {
+      "description": "En 1918, la revolución ha transformado Rusia y el asesino Nikolai Orelov recibe una última misión antes de abandonar la Orden y escapar con su familia. Durante la operación conoce a Anastasia, a quien debe proteger de los templarios. Alterna entre dos personajes, combina sigilo con armas de largo alcance y utiliza herramientas mecánicas para avanzar por un país sumido en el conflicto."
+    },
+    "Batman™: Arkham Knight": {
+      "description": "El Espantapájaros regresa a Gotham y reúne a una peligrosa alianza de villanos para lanzar un ataque definitivo contra Batman. La ciudad ha sido evacuada y sus calles están controladas por criminales. El Caballero Oscuro debe descubrir un plan que amenaza todo lo que juró proteger. Explora una Gotham enorme, recorre sus tejados, conduce el Batmóvil y combina dispositivos con técnicas de combate."
+    },
+    "Battlefield 3™": {
+      "description": "Battlefield 3 te sitúa en medio de combates modernos en distintos lugares del mundo. La campaña sigue a varios soldados mientras el conflicto se intensifica. En el multijugador, el trabajo en equipo, los vehículos y los grandes mapas son esenciales, y el entorno puede cambiar durante la batalla. Elige tu equipo, apoya a tu escuadrón y adapta tu estrategia a cada situación."
+    },
+    "Albion Online": {
+      "description": "Albion es un mundo medieval vivo que evoluciona gracias a sus jugadores. Reúne recursos, fabrica gran parte del equipo, comercia en los mercados locales y lucha por controlar territorios valiosos. No existen clases fijas, ya que las armas y la armadura determinan tu papel. Puedes prosperar como comerciante, especializarte en la artesanía o unirte a peligrosos enfrentamientos contra grupos rivales."
+    },
+    "Anno 1800™": {
+      "description": "El siglo XIX inaugura una era de industria, descubrimientos y expansión. Dirige tu propio imperio, diseña cadenas de producción, organiza rutas comerciales y construye ciudades capaces de sostener una economía cada vez más compleja. Establece asentamientos en nuevas tierras, envía expediciones por el mundo y decide cómo tratar con las potencias rivales, mediante la diplomacia, el comercio o la fuerza."
+    },
+    "BATTLETECH": {
+      "description": "En el año 3025, las grandes casas nobles llevan generaciones librando una guerra que se extiende por las estrellas. Sus batallas se deciden mediante enormes BattleMechs y los pilotos que los manejan. Dirige una compañía de mercenarios, recluta MechWarriors, negocia contratos y mantiene tus máquinas listas para luchar. En cada turno importan la posición, las armas y el daño recibido, mientras entre misiones debes gestionar las finanzas y la reputación."
+    },
+    "Cities: Skylines II - PC Edition": {
+      "description": "Empieza con un mapa vacío y conviértelo en una metrópolis viva donde cada decisión influye en la economía, el tráfico y la vida cotidiana de sus habitantes. Traza carreteras, organiza las redes de agua y electricidad, diseña barrios y gestiona los servicios públicos mientras la ciudad cambia con las estaciones. Cada ciudadano tiene su propio recorrido vital, así que tus decisiones dan forma a toda una comunidad."
     }
   }
 }

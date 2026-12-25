@@ -1,7 +1,7 @@
 {
   "locale": "fr-FR",
   "updated_at": "2026-12-25T00:00:00+00:00",
-  "description_count": 760,
+  "description_count": 769,
   "games": {
     "1000xResist": {
       "description": "Dans cette aventure de science-fiction narrative, l’humanité a presque disparu après l’arrivée d’envahisseurs extraterrestres et d’une maladie dévastatrice. Mille ans plus tard, explorez les souvenirs de différentes personnes et découvrez les secrets qui entourent la MÈRE-DE-TOUTES. Une histoire ambitieuse sur la mémoire, l’identité et les traumatismes."
@@ -478,7 +478,7 @@
       "description": "Incarnez un détective amnésique chargé d’élucider un meurtre dans la ville portuaire de Revachol. Vos compétences mentales prennent la forme de voix intérieures qui influencent vos dialogues et vos décisions. The Final Cut ajoute des doublages complets et des quêtes politiques inédites à ce jeu de rôle centré sur l’écriture et les choix."
     },
     "Dishonored 2": {
-      "description": "Incarnez Emily Kaldwin ou Corvo Attano dans une aventure d’infiltration surnaturelle où chaque mission peut être abordée de multiples façons. Utilisez des pouvoirs, des gadgets et l’environnement pour neutraliser vos adversaires ou traverser les lieux sans être vu. Le niveau de la Maison mécanique est notamment célèbre pour son architecture qui se transforme au fil de l’exploration."
+      "description": "Quinze ans après la peste des rats, une usurpatrice venue d'ailleurs s'empare du trône de l'impératrice Emily Kaldwin. Incarnez Emily ou Corvo Attano et partez pour Karnaca, une ancienne cité côtière dont les secrets pourraient permettre de reprendre le pouvoir. Progressez discrètement sur les toits ou affrontez vos ennemis de front, en combinant pouvoirs surnaturels, gadgets et armes. Vos choix auront des conséquences sur les habitants."
     },
     "Dishonored: Death of the Outsider": {
       "description": "Retrouvez Billie Lurk dans une mission visant à éliminer l’Outsider, figure mystérieuse au cœur de l’univers Dishonored. Infiltrez des lieux dangereux, utilisez des pouvoirs spécifiques et choisissez comment accomplir vos objectifs. Cette aventure indépendante propose une conclusion aux intrigues surnaturelles de la série."
@@ -2282,6 +2282,33 @@
     },
     "DOOM": {
       "description": "Un centre de recherche sur Mars devient une porte vers l'Enfer lorsqu'une expérience de l'UAC libère des hordes de démons. Vous êtes le dernier Marine capable de faire barrage à l'invasion. Il n'est pas question de se cacher ou d'attendre que la santé remonte. Restez en mouvement, choisissez la bonne arme pour chaque menace et utilisez des attaques rapprochées brutales pour survivre."
+    },
+    "Assassin's Creed® Chronicles: China": {
+      "description": "En 1526, la dynastie Ming commence à vaciller. Shao Jun, dernière survivante de la Confrérie chinoise des Assassins, retourne dans son pays pour se venger et reconstruire son ordre. Cette aventure d'infiltration en 2,5D vous demande d'observer les patrouilles, d'emprunter différents plans du décor et de choisir le moment idéal pour agir. Shao Jun maîtrise les arts martiaux, une puissante épée et une lame secrète."
+    },
+    "Assassin's Creed® Chronicles: India": {
+      "description": "En 1841, les tensions montent entre l'Empire sikh et la Compagnie britannique des Indes orientales. Lorsqu'un maître templier arrive avec un artefact autrefois détenu par les Assassins, Arbaaz Mir doit découvrir ses intentions, récupérer l'objet et protéger ses proches. Traversez une Inde coloniale aux couleurs riches en utilisant déguisements, discrétion et gadgets pour éviter les gardes ou les surprendre."
+    },
+    "Assassin's Creed® Chronicles: Russia": {
+      "description": "En 1918, la révolution a bouleversé la Russie et l'assassin Nikolaï Orelov reçoit une dernière mission avant de quitter l'Ordre pour fuir avec sa famille. Cette tâche le met sur la route d'Anastasia, qu'il doit protéger des Templiers. Alternez entre deux personnages, combinez infiltration et armes à longue portée et utilisez des outils mécaniques pour progresser dans un pays en pleine tourmente."
+    },
+    "Batman™: Arkham Knight": {
+      "description": "L'Épouvantail revient à Gotham et rassemble une alliance de criminels pour lancer une attaque décisive contre Batman. La ville a été évacuée et les rues sont aux mains des ennemis du Chevalier noir. Celui-ci doit découvrir un plan qui menace tout ce qu'il a juré de protéger. Explorez un Gotham immense, parcourez ses toits, pilotez la Batmobile et combinez gadgets et techniques de combat."
+    },
+    "Battlefield 3™": {
+      "description": "Battlefield 3 vous plonge au cœur de combats modernes dans plusieurs régions du monde. La campagne suit différents soldats au fil d'un conflit qui prend de l'ampleur. En multijoueur, la coopération, les véhicules et les grandes cartes sont essentiels, tandis que l'environnement peut se transformer pendant l'affrontement. Choisissez votre équipement, soutenez votre escouade et adaptez votre stratégie."
+    },
+    "Albion Online": {
+      "description": "Albion est un monde médiéval vivant, façonné par les joueurs qui l'habitent. Récoltez des ressources, fabriquez une grande partie de l'équipement, échangez sur les marchés locaux et disputez le contrôle de territoires précieux. Il n'existe pas de classes fixes : vos armes et votre armure définissent votre rôle. Faites fortune dans le commerce, spécialisez-vous dans l'artisanat ou rejoignez des combats dangereux contre des groupes rivaux."
+    },
+    "Anno 1800™": {
+      "description": "Le XIXe siècle ouvre une époque d'industrialisation, de découvertes et d'expansion ambitieuse. Prenez la tête d'un empire en pleine croissance, organisez les chaînes de production, planifiez les routes commerciales et bâtissez des villes capables de soutenir une économie toujours plus complexe. Fondez de nouvelles colonies, envoyez des expéditions autour du globe et choisissez comment traiter les puissances rivales, par la diplomatie, le commerce ou la force."
+    },
+    "BATTLETECH": {
+      "description": "En 3025, les grandes maisons nobles se livrent depuis des générations une guerre qui s'étend à travers les étoiles. Leurs batailles sont menées par de gigantesques BattleMechs et les pilotes qui les commandent. Dirigez une compagnie de mercenaires, recrutez des MechWarriors, négociez des contrats et entretenez vos machines. Chaque tour de combat exige de réfléchir au positionnement, aux armes et aux dégâts, tout en gérant vos finances et votre réputation entre les missions."
+    },
+    "Cities: Skylines II - PC Edition": {
+      "description": "Partez d'une carte vierge et transformez-la en métropole vivante où chaque décision influence l'économie, la circulation et le quotidien des habitants. Tracez les routes, planifiez les réseaux d'eau et d'électricité, dessinez les quartiers et gérez les services publics au fil des saisons. Chaque citoyen suit son propre parcours de vie : vos choix façonnent donc bien plus que des bâtiments, ils définissent toute une communauté."
     }
   }
 }

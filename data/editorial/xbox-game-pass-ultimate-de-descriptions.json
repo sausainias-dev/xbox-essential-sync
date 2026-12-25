@@ -1,7 +1,7 @@
 {
   "locale": "de-DE",
   "updated_at": "2026-12-25T00:00:00+00:00",
-  "description_count": 757,
+  "description_count": 766,
   "games": {
     "1000xResist": {
       "description": "1000xRESIST ist ein atmosphärisches Science-Fiction-Abenteuer über Erinnerung, Identität und das Überleben der Menschheit. Eine außerirdische Spezies hat eine tödliche Krankheit auf die Erde gebracht; die wenigen Überlebenden leben tausend Jahre später unter der Führung der unsterblichen ALLMUTTER Iris in unterirdischen Anlagen. Du spielst eine Beobachterin, die Erinnerungen aus verschiedenen Perspektiven erlebt - bis eine verstörende Wahrheit das gesamte Weltbild ins Wanken bringt. Besonders spannend ist die Erzählweise, die Themen wie Trauma, Loyalität und Macht miteinander verknüpft."
@@ -478,7 +478,7 @@
       "description": "In Disco Elysium: The Final Cut erwachst du als schwer angeschlagener Ermittler in der heruntergekommenen Stadt Revachol - ohne klare Erinnerung an deine Vergangenheit. Untersuche einen Mordfall, befrage Bewohner und entscheide, welche Art von Polizist du sein willst. Deine Gedanken und inneren Stimmen werden zu einem eigenen Fähigkeitssystem, das Gespräche und Entscheidungen beeinflusst. Die vollständig vertonte Final-Cut-Fassung macht dieses ungewöhnliche Rollenspiel zu einer dichten Mischung aus Krimi, politischer Satire und persönlicher Charakterstudie."
     },
     "Dishonored 2": {
-      "description": "Dishonored 2 lässt dich als Emily Kaldwin oder Corvo Attano eine Verschwörung aufdecken, die den Thron von Dunwall bedroht. In der Küstenstadt Karnaca kombinierst du übernatürliche Kräfte, Waffen und Schleichen, um jedes Ziel auf deine Weise zu erreichen. Du kannst lautlos vorgehen, Gegner austricksen oder einen direkten Angriff wagen. Deine Entscheidungen beeinflussen den Verlauf und den Zustand der Welt. Besonders spannend: Viele Missionen bieten mehrere Wege, Geheimnisse und kreative Möglichkeiten, die Umgebung zu nutzen."
+      "description": "Fünfzehn Jahre nach der Rattenplage wird Kaiserin Emily Kaldwin von einer übernatürlichen Usurpatorin vom Thron gestoßen. Spiele Emily oder Corvo Attano und reise nach Karnaca, einer einst prächtigen Küstenstadt, die den Schlüssel zur Rückkehr an die Macht birgt. Schleiche über Dächer oder stelle dich Gegnern offen, kombiniere übernatürliche Kräfte mit Werkzeugen und Waffen und bestimme mit deinen Entscheidungen das Schicksal der Menschen um dich herum."
     },
     "Dishonored: Death of the Outsider": {
       "description": "In Dishonored: Death of the Outsider schlüpfst du in die Rolle der Auftragskillerin Billie Lurk und begibst dich auf eine gefährliche Mission: den Outsider aufzuspüren und zu Fall zu bringen. Mit besonderen Fähigkeiten, ungewöhnlichen Werkzeugen und viel Bewegungsfreiheit planst du deine Einsätze selbst. Beobachte Patrouillen, entdecke alternative Zugänge und entscheide, ob du unbemerkt bleibst oder deine Gegner direkt konfrontierst. Das eigenständige Abenteuer erweitert das Dishonored-Universum um eine düstere Geschichte über Macht und Konsequenzen."
@@ -2273,6 +2273,33 @@
     },
     "DOOM": {
       "description": "Eine Forschungseinrichtung auf dem Mars wird zum Tor zur Hölle, als ein Experiment der UAC Dämonenhorden freisetzt. Du bist der einzige Marine, der zwischen der Invasion und der Menschheit steht. Verstecken oder auf die Regeneration der Gesundheit warten ist keine Option. Bleib in Bewegung, wähle für jeden Gegner die passende Waffe und setze brutale Nahkampfangriffe ein, um zu überleben."
+    },
+    "Assassin's Creed® Chronicles: China": {
+      "description": "Im Jahr 1526 beginnt die Ming-Dynastie zu zerfallen. Shao Jun, die letzte überlebende Assassinin der chinesischen Bruderschaft, kehrt in ihre Heimat zurück, um Rache zu nehmen und den Orden wieder aufzubauen. Dieses 2,5D-Stealth-Abenteuer verlangt, Wachrouten zu beobachten, verschiedene Ebenen der Umgebung zu nutzen und den richtigen Moment für einen Angriff abzupassen. Shao Jun verbindet Kampfkunst mit Schwert und versteckter Klinge."
+    },
+    "Assassin's Creed® Chronicles: India": {
+      "description": "Im Jahr 1841 wächst die Spannung zwischen dem Sikh-Reich und der Ostindien-Kompanie. Als ein Templermeister mit einem geheimnisvollen Artefakt des Assassinenordens eintrifft, muss Arbaaz Mir seine Absichten aufdecken, den Gegenstand zurückholen und seine Freunde schützen. Bewege dich durch das farbenprächtige Indien der Kolonialzeit und nutze Verkleidungen, Heimlichkeit und raffinierte Werkzeuge, um Wachen zu umgehen oder zu überraschen."
+    },
+    "Assassin's Creed® Chronicles: Russia": {
+      "description": "Im Jahr 1918 hat die Revolution Russland verändert. Der Assassine Nikolai Orelov erhält einen letzten Auftrag, bevor er den Orden verlassen und mit seiner Familie fliehen kann. Dabei begegnet er Anastasia, die vor den Templern geschützt werden muss. Wechsle zwischen zwei Figuren, verbinde heimliches Vorgehen mit Fernkampfwaffen und nutze mechanische Hilfsmittel, um dich durch ein Land im Umbruch zu bewegen."
+    },
+    "Batman™: Arkham Knight": {
+      "description": "Scarecrow kehrt nach Gotham zurück und vereint eine gefährliche Gruppe von Schurken zu einem letzten Angriff auf Batman. Die Stadt ist evakuiert und die Straßen werden von Verbrechern kontrolliert. Der Dunkle Ritter muss einen Plan aufdecken, der alles bedroht, was er zu schützen geschworen hat. Erkunde ein weitläufiges Gotham, bewege dich über die Dächer, setze das Batmobil ein und kombiniere Gadgets mit Kampffertigkeiten."
+    },
+    "Battlefield 3™": {
+      "description": "Battlefield 3 versetzt dich mitten in moderne Gefechte an verschiedenen internationalen Schauplätzen. Die Kampagne begleitet mehrere Soldaten durch einen eskalierenden Konflikt. Im Mehrspielermodus stehen Teamwork, Fahrzeuge und große Karten im Mittelpunkt, deren Umgebung sich während der Kämpfe verändern kann. Wähle deine Ausrüstung, unterstütze deine Einheit und passe deine Taktik laufend an."
+    },
+    "Albion Online": {
+      "description": "Albion ist eine lebendige mittelalterliche Welt, die von ihren Bewohnern geprägt wird. Spieler sammeln Rohstoffe, stellen einen großen Teil der Ausrüstung selbst her, handeln auf lokalen Märkten und kämpfen um wertvolle Gebiete. Feste Charakterklassen gibt es nicht, denn Waffen und Rüstung bestimmen deine Rolle. Baue als Händler ein Vermögen auf, spezialisiere dich auf Handwerk oder schließe dich gefährlichen Gefechten gegen rivalisierende Gruppen an."
+    },
+    "Anno 1800™": {
+      "description": "Das 19. Jahrhundert bringt Industrie, Entdeckungen und große Veränderungen. Übernimm die Führung eines wachsenden Reiches, entwirf Produktionsketten, plane Handelsrouten und errichte Städte, die eine immer komplexere Wirtschaft tragen. Besiedle neue Gebiete, entsende Expeditionen rund um den Globus und entscheide, wie du mit rivalisierenden Mächten umgehst. Wohlstand erreichst du durch Diplomatie und Handel oder durch militärische Stärke."
+    },
+    "BATTLETECH": {
+      "description": "Im Jahr 3025 führen die großen Adelshäuser seit Generationen Krieg zwischen den Sternen. Ihre Schlachten werden von gewaltigen BattleMechs und den Piloten in ihren Cockpits ausgetragen. Führe eine Söldnerkompanie, rekrutiere MechWarriors, verhandle Aufträge und halte deine Maschinen einsatzbereit. In den rundenbasierten Gefechten zählen Positionierung, Waffenwahl und Schadensmanagement, während du zwischen den Missionen Finanzen, Ruf und Basis verwalten musst."
+    },
+    "Cities: Skylines II - PC Edition": {
+      "description": "Beginne auf einer leeren Karte und entwickle daraus eine lebendige Metropole, in der jede Entscheidung Wirtschaft, Verkehr und Alltag der Bewohner beeinflusst. Baue Straßen, plane Wasser- und Stromversorgung, gestalte Stadtviertel und verwalte öffentliche Dienste, während sich die Stadt durch wechselnde Jahreszeiten entwickelt. Jeder Einwohner hat einen eigenen Lebensweg, sodass deine Entscheidungen nicht nur Gebäude, sondern eine ganze Gemeinschaft prägen."
     }
   }
 }

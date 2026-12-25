@@ -1,7 +1,7 @@
 {
   "locale": "en-US",
   "updated_at": "2026-12-25T00:00:00+00:00",
-  "description_count": 740,
+  "description_count": 749,
   "games": {
     "FreeStyle Football 2": {
       "description_en": "FreeStyle Football 2 brings online football to fast 5v5 matches built around distinct player roles. Choose a character, make use of their individual skills and work with teammates to create openings against the opposition. Official game materials highlight a colourful cast, iconic pitches from around the world and controller feedback that helps bring each match to life. Individual flair matters, but coordinated team play is at the centre of every match."
@@ -988,7 +988,7 @@
       "description_en": "Disco Elysium: The Final Cut is an enhanced edition of the original role-playing game developed and published by ZA/UM. It retains the core gameplay and narrative while adding full voice acting, new quests, additional endings, and other narrative revisions."
     },
     "Dishonored 2": {
-      "description_en": "Dishonored 2 is a first-person action video game and the sequel to Dishonored. It borrows many of the gameplay elements from the first opus: players define their own play style by blending action, assassination, stealth, mobility and combat. Combining tools at their disposal, players are allowed options to eliminate enemies, whether they..."
+      "description_en": "Fifteen years after the Rat Plague, an otherworldly usurper takes Empress Emily Kaldwin's throne and leaves the Isles on the brink of crisis. Play as Emily or Corvo Attano and travel to Karnaca, a once-brilliant coastal city holding the key to restoring the empire. Move unseen across rooftops or confront enemies directly, combining supernatural powers, gadgets and weapons while your choices shape the fate of those around you."
     },
     "Dishonored: Death of the Outsider": {
       "description_en": "Dishonored: Death of the Outsider is a stand-alone expansion pack and a sequel to Dishonored 2. The game features all the series' hallmarks, including brutal combat systems, unique level design and immersive story-telling that responds to your every choice. With compelling characters and exhilarating action, Death of the Outsider is the p..."
@@ -2222,6 +2222,33 @@
     },
     "DOOM": {
       "description_en": "A research facility on Mars becomes a gateway to Hell after a UAC experiment unleashes waves of demons. You are the lone Marine standing between the invasion and humanity. There is no time to hide or wait for health to recover. Keep moving, choose the right weapon for each threat and use brutal close-range attacks to survive the relentless assault."
+    },
+    "Assassin's Creed® Chronicles: China": {
+      "description_en": "In 1526, the Ming dynasty is beginning to crumble and Shao Jun, the last surviving Assassin of the Chinese Brotherhood, returns home seeking revenge and a chance to rebuild her order. This 2.5D stealth adventure asks you to study guard patrols, move between foreground and background routes and choose the right moment to strike. Shao Jun combines martial arts with a powerful sword and her distinctive hidden blade."
+    },
+    "Assassin's Creed® Chronicles: India": {
+      "description_en": "In 1841, tensions rise between the Sikh Empire and the East India Company. When a Templar Master arrives with a mysterious artefact once held by the Assassins, Arbaaz Mir must discover his purpose, recover the object and protect the people close to him. Move through richly coloured colonial India, using disguise, stealth and a range of clever tools to avoid guards or take them by surprise."
+    },
+    "Assassin's Creed® Chronicles: Russia": {
+      "description_en": "In 1918, revolution has transformed Russia and Assassin Nikolai Orelov is given one final mission before he can leave the Order and escape with his family. The assignment brings him into contact with Anastasia, whom he must help protect from the Templars. Switch between two characters, combine stealth with long-range weapons and use mechanical tools to move through a country in turmoil."
+    },
+    "Batman™: Arkham Knight": {
+      "description_en": "Scarecrow returns to Gotham and brings together a dangerous alliance of villains for a final assault on Batman. With the city evacuated and its streets controlled by criminals, the Dark Knight must uncover a plan that threatens everything he has sworn to protect. Explore a vast version of Gotham, move across its rooftops, use the Batmobile and combine gadgets with combat skills to take on the city's most dangerous enemies."
+    },
+    "Battlefield 3™": {
+      "description_en": "Battlefield 3 places you in the middle of modern combat across a range of international locations. Its campaign follows several soldiers through an escalating conflict, while multiplayer battles focus on teamwork, vehicles and large maps where the environment can change as the fight unfolds. Choose your equipment, support your squad and adapt your approach as the battlefield shifts around you."
+    },
+    "Albion Online": {
+      "description_en": "Albion is a living medieval world shaped by the people who inhabit it. Players gather resources, craft much of the equipment used across the world, trade in local markets and fight for control of valuable territory. There are no fixed character classes, so your weapons and armour define your role. Build a fortune as a trader, become a dedicated crafter or join dangerous battles against rival groups."
+    },
+    "Anno 1800™": {
+      "description_en": "The nineteenth century opens an age of industry, discovery and ambitious expansion. Take charge of your own growing empire, design production chains, plan trade routes and build cities that can support an increasingly complex economy. Settle new lands, send expeditions around the globe and decide how to deal with rival powers. Prosper through diplomacy and commerce or use military strength to protect your ambitions."
+    },
+    "BATTLETECH": {
+      "description_en": "The year is 3025, and the great noble houses have waged war across the stars for generations. Their conflicts are fought by towering BattleMechs and the pilots who command them. Lead a mercenary company, recruit MechWarriors, negotiate contracts and maintain your ageing machines. On the battlefield, positioning, weapon choice and damage management matter in every turn, while life between missions means balancing finances, reputation and your mobile base."
+    },
+    "Cities: Skylines II - PC Edition": {
+      "description_en": "Begin with an empty map and turn it into a living metropolis where every decision affects the economy, traffic and daily lives of residents. Lay roads, plan water and power networks, shape neighbourhoods and manage public services as the city grows through changing seasons. Citizens follow their own life paths, so your choices influence more than buildings: they shape the community that calls your city home."
     }
   }
 }

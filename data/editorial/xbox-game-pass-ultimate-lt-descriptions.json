@@ -1,7 +1,7 @@
 {
   "locale": "lt-LT",
   "updated_at": "2026-12-25T00:00:00+00:00",
-  "description_count": 757,
+  "description_count": 766,
   "games": {
     "1000xResist": {
       "description": "1000xRESIST - tai kvapą gniaužiantis mokslinės fantastikos nuotykis, nukeliantis į nežinomus ateities metus. Žemę užklupo mirtina liga, kurią paskleidė pražūtinga ateivių invazija, privertusi žmonijos likučius slėptis giliuose požemiuose. Šiame tamsiame ir pavojingame pasaulyje jūs tampate Stebėtoju, kurio sprendimai lems išlikimą."
@@ -430,7 +430,7 @@
       "description": "Disco Elysium The Final Cut yra gerokai išplėstas ir patobulintas originalaus, daugybę apdovanojimų pelniusio vaidmenų žaidimo leidimas. Jis išlaiko originalią, gilią žaidimo mechaniką bei nepakartojamą pasakojimą, tačiau prideda pilną profesionalų įgarsinimą visiems veikėjams, visiškai naujas užduotis, papildomas pabaigas ir dar daugiau naratyvinių atnaujinimų."
     },
     "Dishonored 2": {
-      "description": "Dishonored 2 yra pirmojo asmens veiksmo žaidimas ir tiesioginis puikiai įvertinto originalo tęsinys. Jis pasiskolina daugelį geriausių pirmosios dalies elementų žaidėjai patys susikuria savo unikalų žaidimo stilių, derindami veiksmą, tylius nužudymus, sėlinimą ir antgamtinį mobilumą. Derindami turimus įrankius, galite patys nuspręsti, kaip eliminuoti priešus."
+      "description": "Po daugelio metų nuo žiurkių maro pabaigos imperatorienės Emily Kaldwin sostą užgrobia paslaptinga uzurpatorė. Emily arba Corvo Attano keliauja į Karnaką, kadaise klestėjusį pakrantės miestą, kuriame slypi raktas į sosto susigrąžinimą. Pasirink slaptą kelią ar atvirą kovą, naudok antgamtines galias, įrankius ir skirtingus ginklus, o tavo veiksmai nulems, kas išliks gyvas."
     },
     "Dishonored: Death of the Outsider": {
       "description": "Dishonored Death of the Outsider yra visiškai savarankiškas žaidimo papildymas ir kartu Dishonored 2 tęsinys. Šiame žaidime rasite visus serijos skiriamuosius bruožus - nuo žiaurios ir dinamiškos kovos sistemos, unikalaus lygių dizaino iki įtraukiančios, gilios istorijos, kuri tiesiogiai reaguoja į kiekvieną jūsų priimtą sprendimą."
@@ -2273,6 +2273,33 @@
     },
     "DOOM": {
       "description": "Mokslinių tyrimų bazė Marse tampa pragaro vartais, kai UAC eksperimentai išleidžia į pasaulį demonų ordas. Tu esi vienintelis jūrų pėstininkas, galintis sustabdyti invaziją. Nėra laiko slėptis ar laukti, kol atsistatys sveikata: judėk greitai, keisk ginklus pagal priešo silpnybes ir naudok artimos kovos žudymus, kad išliktum gyvas."
+    },
+    "Assassin's Creed® Chronicles: China": {
+      "description": "1526 metų Kinijoje Mingų dinastija pradeda silpti, o paskutinė Kinijos Asasinų Brolijos narė Shao Jun grįžta į tėvynę atkeršyti ir atkurti savo ordino. Tai 2.5D slaptumo nuotykis, kuriame svarbu stebėti sargybinių maršrutus, slėptis skirtinguose aplinkos sluoksniuose ir pasirinkti tinkamą momentą smūgiui. Shao Jun naudoja kovos meną, kardą ir unikalų paslėptą ašmenį."
+    },
+    "Assassin's Creed® Chronicles: India": {
+      "description": "1841 metais Indijoje didėja įtampa tarp Sikhų imperijos ir Rytų Indijos bendrovės. Meistras Tamplierius atvyksta su paslaptingu Asasinų ordinui priklausiusiu artefaktu, todėl Arbaaz Mir turi jį susigrąžinti ir apsaugoti savo artimuosius. Judėk per spalvingą kolonijinės Indijos aplinką, naudok slėpimąsi, apgaulę ir išradingus įrankius, kad išvengtum sargybinių arba juos įveiktum."
+    },
+    "Assassin's Creed® Chronicles: Russia": {
+      "description": "1918 metais Rusijoje revoliucija pakeičia senąją tvarką, o Asasinas Nikolajus Orelovas gauna paskutinę pavojingą užduotį prieš palikdamas ordiną ir išvykdamas su šeima. Jo kelias susikerta su Anastasija, kuriai reikia pagalbos pabėgti nuo Templierių. Žaisk dviem veikėjais, keisk slaptą infiltraciją į šūvius iš toli ir naudok techninius įrankius, kad prasiskintum kelią per neramų miestą."
+    },
+    "Batman™: Arkham Knight": {
+      "description": "Kaliausė suvienija Gothamo nusikaltėlių pasaulį paskutiniam puolimui prieš Betmeną. Miestas evakuotas, gatvėse siautėja pavojingiausi jo priešai, o Tamsos Riteris turi sustabdyti planą, galintį visiems laikams pakeisti Gothamo ateitį. Tyrinėk didžiulį miestą nuo stogų iki požemių, naudok Batmobilį, derink įrangą ir kovos įgūdžius, o kiekvieną susidūrimą spręsk savo tempu."
+    },
+    "Battlefield 3™": {
+      "description": "Šiuolaikinio karo veiksmas persikelia į skirtingus pasaulio taškus, kur nedidelės karių grupės susiduria su didžiule ugnies galia ir nuolat griūvančia aplinka. Vieno žaidėjo kampanijoje keičiasi kelių karių perspektyvos, o daugelio žaidėjų kovose svarbiausia komandos darna, transporto priemonės ir gebėjimas išnaudoti žemėlapio aplinką."
+    },
+    "Albion Online": {
+      "description": "Albionas yra gyvas viduramžių pasaulis, kuriame beveik kiekvieną ginklą, šarvą ar įrankį pagamina patys žaidėjai. Pasirink, kokiu keliu kursi savo vardą: rink išteklius, prekiauk, gamink įrangą, užimk teritorijas arba leiskis į pavojingas kovas prieš kitus nuotykių ieškotojus. Čia nėra griežtų profesijų klasių, todėl tavo vaidmenį lemia pasirinkta apranga ir gebėjimai."
+    },
+    "Anno 1800™": {
+      "description": "XIX amžius atveria naują pramonės ir atradimų erą, o tu tampi valdovu, kurio sprendimai formuoja ištisų miestų ateitį. Kurk gamybos grandines, planuok uostus ir prekybos maršrutus, rūpinkis gyventojų poreikiais bei plėsk savo įtaką naujuose žemynuose. Gali siekti klestėjimo diplomatija ir prekyba arba įtvirtinti galią karine jėga."
+    },
+    "BATTLETECH": {
+      "description": "3025 metais didieji žvaigždžių namai jau šimtmečius kariauja, o jų mūšius sprendžia milžiniškos mechanizuotos kovos mašinos. Vadovauk samdinių kuopai, verbuok pilotus, priimk užsakymus ir prižiūrėk savo BattleMech flotilę. Taktinėse paeiliui vykstančiose kovose svarbi kiekviena pozicija, ginklo pasirinkimas ir šarvų būklė, o tarp misijų teks valdyti finansus, reputaciją ir savo bazę."
+    },
+    "Cities: Skylines II - PC Edition": {
+      "description": "Pradėk nuo tuščio žemėlapio ir paversk jį gyvu didmiesčiu, kuriame kiekvienas sprendimas atsiliepia ekonomikai, eismui ir gyventojų kasdienybei. Tiesk kelius, planuok vandentiekį ir elektros tinklus, kurk rajonus, valdyk paslaugas ir stebėk, kaip miestas auga per metų laikus. Kiekvienas gyventojas turi savo gyvenimo kelią, todėl tavo planai formuoja ne tik pastatus, bet ir bendruomenę."
     }
   }
 }

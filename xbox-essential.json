@@ -8,7 +8,7 @@
     "ea_play": "https://www.xbox.com/en-US/xbox-game-pass/games",
     "ubisoft_classics": "https://www.xbox.com/en-US/xbox-game-pass/games"
   },
-  "updated_at": "2026-12-25T01:12:23.245459+00:00",
+  "updated_at": "2026-12-25T01:17:00.633915+00:00",
   "service_counts": {
     "essential": 114,
     "pc": 572,
@@ -5625,7 +5625,20 @@
       "product_id": "9PDC9X7BKZR3",
       "source_product_ids": [
         "9PDC9X7BKZR3"
-      ]
+      ],
+      "localized_descriptions": {
+        "lt": "Albionas yra gyvas viduramžių pasaulis, kuriame beveik kiekvieną ginklą, šarvą ar įrankį pagamina patys žaidėjai. Pasirink, kokiu keliu kursi savo vardą: rink išteklius, prekiauk, gamink įrangą, užimk teritorijas arba leiskis į pavojingas kovas prieš kitus nuotykių ieškotojus. Čia nėra griežtų profesijų klasių, todėl tavo vaidmenį lemia pasirinkta apranga ir gebėjimai.",
+        "en": "Albion is a living medieval world shaped by the people who inhabit it. Players gather resources, craft much of the equipment used across the world, trade in local markets and fight for control of valuable territory. There are no fixed character classes, so your weapons and armour define your role. Build a fortune as a trader, become a dedicated crafter or join dangerous battles against rival groups.",
+        "de": "Albion ist eine lebendige mittelalterliche Welt, die von ihren Bewohnern geprägt wird. Spieler sammeln Rohstoffe, stellen einen großen Teil der Ausrüstung selbst her, handeln auf lokalen Märkten und kämpfen um wertvolle Gebiete. Feste Charakterklassen gibt es nicht, denn Waffen und Rüstung bestimmen deine Rolle. Baue als Händler ein Vermögen auf, spezialisiere dich auf Handwerk oder schließe dich gefährlichen Gefechten gegen rivalisierende Gruppen an.",
+        "fr": "Albion est un monde médiéval vivant, façonné par les joueurs qui l'habitent. Récoltez des ressources, fabriquez une grande partie de l'équipement, échangez sur les marchés locaux et disputez le contrôle de territoires précieux. Il n'existe pas de classes fixes : vos armes et votre armure définissent votre rôle. Faites fortune dans le commerce, spécialisez-vous dans l'artisanat ou rejoignez des combats dangereux contre des groupes rivaux.",
+        "es": "Albion es un mundo medieval vivo que evoluciona gracias a sus jugadores. Reúne recursos, fabrica gran parte del equipo, comercia en los mercados locales y lucha por controlar territorios valiosos. No existen clases fijas, ya que las armas y la armadura determinan tu papel. Puedes prosperar como comerciante, especializarte en la artesanía o unirte a peligrosos enfrentamientos contra grupos rivales."
+      },
+      "editorial": {
+        "description_source_url": "https://store.steampowered.com/app/761890/Albion_Online/",
+        "description_last_verified": "2026-12-25",
+        "description_style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
+      },
+      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00"
     },
     {
       "game_modes": [
@@ -6024,7 +6037,20 @@
       "product_id": "9P1VNX9Z03N5",
       "source_product_ids": [
         "9P1VNX9Z03N5"
-      ]
+      ],
+      "localized_descriptions": {
+        "lt": "XIX amžius atveria naują pramonės ir atradimų erą, o tu tampi valdovu, kurio sprendimai formuoja ištisų miestų ateitį. Kurk gamybos grandines, planuok uostus ir prekybos maršrutus, rūpinkis gyventojų poreikiais bei plėsk savo įtaką naujuose žemynuose. Gali siekti klestėjimo diplomatija ir prekyba arba įtvirtinti galią karine jėga.",
+        "en": "The nineteenth century opens an age of industry, discovery and ambitious expansion. Take charge of your own growing empire, design production chains, plan trade routes and build cities that can support an increasingly complex economy. Settle new lands, send expeditions around the globe and decide how to deal with rival powers. Prosper through diplomacy and commerce or use military strength to protect your ambitions.",
+        "de": "Das 19. Jahrhundert bringt Industrie, Entdeckungen und große Veränderungen. Übernimm die Führung eines wachsenden Reiches, entwirf Produktionsketten, plane Handelsrouten und errichte Städte, die eine immer komplexere Wirtschaft tragen. Besiedle neue Gebiete, entsende Expeditionen rund um den Globus und entscheide, wie du mit rivalisierenden Mächten umgehst. Wohlstand erreichst du durch Diplomatie und Handel oder durch militärische Stärke.",
+        "fr": "Le XIXe siècle ouvre une époque d'industrialisation, de découvertes et d'expansion ambitieuse. Prenez la tête d'un empire en pleine croissance, organisez les chaînes de production, planifiez les routes commerciales et bâtissez des villes capables de soutenir une économie toujours plus complexe. Fondez de nouvelles colonies, envoyez des expéditions autour du globe et choisissez comment traiter les puissances rivales, par la diplomatie, le commerce ou la force.",
+        "es": "El siglo XIX inaugura una era de industria, descubrimientos y expansión. Dirige tu propio imperio, diseña cadenas de producción, organiza rutas comerciales y construye ciudades capaces de sostener una economía cada vez más compleja. Establece asentamientos en nuevas tierras, envía expediciones por el mundo y decide cómo tratar con las potencias rivales, mediante la diplomacia, el comercio o la fuerza."
+      },
+      "editorial": {
+        "description_source_url": "https://www.ubisoft.com/en-us/game/anno/1800",
+        "description_last_verified": "2026-12-25",
+        "description_style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
+      },
+      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00"
     },
     {
       "name": "Anno 1800™ Console Edition",
@@ -6701,8 +6727,8 @@
         "Multi-Player Online Battle Arena"
       ],
       "platforms": [
-        "PC (Microsoft Windows)",
         "Xbox Series X|S",
+        "PC (Microsoft Windows)",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {
@@ -8238,9 +8264,19 @@
       "editorial": {
         "playtime_source_label": "Original archived local metadata / HowLongToBeat-tagged estimate",
         "playtime_source_url": "https://gamescriptions.com/game/8223",
-        "source_record_type": "hltb_main_story_average"
+        "source_record_type": "hltb_main_story_average",
+        "description_source_url": "https://www.ubisoft.com/en-us/game/assassins-creed/chronicles",
+        "description_last_verified": "2026-12-25",
+        "description_style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
       },
-      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00"
+      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00",
+      "localized_descriptions": {
+        "lt": "1526 metų Kinijoje Mingų dinastija pradeda silpti, o paskutinė Kinijos Asasinų Brolijos narė Shao Jun grįžta į tėvynę atkeršyti ir atkurti savo ordino. Tai 2.5D slaptumo nuotykis, kuriame svarbu stebėti sargybinių maršrutus, slėptis skirtinguose aplinkos sluoksniuose ir pasirinkti tinkamą momentą smūgiui. Shao Jun naudoja kovos meną, kardą ir unikalų paslėptą ašmenį.",
+        "en": "In 1526, the Ming dynasty is beginning to crumble and Shao Jun, the last surviving Assassin of the Chinese Brotherhood, returns home seeking revenge and a chance to rebuild her order. This 2.5D stealth adventure asks you to study guard patrols, move between foreground and background routes and choose the right moment to strike. Shao Jun combines martial arts with a powerful sword and her distinctive hidden blade.",
+        "de": "Im Jahr 1526 beginnt die Ming-Dynastie zu zerfallen. Shao Jun, die letzte überlebende Assassinin der chinesischen Bruderschaft, kehrt in ihre Heimat zurück, um Rache zu nehmen und den Orden wieder aufzubauen. Dieses 2,5D-Stealth-Abenteuer verlangt, Wachrouten zu beobachten, verschiedene Ebenen der Umgebung zu nutzen und den richtigen Moment für einen Angriff abzupassen. Shao Jun verbindet Kampfkunst mit Schwert und versteckter Klinge.",
+        "fr": "En 1526, la dynastie Ming commence à vaciller. Shao Jun, dernière survivante de la Confrérie chinoise des Assassins, retourne dans son pays pour se venger et reconstruire son ordre. Cette aventure d'infiltration en 2,5D vous demande d'observer les patrouilles, d'emprunter différents plans du décor et de choisir le moment idéal pour agir. Shao Jun maîtrise les arts martiaux, une puissante épée et une lame secrète.",
+        "es": "En 1526, la dinastía Ming empieza a derrumbarse y Shao Jun, la última asesina de la Hermandad china, regresa a su tierra para vengarse y reconstruir la orden. Esta aventura de sigilo en 2,5D te anima a estudiar las patrullas, moverte entre distintos planos del escenario y elegir el momento adecuado para atacar. Shao Jun combina artes marciales, una espada poderosa y su hoja oculta."
+      }
     },
     {
       "game_modes": [
@@ -8335,9 +8371,19 @@
       "editorial": {
         "playtime_source_label": "Original archived local metadata / HowLongToBeat-tagged estimate",
         "playtime_source_url": "https://gamescriptions.com/game/14902",
-        "source_record_type": "hltb_main_story_average"
+        "source_record_type": "hltb_main_story_average",
+        "description_source_url": "https://www.ubisoft.com/en-us/game/assassins-creed/chronicles",
+        "description_last_verified": "2026-12-25",
+        "description_style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
       },
-      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00"
+      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00",
+      "localized_descriptions": {
+        "lt": "1841 metais Indijoje didėja įtampa tarp Sikhų imperijos ir Rytų Indijos bendrovės. Meistras Tamplierius atvyksta su paslaptingu Asasinų ordinui priklausiusiu artefaktu, todėl Arbaaz Mir turi jį susigrąžinti ir apsaugoti savo artimuosius. Judėk per spalvingą kolonijinės Indijos aplinką, naudok slėpimąsi, apgaulę ir išradingus įrankius, kad išvengtum sargybinių arba juos įveiktum.",
+        "en": "In 1841, tensions rise between the Sikh Empire and the East India Company. When a Templar Master arrives with a mysterious artefact once held by the Assassins, Arbaaz Mir must discover his purpose, recover the object and protect the people close to him. Move through richly coloured colonial India, using disguise, stealth and a range of clever tools to avoid guards or take them by surprise.",
+        "de": "Im Jahr 1841 wächst die Spannung zwischen dem Sikh-Reich und der Ostindien-Kompanie. Als ein Templermeister mit einem geheimnisvollen Artefakt des Assassinenordens eintrifft, muss Arbaaz Mir seine Absichten aufdecken, den Gegenstand zurückholen und seine Freunde schützen. Bewege dich durch das farbenprächtige Indien der Kolonialzeit und nutze Verkleidungen, Heimlichkeit und raffinierte Werkzeuge, um Wachen zu umgehen oder zu überraschen.",
+        "fr": "En 1841, les tensions montent entre l'Empire sikh et la Compagnie britannique des Indes orientales. Lorsqu'un maître templier arrive avec un artefact autrefois détenu par les Assassins, Arbaaz Mir doit découvrir ses intentions, récupérer l'objet et protéger ses proches. Traversez une Inde coloniale aux couleurs riches en utilisant déguisements, discrétion et gadgets pour éviter les gardes ou les surprendre.",
+        "es": "En 1841 crece la tensión entre el Imperio sij y la Compañía de las Indias Orientales. Cuando un maestro templario llega con un artefacto que perteneció a los Asesinos, Arbaaz Mir debe descubrir sus intenciones, recuperar el objeto y proteger a sus seres queridos. Recorre una India colonial llena de color y utiliza disfraces, sigilo y herramientas ingeniosas para evitar a los guardias o sorprenderlos."
+      }
     },
     {
       "game_modes": [
@@ -8429,9 +8475,19 @@
       "editorial": {
         "playtime_source_label": "Original archived local metadata / HowLongToBeat-tagged estimate",
         "playtime_source_url": "https://gamescriptions.com/game/14903",
-        "source_record_type": "hltb_main_story_average"
+        "source_record_type": "hltb_main_story_average",
+        "description_source_url": "https://www.ubisoft.com/en-us/game/assassins-creed/chronicles",
+        "description_last_verified": "2026-12-25",
+        "description_style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
       },
-      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00"
+      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00",
+      "localized_descriptions": {
+        "lt": "1918 metais Rusijoje revoliucija pakeičia senąją tvarką, o Asasinas Nikolajus Orelovas gauna paskutinę pavojingą užduotį prieš palikdamas ordiną ir išvykdamas su šeima. Jo kelias susikerta su Anastasija, kuriai reikia pagalbos pabėgti nuo Templierių. Žaisk dviem veikėjais, keisk slaptą infiltraciją į šūvius iš toli ir naudok techninius įrankius, kad prasiskintum kelią per neramų miestą.",
+        "en": "In 1918, revolution has transformed Russia and Assassin Nikolai Orelov is given one final mission before he can leave the Order and escape with his family. The assignment brings him into contact with Anastasia, whom he must help protect from the Templars. Switch between two characters, combine stealth with long-range weapons and use mechanical tools to move through a country in turmoil.",
+        "de": "Im Jahr 1918 hat die Revolution Russland verändert. Der Assassine Nikolai Orelov erhält einen letzten Auftrag, bevor er den Orden verlassen und mit seiner Familie fliehen kann. Dabei begegnet er Anastasia, die vor den Templern geschützt werden muss. Wechsle zwischen zwei Figuren, verbinde heimliches Vorgehen mit Fernkampfwaffen und nutze mechanische Hilfsmittel, um dich durch ein Land im Umbruch zu bewegen.",
+        "fr": "En 1918, la révolution a bouleversé la Russie et l'assassin Nikolaï Orelov reçoit une dernière mission avant de quitter l'Ordre pour fuir avec sa famille. Cette tâche le met sur la route d'Anastasia, qu'il doit protéger des Templiers. Alternez entre deux personnages, combinez infiltration et armes à longue portée et utilisez des outils mécaniques pour progresser dans un pays en pleine tourmente.",
+        "es": "En 1918, la revolución ha transformado Rusia y el asesino Nikolai Orelov recibe una última misión antes de abandonar la Orden y escapar con su familia. Durante la operación conoce a Anastasia, a quien debe proteger de los templarios. Alterna entre dos personajes, combina sigilo con armas de largo alcance y utiliza herramientas mecánicas para avanzar por un país sumido en el conflicto."
+      }
     },
     {
       "game_modes": [
@@ -10196,9 +10252,19 @@
       "editorial": {
         "playtime_source_label": "Original archived local metadata / HowLongToBeat-tagged estimate",
         "playtime_source_url": "https://gamescriptions.com/game/5503",
-        "source_record_type": "community_main_story_average"
+        "source_record_type": "community_main_story_average",
+        "description_source_url": "https://www.dc.com/games/batman-arkham-knight-2015",
+        "description_last_verified": "2026-12-25",
+        "description_style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
       },
-      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00"
+      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00",
+      "localized_descriptions": {
+        "lt": "Kaliausė suvienija Gothamo nusikaltėlių pasaulį paskutiniam puolimui prieš Betmeną. Miestas evakuotas, gatvėse siautėja pavojingiausi jo priešai, o Tamsos Riteris turi sustabdyti planą, galintį visiems laikams pakeisti Gothamo ateitį. Tyrinėk didžiulį miestą nuo stogų iki požemių, naudok Batmobilį, derink įrangą ir kovos įgūdžius, o kiekvieną susidūrimą spręsk savo tempu.",
+        "en": "Scarecrow returns to Gotham and brings together a dangerous alliance of villains for a final assault on Batman. With the city evacuated and its streets controlled by criminals, the Dark Knight must uncover a plan that threatens everything he has sworn to protect. Explore a vast version of Gotham, move across its rooftops, use the Batmobile and combine gadgets with combat skills to take on the city's most dangerous enemies.",
+        "de": "Scarecrow kehrt nach Gotham zurück und vereint eine gefährliche Gruppe von Schurken zu einem letzten Angriff auf Batman. Die Stadt ist evakuiert und die Straßen werden von Verbrechern kontrolliert. Der Dunkle Ritter muss einen Plan aufdecken, der alles bedroht, was er zu schützen geschworen hat. Erkunde ein weitläufiges Gotham, bewege dich über die Dächer, setze das Batmobil ein und kombiniere Gadgets mit Kampffertigkeiten.",
+        "fr": "L'Épouvantail revient à Gotham et rassemble une alliance de criminels pour lancer une attaque décisive contre Batman. La ville a été évacuée et les rues sont aux mains des ennemis du Chevalier noir. Celui-ci doit découvrir un plan qui menace tout ce qu'il a juré de protéger. Explorez un Gotham immense, parcourez ses toits, pilotez la Batmobile et combinez gadgets et techniques de combat.",
+        "es": "El Espantapájaros regresa a Gotham y reúne a una peligrosa alianza de villanos para lanzar un ataque definitivo contra Batman. La ciudad ha sido evacuada y sus calles están controladas por criminales. El Caballero Oscuro debe descubrir un plan que amenaza todo lo que juró proteger. Explora una Gotham enorme, recorre sus tejados, conduce el Batmóvil y combina dispositivos con técnicas de combate."
+      }
     },
     {
       "name": "Battlefield 3 Premium Edition",
@@ -10370,9 +10436,19 @@
       "editorial": {
         "playtime_source_label": "Original archived local metadata / HowLongToBeat-tagged estimate",
         "playtime_source_url": "https://gamescriptions.com/game/343",
-        "source_record_type": "hltb_main_story_average"
+        "source_record_type": "hltb_main_story_average",
+        "description_source_url": "https://www.ea.com/games/battlefield/battlefield-3",
+        "description_last_verified": "2026-12-25",
+        "description_style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
       },
-      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00"
+      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00",
+      "localized_descriptions": {
+        "lt": "Šiuolaikinio karo veiksmas persikelia į skirtingus pasaulio taškus, kur nedidelės karių grupės susiduria su didžiule ugnies galia ir nuolat griūvančia aplinka. Vieno žaidėjo kampanijoje keičiasi kelių karių perspektyvos, o daugelio žaidėjų kovose svarbiausia komandos darna, transporto priemonės ir gebėjimas išnaudoti žemėlapio aplinką.",
+        "en": "Battlefield 3 places you in the middle of modern combat across a range of international locations. Its campaign follows several soldiers through an escalating conflict, while multiplayer battles focus on teamwork, vehicles and large maps where the environment can change as the fight unfolds. Choose your equipment, support your squad and adapt your approach as the battlefield shifts around you.",
+        "de": "Battlefield 3 versetzt dich mitten in moderne Gefechte an verschiedenen internationalen Schauplätzen. Die Kampagne begleitet mehrere Soldaten durch einen eskalierenden Konflikt. Im Mehrspielermodus stehen Teamwork, Fahrzeuge und große Karten im Mittelpunkt, deren Umgebung sich während der Kämpfe verändern kann. Wähle deine Ausrüstung, unterstütze deine Einheit und passe deine Taktik laufend an.",
+        "fr": "Battlefield 3 vous plonge au cœur de combats modernes dans plusieurs régions du monde. La campagne suit différents soldats au fil d'un conflit qui prend de l'ampleur. En multijoueur, la coopération, les véhicules et les grandes cartes sont essentiels, tandis que l'environnement peut se transformer pendant l'affrontement. Choisissez votre équipement, soutenez votre escouade et adaptez votre stratégie.",
+        "es": "Battlefield 3 te sitúa en medio de combates modernos en distintos lugares del mundo. La campaña sigue a varios soldados mientras el conflicto se intensifica. En el multijugador, el trabajo en equipo, los vehículos y los grandes mapas son esenciales, y el entorno puede cambiar durante la batalla. Elige tu equipo, apoya a tu escuadrón y adapta tu estrategia a cada situación."
+      }
     },
     {
       "game_modes": [
@@ -11396,7 +11472,20 @@
       "product_id": "9NQVDQS2BC10",
       "source_product_ids": [
         "9NQVDQS2BC10"
-      ]
+      ],
+      "localized_descriptions": {
+        "lt": "3025 metais didieji žvaigždžių namai jau šimtmečius kariauja, o jų mūšius sprendžia milžiniškos mechanizuotos kovos mašinos. Vadovauk samdinių kuopai, verbuok pilotus, priimk užsakymus ir prižiūrėk savo BattleMech flotilę. Taktinėse paeiliui vykstančiose kovose svarbi kiekviena pozicija, ginklo pasirinkimas ir šarvų būklė, o tarp misijų teks valdyti finansus, reputaciją ir savo bazę.",
+        "en": "The year is 3025, and the great noble houses have waged war across the stars for generations. Their conflicts are fought by towering BattleMechs and the pilots who command them. Lead a mercenary company, recruit MechWarriors, negotiate contracts and maintain your ageing machines. On the battlefield, positioning, weapon choice and damage management matter in every turn, while life between missions means balancing finances, reputation and your mobile base.",
+        "de": "Im Jahr 3025 führen die großen Adelshäuser seit Generationen Krieg zwischen den Sternen. Ihre Schlachten werden von gewaltigen BattleMechs und den Piloten in ihren Cockpits ausgetragen. Führe eine Söldnerkompanie, rekrutiere MechWarriors, verhandle Aufträge und halte deine Maschinen einsatzbereit. In den rundenbasierten Gefechten zählen Positionierung, Waffenwahl und Schadensmanagement, während du zwischen den Missionen Finanzen, Ruf und Basis verwalten musst.",
+        "fr": "En 3025, les grandes maisons nobles se livrent depuis des générations une guerre qui s'étend à travers les étoiles. Leurs batailles sont menées par de gigantesques BattleMechs et les pilotes qui les commandent. Dirigez une compagnie de mercenaires, recrutez des MechWarriors, négociez des contrats et entretenez vos machines. Chaque tour de combat exige de réfléchir au positionnement, aux armes et aux dégâts, tout en gérant vos finances et votre réputation entre les missions.",
+        "es": "En el año 3025, las grandes casas nobles llevan generaciones librando una guerra que se extiende por las estrellas. Sus batallas se deciden mediante enormes BattleMechs y los pilotos que los manejan. Dirige una compañía de mercenarios, recluta MechWarriors, negocia contratos y mantiene tus máquinas listas para luchar. En cada turno importan la posición, las armas y el daño recibido, mientras entre misiones debes gestionar las finanzas y la reputación."
+      },
+      "editorial": {
+        "description_source_url": "https://www.paradoxinteractive.com/games/battletech/about",
+        "description_last_verified": "2026-12-25",
+        "description_style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
+      },
+      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00"
     },
     {
       "game_modes": [
@@ -15985,7 +16074,20 @@
       "product_id": "9PGZ346PSLN0",
       "source_product_ids": [
         "9PGZ346PSLN0"
-      ]
+      ],
+      "localized_descriptions": {
+        "lt": "Pradėk nuo tuščio žemėlapio ir paversk jį gyvu didmiesčiu, kuriame kiekvienas sprendimas atsiliepia ekonomikai, eismui ir gyventojų kasdienybei. Tiesk kelius, planuok vandentiekį ir elektros tinklus, kurk rajonus, valdyk paslaugas ir stebėk, kaip miestas auga per metų laikus. Kiekvienas gyventojas turi savo gyvenimo kelią, todėl tavo planai formuoja ne tik pastatus, bet ir bendruomenę.",
+        "en": "Begin with an empty map and turn it into a living metropolis where every decision affects the economy, traffic and daily lives of residents. Lay roads, plan water and power networks, shape neighbourhoods and manage public services as the city grows through changing seasons. Citizens follow their own life paths, so your choices influence more than buildings: they shape the community that calls your city home.",
+        "de": "Beginne auf einer leeren Karte und entwickle daraus eine lebendige Metropole, in der jede Entscheidung Wirtschaft, Verkehr und Alltag der Bewohner beeinflusst. Baue Straßen, plane Wasser- und Stromversorgung, gestalte Stadtviertel und verwalte öffentliche Dienste, während sich die Stadt durch wechselnde Jahreszeiten entwickelt. Jeder Einwohner hat einen eigenen Lebensweg, sodass deine Entscheidungen nicht nur Gebäude, sondern eine ganze Gemeinschaft prägen.",
+        "fr": "Partez d'une carte vierge et transformez-la en métropole vivante où chaque décision influence l'économie, la circulation et le quotidien des habitants. Tracez les routes, planifiez les réseaux d'eau et d'électricité, dessinez les quartiers et gérez les services publics au fil des saisons. Chaque citoyen suit son propre parcours de vie : vos choix façonnent donc bien plus que des bâtiments, ils définissent toute une communauté.",
+        "es": "Empieza con un mapa vacío y conviértelo en una metrópolis viva donde cada decisión influye en la economía, el tráfico y la vida cotidiana de sus habitantes. Traza carreteras, organiza las redes de agua y electricidad, diseña barrios y gestiona los servicios públicos mientras la ciudad cambia con las estaciones. Cada ciudadano tiene su propio recorrido vital, así que tus decisiones dan forma a toda una comunidad."
+      },
+      "editorial": {
+        "description_source_url": "https://www.paradoxinteractive.com/games/cities-skylines-ii/about",
+        "description_last_verified": "2026-12-25",
+        "description_style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
+      },
+      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00"
     },
     {
       "game_modes": [
@@ -20957,9 +21059,19 @@
       "editorial": {
         "playtime_source_label": "Original archived local metadata / HowLongToBeat-tagged estimate",
         "playtime_source_url": "https://gamescriptions.com/game/11118",
-        "source_record_type": "hltb_main_story_average"
+        "source_record_type": "hltb_main_story_average",
+        "description_source_url": "https://bethesda.net/en/game/dishonored2",
+        "description_last_verified": "2026-12-25",
+        "description_style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
       },
-      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00"
+      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00",
+      "localized_descriptions": {
+        "lt": "Po daugelio metų nuo žiurkių maro pabaigos imperatorienės Emily Kaldwin sostą užgrobia paslaptinga uzurpatorė. Emily arba Corvo Attano keliauja į Karnaką, kadaise klestėjusį pakrantės miestą, kuriame slypi raktas į sosto susigrąžinimą. Pasirink slaptą kelią ar atvirą kovą, naudok antgamtines galias, įrankius ir skirtingus ginklus, o tavo veiksmai nulems, kas išliks gyvas.",
+        "en": "Fifteen years after the Rat Plague, an otherworldly usurper takes Empress Emily Kaldwin's throne and leaves the Isles on the brink of crisis. Play as Emily or Corvo Attano and travel to Karnaca, a once-brilliant coastal city holding the key to restoring the empire. Move unseen across rooftops or confront enemies directly, combining supernatural powers, gadgets and weapons while your choices shape the fate of those around you.",
+        "de": "Fünfzehn Jahre nach der Rattenplage wird Kaiserin Emily Kaldwin von einer übernatürlichen Usurpatorin vom Thron gestoßen. Spiele Emily oder Corvo Attano und reise nach Karnaca, einer einst prächtigen Küstenstadt, die den Schlüssel zur Rückkehr an die Macht birgt. Schleiche über Dächer oder stelle dich Gegnern offen, kombiniere übernatürliche Kräfte mit Werkzeugen und Waffen und bestimme mit deinen Entscheidungen das Schicksal der Menschen um dich herum.",
+        "fr": "Quinze ans après la peste des rats, une usurpatrice venue d'ailleurs s'empare du trône de l'impératrice Emily Kaldwin. Incarnez Emily ou Corvo Attano et partez pour Karnaca, une ancienne cité côtière dont les secrets pourraient permettre de reprendre le pouvoir. Progressez discrètement sur les toits ou affrontez vos ennemis de front, en combinant pouvoirs surnaturels, gadgets et armes. Vos choix auront des conséquences sur les habitants.",
+        "es": "Quince años después de la peste de las ratas, una usurpadora sobrenatural arrebata el trono a la emperatriz Emily Kaldwin. Juega como Emily o Corvo Attano y viaja a Karnaca, una antigua ciudad costera que guarda la clave para recuperar el poder. Avanza en silencio por los tejados o enfréntate a tus enemigos directamente, combinando poderes sobrenaturales, dispositivos y armas mientras tus decisiones afectan a quienes te rodean."
+      }
     },
     {
       "game_modes": [
@@ -29228,8 +29340,8 @@
         "Racing & flying"
       ],
       "platforms": [
-        "Xbox Series X|S",
         "PC (Microsoft Windows)",
+        "Xbox Series X|S",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {
@@ -29294,8 +29406,8 @@
         "Racing & flying"
       ],
       "platforms": [
-        "Xbox Series X|S",
         "PC (Microsoft Windows)",
+        "Xbox Series X|S",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {
@@ -29450,8 +29562,8 @@
         "Sports"
       ],
       "platforms": [
-        "PC (Microsoft Windows)",
         "Xbox Series X|S",
+        "PC (Microsoft Windows)",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {
@@ -29790,9 +29902,9 @@
         "Shooter"
       ],
       "platforms": [
-        "PC (Microsoft Windows)",
         "Xbox One",
         "Xbox Series X|S",
+        "PC (Microsoft Windows)",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {
@@ -32266,9 +32378,9 @@
         "Shooter"
       ],
       "platforms": [
-        "PC (Microsoft Windows)",
         "Xbox One",
         "Xbox Series X|S",
+        "PC (Microsoft Windows)",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {
@@ -59481,9 +59593,9 @@
         "Role playing"
       ],
       "platforms": [
-        "PC (Microsoft Windows)",
         "Xbox One",
         "Xbox Series X|S",
+        "PC (Microsoft Windows)",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {
@@ -69847,9 +69959,9 @@
         "Action & adventure"
       ],
       "platforms": [
-        "PC (Microsoft Windows)",
         "Xbox One",
         "Xbox Series X|S",
+        "PC (Microsoft Windows)",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {
@@ -70643,7 +70755,7 @@
   },
   "local_catalogue": {
     "source": "Subli.one persistent local catalogue",
-    "generated_at": "2026-12-25T01:12:23+00:00",
+    "generated_at": "2026-12-25T01:17:00+00:00",
     "record_count": 771,
     "active_count": 771,
     "dlc_record_count": 3,
