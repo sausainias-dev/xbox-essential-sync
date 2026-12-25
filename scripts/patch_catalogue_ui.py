@@ -307,6 +307,16 @@ def patch_core(source: str) -> str:
     const rating = String(game && (game.content_rating_value || (game.content_rating_age != null ? String(game.content_rating_age) + '+' : '')) || '').trim();
     return rating ? (system ? system + ' ' + rating : rating) : '';
   }
+  function baseGameMarkup(game) {
+    const name = String(game && game.base_game_name || '').trim();
+    if (!name) return '';
+    const rawUrl = String(game && game.base_game_url || '').trim();
+    const safeUrl = /^https:\/\/www\\.xbox\\.com\//i.test(rawUrl) ? rawUrl : '';
+    const value = safeUrl
+      ? '<a href="' + esc(safeUrl) + '" target="_blank" rel="noopener noreferrer">' + esc(name) + '</a>'
+      : esc(name);
+    return '<div class="sa-xbox-detail-row"><span>' + esc(label('Base game','Pagrindinis žaidimas')) + '</span><strong>' + value + '</strong></div>';
+  }
   const MICROSOFT_HLS_JS = 'https://cdn.jsdelivr.net/npm/hls.js@1.7.5/dist/hls.min.js';
   let microsoftHlsLibraryPromise = null;
   function loadMicrosoftHlsLibrary() {
@@ -353,9 +363,18 @@ def patch_core(source: str) -> str:
     s = one(s, "  function openGame(game, trigger = null) {\n", size_helper + "  function openGame(game, trigger = null) {\n", "modal metadata helpers")
     s = one(s,
         "      playtimeMarkup +\n      mediaMarkup +",
-        "      playtimeMarkup +\n      mediaMarkup +\n      detailRow(label('Install size','Žaidimo dydis'), formatMicrosoftSize(game.approximate_size_bytes)) +\n      detailRow(label('Age rating','Amžiaus reitingas'), microsoftRatingLabel(game)) +\n      (game.base_game_name ? detailRow(label('Base game','Pagrindinis žaidimas'), game.base_game_name) : '') +",
+        "      playtimeMarkup +\n      mediaMarkup +\n      detailRow(label('Install size','Žaidimo dydis'), formatMicrosoftSize(game.approximate_size_bytes)) +\n      detailRow(label('Age rating','Amžiaus reitingas'), microsoftRatingLabel(game)) +\n      baseGameMarkup(game) +",
         "modal size rating base game")
     gallery_events = """  let activeGalleryIndex = 0;
+  root.addEventListener('error', event => {
+    const image = event.target;
+    if (!image || image.tagName !== 'IMG') return;
+    const tile = image.closest('.sa-xbox-media-gallery-item');
+    if (!tile) return;
+    const gallery = tile.closest('.sa-xbox-media-gallery');
+    tile.remove();
+    if (gallery && !gallery.querySelector('.sa-xbox-media-gallery-item')) gallery.remove();
+  }, true);
   root.addEventListener('click', event => {
     const button = event.target.closest('[data-xbox-gallery-open]');
     const dialog = root.querySelector('[data-xbox-gallery-lightbox]');
