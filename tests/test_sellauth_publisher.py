@@ -345,7 +345,7 @@ class SellAuthPublisherTests(unittest.TestCase):
         initial = "/* existing SellAuth styles */"
         patched = PATCH_UI.patch_styles(initial)
         self.assertIn("SUBLI_MOBILE_MODAL_DETAILS_V1", patched)
-        self.assertIn("SUBLI_CARD_MICROSOFT_MEDIA_FACTS_V1", patched)
+        self.assertIn("SUBLI_CARD_FACTS_V1", patched)
         self.assertIn("label:has([data-xbox-platform-filter])", patched)
         self.assertIn("SUBLI_FULL_COVER_ART_V1", patched)
         self.assertIn("object-fit:contain!important", patched)
