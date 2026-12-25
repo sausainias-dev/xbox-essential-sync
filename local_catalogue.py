@@ -1374,17 +1374,51 @@ def apply_specialized_catalogue_sources(
         if not path.is_file():
             raise RuntimeError(f"Required localization source is missing: {path}")
         payload = _read_specialized_json(path)
-        rows = _specialized_rows(payload, filename)
+        if not isinstance(payload.get("by_product_id", {}), dict):
+            raise RuntimeError(f"{filename} by_product_id must be an object.")
+        applied_ids = set()
         applied = 0
-        for row in rows:
+
+        # Exact identity wins. This prevents translations from being attached
+        # to a different edition that happens to share a store title.
+        records_by_pid = {}
+        for record_key, record in games.items():
+            if isinstance(record, dict):
+                record_pid = str(record.get("product_id") or record_key).strip().upper()
+                records_by_pid.setdefault(record_pid, []).append(record_key)
+        for raw_pid, value in (payload.get("by_product_id") or {}).items():
+            pid = str(raw_pid).strip().upper()
+            matching_keys = records_by_pid.get(pid, [])
+            if len(matching_keys) != 1 or not isinstance(value, dict):
+                counts["ambiguous_or_unmatched"] += 1
+                continue
+            description = value.get("description") or value.get("description_" + locale)
+            if not isinstance(description, str) or not description.strip():
+                continue
+            key = matching_keys[0]
+            data = games[key].setdefault("data", {})
+            translations = data.setdefault("localized_descriptions", {})
+            if not isinstance(translations, dict):
+                raise RuntimeError(f"Game {key} has invalid localized_descriptions.")
+            translations[locale] = description.strip()
+            applied_ids.add(pid)
+            applied += 1
+
+        # Retain backwards compatibility for title-keyed files only when
+        # the name/year lookup identifies one and only one local game.
+        for row in _specialized_rows(payload, filename):
             key = _specialized_match(row, games)
             if key is None:
                 counts["ambiguous_or_unmatched"] += 1
                 continue
+            record = games[key]
+            pid = str(record.get("product_id") or key).strip().upper()
+            if pid in applied_ids:
+                continue
             description = row.get("description") or row.get("description_" + locale)
             if not isinstance(description, str) or not description.strip():
                 continue
-            data = games[key].setdefault("data", {})
+            data = record.setdefault("data", {})
             translations = data.setdefault("localized_descriptions", {})
             if not isinstance(translations, dict):
                 raise RuntimeError(f"Game {key} has invalid localized_descriptions.")
