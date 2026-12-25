@@ -191,11 +191,11 @@ def patch_core(source: str) -> str:
     s = one(s, "    const state = readFilterStateFromUrl();\n", "    const state = readFilterStateFromUrl();\n    readFacetUrl();\n    if (genre && genre !== 'all') { const legacyGenre = facetToken(genre); if (legacyGenre && !facetState.genres.includes(legacyGenre)) facetState.genres.push(legacyGenre); }\n    genre = 'all';\n    renderFacetPanel();\n", "facet popstate")
     s = one(s,
         "      ['xq', 'xlist', 'xgenre', 'xsort', 'xplatform', 'xplaytime'].forEach(key => params.delete(key));",
-        "      ['xq', 'xlist', 'xgenre', 'xsort', 'xplatform', 'xplaytime', 'xf-year', 'xf-platform', 'xf-genre', 'xf-mode', 'xf-playtime', 'xf-size', 'xf-rating'].forEach(key => params.delete(key));",
+        "      ['xq', 'xlist', 'xgenre', 'xsort', 'xplatform', 'xplaytime', 'xf-plan', 'xf-year', 'xf-platform', 'xf-genre', 'xf-mode', 'xf-playtime', 'xf-size', 'xf-rating'].forEach(key => params.delete(key));",
         "facet URL clearing")
     s = one(s,
         "      if (durationFilter && durationFilter.value !== 'all') params.set('xplaytime', durationFilter.value);\n",
-        "      if (durationFilter && durationFilter.value !== 'all') params.set('xplaytime', durationFilter.value);\n      FACET_GROUPS.forEach(group => facetState[group].forEach(value => params.append(({years:'xf-year',platforms:'xf-platform',genres:'xf-genre',modes:'xf-mode',playtime:'xf-playtime',sizes:'xf-size',ratings:'xf-rating'})[group],value)));\n",
+        "      if (durationFilter && durationFilter.value !== 'all') params.set('xplaytime', durationFilter.value);\n      FACET_GROUPS.forEach(group => facetState[group].forEach(value => params.append(({plans:'xf-plan',years:'xf-year',platforms:'xf-platform',genres:'xf-genre',modes:'xf-mode',playtime:'xf-playtime',sizes:'xf-size',ratings:'xf-rating'})[group],value)));\n",
         "facet URL writes")
     s = one(s,
         "    filter = 'all';\n    if (durationFilter) durationFilter.value = 'all';",
