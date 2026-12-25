@@ -257,6 +257,89 @@ class LocalCatalogueTests(unittest.TestCase):
         self.assertNotIn("main_story_hours", db["games"]["AAAA1111AAAA"]["data"])
         self.assertNotIn("main_story_hours", db["games"]["BBBB2222BBBB"]["data"])
 
+    def test_database_load_quarantines_unverified_legacy_dlc_without_deleting_it(self):
+        legacy_key = "dlc:legacy-editorial-row"
+        legacy_record = {
+            "canonical_content_id": legacy_key,
+            "name": "Legacy Expansion",
+            "entity_type": "dlc",
+            "is_dlc": True,
+            "microsoft_product_ids": ["LEGACYID123"],
+            "microsoft": {
+                "product_id": "LEGACYID123",
+                "name": "Legacy Expansion",
+            },
+            "former_game_records": {"LEGACYID123": {"data": {"name": "Legacy Expansion"}}},
+            "availability": {
+                "status": "active",
+                "is_current": True,
+                "plans": ["ultimate"],
+                "first_imported_at": "2026-12-24T00:00:00+00:00",
+                "last_seen_at": "2026-12-25T00:00:00+00:00",
+            },
+        }
+        verified_record = {
+            "canonical_content_id": "microsoft-dlc:VERIFIED123",
+            "product_id": "VERIFIED123",
+            "name": "Verified Expansion",
+            "entity_type": "dlc",
+            "is_game": False,
+            "is_dlc": True,
+            "microsoft_product_type": "Durable",
+            "microsoft": {
+                "product_id": "VERIFIED123",
+                "name": "Verified Expansion",
+            },
+            "availability": {
+                "status": "active",
+                "is_current": True,
+                "plans": ["ultimate"],
+                "first_imported_at": "2026-12-24T00:00:00+00:00",
+                "last_seen_at": "2026-12-25T00:00:00+00:00",
+            },
+        }
+        database = {
+            "schema_version": 1,
+            "games": {},
+            "dlc": {
+                legacy_key: legacy_record,
+                "microsoft-dlc:VERIFIED123": verified_record,
+            },
+            "non_game_products": {},
+        }
+
+        with tempfile.TemporaryDirectory() as temp:
+            path = Path(temp) / "catalogue.local.json"
+            path.write_text(json.dumps(database), encoding="utf-8")
+
+            loaded = local_catalogue.load_local_database(path)
+            legacy = loaded["dlc"][legacy_key]
+            self.assertFalse(legacy["availability"]["is_current"])
+            self.assertEqual(legacy["availability"]["status"], "unverified")
+            self.assertEqual(legacy["availability"]["plans"], [])
+            self.assertEqual(
+                legacy["legacy_unverified_availability"]["plans"], ["ultimate"]
+            )
+            self.assertEqual(legacy["microsoft_product_ids"], ["LEGACYID123"])
+            self.assertIn("former_game_records", legacy)
+            self.assertEqual(
+                legacy["eligibility_status"], "awaiting_microsoft_confirmation"
+            )
+            self.assertTrue(
+                loaded["dlc"]["microsoft-dlc:VERIFIED123"]["availability"]["is_current"]
+            )
+            self.assertEqual(validate_local_database(loaded)["dlc_records"], 2)
+
+            # A second load must not overwrite the original quarantined evidence.
+            loaded_again = local_catalogue.load_local_database(path)
+            self.assertEqual(
+                loaded_again["dlc"][legacy_key]["legacy_unverified_availability"],
+                legacy["legacy_unverified_availability"],
+            )
+            self.assertEqual(
+                local_catalogue._quarantine_unverified_legacy_dlc(loaded_again), 0
+            )
+
     def test_candidate_can_be_validated_without_persisting_database(self):
         previous = self.make_catalogue([self.game("AAAA1111AAAA", "Example Game")])
         fresh = self.make_catalogue([self.game("AAAA1111AAAA", "Example Game")])
