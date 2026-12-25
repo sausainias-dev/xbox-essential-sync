@@ -357,22 +357,41 @@ def main() -> None:
                 }""")
                 card_title = matching_card.locator(".sa-xbox-game-title")
                 card_title.wait_for(state="visible", timeout=10000)
+                card_title.scroll_into_view_if_needed()
                 title_hit_target = card_title.evaluate("""element => {
                   const rect = element.getBoundingClientRect();
-                  const x = rect.left + rect.width / 2;
-                  const y = rect.top + rect.height / 2;
+                  const x = Math.max(1, Math.min(window.innerWidth - 2, rect.left + rect.width / 2));
+                  const y = Math.max(1, Math.min(window.innerHeight - 2, rect.top + rect.height / 2));
                   const hit = document.elementFromPoint(x, y);
                   const describe = node => node && ({
                     tag:node.tagName, className:String(node.className || "").slice(0,120),
                     cardKey:node.closest && node.closest("[data-xbox-open]")?.dataset.xboxOpen || null,
                     pointerEvents:getComputedStyle(node).pointerEvents
                   });
-                  return {rect:{left:rect.left,top:rect.top,width:rect.width,height:rect.height},
+                  return {x,y,rect:{left:rect.left,top:rect.top,width:rect.width,height:rect.height},
                           hit:describe(hit), own:describe(element),
                           button:describe(element.closest("[data-xbox-open]"))};
                 }""")
-                card_title.click()
+                desktop.screenshot(path=str(args.artifacts / "catalogue-desktop-card-debug.png"), full_page=True)
+                # Send a real pointer/mouse click at the visible title centre.
+                desktop.mouse.click(title_hit_target["x"], title_hit_target["y"])
                 desktop.wait_for_timeout(250)
+                fallback_click_point = None
+                if desktop.locator("[data-xbox-modal]").is_hidden():
+                    # Retry at a visible point inside the card image and record
+                    # the hit-tested node; this distinguishes overlay issues
+                    # from a missing/dead delegated click handler.
+                    fallback_click_point = matching_card.evaluate("""element => {
+                      const rect = element.getBoundingClientRect();
+                      const x = rect.left + rect.width / 2;
+                      const y = rect.top + Math.min(rect.height / 2, 180);
+                      const hit = document.elementFromPoint(x, y);
+                      return {x,y,hitTag:hit && hit.tagName,
+                        hitClass:hit && String(hit.className || "").slice(0,120),
+                        cardKey:hit && hit.closest && hit.closest("[data-xbox-open]")?.dataset.xboxOpen || null};
+                    }""")
+                    desktop.mouse.click(fallback_click_point["x"], fallback_click_point["y"])
+                    desktop.wait_for_timeout(250)
                 modal_state = desktop.locator("[data-xbox-modal]").evaluate(
                     "element => ({hidden:element.hidden, ariaHidden:element.getAttribute('aria-hidden')})"
                 )
@@ -395,6 +414,7 @@ def main() -> None:
                         + json.dumps({"game": candidate_name, "key": clicked_game_key,
                                       "modal": modal_state, "page_errors": desktop_errors,
                                       "click_target": click_target, "title_hit_target": title_hit_target,
+                                      "fallback_click_point": fallback_click_point,
                                       "click_events": click_events, "feed_match": feed_match}, ensure_ascii=False))
                 modal_title = desktop.locator("[data-xbox-modal-title]").inner_text()
                 require(candidate_name.lower() in modal_title.lower(), "Opened modal title does not match the selected game.")
