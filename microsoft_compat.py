@@ -479,15 +479,25 @@ def build_dlc_feed(snapshot):
             and str(parent.get("ProductType") or "").strip().casefold() == "game"
         )
         if parent_is_game and parent_id != product_id:
-            base_game_name = _product_title(parent)
-            base_game_url = _store_url(base_game_name, parent_id, language)
-            relation = {
-                "base_game_product_id": parent_id,
-                "base_game_name": base_game_name,
-                "base_game_url": base_game_url,
-                "base_game_link_status": "resolved",
-                "base_game_link_source": "microsoft:" + str(parent_field),
-            }
+            base_game_name = parent.get("ProductTitle") or parent.get("StoreTitle") or ""
+            if not isinstance(base_game_name, str) or not base_game_name.strip():
+                relation = {
+                    "base_game_product_id": None,
+                    "base_game_name": None,
+                    "base_game_url": None,
+                    "base_game_link_status": "unresolved",
+                    "base_game_link_source": None,
+                }
+            else:
+                base_game_name = base_game_name.strip()
+                base_game_url = _store_url(base_game_name, parent_id, language)
+                relation = {
+                    "base_game_product_id": parent_id,
+                    "base_game_name": base_game_name,
+                    "base_game_url": base_game_url,
+                    "base_game_link_status": "resolved",
+                    "base_game_link_source": "microsoft:" + str(parent_field),
+                }
         else:
             relation = {
                 "base_game_product_id": None,
