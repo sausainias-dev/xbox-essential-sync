@@ -216,6 +216,221 @@ def patch_core(core_path: Path) -> None:
     core_path.write_text(text, encoding="utf-8")
 
 
+
+
+def patch_dlc_catalogue(core_path: Path) -> None:
+    """Connect the separate Microsoft Durable DLC feed to the existing DLC filter/modal."""
+    text = core_path.read_text(encoding="utf-8")
+
+    def replace_once(old: str, new: str, label: str) -> None:
+        nonlocal text
+        count = text.count(old)
+        if count == 1:
+            text = text.replace(old, new, 1)
+        elif count == 0 and new in text:
+            return
+        else:
+            raise RuntimeError(
+                f"Could not safely patch DLC catalogue {label}: expected one source expression, found {count}."
+            )
+
+    replace_once(
+        "    const list = Array.isArray(data.games) ? data.games : null;\\n"
+        "    if (!list || !list.length || list.some(game => !game || !String(game.name || '').trim() || !Array.isArray(game.plans))) return false;",
+        "    const list = Array.isArray(data.games) ? data.games : null;\\n"
+        "    if (!list || !list.length || list.some(game => !game || !String(game.name || '').trim() || !Array.isArray(game.plans))) return false;\\n"
+        "    const dlcList = data.dlc == null ? [] : (Array.isArray(data.dlc) ? data.dlc : null);\\n"
+        "    if (!dlcList) return false;\\n"
+        "    if (data.dlc_count !== undefined && Number(data.dlc_count) !== dlcList.length) return false;\\n"
+        "    const seenDlcProductIds = new Set();\\n"
+        "    if (dlcList.some(row => {\\n"
+        "      const id = String(row && row.product_id || '').trim().toUpperCase();\\n"
+        "      if (!id || row.entity_type !== 'dlc' || row.is_dlc !== true || String(row.product_type || '').toLowerCase() !== 'durable' || !Array.isArray(row.plans) || !row.plans.length || seenDlcProductIds.has(id)) return true;\\n"
+        "      seenDlcProductIds.add(id);\\n"
+        "      return false;\\n"
+        "    })) return false;",
+        "source schema parity",
+    )
+
+    replace_once(
+        "  let games = [];\\n"
+        "  let planGames = [];\\n"
+        "  let uniquePlanGames = [];",
+        "  let games = [];\\n"
+        "  let dlcGames = [];\\n"
+        "  let planGames = [];\\n"
+        "  let uniquePlanGames = [];\\n"
+        "  let uniquePlanDlcGames = [];",
+        "DLC working sets",
+    )
+
+    replace_once(
+        "  const platformScopedPlanGames = () => {\\n"
+        "    const selected = platformFilter ? platformFilter.value : 'all';\\n"
+        "    return uniquePlanGames.filter(game => platformMatches(game, selected));\\n"
+        "  };",
+        "  const platformScopedPlanGames = () => {\\n"
+        "    const selected = platformFilter ? platformFilter.value : 'all';\\n"
+        "    const source = filter === 'dlc' ? uniquePlanDlcGames : uniquePlanGames;\\n"
+        "    return source.filter(game => platformMatches(game, selected));\\n"
+        "  };",
+        "platform-scoped DLC population",
+    )
+
+    replace_once(
+        "      const count = option.value === 'all'\\n"
+        "        ? uniquePlanGames.length\\n"
+        "        : uniquePlanGames.filter(game => platformMatches(game, option.value)).length;",
+        "      const source = filter === 'dlc' ? uniquePlanDlcGames : uniquePlanGames;\\n"
+        "      const count = option.value === 'all'\\n"
+        "        ? source.length\\n"
+        "        : source.filter(game => platformMatches(game, option.value)).length;",
+        "platform counts",
+    )
+
+    replace_once(
+        "  const uniqueGamesByIdentity = items => {\\n"
+        "    const seen = new Set();\\n"
+        "    return items.filter(game => {\\n"
+        "      const key = gameIdentity(game);\\n"
+        "      if (!key || key === '|') return true;\\n"
+        "      if (seen.has(key)) return false;\\n"
+        "      seen.add(key);\\n"
+        "      return true;\\n"
+        "    });\\n"
+        "  };",
+        "  const uniqueGamesByIdentity = items => {\\n"
+        "    const seen = new Set();\\n"
+        "    return items.filter(game => {\\n"
+        "      const key = gameIdentity(game);\\n"
+        "      if (!key || key === '|') return true;\\n"
+        "      if (seen.has(key)) return false;\\n"
+        "      seen.add(key);\\n"
+        "      return true;\\n"
+        "    });\\n"
+        "  };\\n"
+        "\\n"
+        "  // DLC uses Microsoft Product IDs as identity; same-title editions must not collapse.\\n"
+        "  const uniqueDlcGamesByProductId = items => {\\n"
+        "    const seen = new Set();\\n"
+        "    return items.filter(game => {\\n"
+        "      const key = String(game && (game.product_id || (Array.isArray(game.product_ids) && game.product_ids[0])) || '').trim().toUpperCase();\\n"
+        "      if (!key || seen.has(key)) return false;\\n"
+        "      seen.add(key);\\n"
+        "      return true;\\n"
+        "    });\\n"
+        "  };",
+        "DLC product identity",
+    )
+
+    replace_once(
+        "      games = Array.isArray(data) ? data : (data.games || []);\\n"
+        "      root.dataset.catalogueMembershipSource = 'microsoft-live-only';",
+        "      games = Array.isArray(data) ? data : (data.games || []);\\n"
+        "      dlcGames = Array.isArray(data && data.dlc) ? data.dlc : [];\\n"
+        "      root.dataset.catalogueDlcRecords = String(dlcGames.length);\\n"
+        "      root.dataset.catalogueMembershipSource = 'microsoft-live-only';",
+        "DLC source loading",
+    )
+
+    replace_once(
+        "      planGames = games.filter(inPlan);\\n"
+        "      uniquePlanGames = uniqueGamesByIdentity(planGames);",
+        "      planGames = games.filter(inPlan);\\n"
+        "      uniquePlanGames = uniqueGamesByIdentity(planGames);\\n"
+        "      uniquePlanDlcGames = uniqueDlcGamesByProductId(dlcGames.filter(inPlan));\\n"
+        "      root.dataset.planDlcRecords = String(uniquePlanDlcGames.length);",
+        "plan-specific DLC set",
+    )
+
+    replace_once(
+        "    let output = uniquePlanGames.filter(game => {",
+        "    const source = filter === 'dlc' ? uniquePlanDlcGames : uniquePlanGames;\\n"
+        "    let output = source.filter(game => {",
+        "DLC filter population",
+    )
+
+    replace_once(
+        "    const planTotal = uniquePlanGames.length;",
+        "    const planTotal = filter === 'dlc' ? uniquePlanDlcGames.length : uniquePlanGames.length;",
+        "DLC status total",
+    )
+
+    replace_once(
+        "      let game = games.find(item => item.url === open.dataset.xboxOpen || item.name === open.dataset.xboxOpen);",
+        "      let game = games.find(item => item.url === open.dataset.xboxOpen || item.name === open.dataset.xboxOpen) ||\\n"
+        "        dlcGames.find(item => item.url === open.dataset.xboxOpen || item.name === open.dataset.xboxOpen);",
+        "DLC modal lookup",
+    )
+
+    replace_once(
+        "      de:{'Main story':'Hauptgeschichte','Campaign chapters':'Kampagnenkapitel','Genres':'Genres','Game modes':'Spielmodi','Game style':'Spielstil','Developer':'Entwickler','Publisher':'Publisher','Platforms':'Plattformen','Available on':'Verfügbar in','Added':'Hinzugefügt','Leaves':'Wird entfernt','Content type':'Inhaltstyp'},\\n"
+        "      fr:{'Main story':'Histoire principale','Campaign chapters':'Chapitres de campagne','Genres':'Genres','Game modes':'Modes de jeu','Game style':'Style de jeu','Developer':'Développeur','Publisher':'Éditeur','Platforms':'Plateformes','Available on':'Disponible avec','Added':'Ajouté','Leaves':'Retiré','Content type':'Type de contenu'},\\n"
+        "      es:{'Main story':'Historia principal','Campaign chapters':'Capítulos de campaña','Genres':'Géneros','Game modes':'Modos de juego','Game style':'Estilo de jeu','Developer':'Desarrollador','Publisher':'Editor','Platforms':'Plataformas','Available on':'Disponible en','Added':'Añadido','Leaves':'Se retira','Content type':'Tipo de contenido'}",
+        "      de:{'Main story':'Hauptgeschichte','Campaign chapters':'Kampagnenkapitel','Genres':'Genres','Game modes':'Spielmodi','Game style':'Spielstil','Developer':'Entwickler','Publisher':'Publisher','Platforms':'Plattformen','Available on':'Verfügbar in','Added':'Hinzugefügt','Leaves':'Wird entfernt','Content type':'Inhaltstyp','Base game':'Basisspiel'},\\n"
+        "      fr:{'Main story':'Histoire principale','Campaign chapters':'Chapitres de campagne','Genres':'Genres','Game modes':'Modes de jeu','Game style':'Style de jeu','Developer':'Développeur','Publisher':'Éditeur','Platforms':'Plateformes','Available on':'Disponible avec','Added':'Ajouté','Leaves':'Retiré','Content type':'Type de contenu','Base game':'Jeu de base'},\\n"
+        "      es:{'Main story':'Historia principal','Campaign chapters':'Capítulos de campaña','Genres':'Géneros','Game modes':'Modos de juego','Game style':'Estilo de jeu','Developer':'Desarrollador','Publisher':'Editor','Platforms':'Plataformas','Available on':'Disponible en','Added':'Añadido','Leaves':'Se retira','Content type':'Tipo de contenido','Base game':'Juego base'}",
+        "parent game labels",
+    )
+
+    replace_once(
+        "    details.innerHTML =",
+        "    const baseGameId = String(game.base_game_product_id || '').trim().toUpperCase();\\n"
+        "    const linkedBaseGame = baseGameId ? games.find(item =>\\n"
+        "      String(item.product_id || '').trim().toUpperCase() === baseGameId ||\\n"
+        "      (Array.isArray(item.source_product_ids) && item.source_product_ids.some(id => String(id).trim().toUpperCase() === baseGameId))\\n"
+        "    ) : null;\\n"
+        "    const baseGameName = String(game.base_game_name || (linkedBaseGame && linkedBaseGame.name) || '').trim();\\n"
+        "    const baseGameUrl = safeGameMediaUrl(game.base_game_url || (linkedBaseGame && linkedBaseGame.url));\\n"
+        "    const baseGameLabel = isLithuanianUltimate || catalogPageLocale === 'lt' ? 'Pagrindinis žaidimas' :\\n"
+        "      (localizedDetailLabels[catalogPageLocale] || {})['Base game'] || 'Base game';\\n"
+        "    const baseGameMarkup = baseGameName ? '<div class=\"sa-xbox-detail-row\"><span>' + esc(baseGameLabel) + '</span><strong>' +\\n"
+        "      (baseGameUrl ? '<a href=\"' + esc(baseGameUrl) + '\" target=\"_blank\" rel=\"noopener noreferrer\">' + esc(baseGameName) + '</a>' : esc(baseGameName)) +\\n"
+        "      '</strong></div>' : '';\\n"
+        "\\n"
+        "    details.innerHTML =",
+        "DLC parent game detail link",
+    )
+
+    replace_once(
+        "      (isDlcGame(game) ? detailRow(label('Content type','Turinio tipas'), 'DLC') : '') +\\n"
+        "      detailRow(label('Genres','Žanrai'), genresOf(game).map(displayGenre)) +",
+        "      (isDlcGame(game) ? detailRow(label('Content type','Turinio tipas'), 'DLC') : '') +\\n"
+        "      baseGameMarkup +\\n"
+        "      detailRow(label('Genres','Žanrai'), genresOf(game).map(displayGenre)) +",
+        "DLC parent game detail rendering",
+    )
+
+    replace_once(
+        "      'main_story_hours','main_story_hours_display','main_story_hours_type',\\n"
+        "      'main_story_hours_estimate_type','playtime_estimate_type','is_dlc',\\n"
+        "      'estimated_playtime_min_hours','estimated_playtime_max_hours',\\n"
+        "      'estimated_average_playtime_hours','early_access_initial_content_hours',\\n"
+        "      'main_plus_extras_hours','main_plus_extras_hours_type','main_plus_extras_hours_estimate_type',\\n"
+        "      'completionist_hours','completionist_hours_type','completionist_hours_estimate_type',\\n"
+        "      'cover_url','description','description_en'",
+        "      'main_story_hours','main_story_hours_display','main_story_hours_type',\\n"
+        "      'main_story_hours_estimate_type','playtime_estimate_type',\\n"
+        "      'estimated_playtime_min_hours','estimated_playtime_max_hours',\\n"
+        "      'estimated_average_playtime_hours','early_access_initial_content_hours',\\n"
+        "      'main_plus_extras_hours','main_plus_extras_hours_type','main_plus_extras_hours_estimate_type',\\n"
+        "      'completionist_hours','completionist_hours_type','completionist_hours_estimate_type'",
+        "local metadata Microsoft ownership",
+    )
+
+    replace_once(
+        "          'main_plus_extras_hours','main_plus_extras_hours_type',\\n"
+        "          'completionist_hours','completionist_hours_type','estimated_playtime_min_hours',\\n"
+        "          'estimated_playtime_max_hours','estimated_average_playtime_hours','is_dlc'",
+        "          'main_plus_extras_hours','main_plus_extras_hours_type',\\n"
+        "          'completionist_hours','completionist_hours_type','estimated_playtime_min_hours',\\n"
+        "          'estimated_playtime_max_hours','estimated_average_playtime_hours'",
+        "regional playtime DLC classification",
+    )
+
+    core_path.write_text(text, encoding="utf-8")
+
+
 def patch_upcoming(path: Path) -> None:
     text = path.read_text(encoding="utf-8")
     pattern = r"  const endpoint = root\.dataset\.feedUrl \|\|\s*'https://raw[.]githubusercontent[.]com/sausainias-dev/xbox-essential-sync/main/upcoming-game-pass-games[.]json[^']*';"
@@ -405,6 +620,7 @@ def main() -> None:
     (assets / "upcoming-game-pass-games.json").write_text(upcoming_text, encoding="utf-8")
 
     patch_core(assets / "xbox-catalogue-core.js")
+    patch_dlc_catalogue(assets / "xbox-catalogue-core.js")
     patch_upcoming(assets / "upcoming-game-pass-games.js")
     patch_upcoming(assets / "upcoming-game-pass-games-lt.js")
     patch_custom_js(assets / "custom.js")
