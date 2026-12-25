@@ -33,7 +33,7 @@ The Microsoft API owns:
 
 Local records must not set or restore any of these fields over a Microsoft response. When the API mapper emits an empty value for a Microsoft-owned field, it clears the stale cached value. No hard-coded external cover, gallery or video fallback is an authoritative source.
 
-**Current frontend gap:** the active SellAuth theme has not yet been converted to this contract. The inspected theme still has regional/manual cover overrides (including a hard-coded editorial cover map), has the screenshot gallery renderer disabled, and only renders the legacy `trailer_url`/`gameplay_url` fields. The backend source contract is not considered fully implemented in the live storefront until the later theme integration removes those overrides and consumes Microsoft's `images`, `screenshot_urls`, and `trailers` fields. This change is deliberately not deployed by the Stage 1 branch.
+**SellAuth UI integration:** this PR includes the UI patch for the current theme: one multi-facet filter panel (plans, years, platforms, genres, modes, playtime, install size and rating), Microsoft screenshot/video previews and API-backed size/age facts on game cards, plus the full modal gallery and video playback. The patch is tested against a freshly pulled disposable copy of theme `257033` in desktop and mobile browser E2E. The live theme is changed only by the separate, explicitly approved publish workflow after merge.
 
 ### Locally owned domains
 
@@ -60,7 +60,7 @@ The previous mixed `manual-game-enrichment.json` input was read and its relevant
 - The localized descriptions remain in their separate LT, EN, DE, FR and ES files. The 95 LT, 98 EN and 95 each DE/FR/ES descriptions migrated from the old overlay match their existing language-file text exactly. Their verified product IDs and per-description source URL, verification date and style are stored beside the description.
 - The old overlay's playtime and translation provenance was moved into those same domain files. Its DB shadow metadata is removed during the next validated sync after the dedicated sources have been applied.
 
-The fallback catalogue is not used by the sync pipeline or copied to SellAuth. It remains in the repository temporarily as an audit artifact because some legacy rows do not have a safe unique identity mapping. Its older playtime values were not used to overwrite the newer playtime domain values; 19 main-story values disagreed. Local gameplay mode/style values in the durable DB were retained as the current migration baseline rather than replaced by older fallback values.
+The legacy `xbox-catalogue-fallback.json` duplicate was removed from the active repository after an audit of its 690 rows. It had no Microsoft Product IDs; Microsoft-owned facts were stale, and its locally owned playtime, gameplay metadata and LT/EN descriptions were checked against their dedicated domain files. Nothing needs to be restored from that file. The audit report remains at `docs/xbox-catalogue-fallback-audit.md`; the original file is recoverable only from Git history and is not copied into runtime or SellAuth assets.
 
 ## DLC eligibility
 
