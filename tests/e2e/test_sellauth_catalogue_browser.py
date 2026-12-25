@@ -518,16 +518,66 @@ def main() -> None:
                         f"Mobile filter panel escapes the viewport: {mobile_metrics}")
                 mobile.screenshot(path=str(args.artifacts / "catalogue-mobile-390.png"), full_page=True)
                 toggle.click()
+                mobile.wait_for_function(
+                    "() => !document.querySelector('[data-xbox-mobile-filter-controls]')?.classList.contains('is-open')",
+                    timeout=5000,
+                )
                 mobile.locator("[data-xbox-search]").fill(candidate_name)
-                mobile.wait_for_function(
-                    "() => document.querySelectorAll('[data-xbox-grid] [data-xbox-open]').length > 0",
-                    timeout=30000,
+                mobile_card = mobile.locator("[data-xbox-grid] [data-xbox-open]").filter(has_text=candidate_name).first
+                mobile_card.wait_for(state="visible", timeout=30000)
+                mobile_title = mobile_card.locator(".sa-xbox-game-title")
+                mobile_title.wait_for(state="visible", timeout=10000)
+                mobile_title.scroll_into_view_if_needed()
+                mobile_hit = mobile_title.evaluate("""element => {
+                  const rect = element.getBoundingClientRect();
+                  const x = Math.max(1, Math.min(window.innerWidth - 2, rect.left + rect.width / 2));
+                  const y = Math.max(1, Math.min(window.innerHeight - 2, rect.top + rect.height / 2));
+                  const hit = document.elementFromPoint(x, y);
+                  const describe = node => node && ({
+                    tag:node.tagName, className:String(node.className || "").slice(0,120),
+                    cardKey:node.closest && node.closest("[data-xbox-open]")?.dataset.xboxOpen || null,
+                    pointerEvents:getComputedStyle(node).pointerEvents
+                  });
+                  return {
+                    x,y,rect:{left:rect.left,top:rect.top,width:rect.width,height:rect.height},
+                    own:describe(element), hit:describe(hit),
+                    card:describe(element.closest("[data-xbox-open]")),
+                    filterOpen:document.querySelector("[data-xbox-mobile-filter-controls]")?.classList.contains("is-open")
+                  };
+                }""")
+                mobile.screenshot(path=str(args.artifacts / "catalogue-mobile-card-debug.png"), full_page=False)
+                # First send a real touch tap, matching the mobile interaction.
+                mobile.touchscreen.tap(mobile_hit["x"], mobile_hit["y"])
+                mobile.wait_for_timeout(300)
+                tap_result = mobile.locator("[data-xbox-modal]").evaluate(
+                    "element => ({hidden:element.hidden, ariaHidden:element.getAttribute('aria-hidden')})"
                 )
-                mobile.locator("[data-xbox-grid] [data-xbox-open]").first.click()
-                mobile.wait_for_function(
-                    "() => { const el=document.querySelector('[data-xbox-modal]'); return el && !el.hidden; }",
-                    timeout=10000,
+                if tap_result["hidden"]:
+                    # Fall back to the exact title coordinate using a real mouse
+                    # pointer only to isolate touch-specific event handling.
+                    mobile.mouse.click(mobile_hit["x"], mobile_hit["y"])
+                    mobile.wait_for_timeout(300)
+                modal_state = mobile.locator("[data-xbox-modal]").evaluate(
+                    "element => ({hidden:element.hidden, ariaHidden:element.getAttribute('aria-hidden')})"
                 )
+                if modal_state["hidden"]:
+                    mobile.screenshot(path=str(args.artifacts / "catalogue-mobile-modal-failure.png"), full_page=True)
+                    mobile_diagnostics = mobile.evaluate("""() => ({
+                      viewport:{width:innerWidth,height:innerHeight,scrollY},
+                      cards:[...document.querySelectorAll("[data-xbox-grid] [data-xbox-open]")].slice(0,5).map(el => ({
+                        key:el.dataset.xboxOpen,text:el.innerText.slice(0,100),rect:(() => {const r=el.getBoundingClientRect();return {left:r.left,top:r.top,width:r.width,height:r.height}})()
+                      })),
+                      clickEvents:window.__xboxE2eOpenClicks || [],
+                      allClicks:window.__xboxE2eAllClicks || [],
+                      pointerEvents:window.__xboxE2ePointerEvents || [],
+                      cancelCalls:window.__xboxE2eCancelCalls || [],
+                      windowEvents:window.__xboxE2eWindowEvents || [],
+                      pageErrors:[]
+                    })""")
+                    raise AssertionError("Mobile game modal did not open after touch tap / mouse retry. "
+                        + json.dumps({"game":candidate_name,"hit":mobile_hit,"tap_result":tap_result,
+                                      "modal":modal_state,"diagnostics":mobile_diagnostics,
+                                      "page_errors":mobile_errors},ensure_ascii=False))
                 modal_metrics = mobile.locator("[data-xbox-modal-card]").evaluate("""element => {
                   const rect = element.getBoundingClientRect();
                   return {left:rect.left, right:rect.right, width:rect.width, viewport:window.innerWidth};
