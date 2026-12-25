@@ -760,39 +760,23 @@ def patch_styles(css: str) -> str:
 """
         css = css.rstrip() + "\n" + detail_improvements + "\n"
 
-    card_marker = "SUBLI_CARD_MICROSOFT_MEDIA_FACTS_V1"
-    if card_marker not in css:
-        card_improvements = """
-/* SUBLI_CARD_MICROSOFT_MEDIA_FACTS_V1 — one filter surface + API media on cards. */
-.sa-xbox-essential-page .sa-xbox-essential-controls label:has([data-xbox-platform-filter]),
-.sa-xbox-essential-page .sa-xbox-essential-controls label:has([data-xbox-duration-filter]),
-.sa-xbox-essential-page .sa-xbox-essential-controls .sa-xbox-platform-control,
-.sa-xbox-essential-page .sa-xbox-essential-controls .sa-xbox-duration-control{display:none!important}
-.sa-xbox-essential-page .sa-xbox-game-card .sa-xbox-card-media,
-.sa-xbox-essential-page .sa-xbox-feature-card .sa-xbox-card-media{display:block;min-width:0;padding:7px 10px 0;background:transparent}
-.sa-xbox-essential-page .sa-xbox-card-media-strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
-.sa-xbox-essential-page .sa-xbox-card-media-thumb{position:relative;display:block;min-width:0;overflow:hidden;aspect-ratio:16/9;border:1px solid rgba(147,171,221,.18);border-radius:8px;background:linear-gradient(145deg,#243957,#101a2d)}
-.sa-xbox-essential-page .sa-xbox-card-media-thumb img{display:block;width:100%;height:100%;object-fit:cover}
-.sa-xbox-essential-page .sa-xbox-card-media-thumb--video{background:linear-gradient(145deg,rgba(43,75,123,.95),rgba(17,26,47,.98))}
-.sa-xbox-essential-page .sa-xbox-card-video-play{position:absolute;inset:0;display:grid;place-items:center;color:#fff;font-size:17px;text-shadow:0 2px 8px rgba(0,0,0,.7)}
-.sa-xbox-essential-page .sa-xbox-card-video-label{position:absolute;right:4px;bottom:4px;padding:2px 5px;border:1px solid rgba(255,255,255,.25);border-radius:5px;background:rgba(5,12,24,.82);color:#fff;font-size:9px;font-weight:800;line-height:1.2}
+    facts_marker = "SUBLI_CARD_FACTS_V1"
+    if facts_marker not in css:
+        facts_styles = """
+/* SUBLI_CARD_FACTS_V1 — compact Microsoft install-size and age-rating facts. */
 .sa-xbox-essential-page .sa-xbox-game-card .sa-xbox-card-facts,
 .sa-xbox-essential-page .sa-xbox-feature-card .sa-xbox-card-facts{display:flex;flex-wrap:wrap;gap:5px;min-width:0}
 .sa-xbox-essential-page .sa-xbox-card-fact{display:inline-flex;align-items:center;gap:4px;max-width:100%;min-width:0;padding:4px 7px;border:1px solid rgba(135,164,218,.18);border-radius:7px;background:rgba(93,126,185,.10);color:#dbe7ff;font-size:.62rem;line-height:1.25}
 .sa-xbox-essential-page .sa-xbox-card-fact small{color:#9eafd0;font-size:.58rem;font-weight:700}
 .sa-xbox-essential-page .sa-xbox-card-fact strong{font-size:.64rem;font-weight:850;overflow-wrap:anywhere}
 @media(max-width:680px){
- .sa-xbox-essential-page .sa-xbox-game-card .sa-xbox-card-media,
- .sa-xbox-essential-page .sa-xbox-feature-card .sa-xbox-card-media{padding:6px 8px 0}
- .sa-xbox-essential-page .sa-xbox-card-media-strip{gap:4px}
  .sa-xbox-essential-page .sa-xbox-card-facts{gap:4px}
  .sa-xbox-essential-page .sa-xbox-card-fact{padding:4px 5px;font-size:.58rem}
  .sa-xbox-essential-page .sa-xbox-card-fact small{font-size:.54rem}
  .sa-xbox-essential-page .sa-xbox-card-fact strong{font-size:.58rem}
 }
 """
-        css = css.rstrip() + "\n" + card_improvements + "\n"
-
+        css = css.rstrip() + "\n" + facts_styles + "\n"
 
     cover_marker = "/* SUBLI_FULL_COVER_ART_V1 */"
     if cover_marker not in css:
