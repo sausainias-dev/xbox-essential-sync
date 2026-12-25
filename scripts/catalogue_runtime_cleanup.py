@@ -437,7 +437,7 @@ def clean_catalogue_runtime(source: str) -> str:
 
     source = optimize_facet_index(source)
     if "SUBLI_CATALOGUE_RUNTIME_CLEANUP_V1" not in source:
-        source = source.replace("/* Subli.one Xbox & partner game catalog\\n", "/* Subli.one Xbox & partner game catalog\\n * SUBLI_CATALOGUE_RUNTIME_CLEANUP_V1\\n", 1)
+        source = source.replace("/* Subli.one Xbox & partner game catalog\n", "/* Subli.one Xbox & partner game catalog\n * SUBLI_CATALOGUE_RUNTIME_CLEANUP_V1\n", 1)
     forbidden = (
         "cardMediaPreviewMarkup", "data-xbox-card-photo", "data-xbox-card-video", "sa-xbox-card-media-thumb",
         "Open trailer stream", "Open DASH stream", "window.subliGameDescriptionMaps",
