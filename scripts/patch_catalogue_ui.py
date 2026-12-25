@@ -307,15 +307,50 @@ def patch_core(source: str) -> str:
     const rating = String(game && (game.content_rating_value || (game.content_rating_age != null ? String(game.content_rating_age) + '+' : '')) || '').trim();
     return rating ? (system ? system + ' ' + rating : rating) : '';
   }
+  function safeXboxStoreUrl(value) {
+    const url = String(value || '').trim();
+    return /^https:\/\/www\\.xbox\\.com\//i.test(url) ? url : '';
+  }
   function baseGameMarkup(game) {
     const name = String(game && game.base_game_name || '').trim();
     if (!name) return '';
-    const rawUrl = String(game && game.base_game_url || '').trim();
-    const safeUrl = /^https:\/\/www\\.xbox\\.com\//i.test(rawUrl) ? rawUrl : '';
+    const safeUrl = safeXboxStoreUrl(game && game.base_game_url);
     const value = safeUrl
       ? '<a href="' + esc(safeUrl) + '" target="_blank" rel="noopener noreferrer">' + esc(name) + '</a>'
       : esc(name);
     return '<div class="sa-xbox-detail-row"><span>' + esc(label('Base game','Pagrindinis žaidimas')) + '</span><strong>' + value + '</strong></div>';
+  }
+  function relatedGameMarkup(game) {
+    const items = Array.isArray(game && game.related_games) ? game.related_games : [];
+    const links = items.map(item => {
+      const name = String(item && item.name || '').trim();
+      if (!name) return '';
+      const url = safeXboxStoreUrl(item && item.url);
+      return url
+        ? '<a href="' + esc(url) + '" target="_blank" rel="noopener noreferrer">' + esc(name) + '</a>'
+        : esc(name);
+    }).filter(Boolean);
+    return links.length
+      ? '<div class="sa-xbox-detail-row"><span>' + esc(label('Related games','Susiję žaidimai')) + '</span><strong>' + links.join(' · ') + '</strong></div>'
+      : '';
+  }
+  function relatedDlcMarkup(game) {
+    if (!game || game.is_dlc === true || game.entity_type === 'dlc') return '';
+    const ids = [game.product_id].concat(Array.isArray(game.source_product_ids) ? game.source_product_ids : [])
+      .map(value => String(value || '').trim().toUpperCase()).filter(Boolean);
+    if (!ids.length) return '';
+    const related = gamepassDlc.filter(item =>
+      item && item.base_game_product_id && ids.includes(String(item.base_game_product_id).trim().toUpperCase())
+    );
+    const links = related.map(item => {
+      const name = String(item.name || '').trim();
+      if (!name) return '';
+      const destination = String(item.url || item.name || '').trim();
+      return '<a href="' + esc(safeXboxStoreUrl(item.url) || '#') + '" data-xbox-open="' + esc(destination) + '">' + esc(name) + '</a>';
+    }).filter(Boolean);
+    return links.length
+      ? '<div class="sa-xbox-detail-row"><span>' + esc(label('Available DLC','Papildomas turinys')) + '</span><strong>' + links.join(' · ') + '</strong></div>'
+      : '';
   }
   const MICROSOFT_HLS_JS = 'https://cdn.jsdelivr.net/npm/hls.js@1.7.5/dist/hls.min.js';
   let microsoftHlsLibraryPromise = null;
@@ -363,7 +398,7 @@ def patch_core(source: str) -> str:
     s = one(s, "  function openGame(game, trigger = null) {\n", size_helper + "  function openGame(game, trigger = null) {\n", "modal metadata helpers")
     s = one(s,
         "      playtimeMarkup +\n      mediaMarkup +",
-        "      playtimeMarkup +\n      mediaMarkup +\n      detailRow(label('Install size','Žaidimo dydis'), formatMicrosoftSize(game.approximate_size_bytes)) +\n      detailRow(label('Age rating','Amžiaus reitingas'), microsoftRatingLabel(game)) +\n      baseGameMarkup(game) +",
+        "      playtimeMarkup +\n      mediaMarkup +\n      detailRow(label('Install size','Žaidimo dydis'), formatMicrosoftSize(game.approximate_size_bytes)) +\n      detailRow(label('Age rating','Amžiaus reitingas'), microsoftRatingLabel(game)) +\n      baseGameMarkup(game) +\n      relatedGameMarkup(game) +\n      relatedDlcMarkup(game) +",
         "modal size rating base game")
     gallery_events = """  let activeGalleryIndex = 0;
   root.addEventListener('error', event => {
