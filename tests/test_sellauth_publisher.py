@@ -296,7 +296,7 @@ class SellAuthPublisherTests(unittest.TestCase):
             path.write_text(
                 "const endpoint = 'https://raw.githubusercontent.com/sausainias-dev/xbox-essential-sync/main/xbox-essential.json?v=old';\n"
                 "const endpointMirror = 'https://cdn.jsdelivr.net/gh/sausainias-dev/xbox-essential-sync@main/xbox-essential.json';\n"
-                "const CHECK_KEY = 'subli-microsoft-catalogue-last-check-v1';\n"
+                "  const CHECK_KEY = 'subli-microsoft-catalogue-last-check-v1';\n"
                 "async function fetchLatestFeed() {\n"
                 "  const data = await subliFetchJsonWithTimeout(delivery, { cache: 'default' }, 9500);\n"
                 "  return data;\n"
