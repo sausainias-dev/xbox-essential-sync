@@ -189,8 +189,9 @@ def bootstrap_database(previous_catalog: dict, db_path: Path | None = None, pers
         "created_at": now,
         "updated_at": now,
         "source_policy": {
-            "microsoft": "subscription membership, product identity and official dates only",
-            "local": "editorial copy, translations, playtime, DLC links, screenshots, community data and manual fields",
+            "microsoft": "product identity, Game Pass membership, official dates, descriptions, artwork, screenshots, trailers, approximate install size and content ratings",
+            "local": "specialized translations, playtime, community data, game modes/style and editorial notes; Microsoft-owned media and product facts cannot be overridden",
+            "dlc": "only Microsoft Durable products currently listed in a Game Pass plan are active; base-game relations require an explicit or unambiguous Microsoft product identity",
             "deletion": "records are never deleted by automated synchronization",
         },
         "games": records,
@@ -827,7 +828,7 @@ def apply_specialized_editorial_data(catalog: dict, db: dict, editorial_dir: Pat
     # This glob intentionally includes future/legacy language codes, so adding a
     # specialized translation source does not require changing the merge pipeline.
     for path in sorted(editorial.glob("xbox-game-pass-ultimate-*-descriptions.json")):
-        match = re.fullmatch(r"xbox-game-pass-ultimate-([a-z]{2})-descriptions\\.json", path.name)
+        match = re.fullmatch(r"xbox-game-pass-ultimate-([a-z]{2})-descriptions\.json", path.name)
         if not match:
             continue
         locale = match.group(1).lower()
@@ -934,6 +935,12 @@ def merge_local_catalogue(
     records = db.get("games")
     if not isinstance(records, dict):
         raise RuntimeError("Local DB games collection is invalid.")
+    db["source_policy"] = {
+        "microsoft": "product identity, Game Pass membership, official dates, descriptions, artwork, screenshots, trailers, approximate install size and content ratings",
+        "local": "specialized translations, playtime, community data, game modes/style and editorial notes; Microsoft-owned media and product facts cannot be overridden",
+        "dlc": "only Microsoft Durable products currently listed in a Game Pass plan are active; base-game relations require an explicit or unambiguous Microsoft product identity",
+        "deletion": "records are never deleted by automated synchronization",
+    }
     if not isinstance(db.get("dlc", {}), dict):
         raise RuntimeError("Local DB DLC collection is invalid.")
     if not isinstance(db.get("non_game_products", {}), dict):
