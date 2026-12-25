@@ -1,7 +1,7 @@
 {
   "locale": "fr-FR",
   "updated_at": "2026-12-25T00:00:00+00:00",
-  "description_count": 785,
+  "description_count": 793,
   "games": {
     "1000xResist": {
       "description": "Dans cette aventure de science-fiction narrative, l’humanité a presque disparu après l’arrivée d’envahisseurs extraterrestres et d’une maladie dévastatrice. Mille ans plus tard, explorez les souvenirs de différentes personnes et découvrez les secrets qui entourent la MÈRE-DE-TOUTES. Une histoire ambitieuse sur la mémoire, l’identité et les traumatismes."
@@ -2357,6 +2357,30 @@
     },
     "DEATH STRANDING DIRECTOR'S CUT": {
       "description": "Sam Bridges doit renouer les liens entre des communautés dispersées et reconstruire les connexions d'une Amérique fragmentée. Traversez des paysages rudes et isolés, livrez des cargaisons essentielles et planifiez vos itinéraires à travers montagnes, rivières et zones dangereuses. La Director's Cut ajoute des missions, outils, véhicules et activités à l'aventure originale. Son système social permet aussi de laisser des structures et des ressources utiles aux autres voyageurs."
+    },
+    "Assassin's Creed® Odyssey": {
+      "description": "La Grèce antique devient le décor de votre propre odyssée, dans laquelle un mercenaire spartiate exilé peut devenir une légende. Incarnez Alexios ou Kassandra, naviguez dans la mer Égée, nouez des alliances, faites-vous des ennemis et découvrez la vérité sur votre passé. Vos choix influencent les relations, les luttes politiques et le déroulement de l'histoire, tandis que les grandes batailles terrestres et navales donnent vie à la guerre du Péloponnèse."
+    },
+    "Assassin's Creed® The Ezio Collection": {
+      "description": "Suivez Ezio Auditore tout au long de sa vie, du jeune Florentin dont la famille est brisée à l'un des chefs les plus célèbres de la Confrérie des Assassins. La collection réunit trois aventures solo situées dans l'Italie de la Renaissance, à Rome et dans la Constantinople du XVIe siècle, ainsi que leurs contenus additionnels solo. Explorez des villes historiques, parcourez les toits, nouez des alliances et affrontez l'influence des Templiers."
+    },
+    "Assassin's Creed® Valhalla": {
+      "description": "Eivor, élevé dans les récits vikings de bataille et de gloire, mène un clan nordique des côtes rudes de Norvège vers l'Angleterre du IXe siècle. Lancez des raids contre des forteresses, affrontez les armées saxonnes, fondez une nouvelle colonie et gagnez en influence politique. Vos décisions façonnent les alliances et les rivalités, tandis qu'un système de combat flexible vous permet de manier deux armes, un arc ou la lame secrète."
+    },
+    "Assassin’s Creed® Mirage": {
+      "description": "Basim est un voleur des rues rusé, hanté par des visions cauchemardesques et en quête de réponses dans le Bagdad du IXe siècle. Rejoignez les Invisibles, apprenez l'art des Assassins et devenez un maître dont le destin est lié à un mystère ancien. Parcourez les marchés animés et les ruelles étroites, suivez vos cibles, maîtrisez le parkour et préparez chaque infiltration avec précision."
+    },
+    "Battlefield™ 2042": {
+      "description": "Dans un futur proche marqué par les catastrophes climatiques, l'effondrement des États et la raréfaction des ressources, la guerre a changé. Choisissez un spécialiste, adaptez votre équipement et réagissez à des champs de bataille alternant vastes espaces et affrontements rapprochés. Battlefield Portal vous permet de créer vos propres règles, de combiner des contenus de plusieurs épisodes et de revisiter les modes classiques."
+    },
+    "Battlefield™ V": {
+      "description": "Battlefield V revisite la Seconde Guerre mondiale à travers des récits personnels sur plusieurs fronts, notamment la résistance norvégienne, les campagnes d'Afrique du Nord et les combats en France. Les War Stories mettent en lumière des parcours individuels souvent absents des récits les plus connus. En multijoueur, participez à de grandes opérations, défendez des positions clés et coordonnez vos actions avec votre escouade."
+    },
+    "Aniimo": {
+      "description": "Le vaste continent d'Idyll abrite d'innombrables créatures singulières appelées Aniimo. Explorez ce monde ouvert, découvrez de nouvelles espèces, tissez des liens avec elles et utilisez leurs capacités pour accéder à des lieux auparavant inaccessibles. Votre aventure vous conduira aussi vers une métropole flottant dans le ciel, où d'autres éclaireurs se retrouvent pour partager leurs découvertes et participer à des combats compétitifs."
+    },
+    "Ara History Untold: Anniversary Edition": {
+      "description": "Ara vous permet d'écrire l'histoire d'une nation, de ses premières colonies jusqu'aux grandes réalisations de la civilisation. Étendez votre territoire, explorez des terres inconnues, développez la culture, la technologie et l'économie, puis négociez avec vos voisins ou préparez-vous à la guerre. Il n'existe pas de voie unique vers la victoire. Vos choix façonnent le monde, tandis que les tours simultanés vous obligent à anticiper les stratégies adverses."
     }
   }
 }

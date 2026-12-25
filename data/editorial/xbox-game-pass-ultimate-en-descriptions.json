@@ -1,7 +1,7 @@
 {
   "locale": "en-US",
   "updated_at": "2026-12-25T00:00:00+00:00",
-  "description_count": 765,
+  "description_count": 773,
   "games": {
     "FreeStyle Football 2": {
       "description_en": "FreeStyle Football 2 brings online football to fast 5v5 matches built around distinct player roles. Choose a character, make use of their individual skills and work with teammates to create openings against the opposition. Official game materials highlight a colourful cast, iconic pitches from around the world and controller feedback that helps bring each match to life. Individual flair matters, but coordinated team play is at the centre of every match."
@@ -2297,6 +2297,30 @@
     },
     "DEATH STRANDING DIRECTOR'S CUT": {
       "description_en": "Sam Bridges is tasked with reconnecting scattered communities and rebuilding links across a fractured America. Travel through harsh and lonely landscapes, deliver essential cargo and plan routes across mountains, rivers and dangerous terrain. The Director's Cut adds new missions, tools, vehicles and activities to the original journey, while the shared strand system lets players leave useful structures and supplies that can help others on their own journeys."
+    },
+    "Assassin's Creed® Odyssey": {
+      "description_en": "Ancient Greece becomes the setting for your own journey, as an exiled Spartan mercenary rises toward legendary status. Play as Alexios or Kassandra, sail across the Aegean, build alliances, make enemies and uncover the truth about your past. Your choices influence relationships, political struggles and the outcome of the story, while large land battles and naval engagements bring the Peloponnesian War to life."
+    },
+    "Assassin's Creed® The Ezio Collection": {
+      "description_en": "Follow Ezio Auditore through the full arc of his life, from a young Florentine whose family is torn apart to one of the most celebrated leaders of the Assassin Brotherhood. The collection brings together three single-player adventures set in Renaissance Italy, Rome and sixteenth-century Constantinople, along with their solo add-on content. Explore historic cities, move across rooftops, build alliances and challenge the influence of the Templars."
+    },
+    "Assassin's Creed® Valhalla": {
+      "description_en": "Eivor, raised on Viking tales of battle and glory, leads a Norse clan from the harsh shores of Norway to ninth-century England. Raid fortresses, challenge Saxon armies, establish a new settlement and build political influence across the fractured kingdoms. Your choices shape alliances and rivalries, while an adaptable combat system lets you fight with dual weapons, bows or the hidden blade."
+    },
+    "Assassin’s Creed® Mirage": {
+      "description_en": "Basim is a quick-witted street thief troubled by nightmarish visions and searching for answers in ninth-century Baghdad. Join the Hidden Ones, learn the craft of the Assassins and grow into a master whose fate is tied to an ancient mystery. Move through crowded markets and narrow streets, track your targets, master parkour and plan each infiltration so that every strike is precise and unseen."
+    },
+    "Battlefield™ 2042": {
+      "description_en": "In a near-future world shaped by climate disasters, collapsing states and scarce resources, warfare has changed. Choose a Specialist, tailor your equipment and adapt to battlefields that shift between vast open spaces and intense close-quarters engagements. Battlefield Portal lets you create your own rules, combine content from different entries in the series and revisit familiar modes in new ways."
+    },
+    "Battlefield™ V": {
+      "description_en": "Battlefield V revisits the Second World War through personal stories from several fronts, including the Norwegian resistance, North African campaigns and the fight in France. Its War Stories focus on individuals whose experiences often sit outside the best-known accounts of the conflict. In multiplayer, join large-scale operations, defend key positions and work with your squad across changing battlefields."
+    },
+    "Aniimo": {
+      "description_en": "The vast continent of Idyll is home to countless unusual creatures known as Aniimo. Explore the open world, discover new species, bond with them and use their abilities to reach places that were previously out of reach. Your journey also leads to a floating metropolis in the sky, where other Pathfinders gather to share discoveries, meet new companions and test their skills in competitive battles."
+    },
+    "Ara History Untold: Anniversary Edition": {
+      "description_en": "Ara lets you shape the history of a nation from its earliest settlements to remarkable achievements of civilisation. Expand your territory, explore unknown lands, develop culture, technology and industry, then negotiate with neighbours or prepare for conflict. There is no single prescribed route to victory. Your decisions define the world you create, while simultaneous turns require you to anticipate the plans of rival nations."
     }
   }
 }

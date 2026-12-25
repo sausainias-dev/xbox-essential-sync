@@ -1,7 +1,7 @@
 {
   "locale": "de-DE",
   "updated_at": "2026-12-25T00:00:00+00:00",
-  "description_count": 782,
+  "description_count": 790,
   "games": {
     "1000xResist": {
       "description": "1000xRESIST ist ein atmosphärisches Science-Fiction-Abenteuer über Erinnerung, Identität und das Überleben der Menschheit. Eine außerirdische Spezies hat eine tödliche Krankheit auf die Erde gebracht; die wenigen Überlebenden leben tausend Jahre später unter der Führung der unsterblichen ALLMUTTER Iris in unterirdischen Anlagen. Du spielst eine Beobachterin, die Erinnerungen aus verschiedenen Perspektiven erlebt - bis eine verstörende Wahrheit das gesamte Weltbild ins Wanken bringt. Besonders spannend ist die Erzählweise, die Themen wie Trauma, Loyalität und Macht miteinander verknüpft."
@@ -2348,6 +2348,30 @@
     },
     "DEATH STRANDING DIRECTOR'S CUT": {
       "description": "Sam Bridges soll verstreute Gemeinschaften wieder miteinander verbinden und die Verbindungen in einem zerrissenen Amerika wiederherstellen. Reise durch eine raue, menschenleere Landschaft, liefere lebenswichtige Fracht aus und plane Routen über Berge, Flüsse und gefährliches Gelände. Die Director's Cut erweitert das ursprüngliche Abenteuer um neue Missionen, Werkzeuge, Fahrzeuge und Aktivitäten. Über das soziale Strang-System können Spieler hilfreiche Bauwerke und Vorräte für andere hinterlassen."
+    },
+    "Assassin's Creed® Odyssey": {
+      "description": "Das antike Griechenland wird zur Bühne deiner eigenen Geschichte, in der ein verstoßener spartanischer Söldner zur Legende aufsteigen kann. Spiele als Alexios oder Kassandra, segle durch die Ägäis, schließe Bündnisse, gewinne Feinde und entdecke die Wahrheit über deine Vergangenheit. Deine Entscheidungen beeinflussen Beziehungen, politische Konflikte und den Verlauf der Handlung. Große Landschlachten und Seeschlachten lassen den Peloponnesischen Krieg lebendig werden."
+    },
+    "Assassin's Creed® The Ezio Collection": {
+      "description": "Erlebe Ezio Auditore über den gesamten Verlauf seines Lebens, vom jungen Florentiner, dessen Familie zerstört wird, bis zu einem der berühmtesten Anführer der Assassinen-Bruderschaft. Die Sammlung vereint drei Einzelspieler-Abenteuer im Italien der Renaissance, in Rom und im Konstantinopel des 16. Jahrhunderts sowie die dazugehörigen Einzelspieler-Erweiterungen. Erkunde historische Städte, bewege dich über Dächer, schließe Bündnisse und stelle dich den Templern."
+    },
+    "Assassin's Creed® Valhalla": {
+      "description": "Eivor, geprägt von Wikingergeschichten über Kampf und Ruhm, führt einen nordischen Clan von den rauen Küsten Norwegens nach England im 9. Jahrhundert. Überfalle Festungen, stelle dich sächsischen Armeen, errichte eine neue Siedlung und baue politischen Einfluss auf. Deine Entscheidungen formen Bündnisse und Rivalitäten. Im Kampf kannst du mit zwei Waffen, Bögen oder der versteckten Klinge deinen eigenen Stil wählen."
+    },
+    "Assassin’s Creed® Mirage": {
+      "description": "Basim ist ein gewitzter Straßendieb, der von albtraumhaften Visionen geplagt wird und im Bagdad des 9. Jahrhunderts nach Antworten sucht. Schließe dich den Verborgenen an, erlerne das Handwerk der Assassinen und entwickle dich zu einem Meister, dessen Schicksal mit einem uralten Geheimnis verbunden ist. Erkunde belebte Märkte und enge Gassen, verfolge deine Ziele und plane jede Infiltration mit Präzision."
+    },
+    "Battlefield™ 2042": {
+      "description": "In einer nahen Zukunft, die von Klimakatastrophen, zerfallenden Staaten und knappen Ressourcen geprägt ist, hat sich die Kriegsführung verändert. Wähle einen Spezialisten, passe deine Ausrüstung an und reagiere auf Schlachtfelder, die zwischen weiten offenen Flächen und intensiven Nahkämpfen wechseln. Battlefield Portal ermöglicht eigene Spielregeln, verbindet Inhalte verschiedener Serienteile und lässt bekannte Modi neu erleben."
+    },
+    "Battlefield™ V": {
+      "description": "Battlefield V erzählt den Zweiten Weltkrieg aus der Perspektive verschiedener Menschen an mehreren Fronten, darunter der norwegische Widerstand, Nordafrika und die Kämpfe in Frankreich. Die War Stories rücken persönliche Erlebnisse in den Mittelpunkt, die in bekannten Darstellungen des Krieges oft fehlen. Im Mehrspielermodus nimmst du an großen Operationen teil, verteidigst wichtige Positionen und kämpfst gemeinsam mit deiner Einheit."
+    },
+    "Aniimo": {
+      "description": "Der weitläufige Kontinent Idyll ist die Heimat zahlreicher ungewöhnlicher Kreaturen, die Aniimo genannt werden. Erkunde die offene Welt, entdecke neue Arten, gehe eine Verbindung mit ihnen ein und nutze ihre Fähigkeiten, um bisher unerreichbare Orte zu erreichen. Deine Reise führt dich auch in eine schwebende Metropole, in der andere Pfadfinder zusammenkommen, Entdeckungen teilen und sich in Wettkämpfen messen."
+    },
+    "Ara History Untold: Anniversary Edition": {
+      "description": "Ara lässt dich die Geschichte einer Nation gestalten, von den ersten Siedlungen bis zu großen Errungenschaften der Zivilisation. Erweitere dein Gebiet, erkunde unbekannte Länder, entwickle Kultur, Technologie und Wirtschaft und verhandle mit Nachbarn oder bereite dich auf Konflikte vor. Es gibt keinen festgelegten Weg zum Sieg. Deine Entscheidungen formen die Welt, während gleichzeitig ausgeführte Züge verlangen, die Pläne rivalisierender Nationen vorauszuahnen."
     }
   }
 }

@@ -1,7 +1,7 @@
 {
   "locale": "lt-LT",
   "updated_at": "2026-12-25T00:00:00+00:00",
-  "description_count": 782,
+  "description_count": 790,
   "games": {
     "1000xResist": {
       "description": "1000xRESIST - tai kvapą gniaužiantis mokslinės fantastikos nuotykis, nukeliantis į nežinomus ateities metus. Žemę užklupo mirtina liga, kurią paskleidė pražūtinga ateivių invazija, privertusi žmonijos likučius slėptis giliuose požemiuose. Šiame tamsiame ir pavojingame pasaulyje jūs tampate Stebėtoju, kurio sprendimai lems išlikimą."
@@ -2348,6 +2348,30 @@
     },
     "DEATH STRANDING DIRECTOR'S CUT": {
       "description": "Sam Bridges turi sujungti po katastrofos išsibarsčiusius žmones ir atkurti ryšius tarp atskirų gyvenviečių. Keliauk per atšiaurią, tuščią Ameriką, gabenk gyvybiškai svarbius krovinius ir planuok maršrutus per kalnus, upes bei pavojingas zonas. Director's Cut prideda naujų misijų, įrankių, transporto priemonių ir papildomų veiklų, o bendruomenės palikti objektai gali palengvinti kelią kitiems keliautojams."
+    },
+    "Assassin's Creed® Odyssey": {
+      "description": "Senovės Graikija tampa tavo istorijos scena, kai iš atstumto spartiečių samdinio gali išaugti legenda. Pasirink žaisti kaip Aleksijas arba Kassandra, plauk Egėjo jūra, kurk sąjungas, įsivelk į konfliktus ir atskleisk savo šeimos praeitį. Tavo pasirinkimai keičia santykius, politinę padėtį ir istorijos baigtį, o sausumos bei jūrų mūšiai leidžia patirti Peloponeso karą iš arti."
+    },
+    "Assassin's Creed® The Ezio Collection": {
+      "description": "Šioje kolekcijoje gali išgyventi visą Ezio Auditore kelią nuo jauno florentiečio, netekusio šeimos, iki vieno garsiausių Asasinų Brolijos lyderių. Trys pagrindinės kampanijos nukelia į Renesanso Italiją, Romą ir XVI amžiaus Konstantinopolį, o visas vieno žaidėjo papildomas turinys įtrauktas į rinkinį. Tyrinėk miestus, laipiok stogais, kurk sąjungas ir kovok su Templierių įtaka."
+    },
+    "Assassin's Creed® Valhalla": {
+      "description": "Eivoras, užaugęs tarp vikingų pasakojimų apie kovą ir garbę, išveda savo klaną iš atšiaurios Norvegijos į IX amžiaus Angliją. Užimk tvirtoves, pulk saksų kariuomenes, kurk naują gyvenvietę ir stiprink politinę įtaką. Tavo sprendimai formuoja santykius su kitais valdovais, o kovos stilių gali pritaikyti dvigubai ginkluotei, lankui ar paslėpto ašmens atakoms."
+    },
+    "Assassin’s Creed® Mirage": {
+      "description": "Basimas yra sumanus gatvės vagis, kurio košmariški regėjimai verčia ieškoti atsakymų ir teisingumo IX amžiaus Bagdade. Prisijunk prie Paslėptųjų, mokykis Asasinų meno ir pamažu tapk meistru, kurio likimas susijęs su daug senesne paslaptimi. Tyrinėk tankias turgaus gatves, sek taikinius, naudok parkūrą ir planuok kiekvieną įsiskverbimą taip, kad smūgis būtų tikslus ir nepastebimas."
+    },
+    "Battlefield™ 2042": {
+      "description": "Artimiausios ateities pasaulyje klimato krizė, žlugusios valstybės ir išteklių stygius pakeitė karo taisykles. Tapk specialistu, pasirink savo įrangą ir prisitaikyk prie dinamiškai besikeičiančių mūšio laukų, kuriuose svarbu ir atvira erdvė, ir artimi susidūrimai. Battlefield Portal leidžia kurti savo kovų taisykles, sujungti skirtingų serijos dalių patirtis ir iš naujo atrasti klasikinius režimus."
+    },
+    "Battlefield™ V": {
+      "description": "Antrasis pasaulinis karas čia pasakojamas per skirtingų karių patirtis, nuo Norvegijos pasipriešinimo iki Šiaurės Afrikos ir Prancūzijos frontų. Vieno žaidėjo War Stories atskleidžia žmonių istorijas, kurios dažnai lieka didžiųjų mūšių šešėlyje, o daugelio žaidėjų režimuose galima kovoti didelio masto operacijose, ginti pozicijas ir veikti kartu su būriu."
+    },
+    "Aniimo": {
+      "description": "Didžiuliame Idylio žemyne gyvena daugybė keistų ir unikalių būtybių, vadinamų Aniimo. Keliauk po atvirą pasaulį, atrask naujas rūšis, užmegzk su jomis ryšį ir perimk jų gebėjimus, kad galėtum pasiekti anksčiau neprieinamas vietas. Tavo kelionė nuves ir į danguje plūduriuojantį miestą, kuriame susitinka kiti keliautojai, dalijasi atradimais ir išbando jėgas varžybose."
+    },
+    "Ara History Untold: Anniversary Edition": {
+      "description": "Ara leidžia kurti savo valstybės istoriją nuo pirmųjų gyvenviečių iki didžiųjų civilizacijos pasiekimų. Plėsk teritoriją, tyrinėk nežinomas žemes, rūpinkis kultūra, technologijomis ir ekonomika, o diplomatijoje derėkis su kaimynais arba pasiruošk karui. Čia nėra vieno nustatyto kelio į pergalę. Kiekvienas sprendimas kuria savitą pasaulį, o vienu metu vykstantys ėjimai verčia numatyti varžovų planus."
     }
   }
 }

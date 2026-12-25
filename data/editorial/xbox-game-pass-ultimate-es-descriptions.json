@@ -1,7 +1,7 @@
 {
   "locale": "es-ES",
   "updated_at": "2026-12-25T00:00:00+00:00",
-  "description_count": 786,
+  "description_count": 794,
   "games": {
     "1000xResist": {
       "description": "1000xRESIST es una aventura narrativa de ciencia ficción ambientada mil años después de que una ocupación alienígena devastara a la humanidad. Una enfermedad mortal obligó a los supervivientes a refugiarse bajo tierra; la única persona inmune, Iris, acabó creando una sociedad de clones que la venera como la ALLMOTHER. Te pones en la piel de WATCHER, encargada de revivir e interpretar sus recuerdos mediante las llamadas Comuniones. Explora momentos clave de distintas épocas, cambia de un instante a otro dentro de los recuerdos para resolver puzles y descubre qué se oculta tras la historia oficial. El juego combina aventura en tercera persona, novela visual y exploración en primera persona. Su relato supera las 10 horas e incluye más de 15.000 líneas de diálogo con voz, una propuesta especialmente atractiva para quienes buscan juegos narrativos, misterios de ciencia ficción e historias sobre memoria e identidad."
@@ -2360,6 +2360,30 @@
     },
     "DEATH STRANDING DIRECTOR'S CUT": {
       "description": "Sam Bridges debe reconectar comunidades dispersas y reconstruir los vínculos de una América fragmentada. Viaja por paisajes duros y solitarios, entrega cargamentos esenciales y planifica rutas entre montañas, ríos y zonas peligrosas. Director's Cut añade nuevas misiones, herramientas, vehículos y actividades a la aventura original. Su sistema social permite dejar estructuras y suministros que pueden ayudar a otros jugadores durante sus propios recorridos."
+    },
+    "Assassin's Creed® Odyssey": {
+      "description": "La antigua Grecia se convierte en el escenario de tu propia odisea, en la que un mercenario espartano desterrado puede llegar a convertirse en leyenda. Juega como Alexios o Kassandra, navega por el mar Egeo, forma alianzas, consigue enemigos y descubre la verdad sobre tu pasado. Tus decisiones afectan a las relaciones, las luchas políticas y el desarrollo de la historia, mientras que las grandes batallas terrestres y navales recrean la guerra del Peloponeso."
+    },
+    "Assassin's Creed® The Ezio Collection": {
+      "description": "Acompaña a Ezio Auditore a lo largo de toda su vida, desde el joven florentino cuya familia es destruida hasta convertirse en uno de los líderes más célebres de la Hermandad de los Asesinos. La colección reúne tres aventuras individuales ambientadas en la Italia del Renacimiento, Roma y la Constantinopla del siglo XVI, además de su contenido adicional para un jugador. Explora ciudades históricas, recorre tejados, forma alianzas y desafía a los templarios."
+    },
+    "Assassin's Creed® Valhalla": {
+      "description": "Eivor, criado entre historias vikingas de batalla y gloria, conduce a su clan desde las costas de Noruega hasta la Inglaterra del siglo IX. Asalta fortalezas, combate contra ejércitos sajones, funda un nuevo asentamiento y amplía tu influencia política. Tus decisiones dan forma a alianzas y rivalidades, y el sistema de combate permite elegir entre armas dobles, arco o la hoja oculta."
+    },
+    "Assassin’s Creed® Mirage": {
+      "description": "Basim es un astuto ladrón callejero atormentado por visiones de pesadilla que busca respuestas en el Bagdad del siglo IX. Únete a los Ocultos, aprende el arte de los Asesinos y conviértete en un maestro cuyo destino está ligado a un antiguo misterio. Recorre mercados concurridos y callejones, sigue a tus objetivos, domina el parkour y prepara cada infiltración para actuar con precisión y sin ser visto."
+    },
+    "Battlefield™ 2042": {
+      "description": "En un futuro cercano marcado por desastres climáticos, estados en colapso y escasez de recursos, la guerra ha cambiado. Elige un especialista, adapta tu equipo y responde a campos de batalla que alternan grandes espacios abiertos con enfrentamientos cercanos. Battlefield Portal permite crear tus propias reglas, combinar contenidos de distintas entregas y volver a jugar modos clásicos de nuevas maneras."
+    },
+    "Battlefield™ V": {
+      "description": "Battlefield V vuelve a la Segunda Guerra Mundial mediante historias personales en distintos frentes, como la resistencia noruega, las campañas del norte de África y los combates en Francia. Sus War Stories se centran en experiencias individuales que suelen quedar fuera de los relatos más conocidos del conflicto. En el multijugador participa en grandes operaciones, defiende posiciones clave y coordina tus acciones con el escuadrón."
+    },
+    "Aniimo": {
+      "description": "El vasto continente de Idyll está habitado por criaturas extraordinarias conocidas como Aniimo. Explora el mundo abierto, descubre nuevas especies, crea vínculos con ellas y aprovecha sus habilidades para alcanzar lugares antes inaccesibles. Tu viaje también te llevará a una metrópolis flotante en el cielo, donde otros exploradores comparten descubrimientos, conocen compañeros y ponen a prueba sus destrezas en combates competitivos."
+    },
+    "Ara History Untold: Anniversary Edition": {
+      "description": "Ara te permite construir la historia de una nación desde sus primeros asentamientos hasta los grandes logros de la civilización. Amplía tu territorio, explora tierras desconocidas, impulsa la cultura, la tecnología y la economía, y negocia con tus vecinos o prepárate para la guerra. No existe un único camino hacia la victoria. Tus decisiones definen el mundo que creas y los turnos simultáneos te obligan a anticipar los planes de tus rivales."
     }
   }
 }
