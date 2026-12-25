@@ -322,10 +322,6 @@ def patch_core(source: str) -> str:
         "      playtimeMarkup +\n      mediaMarkup +",
         "      playtimeMarkup +\n      mediaMarkup +\n      detailRow(label('Install size','Žaidimo dydis'), formatMicrosoftSize(game.approximate_size_bytes)) +\n      detailRow(label('Age rating','Amžiaus reitingas'), microsoftRatingLabel(game)) +\n      (game.base_game_name ? detailRow(label('Base game','Pagrindinis žaidimas'), game.base_game_name) : '') +",
         "modal size rating base game")
-    s = one(s,
-        "    modal.hidden = false;\n",
-        "    initializeMicrosoftHlsPlayers(details);\n    modal.hidden = false;\n",
-        "initialize HLS players on modal open")
     gallery_events = """  let activeGalleryIndex = 0;
   root.addEventListener('click', event => {
     const button = event.target.closest('[data-xbox-gallery-open]');
@@ -378,6 +374,10 @@ def patch_core(source: str) -> str:
     old_open = "      let game = games.find(item => item.url === open.dataset.xboxOpen || item.name === open.dataset.xboxOpen);"
     new_open = "      let game = games.find(item => item.url === open.dataset.xboxOpen || item.name === open.dataset.xboxOpen) || gamepassDlc.find(item => item.url === open.dataset.xboxOpen || item.name === open.dataset.xboxOpen);"
     s = one(s, old_open, new_open, "DLC modal lookup")
+    s = one(s,
+        "      openGame(game, open);\n",
+        "      openGame(game, open);\n      initializeMicrosoftHlsPlayers(modal);\n",
+        "initialize HLS players after modal opens")
     return s
 
 
