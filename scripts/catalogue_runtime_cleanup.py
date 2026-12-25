@@ -87,7 +87,8 @@ PLAYER = r'''  /* SUBLI_CINEMATIC_MEDIA_PLAYER_V3 */
 
   function startMicrosoftNativeHls(video, hlsSource, dashSource) {
     if (!hlsSource || !videoActive(video) || typeof video.canPlayType !== 'function') return false;
-    if (!video.canPlayType('application/vnd.apple.mpegurl')) return false;
+    if (!video.canPlayType('application/vnd.apple.mpegurl') || video.dataset.xboxNativeHlsAttempted === 'true') return false;
+    video.dataset.xboxNativeHlsAttempted = 'true';
     video.dataset.xboxPlayerMode = 'native-hls';
     video.addEventListener('error', () => {
       void fallbackMicrosoftVideo(video, dashSource, hlsSource, 'native-hls');
@@ -100,6 +101,8 @@ PLAYER = r'''  /* SUBLI_CINEMATIC_MEDIA_PLAYER_V3 */
 
   async function startMicrosoftDash(video, source, hlsSource) {
     if (!source || !videoActive(video)) return false;
+    if (video.dataset.xboxDashAttempted === 'true') return false;
+    video.dataset.xboxDashAttempted = 'true';
     const dashjs = await loadMicrosoftDashLibrary();
     if (!dashjs || !videoActive(video)) return false;
     try {
@@ -129,14 +132,15 @@ PLAYER = r'''  /* SUBLI_CINEMATIC_MEDIA_PLAYER_V3 */
     destroyMicrosoftVideoEngine(video);
     clearMicrosoftVideoSource(video);
 
-    if (failedMode !== 'dash' && dashSource) {
+    if (failedMode !== 'dash' && dashSource && video.dataset.xboxDashAttempted !== 'true') {
       if (await startMicrosoftDash(video, dashSource, hlsSource)) {
         video.dataset.xboxFallbackInProgress = 'false';
         return;
       }
     }
 
-    if (failedMode !== 'native-hls' && startMicrosoftNativeHls(video, hlsSource, dashSource)) {
+    if (failedMode !== 'native-hls' && video.dataset.xboxNativeHlsAttempted !== 'true' &&
+        startMicrosoftNativeHls(video, hlsSource, dashSource)) {
       video.dataset.xboxFallbackInProgress = 'false';
       return;
     }
@@ -156,6 +160,8 @@ PLAYER = r'''  /* SUBLI_CINEMATIC_MEDIA_PLAYER_V3 */
 
       video.dataset.xboxPlayerReady = 'true';
       video.dataset.xboxFallbackInProgress = 'false';
+      video.dataset.xboxDashAttempted = 'false';
+      video.dataset.xboxNativeHlsAttempted = 'false';
       videoStatus(video, microsoftVideoCopy('loading'), true);
 
       if (hlsSource) {
@@ -205,6 +211,8 @@ PLAYER = r'''  /* SUBLI_CINEMATIC_MEDIA_PLAYER_V3 */
       clearMicrosoftVideoSource(video);
       video.dataset.xboxPlayerReady = 'false';
       video.dataset.xboxFallbackInProgress = 'false';
+      video.dataset.xboxDashAttempted = 'false';
+      video.dataset.xboxNativeHlsAttempted = 'false';
       video.dataset.xboxPlayerMode = '';
       video._subliHlsMediaRecoveryAttempted = false;
     });
