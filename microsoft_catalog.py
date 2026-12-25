@@ -115,6 +115,7 @@ SIDE_LISTS = {
     },
 }
 PLAN_ORDER = ("essential", "pc", "premium", "ultimate", "ea_play", "ubisoft_classics")
+GAME_PASS_PLANS = ("essential", "pc", "premium", "ultimate")
 
 
 def filter_game_products(
@@ -802,6 +803,37 @@ class MicrosoftCatalog:
         game_raw_products, non_game_products = filter_game_products(raw_products)
         products, product_to_canonical, identity_groups = canonicalize_products(game_raw_products)
 
+        # Only Microsoft Durable products present in a current Game Pass plan
+        # are DLC catalogue candidates. Coming-soon and EA Play / Ubisoft side
+        # lists do not qualify as active Game Pass DLC.
+        durable_products = []
+        for product_id, product_type in non_game_products.items():
+            product = raw_products.get(product_id)
+            if str(product_type).strip().casefold() != "durable" or not isinstance(product, dict):
+                continue
+            active_plans = [
+                plan for plan in GAME_PASS_PLANS
+                if plan in raw_membership.get(product_id, [])
+            ]
+            if not active_plans:
+                continue
+            durable_products.append({
+                "product_id": product_id,
+                "name": _product_title(product),
+                "plans": active_plans,
+                "new_plans": [plan for plan in active_plans if product_id in new_ids.get(plan, set())],
+                "leaving_plans": [plan for plan in active_plans if product_id in leaving_ids.get(plan, set())],
+                "new_plan_order": {
+                    plan: new_order[plan][product_id]
+                    for plan in active_plans if product_id in new_order.get(plan, {})
+                },
+                "leaving_plan_order": {
+                    plan: leaving_order[plan][product_id]
+                    for plan in active_plans if product_id in leaving_order.get(plan, {})
+                },
+            })
+        durable_products.sort(key=lambda item: (item["name"].casefold(), item["product_id"]))
+
         def remap_ids(values):
             return list(dict.fromkeys(
                 product_to_canonical[value]
@@ -901,6 +933,8 @@ class MicrosoftCatalog:
             "services": services,
             "games": list(games.values()),
             "upcoming_games": list(upcoming.values()),
+            "durable_products": durable_products,
+            "durable_product_count": len(durable_products),
             "products": products,
             "raw_products": raw_products,
             "raw_membership": dict(raw_membership),
