@@ -428,7 +428,7 @@ def main() -> None:
                   const image = container.querySelector('img');
                   return !!container.querySelector('[data-xbox-cover-fallback]') ||
                     !!(image && image.complete && image.naturalWidth > 0);
-                }""", cover_container.element_handle(), timeout=30000)
+                }""", arg=cover_container.element_handle(), timeout=30000)
                 cover_state = cover_container.evaluate("""container => {
                   const image = container.querySelector('img');
                   const fallback = container.querySelector('[data-xbox-cover-fallback]');
@@ -649,7 +649,7 @@ def main() -> None:
                   const image = container.querySelector('img');
                   return !!container.querySelector('[data-xbox-cover-fallback]') ||
                     !!(image && image.complete && image.naturalWidth > 0);
-                }""", mobile_cover_container.element_handle(), timeout=30000)
+                }""", arg=mobile_cover_container.element_handle(), timeout=30000)
                 mobile_cover_state = mobile_cover_container.evaluate("""container => {
                   const image = container.querySelector('img');
                   const fallback = container.querySelector('[data-xbox-cover-fallback]');
