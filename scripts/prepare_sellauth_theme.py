@@ -754,6 +754,15 @@ def version_asset_references(theme_dir: Path) -> None:
         path.name: hashlib.sha256(path.read_bytes()).hexdigest()[:16]
         for path in assets_dir.rglob("*.json")
     }
+    locale_map_names = [
+        f"xbox-game-pass-ultimate-{lang}-descriptions.json"
+        for lang in ("de", "fr", "es")
+    ]
+    locale_map_version = None
+    if all(name in json_hashes for name in locale_map_names):
+        locale_map_version = hashlib.sha256(
+            "".join(json_hashes[name] for name in locale_map_names).encode("ascii")
+        ).hexdigest()[:16]
 
     def replace_asset_url(text: str, filename: str, digest: str) -> str:
         # Nunjucks assetUrl expression, with or without an existing version.
@@ -777,6 +786,11 @@ def version_asset_references(theme_dir: Path) -> None:
         original = text
         for filename, digest in json_hashes.items():
             text = replace_asset_url(text, filename, digest)
+        if locale_map_version:
+            text = text.replace(
+                "20261224-phase1-localized-maps-v1",
+                locale_map_version,
+            )
         if text != original:
             source.write_text(text, encoding="utf-8")
 
