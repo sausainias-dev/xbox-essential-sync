@@ -219,14 +219,21 @@ class QuietHandler(http.server.SimpleHTTPRequestHandler):
     fixture_html = FIXTURE.encode("utf-8")
 
     def do_GET(self) -> None:
-        if self.path.split("?", 1)[0].rstrip("/") == "/game-pass-ultimate-zaidimu-katalogas":
-            self.send_response(200)
-            self.send_header("Content-Type", "text/html; charset=utf-8")
-            self.send_header("Content-Length", str(len(self.fixture_html)))
-            self.end_headers()
-            self.wfile.write(self.fixture_html)
+        request_path = self.path.split("?", 1)[0].rstrip("/")
+        if request_path == "/game-pass-ultimate-zaidimu-katalogas":
+            payload = self.fixture_html
+        elif request_path == "/xbox-game-pass-ultimate-spiele":
+            payload = self.fixture_html.replace(b'<html lang="lt">', b'<html lang="de">').replace(
+                b'data-xbox-locale="lt"', b'data-xbox-locale="de"'
+            )
+        else:
+            super().do_GET()
             return
-        super().do_GET()
+        self.send_response(200)
+        self.send_header("Content-Type", "text/html; charset=utf-8")
+        self.send_header("Content-Length", str(len(payload)))
+        self.end_headers()
+        self.wfile.write(payload)
 
     def log_message(self, _format: str, *args: Any) -> None:
         pass
@@ -329,6 +336,31 @@ def main() -> None:
                 desktop.evaluate("window.scrollTo(0, 0)")
                 desktop.screenshot(path=str(args.artifacts / "catalogue-desktop.png"), full_page=True)
                 results.append({"case": "desktop catalogue load", "cards": desktop_cards, "status": desktop.locator("[data-xbox-status]").inner_text()})
+
+                # German localized pages must now use the canonical JSON map.
+                # The older eager JS map is retired and retained only as a tiny
+                # no-delete tombstone in the prepared theme.
+                localized = browser.new_page(viewport={"width": 1280, "height": 900}, device_scale_factor=1)
+                localized_errors: list[str] = []
+                localized.on("pageerror", lambda error: localized_errors.append(str(error)))
+                localized_url = f"http://127.0.0.1:{server.server_port}/xbox-game-pass-ultimate-spiele?lang=de"
+                localized_response = localized.goto(localized_url, wait_until="domcontentloaded")
+                require(localized_response is not None and localized_response.status == 200,
+                        "German localized catalogue fixture did not load.")
+                localized.wait_for_function(
+                    "() => document.querySelector('[data-xbox-essential]')?.dataset.localizedDescriptionMapSource === 'json-fetch-fallback'",
+                    timeout=90000,
+                )
+                localized.wait_for_function(
+                    "() => document.querySelectorAll('[data-xbox-grid] [data-xbox-open]').length > 0",
+                    timeout=90000,
+                )
+                localized_state = localized.locator("[data-xbox-essential]").get_attribute("data-localized-description-map-source")
+                require(localized_state == "json-fetch-fallback",
+                        f"German descriptions did not load from canonical JSON: {localized_state}")
+                require(not localized_errors, "German locale JavaScript errors: " + "; ".join(localized_errors))
+                localized.close()
+                results.append({"case": "German localized descriptions load from canonical JSON", "source": localized_state})
 
                 # Assert the facet groups are hydrated, then select values that
                 # are actually available after each render. Facet options narrow

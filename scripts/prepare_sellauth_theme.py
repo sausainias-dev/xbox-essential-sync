@@ -21,7 +21,7 @@ SCRIPTS_DIR = Path(__file__).resolve().parent
 if str(SCRIPTS_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPTS_DIR))
 
-from PIL import Image
+from PIL import Image, UnidentifiedImageError
 
 from patch_catalogue_ui import patch_catalogue_theme
 
@@ -44,9 +44,6 @@ EDITORIAL_ASSETS = (
     "xbox-game-pass-ultimate-it-descriptions.json",
     "xbox-game-pass-ultimate-nl-descriptions.json",
     "xbox-game-pass-ultimate-pt-descriptions.json",
-    "xbox-game-pass-ultimate-de-descriptions.js",
-    "xbox-game-pass-ultimate-es-descriptions.js",
-    "xbox-game-pass-ultimate-fr-descriptions.js",
     "upcoming-game-pass-games-lt-descriptions.json",
     "upcoming-translations-en.json",
     "upcoming-translations-de.json",
@@ -54,9 +51,52 @@ EDITORIAL_ASSETS = (
     "upcoming-translations-es.json",
 )
 
+
+RETIRED_THEME_ASSETS = {
+    "xbox-essential-20261225002310.json": {
+        "replacement_asset": "xbox-essential.json",
+        "reason": "Dated duplicate of the generated catalogue; the original is preserved in the pre-deploy theme backup.",
+    },
+    "xbox-catalogue-fallback.json": {
+        "replacement_asset": "xbox-catalogue-local-metadata.json and xbox-catalogue-playtime.json",
+        "reason": "Retired fallback catalogue; its locally owned fields were audited into dedicated domain files.",
+    },
+    "xbox-game-pass-ultimate-lt-catalog.json": {
+        "replacement_asset": "xbox-game-pass-ultimate-lt-descriptions.json and dedicated local metadata",
+        "reason": "Retired regional catalogue duplicate; translated descriptions and local fields have dedicated sources.",
+    },
+    "upcoming-game-pass-games-20261225002310.json": {
+        "replacement_asset": "upcoming-game-pass-games.json",
+        "reason": "Dated duplicate of the canonical upcoming feed.",
+    },
+    "upcoming-game-pass-games-20261225004710.json": {
+        "replacement_asset": "upcoming-game-pass-games.json",
+        "reason": "Dated duplicate of the canonical upcoming feed.",
+    },
+    "upcoming-game-pass-games-20261225005106.json": {
+        "replacement_asset": "upcoming-game-pass-games.json",
+        "reason": "Dated duplicate of the canonical upcoming feed.",
+    },
+    "xbox-game-pass-ultimate-de-descriptions.js": {
+        "replacement_asset": "xbox-game-pass-ultimate-de-descriptions.json",
+        "reason": "Legacy preloaded map; localized pages now load the fuller canonical JSON map.",
+        "format": "js",
+    },
+    "xbox-game-pass-ultimate-fr-descriptions.js": {
+        "replacement_asset": "xbox-game-pass-ultimate-fr-descriptions.json",
+        "reason": "Legacy preloaded map; localized pages now load the fuller canonical JSON map.",
+        "format": "js",
+    },
+    "xbox-game-pass-ultimate-es-descriptions.js": {
+        "replacement_asset": "xbox-game-pass-ultimate-es-descriptions.json",
+        "reason": "Legacy preloaded map; localized pages now load the fuller canonical JSON map.",
+        "format": "js",
+    },
+}
+
 MAX_THEME_CATALOGUE_CHUNK_BYTES = 3_000_000
 MAX_SELLAUTH_THEME_ASSET_BYTES = 4_800_000
-MAX_THEME_STORAGE_ESTIMATE_BYTES = 19_750_000
+MAX_THEME_STORAGE_RAW_BYTES = 19_000_000
 PHOTO_WEBP_MARKERS = ("hero", "background", "discover")
 
 
@@ -463,6 +503,49 @@ def patch_random_pick_template(text: str, path: Path) -> str:
     return text
 
 
+def patch_localized_description_preload(theme_dir: Path) -> dict:
+    """Use canonical DE/FR/ES JSON maps instead of duplicated preloaded JS maps."""
+    marker = "SUBLI_LOCALIZED_JSON_MAPS_V1"
+    pattern = re.compile(
+        r"  const localizedMapUrls = \{[\s\S]*?"
+        r"  document\.head\.appendChild\(mapScript\);\n\}\)\(\);"
+    )
+    patched_files = []
+    for path in theme_dir.rglob("*.njk"):
+        text = path.read_text(encoding="utf-8")
+        if marker in text:
+            continue
+        match = pattern.search(text)
+        if not match:
+            continue
+        block = match.group(0)
+        core_match = re.search(r"  const coreUrl = ([^;]+);", block)
+        if not core_match:
+            raise RuntimeError(
+                f"Localized description loader in {path} has no catalogue core URL; refusing to remove JS maps."
+            )
+        replacement = (
+            "  /* SUBLI_LOCALIZED_JSON_MAPS_V1 */\n"
+            "  // DE/FR/ES descriptions are fetched from the canonical JSON assets by the core.\n"
+            "  // This removes older duplicate JS maps while retaining the richer localized text.\n"
+            "  const coreUrl = " + core_match.group(1) + ";\n"
+            "  const loadCore = () => {\n"
+            "    if (window.__subliCatalogueCoreRequested) return;\n"
+            "    window.__subliCatalogueCoreRequested = true;\n"
+            "    const script = document.createElement('script');\n"
+            "    script.src = coreUrl;\n"
+            "    script.async = false;\n"
+            "    document.head.appendChild(script);\n"
+            "  };\n"
+            "  loadCore();\n"
+            "})();"
+        )
+        text = text[:match.start()] + replacement + text[match.end():]
+        path.write_text(text, encoding="utf-8")
+        patched_files.append(path.relative_to(theme_dir).as_posix())
+    return {"patched_templates": patched_files, "json_locale_maps": ["de", "fr", "es"]}
+
+
 def patch_theme_templates(theme_dir: Path) -> None:
     for path in theme_dir.rglob("*.njk"):
         text = path.read_text(encoding="utf-8")
@@ -570,6 +653,7 @@ def optimize_photo_webp_assets(assets_dir: Path, quality: int = 75) -> dict:
         raise ValueError("Photo WebP quality must be between 50 and 90.")
 
     optimized = []
+    skipped = []
     bytes_saved = 0
     scanned = 0
     for path in sorted(assets_dir.rglob("*.webp")):
@@ -583,8 +667,23 @@ def optimize_photo_webp_assets(assets_dir: Path, quality: int = 75) -> dict:
 
         scanned += 1
         original = path.read_bytes()
-        with Image.open(io.BytesIO(original)) as image:
-            if image.format != "WEBP" or image.mode not in ("RGB", "L"):
+        try:
+            image_context = Image.open(io.BytesIO(original))
+        except (UnidentifiedImageError, OSError) as exc:
+            skipped.append({
+                "file": path.relative_to(assets_dir).as_posix(),
+                "reason": f"unreadable image payload ({type(exc).__name__}); original retained",
+                "bytes": len(original),
+            })
+            continue
+
+        with image_context as image:
+            if image.format != "WEBP" or image.mode not in ("RGB", "L") or getattr(image, "n_frames", 1) != 1:
+                skipped.append({
+                    "file": path.relative_to(assets_dir).as_posix(),
+                    "reason": f"unsupported image format/mode/frames ({image.format}/{image.mode}/{getattr(image, 'n_frames', 1)}); original retained",
+                    "bytes": len(original),
+                })
                 continue
             original_size = image.size
             options = {"format": "WEBP", "quality": quality, "method": 6}
@@ -597,11 +696,19 @@ def optimize_photo_webp_assets(assets_dir: Path, quality: int = 75) -> dict:
 
         compressed = buffer.getvalue()
         if len(compressed) >= len(original):
+            skipped.append({
+                "file": path.relative_to(assets_dir).as_posix(),
+                "reason": "re-encoding did not reduce size; original retained",
+                "bytes": len(original),
+            })
             continue
-        with Image.open(io.BytesIO(compressed)) as check:
-            if check.format != "WEBP" or check.size != original_size:
-                raise RuntimeError(f"Optimized WebP failed format/dimension validation: {path}")
-            check.verify()
+        try:
+            with Image.open(io.BytesIO(compressed)) as check:
+                if check.format != "WEBP" or check.size != original_size:
+                    raise RuntimeError(f"Optimized WebP failed format/dimension validation: {path}")
+                check.verify()
+        except (UnidentifiedImageError, OSError) as exc:
+            raise RuntimeError(f"Optimized WebP failed integrity validation: {path}") from exc
 
         path.write_bytes(compressed)
         saved = len(original) - len(compressed)
@@ -619,8 +726,99 @@ def optimize_photo_webp_assets(assets_dir: Path, quality: int = 75) -> dict:
         "optimized_photo_assets": len(optimized),
         "bytes_saved": bytes_saved,
         "quality": quality,
+        "skipped_assets": skipped,
         "files": optimized,
     }
+
+
+def compact_retired_theme_assets(assets_dir: Path) -> dict:
+    """Replace audited, unreferenced legacy JSON/JS duplicates with tiny tombstones.
+
+    The filenames remain present so SellAuth updates them rather than deleting them.
+    Original content is preserved in the pre-deploy backup ZIP.
+    """
+    updated = []
+    bytes_saved = 0
+    for filename, metadata in RETIRED_THEME_ASSETS.items():
+        path = assets_dir / filename
+        if not path.is_file():
+            continue
+
+        before = path.stat().st_size
+        if path.suffix.lower() == ".js":
+            existing_text = path.read_text(encoding="utf-8")
+            if "SUBLI_RETIRED_LOCALIZED_MAP_V1" in existing_text:
+                continue
+            tombstone_text = (
+                "/* SUBLI_RETIRED_LOCALIZED_MAP_V1\n"
+                " * " + metadata["reason"] + "\n"
+                " * Canonical replacement: " + metadata["replacement_asset"] + "\n"
+                " * Original content is retained in xbox-theme-retired-assets-backup.zip.\n"
+                " */\n"
+            )
+            path.write_text(tombstone_text, encoding="utf-8")
+        else:
+            try:
+                existing = json.loads(path.read_text(encoding="utf-8"))
+            except (UnicodeDecodeError, json.JSONDecodeError) as exc:
+                raise RuntimeError(f"Refusing to compact non-JSON legacy asset: {filename}") from exc
+            if isinstance(existing, dict) and existing.get("retired") is True:
+                continue
+            tombstone = {
+                "schema_version": 1,
+                "retired": True,
+                "replacement_asset": metadata["replacement_asset"],
+                "reason": metadata["reason"],
+                "note": "Original file is retained in xbox-theme-retired-assets-backup.zip.",
+            }
+            path.write_text(
+                json.dumps(tombstone, ensure_ascii=False, separators=(",", ":")) + "\n",
+                encoding="utf-8",
+            )
+
+        after = path.stat().st_size
+        updated.append({
+            "file": filename,
+            "before_bytes": before,
+            "after_bytes": after,
+            "bytes_saved": before - after,
+            "replacement_asset": metadata["replacement_asset"],
+        })
+        bytes_saved += before - after
+
+    return {
+        "updated_files": len(updated),
+        "bytes_saved": bytes_saved,
+        "files": updated,
+        "deletions": 0,
+    }
+
+def validate_retired_theme_assets_unreferenced(theme_dir: Path) -> None:
+    """Refuse to retire a legacy asset while active theme code references its filename."""
+    retired_names = tuple(RETIRED_THEME_ASSETS)
+    text_extensions = {".js", ".njk", ".css", ".html", ".json", ".liquid"}
+    for source in theme_dir.rglob("*"):
+        if not source.is_file() or source.suffix.lower() not in text_extensions:
+            continue
+        # The publish manifest records which assets were retired; that is audit
+        # metadata, not a storefront reference to the old asset contents.
+        if source.name in retired_names or source.name == "xbox-catalogue-publish-manifest.json":
+            continue
+        try:
+            content = source.read_text(encoding="utf-8")
+        except UnicodeDecodeError:
+            continue
+        for filename in retired_names:
+            if re.search(re.escape(filename) + r"(?![A-Za-z0-9_])", content):
+                matching_lines = [
+                    f"{line_number}: {line[:500]}"
+                    for line_number, line in enumerate(content.splitlines(), start=1)
+                    if filename in line
+                ][:5]
+                raise RuntimeError(
+                    f"Refusing to retire {filename}: it is still referenced by "
+                    f"{source.relative_to(theme_dir)}. Matching lines: {matching_lines}"
+                )
 
 
 def estimate_theme_storage_bytes(theme_dir: Path) -> dict:
@@ -678,6 +876,11 @@ def main() -> None:
         if name.endswith(".json"):
             bytes_saved += compact_json_asset(assets / name)
 
+    # Preserve the remote filenames but replace audited, unreferenced legacy
+    # catalog/database snapshots with tiny JSON tombstones. This creates updates,
+    # never deletes, and keeps SellAuth's Deleted: 0 requirement intact.
+    retired_asset_cleanup = compact_retired_theme_assets(assets)
+
     # Interface locale files live outside assets/ in SellAuth themes. Git is the
     # authority after the one-time importer, so restore those files on every push.
     editorial_locales = editorial_dir / "locales"
@@ -712,15 +915,36 @@ def main() -> None:
     patch_upcoming(assets / "upcoming-game-pass-games-lt.js")
     patch_custom_js(assets / "custom.js")
     patch_theme_templates(theme_dir)
+    localized_json_migration = patch_localized_description_preload(theme_dir)
     patch_catalogue_theme(theme_dir)
     version_asset_references(theme_dir)
 
     storage_estimate = estimate_theme_storage_bytes(theme_dir)
-    if storage_estimate["theme_serialized_estimate_bytes"] > MAX_THEME_STORAGE_ESTIMATE_BYTES:
+    largest_theme_files = sorted(
+        (
+            {
+                "file": path.relative_to(theme_dir).as_posix(),
+                "bytes": path.stat().st_size,
+            }
+            for path in theme_dir.rglob("*")
+            if path.is_file()
+        ),
+        key=lambda item: item["bytes"],
+        reverse=True,
+    )[:30]
+    print(json.dumps({
+        "theme_storage_preflight": storage_estimate,
+        "retired_asset_cleanup": retired_asset_cleanup,
+        "largest_theme_files": largest_theme_files,
+    }, ensure_ascii=False, indent=2))
+    if storage_estimate["theme_raw_bytes"] > MAX_THEME_STORAGE_RAW_BYTES:
         raise RuntimeError(
-            "SellAuth theme is still too close to or above its 20 MB serialized storage limit: "
-            f"{storage_estimate['theme_serialized_estimate_bytes']:,} bytes estimated. "
-            "Remove genuinely unused theme assets or reduce the store's theme storage allowance."
+            "SellAuth theme raw files exceed the safe 19 MB upload budget: "
+            f"{storage_estimate['theme_raw_bytes']:,} bytes "
+            f"(binary_base64_overhead={storage_estimate['theme_binary_base64_overhead_bytes']:,} is informational; "
+            "binary files use the official multipart upload path). "
+            f"Retired assets compacted: {retired_asset_cleanup['bytes_saved']:,} bytes. "
+            "See the theme_storage_preflight report above for the largest remaining files."
         )
 
     oversized_assets = [
@@ -761,6 +985,8 @@ def main() -> None:
             "game_count": len(upcoming.get("games", [])),
         },
         "editorial_assets_copied": copied_editorial,
+        "retired_theme_assets": retired_asset_cleanup,
+        "localized_json_migration": localized_json_migration,
         "interface_locales_copied": copied_locales,
         "rollback_source": "GitHub main commit history for xbox-essential.json and upcoming-game-pass-games.json",
         "retention_policy": "Existing SellAuth snapshots are never removed; new rollback versions are retained in Git history to avoid duplicate theme storage.",
@@ -769,6 +995,7 @@ def main() -> None:
         json.dumps(manifest, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",
     )
+    validate_retired_theme_assets_unreferenced(theme_dir)
 
     print(json.dumps({
         "theme_dir": str(theme_dir),
@@ -781,6 +1008,7 @@ def main() -> None:
         "catalogue_chunks": catalogue_assets["chunks"],
         "largest_theme_asset_bytes": max((path.stat().st_size for path in assets.rglob("*") if path.is_file()), default=0),
         "photo_optimization": photo_optimization,
+        "retired_asset_cleanup": retired_asset_cleanup,
         "theme_storage_estimate": storage_estimate,
         "upcoming_bytes": len(upcoming_text.encode("utf-8")),
         "editorial_assets_copied": copied_editorial,

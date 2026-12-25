@@ -87,7 +87,7 @@
     "xbox-catalogue-playtime.json": "playtime estimates and provenance; duplicate title/year rows were reconciled only where all non-empty data fields agreed; product IDs added where verified.",
     "xbox-game-pass-ultimate-*-descriptions.json": "language-specific translations and their editorial provenance; product IDs added where verified; not a replacement for the Microsoft description in the configured sync locale.",
     "xbox-catalogue-dlc-index.json": "three curated legacy DLC/expansion metadata records; relation hints only; never establishes Game Pass membership.",
-    "xbox-catalogue-fallback.json": "legacy migration artifact; not a runtime source and must not be published to the theme.",
+    "retired_legacy_fallback_catalogue": "legacy migration artifact; not a runtime source and must not be published to the theme.",
     "manual-game-enrichment.json": "retired migration artifact; its playtime, translation and provenance data is moved into the dedicated domain files. It is not a runtime source.",
     "xbox-catalogue-added-dates.json": "legacy research artifact; Microsoft is authoritative for current official plan dates."
   }
