@@ -2777,8 +2777,18 @@
         "editorial": {
           "playtime_source_label": "Original archived local metadata / HowLongToBeat-tagged estimate",
           "playtime_source_url": "https://gamescriptions.com/game/143737",
-          "source_record_type": "hltb_main_story_average"
+          "source_record_type": "hltb_main_story_average",
+          "description_source_url": "https://news.blizzard.com/en-gb/article/23617535/relive-the-legacy-announcing-the-blizzard-arcade-collection",
+          "description_last_verified": "2026-12-25",
+          "description_style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
         }
+      },
+      "descriptions": {
+        "lt": "Sugrįžk prie trijų Blizzard klasikų, kurios iš naujo parengtos šiuolaikinėms platformoms. Padėk trims vikingams pabėgti iš ateivių nelaisvės, išbandyk laukines lenktynes su ginklais arba leiskis į tamsų veiksmo nuotykį Blackthorne pasaulyje. Rinkinyje yra originalios versijos ir atnaujinti leidimai, o išsaugoti, atsukti veiksmą bei papildomi archyviniai eksponatai leidžia patirti žaidimų istoriją savaip.",
+        "en": "Return to three Blizzard classics rebuilt for modern platforms. Guide three resourceful Vikings through clever platforming puzzles, race through chaotic weapon-filled tracks or explore the dark world of Blackthorne. The collection includes original releases alongside upgraded editions with modern conveniences such as saving and rewinding, plus a library of artwork, interviews and historic materials.",
+        "de": "Erlebe drei Blizzard-Klassiker erneut, die für moderne Plattformen aufbereitet wurden. Führe drei einfallsreiche Wikinger durch knifflige Plattformrätsel, bestreite chaotische Rennen mit Waffen oder erkunde die düstere Welt von Blackthorne. Die Sammlung enthält Originalfassungen und überarbeitete Editionen mit modernen Funktionen wie Speichern und Zurückspulen sowie eine Bibliothek aus Kunstwerken, Interviews und historischen Materialien.",
+        "fr": "Retrouvez trois classiques de Blizzard réadaptés pour les plateformes modernes. Guidez trois Vikings ingénieux à travers des énigmes de plateforme, participez à des courses déjantées avec armes ou explorez l'univers sombre de Blackthorne. La collection rassemble les versions originales et des éditions enrichies de fonctions modernes comme la sauvegarde et le retour en arrière, ainsi que des illustrations et des archives.",
+        "es": "Vuelve a tres clásicos de Blizzard preparados para plataformas modernas. Ayuda a tres vikingos a superar ingeniosos rompecabezas de plataformas, compite en carreras caóticas con armas o explora el oscuro mundo de Blackthorne. La colección reúne las versiones originales y ediciones mejoradas con funciones actuales como guardar y rebobinar, además de ilustraciones, entrevistas y materiales históricos."
       }
     },
     "9PFRTPRQ569Q": {
@@ -2853,8 +2863,18 @@
         "editorial": {
           "playtime_source_label": "Original archived local metadata / HowLongToBeat-tagged estimate",
           "playtime_source_url": "https://gamescriptions.com/game/78153",
-          "source_record_type": "community_main_story_average"
+          "source_record_type": "community_main_story_average",
+          "description_source_url": "https://www.ea.com/games/burnout/burnout-paradise-remastered",
+          "description_last_verified": "2026-12-25",
+          "description_style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
         }
+      },
+      "descriptions": {
+        "lt": "Paradise City laukia vairuotojų, kuriems svarbiausia greitis, triukai ir įspūdingos avarijos. Laisvai tyrinėk miestą, pasirink bet kurią gatvę kaip savo lenktynių trasą ir iššauk kitus vairuotojus į dvikovą. Šok per rampas, laužyk kliūtis, rink naujus automobilius ir ieškok trumpiausio kelio į finišą. Remastered leidimas apima papildomą Year of Paradise turinį ir Big Surf Island teritoriją.",
+        "en": "Paradise City is a playground for drivers who live for speed, stunts and spectacular crashes. Roam the open city, turn almost any street into a race route and challenge rivals whenever you want. Launch off ramps, smash through barriers, collect new cars and discover shortcuts that can change the outcome of a run. The remastered edition brings together the Year of Paradise add-ons, including the expanded Big Surf Island area.",
+        "de": "Paradise City ist ein Spielplatz für Fahrer, die Geschwindigkeit, Stunts und spektakuläre Crashs lieben. Erkunde die offene Stadt, verwandle fast jede Straße in eine Rennstrecke und fordere andere Fahrer jederzeit heraus. Springe über Rampen, durchbrich Hindernisse, sammle neue Fahrzeuge und entdecke Abkürzungen, die ein Rennen entscheiden können. Die Remastered Edition enthält die Year-of-Paradise-Erweiterungen einschließlich Big Surf Island.",
+        "fr": "Paradise City est un terrain de jeu pour les pilotes qui aiment la vitesse, les cascades et les collisions spectaculaires. Parcourez librement la ville, transformez presque chaque rue en circuit et défiez les autres conducteurs à tout moment. Sautez sur les rampes, détruisez les obstacles, collectionnez des voitures et découvrez des raccourcis capables de changer une course. L'édition remastérisée comprend les extensions Year of Paradise, dont Big Surf Island.",
+        "es": "Paradise City es un patio de recreo para quienes disfrutan de la velocidad, las acrobacias y los choques espectaculares. Recorre libremente la ciudad, convierte casi cualquier calle en un circuito y reta a otros conductores cuando quieras. Salta por rampas, derriba obstáculos, consigue nuevos coches y descubre atajos que pueden decidir una carrera. La edición remasterizada reúne los contenidos de Year of Paradise, incluida la zona ampliada de Big Surf Island."
       }
     },
     "BV0NSD4NN4V4": {
@@ -2872,8 +2892,18 @@
         "editorial": {
           "playtime_source_label": "Original archived local metadata / HowLongToBeat-tagged estimate",
           "playtime_source_url": "https://gamescriptions.com/game/28204",
-          "source_record_type": "hltb_main_story_average"
+          "source_record_type": "hltb_main_story_average",
+          "description_source_url": "https://www.callofduty.com/wwii",
+          "description_last_verified": "2026-12-25",
+          "description_style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
         }
+      },
+      "descriptions": {
+        "lt": "Antrojo pasaulinio karo pradžia pasitinka Normandijos paplūdimiuose, kur jaunas pirmosios JAV pėstininkų divizijos karys pirmą kartą išbando tikrą mūšį. Kampanija veda per Europą nuo istorinių nusileidimo operacijų iki sunkių kovų miškuose ir miesteliuose. Be vieno žaidėjo istorijos laukia klasikiniai daugelio žaidėjų mūšiai ir kooperacinė nacių zombių kampanija, kurioje slypi atskira siaubo istorija.",
+        "en": "The story begins on the beaches of Normandy, where a young soldier from the US First Infantry Division experiences combat for the first time. The campaign follows his squad across Europe through historic battle locations, forest fighting and the advance toward Germany. Alongside the single-player story, the game offers traditional multiplayer battles and a cooperative Nazi Zombies mode with its own horror narrative.",
+        "de": "Die Geschichte beginnt an den Stränden der Normandie, wo ein junger Soldat der US-Ersten Infanteriedivision zum ersten Mal den Kampf erlebt. Die Kampagne begleitet seine Einheit durch Europa, von historischen Landungsoperationen bis zu Gefechten in Wäldern und auf dem Weg nach Deutschland. Neben der Einzelspielergeschichte bietet das Spiel klassische Mehrspielerschlachten und einen Koop-Modus mit Nazi-Zombies und eigener Horrorgeschichte.",
+        "fr": "L'histoire commence sur les plages de Normandie, où un jeune soldat de la 1re division d'infanterie américaine découvre le combat. La campagne suit son escouade à travers l'Europe, des opérations historiques aux affrontements dans les forêts et sur la route de l'Allemagne. En plus de l'aventure solo, le jeu propose des batailles multijoueur classiques et un mode coopératif Nazi Zombies avec sa propre histoire horrifique.",
+        "es": "La historia comienza en las playas de Normandía, donde un joven soldado de la Primera División de Infantería estadounidense vive su primer combate. La campaña sigue a su escuadrón por Europa, desde operaciones históricas hasta batallas en bosques y el avance hacia Alemania. Además de la aventura individual, el juego ofrece enfrentamientos multijugador clásicos y un modo cooperativo Nazi Zombies con una historia de terror propia."
       }
     },
     "9PF697TG7PP7": {
@@ -7457,6 +7487,86 @@
       "fields": {
         "editorial": {
           "description_source_url": "https://www.paradoxinteractive.com/games/cities-skylines-ii/about",
+          "description_last_verified": "2026-12-25",
+          "description_style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
+        }
+      }
+    },
+    "C1LM235H6FZ1": {
+      "descriptions": {
+        "lt": "Esi vienas iš dviejų samdinių, kurių sėkmė priklauso nuo gebėjimo veikti kartu. Kartu su partneriu vykdyk pavojingas operacijas, slėpkis už priedangos, dalinkis ugnimi ir naudok taktinius manevrus, kad įveiktum geriau ginkluotus priešininkus. Tarp misijų tobulink ginklus, keisk aprangą ir pritaikyk savo komandos stilių.",
+        "en": "Play as one half of a two-person mercenary team whose success depends on working together. Join your partner on dangerous operations, use cover, coordinate fire and rely on tactical moves to overcome heavily armed opponents. Between missions, customise weapons and outfits to build a team that fits your preferred approach.",
+        "de": "Du spielst eine Hälfte eines zweiköpfigen Söldnerteams, dessen Erfolg von Zusammenarbeit abhängt. Begib dich mit deinem Partner auf gefährliche Einsätze, nutze Deckung, koordiniere das Feuer und setze taktische Manöver ein, um gut bewaffnete Gegner zu besiegen. Zwischen den Missionen kannst du Waffen und Kleidung anpassen und den Stil eures Teams gestalten.",
+        "fr": "Incarnez l'un des deux mercenaires d'une équipe dont la réussite dépend de la coopération. Partez avec votre partenaire en mission, utilisez les abris, coordonnez vos tirs et exploitez des manœuvres tactiques pour venir à bout d'adversaires lourdement armés. Entre les opérations, personnalisez vos armes et vos tenues afin de créer une équipe qui correspond à votre style.",
+        "es": "Juega como uno de los dos mercenarios de un equipo cuya supervivencia depende de la cooperación. Afronta operaciones peligrosas junto a tu compañero, utiliza coberturas, coordina los disparos y ejecuta maniobras tácticas para derrotar a enemigos bien armados. Entre misiones podrás personalizar las armas y los atuendos para adaptar el estilo del equipo."
+      },
+      "fields": {
+        "editorial": {
+          "description_source_url": "https://www.ea.com/games/army-of-two/army-of-two",
+          "description_last_verified": "2026-12-25",
+          "description_style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
+        }
+      }
+    },
+    "9P1D3TD1KHLR": {
+      "descriptions": {
+        "lt": "Niujorką užklumpa ateivių invazija, o miestas pamažu virsta griuvėsiais. Karys Alkatrazas gauna pažangų Nanosuit kostiumą, leidžiantį keisti jėgos, šarvų ir maskuotės galimybes pagal situaciją. Rinkis tiesioginį puolimą ar tylų kelią per griuvėsius, naudok aplinką savo naudai ir atskleisk, kas iš tiesų slypi po svetimosios invazijos paviršiumi.",
+        "en": "New York City is under attack by an alien force, and its streets are turning into a battlefield. Marine Alcatraz receives an advanced Nanosuit that can adapt to each encounter with enhanced strength, armour and stealth. Choose a direct assault or move quietly through the devastated city, use the environment to your advantage and uncover the truth behind the invasion.",
+        "de": "New York wird von einer außerirdischen Macht angegriffen und die Straßen verwandeln sich in ein Schlachtfeld. Der Marine Alcatraz erhält einen fortschrittlichen Nanosuit, der Stärke, Panzerung und Tarnung an die jeweilige Situation anpasst. Entscheide dich für den direkten Angriff oder bewege dich lautlos durch die zerstörte Stadt, nutze die Umgebung und decke die Hintergründe der Invasion auf.",
+        "fr": "New York est attaquée par une force extraterrestre et ses rues deviennent un champ de bataille. Le marine Alcatraz reçoit une combinaison Nanosuit avancée qui adapte sa force, son blindage et ses capacités de furtivité à chaque situation. Choisissez l'assaut direct ou progressez discrètement dans la ville dévastée, utilisez le décor à votre avantage et découvrez la vérité derrière l'invasion.",
+        "es": "Nueva York sufre una invasión alienígena y sus calles se convierten en un campo de batalla. El marine Alcatraz recibe un avanzado traje Nanosuit que adapta su fuerza, blindaje y camuflaje a cada situación. Elige un ataque frontal o avanza con sigilo por la ciudad devastada, utiliza el entorno a tu favor y descubre la verdad que se esconde tras la invasión."
+      },
+      "fields": {
+        "editorial": {
+          "description_source_url": "https://www.ea.com/games/crysis/crysis-2",
+          "description_last_verified": "2026-12-25",
+          "description_style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
+        }
+      }
+    },
+    "9PHKWCSZ0SQJ": {
+      "descriptions": {
+        "lt": "Pramonės revoliucijos laikais nauji išradimai keičia kasdienybę, o tavo užduotis yra sukurti miestą, kuris atlaikytų sparčios pažangos iššūkius. Plėsk gyvenvietę į didžiulį miestą, planuok gamyklas, logistiką ir prekybą, rūpinkis gyventojų poreikiais bei siųsk ekspedicijas į tolimas vietoves. Console Edition pritaikyta valdymui pulteliu, todėl miesto kūrimas ir ekonomikos planavimas vyksta patogiai nuo sofos.",
+        "en": "The Industrial Revolution is transforming everyday life, and your task is to build a city capable of keeping up with rapid change. Grow a small settlement into a major metropolis, plan factories and logistics, manage trade and meet the needs of your citizens. Send expeditions to distant regions and expand your influence through diplomacy or force. The Console Edition adapts the city-building experience for controller play.",
+        "de": "Die Industrielle Revolution verändert den Alltag und deine Aufgabe ist es, eine Stadt zu errichten, die mit dem rasanten Wandel Schritt hält. Entwickle eine kleine Siedlung zu einer großen Metropole, plane Fabriken und Logistik, organisiere Handel und erfülle die Bedürfnisse deiner Bewohner. Sende Expeditionen in ferne Regionen und erweitere deinen Einfluss durch Diplomatie oder militärische Stärke. Die Console Edition ist für die Steuerung mit dem Controller angepasst.",
+        "fr": "La révolution industrielle transforme le quotidien et votre mission consiste à bâtir une ville capable de suivre le rythme des changements. Faites évoluer une petite colonie en grande métropole, planifiez les usines et la logistique, gérez le commerce et répondez aux besoins des habitants. Envoyez des expéditions vers des régions lointaines et étendez votre influence par la diplomatie ou la force. La Console Edition adapte la gestion à la manette.",
+        "es": "La Revolución Industrial está cambiando la vida cotidiana y tu objetivo es construir una ciudad capaz de seguir el ritmo de esa transformación. Convierte un pequeño asentamiento en una gran metrópolis, planifica fábricas y logística, organiza el comercio y atiende las necesidades de los habitantes. Envía expediciones a regiones lejanas y amplía tu influencia mediante la diplomacia o la fuerza. La Console Edition adapta la experiencia al mando."
+      },
+      "fields": {
+        "editorial": {
+          "description_source_url": "https://www.ubisoft.com/en-us/game/anno/1800",
+          "description_last_verified": "2026-12-25",
+          "description_style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
+        }
+      }
+    },
+    "9NVZ03XT8S2P": {
+      "descriptions": {
+        "lt": "Karibų aukso amžius tampa Edvardo Kenway nuotykių scena. Buvęs privatininkas ir drąsus jūrų plėšikas perima laivą Jackdaw, medžioja lobius, susiduria su Tamplieriais ir kuria savo vardą tarp istorinių piratų. Tyrinėk atvirą jūrų pasaulį, pulk prekybinius laivus, nerk prie nuskendusių nuolaužų ir keliauk į uostus, kuriuose kiekvienas sandoris ar susirėmimas gali pakeisti tavo likimą. Gold Edition apima Freedom Cry ir papildomus rinkinius.",
+        "en": "The Caribbean's Golden Age of Piracy becomes the setting for Edward Kenway's rise from privateer to feared captain. Take command of the Jackdaw, hunt for treasure, confront the Templars and cross paths with legendary pirates. Sail through a broad open world, attack merchant ships, dive to explore wrecks and visit bustling ports where every deal or confrontation can shape your reputation. The Gold Edition includes Freedom Cry and additional content packs.",
+        "de": "Das Goldene Zeitalter der Piraterie in der Karibik bildet die Bühne für Edward Kenways Aufstieg vom Freibeuter zum gefürchteten Kapitän. Übernimm das Kommando über die Jackdaw, suche nach Schätzen, stelle dich den Templern und begegne legendären Piraten. Erkunde eine offene Meereswelt, überfalle Handelsschiffe, tauche zu Wracks und besuche geschäftige Häfen. Die Gold Edition enthält Freedom Cry und zusätzliche Inhalte.",
+        "fr": "L'âge d'or de la piraterie dans les Caraïbes sert de décor à l'ascension d'Edward Kenway, corsaire devenu capitaine redouté. Prenez les commandes du Jackdaw, cherchez des trésors, affrontez les Templiers et croisez des pirates légendaires. Parcourez un vaste monde ouvert, attaquez des navires marchands, explorez des épaves sous-marines et visitez des ports animés. L'édition Gold comprend Freedom Cry et des contenus supplémentaires.",
+        "es": "La edad dorada de la piratería en el Caribe sirve de escenario para el ascenso de Edward Kenway, un corsario que aspira a convertirse en un capitán temido. Toma el mando del Jackdaw, busca tesoros, enfréntate a los templarios y conoce a piratas legendarios. Recorre un amplio mundo abierto, ataca barcos mercantes, explora pecios submarinos y visita puertos llenos de vida. La edición Gold incluye Freedom Cry y contenido adicional."
+      },
+      "fields": {
+        "editorial": {
+          "description_source_url": "https://store.ubisoft.com/us/assassins-creed--iv-black-flag-tm--uplay-gold-edition/575ffdb4a3be1633568b4e92.html?lang=en_US",
+          "description_last_verified": "2026-12-25",
+          "description_style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
+        }
+      }
+    },
+    "9PMHGHXLGLJM": {
+      "descriptions": {
+        "lt": "Ann Flores gyvena neoninėmis šviesomis apšviestame kiberpanko didmiestyje, kuriame galingos korporacijos, slaptos grupuotės ir keistos būtybės slepia daugiau nei atrodo. Ieškodama dingusio brolio ji kartu su hakerių partnere Ayane leidžiasi į asmeninį tyrimą, kuris išauga į pavojingą sąmokslą. Žaidimas kaitalioja 2D kovą ir platforminius iššūkius su 3D tyrinėjimu, o ginklus gali rinkti, kurti ir tobulinti.",
+        "en": "Ann Flores lives in a neon-lit cyberpunk metropolis where powerful corporations, underground groups and strange creatures hide secrets behind the city's polished surface. Joined by her hacker partner Ayane, she sets out to find her missing brother and uncovers a mystery far larger than expected. The adventure shifts seamlessly between 2D combat and platforming and 3D exploration, while weapons, gear and abilities can be collected, crafted and upgraded.",
+        "de": "Ann Flores lebt in einer neonbeleuchteten Cyberpunk-Metropole, in der mächtige Konzerne, Untergrundgruppen und seltsame Kreaturen Geheimnisse verbergen. Gemeinsam mit ihrer Hacker-Partnerin Ayane sucht sie nach ihrem verschwundenen Bruder und stößt auf ein weitaus größeres Rätsel. Das Spiel wechselt fließend zwischen 2D-Kämpfen und Plattformpassagen sowie 3D-Erkundung. Waffen, Ausrüstung und Fähigkeiten lassen sich sammeln, herstellen und verbessern.",
+        "fr": "Ann Flores vit dans une métropole cyberpunk illuminée de néons, où les grandes corporations, les groupes clandestins et des créatures étranges dissimulent de nombreux secrets. Avec sa partenaire hackeuse Ayane, elle part à la recherche de son frère disparu et découvre une intrigue bien plus vaste que prévu. L'aventure alterne sans rupture entre combats et plateformes en 2D et exploration en 3D, tandis que les armes et compétences peuvent être récupérées et améliorées.",
+        "es": "Ann Flores vive en una metrópolis ciberpunk iluminada por neones, donde las grandes corporaciones, los grupos clandestinos y las criaturas extrañas ocultan secretos. Junto a su compañera hacker Ayane, busca a su hermano desaparecido y descubre un misterio mucho mayor de lo que esperaba. La aventura alterna con fluidez entre combates y plataformas en 2D y exploración en 3D, mientras puedes conseguir, fabricar y mejorar armas y habilidades."
+      },
+      "fields": {
+        "editorial": {
+          "description_source_url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/ANNO-Mutationem-2256690.html",
           "description_last_verified": "2026-12-25",
           "description_style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
         }
