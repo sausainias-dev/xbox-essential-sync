@@ -653,6 +653,253 @@ def build_manual_editorial_outputs(db: dict, overlay: dict | None = None) -> dic
     return outputs
 
 
+
+def apply_specialized_editorial_data(catalog: dict, db: dict, editorial_dir: Path | None = None) -> dict:
+    """Merge each established editorial JSON from its own domain-specific source.
+
+    This deliberately does not generate or promote manual-game-enrichment.json.
+    Stable Microsoft IDs are preferred; otherwise a unique exact title/year
+    match is required. Ambiguous legacy title matches are skipped, never guessed.
+    """
+    editorial = editorial_dir or (ROOT / "data" / "editorial")
+    records = db.get("games")
+    if not isinstance(records, dict):
+        raise RuntimeError("Cannot merge editorial files into an invalid local games collection.")
+
+    record_by_pid: dict[str, dict] = {}
+    by_title: dict[str, list[tuple[str, dict]]] = {}
+    for key, record in records.items():
+        if not isinstance(record, dict) or not isinstance(record.get("data"), dict):
+            continue
+        data = record["data"]
+        pid = str(record.get("product_id") or product_id_from_game(data) or key).strip().upper()
+        if pid:
+            record_by_pid[pid] = record
+        title = _normal_title(data.get("name"))
+        if title:
+            by_title.setdefault(title, []).append((pid, record))
+
+    active_by_pid = {
+        str(row.get("product_id") or product_id_from_game(row) or "").strip().upper(): row
+        for row in catalog.get("games", []) if isinstance(row, dict)
+    }
+
+    stats = {
+        "sources": {},
+        "matched_records": 0,
+        "applied_values": 0,
+        "ambiguous_matches": 0,
+        "unmatched_records": 0,
+    }
+
+    def load_collection(filename: str, key: str = "games", *, required: bool = False):
+        path = editorial / filename
+        if not path.is_file():
+            if required:
+                raise RuntimeError(f"Required specialized editorial source is missing: {filename}")
+            return []
+        try:
+            payload = json.loads(path.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError) as exc:
+            raise RuntimeError(f"Cannot read specialized editorial source {filename}: {exc}") from exc
+        values = payload.get(key) if isinstance(payload, dict) else None
+        if isinstance(values, dict):
+            return values
+        if isinstance(values, list):
+            return values
+        raise RuntimeError(f"Specialized editorial source {filename} must contain a {key} collection.")
+
+    def resolve(item: dict):
+        pid = str(item.get("product_id") or product_id_from_game(item) or "").strip().upper()
+        if pid and pid in record_by_pid:
+            return pid, record_by_pid[pid], None
+        title = _normal_title(item.get("name"))
+        if not title:
+            return None, None, "unmatched"
+        candidates = by_title.get(title, [])
+        year = item.get("year") or item.get("release_year")
+        if year:
+            same_year = [
+                candidate for candidate in candidates
+                if str(candidate[1].get("data", {}).get("year") or "") == str(year)
+            ]
+            if same_year:
+                candidates = same_year
+            elif any(candidate[1].get("data", {}).get("year") for candidate in candidates):
+                return None, None, "unmatched"
+        if len(candidates) == 1:
+            return candidates[0][0], candidates[0][1], None
+        return None, None, "ambiguous" if candidates else "unmatched"
+
+    def apply_item(source_name: str, item: dict, allowed: set[str], *, overwrite: bool = True):
+        pid, record, issue = resolve(item)
+        if issue:
+            stats["ambiguous_matches" if issue == "ambiguous" else "unmatched_records"] += 1
+            return
+        data = record.setdefault("data", {})
+        row = active_by_pid.get(pid, data)
+        applied = 0
+        for field in allowed:
+            value = item.get(field)
+            if value in (None, "", [] , {}):
+                continue
+            if field in DATE_MAP_FIELDS and isinstance(value, dict):
+                current = data.get(field) if isinstance(data.get(field), dict) else {}
+                merged_map = copy.deepcopy(current)
+                for map_key, map_value in value.items():
+                    if map_value in (None, "", [], {}):
+                        continue
+                    if overwrite or map_key not in merged_map or merged_map[map_key] in (None, "", [], {}):
+                        merged_map[map_key] = copy.deepcopy(map_value)
+                if merged_map != current:
+                    data[field] = merged_map
+                    row[field] = copy.deepcopy(merged_map)
+                    applied += 1
+                continue
+            current = data.get(field)
+            if overwrite or current in (None, "", [], {}):
+                if current != value:
+                    data[field] = copy.deepcopy(value)
+                    row[field] = copy.deepcopy(value)
+                    applied += 1
+        if applied:
+            stats["matched_records"] += 1
+            stats["applied_values"] += applied
+
+    local_fields = {
+        "game_modes", "game_style", "community_rating", "community_sentiment",
+        "community_rating_count", "community_total", "community_status_counts",
+        "local_notes", "seo", "editorial", "description_en",
+        "plan_added_dates", "plan_added_date_sources", "plan_added_date_precision",
+        "plan_added_date_platforms", "plan_added_date_years", "plan_added_date_notes",
+    }
+    fallback_fields = {
+        "game_modes", "game_style", "community_rating", "community_sentiment",
+        "community_rating_count", "community_total", "community_status_counts",
+        "local_notes", "description_en",
+    }
+    playtime_fields = {
+        "playtime_category", "playtime_hours", "main_story_hours",
+        "main_story_hours_display", "main_story_hours_type",
+        "main_story_hours_estimate_type", "playtime_estimate_type",
+        "playtime_source_url", "playtime_confidence", "playtime_last_verified",
+        "estimated_playtime_min_hours", "estimated_playtime_max_hours",
+        "estimated_average_playtime_hours", "main_plus_extras_hours",
+        "main_plus_extras_hours_type", "main_plus_extras_hours_estimate_type",
+        "completionist_hours", "completionist_hours_type",
+        "completionist_hours_estimate_type",
+    }
+    overlay_fields = {
+        "game_modes", "game_style", "community_rating", "community_sentiment",
+        "community_rating_count", "community_total", "community_status_counts",
+        "local_notes", "editorial", "seo",
+    }
+
+    for filename, allowed in (
+        ("xbox-catalogue-local-metadata.json", local_fields),
+        ("xbox-catalogue-fallback.json", fallback_fields),
+        ("xbox-ea-play-verified-overlay.json", overlay_fields),
+        ("xbox-catalogue-playtime.json", playtime_fields),
+    ):
+        rows = load_collection(filename)
+        before = stats["applied_values"]
+        for item in rows:
+            if isinstance(item, dict):
+                apply_item(filename, item, allowed, overwrite=filename != "xbox-catalogue-fallback.json")
+        stats["sources"][filename] = {
+            "rows": len(rows),
+            "applied_values": stats["applied_values"] - before,
+        }
+
+    # Language-specific files own only their language's description text.
+    locale_files = {
+        "lt": "xbox-game-pass-ultimate-lt-descriptions.json",
+        "en": "xbox-game-pass-ultimate-en-descriptions.json",
+        "de": "xbox-game-pass-ultimate-de-descriptions.json",
+        "fr": "xbox-game-pass-ultimate-fr-descriptions.json",
+        "es": "xbox-game-pass-ultimate-es-descriptions.json",
+    }
+    for locale, filename in locale_files.items():
+        rows = load_collection(filename)
+        before = stats["applied_values"]
+        for name, value in rows.items():
+            if not isinstance(value, dict):
+                continue
+            text = value.get("description_en") if locale == "en" else value.get("description")
+            if not isinstance(text, str) or not text.strip():
+                continue
+            apply_item(filename, {"name": name, "localized_descriptions": {locale: text.strip()}},
+                       {"localized_descriptions"})
+        stats["sources"][filename] = {
+            "rows": len(rows),
+            "applied_values": stats["applied_values"] - before,
+        }
+
+    # The historic added-date index is keyed by its old page URL. Apply it only
+    # when that exact URL is still present in the local record; never fuzzy-match it.
+    date_path = editorial / "xbox-catalogue-added-dates.json"
+    if date_path.is_file():
+        try:
+            payload = json.loads(date_path.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError) as exc:
+            raise RuntimeError(f"Cannot read specialized editorial source xbox-catalogue-added-dates.json: {exc}") from exc
+        date_rows = payload.get("games") if isinstance(payload, dict) else None
+        if not isinstance(date_rows, dict):
+            raise RuntimeError("xbox-catalogue-added-dates.json must contain a games object.")
+        before = stats["applied_values"]
+        by_url = {
+            str(record.get("data", {}).get("url")): (pid, record)
+            for pid, record in record_by_pid.items()
+            if isinstance(record.get("data"), dict) and record["data"].get("url")
+        }
+        for url, values in date_rows.items():
+            matched = by_url.get(str(url))
+            if not matched or not isinstance(values, dict):
+                stats["unmatched_records"] += 1
+                continue
+            pid, record = matched
+            apply_item("xbox-catalogue-added-dates.json",
+                       {"product_id": pid, **values}, DATE_MAP_FIELDS)
+        stats["sources"]["xbox-catalogue-added-dates.json"] = {
+            "rows": len(date_rows),
+            "applied_values": stats["applied_values"] - before,
+        }
+
+    # Editorial DLC metadata may enrich a Microsoft-listed Durable row, but it
+    # cannot create Game Pass membership or publish an inactive DLC.
+    dlc_index = load_collection("xbox-catalogue-dlc-index.json", key="records")
+    dlc_by_alias = {}
+    for entry in dlc_index:
+        if not isinstance(entry, dict):
+            continue
+        for alias in [entry.get("name"), *(entry.get("aliases") or [])]:
+            key = _dlc_alias_key(alias)
+            if key:
+                dlc_by_alias[key] = entry
+    for dlc in catalog.get("gamepass_dlc", []):
+        if not isinstance(dlc, dict):
+            continue
+        entry = dlc_by_alias.get(_dlc_alias_key(dlc.get("name")))
+        if not entry:
+            continue
+        base_id = entry.get("base_game_product_id") or entry.get("base_game_id")
+        base_name = entry.get("base_game_name")
+        if base_id and str(base_id).strip().upper() in record_by_pid:
+            dlc["base_game_product_id"] = str(base_id).strip().upper()
+            base_data = record_by_pid[dlc["base_game_product_id"]].get("data", {})
+            dlc["base_game_name"] = base_data.get("name") or base_name
+        elif base_name:
+            candidates = [
+                game for game in catalog.get("games", [])
+                if _normal_title(game.get("name")) == _normal_title(base_name)
+            ]
+            if len(candidates) == 1:
+                dlc["base_game_product_id"] = product_id_from_game(candidates[0])
+                dlc["base_game_name"] = candidates[0].get("name")
+
+    return stats
+
+
 def merge_local_catalogue(
     fresh_catalog: dict,
     previous_catalog: dict,
