@@ -196,7 +196,7 @@ def clean_catalogue_runtime(source: str) -> str:
         return optimize_facet_index(source)
 
     source, _ = re.subn(r"\n  function catalogueFallbackTimestamp\(game\) \{.*?\n  \}\n\n(?=  function getPlanSourceOrder)", "\n", source, count=1, flags=re.S)
-    source, _ = re.subn(r"\n  function uniqueGameScreenshots\(values\) \{.*?\n  \}\n\n(?=\n  function gameMediaMarkup)", "\n", source, count=1, flags=re.S)
+    source, _ = re.subn(r"\n  function uniqueGameScreenshots\(values\) \{.*?\n  \}\n\n", "\n", source, count=1, flags=re.S)
 
     main_legacy = r'''    // The map script is loaded by master.njk before this core script. Prefer it
     // to fetch(): script delivery works even on theme/CDN hosts that do not send
