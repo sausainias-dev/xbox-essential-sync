@@ -172,7 +172,7 @@ def patch_core(source: str) -> str:
         "      uniquePlanGames = uniqueGamesByIdentity(planGames);\n",
         "      uniquePlanGames = uniqueGamesByIdentity(planGames);\n      gamepassDlc = (Array.isArray(data.gamepass_dlc) ? data.gamepass_dlc : []).filter(game => game && Array.isArray(game.plans) && game.plans.includes(plan)).map(game => ({...game,is_dlc:true,entity_type:'dlc'}));\n      renderFacetPanel();\n",
         "Game Pass DLC load")
-    s = one(s, "    const state = readFilterStateFromUrl();\n", "    const state = readFilterStateFromUrl();\n    readFacetUrl();\n", "facet popstate")
+    s = one(s, "    const state = readFilterStateFromUrl();\n", "    const state = readFilterStateFromUrl();\n    readFacetUrl();\n    renderFacetPanel();\n", "facet popstate")
     s = one(s,
         "      ['xq', 'xlist', 'xgenre', 'xsort', 'xplatform', 'xplaytime'].forEach(key => params.delete(key));",
         "      ['xq', 'xlist', 'xgenre', 'xsort', 'xplatform', 'xplaytime', 'xf-year', 'xf-platform', 'xf-genre', 'xf-mode', 'xf-playtime', 'xf-size', 'xf-rating'].forEach(key => params.delete(key));",
@@ -185,6 +185,10 @@ def patch_core(source: str) -> str:
         "    filter = 'all';\n    if (durationFilter) durationFilter.value = 'all';",
         "    filter = 'all';\n    FACET_GROUPS.forEach(group => { facetState[group] = []; });\n    if (durationFilter) durationFilter.value = 'all';",
         "facet reset")
+    s = one(s,
+        "    visible = 24;\n    render();\n    writeFilterStateToUrl('push');\n    closeMobileFilters();\n    search.focus();",
+        "    visible = 24;\n    renderFacetPanel();\n    render();\n    writeFilterStateToUrl('push');\n    closeMobileFilters();\n    search.focus();",
+        "facet reset UI")
     s = one(s,
         "    activeFiltersNode.replaceChildren();\n",
         "    FACET_GROUPS.forEach(group => facetState[group].forEach(value => active.push({label:facetCopy[group],value:value})));\n    activeFiltersNode.replaceChildren();\n",
