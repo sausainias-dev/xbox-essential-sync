@@ -29,6 +29,12 @@ PATCH_CLI = load_script("patch_sellauth_cli_test", "patch_sellauth_cli.py")
 class SellAuthPublisherTests(unittest.TestCase):
     def make_core(self):
         return """const endpoint = 'https://raw.githubusercontent.com/sausainias-dev/xbox-essential-sync/main/xbox-essential.json?v=old';
+  // jsDelivr serves the exact same repository file.
+  const endpointMirror = 'https://cdn.jsdelivr.net/gh/sausainias-dev/xbox-essential-sync@main/xbox-essential.json?v=old';
+  const catalogueDeliveryEndpoints = [
+    { url: endpoint, label: 'microsoft-live' },
+    { url: endpointMirror, label: 'microsoft-cdn-mirror' }
+  ];
   const addedDatesPromise = requestJson(
     'https://sausainias-dev.github.io/xbox-essential-sync/xbox-essential-added-dates.json?v=old',
     { cache: 'no-cache' },
@@ -90,6 +96,9 @@ class SellAuthPublisherTests(unittest.TestCase):
             result = path.read_text(encoding="utf-8")
             self.assertNotIn("raw.githubusercontent.com", result)
             self.assertNotIn("sausainias-dev.github.io", result)
+            self.assertNotIn("cdn.jsdelivr.net/gh/sausainias-dev/xbox-essential-sync", result)
+            self.assertNotIn("endpointMirror", result)
+            self.assertIn("sellauth-theme-asset", result)
             self.assertIn("new URL('xbox-essential.json'", result)
             self.assertIn("new URL('xbox-catalogue-added-dates.json'", result)
 
@@ -97,12 +106,17 @@ class SellAuthPublisherTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as temp:
             path = Path(temp) / "custom.js"
             path.write_text(
-                "const endpoint = 'https://raw.githubusercontent.com/sausainias-dev/xbox-essential-sync/main/xbox-essential.json?v=old';",
+                "const endpoint = 'https://raw.githubusercontent.com/sausainias-dev/xbox-essential-sync/main/xbox-essential.json?v=old';\\n"
+                "const endpointMirror = 'https://cdn.jsdelivr.net/gh/sausainias-dev/xbox-essential-sync@main/xbox-essential.json?v=old';\\n"
+                "for (const delivery of [endpoint, endpointMirror]) { fetch(delivery); }",
                 encoding="utf-8",
             )
             PREPARE.patch_custom_js(path)
             result = path.read_text(encoding="utf-8")
             self.assertNotIn("raw.githubusercontent.com", result)
+            self.assertNotIn("cdn.jsdelivr.net/gh/sausainias-dev/xbox-essential-sync", result)
+            self.assertNotIn("endpointMirror", result)
+            self.assertIn("for (const delivery of [endpoint])", result)
             self.assertIn("new URL('xbox-essential.json', window.subliAssetBase", result)
 
     def test_nunjucks_feed_attributes_are_local_assets(self):
