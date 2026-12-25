@@ -480,7 +480,7 @@ def build_dlc_feed(snapshot):
         )
         if parent_is_game and parent_id != product_id:
             base_game_name = _product_title(parent)
-            base_game_url = _store_url(parent, language)
+            base_game_url = _store_url(base_game_name, parent_id, language)
             relation = {
                 "base_game_product_id": parent_id,
                 "base_game_name": base_game_name,
