@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "canonical_id": "Stable local identity. Prefer Microsoft product ID mapping; never use mutable title alone for identity.",
   "entity_types": [
     "game",
@@ -17,37 +17,61 @@
       "leaving_plans",
       "plan_added_dates",
       "leaving_dates",
-      "availability_status"
+      "availability_status",
+      "description",
+      "developer",
+      "publisher",
+      "genres",
+      "platforms",
+      "cover_url",
+      "image_hero_url",
+      "image_titled_hero_url",
+      "images",
+      "screenshot_urls",
+      "trailers",
+      "approximate_size_bytes",
+      "content_rating",
+      "content_rating_system",
+      "content_rating_value",
+      "content_rating_age",
+      "microsoft_product_type"
     ],
     "local_manual": [
       "descriptions_by_locale",
       "playtime",
-      "DLC classification",
-      "base-game relation",
+      "DLC metadata and base-game relation hints (only for Microsoft-listed Game Pass DLC)",
       "community aggregates",
       "game modes/style",
-      "trailer",
-      "gameplay",
-      "screenshots",
-      "curated cover",
       "editorial notes",
       "SEO copy"
     ]
   },
   "sync_rules": [
     "Match stable Microsoft product ID first; title plus year is a fallback only for one unambiguous legacy record.",
-    "Update only Microsoft-owned facts from a complete, validated snapshot.",
-    "Preserve all unknown fields and all locally owned fields.",
+    "Microsoft is authoritative for product identity, Game Pass membership, dates, descriptions, store artwork, screenshots, trailers, approximate install size and content rating.",
+    "Specialized JSON files remain the editing source for their own data domains; synchronization reads but does not regenerate them from manual-game-enrichment.json.",
+    "Never let local editorial files overwrite Microsoft-owned fields.",
+    "Only Microsoft Durable products whose product IDs are present in an active Game Pass plan list can appear in the Game Pass DLC catalogue.",
+    "DLC base-game relations require a direct Microsoft relationship or a unique Microsoft title identity; do not guess by title.",
+    "Preserve all unknown fields and locally owned fields not covered by Microsoft.",
     "Never hard-delete a local record because it disappears from a single Microsoft snapshot.",
-    "Mark unavailable records while retaining their last known plan membership and editorial data.",
-    "DLC and non-game products live in separate collections and are excluded from game counts.",
-    "New games enter with needs_enrichment status; do not fabricate playtime, translation, DLC or editorial facts.",
-    "Never replace an existing local translation or playtime value with Microsoft metadata."
+    "Mark unavailable games and DLC records while retaining their last known metadata.",
+    "DLC and non-game products live in separate collections and are excluded from game counts."
   ],
   "publication": {
     "canonical_store": "data/catalogue.local.json",
     "editorial_store": "data/editorial/",
     "storefront": "SellAuth theme assets",
-    "strategy": "Pull current SellAuth theme, validate and prepare local assets, push with zero deletions, retain existing SellAuth snapshots untouched, and use GitHub commit history as the immutable rollback source for new catalogue versions."
+    "strategy": "Validate the candidate Microsoft snapshot, local DB merge, final game catalogue and Game Pass DLC catalogue before writing any output. Commit data outputs atomically, pull and prepare the current SellAuth theme, retain existing SellAuth snapshots, and require zero deletions on publication."
+  },
+  "specialized_sources": {
+    "xbox-catalogue-local-metadata.json": "local game metadata and editorial fields only; Microsoft-owned fields are ignored",
+    "xbox-catalogue-fallback.json": "fill-only fallback for non-Microsoft editorial fields",
+    "xbox-ea-play-verified-overlay.json": "verified local editorial fields only; Microsoft membership and core product facts are ignored",
+    "xbox-catalogue-playtime.json": "playtime estimates and their provenance",
+    "xbox-catalogue-added-dates.json": "legacy date fallback; exact URL identity only and only where Microsoft has no value",
+    "xbox-game-pass-ultimate-*-descriptions.json": "language-specific reviewed descriptions",
+    "xbox-catalogue-dlc-index.json": "optional base-game relation hints for DLC that Microsoft currently lists in Game Pass; never establishes membership",
+    "manual-game-enrichment.json": "legacy compatibility input only; not a new primary source and cannot override Microsoft-owned media or facts"
   }
 }
