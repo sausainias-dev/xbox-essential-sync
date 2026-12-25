@@ -195,6 +195,21 @@ class SellAuthPublisherTests(unittest.TestCase):
         self.assertIn("destroyMicrosoftVideoPlayers(modal);", cleaned)
         self.assertIn("data-xbox-hls-src", cleaned)
         self.assertIn("data-xbox-dash-src", cleaned)
+        self.assertIn("data-xbox-cover-fallback", cleaned)
+        self.assertIn("sa-xbox-game-cover--fallback", cleaned)
+
+    def test_catalogue_styles_add_accessible_cover_fallback_without_reviving_card_media(self):
+        css = """
+.sa-xbox-essential-page .sa-xbox-card-media-strip{display:flex}
+.sa-xbox-essential-page .sa-xbox-card-media-thumb{width:80px}
+.sa-xbox-essential-page .sa-xbox-game-cover img{object-fit:contain}
+"""
+        cleaned = PATCH_UI.clean_catalogue_styles(css)
+        self.assertIn("SUBLI_CATALOGUE_COVER_FALLBACK_V1", cleaned)
+        self.assertIn(".sa-xbox-cover-fallback-mark", cleaned)
+        self.assertIn(".sa-xbox-cover-fallback-title", cleaned)
+        self.assertNotIn(".sa-xbox-card-media-strip", cleaned)
+        self.assertNotIn(".sa-xbox-card-media-thumb", cleaned)
 
     def test_facet_index_is_cached_by_source_collection(self):
         from catalogue_runtime_cleanup import optimize_facet_index
