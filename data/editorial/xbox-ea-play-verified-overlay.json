@@ -1,0 +1,340 @@
+{
+  "verified_at": "2026-12-03",
+  "scope": "EA Play / PC Game Pass / Game Pass Ultimate only. MySims titles are separate games included in the MySims: Cozy Bundle; Plants vs. Zombies: Replanted already existed in the local fallback and is only enriched with the missing plan memberships.",
+  "games": [
+    {
+      "name": "MySims",
+      "url": "https://www.xbox.com/en-US/games/store/mysims/9N74KFV7253H",
+      "plans": [
+        "pc",
+        "ultimate",
+        "ea_play"
+      ],
+      "new_plans": [],
+      "leaving_plans": [],
+      "plan_added_dates": {
+        "pc": "Nov 6",
+        "ultimate": "Nov 6",
+        "ea_play": "Nov 6"
+      },
+      "plan_added_date_years": {
+        "pc": 2026,
+        "ultimate": 2026,
+        "ea_play": 2026
+      },
+      "plan_added_date_sources": {
+        "pc": "https://news.xbox.com/en-us/2026/11/05/ea-play-november/; https://quieresjuegos.com/en/game-pass?plan=eaplay",
+        "ultimate": "https://news.xbox.com/en-us/2026/11/05/ea-play-november/; https://quieresjuegos.com/en/game-pass?plan=eaplay",
+        "ea_play": "https://news.xbox.com/en-us/2026/11/05/ea-play-november/; https://quieresjuegos.com/en/game-pass?plan=eaplay"
+      },
+      "plan_added_date_precision": {
+        "pc": "day",
+        "ultimate": "day",
+        "ea_play": "day"
+      },
+      "plan_added_date_platforms": {
+        "pc": {
+          "xbox": "Nov 6",
+          "pc": "Nov 6"
+        },
+        "ultimate": {
+          "xbox": "Nov 6",
+          "pc": "Nov 6"
+        },
+        "ea_play": {
+          "xbox": "Nov 6",
+          "pc": "Nov 6"
+        }
+      },
+      "plan_added_date_notes": {
+        "pc": "EA Play membership confirmed by Xbox Wire; catalogue join date independently tracked by QuieresJuegos.",
+        "ultimate": "EA Play membership confirmed by Xbox Wire; catalogue join date independently tracked by QuieresJuegos.",
+        "ea_play": "EA Play membership confirmed by Xbox Wire; catalogue join date independently tracked by QuieresJuegos."
+      },
+      "leaving_dates": {},
+      "essential": false,
+      "pc_game_pass": true,
+      "premium": false,
+      "ultimate": true,
+      "ea_play": true,
+      "ubisoft_classics": false,
+      "new": false,
+      "leaving": false,
+      "year": 2007,
+      "original_release_year": 2007,
+      "release_date": "September 14, 2007",
+      "cover_url": "https://store-images.s-microsoft.com/image/apps.60612.14005579857467322.9c4802f5-cf2d-4d79-93bf-b33cd7d45331.e9ab6f16-67a2-4818-a235-000490801ab1?h=1080&q=95&w=800",
+      "developer": "Maxis",
+      "publisher": "Electronic Arts",
+      "genres": [
+        "Simulation",
+        "Action & adventure",
+        "Family & kids"
+      ],
+      "game_modes": [
+        "Single player"
+      ],
+      "game_style": [],
+      "platforms": [
+        "Xbox Series X|S",
+        "Xbox Cloud Gaming",
+        "PC"
+      ],
+      "description": "Move to a town that has seen better days and help it flourish through imagination and hands-on building. Get to know the residents, complete their requests, and attract new neighbours as you design houses and businesses, craft furniture and quirky objects in the Workshop, and uncover blueprints, decorations and patterns. Shape the town street by street, personalize your Sim, and decide what kind of community grows around you. MySims is a relaxed, single-player creative simulation built around making things your own.",
+      "description_en": "Move to a town that has seen better days and help it flourish through imagination and hands-on building. Get to know the residents, complete their requests, and attract new neighbours as you design houses and businesses, craft furniture and quirky objects in the Workshop, and uncover blueprints, decorations and patterns. Shape the town street by street, personalize your Sim, and decide what kind of community grows around you. MySims is a relaxed, single-player creative simulation built around making things your own.",
+      "cover_url_force": true,
+      "main_story_hours": 13,
+      "main_story_hours_display": "13 h",
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours": 16,
+      "completionist_hours": 26,
+      "playtime_force": true,
+      "release_date_precision": "day",
+      "release_date_region": "Europe",
+      "release_date_note": "Original Wii/DS release in Europe: September 14, 2007. EA also listed September 18, 2007 for North America. The 2025 Xbox/PlayStation date belongs to the later MySims: Cozy Bundle re-release.",
+      "platform_release_year": 2025,
+      "platform_re_release_date": "2025-11-10",
+      "platform_re_release_note": "MySims: Cozy Bundle became available on Xbox and PlayStation on November 10, 2025.",
+      "year_force": true
+    },
+    {
+      "name": "MySims Kingdom",
+      "url": "https://www.xbox.com/en-US/games/store/mysims-kingdom/9NJ71RH89RJ5",
+      "plans": [
+        "pc",
+        "ultimate",
+        "ea_play"
+      ],
+      "new_plans": [],
+      "leaving_plans": [],
+      "plan_added_dates": {
+        "pc": "Nov 6",
+        "ultimate": "Nov 6",
+        "ea_play": "Nov 6"
+      },
+      "plan_added_date_years": {
+        "pc": 2026,
+        "ultimate": 2026,
+        "ea_play": 2026
+      },
+      "plan_added_date_sources": {
+        "pc": "https://news.xbox.com/en-us/2026/11/05/ea-play-november/; https://quieresjuegos.com/en/game-pass?plan=eaplay",
+        "ultimate": "https://news.xbox.com/en-us/2026/11/05/ea-play-november/; https://quieresjuegos.com/en/game-pass?plan=eaplay",
+        "ea_play": "https://news.xbox.com/en-us/2026/11/05/ea-play-november/; https://quieresjuegos.com/en/game-pass?plan=eaplay"
+      },
+      "plan_added_date_precision": {
+        "pc": "day",
+        "ultimate": "day",
+        "ea_play": "day"
+      },
+      "plan_added_date_platforms": {
+        "pc": {
+          "xbox": "Nov 6",
+          "pc": "Nov 6"
+        },
+        "ultimate": {
+          "xbox": "Nov 6",
+          "pc": "Nov 6"
+        },
+        "ea_play": {
+          "xbox": "Nov 6",
+          "pc": "Nov 6"
+        }
+      },
+      "plan_added_date_notes": {
+        "pc": "EA Play membership confirmed by Xbox Wire; catalogue join date independently tracked by QuieresJuegos.",
+        "ultimate": "EA Play membership confirmed by Xbox Wire; catalogue join date independently tracked by QuieresJuegos.",
+        "ea_play": "EA Play membership confirmed by Xbox Wire; catalogue join date independently tracked by QuieresJuegos."
+      },
+      "leaving_dates": {},
+      "essential": false,
+      "pc_game_pass": true,
+      "premium": false,
+      "ultimate": true,
+      "ea_play": true,
+      "ubisoft_classics": false,
+      "new": false,
+      "leaving": false,
+      "year": 2008,
+      "original_release_year": 2008,
+      "release_date": "Fall 2008",
+      "cover_url": "https://store-images.s-microsoft.com/image/apps.39038.13686413617108414.37bfe544-2122-46eb-ab4e-64ee646fd986.1c603dd0-5fdc-47a5-86c6-4958af976539?h=1080&q=95&w=800",
+      "developer": "Maxis",
+      "publisher": "Electronic Arts",
+      "genres": [
+        "Simulation",
+        "Adventure",
+        "Family & kids"
+      ],
+      "game_modes": [
+        "Single player"
+      ],
+      "game_style": [],
+      "platforms": [
+        "Xbox Series X|S",
+        "Xbox Cloud Gaming",
+        "PC"
+      ],
+      "description": "Set off to help King Roland restore a kingdom made up of distinctive islands and colourful communities. Meet the locals, take on quests and puzzles, gather Mana, and use it to build furniture, homes and ingenious contraptions. Discover new lands, unlock recipes and decorative options, and shape each place with your own designs. With its gentle pace and hands-on building, MySims Kingdom is a single-player adventure about exploration, creativity and helping a magical realm thrive.",
+      "description_en": "Set off to help King Roland restore a kingdom made up of distinctive islands and colourful communities. Meet the locals, take on quests and puzzles, gather Mana, and use it to build furniture, homes and ingenious contraptions. Discover new lands, unlock recipes and decorative options, and shape each place with your own designs. With its gentle pace and hands-on building, MySims Kingdom is a single-player adventure about exploration, creativity and helping a magical realm thrive.",
+      "cover_url_force": true,
+      "main_story_hours": 9.9,
+      "main_story_hours_display": "9.9 h",
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours": 17,
+      "completionist_hours": 19,
+      "playtime_force": true,
+      "release_date_precision": "season",
+      "release_date_region": "Worldwide",
+      "release_date_note": "EA announced a worldwide Fall 2008 launch for the original Wii/DS game; the cited official announcement does not specify a single global day. The 2025 Xbox/PlayStation date belongs to the later MySims: Cozy Bundle re-release.",
+      "platform_release_year": 2025,
+      "platform_re_release_date": "2025-11-10",
+      "platform_re_release_note": "MySims: Cozy Bundle became available on Xbox and PlayStation on November 10, 2025.",
+      "year_force": true
+    },
+    {
+      "name": "Plants vs. Zombies: Replanted",
+      "url": "https://www.xbox.com/en-US/games/store/plants-vs-zombies-replanted/9PGSDFM3JD85",
+      "plans": [
+        "pc",
+        "ultimate",
+        "ea_play"
+      ],
+      "new_plans": [],
+      "leaving_plans": [],
+      "plan_added_dates": {
+        "pc": "Oct 30",
+        "ea_play": "Oct 30"
+      },
+      "plan_added_date_years": {
+        "pc": 2026,
+        "ea_play": 2026
+      },
+      "plan_added_date_sources": {
+        "pc": "https://news.xbox.com/en-us/2026/11/05/ea-play-november/; https://quieresjuegos.com/en/game-pass?plan=eaplay",
+        "ea_play": "https://news.xbox.com/en-us/2026/11/05/ea-play-november/; https://quieresjuegos.com/en/game-pass?plan=eaplay"
+      },
+      "plan_added_date_precision": {
+        "pc": "day",
+        "ea_play": "day"
+      },
+      "plan_added_date_platforms": {
+        "pc": {
+          "xbox": "Oct 30",
+          "pc": "Oct 30"
+        },
+        "ea_play": {
+          "xbox": "Oct 30",
+          "pc": "Oct 30"
+        }
+      },
+      "plan_added_date_notes": {
+        "pc": "EA Play membership confirmed by Xbox Wire; catalogue join date independently tracked by QuieresJuegos.",
+        "ea_play": "EA Play membership confirmed by Xbox Wire; catalogue join date independently tracked by QuieresJuegos."
+      },
+      "leaving_dates": {},
+      "essential": false,
+      "pc_game_pass": true,
+      "premium": false,
+      "ultimate": true,
+      "ea_play": true,
+      "ubisoft_classics": false,
+      "new": false,
+      "leaving": false,
+      "year": 2025,
+      "original_release_year": 2025,
+      "release_date": "October 23rd, 2025",
+      "cover_url": "https://image.api.playstation.com/vulcan/ap/rnd/202507/1618/d84ce02b74d8d0ac02fd7b4ce1db6ce501aafa0f332c854d.png",
+      "developer": "PopCap Games",
+      "publisher": "Electronic Arts",
+      "genres": [
+        "Strategy",
+        "Family & kids"
+      ],
+      "game_modes": [
+        "Single player",
+        "Local co-op",
+        "Local multiplayer"
+      ],
+      "game_style": [],
+      "platforms": [
+        "Xbox One",
+        "Xbox Series X|S",
+        "Xbox Cloud Gaming",
+        "PC"
+      ],
+      "description": "The classic garden-versus-zombie battle returns in a colourful HD remaster. Build a defence across the lawn, choose the right plants for each wave and manage your sunlight carefully as increasingly troublesome zombies close in. Alongside the familiar lane-based strategy, Replanted adds bonus levels, local co-op and player-versus-player matches, plus fresh challenges that put a new twist on protecting the backyard.",
+      "description_en": "The classic garden-versus-zombie battle returns in a colourful HD remaster. Build a defence across the lawn, choose the right plants for each wave and manage your sunlight carefully as increasingly troublesome zombies close in. Alongside the familiar lane-based strategy, Replanted adds bonus levels, local co-op and player-versus-player matches, plus fresh challenges that put a new twist on protecting the backyard."
+    },
+    {
+      "name": "Battlefield 6",
+      "url": "https://gamescriptions.com/game/317407",
+      "plans": [
+        "pc",
+        "ultimate",
+        "ea_play"
+      ],
+      "new_plans": [
+        "pc",
+        "ultimate",
+        "ea_play"
+      ],
+      "plan_added_dates": {
+        "pc": "Oct 13",
+        "ultimate": "Oct 13",
+        "ea_play": "Oct 13"
+      },
+      "plan_added_date_years": {
+        "pc": 2026,
+        "ultimate": 2026,
+        "ea_play": 2026
+      },
+      "plan_added_date_precision": {
+        "pc": "day",
+        "ultimate": "day",
+        "ea_play": "day"
+      },
+      "plan_added_date_sources": {
+        "pc": "https://www.xbox.com/en-US/games/store/battlefield-6/9P2FF14JZLL3",
+        "ultimate": "https://www.xbox.com/en-US/games/store/battlefield-6/9P2FF14JZLL3",
+        "ea_play": "https://www.xbox.com/en-US/games/store/battlefield-6/9P2FF14JZLL3"
+      },
+      "year": 2025,
+      "original_release_year": 2025,
+      "cover_url": "https://store-images.s-microsoft.com/image/apps.65490.14559138935406168.e7f01a08-ebf9-41d8-88ba-39fb1a148711.c65ba007-7378-497e-b934-101230f24e82?h=1080&q=95&w=800",
+      "cover_url_force": true,
+      "release_date": "2025-10-10",
+      "developer": "Battlefield Studios",
+      "publisher": "Electronic Arts",
+      "description_en": "Battlefield 6 pairs a globe-spanning single-player campaign with large-scale multiplayer warfare. Join an elite Marine Raiders squad as it fights across a world on the brink of collapse, then take the battle online with infantry, tanks, aircraft and class-based squad play. Destructible environments can be turned into tactical advantages, while Battlefield Portal gives players tools to reshape maps and create custom modes. It is a cinematic military shooter built around teamwork, expressive movement and battlefields that change as the fight unfolds.",
+      "description": "Battlefield 6 pairs a globe-spanning single-player campaign with large-scale multiplayer warfare. Join an elite Marine Raiders squad as it fights across a world on the brink of collapse, then take the battle online with infantry, tanks, aircraft and class-based squad play. Destructible environments can be turned into tactical advantages, while Battlefield Portal gives players tools to reshape maps and create custom modes. It is a cinematic military shooter built around teamwork, expressive movement and battlefields that change as the fight unfolds.",
+      "main_story_hours": 6,
+      "main_story_hours_display": "6 h",
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours": 11,
+      "completionist_hours": 27,
+      "playtime_force": true,
+      "genres": [
+        "Shooter",
+        "Action"
+      ],
+      "game_modes": [
+        "Single player",
+        "Online multiplayer"
+      ],
+      "platforms": [
+        "Xbox Series X|S",
+        "Xbox Cloud Gaming",
+        "PC"
+      ],
+      "plan_added_date_notes": {
+        "pc": "Preserved from the existing local catalogue metadata.",
+        "ultimate": "Preserved from the existing local catalogue metadata.",
+        "ea_play": "Preserved from the existing local catalogue metadata."
+      }
+    }
+  ]
+}

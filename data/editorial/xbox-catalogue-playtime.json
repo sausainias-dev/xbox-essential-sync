@@ -1,0 +1,3037 @@
+{
+  "updated_at": "2026-12-24",
+  "games": [
+    {
+      "name": "1000xResist",
+      "year": 2024,
+      "main_story_hours": 11.0,
+      "main_story_hours_type": "community_average"
+    },
+    {
+      "name": "33 Immortals",
+      "year": 2026,
+      "main_story_hours": 5.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "9 Kings",
+      "year": 2026,
+      "main_story_hours": 5.2,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Abiotic Factor",
+      "year": 2025,
+      "main_story_hours": 55.0,
+      "main_story_hours_type": "community_average"
+    },
+    {
+      "name": "Absolum",
+      "year": 2025,
+      "main_story_hours": 9.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Abyssus",
+      "year": 2025,
+      "main_story_hours": 7.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Aerial_Knight's DropShot",
+      "year": 2026,
+      "main_story_hours": 1.6,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "A Game About Digging A Hole",
+      "year": 2025,
+      "main_story_hours": 2.0,
+      "main_story_hours_type": "community_average"
+    },
+    {
+      "name": "Age of Empires: Definitive Edition",
+      "year": 2018,
+      "main_story_hours": 33.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Age of Empires II: Definitive Edition",
+      "year": 2019,
+      "main_story_hours": 44.0,
+      "main_story_hours_type": "community_average"
+    },
+    {
+      "name": "Age of Empires III: Definitive Edition",
+      "year": 2020,
+      "main_story_hours": 22.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Age of Empires IV",
+      "year": 2021,
+      "main_story_hours": 28.0,
+      "main_story_hours_type": "community_average"
+    },
+    {
+      "name": "Age of Mythology: Retold",
+      "year": 2024,
+      "main_story_hours": 25.0,
+      "main_story_hours_type": "community_average"
+    },
+    {
+      "name": "Alice: Madness Returns",
+      "year": 2011,
+      "main_story_hours": 14.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Aliens: Dark Descent",
+      "year": 2023,
+      "main_story_hours": 25.0,
+      "main_story_hours_type": "community_average"
+    },
+    {
+      "name": "Among Us",
+      "year": 2018,
+      "main_story_hours": 9.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "An Elder Scrolls Legend: Battlespire",
+      "year": 1997,
+      "main_story_hours": 16.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Aphelion",
+      "year": 2026,
+      "main_story_hours": 7.5,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "ARC Raiders",
+      "year": 2025,
+      "main_story_hours": 46.0,
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours": 107.0,
+      "completionist_hours": 182.0
+    },
+    {
+      "name": "Ark: Survival Ascended",
+      "year": 2023,
+      "main_story_hours": 277.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Ark: Survival Evolved",
+      "year": 2017,
+      "main_story_hours": 68.0,
+      "main_story_hours_type": "community_average"
+    },
+    {
+      "name": "Army of Two",
+      "year": 2008,
+      "main_story_hours": 6.7,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "As Dusk Falls",
+      "year": 2022,
+      "main_story_hours": 6.7,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Assassin's Creed Brotherhood",
+      "year": 2010,
+      "main_story_hours": 15.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Assassin's Creed II",
+      "year": 2009,
+      "main_story_hours": 19.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Assassin's Creed III Remastered",
+      "year": 2019,
+      "main_story_hours": 15.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Assassin's Creed IV Black Flag",
+      "year": 2013,
+      "main_story_hours": 23.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Assassin's Creed Mirage",
+      "year": 2023,
+      "main_story_hours": 16,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Assassin's Creed Odyssey",
+      "year": 2018,
+      "main_story_hours": 46.0,
+      "main_story_hours_type": "community_average"
+    },
+    {
+      "name": "Assassin's Creed Origins",
+      "year": 2017,
+      "main_story_hours": 30.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Assassin's Creed Revelations",
+      "year": 2011,
+      "main_story_hours": 13.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Assassin's Creed Syndicate",
+      "year": 2015,
+      "main_story_hours": 19.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Assassin's Creed: The Ezio Collection",
+      "year": 2016,
+      "main_story_hours": 51.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Assassin's Creed Unity",
+      "year": 2014,
+      "main_story_hours": 17.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Assassin's Creed Valhalla",
+      "year": 2020,
+      "main_story_hours": 61.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Astroneer",
+      "year": 2019,
+      "main_story_hours": 27.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Avatar: Frontiers of Pandora",
+      "year": 2023,
+      "main_story_hours": 23.5,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Avowed",
+      "year": 2025,
+      "main_story_hours": 20.5,
+      "main_story_hours_type": "community_average"
+    },
+    {
+      "name": "A Way Out",
+      "year": 2018,
+      "main_story_hours": 6.0,
+      "main_story_hours_type": "community_average"
+    },
+    {
+      "name": "Balatro",
+      "year": 2024,
+      "main_story_hours": 8.0,
+      "main_story_hours_type": "community_average"
+    },
+    {
+      "name": "Baldur's Gate and Baldur's Gate II: Enhanced Editions",
+      "year": 2019,
+      "main_story_hours": 31.1,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Banishers: Ghosts of New Eden",
+      "year": 2024,
+      "main_story_hours": 23.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Banjo-Kazooie",
+      "year": 2008,
+      "main_story_hours": 12.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Banjo-Tooie",
+      "year": 2009,
+      "main_story_hours": 17.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Batman: Arkham Knight",
+      "year": 2015,
+      "main_story_hours": 17.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Battlefield 1",
+      "year": 2016,
+      "main_story_hours": 6.5,
+      "main_story_hours_type": "community_average"
+    },
+    {
+      "name": "Battlefield 2042",
+      "year": 2021,
+      "main_story_hours": 43.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Battlefield 3",
+      "year": 2011,
+      "main_story_hours": 6.1,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Battlefield 4",
+      "year": 2013,
+      "main_story_hours": 6.3,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Battlefield 6",
+      "year": 2025,
+      "main_story_hours": 6.1,
+      "main_story_hours_display": "6 h 6 min",
+      "main_story_hours_type": "main_story",
+      "main_plus_extras_hours": 11,
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours": 27,
+      "completionist_hours_type": "community_average"
+    },
+    {
+      "name": "Battlefield Hardline",
+      "year": 2015,
+      "main_story_hours": 7.3,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Battlefield V",
+      "year": 2018,
+      "main_story_hours": 6.3,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "BattleTech",
+      "year": 2018,
+      "main_story_hours": 51.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Battletoads",
+      "year": 2020,
+      "main_story_hours": 4.2,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Bejeweled 2",
+      "year": 2004,
+      "main_story_hours": 1.6,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Bejeweled 3",
+      "year": 2011,
+      "main_story_hours": 4.5,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Ben 10: Power Trip",
+      "year": 2020,
+      "main_story_hours": 4.8,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Beyond These Stars",
+      "playtime_estimate_type": "unofficial_campaign_estimate",
+      "estimated_playtime_min_hours": 12,
+      "estimated_playtime_max_hours": 18,
+      "year": 2026
+    },
+    {
+      "name": "Black",
+      "year": 2006,
+      "main_story_hours": 5.7,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Black Jacket",
+      "year": 2026,
+      "main_story_hours": 7.5,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Bleeding Edge",
+      "year": 2020,
+      "main_story_hours": 6.6,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Blinx: The Time Sweeper",
+      "year": 2002,
+      "main_story_hours": 8.0,
+      "main_story_hours_type": "community_average"
+    },
+    {
+      "name": "Blizzard Arcade Collection",
+      "year": 2021,
+      "main_story_hours": 5.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Blue Prince",
+      "year": 2025,
+      "main_story_hours": 18.0,
+      "main_story_hours_type": "community_average"
+    },
+    {
+      "name": "Bluey's Happy Snaps",
+      "main_story_hours": 2.0,
+      "main_story_hours_type": "main_story",
+      "year": 2026
+    },
+    {
+      "name": "Bluey: The Videogame",
+      "year": 2023,
+      "main_story_hours": 1.2,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Broken Age",
+      "year": 2014,
+      "main_story_hours": 10.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Brotato",
+      "year": 2023,
+      "main_story_hours": 5.8,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Brütal Legend",
+      "year": 2009,
+      "main_story_hours": 9.3,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Buckshot Roulette",
+      "year": 2023,
+      "main_story_hours": 0.45,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Burnout Paradise Remastered",
+      "year": 2018,
+      "main_story_hours": 11.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Call of Duty: Black Ops 6",
+      "year": 2024,
+      "main_story_hours": 8.5,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Call of Duty: Black Ops Cold War",
+      "year": 2020,
+      "main_story_hours": 5.5,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Call of Duty: Vanguard",
+      "year": 2021,
+      "main_story_hours": 6.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Call of the Elder Gods",
+      "year": 2026,
+      "main_story_hours": 6.5,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Call of the Wild: The Angler",
+      "year": 2022,
+      "main_story_hours": 12.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Car Mechanic Simulator 2021",
+      "year": 2018,
+      "main_story_hours": 24.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Chained Beasts",
+      "main_story_hours": 3.0,
+      "main_story_hours_type": "main_story",
+      "year": 2026
+    },
+    {
+      "name": "Child of Light",
+      "year": 2014,
+      "main_story_hours": 11.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Chivalry 2",
+      "year": 2021,
+      "main_story_hours": 13.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Cities: Skylines",
+      "year": 2015,
+      "main_story_hours": 28.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Cities: Skylines II",
+      "year": 2023,
+      "main_story_hours": 28.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Cities: Skylines - Remastered",
+      "year": 2023,
+      "main_story_hours": 28.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Clone Drone in the Danger Zone",
+      "year": 2021,
+      "main_story_hours": 2.1,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Conker: Live & Reloaded",
+      "year": 2005,
+      "main_story_hours": 11.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Construction Simulator",
+      "year": 2022,
+      "main_story_hours": 54.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Contrast",
+      "year": 2013,
+      "main_story_hours": 3.2,
+      "main_story_hours_type": "community_average"
+    },
+    {
+      "name": "Control",
+      "year": 2019,
+      "main_story_hours": 12.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Control: Ultimate Edition",
+      "year": 2020,
+      "main_story_hours": 13.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Cooking Simulator",
+      "year": 2019,
+      "main_story_hours": 7.7,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Costume Quest",
+      "year": 2010,
+      "main_story_hours": 5.6,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Costume Quest 2",
+      "year": 2014,
+      "main_story_hours": 6.7,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Crackdown 3",
+      "year": 2019,
+      "main_story_hours": 7.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Crashout Crew",
+      "year": 2026,
+      "main_story_hours": 8.3,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Cricket 26",
+      "year": 2025,
+      "main_story_hours": 33.0,
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average"
+    },
+    {
+      "name": "Crysis",
+      "year": 2007,
+      "main_story_hours": 9.2,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Crysis 2",
+      "year": 2011,
+      "main_story_hours": 9.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Crysis 3",
+      "year": 2013,
+      "main_story_hours": 6.6,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Dante's Inferno",
+      "year": 2010,
+      "main_story_hours": 8.2,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Date Everything!",
+      "year": 2025,
+      "main_story_hours": 20.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Day of the Tentacle Remastered",
+      "year": 2016,
+      "main_story_hours": 5.2,
+      "main_story_hours_type": "community_average"
+    },
+    {
+      "name": "DayZ",
+      "year": 2018,
+      "main_story_hours": 50.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Dead by Daylight",
+      "year": 2016,
+      "main_story_hours": 77.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Dead Island 2",
+      "year": 2023,
+      "main_story_hours": 16.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Dead Space 2",
+      "year": 2011,
+      "main_story_hours": 9.1,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Dead Space (2008)",
+      "year": 2008,
+      "main_story_hours": 12.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Dead Space (2023)",
+      "year": 2023,
+      "main_story_hours": 12.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Dead Space 3",
+      "year": 2013,
+      "main_story_hours": 13.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Dead Space: Ignition",
+      "year": 2010,
+      "main_story_hours": 1.6,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Deathloop",
+      "year": 2021,
+      "main_story_hours": 16.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Death Stranding: Director's Cut",
+      "year": 2021,
+      "main_story_hours": 38.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Deep Dish Dungeon",
+      "year": 2026,
+      "main_story_hours": 7.6,
+      "main_story_hours_display": "7 h 36 min",
+      "main_story_hours_type": "main_story",
+      "playtime_estimate_type": "developer_estimate",
+      "estimated_playtime_min_hours": 15,
+      "estimated_playtime_max_hours": 20
+    },
+    {
+      "name": "Deep Rock Galactic",
+      "year": 2020,
+      "main_story_hours": 43.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Descenders",
+      "year": 2019,
+      "main_story_hours": 5.2,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Diablo III: Reaper of Souls - Ultimate Evil Edition",
+      "year": 2014,
+      "main_story_hours": 18.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Diablo II: Resurrected",
+      "year": 2021,
+      "main_story_hours": 22.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Diablo IV",
+      "year": 2023,
+      "main_story_hours": 26.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Dice a Million",
+      "year": 2026,
+      "main_story_hours": 7.1,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Dirt 5",
+      "year": 2020,
+      "main_story_hours": 8.5,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Dirt Rally 2.0",
+      "year": 2019,
+      "main_story_hours": 13.0,
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours": 46.0,
+      "completionist_hours": 132.0
+    },
+    {
+      "name": "Disco Elysium: The Final Cut",
+      "year": 2021,
+      "main_story_hours": 24.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Dishonored 2",
+      "year": 2016,
+      "main_story_hours": 13.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Dishonored: Death of the Outsider",
+      "year": 2017,
+      "main_story_hours": 6.5,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours": 11.5,
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours": 18.0,
+      "completionist_hours_type": "community_average",
+      "is_dlc": true
+    },
+    {
+      "name": "Dishonored: Definitive Edition",
+      "year": 2015,
+      "main_story_hours": 12.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Disney Dreamlight Valley",
+      "year": 2023,
+      "main_story_hours": 66.0,
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours": 121.0,
+      "completionist_hours": 218.0
+    },
+    {
+      "name": "Disneyland Adventures",
+      "year": 2011,
+      "main_story_hours": 18.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Dodo Duckie",
+      "main_story_hours": 4.0,
+      "main_story_hours_type": "main_story",
+      "year": 2026
+    },
+    {
+      "name": "Dome Keeper",
+      "year": 2022,
+      "main_story_hours": 4.9,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Don't Fret",
+      "playtime_estimate_type": "developer_estimate",
+      "estimated_playtime_min_hours": 4,
+      "estimated_playtime_max_hours": 5
+    },
+    {
+      "name": "Doom",
+      "year": 2016,
+      "main_story_hours": 12.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Doom 3",
+      "year": 2019,
+      "main_story_hours": 11.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Doom 64",
+      "year": 2020,
+      "main_story_hours": 7.2,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Doom Eternal",
+      "year": 2020,
+      "main_story_hours": 15.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Dragon Age II",
+      "year": 2011,
+      "main_story_hours": 27.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Dragon Age: Inquisition",
+      "year": 2014,
+      "main_story_hours": 47.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Dragon Age: Origins",
+      "year": 2009,
+      "main_story_hours": 40.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Dragon Age: The Veilguard",
+      "year": 2024,
+      "main_story_hours": 29,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Dredge",
+      "year": 2023,
+      "main_story_hours": 9.7,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Dune: Awakening",
+      "year": 2025,
+      "main_story_hours": 51.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "EA Sports College Football 25",
+      "year": 2024,
+      "main_story_hours": 11.0,
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average"
+    },
+    {
+      "name": "EA Sports PGA Tour",
+      "year": 2023,
+      "main_story_hours": 31.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Easy Delivery Co.",
+      "year": 2025,
+      "main_story_hours": 5.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Echo Generation 2",
+      "year": 2026,
+      "main_story_hours": 8.1,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Echo Weaver",
+      "year": 2026,
+      "main_story_hours": 8.7,
+      "main_story_hours_display": "8 h 42 min",
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Escape Simulator",
+      "year": 2021,
+      "main_story_hours": 7.6,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Escape the Backrooms",
+      "year": 2025,
+      "main_story_hours": 9.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "F1 24",
+      "year": 2024,
+      "main_story_hours": 26.0,
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average"
+    },
+    {
+      "name": "F1 25",
+      "year": 2025,
+      "main_story_hours": 9.1,
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average"
+    },
+    {
+      "name": "Fable Anniversary",
+      "year": 2014,
+      "main_story_hours": 13.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Fable II",
+      "year": 2008,
+      "main_story_hours": 13.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Fable III",
+      "year": 2010,
+      "main_story_hours": 26.0,
+      "main_story_hours_type": "community_average"
+    },
+    {
+      "name": "Fallout 3",
+      "year": 2008,
+      "main_story_hours": 22.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Fallout 4",
+      "year": 2015,
+      "main_story_hours": 28.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Fallout 76",
+      "year": 2018,
+      "main_story_hours": 37.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Fallout: New Vegas",
+      "year": 2010,
+      "main_story_hours": 27.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Far Cry 4",
+      "year": 2014,
+      "main_story_hours": 18.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Far Cry 5",
+      "year": 2018,
+      "main_story_hours": 18.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Far Cry 6",
+      "year": 2021,
+      "main_story_hours": 25.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Far Cry New Dawn",
+      "year": 2019,
+      "main_story_hours": 11.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Far Cry: Primal",
+      "year": 2016,
+      "main_story_hours": 15.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Fe",
+      "year": 2018,
+      "main_story_hours": 5.4,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Feeding Frenzy",
+      "year": 2004,
+      "main_story_hours": 1.9,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Feeding Frenzy 2: Shipwreck Showdown",
+      "year": 2006,
+      "main_story_hours": 2.6,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Fight Night Champion",
+      "year": 2011,
+      "main_story_hours": 4.6,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Final Fantasy III",
+      "year": 2021,
+      "main_story_hours": 16.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Final Fantasy IV",
+      "year": 2021,
+      "main_story_hours": 20.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Final Fantasy V",
+      "year": 2021,
+      "main_story_hours": 8.2,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Final Fantasy VI",
+      "year": 2022,
+      "main_story_hours": 33.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Final Fantasy VII Remake Intergrade",
+      "main_story_hours": 32,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Forever Ago",
+      "year": 2026,
+      "main_story_hours": 4.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Forza Horizon 5",
+      "year": 2021,
+      "main_story_hours": 21.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Forza Motorsport",
+      "year": 2023,
+      "main_story_hours": 36.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Full Throttle Remastered",
+      "year": 2017,
+      "main_story_hours": 4.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Fuzion Frenzy",
+      "year": 2001,
+      "main_story_hours": 2.5,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Gang Beasts",
+      "year": 2017,
+      "main_story_hours": 2.4,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Gears 5",
+      "year": 2019,
+      "main_story_hours": 11.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Gears of War",
+      "year": 2006,
+      "main_story_hours": 9.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Gears of War 2",
+      "year": 2008,
+      "main_story_hours": 10.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Gears of War 3",
+      "year": 2011,
+      "main_story_hours": 9.7,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Gears of War 4",
+      "year": 2016,
+      "main_story_hours": 9.1,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Gears of War: Judgment",
+      "year": 2013,
+      "main_story_hours": 7.1,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Gears of War: Ultimate Edition",
+      "year": 2015,
+      "main_story_hours": 9.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Gears Tactics",
+      "year": 2020,
+      "main_story_hours": 26.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Generation Zero",
+      "year": 2019,
+      "main_story_hours": 18.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Genshin Impact",
+      "year": 2020,
+      "main_story_hours": 74.0,
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours": 264.0,
+      "completionist_hours": 821.0
+    },
+    {
+      "name": "Ghostwire: Tokyo",
+      "year": 2022,
+      "main_story_hours": 11.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Goat Simulator 3",
+      "year": 2022,
+      "main_story_hours": 7.5,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "GoldenEye 007",
+      "year": 2023,
+      "main_story_hours": 7.8,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Grid Legends",
+      "year": 2022,
+      "main_story_hours": 6.2,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Grim Fandango Remastered",
+      "year": 2015,
+      "main_story_hours": 11.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Grounded",
+      "year": 2022,
+      "main_story_hours": 34.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Grounded 2",
+      "year": 2025,
+      "main_story_hours": 14.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Hades",
+      "year": 2020,
+      "main_story_hours": 24.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Hades II",
+      "year": 2025,
+      "main_story_hours": 32.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Halo 5: Guardians",
+      "year": 2015,
+      "main_story_hours": 8.1,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Halo Infinite",
+      "year": 2021,
+      "main_story_hours": 11.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Halo: Spartan Assault",
+      "year": 2013,
+      "main_story_hours": 4.1,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Halo: Spartan Strike",
+      "year": 2015,
+      "main_story_hours": 4.6,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Halo: The Master Chief Collection",
+      "year": 2014,
+      "main_story_hours": 43.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Halo Wars",
+      "year": 2009,
+      "main_story_hours": 9.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Halo Wars 2",
+      "year": 2017,
+      "main_story_hours": 8.1,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Heavy Weapon",
+      "year": 2007,
+      "main_story_hours": 2.4,
+      "main_story_hours_type": "catalog_time_unverified_category"
+    },
+    {
+      "name": "Hellblade: Senua's Sacrifice",
+      "year": 2017,
+      "main_story_hours": 7.5,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Hell is Us",
+      "year": 2025,
+      "main_story_hours": 22.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Herdling",
+      "year": 2025,
+      "main_story_hours": 3.4,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Hi-Fi Rush",
+      "year": 2023,
+      "main_story_hours": 11.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "High on Life",
+      "year": 2022,
+      "main_story_hours": 9.2,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "High on Life 2",
+      "year": 2026,
+      "main_story_hours": 12.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Hogwarts Legacy",
+      "year": 2023,
+      "main_story_hours": 27.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Hollow Knight",
+      "year": 2017,
+      "main_story_hours": 27.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Hollow Knight: Silksong",
+      "year": 2025,
+      "main_story_hours": 28,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "House Flipper",
+      "year": 2018,
+      "main_story_hours": 13.0,
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours": 28.0,
+      "completionist_hours": 49.0
+    },
+    {
+      "name": "Human: Fall Flat",
+      "year": 2016,
+      "main_story_hours": 6.3,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Hungry Shark World",
+      "year": 2015,
+      "main_story_hours": 8.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Immortals Fenyx Rising",
+      "year": 2020,
+      "main_story_hours": 25.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Indiana Jones and the Great Circle",
+      "year": 2024,
+      "main_story_hours": 16.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Indika",
+      "year": 2024,
+      "main_story_hours": 4.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Inkonbini: One Store. Many Stories",
+      "year": 2026,
+      "main_story_hours": 6.1,
+      "main_story_hours_type": "community_average"
+    },
+    {
+      "name": "Inscryption",
+      "year": 2021,
+      "main_story_hours": 13.0,
+      "main_story_hours_type": "community_average"
+    },
+    {
+      "name": "Inside",
+      "year": 2016,
+      "main_story_hours": 3.6,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Iron Brigade",
+      "year": 2011,
+      "main_story_hours": 6.4,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "It Takes Two",
+      "year": 2021,
+      "main_story_hours": 13.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Jetpac Refuelled",
+      "year": 2007,
+      "main_story_hours": 4.2,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Joy Ride Turbo",
+      "year": 2012,
+      "main_story_hours": 2.5,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Jurassic World Evolution 3",
+      "year": 2025,
+      "main_story_hours": 27.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Kabuto Park",
+      "year": 2025,
+      "main_story_hours": 2.2,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Kameo: Elements of Power",
+      "year": 2005,
+      "main_story_hours": 9.7,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Keeper",
+      "year": 2025,
+      "main_story_hours": 4.6,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Killer Instinct",
+      "year": 2013,
+      "main_story_hours": 2.4,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Killer Instinct 2 Classic",
+      "year": 2014,
+      "main_story_hours": 0.8,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Killer Instinct Classic",
+      "year": 2013,
+      "main_story_hours": 1.1,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Kingdom Come: Deliverance",
+      "year": 2018,
+      "main_story_hours": 43.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Kingdom Come: Deliverance II",
+      "year": 2025,
+      "main_story_hours": 56,
+      "main_story_hours_type": "community_average",
+      "main_plus_extras_hours": 101,
+      "completionist_hours": 147
+    },
+    {
+      "name": "Kingdom Two Crowns",
+      "year": 2018,
+      "main_story_hours": 21.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Lara Croft and the Temple of Osiris",
+      "year": 2014,
+      "main_story_hours": 5.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "LEGO Star Wars: The Skywalker Saga",
+      "year": 2022,
+      "main_story_hours": 19.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Like a Dragon: Infinite Wealth",
+      "year": 2024,
+      "main_story_hours": 57,
+      "main_story_hours_type": "community_average",
+      "main_plus_extras_hours": 84,
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours": 118,
+      "completionist_hours_type": "community_average"
+    },
+    {
+      "name": "Limbo",
+      "year": 2010,
+      "main_story_hours": 3.6,
+      "main_story_hours_type": "community_average"
+    },
+    {
+      "name": "Little Kitty, Big City",
+      "year": 2024,
+      "main_story_hours": 2.7,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Lost in Random",
+      "year": 2021,
+      "main_story_hours": 13.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Luna Abyss",
+      "year": 2026,
+      "main_story_hours": 7.8,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Madden NFL 25",
+      "year": 2024,
+      "main_story_hours": 26.0,
+      "main_story_hours_type": "catalog_time_unverified_category"
+    },
+    {
+      "name": "Mass Effect",
+      "year": 2007,
+      "main_story_hours": 17.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Mass Effect 2",
+      "year": 2010,
+      "main_story_hours": 25.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Mass Effect 3",
+      "year": 2012,
+      "main_story_hours": 25.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Mass Effect: Andromeda",
+      "year": 2017,
+      "main_story_hours": 18.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Mass Effect Legendary Edition",
+      "year": 2021,
+      "main_story_hours": 61.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Massive Chalice",
+      "year": 2015,
+      "main_story_hours": 16.0,
+      "main_story_hours_type": "community_average"
+    },
+    {
+      "name": "Max: The Curse of Brotherhood",
+      "year": 2013,
+      "main_story_hours": 6.3,
+      "main_story_hours_type": "community_average"
+    },
+    {
+      "name": "Medal of Honor: Airborne",
+      "year": 2007,
+      "main_story_hours": 5.5,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Minecraft Dungeons",
+      "year": 2020,
+      "main_story_hours": 5.7,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Minecraft: Legends",
+      "year": 2023,
+      "main_story_hours": 9.6,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Minishoot' Adventures",
+      "year": 2024,
+      "main_story_hours": 7.5,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Mirror's Edge",
+      "year": 2008,
+      "main_story_hours": 6.1,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Mirror's Edge Catalyst",
+      "year": 2016,
+      "main_story_hours": 8.4,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Mixtape",
+      "year": 2026,
+      "main_story_hours": 3.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Monopoly",
+      "year": 2024,
+      "main_story_hours": 2.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Monopoly Madness",
+      "year": 2021,
+      "main_story_hours": 5.8,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Monster Sanctuary",
+      "year": 2020,
+      "main_story_hours": 30.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Monster Train 2",
+      "year": 2025,
+      "main_story_hours": 5.7,
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours": 37.0,
+      "completionist_hours": 134.0
+    },
+    {
+      "name": "Moonlighter",
+      "year": 2018,
+      "main_story_hours": 14.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Mortal Kombat 1",
+      "year": 2023,
+      "main_story_hours": 7.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Mouthwashing",
+      "main_story_hours": 2.6,
+      "main_story_hours_display": "2 h 36 min",
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "My Friend Peppa Pig",
+      "year": 2021,
+      "main_story_hours": 1.1,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Need for Speed: Heat",
+      "year": 2019,
+      "main_story_hours": 14.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Need for Speed: Payback",
+      "year": 2017,
+      "main_story_hours": 19.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Need for Speed: Rivals",
+      "year": 2013,
+      "main_story_hours": 13.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Need for Speed: Unbound",
+      "year": 2022,
+      "main_story_hours": 23.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "NHL 94 Rewind",
+      "year": 2020,
+      "main_story_hours": 6.4,
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average"
+    },
+    {
+      "name": "No Man's Sky",
+      "year": 2016,
+      "main_story_hours": 32.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "OddBallers",
+      "year": 2023,
+      "main_story_hours": 8.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Ori and the Blind Forest: Definitive Edition",
+      "year": 2016,
+      "main_story_hours": 9.1,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Ori and the Will of the Wisps",
+      "year": 2020,
+      "main_story_hours": 12.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Overcooked! 2",
+      "year": 2018,
+      "main_story_hours": 7.1,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Palworld",
+      "year": 2026,
+      "main_story_hours": 65.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "PBA Pro Bowling 2026",
+      "year": 2025,
+      "main_story_hours": 9.9,
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average"
+    },
+    {
+      "name": "Peggle",
+      "year": 2007,
+      "main_story_hours": 4.1,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Pentiment",
+      "year": 2022,
+      "main_story_hours": 15.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Perfect Dark",
+      "year": 2010,
+      "main_story_hours": 8.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Perfect Dark Zero",
+      "year": 2005,
+      "main_story_hours": 8.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Persona 5 Royal",
+      "year": 2019,
+      "main_story_hours": 101,
+      "main_story_hours_type": "community_average",
+      "main_plus_extras_hours": 123,
+      "completionist_hours": 140
+    },
+    {
+      "name": "Phoenix Point",
+      "year": 2019,
+      "main_story_hours": 35.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Pillars of Eternity II: Deadfire",
+      "year": 2018,
+      "main_story_hours": 42.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Pit of Goblin",
+      "playtime_estimate_type": "small_sample_median",
+      "estimated_average_playtime_hours": 5
+    },
+    {
+      "name": "Planet Coaster 2",
+      "year": 2024,
+      "main_story_hours": 23.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Planet Crafter",
+      "year": 2024,
+      "main_story_hours": 37.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Plants vs. Zombies",
+      "year": 2009,
+      "main_story_hours": 8.2,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Plants vs. Zombies: Battle for Neighborville",
+      "year": 2019,
+      "main_story_hours": 5.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Plants vs. Zombies: Garden Warfare 2",
+      "year": 2016,
+      "main_story_hours": 8.4,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Plants vs. Zombies: Replanted",
+      "main_story_hours": 5.1,
+      "main_story_hours_display": "5 h 6 min",
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "PlateUp!",
+      "year": 2022,
+      "main_story_hours": 15.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Populous: The Beginning",
+      "year": 1998,
+      "main_story_hours": 24.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Prey",
+      "year": 2017,
+      "main_story_hours": 16.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Prince of Persia: The Lost Crown",
+      "year": 2024,
+      "main_story_hours": 17.0,
+      "main_story_hours_type": "community_average"
+    },
+    {
+      "name": "Psychonauts",
+      "year": 2005,
+      "main_story_hours": 12.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Psychonauts 2",
+      "year": 2021,
+      "main_story_hours": 15.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Quake II",
+      "year": 2023,
+      "main_story_hours": 7.1,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Quantum Break",
+      "year": 2016,
+      "main_story_hours": 10.0,
+      "main_story_hours_type": "community_average"
+    },
+    {
+      "name": "Rabbids: Party of Legends",
+      "year": 2021,
+      "main_story_hours": 5.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Rage",
+      "year": 2011,
+      "main_story_hours": 11.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Rainbow Six Siege",
+      "year": 2015,
+      "main_story_hours": 3.3,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Rayman Legends",
+      "year": 2013,
+      "main_story_hours": 10.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "ReCore",
+      "year": 2016,
+      "main_story_hours": 12.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Redfall",
+      "year": 2023,
+      "main_story_hours": 12.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Relic Hunters Legend",
+      "year": 2025,
+      "main_story_hours": 16.0,
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours": 29.0
+    },
+    {
+      "name": "Rematch",
+      "year": 2025,
+      "main_story_hours": 11.0,
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average"
+    },
+    {
+      "name": "Replaced",
+      "year": 2026,
+      "main_story_hours": 11.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Resident Evil 2",
+      "year": 2019,
+      "main_story_hours": 8.9,
+      "main_story_hours_type": "community_average"
+    },
+    {
+      "name": "Resident Evil 3",
+      "year": 2020,
+      "main_story_hours": 6.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Resident Evil 7: Biohazard",
+      "year": 2017,
+      "main_story_hours": 9,
+      "main_story_hours_type": "community_average",
+      "main_plus_extras_hours": 12,
+      "completionist_hours": 28
+    },
+    {
+      "name": "Riders Republic",
+      "year": 2021,
+      "main_story_hours": 15.0,
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average"
+    },
+    {
+      "name": "Roboquest",
+      "year": 2023,
+      "main_story_hours": 9.7,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "RuneScape: Dragonwilds",
+      "year": 2026,
+      "main_story_hours": 34.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Rush: A Disney Pixar Adventure",
+      "year": 2012,
+      "main_story_hours": 2.7,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Ryse: Son of Rome",
+      "year": 2013,
+      "main_story_hours": 6.4,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Scramble Knights Online",
+      "playtime_estimate_type": "developer_estimate_limited_scope",
+      "early_access_initial_content_hours": 5
+    },
+    {
+      "name": "ScreamRide",
+      "year": 2015,
+      "main_story_hours": 7.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Sea of Solitude",
+      "year": 2019,
+      "main_story_hours": 3.1,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Sea of Thieves",
+      "year": 2018,
+      "main_story_hours": 46.0,
+      "main_story_hours_type": "community_average"
+    },
+    {
+      "name": "Shape of Dreams",
+      "year": 2025,
+      "main_story_hours": 12.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "SimCity 3000 Unlimited",
+      "year": 2000,
+      "main_story_hours": 3.5,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Skate",
+      "year": 2007,
+      "main_story_hours": 11.0,
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average"
+    },
+    {
+      "name": "Skate 3",
+      "year": 2010,
+      "main_story_hours": 10.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Skull and Bones",
+      "year": 2024,
+      "main_story_hours": 27.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "SnowRunner",
+      "year": 2020,
+      "main_story_hours": 83.0,
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours": 153.0,
+      "completionist_hours": 243.0
+    },
+    {
+      "name": "Solarpunk",
+      "year": 2026,
+      "main_story_hours": 18.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "South Park: The Stick of Truth",
+      "year": 2014,
+      "main_story_hours": 11.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "SSX",
+      "year": 2012,
+      "main_story_hours": 8.0,
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average"
+    },
+    {
+      "name": "Stacking",
+      "year": 2011,
+      "main_story_hours": 4.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Stardew Valley",
+      "year": 2016,
+      "main_story_hours": 53.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Starfield",
+      "year": 2023,
+      "main_story_hours": 24.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Starlink: Battle for Atlas",
+      "year": 2018,
+      "main_story_hours": 15.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Star Wars Battlefront",
+      "year": 2015,
+      "main_story_hours": 7.5,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Star Wars Battlefront II",
+      "year": 2017,
+      "main_story_hours": 6.3,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Star Wars Jedi: Fallen Order",
+      "year": 2019,
+      "main_story_hours": 17.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Star Wars Jedi: Survivor",
+      "year": 2023,
+      "main_story_hours": 21.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Star Wars Outlaws",
+      "year": 2024,
+      "main_story_hours": 18.5,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "State of Decay 2",
+      "year": 2018,
+      "main_story_hours": 16.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Steep",
+      "year": 2016,
+      "main_story_hours": 12.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Sunset Overdrive",
+      "year": 2014,
+      "main_story_hours": 10.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "SuperHot: Mind Control Delete",
+      "year": 2020,
+      "main_story_hours": 7.2,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Super Lucky's Tale",
+      "year": 2017,
+      "main_story_hours": 6.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Super Mega Baseball 3",
+      "year": 2020,
+      "main_story_hours": 18.0,
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average"
+    },
+    {
+      "name": "Super Mega Baseball 4",
+      "year": 2023,
+      "main_story_hours": 12.0,
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average"
+    },
+    {
+      "name": "Tell Me Why",
+      "year": 2020,
+      "main_story_hours": 9.7,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Terraria",
+      "year": 2011,
+      "main_story_hours": 52.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Terrible Lizards",
+      "main_story_hours": 8.0,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "developer_range_midpoint"
+    },
+    {
+      "name": "The Bard's Tale IV: Director's Cut",
+      "year": 2019,
+      "main_story_hours": 44.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "The Bard's Tale Trilogy",
+      "year": 2018,
+      "main_story_hours": 29.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "The Cave",
+      "year": 2013,
+      "main_story_hours": 4.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "The Crew 2",
+      "year": 2018,
+      "main_story_hours": 22.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "The Crew: Motorfest",
+      "year": 2023,
+      "main_story_hours": 22.0,
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours": 37.0,
+      "completionist_hours": 44.0
+    },
+    {
+      "name": "The Elder Scrolls III: Morrowind",
+      "year": 2002,
+      "main_story_hours": 43.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "The Elder Scrolls IV: Oblivion",
+      "year": 2006,
+      "main_story_hours": 28.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "The Elder Scrolls IV: Oblivion Remastered",
+      "year": 2025,
+      "main_story_hours": 28.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "The Elder Scrolls Online",
+      "year": 2014,
+      "main_story_hours": 48.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "The Elder Scrolls V: Skyrim - Special Edition",
+      "year": 2016,
+      "main_story_hours": 26.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "The Evil Within",
+      "year": 2014,
+      "main_story_hours": 15.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "The Evil Within 2",
+      "year": 2017,
+      "main_story_hours": 15.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "The Gunk",
+      "year": 2021,
+      "main_story_hours": 4.7,
+      "main_story_hours_type": "community_average"
+    },
+    {
+      "name": "TheHunter: Call of the Wild",
+      "year": 2017,
+      "main_story_hours": 25.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "The Long Dark",
+      "year": 2017,
+      "main_story_hours": 23,
+      "main_story_hours_type": "community_average",
+      "main_plus_extras_hours": 55,
+      "completionist_hours": 248,
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average"
+    },
+    {
+      "name": "The Outer Worlds",
+      "year": 2019,
+      "main_story_hours": 13.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "The Outer Worlds 2",
+      "year": 2025,
+      "main_story_hours": 20.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "The Outer Worlds: Spacer's Choice Edition",
+      "year": 2023,
+      "main_story_hours": 18.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "The Rogue Prince of Persia",
+      "year": 2025,
+      "main_story_hours": 10.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "The Séance of Blake Manor",
+      "main_story_hours": 13.7,
+      "main_story_hours_display": "13 h 42 min",
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "The Sims 4",
+      "year": 2014,
+      "main_story_hours": 22.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "The Talos Principle II",
+      "year": 2023,
+      "main_story_hours": 20.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "The Thaumaturge",
+      "year": 2024,
+      "main_story_hours": 17.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "The Walking Dead: Season Two",
+      "year": 2013,
+      "main_story_hours": 9.1,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "The Walking Dead: The Complete First Season",
+      "year": 2012,
+      "main_story_hours": 13.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "The Walking Dead: The Final Season",
+      "year": 2018,
+      "main_story_hours": 9.9,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Tiny Bookshop",
+      "year": 2025,
+      "main_story_hours": 18.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Titanfall 2",
+      "year": 2016,
+      "main_story_hours": 6.1,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "To a T",
+      "year": 2025,
+      "main_story_hours": 5.6,
+      "main_story_hours_type": "community_average"
+    },
+    {
+      "name": "Tom Clancy's Ghost Recon: Wildlands",
+      "year": 2017,
+      "main_story_hours": 27.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Tom Clancy's Rainbow Six Extraction",
+      "year": 2022,
+      "main_story_hours": 14.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Tom Clancy's The Division",
+      "year": 2016,
+      "main_story_hours": 24.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Tony Hawk's Pro Skater 3+4",
+      "year": 2025,
+      "main_story_hours": 7.9,
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average"
+    },
+    {
+      "name": "Torment: Tides of Numenera",
+      "year": 2017,
+      "main_story_hours": 25.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Totally Accurate Battle Simulator",
+      "year": 2021,
+      "main_story_hours": 8.6,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Totally Reliable Delivery Service",
+      "year": 2020,
+      "main_story_hours": 3.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Towerborne",
+      "year": 2026,
+      "main_story_hours": 14.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Transference",
+      "year": 2018,
+      "main_story_hours": 1.5,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Trepang2",
+      "year": 2023,
+      "main_story_hours": 5.3,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Trials Fusion",
+      "year": 2014,
+      "main_story_hours": 6.8,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Trials of the Blood Dragon",
+      "year": 2016,
+      "main_story_hours": 3.2,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Trials Rising",
+      "year": 2019,
+      "main_story_hours": 18.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Tunic",
+      "year": 2022,
+      "main_story_hours": 12.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Undisputed",
+      "year": 2024,
+      "main_story_hours": 15.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Uno",
+      "year": 2016,
+      "main_story_hours": 4.6,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Unravel",
+      "year": 2016,
+      "main_story_hours": 6.2,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Unravel Two",
+      "year": 2018,
+      "main_story_hours": 5.1,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Valiant Hearts: The Great War",
+      "year": 2014,
+      "main_story_hours": 6.6,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Valor Mortis",
+      "year": 2026,
+      "main_story_hours": 18.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Vampire Crawlers: The Turbo Wildcard from Vampire Survivors",
+      "year": 2026,
+      "main_story_hours": 18.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Visions of Mana",
+      "year": 2024,
+      "main_story_hours": 30.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Viva Piñata",
+      "year": 2006,
+      "main_story_hours": 19.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Viva Piñata: Trouble in Paradise",
+      "year": 2008,
+      "main_story_hours": 31.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Warhammer 40,000: Darktide",
+      "year": 2022,
+      "main_story_hours": 27.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Warhammer: Vermintide 2",
+      "year": 2018,
+      "main_story_hours": 11.0,
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours": 28.0,
+      "completionist_hours": 123.0
+    },
+    {
+      "name": "Wartales",
+      "year": 2023,
+      "main_story_hours": 42.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Wasteland 2: Director's Cut",
+      "year": 2015,
+      "main_story_hours": 41.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Watch Dogs 2",
+      "year": 2016,
+      "main_story_hours": 19.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "We Happy Few",
+      "year": 2018,
+      "main_story_hours": 21.0,
+      "main_story_hours_type": "community_average"
+    },
+    {
+      "name": "Wheel World",
+      "year": 2025,
+      "main_story_hours": 4.7,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Wild Hearts",
+      "year": 2023,
+      "main_story_hours": 39.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Wobbly Life",
+      "year": 2025,
+      "main_story_hours": 14.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Wolfenstein II: The New Colossus",
+      "year": 2017,
+      "main_story_hours": 11.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Wolfenstein: The New Order",
+      "year": 2014,
+      "main_story_hours": 11.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Wolfenstein: The Old Blood",
+      "year": 2015,
+      "main_story_hours": 5.9,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Wolfenstein: Youngblood",
+      "year": 2019,
+      "main_story_hours": 9.2,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Wo Long: Fallen Dynasty",
+      "year": 2023,
+      "main_story_hours": 12,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "World War Z: Aftermath",
+      "year": 2021,
+      "main_story_hours": 10.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Wreckfest",
+      "year": 2018,
+      "main_story_hours": 18.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Wuchang: Fallen Feathers",
+      "year": 2025,
+      "main_story_hours": 30.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Zombi",
+      "year": 2015,
+      "main_story_hours": 12.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Zoo Tycoon: Ultimate Animal Collection",
+      "year": 2017,
+      "main_story_hours": 14.0,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Zuma",
+      "year": 2003,
+      "main_story_hours": 5.2,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Zuma's Revenge!",
+      "year": 2009,
+      "main_story_hours": 4.7,
+      "main_story_hours_type": "main_story"
+    },
+    {
+      "name": "Firefighting Simulator: Ignite",
+      "year": 2025,
+      "main_story_hours": 26,
+      "main_plus_extras_hours": 29,
+      "completionist_hours": 40,
+      "main_story_hours_type": "community_average"
+    },
+    {
+      "name": "A Plague Tale: Requiem",
+      "year": 2022,
+      "main_story_hours": 17,
+      "main_plus_extras_hours": 20,
+      "completionist_hours": 27,
+      "main_story_hours_type": "community_average"
+    },
+    {
+      "name": "Call of Duty: Modern Warfare",
+      "year": 2019,
+      "main_story_hours": 6,
+      "main_plus_extras_hours": 9,
+      "completionist_hours": 15,
+      "main_story_hours_type": "community_average"
+    },
+    {
+      "name": "BALL x PIT",
+      "year": 2025,
+      "main_story_hours": 19.5,
+      "main_plus_extras_hours": 25,
+      "completionist_hours": 36.5,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average"
+    },
+    {
+      "name": "John Carpenter's Toxic Commando",
+      "year": 2026,
+      "main_story_hours": 9,
+      "main_plus_extras_hours": 18,
+      "completionist_hours": 49,
+      "main_story_hours_type": "community_average"
+    },
+    {
+      "name": "EA Sports FC 25",
+      "year": 2024,
+      "main_plus_extras_hours": 140
+    },
+    {
+      "name": "Farming Simulator 25",
+      "year": 2024,
+      "completionist_hours": 477
+    },
+    {
+      "name": "Clair Obscur: Expedition 33",
+      "year": 2025,
+      "main_story_hours": 29.5,
+      "main_story_hours_type": "community_average",
+      "main_plus_extras_hours": 46.5,
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours": 69,
+      "completionist_hours_type": "community_average"
+    },
+    {
+      "name": "Donut County",
+      "year": 2018,
+      "main_story_hours": 2.0,
+      "main_plus_extras_hours": 2.0,
+      "completionist_hours": 2.5,
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average"
+    },
+    {
+      "name": "Peggle 2",
+      "year": 2013,
+      "main_story_hours": 5.0,
+      "main_plus_extras_hours": 12.0,
+      "completionist_hours": 38.0,
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average"
+    },
+    {
+      "name": "Trackmania Turbo",
+      "year": 2016,
+      "main_story_hours": 14.0,
+      "main_plus_extras_hours": 35.0,
+      "completionist_hours": 130.0,
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average"
+    },
+    {
+      "name": "SpongeBob SquarePants: The Patrick Star Game",
+      "year": 2024,
+      "main_story_hours": 3.5,
+      "main_plus_extras_hours": 5.0,
+      "completionist_hours": 8.0,
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average"
+    },
+    {
+      "name": "Medieval Dynasty",
+      "year": 2021,
+      "main_story_hours": 31.0,
+      "main_plus_extras_hours": 57.0,
+      "completionist_hours": 234.5,
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average"
+    },
+    {
+      "name": "Quake III Arena",
+      "year": 1999,
+      "main_story_hours": 5.0,
+      "main_plus_extras_hours": 9.0,
+      "completionist_hours": 17.5,
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average"
+    },
+    {
+      "name": "Halls of Torment",
+      "year": 2024,
+      "main_story_hours": 12.0,
+      "main_plus_extras_hours": 31.0,
+      "completionist_hours": 84.0,
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average"
+    },
+    {
+      "name": "Gears of War: E-Day",
+      "year": 2026,
+      "main_story_hours": 12.0,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "review_based_estimate"
+    },
+    {
+      "name": "Minecraft Dungeons II",
+      "year": 2026,
+      "main_story_hours": 9.0,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours": 13.0,
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours": 21.5,
+      "completionist_hours_type": "community_average"
+    },
+    {
+      "name": "Marvel Cosmic Invasion",
+      "year": 2025,
+      "main_story_hours": 3.5,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours": 5.5,
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours": 11.5,
+      "completionist_hours_type": "community_average"
+    },
+    {
+      "name": "Planet of Lana II: Children of the Leaf",
+      "year": 2026,
+      "main_story_hours": 6.0,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours": 6.5,
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours": 7.0,
+      "completionist_hours_type": "community_average"
+    },
+    {
+      "name": "Well Dweller",
+      "year": 2026,
+      "main_story_hours": 9.0,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours": 10.5,
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours": 12.0,
+      "completionist_hours_type": "community_average"
+    },
+    {
+      "name": "Ascend to Zero",
+      "year": 2026,
+      "main_story_hours": 13.0,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "developer_estimate"
+    },
+    {
+      "name": "Kernel Hearts",
+      "year": 2026,
+      "main_story_hours": 12.5,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "review_based_estimate"
+    },
+    {
+      "name": "Drop Duchy",
+      "year": 2025,
+      "main_story_hours": 4.5,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours": 16.0,
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours": 38.5,
+      "completionist_hours_type": "community_average"
+    },
+    {
+      "name": "Ninja Gaiden 4",
+      "year": 2025,
+      "main_story_hours": 11.5,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours": 16.5,
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours": 43.5,
+      "completionist_hours_type": "community_average"
+    },
+    {
+      "name": "The Settlers: New Allies",
+      "year": 2023,
+      "main_story_hours": 37.5,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours": 38.0,
+      "main_plus_extras_hours_type": "community_average"
+    },
+    {
+      "name": "Far Cry 3: Blood Dragon - Classic Edition",
+      "year": 2021,
+      "main_story_hours": 4.5,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours": 7.0,
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours": 8.5,
+      "completionist_hours_type": "community_average"
+    },
+    {
+      "name": "Tom Clancy's Ghost Recon: Breakpoint",
+      "year": 2019,
+      "main_story_hours": 23.5,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours": 55.0,
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours": 99.0,
+      "completionist_hours_type": "community_average"
+    },
+    {
+      "name": "Watch Dogs: Legion",
+      "year": 2020,
+      "main_story_hours": 18.0,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours": 33.0,
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours": 50.5,
+      "completionist_hours_type": "community_average"
+    },
+    {
+      "name": "Tales of Kenzera: Zau",
+      "year": 2024,
+      "main_story_hours": 7.5,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours": 10.0,
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours": 10.5,
+      "completionist_hours_type": "community_average"
+    },
+    {
+      "name": "Call of Duty: Black Ops 7",
+      "year": 2025,
+      "main_story_hours": 5.4,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average"
+    },
+    {
+      "name": "Death Howl",
+      "year": 2025,
+      "main_story_hours": 27.0,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average"
+    },
+    {
+      "name": "BioShock: Legacy Edition",
+      "year": 2016,
+      "main_story_hours": 12.0,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours": 15.5,
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours": 23.5,
+      "completionist_hours_type": "community_average"
+    },
+    {
+      "name": "BioShock 2: Legacy Edition",
+      "year": 2016,
+      "main_story_hours": 10.5,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours": 14.0,
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours": 23.5,
+      "completionist_hours_type": "community_average"
+    },
+    {
+      "name": "BioShock Infinite: Legacy Edition",
+      "year": 2016,
+      "main_story_hours": 11.5,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours": 16.0,
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours": 28.5,
+      "completionist_hours_type": "community_average"
+    },
+    {
+      "name": "Doki Doki Literature Club Plus!",
+      "year": 2021,
+      "main_story_hours": 4.5,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours": 8.0,
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours": 14.5,
+      "completionist_hours_type": "community_average"
+    },
+    {
+      "name": "Schedule I",
+      "year": 2025,
+      "main_story_hours": 18.0,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours": 38.0,
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours": 50.0,
+      "completionist_hours_type": "community_average"
+    },
+    {
+      "name": "There Are No Ghosts at the Grand",
+      "year": 2026,
+      "main_story_hours": "5-8",
+      "main_story_hours_type": "early_access_story",
+      "main_story_hours_estimate_type": "developer_early_access_estimate",
+      "early_access_initial_content_hours": "5-8"
+    },
+    {
+      "name": "The Precinct",
+      "year": 2025,
+      "main_story_hours": "6-8",
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "developer_estimate"
+    },
+    {
+      "name": "A Game About Digging A Hole Together",
+      "year": 2026,
+      "main_story_hours": "2-4",
+      "main_story_hours_type": "first_run",
+      "main_story_hours_estimate_type": "developer_estimate"
+    },
+    {
+      "name": "Motorslice",
+      "year": 2026,
+      "main_story_hours": "9-10",
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "developer_estimate"
+    },
+    {
+      "name": "PAW Patrol: Dino World",
+      "year": 2026,
+      "main_story_hours": "6-8",
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "developer_estimate"
+    },
+    {
+      "name": "Tanuki: Pon's Summer",
+      "year": 2026,
+      "main_story_hours": "12-15",
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "review_based_estimate"
+    },
+    {
+      "name": "Far Cry 3 Blood Dragon",
+      "main_story_hours": 4.5,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours": 7.0,
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours": 8.5,
+      "completionist_hours_type": "community_average"
+    },
+    {
+      "name": "DOOM Eternal: The Ancient Gods - Part One",
+      "year": 2020,
+      "main_story_hours": 5.0,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours": 6.5,
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours": 7.5,
+      "completionist_hours_type": "community_average",
+      "is_dlc": true
+    },
+    {
+      "name": "DOOM Eternal: The Ancient Gods - Part Two",
+      "year": 2021,
+      "main_story_hours": 4.0,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours": 4.0,
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours": 5.0,
+      "completionist_hours_type": "community_average",
+      "is_dlc": true
+    },
+    {
+      "name": "DOOM Eternal: The Ancient Gods - Part One (PC)",
+      "year": 2020,
+      "main_story_hours": 5.0,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours": 6.5,
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours": 7.5,
+      "completionist_hours_type": "community_average",
+      "is_dlc": true
+    },
+    {
+      "name": "DOOM Eternal: The Ancient Gods - Part Two (PC)",
+      "year": 2021,
+      "main_story_hours": 4.0,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours": 4.0,
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours": 5.0,
+      "completionist_hours_type": "community_average",
+      "is_dlc": true
+    }
+  ]
+}

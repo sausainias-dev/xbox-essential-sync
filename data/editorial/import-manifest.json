@@ -1,0 +1,159 @@
+{
+  "schema_version": 1,
+  "policy": "Import once; repository copies are authoritative afterwards.",
+  "assets": {
+    "xbox-catalogue-local-metadata.json": {
+      "sha256": "817ef1a09b4bf96f4717f38dc87926b3cc5e84057d08a2dc35b24aa802dc6e24",
+      "bytes": 1067278,
+      "origin": "original theme recovery ZIP"
+    },
+    "xbox-catalogue-playtime.json": {
+      "sha256": "81e0ffb8b206133458cdc86dce623bc54a33d9c2cc0edeab65eb06d9146f4655",
+      "bytes": 79781,
+      "origin": "original theme recovery ZIP"
+    },
+    "xbox-catalogue-fallback.json": {
+      "sha256": "badec8f43c3a1da0f3eb013b2e8455365edad8e29c4e704aa048cede182ea0a8",
+      "bytes": 1296610,
+      "origin": "original theme recovery ZIP"
+    },
+    "xbox-catalogue-added-dates.json": {
+      "sha256": "912e0ed6e685d14af63d1d1ea8badf147168382583a6863ce7a33a9b012f3dc4",
+      "bytes": 191022,
+      "origin": "original theme recovery ZIP"
+    },
+    "xbox-ea-play-verified-overlay.json": {
+      "sha256": "2e447fc96ad2419b5b8f28e98f7e1b33cc4f591ac6e1c018d8513fb37bee3554",
+      "bytes": 15666,
+      "origin": "original theme recovery ZIP"
+    },
+    "xbox-game-pass-ultimate-lt-catalog.json": {
+      "sha256": "ee7e7c910da6d18b793e63e0462d9696e5ef9eafb43f2766b3b18069cca01775",
+      "bytes": 1155826,
+      "origin": "original theme recovery ZIP"
+    },
+    "xbox-game-pass-ultimate-lt-descriptions.json": {
+      "sha256": "36f95aafbc6067411806cb11500ae3c247dccdb7232714d1a65221ba2cea946d",
+      "bytes": 331928,
+      "origin": "original theme recovery ZIP"
+    },
+    "xbox-game-pass-ultimate-en-descriptions.json": {
+      "sha256": "d72326ada679deeeda67947165400681759a307357c4fe07c9a5c402f9fab114",
+      "bytes": 269951,
+      "origin": "original theme recovery ZIP"
+    },
+    "xbox-game-pass-ultimate-de-descriptions.json": {
+      "sha256": "b36649c9f5c0d56e7640920b83f8a0b3c6e6877f29fc6b22f01dd6371a743953",
+      "bytes": 360958,
+      "origin": "original theme recovery ZIP"
+    },
+    "xbox-game-pass-ultimate-fr-descriptions.json": {
+      "sha256": "bbb686d6b00cd0a9ea6dd64f078ca7cacc4763eb741110be8aec7a629ac0f701",
+      "bytes": 328512,
+      "origin": "original theme recovery ZIP"
+    },
+    "xbox-game-pass-ultimate-es-descriptions.json": {
+      "sha256": "8230db2cb9a289bfa0ce6cb8f43b2e748f9265200cd7634489ec9e1099674d03",
+      "bytes": 558570,
+      "origin": "original theme recovery ZIP"
+    },
+    "xbox-game-pass-ultimate-pl-descriptions.json": {
+      "sha256": "00cb0b549400f16a9d78a74c62ee44d05906e75d7c440e992536a1ed2f986552",
+      "bytes": 124,
+      "origin": "original theme recovery ZIP"
+    },
+    "xbox-game-pass-ultimate-it-descriptions.json": {
+      "sha256": "bb4374f9008944d6e168677cb457fd840681baeaa6190d07802cea484c7e867d",
+      "bytes": 124,
+      "origin": "original theme recovery ZIP"
+    },
+    "xbox-game-pass-ultimate-nl-descriptions.json": {
+      "sha256": "33c2f2349e3d6756caa6e233ef89d4a8398ca73dba4df5a208e00a187bb5e86f",
+      "bytes": 124,
+      "origin": "original theme recovery ZIP"
+    },
+    "xbox-game-pass-ultimate-pt-descriptions.json": {
+      "sha256": "54ea897ef1256b5a0219321d98b87b361273e3f90e4ec80d91877760c2f3b2c8",
+      "bytes": 124,
+      "origin": "original theme recovery ZIP"
+    },
+    "xbox-game-pass-ultimate-de-descriptions.js": {
+      "sha256": "1875f1233d781f03b9e45f29ba2ff27dd65c35395a769dfe2d456ce4916092d2",
+      "bytes": 347346,
+      "origin": "original theme recovery ZIP"
+    },
+    "xbox-game-pass-ultimate-es-descriptions.js": {
+      "sha256": "09d70c23afab99ddf2aa68ff4cf9c24041aaf888aebed651fee9f3a380e4f08e",
+      "bytes": 544863,
+      "origin": "original theme recovery ZIP"
+    },
+    "xbox-game-pass-ultimate-fr-descriptions.js": {
+      "sha256": "e67fb26ba754e160ab41c35be1a897464fabb01f02ca3cc09b7b9b2c6dccbdf7",
+      "bytes": 314824,
+      "origin": "original theme recovery ZIP"
+    },
+    "upcoming-game-pass-games-lt-descriptions.json": {
+      "sha256": "f5948589a1e4b32545796ae0573943d03963a865f48443f986b639d48f8c5cec",
+      "bytes": 64706,
+      "origin": "original theme recovery ZIP"
+    },
+    "upcoming-translations-en.json": {
+      "sha256": "8364aba50a1ed6b97d73dfe274e50737be9ad24de148e7ddb95c905b1fbfb480",
+      "bytes": 1677,
+      "origin": "original theme recovery ZIP"
+    },
+    "upcoming-translations-de.json": {
+      "sha256": "95d4342673f91c9163c63f2042a0f9a6a50ada8e0a9912027fd005cd6a8eed93",
+      "bytes": 100121,
+      "origin": "original theme recovery ZIP"
+    },
+    "upcoming-translations-fr.json": {
+      "sha256": "9d7e56dbadd22257aa2de909dcf43a87c0aaea568959058d28773da34270f181",
+      "bytes": 83166,
+      "origin": "original theme recovery ZIP"
+    },
+    "upcoming-translations-es.json": {
+      "sha256": "754b9bd7009c70d34dbfb3d634472da77381762f8506e5835a5fd699c0ddd617",
+      "bytes": 71885,
+      "origin": "original theme recovery ZIP"
+    }
+  },
+  "dlc_recovery": {
+    "source": "SellAuth recovered local metadata and playtime",
+    "explicit_dlc_rows_imported": 6,
+    "policy": "Only explicit is_dlc=true flags are classified; no parent-game relationship is fabricated."
+  },
+  "locales": {
+    "imported": [
+      "de.json",
+      "en.json",
+      "lt.json"
+    ],
+    "retained_existing": [],
+    "files": {
+      "de.json": {
+        "sha256": "78e4506cfa2705413baf94995120e7ae915d649267d856f3222838a605772673",
+        "bytes": 44629,
+        "keys": 626,
+        "origin": "original theme recovery ZIP"
+      },
+      "en.json": {
+        "sha256": "fdbaf9177a5d4df220632b4036c93d2fee2e4c47be08280f89a0d2013e70dac1",
+        "bytes": 25644,
+        "keys": 344,
+        "origin": "original theme recovery ZIP"
+      },
+      "lt.json": {
+        "sha256": "87f411301acca0ff148851e09d1f04fb92956a71bb2c12cc8afb7ad90c3155e3",
+        "bytes": 44236,
+        "keys": 626,
+        "origin": "original theme recovery ZIP"
+      }
+    }
+  },
+  "missing_optional_assets": [
+    "xbox-catalogue-data-contract.json",
+    "xbox-catalogue-dlc-index.json",
+    "xbox-catalogue-local-data-manifest.json"
+  ]
+}

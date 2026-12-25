@@ -15,22 +15,97 @@
       "base_game_name": null,
       "requires_base_game": null,
       "standalone_expansion": true,
-      "aliases": ["Dishonored: Death of the Outsider"],
-      "platforms": ["PC", "Xbox"],
+      "aliases": [
+        "Dishonored: Death of the Outsider"
+      ],
+      "platforms": [
+        "PC",
+        "Xbox"
+      ],
       "playtime": {
         "main_story_hours": 6.5,
         "main_story_hours_type": "main_story",
         "main_plus_extras_hours": 11.5,
         "completionist_hours": 18.0,
-        "completionist_hours_type": "community_average"
+        "completionist_hours_type": "community_average",
+        "main_story_hours_estimate_type": "hltb_main_story_average",
+        "main_plus_extras_hours_type": "community_average"
       },
       "sources": [
-        {"file": "xbox-catalogue-local-metadata.json", "row": 276},
-        {"file": "xbox-catalogue-local-metadata.json", "row": 877},
-        {"file": "xbox-catalogue-playtime.json", "row": 122},
-        {"file": "xbox-catalogue-fallback.json", "row": 298},
-        {"file": "xbox-game-pass-ultimate-lt-catalog.json", "row": 210}
-      ]
+        {
+          "file": "xbox-catalogue-local-metadata.json",
+          "row": 276
+        },
+        {
+          "file": "xbox-catalogue-local-metadata.json",
+          "row": 877
+        },
+        {
+          "file": "xbox-catalogue-playtime.json",
+          "row": 122
+        },
+        {
+          "file": "xbox-catalogue-fallback.json",
+          "row": 298
+        },
+        {
+          "file": "xbox-game-pass-ultimate-lt-catalog.json",
+          "row": 210
+        },
+        {
+          "file": "xbox-catalogue-local-metadata.json",
+          "row": 276,
+          "kind": "explicit_dlc_metadata"
+        },
+        {
+          "file": "xbox-catalogue-playtime.json",
+          "row": 122,
+          "kind": "explicit_dlc_playtime"
+        },
+        {
+          "file": "xbox-catalogue-local-metadata.json",
+          "row": 877,
+          "kind": "explicit_dlc_metadata"
+        }
+      ],
+      "local_data": {
+        "name": "Dishonored: Death of the Outsider",
+        "year": 2017,
+        "url": "https://gamescriptions.com/game/37030",
+        "plans": [
+          "pc",
+          "premium",
+          "ultimate"
+        ],
+        "main_story_hours": 6.5,
+        "main_story_hours_type": "main_story",
+        "plan_added_dates": {
+          "ultimate": "2021-06-13",
+          "pc": "2021-06-13"
+        },
+        "plan_added_date_years": {
+          "ultimate": 2021,
+          "pc": 2021
+        },
+        "plan_added_date_sources": {
+          "ultimate": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/",
+          "pc": "https://thedigitalplaylab.com/subscriptions/xbox-game-pass/"
+        },
+        "plan_added_date_precision": {
+          "ultimate": "day",
+          "pc": "day"
+        },
+        "plan_added_date_notes": {
+          "ultimate": "Xbox One Console and PC rows: 13 Jun 2021.",
+          "pc": "Xbox One Console and PC rows: 13 Jun 2021."
+        },
+        "main_story_hours_estimate_type": "hltb_main_story_average",
+        "is_dlc": true,
+        "main_plus_extras_hours": 11.5,
+        "main_plus_extras_hours_type": "community_average",
+        "completionist_hours": 18.0,
+        "completionist_hours_type": "community_average"
+      }
     },
     {
       "canonical_content_id": "dlc:doom-eternal-the-ancient-gods-part-one-2020",
@@ -47,20 +122,63 @@
         "DOOM Eternal: The Ancient Gods - Part One",
         "DOOM Eternal: The Ancient Gods - Part One (PC)"
       ],
-      "platforms": ["PC"],
+      "platforms": [
+        "PC"
+      ],
       "playtime": {
         "main_story_hours": 5.0,
         "main_story_hours_type": "main_story",
         "main_plus_extras_hours": 6.5,
         "completionist_hours": 7.5,
-        "completionist_hours_type": "community_average"
+        "completionist_hours_type": "community_average",
+        "main_story_hours_estimate_type": "hltb_main_story_average",
+        "main_plus_extras_hours_type": "community_average"
       },
       "sources": [
-        {"file": "xbox-catalogue-local-metadata.json", "row": 1388},
-        {"file": "xbox-catalogue-local-metadata.json", "row": 1390},
-        {"file": "xbox-catalogue-playtime.json", "row": 464},
-        {"file": "xbox-catalogue-playtime.json", "row": 466}
-      ]
+        {
+          "file": "xbox-catalogue-local-metadata.json",
+          "row": 1388
+        },
+        {
+          "file": "xbox-catalogue-local-metadata.json",
+          "row": 1390
+        },
+        {
+          "file": "xbox-catalogue-playtime.json",
+          "row": 464
+        },
+        {
+          "file": "xbox-catalogue-playtime.json",
+          "row": 466
+        },
+        {
+          "file": "xbox-catalogue-local-metadata.json",
+          "row": 1388,
+          "kind": "explicit_dlc_metadata"
+        },
+        {
+          "file": "xbox-catalogue-playtime.json",
+          "row": 464,
+          "kind": "explicit_dlc_playtime"
+        },
+        {
+          "file": "xbox-catalogue-local-metadata.json",
+          "row": 1390,
+          "kind": "explicit_dlc_metadata"
+        }
+      ],
+      "local_data": {
+        "name": "DOOM Eternal: The Ancient Gods - Part One",
+        "year": 2020,
+        "main_story_hours": 5.0,
+        "main_story_hours_type": "main_story",
+        "main_story_hours_estimate_type": "hltb_main_story_average",
+        "main_plus_extras_hours": 6.5,
+        "main_plus_extras_hours_type": "community_average",
+        "completionist_hours": 7.5,
+        "completionist_hours_type": "community_average",
+        "is_dlc": true
+      }
     },
     {
       "canonical_content_id": "dlc:doom-eternal-the-ancient-gods-part-two-2021",
@@ -77,20 +195,68 @@
         "DOOM Eternal: The Ancient Gods - Part Two",
         "DOOM Eternal: The Ancient Gods - Part Two (PC)"
       ],
-      "platforms": ["PC"],
+      "platforms": [
+        "PC"
+      ],
       "playtime": {
         "main_story_hours": 4.0,
         "main_story_hours_type": "main_story",
         "main_plus_extras_hours": 4.0,
         "completionist_hours": 5.0,
-        "completionist_hours_type": "community_average"
+        "completionist_hours_type": "community_average",
+        "main_story_hours_estimate_type": "hltb_main_story_average",
+        "main_plus_extras_hours_type": "community_average"
       },
       "sources": [
-        {"file": "xbox-catalogue-local-metadata.json", "row": 1389},
-        {"file": "xbox-catalogue-local-metadata.json", "row": 1391},
-        {"file": "xbox-catalogue-playtime.json", "row": 465},
-        {"file": "xbox-catalogue-playtime.json", "row": 467}
-      ]
+        {
+          "file": "xbox-catalogue-local-metadata.json",
+          "row": 1389
+        },
+        {
+          "file": "xbox-catalogue-local-metadata.json",
+          "row": 1391
+        },
+        {
+          "file": "xbox-catalogue-playtime.json",
+          "row": 465
+        },
+        {
+          "file": "xbox-catalogue-playtime.json",
+          "row": 467
+        },
+        {
+          "file": "xbox-catalogue-local-metadata.json",
+          "row": 1389,
+          "kind": "explicit_dlc_metadata"
+        },
+        {
+          "file": "xbox-catalogue-playtime.json",
+          "row": 465,
+          "kind": "explicit_dlc_playtime"
+        },
+        {
+          "file": "xbox-catalogue-local-metadata.json",
+          "row": 1391,
+          "kind": "explicit_dlc_metadata"
+        }
+      ],
+      "local_data": {
+        "name": "DOOM Eternal: The Ancient Gods - Part Two",
+        "year": 2021,
+        "main_story_hours": 4.0,
+        "main_story_hours_type": "main_story",
+        "main_story_hours_estimate_type": "hltb_main_story_average",
+        "main_plus_extras_hours": 4.0,
+        "main_plus_extras_hours_type": "community_average",
+        "completionist_hours": 5.0,
+        "completionist_hours_type": "community_average",
+        "is_dlc": true
+      }
     }
-  ]
+  ],
+  "recovery": {
+    "source": "SellAuth recovered local metadata and playtime",
+    "explicit_dlc_rows_imported": 6,
+    "policy": "Only explicit is_dlc=true flags are classified; no parent-game relationship is fabricated."
+  }
 }
