@@ -121,8 +121,15 @@ jobs:
         env:
           SELLAUTH_THEME_ID: 257033
 
-      - name: Fetch Microsoft facts and merge into persistent local database
-        run: python microsoft_sync.py
+      - name: Fetch and validate Microsoft facts without writes on pull requests
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [ "${{ github.event_name }}" = "pull_request" ]; then
+            python microsoft_sync.py --check
+          else
+            python microsoft_sync.py
+          fi
 
       - name: Validate code, local data and synchronization rules
         run: |
