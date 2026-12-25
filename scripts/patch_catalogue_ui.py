@@ -404,6 +404,19 @@ def patch_core(source: str) -> str:
   root.addEventListener('error', event => {
     const image = event.target;
     if (!image || image.tagName !== 'IMG') return;
+    const cardTile = image.closest('.sa-xbox-card-media-thumb');
+    if (cardTile) {
+      // Keep the video play tile when its preview image fails; remove only
+      // the broken still-image tile so the card never shows an empty box.
+      if (cardTile.classList.contains('sa-xbox-card-media-thumb--video')) {
+        image.remove();
+      } else {
+        const cardMedia = cardTile.closest('.sa-xbox-card-media');
+        cardTile.remove();
+        if (cardMedia && !cardMedia.querySelector('.sa-xbox-card-media-thumb')) cardMedia.remove();
+      }
+      return;
+    }
     const tile = image.closest('.sa-xbox-media-gallery-item');
     if (!tile) return;
     const gallery = tile.closest('.sa-xbox-media-gallery');
