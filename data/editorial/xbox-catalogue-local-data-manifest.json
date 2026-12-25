@@ -4,24 +4,23 @@
   "generated_at": "2026-12-25",
   "ownership": {
     "microsoft": [
-      "product_id",
-      "source_product_ids",
-      "current plans",
-      "new/leaving plan flags",
-      "official plan dates"
+      "identity, Store Product IDs, names and URLs",
+      "descriptions, release date/year, developer and publisher",
+      "cover/hero/titled hero, screenshots and trailers",
+      "platforms, genres, approximate size and original content rating",
+      "current Game Pass plan membership and official dates"
     ],
     "local": [
-      "editorial descriptions",
-      "translations",
-      "playtime estimates",
-      "DLC classification and relationships",
-      "community data",
-      "local notes",
-      "manual SEO fields",
-      "curated artwork"
-    ]
+      "playtime estimates in xbox-catalogue-playtime.json",
+      "translations in language-specific description JSON files",
+      "community fields, modes/style, editorial notes and SEO in xbox-catalogue-local-metadata.json",
+      "curated DLC metadata and any separately reviewed product-ID relationship in xbox-catalogue-dlc-index.json"
+    ],
+    "dlc_inclusion": "Microsoft ProductType=Durable + current core Game Pass plan SIGL membership. Local index rows cannot make DLC active.",
+    "relationships": "Only explicit, product-ID-based Microsoft relationships verified as ProductType=Game. Unresolved parent links remain null; no title guessing.",
+    "legacy_shared_overlay": "manual-game-enrichment.json is frozen after a one-time migration recorded in manual-enrichment-migration-manifest.json; it is not read during normal sync."
   },
-  "deletion_policy": "Never hard-delete local game, DLC, translation, playtime or editorial records because one Microsoft snapshot omits them.",
+  "deletion_policy": "Never hard-delete local game/DLC/translation/playtime/editorial records on a single snapshot; mark availability separately.",
   "migration_baselines": {
     "xbox-catalogue-local-metadata.json": 1392,
     "xbox-catalogue-playtime.json": 468,

@@ -29,6 +29,12 @@ PATCH_CLI = load_script("patch_sellauth_cli_test", "patch_sellauth_cli.py")
 class SellAuthPublisherTests(unittest.TestCase):
     def make_core(self):
         return """const endpoint = 'https://raw.githubusercontent.com/sausainias-dev/xbox-essential-sync/main/xbox-essential.json?v=old';
+  // jsDelivr serves the exact same repository file.
+  const endpointMirror = 'https://cdn.jsdelivr.net/gh/sausainias-dev/xbox-essential-sync@main/xbox-essential.json?v=old';
+  const catalogueDeliveryEndpoints = [
+    { url: endpoint, label: 'microsoft-live' },
+    { url: endpointMirror, label: 'microsoft-cdn-mirror' }
+  ];
   const addedDatesPromise = requestJson(
     'https://sausainias-dev.github.io/xbox-essential-sync/xbox-essential-added-dates.json?v=old',
     { cache: 'no-cache' },
@@ -90,6 +96,9 @@ class SellAuthPublisherTests(unittest.TestCase):
             result = path.read_text(encoding="utf-8")
             self.assertNotIn("raw.githubusercontent.com", result)
             self.assertNotIn("sausainias-dev.github.io", result)
+            self.assertNotIn("cdn.jsdelivr.net/gh/sausainias-dev/xbox-essential-sync", result)
+            self.assertNotIn("endpointMirror", result)
+            self.assertIn("sellauth-theme-asset", result)
             self.assertIn("new URL('xbox-essential.json'", result)
             self.assertIn("new URL('xbox-catalogue-added-dates.json'", result)
 
@@ -97,13 +106,113 @@ class SellAuthPublisherTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as temp:
             path = Path(temp) / "custom.js"
             path.write_text(
-                "const endpoint = 'https://raw.githubusercontent.com/sausainias-dev/xbox-essential-sync/main/xbox-essential.json?v=old';",
+                "const endpoint = 'https://raw.githubusercontent.com/sausainias-dev/xbox-essential-sync/main/xbox-essential.json?v=old';\n"
+                "const endpointMirror = 'https://cdn.jsdelivr.net/gh/sausainias-dev/xbox-essential-sync@main/xbox-essential.json?v=old';\n"
+                "for (const delivery of [endpoint, endpointMirror]) { fetch(delivery); }",
                 encoding="utf-8",
             )
             PREPARE.patch_custom_js(path)
             result = path.read_text(encoding="utf-8")
             self.assertNotIn("raw.githubusercontent.com", result)
+            self.assertNotIn("cdn.jsdelivr.net/gh/sausainias-dev/xbox-essential-sync", result)
+            self.assertNotIn("endpointMirror", result)
+            self.assertIn("for (const delivery of [endpoint])", result)
             self.assertIn("new URL('xbox-essential.json', window.subliAssetBase", result)
+
+
+    def test_patch_dlc_catalogue_connects_separate_feed_filter_and_parent_game_modal(self):
+        core = """    const list = Array.isArray(data.games) ? data.games : null;
+    if (!list || !list.length || list.some(game => !game || !String(game.name || '').trim() || !Array.isArray(game.plans))) return false;
+  let games = [];
+  let planGames = [];
+  let uniquePlanGames = [];
+  const platformScopedPlanGames = () => {
+    const selected = platformFilter ? platformFilter.value : 'all';
+    return uniquePlanGames.filter(game => platformMatches(game, selected));
+  };
+      const count = option.value === 'all'
+        ? uniquePlanGames.length
+        : uniquePlanGames.filter(game => platformMatches(game, option.value)).length;
+  const uniqueGamesByIdentity = items => {
+    const seen = new Set();
+    return items.filter(game => {
+      const key = gameIdentity(game);
+      if (!key || key === '|') return true;
+      if (seen.has(key)) return false;
+      seen.add(key);
+      return true;
+    });
+  };
+      games = Array.isArray(data) ? data : (data.games || []);
+      root.dataset.catalogueMembershipSource = 'microsoft-live-only';
+      planGames = games.filter(inPlan);
+      uniquePlanGames = uniqueGamesByIdentity(planGames);
+    let output = uniquePlanGames.filter(game => {
+    const planTotal = uniquePlanGames.length;
+    root.querySelectorAll('[data-xbox-filter]').forEach(b =>
+      b.classList.toggle('is-active', b.dataset.xboxFilter === value)
+    );
+    render();
+    root.querySelector('[data-xbox-genre="all"]')?.classList.add('is-active');
+    genreList?.querySelectorAll('[data-xbox-genre]')?.forEach(button => button.classList.remove('is-active'));
+    visible = 24;
+      let game = games.find(item => item.url === open.dataset.xboxOpen || item.name === open.dataset.xboxOpen);
+    const localizedDetailLabels = {
+      de:{'Main story':'Hauptgeschichte','Campaign chapters':'Kampagnenkapitel','Genres':'Genres','Game modes':'Spielmodi','Game style':'Spielstil','Developer':'Entwickler','Publisher':'Publisher','Platforms':'Plattformen','Available on':'Verfügbar in','Added':'Hinzugefügt','Leaves':'Wird entfernt','Content type':'Inhaltstyp'},
+      fr:{'Main story':'Histoire principale','Campaign chapters':'Chapitres de campagne','Genres':'Genres','Game modes':'Modes de jeu','Game style':'Style de jeu','Developer':'Développeur','Publisher':'Éditeur','Platforms':'Plateformes','Available on':'Disponible avec','Added':'Ajouté','Leaves':'Retiré','Content type':'Type de contenu'},
+      es:{'Main story':'Historia principal','Campaign chapters':'Capítulos de campaña','Genres':'Géneros','Game modes':'Modos de juego','Game style':'Estilo de jeu','Developer':'Desarrollador','Publisher':'Editor','Platforms':'Plataformas','Available on':'Disponible en','Added':'Añadido','Leaves':'Se retira','Content type':'Tipo de contenido'}
+    };
+    details.innerHTML =
+      (isDlcGame(game) ? detailRow(label('Content type','Turinio tipas'), 'DLC') : '') +
+      detailRow(label('Genres','Žanrai'), genresOf(game).map(displayGenre)) +
+      detailRow(label('Game modes','Žaidimo režimai'), modesOf(game)) +
+      'main_story_hours','main_story_hours_display','main_story_hours_type',
+      'main_story_hours_estimate_type','playtime_estimate_type','is_dlc',
+      'estimated_playtime_min_hours','estimated_playtime_max_hours',
+      'estimated_average_playtime_hours','early_access_initial_content_hours',
+      'main_plus_extras_hours','main_plus_extras_hours_type','main_plus_extras_hours_estimate_type',
+      'completionist_hours','completionist_hours_type','completionist_hours_estimate_type',
+      'cover_url','description','description_en'
+          'main_plus_extras_hours','main_plus_extras_hours_type',
+          'completionist_hours','completionist_hours_type','estimated_playtime_min_hours',
+          'estimated_playtime_max_hours','estimated_average_playtime_hours','is_dlc'
+  function setFilter(value) {
+    filter = value;
+    visible = 24;
+    root.querySelectorAll('[data-xbox-filter]').forEach(b =>
+      b.classList.toggle('is-active', b.dataset.xboxFilter === value)
+    );
+    render();
+  }
+  function resetCatalogFilters() {
+    search.value = '';
+    genre = 'all';
+    filter = 'all';
+    if (durationFilter) durationFilter.value = 'all';
+    if (platformFilter) platformFilter.value = 'all';
+    root.querySelectorAll('[data-xbox-filter]').forEach(button =>
+      button.classList.toggle('is-active', button.dataset.xboxFilter === 'all')
+    );
+    root.querySelector('[data-xbox-genre="all"]')?.classList.add('is-active');
+    genreList?.querySelectorAll('[data-xbox-genre]')?.forEach(button => button.classList.remove('is-active'));
+    visible = 24;
+  }
+"""
+        with tempfile.TemporaryDirectory() as temp:
+            path = Path(temp) / "xbox-catalogue-core.js"
+            path.write_text(core, encoding="utf-8")
+            PREPARE.patch_dlc_catalogue(path)
+            result = path.read_text(encoding="utf-8")
+            self.assertIn("uniquePlanDlcGames = uniqueDlcGamesByProductId(dlcGames.filter(inPlan))", result)
+            self.assertIn("filter === 'dlc' ? uniquePlanDlcGames : uniquePlanGames", result)
+            self.assertIn("dlcGames.find(item => item.url === open.dataset.xboxOpen", result)
+            self.assertIn("baseGameMarkup +", result)
+            self.assertIn("Pagrindinis žaidimas", result)
+            self.assertIn("configurePlatformControls();", result)
+            self.assertIn("configureDurationControls();", result)
+            self.assertIn("renderGenres();", result)
+            self.assertNotIn("'cover_url','description','description_en'", result)
+            self.assertNotIn("'playtime_estimate_type','is_dlc'", result)
 
     def test_nunjucks_feed_attributes_are_local_assets(self):
         with tempfile.TemporaryDirectory() as temp:
@@ -231,7 +340,7 @@ class SellAuthPublisherTests(unittest.TestCase):
 
             with patch.object(PREPARE, "ROOT", root), patch.object(
                 sys, "argv", ["prepare_sellauth_theme.py", "--theme-dir", str(theme)]
-            ), contextlib.redirect_stdout(io.StringIO()):
+            ), patch.object(PREPARE, "patch_dlc_catalogue"), contextlib.redirect_stdout(io.StringIO()):
                 PREPARE.main()
 
             self.assertTrue((assets / "keep-existing.css").is_file())

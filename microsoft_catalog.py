@@ -15,6 +15,8 @@ import unicodedata
 
 import requests
 
+from microsoft_dlc import build_gamepass_dlc, referenced_parent_product_ids
+
 SIGL_URL = "https://catalog.gamepass.com/sigls/v3"
 PRODUCTS_URL = "https://catalog.gamepass.com/products"
 HYDRATION_REMOTE = "RemoteHighSapphire0"
@@ -527,12 +529,27 @@ class MicrosoftCatalog:
         data = _json_response(response, f"SIGL {sigl_id}/{platform}/{plan}")
         if not isinstance(data, list):
             raise MicrosoftCatalogError(f"SIGL {sigl_id}: expected a JSON array")
-        ids = list(dict.fromkeys(
-            entry["id"].strip() for entry in data
-            if isinstance(entry, dict)
-            and isinstance(entry.get("id"), str)
-            and entry["id"].strip()
-        ))
+        parsed_ids = []
+        for position, entry in enumerate(data):
+            if isinstance(entry, str):
+                product_id = entry
+            elif isinstance(entry, dict):
+                # v3 may return objects with an id; older/public SIGL responses
+                # return a compact JSON array of product ID strings.
+                product_id = entry.get("id")
+                if product_id is None:
+                    continue
+            else:
+                raise MicrosoftCatalogError(
+                    f"SIGL {sigl_id}: invalid product entry at position {position} "
+                    f"({type(entry).__name__})"
+                )
+            if not isinstance(product_id, str) or not product_id.strip():
+                raise MicrosoftCatalogError(
+                    f"SIGL {sigl_id}: invalid product ID at position {position}"
+                )
+            parsed_ids.append(product_id.strip().upper())
+        ids = list(dict.fromkeys(parsed_ids))
         if not ids and not allow_empty:
             raise MicrosoftCatalogError(f"SIGL {sigl_id}/{platform}/{plan} returned no product IDs")
         return ids
@@ -607,6 +624,8 @@ class MicrosoftCatalog:
             "ContentRating", "ApproximateSizeInBytes", "ConsoleComingSoonDate",
             "AllowedPlatforms", "XboxConsoleGenCompatible", "XboxTitleId",
             "ImageTile", "ImagePoster", "ImageHero", "ImageTitledHero",
+            "Image_Hero", "Image_TitledHero", "ParentProductId",
+            "ProductRelationships", "Relationships", "RelatedProducts",
         )
         merged: dict[str, dict[str, Any]] = {}
         for product_id in ids:
@@ -634,6 +653,19 @@ class MicrosoftCatalog:
                                 values.append(item)
                 if values:
                     product[field] = values
+
+            # Media arrays can be split across hydrations; merge by exact item identity
+            # so one response cannot erase screenshots or trailers from the other.
+            for field in ("Screenshots", "Trailers"):
+                combined = []
+                for source in (remote[product_id], mobile_product):
+                    values = source.get(field)
+                    if isinstance(values, list):
+                        for item in values:
+                            if isinstance(item, dict) and item not in combined:
+                                combined.append(item)
+                if combined:
+                    product[field] = combined
 
             # Preserve the raw mobile response for auditability and future schema additions.
             product["_MobileDetailsForConsole"] = mobile_product
@@ -702,7 +734,27 @@ class MicrosoftCatalog:
         all_ids.extend(product_id for values in coming_ids.values() for product_id in values)
         raw_products = self.get_products(all_ids)
 
+        # Resolve explicit Microsoft base-game links with a bounded supplementary
+        # hydration. These products are NOT added to Game Pass membership lists.
+        parent_ids = referenced_parent_product_ids(raw_products)
+        missing_parent_ids = [value for value in parent_ids if value not in raw_products]
+        relationship_hydration = {"requested": len(missing_parent_ids), "resolved": 0, "unresolved": []}
+        if missing_parent_ids:
+            try:
+                parent_products = self.get_products(missing_parent_ids)
+                raw_products.update(parent_products)
+                relationship_hydration["resolved"] = len(parent_products)
+            except (MicrosoftCatalogError, requests.exceptions.RequestException, RuntimeError) as exc:
+                relationship_hydration["unresolved"] = missing_parent_ids
+                relationship_hydration["error"] = str(exc)[:300]
+
+        durable_products = build_gamepass_dlc(raw_products, dict(raw_membership))
+        durable_ids = {row["product_id"] for row in durable_products}
         game_raw_products, non_game_products = filter_game_products(raw_products)
+        # Durable products have their own collection and must not be mixed with
+        # generic non-game audit records or ordinary game rows.
+        for product_id in durable_ids:
+            non_game_products.pop(product_id, None)
         products, product_to_canonical, identity_groups = canonicalize_products(game_raw_products)
 
         def remap_ids(values):
@@ -803,6 +855,8 @@ class MicrosoftCatalog:
             "service_counts": {key: value["count"] for key, value in services.items()},
             "services": services,
             "games": list(games.values()),
+            "durable_products": durable_products,
+            "relationship_hydration": relationship_hydration,
             "upcoming_games": list(upcoming.values()),
             "products": products,
             "raw_products": raw_products,

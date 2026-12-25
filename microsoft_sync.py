@@ -12,11 +12,14 @@ from urllib.parse import urlparse
 
 from catalogue_helpers import PLAN_ORDER, render_upcoming_html
 from microsoft_catalog import MicrosoftCatalog
-from microsoft_compat import build_added_dates_index, build_catalog, build_upcoming_feed, title_key
+from microsoft_compat import (
+    _image, _screenshots, build_added_dates_index, build_catalog,
+    build_dlc_catalog, build_upcoming_feed, title_key,
+)
 from local_catalogue import (
-    apply_manual_enrichment,
-    build_manual_editorial_outputs,
+    apply_specialized_catalogue_sources,
     filter_dlc_from_upcoming,
+    load_existing_local_database,
     merge_local_catalogue,
     save_local_database,
     validate_local_database,
@@ -53,7 +56,7 @@ def _count_plan_rows(games: list[dict]) -> dict[str, int]:
     }
 
 
-def validate_outputs(snapshot: dict, catalog: dict, upcoming: dict) -> dict:
+def validate_outputs(snapshot: dict, catalog: dict, upcoming: dict, dlc_catalog: list[dict] | None = None) -> dict:
     """Fail closed on partial, inconsistent, duplicated or legacy-linked output."""
     if snapshot.get("source") != SOURCE_NAME or catalog.get("source") != SOURCE_NAME:
         raise RuntimeError("The Microsoft source identity is missing or inconsistent.")
@@ -108,6 +111,32 @@ def validate_outputs(snapshot: dict, catalog: dict, upcoming: dict) -> dict:
         raise RuntimeError("Converted catalogue contains duplicate Microsoft Store URLs.")
     if len(normalized_titles) != len(set(normalized_titles)):
         raise RuntimeError("Converted catalogue contains duplicate normalized game titles.")
+
+    # Verify lossless propagation of every populated Microsoft-owned media/fact
+    # field. Optional source gaps remain optional; populated source values may
+    # never silently disappear between hydration and the generated catalogue.
+    products = snapshot.get("products") or {}
+    for source_game in source_games:
+        pid = str(source_game.get("product_id") or "").upper()
+        product = products.get(pid) or products.get(pid.lower())
+        converted = next((row for row in games if str(row.get("product_id") or "").upper() == pid), None)
+        if not isinstance(product, dict) or not isinstance(converted, dict):
+            raise RuntimeError(f"Microsoft product {pid} is missing from the converted product mapping.")
+        parity = {
+            "approximate_size_in_bytes": product.get("ApproximateSizeInBytes"),
+            "content_rating": product.get("ContentRating"),
+            "trailers": product.get("Trailers") if isinstance(product.get("Trailers"), list) else [],
+            "screenshot_urls": _screenshots(product),
+            "hero_url": _image(product, "Image_Hero"),
+            "titled_hero_url": _image(product, "Image_TitledHero"),
+            "cover_url": _image(product, "Image_Poster", "Image_Tile"),
+        }
+        for field, expected in parity.items():
+            if expected not in (None, "", [], {}) and converted.get(field) != expected:
+                raise RuntimeError(f"Microsoft field {field} was not preserved for {converted.get('name')}.")
+        if product.get("ProductDescriptionShort") or product.get("ProductDescription"):
+            if not converted.get("description"):
+                raise RuntimeError(f"Microsoft description was lost for {converted.get('name')}.")
     if any(not key for key in normalized_titles):
         raise RuntimeError("Converted catalogue contains an empty normalized title.")
 
@@ -146,10 +175,28 @@ def validate_outputs(snapshot: dict, catalog: dict, upcoming: dict) -> dict:
                 f"{coverage[field]}/{len(games)} (minimum {ratio:.0%})."
             )
 
+    dlc_catalog = dlc_catalog or []
+    durable_rows = snapshot.get("durable_products", [])
+    source_dlc_ids = [str(row.get("product_id") or "").upper() for row in durable_rows]
+    converted_dlc_ids = [str(row.get("product_id") or "").upper() for row in dlc_catalog]
+    if any(not value for value in source_dlc_ids) or len(source_dlc_ids) != len(set(source_dlc_ids)):
+        raise RuntimeError("Microsoft Durable snapshot contains missing or duplicate product IDs.")
+    if set(source_dlc_ids) != set(converted_dlc_ids) or len(converted_dlc_ids) != len(set(converted_dlc_ids)):
+        raise RuntimeError("The converted DLC feed does not exactly match Microsoft's eligible Durable products.")
+    game_ids = {str(row.get("product_id") or "").upper() for row in games}
+    if game_ids.intersection(converted_dlc_ids):
+        raise RuntimeError("A Microsoft Durable product leaked into the normal game feed.")
+    for row in dlc_catalog:
+        if row.get("product_type") != "Durable" or not row.get("plans"):
+            raise RuntimeError(f"Invalid Game Pass DLC row: {row.get('name')!r}")
+        if not set(row["plans"]).issubset({"essential", "pc", "premium", "ultimate"}):
+            raise RuntimeError(f"DLC contains a non-Game Pass membership: {row.get('name')!r}")
+
     return {
         "game_count": len(games),
         "service_counts": actual_counts,
         "upcoming_count": len(upcoming_games),
+        "dlc_count": len(dlc_catalog),
         "metadata_coverage": coverage,
     }
 
@@ -182,27 +229,30 @@ def main() -> None:
     parser.add_argument("--language", default=os.getenv("XBOX_LANGUAGE", "en-US"))
     args = parser.parse_args()
 
-    previous_catalog = load_previous_catalog()
+    # The canonical database must exist before a sync. A generated storefront
+    # file is never accepted as a replacement or recovery source.
+    load_existing_local_database()
     snapshot = MicrosoftCatalog(args.market, args.language).snapshot()
-    upcoming = build_upcoming_feed(snapshot, previous_catalog)
-    source_catalog = build_catalog(snapshot, previous_catalog, upcoming)
+    empty_previous = {"games": [], "service_pages": {}, "addition_date_coverage": {}}
+    upcoming = build_upcoming_feed(snapshot, empty_previous)
+    source_catalog = build_catalog(snapshot, empty_previous, upcoming)
+    dlc_catalog = build_dlc_catalog(snapshot)
 
-    # First validate the complete upstream snapshot before any local mutation.
-    # This still checks the exact Microsoft plan counts and source consistency.
-    summary = validate_outputs(snapshot, source_catalog, upcoming)
+    # Validate the complete Microsoft snapshot and all game/DLC transformations
+    # before touching persistent data.
+    summary = validate_outputs(snapshot, source_catalog, upcoming, dlc_catalog)
 
-    # The persistent local database is the source of truth for all data that
-    # Microsoft does not own. Sync updates only explicit Microsoft fields;
-    # previously known games are retained as unavailable records, never deleted.
+    # Microsoft-owned fields are refreshed authoritatively. Local domain data
+    # is merged afterwards from its dedicated, independently owned JSON files.
     catalog, local_db = merge_local_catalogue(
         source_catalog,
-        previous_catalog,
+        empty_previous,
         non_game_products=snapshot.get("product_type_excluded_sample"),
         excluded_count=snapshot.get("product_type_excluded_count"),
         persist=False,
+        fresh_dlc=dlc_catalog,
     )
-    manual_summary = apply_manual_enrichment(catalog, local_db)
-    manual_editorial_outputs = build_manual_editorial_outputs(local_db)
+    specialized_summary = apply_specialized_catalogue_sources(catalog, local_db)
     upcoming = filter_dlc_from_upcoming(upcoming, local_db)
     ultimate_page = (catalog.get("service_pages") or {}).get("ultimate")
     if isinstance(ultimate_page, dict):
@@ -215,9 +265,15 @@ def main() -> None:
             for game in upcoming.get("games", [])
         ]
 
+    catalog["dlc"] = [
+        row for row in catalog.get("dlc", [])
+        if isinstance(row, dict) and (row.get("availability") or {}).get("is_current")
+    ]
+    catalog["dlc_count"] = len(catalog["dlc"])
     summary["storefront"] = validate_storefront_catalogue(catalog)
-    summary["manual_enrichment"] = manual_summary
+    summary["specialized_local_sources"] = specialized_summary
     summary["local_database"] = validate_local_database(local_db)
+    summary["relationship_hydration"] = snapshot.get("relationship_hydration", {})
     added_dates = build_added_dates_index(catalog)
 
     print("Microsoft catalogue validated.")
@@ -238,7 +294,6 @@ def main() -> None:
         (UPCOMING_JSON_PATH, _json_text(upcoming)),
         (ADDED_DATES_PATH, _json_text(added_dates)),
         (UPCOMING_HTML_PATH, render_upcoming_html(upcoming)),
-        *manual_editorial_outputs.items(),
     )
     changed = []
     for path, content in outputs:
