@@ -710,7 +710,9 @@ def validate_retired_theme_assets_unreferenced(theme_dir: Path) -> None:
     for source in theme_dir.rglob("*"):
         if not source.is_file() or source.suffix.lower() not in text_extensions:
             continue
-        if source.name in retired_names:
+        # The publish manifest records which assets were retired; that is audit
+        # metadata, not a storefront reference to the old asset contents.
+        if source.name in retired_names or source.name == "xbox-catalogue-publish-manifest.json":
             continue
         try:
             content = source.read_text(encoding="utf-8")
