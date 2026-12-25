@@ -110,6 +110,26 @@ class SellAuthPublisherTests(unittest.TestCase):
         self.assertIn("data-xbox-card-fact-rating", source)
         self.assertIn("SUBLI_CARD_MICROSOFT_MEDIA_FACTS_V1", source)
 
+    def test_catalogue_interface_copy_covers_all_localized_catalogue_languages(self):
+        source = Path(PATCH_UI.__file__).read_text(encoding="utf-8")
+        self.assertIn("['de','fr','es','it','nl','pl','pt'].includes(catalogPageLocale)", source)
+        self.assertIn("facetCopy.galleryOpen + ' ' + (index + 1)", source)
+        for token in (
+            "it:{plans:'Piano Game Pass'",
+            "nl:{plans:'Game Pass-abonnement'",
+            "pl:{plans:'Plan Game Pass'",
+            "pt:{plans:'Plano Game Pass'",
+            "it:{photos:'Foto',video:'Video'}",
+            "nl:{photos:'Afbeeldingen',video:'Video'}",
+            "pl:{photos:'Zdjęcia',video:'Wideo'}",
+            "pt:{photos:'Fotografias',video:'Vídeo'}",
+            "it:{size:'Dimensione',age:'Età'}",
+            "nl:{size:'Grootte',age:'Leeftijd'}",
+            "pl:{size:'Rozmiar',age:'Wiek'}",
+            "pt:{size:'Tamanho',age:'Idade'}",
+        ):
+            self.assertIn(token, source)
+
     def test_legacy_fallback_is_not_published_as_a_theme_asset(self):
         assets = PREPARE.EDITORIAL_ASSETS
         self.assertNotIn("xbox-catalogue-fallback.json", assets)
