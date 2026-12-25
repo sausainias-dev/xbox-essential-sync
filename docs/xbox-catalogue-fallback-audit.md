@@ -79,13 +79,13 @@ Fallback turėjo 469 įrašus su planų įtraukimo datomis; 431 iš jų turi URL
 - E2E patikra fallback failo nereikalauja. Jei ankstesnė kopija dar yra nuotolinėje SellAuth temoje, ji lieka inertinė: publikavimo saugos taisyklė tyčia netrina nuotolinių failų.
 - Publikavimo politika reikalauja nulinio ištrintų teminių failų skaičiaus.
 
-Taigi failas lieka tik istorinis / audito artefaktas. Jis nedalyvauja aktyvaus katalogo generavime.
+Taigi pats JSON failas nebelieka aktyvioje šakoje ir nedalyvauja katalogo generavime. Audito ataskaita bei Git istorija išsaugo migracijos kontekstą. Sename nuotolinės SellAuth temos assetų rinkinyje gali likti buvusi šio failo kopija, tačiau runtime jos nenaudoja; saugus publish režimas sąmoningai netrina nuotolinių failų.
 
 ## 5. Galutinis sprendimas
 
 1. **Fallback failas pašalintas iš Git šakos.** Originali versija lieka pasiekiama Git istorijoje.
 2. Neatkurti iš jo Microsoft valdomų laukų, planų, narystės datų, aprašymų, medijos ar produkto URL.
 3. Neperrašyti dabartinių playtime / gameplay metadata / vertimų specializuotų šaltinių senomis reikšmėmis.
-4. Toliau laikyti fallback nepublikuojamu audito artefaktu; jo pašalinimas būtų atskiras, aiškiai patvirtintas valymo pakeitimas.
+4. Niekur neatkurti fallback kaip runtime ar publikavimo šaltinio. Jei vėliau bus norima pašalinti inertinę kopiją iš SellAuth temos, tai turi būti atskiras aiškiai patvirtintas nuotolinio failo ištrynimo veiksmas.
 
 **Auditas užbaigtas. Fallback pašalintas iš repozitorijos; audito santrauka ir specializuoti šaltiniai išsaugoti.**
