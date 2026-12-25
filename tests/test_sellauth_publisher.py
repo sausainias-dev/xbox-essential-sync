@@ -24,6 +24,7 @@ def load_script(name, filename):
 
 PREPARE = load_script("prepare_sellauth_theme_test", "prepare_sellauth_theme.py")
 PATCH_CLI = load_script("patch_sellauth_cli_test", "patch_sellauth_cli.py")
+PATCH_UI = load_script("patch_catalogue_ui_test", "patch_catalogue_ui.py")
 
 
 class SellAuthPublisherTests(unittest.TestCase):
@@ -81,6 +82,17 @@ class SellAuthPublisherTests(unittest.TestCase):
             path.write_text("export function syncTheme() { return true; }", encoding="utf-8")
             with self.assertRaisesRegex(RuntimeError, "changed"):
                 PATCH_CLI.patch_cli(path)
+
+    def test_catalogue_ui_patch_contains_plan_filter_parent_link_and_gallery_fallback(self):
+        source = (ROOT / "scripts" / "patch_catalogue_ui.py").read_text(encoding="utf-8")
+        self.assertIn("FACET_GROUPS = ['plans','years'", source)
+        self.assertIn("plans:'xf-plan'", source)
+        self.assertIn("values = (Array.isArray(game.plans) ? game.plans : []).map(facetToken)", source)
+        self.assertIn("function baseGameMarkup(game)", source)
+        self.assertIn("baseGameMarkup(game) +", source)
+        self.assertIn("const safeUrl = /^https:", source)
+        self.assertIn("tile.remove();", source)
+        self.assertIn("gallery.remove();", source)
 
     def test_patch_core_removes_external_catalogue_and_date_urls(self):
         with tempfile.TemporaryDirectory() as temp:
