@@ -357,6 +357,34 @@ def patch_dlc_catalogue(core_path: Path) -> None:
     )
 
     replace_once(
+        "    root.querySelectorAll('[data-xbox-filter]').forEach(b =>\\n"
+        "      b.classList.toggle('is-active', b.dataset.xboxFilter === value)\\n"
+        "    );\\n"
+        "    render();",
+        "    root.querySelectorAll('[data-xbox-filter]').forEach(b =>\\n"
+        "      b.classList.toggle('is-active', b.dataset.xboxFilter === value)\\n"
+        "    );\\n"
+        "    configurePlatformControls();\\n"
+        "    configureDurationControls();\\n"
+        "    renderGenres();\\n"
+        "    render();",
+        "filter switch controls",
+    )
+
+    replace_once(
+        "    root.querySelector('[data-xbox-genre=\\\"all\\\"]')?.classList.add('is-active');\\n"
+        "    genreList?.querySelectorAll('[data-xbox-genre]')?.forEach(button => button.classList.remove('is-active'));\\n"
+        "    visible = 24;",
+        "    root.querySelector('[data-xbox-genre=\\\"all\\\"]')?.classList.add('is-active');\\n"
+        "    genreList?.querySelectorAll('[data-xbox-genre]')?.forEach(button => button.classList.remove('is-active'));\\n"
+        "    configurePlatformControls();\\n"
+        "    configureDurationControls();\\n"
+        "    renderGenres();\\n"
+        "    visible = 24;",
+        "reset filter controls",
+    )
+
+    replace_once(
         "      let game = games.find(item => item.url === open.dataset.xboxOpen || item.name === open.dataset.xboxOpen);",
         "      let game = games.find(item => item.url === open.dataset.xboxOpen || item.name === open.dataset.xboxOpen) ||\n"
         "        dlcGames.find(item => item.url === open.dataset.xboxOpen || item.name === open.dataset.xboxOpen);",
