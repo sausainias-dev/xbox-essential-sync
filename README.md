@@ -22,7 +22,7 @@ The browser reads published SellAuth theme assets only; it does not call Microso
 
 The full ownership and identity contract is in [`data-source-ownership.md`](docs/data-source-ownership.md) and `data/editorial/xbox-catalogue-data-contract.json`.
 
-**Live-theme transition note:** this repository branch defines and tests the new backend ownership rules, but the currently active SellAuth theme still contains legacy regional-cover and hard-coded cover fallback logic. Its gallery renderer is disabled and it only shows the legacy manually supplied trailer fields. Those frontend overrides must be removed and the Microsoft gallery/trailer mapping completed in the later theme integration stage. No live theme has been changed in this stage, and this branch must not be published until that integration is complete.
+**SellAuth UI integration status:** this PR includes the advanced catalogue filters, Microsoft-backed media gallery and trailer playback, DLC/base-game links, and responsive game modal. CI applies the patch to a freshly pulled disposable copy of theme `257033`, then runs desktop and 390 × 844 mobile browser E2E. This validates the patch without changing the live theme. The PR must be merged before a separate, explicit publish-enabled workflow run.
 
 ## Durable database and generated feeds
 
@@ -32,7 +32,7 @@ The full ownership and identity contract is in [`data-source-ownership.md`](docs
 - `xbox-essential.json`, Upcoming feeds and the Game Pass DLC feed are generated outputs. They are not database backups and are never used to bootstrap the local database.
 - No duplicate full-catalogue snapshot is created on each sync or deployment. Git commit history is the rollback mechanism.
 - `data/editorial/locales/` contains SellAuth interface translations; these are separate from game-description data.
-- `xbox-catalogue-fallback.json` is retained temporarily as a legacy audit artifact. It is not a runtime source and is no longer copied to the SellAuth theme.
+- The old `xbox-catalogue-fallback.json` duplicate was removed after its audit. The audit report remains at `docs/xbox-catalogue-fallback-audit.md`; the original file is recoverable from Git history, not copied into runtime or SellAuth assets.
 - The previous `manual-game-enrichment.json` overlay has been migrated into the separate playtime, metadata and language-specific sources and is no longer part of the sync pipeline.
 
 ## Synchronization and validation
