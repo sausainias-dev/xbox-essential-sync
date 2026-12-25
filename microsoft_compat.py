@@ -245,6 +245,7 @@ def _microsoft_item(source_game, product, old, language):
     item.update({
         "product_id": product_id,
         "source_product_ids": list(product.get("SourceProductIds") or [product_id]),
+        "product_type": product.get("ProductType"),
         "name": name,
         "url": _store_url(name, product_id, language),
         "plans": list(source_game.get("plans", [])),
@@ -412,9 +413,68 @@ def build_catalog(snapshot, previous_catalog, upcoming_feed):
         "updated_at":snapshot["updated_at"], "service_counts":counts,
         "genre_counts":genre_counts, "service_pages":service_pages,
         "game_count_unique":len(converted_games), "games":converted_games,
+        "dlc_products":build_dlc_feed(snapshot)["products"],
         "addition_date_coverage":coverage,
     }
 
+
+
+def build_dlc_feed(snapshot):
+    """Build the active DLC candidate feed from Microsoft-listed Durable products."""
+    durable_rows = snapshot.get("durable_products", [])
+    raw_products = snapshot.get("raw_products") or {}
+    language = snapshot.get("language") or "en-US"
+    if not isinstance(durable_rows, list):
+        raise RuntimeError("Microsoft Durable product list must be an array.")
+
+    products = []
+    seen_ids = set()
+    for source_row in durable_rows:
+        if not isinstance(source_row, dict):
+            raise RuntimeError("Microsoft Durable product row is invalid.")
+        product_id = str(source_row.get("product_id") or "").strip().upper()
+        if not product_id or product_id in seen_ids:
+            raise RuntimeError("Microsoft Durable product ID is missing or duplicated.")
+        product = raw_products.get(product_id) or raw_products.get(source_row.get("product_id"))
+        if not isinstance(product, dict):
+            raise RuntimeError(f"Microsoft Durable product {product_id} has no raw product record.")
+        product_type = str(product.get("ProductType") or "").strip()
+        if product_type.casefold() != "durable":
+            raise RuntimeError(f"Product {product_id} is not Microsoft ProductType Durable.")
+
+        plans = source_row.get("plans")
+        if (
+            not isinstance(plans, list)
+            or not plans
+            or not set(plans).issubset({"essential", "pc", "premium", "ultimate"})
+        ):
+            raise RuntimeError(f"Durable product {product_id} is not in an active Game Pass plan.")
+
+        item = _microsoft_item(source_row, product, None, language)
+        item.update({
+            "entity_type": "dlc",
+            "is_game": False,
+            "is_dlc": True,
+            "base_game_product_id": None,
+            "base_game_name": None,
+            "base_game_url": None,
+            "base_game_link_status": "unresolved",
+        })
+        products.append(item)
+        seen_ids.add(product_id)
+
+    products.sort(key=lambda item: (item["name"].casefold(), item["product_id"]))
+    plan_counts = {
+        plan: sum(plan in (item.get("plans") or []) for item in products)
+        for plan in ("essential", "pc", "premium", "ultimate")
+    }
+    return {
+        "source": "Microsoft Xbox Game Pass public catalog",
+        "updated_at": snapshot.get("updated_at"),
+        "count": len(products),
+        "plan_counts": plan_counts,
+        "products": products,
+    }
 
 
 def build_added_dates_index(catalog):
