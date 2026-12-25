@@ -2,76 +2,90 @@
 
 **Audito data:** 2026-12-25  
 **Failas:** `data/editorial/xbox-catalogue-fallback.json`  
-**Sprendimas:** palikti nepakeistą; nenaudoti kaip aktyvaus katalogo šaltinio ir kol kas netrinti.
+**Sprendimas:** išsaugoti nepakeistą kaip tik istorinį audito artefaktą; jo nenaudoti runtime, sinchronizavimui ar SellAuth publikavimui. Šio darbo metu failas netrinamas.
 
 ## 1. Failo būklė
 
-- Dydis: 1,288,494 baitai (~1.23 MiB).
-- SHA-1 blob: `a4cf74ed99741efef752122d4f633a3fdcd808d8`.
+- Dydis pagal Git medį: 1,296,610 baitų (~1.24 MiB).
+- Git blob SHA: `a4cf74ed99741efef752122d4f633a3fdcd808d8`.
 - `updated_at`: 2026-12-24.
 - Deklaruota ir faktiškai rasta: 690 žaidimų įrašų.
-- Normalizavus pavadinimus: 689 unikalūs pavadinimai (vienas pasikartojantis pavadinimas).
-- Visi įrašai turi pavadinimą ir metus, tačiau **nė vienas neturi Microsoft Product ID**. Todėl negalima patikimai susieti visų įrašų su dabartiniu katalogu vien pagal pavadinimą.
+- Normalizavus pavadinimus: 689 skirtingi pavadinimai. `Dead Space` yra du įrašai su skirtingais metais (2023 ir 2008), todėl tai nėra tas pats leidimas.
+- **Nė vienas iš 690 įrašų neturi Microsoft Product ID.** Tai yra pagrindinis trūkumas: senajame sąraše nėra patikimo rakto automatiniam produktų susiejimui.
 
-Senajame faile planų skaičiai: Ultimate 690, PC 602, Premium 449, EA Play 95, Essential 70, Ubisoft Classics 64. Planai persidengia, todėl skaičių suma nėra unikalių žaidimų skaičius.
+Seno failo planų skaičiai: Ultimate 690, PC 602, Premium 449, EA Play 95, Essential 70, Ubisoft Classics 64. Planai persidengia; tai nėra unikalių žaidimų suma.
 
-## 2. Palyginimas su dabartiniu katalogu
+## 2. Palyginimas su dabartine lokalia DB
 
-Palyginimas atliktas su PR šakos `data/catalogue.local.json` (771 žaidimo įrašas) ir `xbox-essential.json` (771 žaidimas). Saugus raktas šiame audite — tikslus normalizuotas pavadinimas **ir** metai; fuzzy atitikmenys nenaudoti.
+Lyginta su šios PR šakos `data/catalogue.local.json` 771 žaidimo įrašu. Naudotas projekto `catalogue_helpers.normalize_history_title()` algoritmas: NFKD normalizacija, ™/®/© pašalinimas, diakritikos pašalinimas, `&` išplėtimas į `and`, mažosios raidės. Raktas — tikslus normalizuotas pavadinimas **ir metai**. Fuzzy matching nenaudotas.
 
 | Rezultatas | Įrašai |
 |---|---:|
-| Tikslus pavadinimo + metų atitikmuo | 325 |
-| Pavadinimas unikalus, bet metai skiriasi | 136 |
-| Dabartinėje DB nerastas tikslus pavadinimas | 229 |
-| Iš viso fallback | 690 |
+| Unikalus tikslus pavadinimo + metų atitikmuo DB | 390 |
+| Tas pats pavadinimas, tačiau kiti metai | 151 |
+| Tikslaus pavadinimo DB nėra | 149 |
+| Viso fallback įrašų | 690 |
 
-136 pavadinimo sutapimai su kitais metais nėra automatiškai priskiriami — gali skirtis leidimo metai, remaster / bundle įrašas ar pats žaidimo leidimas. 229 įrašai gali būti pasenę, nebeaktyvūs arba aprašyti kitu pavadinimu; be Product ID jų automatiškai jungti negalima.
+151 įrašas su kitais metais nėra automatiškai priskiriamas: gali skirtis leidimas, remaster, bundle ar platformos išleidimo metai. 149 įrašai neturi tikslaus DB atitikmens. Kadangi fallback neturi Product ID, šie įrašai nėra tinkamas pagrindas dabartinio katalogo papildymui.
 
-### Microsoft API valdomi laukai
+### Microsoft API priklausantys laukai
 
-Dabartinis duomenų kontraktas Microsoft API priskiria produkto identitetą, Product ID, Game Pass planus ir naujų / pašalinamų žaidimų būsenas, oficialias narystės datas, konfigūruotos kalbos aprašymą, kūrėją / leidėją, žanrus, platformas, viršelius, hero vaizdus, screenshots, anonsus, diegimo dydį ir amžiaus reitingą.
+Microsoft API yra autoritetingas produkto tapatybės, Product ID, Store URL, Game Pass planų, naujų / pašalinamų įrašų, narystės datų, konfigūruotos kalbos produkto aprašymo, kūrėjo / leidėjo, žanrų, platformų, vaizdų, anonsų, diegimo dydžio ir amžiaus reitingo šaltinis.
 
-325 tiksliai sulygintų įrašų palyginimas su DB parodė, kad senos reikšmės jau dažnai skiriasi nuo dabartinių:
+Toliau pateiktas palyginimas apima tik 390 saugiai pagal pavadinimą ir metus sulygintų įrašų. „Sutapo“ reiškia, kad sena reikšmė identiška dabartinei DB reikšmei; kitos reikšmės nenaudojamos kaip atstatymo šaltinis.
 
-| Laukas | Fallback įrašų su reikšme | Sutampa su dabartine DB |
+| Laukas | Fallback su reikšme | Sutampa su dabartine DB |
 |---|---:|---:|
-| `plans` | 325 | 235 |
-| `new_plans` | 325 | 258 |
-| `leaving_plans` | 319 | 316 |
-| `leaving_dates` | 316 | 313 |
-| `year` | 325 | 325 |
-| `release_date` | 325 | 209 |
-| `developer` | 325 | 25 |
-| `publisher` | 40 | 24 |
-| `description` | 325 | 19 |
-| `genres` | 325 | 4 |
-| `platforms` | 325 | 0 |
-| `cover_url` | 311 | 0 |
-| `url` | 309 | 0 |
+| `plans` | 390 | 274 |
+| `new_plans` | 79 | 1 |
+| `leaving_plans` | 3 | 0 |
+| `plan_added_dates` | 286 | 0 |
+| `leaving_dates` | 3 | 0 |
+| `year` | 390 | 390 |
+| `release_date` | 390 | 253 |
+| `developer` | 390 | 28 |
+| `publisher` | 46 | 28 |
+| `description` | 390 | 19 |
+| `genres` | 49 | 5 |
+| `platforms` | 41 | 0 |
+| `cover_url` | 375 | 0 |
+| `url` | 373 | 1 |
 
-Tai nėra pagrindas atkurti senas reikšmes. Planai, aprašymai, media, platformos ir kiti Microsoft priklausantys laukai turi būti atnaujinami iš Microsoft API. Senasis fallback turi senas / kitokio formato reikšmes ir neturi stabilaus ID.
+Tai patvirtina, kad seno fallback Microsoft priklausantys laukai yra seni arba skiriasi nuo dabartinių. Jie neturi būti naudojami kaip API atsarginis šaltinis. Kai Microsoft pateikia tuščią reikšmę, dabartinė sinchronizacija neturi atkurti senos reikšmės iš fallback.
 
-## 3. Vietiniai duomenys, kurių nereikia laikyti Microsoft API duomenimis
+## 3. Vietinių duomenų migracijos patikra
 
-Šie duomenų domenai priklauso atskiriems vietiniams šaltiniams, o ne fallback failui:
+Vietiniai laukai nėra Microsoft API atsakomybė, tačiau fallback duomenų kopijos jau sutikrintos su dabartiniais domenų šaltiniais:
 
-- **Žaidimo režimai ir stilius:** `xbox-catalogue-local-metadata.json` turi 430 įrašų (424 su Product ID ir 6 senesnius be ID). Fallback turi 18 įrašų su netuščiomis `game_modes` reikšmėmis — 16 rasti pagal tikslų pavadinimą ir metus šiame specializuotame šaltinyje. Iš 5 įrašų su netuščiomis `game_style` reikšmėmis 4 turi tikslų atitikmenį.
-- **Žaidimo trukmė:** `xbox-catalogue-playtime.json` turi 619 įrašų. Fallback turi 566 įrašus su bent vienu trukmės lauku; 506 rasti specializuotame trukmės šaltinyje pagal tikslų pavadinimą ir metus. Likę 60 neturi patvirtinto tikslaus rakto šiame palyginime. Tai nėra įrodymas, kad jų duomenys neegzistuoja kitur — tai tik nepatvirtinti sutapimai, kuriuos reikia peržiūrėti prieš galutinai atsisakant failo.
-- **Angliškas papildomas tekstas:** fallback turi 81 `description_en` įrašą. Visi 81 pavadinimai yra dabartiniame `xbox-game-pass-ultimate-en-descriptions.json` (781 įrašas); 75 tekstai identiški, 6 jau atnaujinti.
-- **Lokalizuoti aprašymai:** juos valdo atskiri kalbų failai, ne fallback. Konfigūruotos kalbos Microsoft produkto aprašymas turi pirmenybę, o kitos lokalizacijos lieka vietiniame vertimų šaltinyje.
+| Vietinis domenas | Fallback įrašai | Dabartiniame šaltinyje rasti | Identicalūs | Atnaujinti / skiriasi |
+|---|---:|---:|---:|---:|
+| Žaidimo trukmė | 564 | 564 | 543 | 21 |
+| Žaidimo režimai | 18 | 18 | 7 | 11 |
+| Žaidimo stilius | 5 | 5 | 2 | 3 |
+| Lietuviški aprašymai | 172 | 172 | 142 | 30 |
+| Angliški papildomi aprašymai | 81 | 81 | 75 | 6 |
+
+Dabartinių domenų failų apimtis: `xbox-catalogue-playtime.json` — 619 įrašų; `xbox-catalogue-local-metadata.json` — 430 įrašų; LT lokalizacija — 798 įrašai; EN lokalizacija — 781 įrašas. Visos fallback eilutės, kuriose buvo vietinių trukmės, režimų / stiliaus ar LT / EN aprašymų reikšmių, turi atitikmenį dabartiniame specializuotame šaltinyje. 21 trukmės, 11 režimų, 3 stiliaus, 30 LT ir 6 EN reikšmės skiriasi — dabartinis specializuotas įrašas yra naudojamas, sena reikšmė jo neperrašo.
+
+Fallback turėjo 469 įrašus su planų įtraukimo datomis; 431 iš jų turi URL atitikmenį dabartiniame `xbox-catalogue-added-dates.json` šaltinyje. Vis dėlto planų narystės datos turi būti tikrinamos pagal Microsoft dabartinį narystės metaduomenų srautą, o ne atkuriamos iš seno fallback.
+
+**Išvada:** fallback nebesaugo jokio patvirtinto unikalaus playtime ar lokalizacijos domeno, kurio nebūtų dabartiniuose specializuotuose failuose. Todėl senų reikšmių papildomai migruoti ar atkurti nereikia.
 
 ## 4. Naudojimas sistemoje
 
-`data/editorial/xbox-catalogue-local-data-manifest.json` jau nurodo šį failą kaip **legacy audit artifact** ir aiškiai pažymi, kad jis neturi sinchronizavimo ar SellAuth publikavimo naudojimo. Jis nėra įtrauktas į `prepare_sellauth_theme.py` publikuojamų redakcinių assetų sąrašą.
+- `data/editorial/xbox-catalogue-local-data-manifest.json` nurodo fallback kaip `legacy audit artifact`, be sinchronizavimo ar temos publikavimo paskirties.
+- `scripts/prepare_sellauth_theme.py` fallback failo į SellAuth kopijuojamų redakcinių assetų sąraše neturi.
+- Dabartinis Microsoft sync ir UI patch fallback failo nenaudoja kaip katalogo, API ar vietinių duomenų šaltinio.
+- E2E patikroje istorinis failas tik patikrinamas atsisiųstoje temos kopijoje, kad rollout metu jis nebūtų netyčia pašalintas.
+- Publikavimo politika reikalauja nulinio ištrintų teminių failų skaičiaus.
 
-Todėl aktyviam katalogui fallback nereikalingas: Microsoft valdomi duomenys gaunami iš Microsoft API, o vietiniai laukai valdomi specializuotais šaltiniais. Failas išsaugomas tik kaip senos būsenos audito / atkūrimo artefaktas.
+Taigi failas lieka tik istorinis / audito artefaktas. Jis nedalyvauja aktyvaus katalogo generavime.
 
-## 5. Rekomendacija
+## 5. Galutinis sprendimas
 
-1. **Dabar netrinti ir nekeisti** `xbox-catalogue-fallback.json`.
-2. Nenaudoti fallback kaip atsarginio Microsoft laukų šaltinio; tokius laukus atnaujinti tik iš API.
-3. Trukmės duomenų 60 nepatvirtintų įrašų išsaugoti audito kontekste, kol nepatikrinta, ar jie jau yra naujame specializuotame šaltinyje.
-4. Prieš atskirą būsimą failo pašalinimo užduotį patikrinti, kad niekas jo nenaudoja runtime ir kad unikalūs vietiniai duomenys (ypač playtime) jau turi atskirus šaltinius.
+1. **Šiame etape failo netrinti ir nekeisti.**
+2. Neatkurti iš jo Microsoft valdomų laukų, planų, narystės datų, aprašymų, medijos ar produkto URL.
+3. Neperrašyti dabartinių playtime / gameplay metadata / vertimų specializuotų šaltinių senomis reikšmėmis.
+4. Toliau laikyti fallback nepublikuojamu audito artefaktu; jo pašalinimas būtų atskiras, aiškiai patvirtintas valymo pakeitimas.
 
-**Šiame PR audito metu fallback failas nebuvo redaguotas ar ištrintas.**
+**Auditas užbaigtas. Fallback paliktas nepakeistas.**
