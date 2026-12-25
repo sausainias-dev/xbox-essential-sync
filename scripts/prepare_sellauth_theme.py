@@ -174,6 +174,159 @@ def write_chunked_catalogue_assets(
 
 
 
+
+
+def validate_chunked_catalogue_assets(catalogue: dict, assets_dir: Path, source_sha256: str) -> dict:
+    """Read back every generated shard and prove it reconstructs the source catalogue."""
+    manifest_path = assets_dir / "xbox-essential.json"
+    try:
+        manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+    except (OSError, UnicodeDecodeError, json.JSONDecodeError) as exc:
+        raise RuntimeError("Generated Xbox catalogue manifest is missing or invalid.") from exc
+
+    if manifest.get("catalogue_asset_schema") != "sharded-v1":
+        raise RuntimeError("Generated Xbox catalogue does not declare sharded-v1.")
+    if manifest.get("catalogue_payload_sha256") != source_sha256:
+        raise RuntimeError("Generated Xbox catalogue manifest points to a different source payload.")
+    expected_games = catalogue.get("games")
+    if not isinstance(expected_games, list) or not expected_games:
+        raise RuntimeError("Source Xbox catalogue has no game records.")
+    if manifest.get("catalogue_chunk_game_count") != len(expected_games):
+        raise RuntimeError("Generated Xbox catalogue manifest has the wrong total game count.")
+    if manifest.get("games") != []:
+        raise RuntimeError("Sharded Xbox catalogue manifest unexpectedly contains inline games.")
+
+    # Every non-game field in the source feed must survive in the lightweight manifest.
+    for key, value in catalogue.items():
+        if key != "games" and manifest.get(key) != value:
+            raise RuntimeError(f"Xbox catalogue manifest metadata changed: {key}")
+
+    descriptors = manifest.get("catalogue_chunks")
+    if not isinstance(descriptors, list) or not descriptors:
+        raise RuntimeError("Generated Xbox catalogue manifest has no shard descriptors.")
+
+    reconstructed = []
+    verified = []
+    expected_names = set()
+    for index, descriptor in enumerate(descriptors, start=1):
+        if not isinstance(descriptor, dict):
+            raise RuntimeError(f"Invalid Xbox catalogue shard descriptor #{index}.")
+        filename = descriptor.get("file")
+        if not isinstance(filename, str) or not re.fullmatch(r"xbox-catalogue-shard-\d{3}\.json", filename):
+            raise RuntimeError(f"Invalid Xbox catalogue shard filename in descriptor #{index}.")
+        if filename in expected_names:
+            raise RuntimeError(f"Duplicate Xbox catalogue shard filename: {filename}")
+        expected_names.add(filename)
+        shard_path = assets_dir / filename
+        if not shard_path.is_file():
+            raise RuntimeError(f"Xbox catalogue shard is missing: {filename}")
+        raw = shard_path.read_bytes()
+        digest = hashlib.sha256(raw).hexdigest()
+        if len(raw) != descriptor.get("bytes"):
+            raise RuntimeError(f"Xbox catalogue shard byte count mismatch: {filename}")
+        if digest != descriptor.get("sha256"):
+            raise RuntimeError(f"Xbox catalogue shard SHA-256 mismatch: {filename}")
+        try:
+            payload = json.loads(raw.decode("utf-8"))
+        except (UnicodeDecodeError, json.JSONDecodeError) as exc:
+            raise RuntimeError(f"Xbox catalogue shard is not valid UTF-8 JSON: {filename}") from exc
+        games = payload.get("games") if isinstance(payload, dict) else None
+        if not isinstance(games, list) or len(games) != descriptor.get("game_count"):
+            raise RuntimeError(f"Xbox catalogue shard game count mismatch: {filename}")
+        reconstructed.extend(games)
+        verified.append({
+            "file": filename,
+            "game_count": len(games),
+            "bytes": len(raw),
+            "sha256": digest,
+        })
+
+    if reconstructed != expected_games:
+        raise RuntimeError("Reassembled Xbox catalogue shards do not exactly match the source games.")
+    stale_shards = [
+        path.name for path in assets_dir.glob("xbox-catalogue-shard-*.json")
+        if path.name not in expected_names
+    ]
+    if stale_shards:
+        raise RuntimeError("Unreferenced stale Xbox catalogue shard files are present: " + ", ".join(sorted(stale_shards)))
+
+    return {
+        "valid": True,
+        "game_count": len(reconstructed),
+        "chunk_count": len(verified),
+        "chunks": verified,
+        "manifest_sha256": hashlib.sha256(manifest_path.read_bytes()).hexdigest(),
+    }
+
+
+def validate_localized_description_migration(theme_dir: Path, assets_dir: Path, migration: dict) -> dict:
+    """Require the migrated templates to load canonical JSON maps before deleting old JS maps."""
+    migrated = migration.get("patched_templates", [])
+    marker = "SUBLI_LOCALIZED_JSON_MAPS_V1"
+    if not migrated:
+        raise RuntimeError("No localized catalogue template was migrated to canonical JSON maps.")
+
+    marker_found = False
+    for relative in migrated:
+        template = theme_dir / relative
+        if not template.is_file() or marker not in template.read_text(encoding="utf-8"):
+            raise RuntimeError(f"Localized JSON migration marker is missing from {relative}.")
+        marker_found = True
+    if not marker_found:
+        raise RuntimeError("Localized JSON migration was not confirmed.")
+
+    core_path = assets_dir / "xbox-catalogue-core.js"
+    if not core_path.is_file():
+        raise RuntimeError("Xbox catalogue core is missing after localized JSON migration.")
+    core = core_path.read_text(encoding="utf-8")
+    for lang in ("de", "fr", "es"):
+        filename = f"xbox-game-pass-ultimate-{lang}-descriptions.json"
+        if filename not in core or not (assets_dir / filename).is_file():
+            raise RuntimeError(f"Canonical localized description JSON is missing: {filename}")
+        try:
+            payload = json.loads((assets_dir / filename).read_text(encoding="utf-8"))
+        except (UnicodeDecodeError, json.JSONDecodeError) as exc:
+            raise RuntimeError(f"Canonical localized description JSON is invalid: {filename}") from exc
+        entries = payload.get("games") if isinstance(payload, dict) else None
+        if not isinstance(entries, dict) or not any(
+            isinstance(value, dict) and str(value.get("description") or "").strip()
+            for value in entries.values()
+        ):
+            raise RuntimeError(f"Canonical localized description JSON has no descriptions: {filename}")
+
+    # The old maps may not be referenced by any active template; the exact file names
+    # are removed only after this check and the browser E2E step in the same workflow.
+    legacy_names = (
+        "xbox-game-pass-ultimate-de-descriptions.js",
+        "xbox-game-pass-ultimate-fr-descriptions.js",
+        "xbox-game-pass-ultimate-es-descriptions.js",
+    )
+    stale_references = []
+    text_extensions = {".js", ".njk", ".css", ".html", ".json", ".liquid"}
+    for source in theme_dir.rglob("*"):
+        if not source.is_file() or source.suffix.lower() not in text_extensions:
+            continue
+        if source.name == "xbox-catalogue-publish-manifest.json":
+            continue
+        try:
+            body = source.read_text(encoding="utf-8")
+        except UnicodeDecodeError:
+            continue
+        for filename in legacy_names:
+            if re.search(re.escape(filename) + r"(?![A-Za-z0-9_])", body):
+                stale_references.append(f"{source.relative_to(theme_dir).as_posix()} -> {filename}")
+    if stale_references:
+        raise RuntimeError("Legacy localized JS maps are still referenced: " + "; ".join(stale_references))
+
+    return {
+        "valid": True,
+        "patched_templates": migrated,
+        "json_locale_maps": ["de", "fr", "es"],
+        "legacy_js_references": 0,
+    }
+
+
+
 def compact_json(path: Path) -> tuple[str, str, dict]:
     payload = json.loads(path.read_text(encoding="utf-8"))
     text = json.dumps(payload, ensure_ascii=False, separators=(",", ":")) + "\n"
@@ -731,66 +884,29 @@ def optimize_photo_webp_assets(assets_dir: Path, quality: int = 75) -> dict:
     }
 
 
-def compact_retired_theme_assets(assets_dir: Path) -> dict:
-    """Replace audited, unreferenced legacy JSON/JS duplicates with tiny tombstones.
-
-    The filenames remain present so SellAuth updates them rather than deleting them.
-    Original content is preserved in the pre-deploy backup ZIP.
-    """
-    updated = []
+def remove_retired_theme_assets(assets_dir: Path) -> dict:
+    """Delete only the explicitly audited, unreferenced legacy theme assets."""
+    removed = []
     bytes_saved = 0
     for filename, metadata in RETIRED_THEME_ASSETS.items():
         path = assets_dir / filename
         if not path.is_file():
             continue
-
         before = path.stat().st_size
-        if path.suffix.lower() == ".js":
-            existing_text = path.read_text(encoding="utf-8")
-            if "SUBLI_RETIRED_LOCALIZED_MAP_V1" in existing_text:
-                continue
-            tombstone_text = (
-                "/* SUBLI_RETIRED_LOCALIZED_MAP_V1\n"
-                " * " + metadata["reason"] + "\n"
-                " * Canonical replacement: " + metadata["replacement_asset"] + "\n"
-                " * Original content is retained in xbox-theme-retired-assets-backup.zip.\n"
-                " */\n"
-            )
-            path.write_text(tombstone_text, encoding="utf-8")
-        else:
-            try:
-                existing = json.loads(path.read_text(encoding="utf-8"))
-            except (UnicodeDecodeError, json.JSONDecodeError) as exc:
-                raise RuntimeError(f"Refusing to compact non-JSON legacy asset: {filename}") from exc
-            if isinstance(existing, dict) and existing.get("retired") is True:
-                continue
-            tombstone = {
-                "schema_version": 1,
-                "retired": True,
-                "replacement_asset": metadata["replacement_asset"],
-                "reason": metadata["reason"],
-                "note": "Original file is retained in xbox-theme-retired-assets-backup.zip.",
-            }
-            path.write_text(
-                json.dumps(tombstone, ensure_ascii=False, separators=(",", ":")) + "\n",
-                encoding="utf-8",
-            )
-
-        after = path.stat().st_size
-        updated.append({
+        path.unlink()
+        removed.append({
             "file": filename,
             "before_bytes": before,
-            "after_bytes": after,
-            "bytes_saved": before - after,
+            "bytes_saved": before,
             "replacement_asset": metadata["replacement_asset"],
         })
-        bytes_saved += before - after
+        bytes_saved += before
 
     return {
-        "updated_files": len(updated),
+        "removed_files": len(removed),
         "bytes_saved": bytes_saved,
-        "files": updated,
-        "deletions": 0,
+        "files": removed,
+        "deletions": len(removed),
     }
 
 def validate_retired_theme_assets_unreferenced(theme_dir: Path) -> None:
@@ -876,11 +992,6 @@ def main() -> None:
         if name.endswith(".json"):
             bytes_saved += compact_json_asset(assets / name)
 
-    # Preserve the remote filenames but replace audited, unreferenced legacy
-    # catalog/database snapshots with tiny JSON tombstones. This creates updates,
-    # never deletes, and keeps SellAuth's Deleted: 0 requirement intact.
-    retired_asset_cleanup = compact_retired_theme_assets(assets)
-
     # Interface locale files live outside assets/ in SellAuth themes. Git is the
     # authority after the one-time importer, so restore those files on every push.
     editorial_locales = editorial_dir / "locales"
@@ -917,6 +1028,12 @@ def main() -> None:
     patch_theme_templates(theme_dir)
     localized_json_migration = patch_localized_description_preload(theme_dir)
     patch_catalogue_theme(theme_dir)
+    validate_retired_theme_assets_unreferenced(theme_dir)
+    shard_validation = validate_chunked_catalogue_assets(catalogue, assets, catalogue_sha)
+    localized_json_validation = validate_localized_description_migration(
+        theme_dir, assets, localized_json_migration
+    )
+    retired_asset_cleanup = remove_retired_theme_assets(assets)
     version_asset_references(theme_dir)
 
     storage_estimate = estimate_theme_storage_bytes(theme_dir)
@@ -987,6 +1104,8 @@ def main() -> None:
         "editorial_assets_copied": copied_editorial,
         "retired_theme_assets": retired_asset_cleanup,
         "localized_json_migration": localized_json_migration,
+        "localized_json_validation": localized_json_validation,
+        "shard_validation": shard_validation,
         "interface_locales_copied": copied_locales,
         "rollback_source": "GitHub main commit history for xbox-essential.json and upcoming-game-pass-games.json",
         "retention_policy": "Existing SellAuth snapshots are never removed; new rollback versions are retained in Git history to avoid duplicate theme storage.",
