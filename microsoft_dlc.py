@@ -80,6 +80,19 @@ def _explicit_parent(product: dict[str, Any]) -> tuple[str | None, str | None]:
     return None, None
 
 
+
+def referenced_parent_product_ids(products: dict[str, dict[str, Any]]) -> list[str]:
+    """Collect explicit relationship targets for optional verification hydration."""
+    values = []
+    for product in products.values():
+        if not isinstance(product, dict):
+            continue
+        direct, _ = _explicit_parent(product)
+        if direct:
+            values.append(direct)
+    return list(dict.fromkeys(values))
+
+
 def build_gamepass_dlc(
     products: dict[str, dict[str, Any]],
     memberships: dict[str, list[str]],
