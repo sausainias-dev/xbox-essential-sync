@@ -671,7 +671,7 @@ def patch_styles(css: str) -> str:
  .sa-xbox-essential-page .sa-xbox-card-fact strong{font-size:.58rem}
 }
 """
-        css = css.rstrip() + "\\n" + card_improvements + "\\n"
+        css = css.rstrip() + "\n" + card_improvements + "\n"
 
     return css
 
