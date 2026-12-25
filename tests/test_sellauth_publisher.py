@@ -120,6 +120,73 @@ class SellAuthPublisherTests(unittest.TestCase):
         self.assertNotIn("sa-xbox-card-media-thumb", cleaned_css)
         self.assertIn("sa-xbox-card-fact", cleaned_css)
 
+    def test_catalogue_cleanup_removes_dead_helpers_preloads_and_card_media_only(self):
+        from catalogue_runtime_cleanup import clean_catalogue_runtime
+        source = r"""/* Subli.one Xbox & partner game catalog
+  function catalogueFallbackTimestamp(game) { return game.updated_at; }
+
+  function getPlanSourceOrder() { return []; }
+  function uniqueGameScreenshots(values) { return values; }
+
+  function gameMediaMarkup(game) {
+    const videos = [];
+    const url = game.trailer;
+      } else if (/\\.m3u8(?:$|[?#])/i.test(url)) {
+        videos.push('<p class="sa-xbox-media-link"><a href="' + esc(url) + '">Open trailer stream</a></p>');
+      } else if (/\\.(mp4|webm|ogg)/i.test(url)) {
+        videos.push('<video src="' + esc(url) + '"></video>');
+      } else {
+        videos.push('<p class="sa-xbox-media-link"><a href="' + esc(url) + '">Open DASH stream</a></p>');
+      }
+    return videos.join('');
+  }
+
+  function cardMediaPreviewMarkup(game) { return '<div data-xbox-card-photo></div>'; }
+  function cardFactsMarkup(game) { return '<span data-xbox-card-fact-size></span>'; }
+
+    // The map script is loaded by master.njk before this core script. Prefer it
+    // to fetch(): script delivery works even on theme/CDN hosts that do not send
+    // the CORS headers required for a cross-origin JSON fetch.
+    const preloaded = window.subliGameDescriptionMaps && window.subliGameDescriptionMaps[lang];
+    if (hasDescriptions(preloaded)) {
+      root.dataset.localizedDescriptionMapSource = 'preloaded-script';
+      return Promise.resolve(preloaded);
+    }
+
+      const preloadedLocalizedMap = window.subliGameDescriptionMaps && window.subliGameDescriptionMaps[copy.lang];
+      if (['de', 'fr', 'es'].includes(copy.lang) &&
+          preloadedLocalizedMap && typeof preloadedLocalizedMap === 'object') {
+        return Promise.resolve(normalizeDescriptionPayload(preloadedLocalizedMap));
+      }
+  const MICROSOFT_HLS_JS = 'old player';
+  function openGame(game, trigger = null) {}
+  function closeGame() {
+    modal.hidden = true;
+  }
+  let activeGalleryIndex = 0;
+  root.addEventListener('error', event => {
+    const tile = image.closest('.sa-xbox-card-media-thumb');
+    tile.remove();
+    const gallery = image.closest('.sa-xbox-media-gallery');
+    gallery.remove();
+  }, true);
+  root.addEventListener('click', event => {});
+"""
+        cleaned = clean_catalogue_runtime(source)
+        self.assertEqual(cleaned, clean_catalogue_runtime(cleaned))
+        for retired in (
+            "catalogueFallbackTimestamp", "uniqueGameScreenshots",
+            "cardMediaPreviewMarkup", "data-xbox-card-photo", "data-xbox-card-video",
+            "sa-xbox-card-media-thumb", "Open trailer stream", "Open DASH stream",
+            "window.subliGameDescriptionMaps",
+        ):
+            self.assertNotIn(retired, cleaned)
+        self.assertIn("SUBLI_CATALOGUE_RUNTIME_CLEANUP_V1", cleaned)
+        self.assertIn("SUBLI_CINEMATIC_MEDIA_PLAYER_V2", cleaned)
+        self.assertIn("destroyMicrosoftVideoPlayers(modal);", cleaned)
+        self.assertIn("data-xbox-hls-src", cleaned)
+        self.assertIn("data-xbox-dash-src", cleaned)
+
     def test_catalogue_runtime_cleanup_is_idempotent_and_removes_retired_paths(self):
         from catalogue_runtime_cleanup import clean_catalogue_runtime
         source = (ROOT / "themes" / "257033" / "assets" / "xbox-catalogue-core.js")
@@ -687,7 +754,7 @@ class SellAuthPublisherTests(unittest.TestCase):
                 self.assertNotIn("raw.githubusercontent.com", result)
                 self.assertIn("new URL('upcoming-game-pass-games.json'", result)
 
-    def test_prepare_adds_local_feeds_minifies_editorial_json_and_preserves_old_backups(self):
+    def test_prepare_copies_canonical_theme_assets_without_creating_backups(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)
             theme = root / "themes" / "123"
@@ -700,8 +767,6 @@ class SellAuthPublisherTests(unittest.TestCase):
                 encoding="utf-8",
             )
             (assets / "keep-existing.css").write_text("body{}", encoding="utf-8")
-            (assets / "xbox-essential-legacy-backup.json").write_text('{"games":[]}', encoding="utf-8")
-            (assets / "upcoming-game-pass-games-legacy-backup.json").write_text('{"games":[]}', encoding="utf-8")
             (assets / "xbox-catalogue-core.js").write_text(self.make_core(), encoding="utf-8")
             (assets / "custom.js").write_text(
                 "const endpoint = 'https://raw.githubusercontent.com/sausainias-dev/xbox-essential-sync/main/xbox-essential.json?v=old';",
@@ -709,6 +774,10 @@ class SellAuthPublisherTests(unittest.TestCase):
             )
             for name in ("upcoming-game-pass-games.js", "upcoming-game-pass-games-lt.js"):
                 (assets / name).write_text(self.make_upcoming(), encoding="utf-8")
+
+            (root / "theme-assets").mkdir()
+            theme_css_source = root / "theme-assets" / "subli-game-detail-cinematic.css"
+            theme_css_source.write_text("/* canonical cinematic theme css */\\n.sa-xbox-essential-page .sa-xbox-modal{display:grid}", encoding="utf-8")
 
             (root / "data").mkdir()
             editorial_dir = root / "data" / "editorial"
@@ -756,10 +825,12 @@ class SellAuthPublisherTests(unittest.TestCase):
             self.assertEqual(json.loads(shard.read_text(encoding="utf-8"))["games"][0]["name"], "Example Game")
             self.assertLessEqual((assets / "xbox-essential.json").stat().st_size, PREPARE.MAX_SELLAUTH_THEME_ASSET_BYTES)
             self.assertLessEqual(shard.stat().st_size, PREPARE.MAX_SELLAUTH_THEME_ASSET_BYTES)
-            immutable_catalogues = list(assets.glob("xbox-essential-*.json"))
-            immutable_upcoming = list(assets.glob("upcoming-game-pass-games-*.json"))
-            self.assertEqual([x.name for x in immutable_catalogues], ["xbox-essential-legacy-backup.json"])
-            self.assertEqual([x.name for x in immutable_upcoming], ["upcoming-game-pass-games-legacy-backup.json"])
+            self.assertEqual(list(assets.glob("xbox-essential-*.json")), [])
+            self.assertEqual(list(assets.glob("upcoming-game-pass-games-*.json")), [])
+            self.assertEqual(
+                (assets / "subli-game-detail-cinematic.css").read_text(encoding="utf-8"),
+                theme_css_source.read_text(encoding="utf-8"),
+            )
             self.assertTrue((assets / "xbox-catalogue-publish-manifest.json").is_file())
             compact_playtime = assets / "xbox-catalogue-playtime.json"
             self.assertEqual(json.loads(compact_playtime.read_text(encoding="utf-8")), playtime_payload)
