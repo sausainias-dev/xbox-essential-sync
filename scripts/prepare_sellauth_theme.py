@@ -44,9 +44,6 @@ EDITORIAL_ASSETS = (
     "xbox-game-pass-ultimate-it-descriptions.json",
     "xbox-game-pass-ultimate-nl-descriptions.json",
     "xbox-game-pass-ultimate-pt-descriptions.json",
-    "xbox-game-pass-ultimate-de-descriptions.js",
-    "xbox-game-pass-ultimate-es-descriptions.js",
-    "xbox-game-pass-ultimate-fr-descriptions.js",
     "upcoming-game-pass-games-lt-descriptions.json",
     "upcoming-translations-en.json",
     "upcoming-translations-de.json",
@@ -55,7 +52,7 @@ EDITORIAL_ASSETS = (
 )
 
 
-RETIRED_THEME_JSON_ASSETS = {
+RETIRED_THEME_ASSETS = {
     "xbox-essential-20261225002310.json": {
         "replacement_asset": "xbox-essential.json",
         "reason": "Dated duplicate of the generated catalogue; the original is preserved in the pre-deploy theme backup.",
@@ -79,6 +76,21 @@ RETIRED_THEME_JSON_ASSETS = {
     "upcoming-game-pass-games-20261225005106.json": {
         "replacement_asset": "upcoming-game-pass-games.json",
         "reason": "Dated duplicate of the canonical upcoming feed.",
+    },
+    "xbox-game-pass-ultimate-de-descriptions.js": {
+        "replacement_asset": "xbox-game-pass-ultimate-de-descriptions.json",
+        "reason": "Legacy preloaded map; localized pages now load the fuller canonical JSON map.",
+        "format": "js",
+    },
+    "xbox-game-pass-ultimate-fr-descriptions.js": {
+        "replacement_asset": "xbox-game-pass-ultimate-fr-descriptions.json",
+        "reason": "Legacy preloaded map; localized pages now load the fuller canonical JSON map.",
+        "format": "js",
+    },
+    "xbox-game-pass-ultimate-es-descriptions.js": {
+        "replacement_asset": "xbox-game-pass-ultimate-es-descriptions.json",
+        "reason": "Legacy preloaded map; localized pages now load the fuller canonical JSON map.",
+        "format": "js",
     },
 }
 
@@ -685,7 +697,7 @@ def compact_retired_theme_assets(assets_dir: Path) -> dict:
     """
     updated = []
     bytes_saved = 0
-    for filename, metadata in RETIRED_THEME_JSON_ASSETS.items():
+    for filename, metadata in RETIRED_THEME_ASSETS.items():
         path = assets_dir / filename
         if not path.is_file():
             continue
@@ -730,7 +742,7 @@ def compact_retired_theme_assets(assets_dir: Path) -> dict:
 
 def validate_retired_theme_assets_unreferenced(theme_dir: Path) -> None:
     """Refuse to retire a legacy JSON file while active theme code references it."""
-    retired_names = tuple(RETIRED_THEME_JSON_ASSETS)
+    retired_names = tuple(RETIRED_THEME_ASSETS)
     text_extensions = {".js", ".njk", ".css", ".html", ".json", ".liquid"}
     for source in theme_dir.rglob("*"):
         if not source.is_file() or source.suffix.lower() not in text_extensions:
