@@ -1,4 +1,3 @@
-import copy
 import unittest
 
 from local_catalogue import _merge_game_data
