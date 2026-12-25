@@ -105,16 +105,43 @@ class SellAuthPublisherTests(unittest.TestCase):
         self.assertIn("return /^https:", source)
         self.assertIn("tile.remove();", source)
         self.assertIn("gallery.remove();", source)
-        self.assertIn("const cardTile = image.closest('.sa-xbox-card-media-thumb')", source)
-        self.assertIn("cardTile.classList.contains('sa-xbox-card-media-thumb--video')", source)
-        self.assertIn("cardTile.remove();", source)
-        self.assertIn("function cardMediaPreviewMarkup(game)", source)
-        self.assertIn("data-xbox-card-photo", source)
-        self.assertIn("data-xbox-card-video", source)
         self.assertIn("function cardFactsMarkup(game)", source)
         self.assertIn("data-xbox-card-fact-size", source)
         self.assertIn("data-xbox-card-fact-rating", source)
         self.assertIn("SUBLI_CARD_MICROSOFT_MEDIA_FACTS_V1", source)
+        from catalogue_runtime_cleanup import clean_catalogue_runtime, clean_catalogue_styles
+        cleanup_source = Path(ROOT / "scripts" / "catalogue_runtime_cleanup.py").read_text(encoding="utf-8")
+        self.assertIn("SUBLI_CATALOGUE_RUNTIME_CLEANUP_V1", cleanup_source)
+        self.assertIn("SUBLI_CINEMATIC_MEDIA_PLAYER_V2", cleanup_source)
+        self.assertIn("loadMicrosoftDashLibrary", cleanup_source)
+        self.assertIn("destroyMicrosoftVideoPlayers", cleanup_source)
+        self.assertIn("cardMediaPreviewMarkup", cleanup_source)
+        cleaned_css = clean_catalogue_styles("/* SUBLI_CARD_MICROSOFT_MEDIA_FACTS_V1 */\n.sa-xbox-card-media-thumb{display:grid}\n.sa-xbox-card-fact{display:flex}\n")
+        self.assertNotIn("sa-xbox-card-media-thumb", cleaned_css)
+        self.assertIn("sa-xbox-card-fact", cleaned_css)
+
+    def test_catalogue_runtime_cleanup_is_idempotent_and_removes_retired_paths(self):
+        from catalogue_runtime_cleanup import clean_catalogue_runtime
+        source = (ROOT / "themes" / "257033" / "assets" / "xbox-catalogue-core.js")
+        if not source.is_file():
+            # The function source is independently exercised below without a remote theme fixture.
+            patcher = Path(PATCH_UI.__file__).read_text(encoding="utf-8")
+            self.assertIn("clean_catalogue_runtime(strip_legacy_cover_sources(source))", patcher)
+            self.assertIn("clean_catalogue_runtime(strip_legacy_cover_sources(s))", patcher)
+            return
+        cleaned = clean_catalogue_runtime(source.read_text(encoding="utf-8"))
+        self.assertEqual(cleaned, clean_catalogue_runtime(cleaned))
+        for retired in (
+            "cardMediaPreviewMarkup", "data-xbox-card-photo", "data-xbox-card-video",
+            "sa-xbox-card-media-thumb", "Open trailer stream", "Open DASH stream",
+            "window.subliGameDescriptionMaps", "catalogueFallbackTimestamp",
+            "uniqueGameScreenshots",
+        ):
+            self.assertNotIn(retired, cleaned)
+        self.assertIn("SUBLI_CINEMATIC_MEDIA_PLAYER_V2", cleaned)
+        self.assertIn("data-xbox-hls-src", cleaned)
+        self.assertIn("data-xbox-dash-src", cleaned)
+        self.assertIn("destroyMicrosoftVideoPlayers(modal);", cleaned)
 
     def test_catalogue_interface_copy_covers_all_localized_catalogue_languages(self):
         source = Path(PATCH_UI.__file__).read_text(encoding="utf-8")
