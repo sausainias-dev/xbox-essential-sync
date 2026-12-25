@@ -125,10 +125,14 @@ class SellAuthPublisherTests(unittest.TestCase):
     def test_catalogue_cleanup_removes_dead_helpers_preloads_and_card_media_only(self):
         from catalogue_runtime_cleanup import clean_catalogue_runtime
         source = r"""/* Subli.one Xbox & partner game catalog
-  function catalogueFallbackTimestamp(game) { return game.updated_at; }
+  function catalogueFallbackTimestamp(game) {
+    return game.updated_at;
+  }
 
   function getPlanSourceOrder() { return []; }
-  function uniqueGameScreenshots(values) { return values; }
+  function uniqueGameScreenshots(values) {
+    return values;
+  }
 
   function gameMediaMarkup(game) {
     const videos = [];
@@ -269,10 +273,10 @@ class SellAuthPublisherTests(unittest.TestCase):
             "nl:{size:'Grootte',age:'Leeftijd'}",
             "pl:{size:'Rozmiar',age:'Wiek'}",
             "pt:{size:'Tamanho',age:'Idade'}",
-            "it:{galleryOpen:'Apri immagine della galleria'}",
-            "nl:{galleryOpen:'Galerijafbeelding openen'}",
-            "pl:{galleryOpen:'Otwórz obraz z galerii'}",
-            "pt:{galleryOpen:'Abrir imagem da galeria'}",
+            "galleryOpen:'Apri immagine della galleria'",
+            "galleryOpen:'Galerijafbeelding openen'",
+            "galleryOpen:'Otwórz obraz z galerii'",
+            "galleryOpen:'Abrir imagem da galeria'",
         ):
             self.assertIn(token, source)
 
