@@ -193,7 +193,7 @@ def optimize_facet_index(source: str) -> str:
 def clean_catalogue_runtime(source: str) -> str:
     """Idempotently remove retired catalogue code and improve detail media playback."""
     if "SUBLI_CATALOGUE_RUNTIME_CLEANUP_V1" in source:
-        return source
+        return optimize_facet_index(source)
 
     source, _ = re.subn(r"\n  function catalogueFallbackTimestamp\(game\) \{.*?\n  \}\n\n(?=  function getPlanSourceOrder)", "\n", source, count=1, flags=re.S)
     source, _ = re.subn(r"\n  function uniqueGameScreenshots\(values\) \{.*?\n  \}\n\n(?=\n  function gameMediaMarkup)", "\n", source, count=1, flags=re.S)
