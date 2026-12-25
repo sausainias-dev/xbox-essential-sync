@@ -198,5 +198,40 @@ class CatalogueRuntimePlaybackTests(unittest.TestCase):
         self.assertEqual(second, cleaned)
 
 
+    def test_existing_v3_runtime_is_upgraded_with_cover_fallback_without_replacing_player(self):
+        existing_v3 = """/* Subli.one Xbox & partner game catalog
+ * SUBLI_CATALOGUE_RUNTIME_CLEANUP_V1
+  function closeGame() {
+    modal.hidden = true;
+  }
+  let activeGalleryIndex = 0;
+  root.addEventListener('error', event => {
+    const image = event.target;
+    if (!image || image.tagName !== 'IMG') return;
+    const tile = image.closest('.sa-xbox-media-gallery-item');
+    if (!tile) return;
+    const gallery = tile.closest('.sa-xbox-media-gallery');
+    tile.remove();
+    if (gallery && !gallery.querySelector('.sa-xbox-media-gallery-item')) gallery.remove();
+  }, true);
+  root.addEventListener('click', event => {});
+  /* SUBLI_CINEMATIC_MEDIA_PLAYER_V3 */
+  const MICROSOFT_HLS_JS = 'https://cdn.jsdelivr.net/npm/hls.js@1.7.5/dist/hls.min.js';
+  const MICROSOFT_DASH_JS = 'https://cdn.dashjs.org/v5.3.0/modern/umd/dash.all.min.js';
+  function loadMicrosoftDashLibrary() {}
+  function fallbackMicrosoftVideo() {}
+  function startMicrosoftNativeHls() {}
+  function destroyMicrosoftVideoPlayers() {}
+  function openGame(game, trigger = null) {}
+*/"""
+        upgraded = CLEANUP.clean_catalogue_runtime(existing_v3)
+        self.assertIn("SUBLI_CATALOGUE_COVER_FALLBACK_RUNTIME_V1", upgraded)
+        self.assertIn("data-xbox-cover-fallback", upgraded)
+        self.assertIn("SUBLI_CINEMATIC_MEDIA_PLAYER_V3", upgraded)
+        self.assertEqual(upgraded.count("SUBLI_CINEMATIC_MEDIA_PLAYER_V3"), 1)
+        self.assertIn("destroyMicrosoftVideoPlayers(modal);", upgraded)
+        self.assertEqual(upgraded, CLEANUP.clean_catalogue_runtime(upgraded))
+
+
 if __name__ == "__main__":
     unittest.main()
