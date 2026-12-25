@@ -201,11 +201,11 @@ def patch_core(source: str) -> str:
         "facet reset UI")
     s = one(s,
         "    activeFiltersNode.replaceChildren();\n",
-        "    FACET_GROUPS.forEach(group => facetState[group].forEach(value => active.push({label:facetCopy[group],value:value})));\n    activeFiltersNode.replaceChildren();\n",
+        "    FACET_GROUPS.forEach(group => facetState[group].forEach(value => active.push({label:facetCopy[group],value:(facetOptions[group].get(value) || {}).label || value,group:group,token:value})));\n    activeFiltersNode.replaceChildren();\n",
         "facet active labels")
     s = one(s,
         "      const chip = document.createElement('span');\n      chip.className = 'sa-xbox-active-filter-chip';\n      chip.textContent = item.value ? `${item.label}: ${item.value}` : item.label;\n      activeFiltersNode.appendChild(chip);",
-        "      const chip = document.createElement(item.group ? 'button' : 'span');\n      chip.className = 'sa-xbox-active-filter-chip';\n      chip.textContent = item.value ? item.label + ': ' + item.value + (item.group ? ' ×' : '') : item.label;\n      if (item.group) { chip.type = 'button'; chip.dataset.xboxFacetRemove = item.group; chip.dataset.xboxFacetValue = item.value; }\n      activeFiltersNode.appendChild(chip);",
+        "      const chip = document.createElement(item.group ? 'button' : 'span');\n      chip.className = 'sa-xbox-active-filter-chip';\n      chip.textContent = item.value ? item.label + ': ' + item.value + (item.group ? ' ×' : '') : item.label;\n      if (item.group) { chip.type = 'button'; chip.dataset.xboxFacetRemove = item.group; chip.dataset.xboxFacetValue = item.token; }\n      activeFiltersNode.appendChild(chip);",
         "facet active chip buttons")
     s = one(s,
         "  function renderGenres() {\n",
