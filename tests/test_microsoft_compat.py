@@ -1,12 +1,75 @@
 import unittest
 
 from microsoft_compat import (
-    _display_date, _index_previous, _match_previous, _platforms,
+    _content_rating, _display_date, _index_previous, _match_previous,
+    _platforms, _trailers,
     build_added_dates_index, build_catalog, build_upcoming_feed,
 )
 
 
 class MicrosoftCompatTests(unittest.TestCase):
+    def test_microsoft_trailer_formaturl_hls_dash_and_preview_image_are_normalized(self):
+        product = {
+            "Trailers": [
+                {
+                    "Caption": "33 Immortals - Announcement Trailer",
+                    "ClosedCaptionsURL": None,
+                    "PreviewImageURL": "https://store-images.s-microsoft.com/image/trailer-preview",
+                    "FormatURL": {
+                        "Smooth": None,
+                        "Dash": "https://cdn.trailers.xboxservices.com/trailers/example/manifest.mpd",
+                        "Hls": "https://cdn.trailers.xboxservices.com/trailers/example/manifest.m3u8?packagedStreaming=true",
+                    },
+                },
+                {
+                    "Caption": "Second trailer",
+                    "PreviewImageURL": "https://store-images.s-microsoft.com/image/second-preview",
+                    "FormatURL": {
+                        "Smooth": None,
+                        "Dash": "https://cdn.trailers.xboxservices.com/trailers/example/second.mpd",
+                        "Hls": "https://cdn.trailers.xboxservices.com/trailers/example/second.m3u8",
+                    },
+                },
+            ]
+        }
+        trailers = _trailers(product)
+        self.assertEqual(len(trailers), 2)
+        self.assertEqual(trailers[0]["title"], "33 Immortals - Announcement Trailer")
+        self.assertEqual(trailers[0]["url"], "https://cdn.trailers.xboxservices.com/trailers/example/manifest.m3u8?packagedStreaming=true")
+        self.assertEqual(trailers[0]["type"], "hls")
+        self.assertEqual(trailers[0]["dash_url"], "https://cdn.trailers.xboxservices.com/trailers/example/manifest.mpd")
+        self.assertEqual(trailers[0]["thumbnail_url"], "https://store-images.s-microsoft.com/image/trailer-preview")
+        self.assertEqual(trailers[0]["source"], "Microsoft")
+
+    def test_microsoft_content_rating_long_name_age_and_rating_system_are_normalized(self):
+        raw = {
+            "LongName": "PEGI 12",
+            "Description": "Suitable for ages twelve and up.",
+            "Age": 12,
+            "LogoUrl": "https://store-images.s-microsoft.com/image/pegi-logo",
+            "RatingSystemUrl": "https://www.pegi.info",
+            "RatingSystem": "PEGI",
+            "LocalizedDescriptors": ["Violence"],
+        }
+        original, system, value, age = _content_rating({"ContentRating": raw})
+        self.assertEqual(original, raw)
+        self.assertEqual(system, "PEGI")
+        self.assertEqual(value, "12")
+        self.assertEqual(age, 12)
+
+    def test_microsoft_content_rating_can_use_long_name_without_embedded_board_prefix(self):
+        original, system, value, age = _content_rating({
+            "ContentRating": {
+                "LongName": "Teen",
+                "Age": "13",
+                "RatingSystem": "ESRB",
+                "LocalizedDescriptors": ["Violence"],
+            }
+        })
+        self.assertEqual(system, "ESRB")
+        self.assertEqual(value, "Teen")
+        self.assertEqual(age, 13)
+
     def test_platform_names_match_site_contract(self):
         self.assertEqual(_platforms({"AvailablePlatforms": ["XboxSeriesX", "XboxOne", "PC", "XCloud"]}),
             ["Xbox Series X|S", "Xbox One", "PC (Microsoft Windows)", "Cloud Gaming"])
