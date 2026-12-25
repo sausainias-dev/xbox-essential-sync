@@ -52,6 +52,11 @@ EDITORIAL_ASSETS = (
 )
 
 
+THEME_ASSETS = (
+    "subli-game-detail-cinematic.css",
+)
+
+
 RETIRED_THEME_ASSETS = {
     "xbox-essential-20261225002310.json": {
         "replacement_asset": "xbox-essential.json",
@@ -998,6 +1003,15 @@ def main() -> None:
     if not (theme_dir / "layouts" / "master.njk").is_file() or not assets.is_dir():
         raise SystemExit(f"SellAuth theme was not pulled completely: {theme_dir}")
 
+    theme_asset_dir = ROOT / "theme-assets"
+    copied_theme_assets = []
+    for name in THEME_ASSETS:
+        source = theme_asset_dir / name
+        if not source.is_file():
+            raise SystemExit(f"Canonical SellAuth theme asset is missing: {source}")
+        shutil.copy2(source, assets / name)
+        copied_theme_assets.append(name)
+
     editorial_dir = ROOT / "data" / "editorial"
     copied_editorial = []
     required_editorial_assets = ("xbox-catalogue-gamepass-dlc.json",)
@@ -1130,6 +1144,7 @@ def main() -> None:
             "game_count": len(upcoming.get("games", [])),
         },
         "editorial_assets_copied": copied_editorial,
+        "theme_assets_copied": copied_theme_assets,
         "retired_theme_assets": retired_asset_cleanup,
         "retired_asset_delete_allowlist": sorted(item["file"] for item in retired_asset_cleanup["files"]),
         "localized_json_migration": localized_json_migration,
