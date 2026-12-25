@@ -686,6 +686,20 @@ class MicrosoftCatalog:
                 if values:
                     product[field] = values
 
+            # Media collections are complementary across hydrations: union them
+            # instead of allowing an empty remote list to suppress mobile details.
+            for field in ("Screenshots", "Trailers"):
+                combined = []
+                for source in (remote[product_id], mobile_product):
+                    entries = source.get(field)
+                    if not isinstance(entries, list):
+                        continue
+                    for entry in entries:
+                        if isinstance(entry, (dict, str)) and entry not in combined:
+                            combined.append(entry)
+                if combined:
+                    product[field] = combined
+
             # Preserve the raw mobile response for auditability and future schema additions.
             product["_MobileDetailsForConsole"] = mobile_product
             self._apply_mobile_platform_fallback(product)
