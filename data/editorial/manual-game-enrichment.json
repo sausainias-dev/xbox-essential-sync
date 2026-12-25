@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "updated_at": null,
+  "policy": {
+    "identity": "Uppercase Microsoft product ID",
+    "ownership": "This file is the authoritative overlay for manually researched enrichment. Microsoft synchronization must never overwrite these fields.",
+    "empty_fields": "Blank or omitted form fields preserve existing manually entered values.",
+    "assistant_editing": "The assistant may update this same file directly through the connected GitHub repository."
+  },
+  "games": {}
+}
