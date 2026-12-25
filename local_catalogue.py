@@ -134,6 +134,19 @@ def _atomic_json(path: Path, payload: dict) -> None:
         raise
 
 
+def load_existing_local_database(db_path: Path | None = None) -> dict:
+    """Load the canonical DB. Regular sync must never rebuild it from a generated feed."""
+    path = db_path or DEFAULT_DB_PATH
+    db = _load_json(path)
+    if db is None:
+        raise RuntimeError(
+            f"Canonical local database is missing: {path}. "
+            "Run the explicit one-time migration; generated catalogue files are not DB backups."
+        )
+    validate_local_database(db)
+    return db
+
+
 def _legacy_record(game: dict, now: str) -> dict:
     data = copy.deepcopy(game)
     product_id = product_id_from_game(data)
@@ -1129,6 +1142,237 @@ def filter_dlc_from_upcoming(upcoming: dict, db: dict) -> dict:
         "source": "Subli.one local DLC registry",
     }
     return result
+
+
+SPECIALIZED_LOCAL_FIELDS = {
+    "game_modes", "game_style", "community_rating", "community_sentiment",
+    "community_rating_count", "community_total", "community_status_counts",
+    "editorial", "seo", "local_notes",
+}
+SPECIALIZED_PLAYTIME_FIELDS = {
+    "main_story_hours", "main_story_hours_type", "main_story_hours_estimate_type",
+    "main_plus_extras_hours", "main_plus_extras_hours_type",
+    "completionist_hours", "completionist_hours_type", "completion_100_hours",
+    "playtime_category", "playtime_hours", "playtime_estimate_type",
+    "playtime_source_url", "playtime_confidence", "last_verified",
+    "early_access_hours", "early_access_hours_type",
+}
+SPECIALIZED_DLC_LOCAL_FIELDS = SPECIALIZED_LOCAL_FIELDS | {
+    "description", "description_en", "url", "year", "platforms",
+    "standalone_expansion", "requires_base_game",
+}
+
+
+def _specialized_rows(payload: object, filename: str) -> list[dict]:
+    if not isinstance(payload, dict):
+        raise RuntimeError(f"Specialized data file {filename} must contain a JSON object.")
+    rows = payload.get("games")
+    if isinstance(rows, list):
+        return [row for row in rows if isinstance(row, dict)]
+    if isinstance(rows, dict):
+        output = []
+        for name, value in rows.items():
+            if isinstance(value, dict):
+                output.append({"name": name, **value})
+            elif isinstance(value, str):
+                output.append({"name": name, "description": value})
+        return output
+    if isinstance(payload.get("records"), list):
+        return [row for row in payload["records"] if isinstance(row, dict)]
+    raise RuntimeError(f"Specialized data file {filename} has no games/records collection.")
+
+
+def _specialized_match(row: dict, records: dict) -> str | None:
+    explicit_id = None
+    for field in ("product_id", "xbox_product_id", "store_product_id", "productId", "ProductId"):
+        explicit_id = product_id_from_game({"product_id": row.get(field)})
+        if explicit_id:
+            break
+    if explicit_id:
+        candidates = [
+            key for key, record in records.items()
+            if isinstance(record, dict)
+            and str(record.get("product_id") or key).strip().upper() == explicit_id
+        ]
+        return candidates[0] if len(candidates) == 1 else None
+
+    title = _normal_title(row.get("name") or row.get("title"))
+    if not title:
+        return None
+    year = row.get("year") or row.get("release_year")
+    matches = []
+    for key, record in records.items():
+        data = record.get("data") if isinstance(record, dict) else None
+        if not isinstance(data, dict) or _normal_title(data.get("name")) != title:
+            continue
+        if year and data.get("year") and str(year) != str(data.get("year")):
+            continue
+        matches.append(key)
+    return matches[0] if len(matches) == 1 else None
+
+
+def _read_specialized_json(path: Path) -> dict:
+    try:
+        payload = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError) as exc:
+        raise RuntimeError(f"Cannot read specialized local data {path.name}: {exc}") from exc
+    if not isinstance(payload, dict):
+        raise RuntimeError(f"Specialized local data {path.name} must be a JSON object.")
+    return payload
+
+
+def apply_specialized_catalogue_sources(
+    catalogue: dict,
+    db: dict,
+    root: Path | None = None,
+) -> dict:
+    """Merge each local JSON domain into only its owned fields.
+
+    Microsoft-owned game facts are intentionally absent from the editable
+    allow-lists. Ambiguous title matches are skipped rather than guessed.
+    """
+    base = root or ROOT
+    editorial = base / "data" / "editorial"
+    games = db.get("games")
+    dlc_records = db.get("dlc")
+    if not isinstance(games, dict) or not isinstance(dlc_records, dict):
+        raise RuntimeError("Canonical DB must contain games and dlc objects.")
+
+    counts = {"local_metadata": 0, "playtime": 0, "translations": {}, "ambiguous_or_unmatched": 0}
+
+    def apply_rows(filename: str, allowed_fields: set[str], target: str) -> None:
+        path = editorial / filename
+        if not path.is_file():
+            raise RuntimeError(f"Required specialized local data file is missing: {path}")
+        payload = _read_specialized_json(path)
+        for row in _specialized_rows(payload, filename):
+            name = row.get("name") or row.get("title")
+            if row.get("is_dlc") is True or row.get("entity_type") == "dlc":
+                alias = _dlc_alias_key(name)
+                matches = []
+                for key, record in dlc_records.items():
+                    aliases = [record.get("name"), *(record.get("aliases") or [])]
+                    local_data = record.get("local_data")
+                    if isinstance(local_data, dict):
+                        aliases.append(local_data.get("name"))
+                    if alias and alias in {_dlc_alias_key(value) for value in aliases if value}:
+                        matches.append(key)
+                if len(matches) != 1:
+                    counts["ambiguous_or_unmatched"] += 1
+                    continue
+                record = dlc_records[matches[0]]
+                target_obj = record.setdefault(target, {})
+                if not isinstance(target_obj, dict):
+                    raise RuntimeError(f"DLC {matches[0]} has invalid {target} data.")
+                for field in allowed_fields:
+                    value = row.get(field)
+                    if value not in (None, "", [], {}):
+                        target_obj[field] = copy.deepcopy(value)
+                continue
+
+            key = _specialized_match(row, games)
+            if key is None:
+                counts["ambiguous_or_unmatched"] += 1
+                continue
+            record = games[key]
+            data = record.setdefault("data", {})
+            if not isinstance(data, dict):
+                raise RuntimeError(f"Canonical game {key} has invalid data.")
+            for field in allowed_fields:
+                value = row.get(field)
+                if value not in (None, "", [], {}):
+                    data[field] = copy.deepcopy(value)
+            if target == "playtime":
+                playtime = {
+                    field: copy.deepcopy(row[field])
+                    for field in allowed_fields if field in row and row[field] not in (None, "", [], {})
+                }
+                data["playtime"] = {**(data.get("playtime") if isinstance(data.get("playtime"), dict) else {}), **playtime}
+            counts[target] += 1
+
+    apply_rows("xbox-catalogue-local-metadata.json", SPECIALIZED_LOCAL_FIELDS, "local_metadata")
+    apply_rows("xbox-catalogue-playtime.json", SPECIALIZED_PLAYTIME_FIELDS, "playtime")
+
+    locale_files = {
+        "lt": "xbox-game-pass-ultimate-lt-descriptions.json",
+        "en": "xbox-game-pass-ultimate-en-descriptions.json",
+        "de": "xbox-game-pass-ultimate-de-descriptions.json",
+        "fr": "xbox-game-pass-ultimate-fr-descriptions.json",
+        "es": "xbox-game-pass-ultimate-es-descriptions.json",
+    }
+    for locale, filename in locale_files.items():
+        path = editorial / filename
+        if not path.is_file():
+            raise RuntimeError(f"Required localization source is missing: {path}")
+        payload = _read_specialized_json(path)
+        rows = _specialized_rows(payload, filename)
+        applied = 0
+        for row in rows:
+            key = _specialized_match(row, games)
+            if key is None:
+                counts["ambiguous_or_unmatched"] += 1
+                continue
+            description = row.get("description") or row.get("description_" + locale)
+            if not isinstance(description, str) or not description.strip():
+                continue
+            data = games[key].setdefault("data", {})
+            translations = data.setdefault("localized_descriptions", {})
+            if not isinstance(translations, dict):
+                raise RuntimeError(f"Game {key} has invalid localized_descriptions.")
+            translations[locale] = description.strip()
+            applied += 1
+        counts["translations"][locale] = applied
+
+    # The local DLC index owns editorial metadata only. It never determines
+    # current Game Pass membership; only this sync's Microsoft Durable snapshot does.
+    dlc_path = editorial / "xbox-catalogue-dlc-index.json"
+    if dlc_path.is_file():
+        payload = _read_specialized_json(dlc_path)
+        rows = payload.get("records")
+        if not isinstance(rows, list):
+            raise RuntimeError("DLC index records must be an array.")
+        for row in rows:
+            if not isinstance(row, dict) or not row.get("is_dlc"):
+                continue
+            canonical_id = str(row.get("canonical_content_id") or "").strip()
+            record = dlc_records.get(canonical_id)
+            if record is None:
+                aliases = {_dlc_alias_key(value) for value in [row.get("name"), *(row.get("aliases") or [])] if value}
+                matching = [
+                    value for value in dlc_records.values()
+                    if aliases & {_dlc_alias_key(alias) for alias in [value.get("name"), *(value.get("aliases") or [])] if alias}
+                ]
+                if len(matching) == 1:
+                    record = matching[0]
+            if record is None:
+                # Local research does not create an active DLC record.
+                continue
+            local_data = record.setdefault("local_data", {})
+            for field in SPECIALIZED_DLC_LOCAL_FIELDS:
+                value = row.get(field)
+                if value not in (None, "", [], {}):
+                    local_data[field] = copy.deepcopy(value)
+            if isinstance(row.get("playtime"), dict):
+                record["playtime"] = copy.deepcopy(row["playtime"])
+            for field in ("base_game_product_id", "base_game_name", "requires_base_game", "standalone_expansion"):
+                if row.get(field) not in (None, "") and not record.get(field):
+                    record[field] = copy.deepcopy(row[field])
+
+    active_by_pid = {
+        product_id_from_game(row): row
+        for row in catalogue.get("games", [])
+        if isinstance(row, dict) and product_id_from_game(row)
+    }
+    for key, record in games.items():
+        if not isinstance(record, dict) or not (record.get("availability") or {}).get("is_current"):
+            continue
+        pid = str(record.get("product_id") or key).strip().upper()
+        row = active_by_pid.get(pid)
+        if row is not None and isinstance(record.get("data"), dict):
+            for field in LOCAL_ENRICHMENT_FIELDS:
+                if field in record["data"]:
+                    row[field] = copy.deepcopy(record["data"][field])
+    return counts
 
 
 def validate_storefront_catalogue(catalogue: dict) -> dict:
