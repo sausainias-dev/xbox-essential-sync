@@ -945,7 +945,13 @@ def merge_local_catalogue(
     for pid, row in list(db["non_game_products"].items()):
         if isinstance(row, dict) and str(row.get("microsoft_product_type") or "").casefold() == "durable":
             if pid not in active_dlc_product_ids:
-                dlc_key = "dlc:" + str(pid).casefold()
+                prior_matches = [
+                    key for key, value in db["dlc"].items()
+                    if isinstance(value, dict) and pid in (value.get("microsoft_product_ids") or [])
+                ]
+                if len(prior_matches) > 1:
+                    raise RuntimeError(f"Inactive Durable product ID {pid} is linked to multiple DLC records.")
+                dlc_key = prior_matches[0] if prior_matches else "dlc:" + str(pid).casefold()
                 record = db["dlc"].setdefault(dlc_key, {
                     "canonical_content_id": dlc_key,
                     "product_id": pid,
@@ -1502,6 +1508,14 @@ def validate_local_database(db: dict, allow_legacy_durable: bool = False) -> dic
             if pid in ids:
                 raise RuntimeError(f"Duplicate Microsoft product ID in local DB: {pid}")
             ids.add(pid)
+        source_ids = data.get("source_product_ids") if isinstance(data.get("source_product_ids"), list) else []
+        for source_pid in source_ids:
+            source_pid = str(source_pid).strip().upper()
+            if not source_pid:
+                continue
+            if source_pid in ids:
+                raise RuntimeError(f"Duplicate Microsoft source product ID in local DB: {source_pid}")
+            ids.add(source_pid)
         if record.get("entity_type") == "dlc" or data.get("is_dlc"):
             raise RuntimeError(f"DLC is stored in the games collection: {key}")
         if (record.get("availability") or {}).get("is_current"):
