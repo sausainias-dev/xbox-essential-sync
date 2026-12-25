@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "catalogue_id": "subli-xbox-game-pass-local-data",
   "generated_at": "2026-12-25",
   "ownership": {
@@ -8,18 +8,42 @@
       "source_product_ids",
       "current plans",
       "new/leaving plan flags",
-      "official plan dates"
+      "official plan dates",
+      "description",
+      "developer",
+      "publisher",
+      "genres",
+      "platforms",
+      "cover and tile artwork",
+      "hero and titled hero artwork",
+      "screenshots and image gallery",
+      "trailers and videos",
+      "approximate install size in bytes",
+      "content rating system and rating value"
     ],
     "local": [
-      "editorial descriptions",
-      "translations",
-      "playtime estimates",
-      "DLC classification and relationships",
+      "reviewed translations",
+      "playtime estimates and provenance",
+      "game modes and style",
       "community data",
       "local notes",
       "manual SEO fields",
-      "curated artwork"
-    ]
+      "DLC relation hints for DLC already confirmed in Game Pass by Microsoft"
+    ],
+    "removed_from_manual": [
+      "cover_url",
+      "regional_cover_url",
+      "screenshot_urls",
+      "images",
+      "image_hero_url",
+      "image_titled_hero_url",
+      "trailers",
+      "trailer_url",
+      "gameplay_url",
+      "approximate_size_bytes",
+      "content_rating"
+    ],
+    "gamepass_dlc": "Current Game Pass Durable products are generated from Microsoft's Game Pass product lists into xbox-catalogue-gamepass-dlc.json. The DLC index may provide an optional parent-game hint only; it cannot establish membership."
   },
   "deletion_policy": "Never hard-delete local game, DLC, translation, playtime or editorial records because one Microsoft snapshot omits them.",
   "migration_baselines": {
