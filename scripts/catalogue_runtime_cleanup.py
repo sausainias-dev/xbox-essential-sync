@@ -283,7 +283,9 @@ def optimize_facet_index(source: str) -> str:
 
 def clean_catalogue_runtime(source: str) -> str:
     """Idempotently remove retired catalogue code and improve detail media playback."""
-    if "SUBLI_CATALOGUE_RUNTIME_CLEANUP_V1" in source and "SUBLI_CINEMATIC_MEDIA_PLAYER_V3" in source:
+    if ("SUBLI_CATALOGUE_RUNTIME_CLEANUP_V1" in source and
+            "SUBLI_CINEMATIC_MEDIA_PLAYER_V3" in source and
+            "SUBLI_CATALOGUE_COVER_FALLBACK_RUNTIME_V1" in source):
         return optimize_facet_index(source)
 
     source, _ = re.subn(r"\n  function catalogueFallbackTimestamp\(game\) \{.*?\n  \}\n\n(?=  function getPlanSourceOrder)", "\n", source, count=1, flags=re.S)
@@ -366,7 +368,8 @@ def clean_catalogue_runtime(source: str) -> str:
     if error_start >= 0:
         error_end = source.find("  root.addEventListener('click', event => {\n", error_start)
         if error_end < 0: raise RuntimeError("Gallery click handler not found after image-error listener.")
-        gallery_error = r'''  root.addEventListener('error', event => {
+        gallery_error = r'''  /* SUBLI_CATALOGUE_COVER_FALLBACK_RUNTIME_V1 */
+  root.addEventListener('error', event => {
     const image = event.target;
     if (!image || image.tagName !== 'IMG') return;
 
