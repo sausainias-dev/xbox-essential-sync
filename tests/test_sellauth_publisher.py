@@ -310,6 +310,28 @@ class SellAuthPublisherTests(unittest.TestCase):
             self.assertIn("subli-microsoft-catalogue-last-check-v2", result)
             self.assertNotIn("raw.githubusercontent.com", result)
 
+
+    def test_random_picks_template_reassembles_catalogue_shards(self):
+        template = (
+            '<section data-xgp-random data-live-url="{{ \'xbox-essential.json\' | assetUrl }}"></section>\n'
+            '<script>\n'
+            '  function fetchJson(url, timeoutMs) { return Promise.resolve({}); }\n'
+            '  async function loadGames() {\n'
+            '    var payload = await fetchJson(liveUrl, 15000);\n'
+            '    return payload;\n'
+            '  }\n'
+            '  function platformLabels(platforms) { return platforms; }\n'
+            '</script>\n'
+        )
+        patched = PREPARE.patch_random_pick_template(template, Path("custom-page-ka-zaisti-xbox-game-pass.njk"))
+        self.assertIn("SUBLI_XGP_RANDOM_CHUNK_LOADER_V1", patched)
+        self.assertIn("await fetchCatalogueJson(liveUrl, 15000)", patched)
+        self.assertIn("new URL(descriptor.file, url)", patched)
+        self.assertEqual(
+            PREPARE.patch_random_pick_template(patched, Path("custom-page-ka-zaisti-xbox-game-pass.njk")),
+            patched,
+        )
+
     def test_nunjucks_feed_attributes_are_local_assets(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)
