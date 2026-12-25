@@ -170,8 +170,31 @@ def _screenshots(product):
     return _media_urls(product, "Screenshots")
 
 
-def _trailers(product):
-    return _media_urls(product, "Trailers", limit=20)
+def _trailer_assets(product):
+    """Keep Microsoft video records explicitly classified as trailers."""
+    videos = product.get("Videos")
+    if isinstance(videos, list):
+        result = []
+        for video in videos:
+            if not isinstance(video, dict):
+                continue
+            purpose = video.get("VideoPurpose")
+            if not isinstance(purpose, str) or purpose.strip().casefold() != "trailer":
+                continue
+            urls = _media_urls({"items": [video]}, "items", limit=1)
+            if not urls:
+                continue
+            asset = copy.deepcopy(video)
+            asset["url"] = urls[0]
+            if asset not in result:
+                result.append(asset)
+        return result[:30]
+
+    # Backward compatibility for catalog responses that still expose Trailers.
+    result = []
+    for url in _media_urls(product, "Trailers", limit=30):
+        result.append({"url": url, "VideoPurpose": "trailer"})
+    return result
 
 
 def _size_bytes(value):
@@ -252,7 +275,9 @@ def _microsoft_item(source_game, product, old, language):
     item["hero_url"] = _image(product, "Image_Hero")
     item["titled_hero_url"] = _image(product, "Image_TitledHero")
     item["screenshot_urls"] = _screenshots(product)
-    item["trailer_urls"] = _trailers(product)
+    trailer_assets = _trailer_assets(product)
+    item["trailer_urls"] = [asset["url"] for asset in trailer_assets]
+    item["trailer_metadata"] = trailer_assets
     item["size_bytes"] = _size_bytes(product.get("ApproximateSizeInBytes"))
     content_rating = copy.deepcopy(product.get("ContentRating"))
     rating_system, rating_value = _content_rating_parts(content_rating)
