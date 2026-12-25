@@ -58,7 +58,7 @@ EDITORIAL_ASSETS = (
 RETIRED_THEME_JSON_ASSETS = {
     "xbox-essential-20261225002310.json": {
         "replacement_asset": "xbox-essential.json",
-        "reason": "Dated duplicate of the generated catalogue; rollback uses the canonical GitHub history.",
+        "reason": "Dated duplicate of the generated catalogue; the original is preserved in the pre-deploy theme backup.",
     },
     "xbox-catalogue-fallback.json": {
         "replacement_asset": "xbox-catalogue-local-metadata.json and xbox-catalogue-playtime.json",
@@ -679,7 +679,7 @@ def compact_retired_theme_assets(assets_dir: Path) -> dict:
             "retired": True,
             "replacement_asset": metadata["replacement_asset"],
             "reason": metadata["reason"],
-            "note": "Original file is retained in the pre-deploy theme backup archive.",
+            "note": "Original file is retained in xbox-theme-retired-assets-backup.zip.",
         }
         path.write_text(
             json.dumps(tombstone, ensure_ascii=False, separators=(",", ":")) + "\n",
@@ -866,6 +866,7 @@ def main() -> None:
             "game_count": len(upcoming.get("games", [])),
         },
         "editorial_assets_copied": copied_editorial,
+        "retired_theme_assets": retired_asset_cleanup,
         "interface_locales_copied": copied_locales,
         "rollback_source": "GitHub main commit history for xbox-essential.json and upcoming-game-pass-games.json",
         "retention_policy": "Existing SellAuth snapshots are never removed; new rollback versions are retained in Git history to avoid duplicate theme storage.",
