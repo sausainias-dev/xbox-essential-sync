@@ -185,6 +185,18 @@ class CatalogueRuntimePlaybackTests(unittest.TestCase):
   function closeGame() {
     modal.hidden = true;
   }
+  let activeGalleryIndex = 0;
+  root.addEventListener('error', event => {
+    const image = event.target;
+    if (!image || image.tagName !== 'IMG') return;
+    const tile = image.closest('.sa-xbox-media-gallery-item');
+    if (!tile) return;
+    tile.remove();
+  }, true);
+  root.addEventListener('click', event => {
+    const button = event.target.closest('[data-xbox-gallery-open]');
+    if (button) event.preventDefault();
+  });
   const MICROSOFT_HLS_JS = 'https://cdn.jsdelivr.net/npm/hls.js@1.7.5/dist/hls.min.js';
   function openGame(game, trigger = null) {}
 */"""
