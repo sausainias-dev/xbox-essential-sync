@@ -274,7 +274,7 @@ class SellAuthPublisherTests(unittest.TestCase):
             path = Path(temp) / "xbox-catalogue-core.js"
             path.write_text(
                 "const endpoint = 'https://raw.githubusercontent.com/sausainias-dev/xbox-essential-sync/main/xbox-essential.json?v=old';\n"
-                "const catalogueDeliveryEndpoints = [\n"
+                "  const catalogueDeliveryEndpoints = [\n"
                 "  { url: endpoint, label: 'microsoft-live' },\n"
                 "  { url: endpointMirror, label: 'microsoft-cdn-mirror' }\n"
                 "];\n"
