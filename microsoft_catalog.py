@@ -137,6 +137,48 @@ def filter_game_products(
     return included, excluded
 
 
+def active_game_pass_durable_products(
+    raw_products: dict[str, dict[str, Any]],
+    raw_membership: dict[str, list[str]],
+    new_ids: dict[str, set[str]] | None = None,
+    leaving_ids: dict[str, set[str]] | None = None,
+    new_order: dict[str, dict[str, int]] | None = None,
+    leaving_order: dict[str, dict[str, int]] | None = None,
+) -> list[dict[str, Any]]:
+    """Select only Microsoft Durable products currently listed in a Game Pass plan."""
+    new_ids = new_ids or {}
+    leaving_ids = leaving_ids or {}
+    new_order = new_order or {}
+    leaving_order = leaving_order or {}
+    result = []
+    for product_id, product in raw_products.items():
+        if not isinstance(product, dict) or str(product.get("ProductType") or "").strip().casefold() != "durable":
+            continue
+        plans = [
+            plan for plan in GAME_PASS_PLANS
+            if plan in raw_membership.get(product_id, [])
+        ]
+        if not plans:
+            continue
+        result.append({
+            "product_id": product_id,
+            "name": _product_title(product),
+            "plans": plans,
+            "new_plans": [plan for plan in plans if product_id in new_ids.get(plan, set())],
+            "leaving_plans": [plan for plan in plans if product_id in leaving_ids.get(plan, set())],
+            "new_plan_order": {
+                plan: new_order[plan][product_id]
+                for plan in plans if product_id in new_order.get(plan, {})
+            },
+            "leaving_plan_order": {
+                plan: leaving_order[plan][product_id]
+                for plan in plans if product_id in leaving_order.get(plan, {})
+            },
+        })
+    result.sort(key=lambda item: (item["name"].casefold(), item["product_id"]))
+    return result
+
+
 def _normalised_title(value: Any) -> str:
     """Normalize store titles without retaining decomposed trademark suffixes."""
     if not isinstance(value, str):
@@ -806,33 +848,9 @@ class MicrosoftCatalog:
         # Only Microsoft Durable products present in a current Game Pass plan
         # are DLC catalogue candidates. Coming-soon and EA Play / Ubisoft side
         # lists do not qualify as active Game Pass DLC.
-        durable_products = []
-        for product_id, product_type in non_game_products.items():
-            product = raw_products.get(product_id)
-            if str(product_type).strip().casefold() != "durable" or not isinstance(product, dict):
-                continue
-            active_plans = [
-                plan for plan in GAME_PASS_PLANS
-                if plan in raw_membership.get(product_id, [])
-            ]
-            if not active_plans:
-                continue
-            durable_products.append({
-                "product_id": product_id,
-                "name": _product_title(product),
-                "plans": active_plans,
-                "new_plans": [plan for plan in active_plans if product_id in new_ids.get(plan, set())],
-                "leaving_plans": [plan for plan in active_plans if product_id in leaving_ids.get(plan, set())],
-                "new_plan_order": {
-                    plan: new_order[plan][product_id]
-                    for plan in active_plans if product_id in new_order.get(plan, {})
-                },
-                "leaving_plan_order": {
-                    plan: leaving_order[plan][product_id]
-                    for plan in active_plans if product_id in leaving_order.get(plan, {})
-                },
-            })
-        durable_products.sort(key=lambda item: (item["name"].casefold(), item["product_id"]))
+        durable_products = active_game_pass_durable_products(
+            raw_products, raw_membership, new_ids, leaving_ids, new_order, leaving_order
+        )
 
         def remap_ids(values):
             return list(dict.fromkeys(
