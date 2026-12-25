@@ -1255,8 +1255,8 @@ def validate_local_database(db: dict) -> dict:
         if record.get("is_game") is not False or record.get("is_dlc") is not True:
             raise RuntimeError(f"Active Durable DLC has invalid entity flags: {key}")
         pid = str(record.get("product_id") or product_id_from_game(data)).strip().upper()
-        if not pid or pid in active_dlc_ids:
-            raise RuntimeError(f"Missing or duplicate active Durable product ID: {key}")
+        if not pid or pid in active_dlc_ids or pid in ids:
+            raise RuntimeError(f"Missing, duplicate or game-overlapping active Durable product ID: {key}")
         active_dlc_ids.add(pid)
         plans = availability.get("plans") or data.get("plans") or []
         if not plans or not set(plans).issubset({"essential", "pc", "premium", "ultimate"}):
