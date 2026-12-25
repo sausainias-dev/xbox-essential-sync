@@ -392,6 +392,16 @@ class SellAuthPublisherTests(unittest.TestCase):
             layouts = theme / "layouts"
             assets.mkdir()
             layouts.mkdir()
+            (assets / "xbox-catalogue-local-data-manifest.json").write_text(
+                json.dumps({
+                    "retired_sources_removed": [
+                        "xbox-game-pass-ultimate-de-descriptions.js",
+                        "xbox-game-pass-ultimate-fr-descriptions.js",
+                        "xbox-game-pass-ultimate-es-descriptions.js",
+                    ]
+                }),
+                encoding="utf-8",
+            )
             template = """  const localizedMapUrls = {
     'xbox-game-pass-ultimate-spiele': "{{ 'xbox-game-pass-ultimate-de-descriptions.js' | assetUrl }}",
     'jeux-xbox-game-pass-ultimate': "{{ 'xbox-game-pass-ultimate-fr-descriptions.js' | assetUrl }}",
