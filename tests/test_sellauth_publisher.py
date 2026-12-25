@@ -106,8 +106,8 @@ class SellAuthPublisherTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as temp:
             path = Path(temp) / "custom.js"
             path.write_text(
-                "const endpoint = 'https://raw.githubusercontent.com/sausainias-dev/xbox-essential-sync/main/xbox-essential.json?v=old';\\n"
-                "const endpointMirror = 'https://cdn.jsdelivr.net/gh/sausainias-dev/xbox-essential-sync@main/xbox-essential.json?v=old';\\n"
+                "const endpoint = 'https://raw.githubusercontent.com/sausainias-dev/xbox-essential-sync/main/xbox-essential.json?v=old';\n"
+                "const endpointMirror = 'https://cdn.jsdelivr.net/gh/sausainias-dev/xbox-essential-sync@main/xbox-essential.json?v=old';\n"
                 "for (const delivery of [endpoint, endpointMirror]) { fetch(delivery); }",
                 encoding="utf-8",
             )
