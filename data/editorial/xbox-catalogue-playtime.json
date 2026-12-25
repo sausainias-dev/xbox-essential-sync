@@ -10,14 +10,22 @@
     {
       "name": "33 Immortals",
       "year": 2026,
-      "main_story_hours": 5.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 5,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/252828",
+      "playtime_confidence": "medium"
     },
     {
       "name": "9 Kings",
       "year": 2026,
       "main_story_hours": 5.2,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/288741",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Abiotic Factor",
@@ -50,7 +58,11 @@
       "name": "Aerial_Knight's DropShot",
       "year": 2026,
       "main_story_hours": 1.6,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/342901",
+      "playtime_confidence": "medium"
     },
     {
       "name": "A Game About Digging A Hole",
@@ -85,8 +97,12 @@
     {
       "name": "Age of Mythology: Retold",
       "year": 2024,
-      "main_story_hours": 25.0,
-      "main_story_hours_type": "community_average"
+      "main_story_hours": 25,
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/222803",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Alice: Madness Returns",
@@ -116,7 +132,11 @@
       "name": "Aphelion",
       "year": 2026,
       "main_story_hours": 7.5,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/348192",
+      "playtime_confidence": "medium"
     },
     {
       "name": "ARC Raiders",
@@ -136,8 +156,12 @@
     {
       "name": "Ark: Survival Ascended",
       "year": 2023,
-      "main_story_hours": 277.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 277,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/250509",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Ark: Survival Evolved",
@@ -212,13 +236,21 @@
       "name": "Assassin's Creed Mirage",
       "year": 2023,
       "main_story_hours": 16,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/215060",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Assassin's Creed Odyssey",
       "year": 2018,
-      "main_story_hours": 46.0,
-      "main_story_hours_type": "community_average"
+      "main_story_hours": 46,
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/103054",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Assassin's Creed Origins",
@@ -253,14 +285,22 @@
     {
       "name": "Assassin's Creed Syndicate",
       "year": 2015,
-      "main_story_hours": 19.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 19,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/8263",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Assassin's Creed: The Ezio Collection",
       "year": 2016,
-      "main_story_hours": 51.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 51,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/23954",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Assassin's Creed Unity",
@@ -280,8 +320,12 @@
     {
       "name": "Assassin's Creed Valhalla",
       "year": 2020,
-      "main_story_hours": 61.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 61,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/133004",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Astroneer",
@@ -353,7 +397,11 @@
       "name": "Baldur's Gate and Baldur's Gate II: Enhanced Editions",
       "year": 2019,
       "main_story_hours": 31.1,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/124786",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Banishers: Ghosts of New Eden",
@@ -376,8 +424,12 @@
     {
       "name": "Batman: Arkham Knight",
       "year": 2015,
-      "main_story_hours": 17.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 17,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "community_main_story_average",
+      "playtime_estimate_type": "Archived community main-story average",
+      "playtime_source_url": "https://gamescriptions.com/game/5503",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Battlefield 1",
@@ -388,14 +440,22 @@
     {
       "name": "Battlefield 2042",
       "year": 2021,
-      "main_story_hours": 43.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 43,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/125166",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Battlefield 3",
       "year": 2011,
       "main_story_hours": 6.1,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/343",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Battlefield 4",
@@ -427,13 +487,21 @@
       "name": "Battlefield Hardline",
       "year": 2015,
       "main_story_hours": 7.3,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/7081",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Battlefield V",
       "year": 2018,
       "main_story_hours": 6.3,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/83728",
+      "playtime_confidence": "medium"
     },
     {
       "name": "BattleTech",
@@ -445,7 +513,11 @@
       "name": "Battletoads",
       "year": 2020,
       "main_story_hours": 4.2,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "community_main_story_average",
+      "playtime_estimate_type": "Archived community main-story average",
+      "playtime_source_url": "https://gamescriptions.com/game/103289",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Bejeweled 2",
@@ -457,13 +529,21 @@
       "name": "Bejeweled 3",
       "year": 2011,
       "main_story_hours": 4.5,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "community_main_story_average",
+      "playtime_estimate_type": "Archived community main-story average",
+      "playtime_source_url": "https://gamescriptions.com/game/202091",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Ben 10: Power Trip",
       "year": 2020,
       "main_story_hours": 4.8,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/136659",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Beyond These Stars",
@@ -482,13 +562,21 @@
       "name": "Black Jacket",
       "year": 2026,
       "main_story_hours": 7.5,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/372112",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Bleeding Edge",
       "year": 2020,
       "main_story_hours": 6.6,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "community_main_story_average",
+      "playtime_estimate_type": "Archived community main-story average",
+      "playtime_source_url": "https://gamescriptions.com/game/119260",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Blinx: The Time Sweeper",
@@ -499,14 +587,22 @@
     {
       "name": "Blizzard Arcade Collection",
       "year": 2021,
-      "main_story_hours": 5.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 5,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/143737",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Blue Prince",
       "year": 2025,
-      "main_story_hours": 18.0,
-      "main_story_hours_type": "community_average"
+      "main_story_hours": 18,
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/149657",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Bluey's Happy Snaps",
@@ -518,7 +614,11 @@
       "name": "Bluey: The Videogame",
       "year": 2023,
       "main_story_hours": 1.2,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/257332",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Broken Age",
@@ -536,7 +636,11 @@
       "name": "Brütal Legend",
       "year": 2009,
       "main_story_hours": 9.3,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/212",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Buckshot Roulette",
@@ -547,8 +651,12 @@
     {
       "name": "Burnout Paradise Remastered",
       "year": 2018,
-      "main_story_hours": 11.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 11,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "community_main_story_average",
+      "playtime_estimate_type": "Archived community main-story average",
+      "playtime_source_url": "https://gamescriptions.com/game/78153",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Call of Duty: Black Ops 6",
@@ -572,7 +680,11 @@
       "name": "Call of the Elder Gods",
       "year": 2026,
       "main_story_hours": 6.5,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/347882",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Call of the Wild: The Angler",
@@ -595,14 +707,22 @@
     {
       "name": "Child of Light",
       "year": 2014,
-      "main_story_hours": 11.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 11,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/4756",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Chivalry 2",
       "year": 2021,
-      "main_story_hours": 13.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 13,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "community_main_story_average",
+      "playtime_estimate_type": "Archived community main-story average",
+      "playtime_source_url": "https://gamescriptions.com/game/119342",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Cities: Skylines",
@@ -619,8 +739,12 @@
     {
       "name": "Cities: Skylines - Remastered",
       "year": 2023,
-      "main_story_hours": 28.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 28,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "community_main_story_average",
+      "playtime_estimate_type": "Archived community main-story average",
+      "playtime_source_url": "https://gamescriptions.com/game/237966",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Clone Drone in the Danger Zone",
@@ -637,8 +761,12 @@
     {
       "name": "Construction Simulator",
       "year": 2022,
-      "main_story_hours": 54.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 54,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/206188",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Contrast",
@@ -649,8 +777,12 @@
     {
       "name": "Control",
       "year": 2019,
-      "main_story_hours": 12.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 12,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "community_main_story_average",
+      "playtime_estimate_type": "Archived community main-story average",
+      "playtime_source_url": "https://gamescriptions.com/game/103329",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Control: Ultimate Edition",
@@ -668,25 +800,41 @@
       "name": "Costume Quest",
       "year": 2010,
       "main_story_hours": 5.6,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/5637",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Costume Quest 2",
       "year": 2014,
       "main_story_hours": 6.7,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/5638",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Crackdown 3",
       "year": 2019,
-      "main_story_hours": 7.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 7,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/7333",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Crashout Crew",
       "year": 2026,
       "main_story_hours": 8.3,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/372144",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Cricket 26",
@@ -704,26 +852,42 @@
     {
       "name": "Crysis 2",
       "year": 2011,
-      "main_story_hours": 9.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 9,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "community_main_story_average",
+      "playtime_estimate_type": "Archived community main-story average",
+      "playtime_source_url": "https://gamescriptions.com/game/471",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Crysis 3",
       "year": 2013,
       "main_story_hours": 6.6,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "community_main_story_average",
+      "playtime_estimate_type": "Archived community main-story average",
+      "playtime_source_url": "https://gamescriptions.com/game/1268",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Dante's Inferno",
       "year": 2010,
       "main_story_hours": 8.2,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/6958",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Date Everything!",
       "year": 2025,
-      "main_story_hours": 20.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 20,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/310545",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Day of the Tentacle Remastered",
@@ -746,14 +910,22 @@
     {
       "name": "Dead Island 2",
       "year": 2023,
-      "main_story_hours": 16.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 16,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/7329",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Dead Space 2",
       "year": 2011,
       "main_story_hours": 9.1,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/38",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Dead Space (2008)",
@@ -779,14 +951,22 @@
     {
       "name": "Dead Space 3",
       "year": 2013,
-      "main_story_hours": 13.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 13,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/1216",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Dead Space: Ignition",
       "year": 2010,
       "main_story_hours": 1.6,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/20450",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Deathloop",
@@ -820,13 +1000,21 @@
       "name": "Descenders",
       "year": 2019,
       "main_story_hours": 5.2,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/52200",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Diablo III: Reaper of Souls - Ultimate Evil Edition",
       "year": 2014,
-      "main_story_hours": 18.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 18,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/47452",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Diablo II: Resurrected",
@@ -853,13 +1041,21 @@
       "name": "Dice a Million",
       "year": 2026,
       "main_story_hours": 7.1,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/335662",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Dirt 5",
       "year": 2020,
       "main_story_hours": 8.5,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/133301",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Dirt Rally 2.0",
@@ -879,14 +1075,22 @@
     {
       "name": "Disco Elysium: The Final Cut",
       "year": 2021,
-      "main_story_hours": 24.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 24,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/141540",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Dishonored 2",
       "year": 2016,
-      "main_story_hours": 13.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 13,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/11118",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Dishonored: Death of the Outsider",
@@ -903,8 +1107,12 @@
     {
       "name": "Dishonored: Definitive Edition",
       "year": 2015,
-      "main_story_hours": 12.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 12,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/20863",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Disney Dreamlight Valley",
@@ -957,14 +1165,22 @@
     {
       "name": "Doom 3",
       "year": 2019,
-      "main_story_hours": 11.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 11,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/211243",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Doom 64",
       "year": 2020,
       "main_story_hours": 7.2,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/224522",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Doom Eternal",
@@ -975,14 +1191,22 @@
     {
       "name": "Dragon Age II",
       "year": 2011,
-      "main_story_hours": 27.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 27,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/78",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Dragon Age: Inquisition",
       "year": 2014,
-      "main_story_hours": 47.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 47,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/1887",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Dragon Age: Origins",
@@ -994,13 +1218,21 @@
       "name": "Dragon Age: The Veilguard",
       "year": 2024,
       "main_story_hours": 29,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/30208",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Dredge",
       "year": 2023,
       "main_story_hours": 9.7,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/164867",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Dune: Awakening",
@@ -1026,8 +1258,12 @@
     {
       "name": "EA Sports PGA Tour",
       "year": 2023,
-      "main_story_hours": 31.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 31,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/145232",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Easy Delivery Co.",
@@ -1039,7 +1275,11 @@
       "name": "Echo Generation 2",
       "year": 2026,
       "main_story_hours": 8.1,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/378228",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Echo Weaver",
@@ -1093,8 +1333,12 @@
     {
       "name": "Fable Anniversary",
       "year": 2014,
-      "main_story_hours": 13.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 13,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/7658",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Fable II",
@@ -1105,8 +1349,12 @@
     {
       "name": "Fable III",
       "year": 2010,
-      "main_story_hours": 26.0,
-      "main_story_hours_type": "community_average"
+      "main_story_hours": 26,
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/504",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Fallout 3",
@@ -1132,26 +1380,42 @@
     {
       "name": "Fallout 76",
       "year": 2018,
-      "main_story_hours": 37.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 37,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/103020",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Fallout: New Vegas",
       "year": 2010,
-      "main_story_hours": 27.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 27,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/16",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Far Cry 4",
       "year": 2014,
-      "main_story_hours": 18.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 18,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/6801",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Far Cry 5",
       "year": 2018,
-      "main_story_hours": 18.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 18,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/28552",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Far Cry 6",
@@ -1162,20 +1426,32 @@
     {
       "name": "Far Cry New Dawn",
       "year": 2019,
-      "main_story_hours": 11.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 11,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/113111",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Far Cry: Primal",
       "year": 2016,
-      "main_story_hours": 15.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 15,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/13182",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Fe",
       "year": 2018,
       "main_story_hours": 5.4,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/19525",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Feeding Frenzy",
@@ -1227,8 +1503,12 @@
     {
       "name": "Forever Ago",
       "year": 2026,
-      "main_story_hours": 4.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 4,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/136299",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Forza Horizon 5",
@@ -1252,7 +1532,11 @@
       "name": "Fuzion Frenzy",
       "year": 2001,
       "main_story_hours": 2.5,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/5842",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Gang Beasts",
@@ -1288,25 +1572,41 @@
       "name": "Gears of War 4",
       "year": 2016,
       "main_story_hours": 9.1,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/11186",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Gears of War: Judgment",
       "year": 2013,
       "main_story_hours": 7.1,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/1319",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Gears of War: Ultimate Edition",
       "year": 2015,
-      "main_story_hours": 9.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 9,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/16605",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Gears Tactics",
       "year": 2020,
-      "main_story_hours": 26.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 26,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/103291",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Generation Zero",
@@ -1333,19 +1633,31 @@
       "name": "Goat Simulator 3",
       "year": 2022,
       "main_story_hours": 7.5,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/204360",
+      "playtime_confidence": "medium"
     },
     {
       "name": "GoldenEye 007",
       "year": 2023,
       "main_story_hours": 7.8,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/233877",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Grid Legends",
       "year": 2022,
       "main_story_hours": 6.2,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/159116",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Grim Fandango Remastered",
@@ -1356,8 +1668,12 @@
     {
       "name": "Grounded",
       "year": 2022,
-      "main_story_hours": 34.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 34,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/125624",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Grounded 2",
@@ -1381,19 +1697,31 @@
       "name": "Halo 5: Guardians",
       "year": 2015,
       "main_story_hours": 8.1,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/6803",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Halo Infinite",
       "year": 2021,
-      "main_story_hours": 11.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 11,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/103281",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Halo: Spartan Assault",
       "year": 2013,
       "main_story_hours": 4.1,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/4839",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Halo: Spartan Strike",
@@ -1423,7 +1751,11 @@
       "name": "Heavy Weapon",
       "year": 2007,
       "main_story_hours": 2.4,
-      "main_story_hours_type": "catalog_time_unverified_category"
+      "main_story_hours_type": "catalog_time_unverified_category",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/227590",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Hellblade: Senua's Sacrifice",
@@ -1434,38 +1766,62 @@
     {
       "name": "Hell is Us",
       "year": 2025,
-      "main_story_hours": 22.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 22,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/196954",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Herdling",
       "year": 2025,
       "main_story_hours": 3.4,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/314271",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Hi-Fi Rush",
       "year": 2023,
-      "main_story_hours": 11.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 11,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/233585",
+      "playtime_confidence": "medium"
     },
     {
       "name": "High on Life",
       "year": 2022,
       "main_story_hours": 9.2,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/204618",
+      "playtime_confidence": "medium"
     },
     {
       "name": "High on Life 2",
       "year": 2026,
-      "main_story_hours": 12.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 12,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/348166",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Hogwarts Legacy",
       "year": 2023,
-      "main_story_hours": 27.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 27,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/136625",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Hollow Knight",
@@ -1477,7 +1833,11 @@
       "name": "Hollow Knight: Silksong",
       "year": 2025,
       "main_story_hours": 28,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/115289",
+      "playtime_confidence": "medium"
     },
     {
       "name": "House Flipper",
@@ -1503,26 +1863,42 @@
     {
       "name": "Immortals Fenyx Rising",
       "year": 2020,
-      "main_story_hours": 25.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 25,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/119357",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Indiana Jones and the Great Circle",
       "year": 2024,
-      "main_story_hours": 16.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 16,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/142415",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Indika",
       "year": 2024,
-      "main_story_hours": 4.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 4,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/166824",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Inkonbini: One Store. Many Stories",
       "year": 2026,
       "main_story_hours": 6.1,
-      "main_story_hours_type": "community_average"
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/294592",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Inscryption",
@@ -1534,7 +1910,11 @@
       "name": "Inside",
       "year": 2016,
       "main_story_hours": 3.6,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/7342",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Iron Brigade",
@@ -1545,8 +1925,12 @@
     {
       "name": "It Takes Two",
       "year": 2021,
-      "main_story_hours": 13.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 13,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/135243",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Jetpac Refuelled",
@@ -1558,13 +1942,21 @@
       "name": "Joy Ride Turbo",
       "year": 2012,
       "main_story_hours": 2.5,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/15859",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Jurassic World Evolution 3",
       "year": 2025,
-      "main_story_hours": 27.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 27,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/347650",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Kabuto Park",
@@ -1582,7 +1974,11 @@
       "name": "Keeper",
       "year": 2025,
       "main_story_hours": 4.6,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/348217",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Killer Instinct",
@@ -1594,19 +1990,31 @@
       "name": "Killer Instinct 2 Classic",
       "year": 2014,
       "main_story_hours": 0.8,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/106235",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Killer Instinct Classic",
       "year": 2013,
       "main_story_hours": 1.1,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/106237",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Kingdom Come: Deliverance",
       "year": 2018,
-      "main_story_hours": 43.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 43,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/4843",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Kingdom Come: Deliverance II",
@@ -1614,13 +2022,23 @@
       "main_story_hours": 56,
       "main_story_hours_type": "community_average",
       "main_plus_extras_hours": 101,
-      "completionist_hours": 147
+      "completionist_hours": 147,
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/298526",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Kingdom Two Crowns",
       "year": 2018,
-      "main_story_hours": 21.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 21,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/27436",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Lara Croft and the Temple of Osiris",
@@ -1654,85 +2072,141 @@
       "name": "Little Kitty, Big City",
       "year": 2024,
       "main_story_hours": 2.7,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/145937",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Lost in Random",
       "year": 2021,
-      "main_story_hours": 13.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 13,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/119285",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Luna Abyss",
       "year": 2026,
       "main_story_hours": 7.8,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/213620",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Madden NFL 25",
       "year": 2024,
-      "main_story_hours": 26.0,
-      "main_story_hours_type": "catalog_time_unverified_category"
+      "main_story_hours": 26,
+      "main_story_hours_type": "catalog_time_unverified_category",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/301506",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Mass Effect",
       "year": 2007,
-      "main_story_hours": 17.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 17,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/73",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Mass Effect 2",
       "year": 2010,
-      "main_story_hours": 25.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 25,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/74",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Mass Effect 3",
       "year": 2012,
-      "main_story_hours": 25.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 25,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/75",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Mass Effect: Andromeda",
       "year": 2017,
-      "main_story_hours": 18.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 18,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/7349",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Mass Effect Legendary Edition",
       "year": 2021,
-      "main_story_hours": 61.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 61,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/140839",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Massive Chalice",
       "year": 2015,
-      "main_story_hours": 16.0,
-      "main_story_hours_type": "community_average"
+      "main_story_hours": 16,
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/15861",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Max: The Curse of Brotherhood",
       "year": 2013,
       "main_story_hours": 6.3,
-      "main_story_hours_type": "community_average"
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/4848",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Medal of Honor: Airborne",
       "year": 2007,
       "main_story_hours": 5.5,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/1314",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Minecraft Dungeons",
       "year": 2020,
       "main_story_hours": 5.7,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/110474",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Minecraft: Legends",
       "year": 2023,
       "main_story_hours": 9.6,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/204621",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Minishoot' Adventures",
@@ -1744,19 +2218,31 @@
       "name": "Mirror's Edge",
       "year": 2008,
       "main_story_hours": 6.1,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/1051",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Mirror's Edge Catalyst",
       "year": 2016,
       "main_story_hours": 8.4,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/2112",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Mixtape",
       "year": 2026,
-      "main_story_hours": 3.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 3,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/305157",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Monopoly",
@@ -1768,7 +2254,11 @@
       "name": "Monopoly Madness",
       "year": 2021,
       "main_story_hours": 5.8,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/178279",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Monster Sanctuary",
@@ -1800,8 +2290,12 @@
     {
       "name": "Mortal Kombat 1",
       "year": 2023,
-      "main_story_hours": 7.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 7,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/239392",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Mouthwashing",
@@ -1813,31 +2307,51 @@
       "name": "My Friend Peppa Pig",
       "year": 2021,
       "main_story_hours": 1.1,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/148289",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Need for Speed: Heat",
       "year": 2019,
-      "main_story_hours": 14.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 14,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/119161",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Need for Speed: Payback",
       "year": 2017,
-      "main_story_hours": 19.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 19,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/36662",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Need for Speed: Rivals",
       "year": 2013,
-      "main_story_hours": 13.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 13,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/2074",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Need for Speed: Unbound",
       "year": 2022,
-      "main_story_hours": 23.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 23,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/219442",
+      "playtime_confidence": "medium"
     },
     {
       "name": "NHL 94 Rewind",
@@ -1855,26 +2369,42 @@
     {
       "name": "OddBallers",
       "year": 2023,
-      "main_story_hours": 8.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 8,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/119089",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Ori and the Blind Forest: Definitive Edition",
       "year": 2016,
       "main_story_hours": 9.1,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/19456",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Ori and the Will of the Wisps",
       "year": 2020,
-      "main_story_hours": 12.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 12,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/37001",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Overcooked! 2",
       "year": 2018,
       "main_story_hours": 7.1,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/103341",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Palworld",
@@ -1899,19 +2429,31 @@
       "name": "Peggle",
       "year": 2007,
       "main_story_hours": 4.1,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/3751",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Pentiment",
       "year": 2022,
-      "main_story_hours": 15.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 15,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/204623",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Perfect Dark",
       "year": 2010,
-      "main_story_hours": 8.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 8,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/1466",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Perfect Dark Zero",
@@ -1930,8 +2472,12 @@
     {
       "name": "Phoenix Point",
       "year": 2019,
-      "main_story_hours": 35.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 35,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/27804",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Pillars of Eternity II: Deadfire",
@@ -1947,8 +2493,12 @@
     {
       "name": "Planet Coaster 2",
       "year": 2024,
-      "main_story_hours": 23.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 23,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/308099",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Planet Crafter",
@@ -1965,14 +2515,22 @@
     {
       "name": "Plants vs. Zombies: Battle for Neighborville",
       "year": 2019,
-      "main_story_hours": 5.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 5,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/121618",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Plants vs. Zombies: Garden Warfare 2",
       "year": 2016,
       "main_story_hours": 8.4,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/11148",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Plants vs. Zombies: Replanted",
@@ -1989,44 +2547,72 @@
     {
       "name": "Populous: The Beginning",
       "year": 1998,
-      "main_story_hours": 24.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 24,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/5525",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Prey",
       "year": 2017,
-      "main_story_hours": 16.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 16,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/19531",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Prince of Persia: The Lost Crown",
       "year": 2024,
-      "main_story_hours": 17.0,
-      "main_story_hours_type": "community_average"
+      "main_story_hours": 17,
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/252476",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Psychonauts",
       "year": 2005,
-      "main_story_hours": 12.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 12,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/1339",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Psychonauts 2",
       "year": 2021,
-      "main_story_hours": 15.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 15,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/14741",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Quake II",
       "year": 2023,
       "main_story_hours": 7.1,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/261085",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Quantum Break",
       "year": 2016,
-      "main_story_hours": 10.0,
-      "main_story_hours_type": "community_average"
+      "main_story_hours": 10,
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/3750",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Rabbids: Party of Legends",
@@ -2037,8 +2623,12 @@
     {
       "name": "Rage",
       "year": 2011,
-      "main_story_hours": 11.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 11,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/509",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Rainbow Six Siege",
@@ -2049,20 +2639,32 @@
     {
       "name": "Rayman Legends",
       "year": 2013,
-      "main_story_hours": 10.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 10,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/1968",
+      "playtime_confidence": "medium"
     },
     {
       "name": "ReCore",
       "year": 2016,
-      "main_story_hours": 12.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 12,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/54787",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Redfall",
       "year": 2023,
-      "main_story_hours": 12.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 12,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/152247",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Relic Hunters Legend",
@@ -2075,21 +2677,32 @@
     {
       "name": "Rematch",
       "year": 2025,
-      "main_story_hours": 11.0,
-      "main_story_hours_type": "community_average",
-      "main_story_hours_estimate_type": "hltb_main_story_average"
+      "main_story_hours": 11,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/325588",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Replaced",
       "year": 2026,
-      "main_story_hours": 11.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 11,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/152244",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Resident Evil 2",
       "year": 2019,
       "main_story_hours": 8.9,
-      "main_story_hours_type": "community_average"
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/19686",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Resident Evil 3",
@@ -2103,7 +2716,13 @@
       "main_story_hours": 9,
       "main_story_hours_type": "community_average",
       "main_plus_extras_hours": 12,
-      "completionist_hours": 28
+      "completionist_hours": 28,
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/19562",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Riders Republic",
@@ -2124,13 +2743,21 @@
       "name": "Roboquest",
       "year": 2023,
       "main_story_hours": 9.7,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/137894",
+      "playtime_confidence": "medium"
     },
     {
       "name": "RuneScape: Dragonwilds",
       "year": 2026,
-      "main_story_hours": 34.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 34,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/337712",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Rush: A Disney Pixar Adventure",
@@ -2152,14 +2779,22 @@
     {
       "name": "ScreamRide",
       "year": 2015,
-      "main_story_hours": 7.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 7,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/8730",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Sea of Solitude",
       "year": 2019,
       "main_story_hours": 3.1,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/26298",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Sea of Thieves",
@@ -2195,8 +2830,12 @@
     {
       "name": "Skull and Bones",
       "year": 2024,
-      "main_story_hours": 27.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 27,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/37062",
+      "playtime_confidence": "medium"
     },
     {
       "name": "SnowRunner",
@@ -2210,14 +2849,22 @@
     {
       "name": "Solarpunk",
       "year": 2026,
-      "main_story_hours": 18.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 18,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/194950",
+      "playtime_confidence": "medium"
     },
     {
       "name": "South Park: The Stick of Truth",
       "year": 2014,
-      "main_story_hours": 11.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 11,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/1262",
+      "playtime_confidence": "medium"
     },
     {
       "name": "SSX",
@@ -2237,56 +2884,92 @@
     {
       "name": "Stacking",
       "year": 2011,
-      "main_story_hours": 4.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 4,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/4851",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Stardew Valley",
       "year": 2016,
-      "main_story_hours": 53.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 53,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/17000",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Starfield",
       "year": 2023,
-      "main_story_hours": 24.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 24,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/96437",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Starlink: Battle for Atlas",
       "year": 2018,
-      "main_story_hours": 15.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 15,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/37066",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Star Wars Battlefront",
       "year": 2015,
       "main_story_hours": 7.5,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/2113",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Star Wars Battlefront II",
       "year": 2017,
       "main_story_hours": 6.3,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/26401",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Star Wars Jedi: Fallen Order",
       "year": 2019,
-      "main_story_hours": 17.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 17,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/74701",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Star Wars Jedi: Survivor",
       "year": 2023,
-      "main_story_hours": 21.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 21,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/201156",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Star Wars Outlaws",
       "year": 2024,
       "main_story_hours": 18.5,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/252827",
+      "playtime_confidence": "medium"
     },
     {
       "name": "State of Decay 2",
@@ -2297,26 +2980,42 @@
     {
       "name": "Steep",
       "year": 2016,
-      "main_story_hours": 12.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 12,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/19554",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Sunset Overdrive",
       "year": 2014,
-      "main_story_hours": 10.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 10,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/3247",
+      "playtime_confidence": "medium"
     },
     {
       "name": "SuperHot: Mind Control Delete",
       "year": 2020,
       "main_story_hours": 7.2,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/27448",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Super Lucky's Tale",
       "year": 2017,
-      "main_story_hours": 6.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 6,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/37024",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Super Mega Baseball 3",
@@ -2365,8 +3064,12 @@
     {
       "name": "The Bard's Tale IV: Director's Cut",
       "year": 2019,
-      "main_story_hours": 44.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 44,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/120645",
+      "playtime_confidence": "medium"
     },
     {
       "name": "The Bard's Tale Trilogy",
@@ -2377,14 +3080,22 @@
     {
       "name": "The Cave",
       "year": 2013,
-      "main_story_hours": 4.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 4,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/2175",
+      "playtime_confidence": "medium"
     },
     {
       "name": "The Crew 2",
       "year": 2018,
-      "main_story_hours": 22.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 22,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/28856",
+      "playtime_confidence": "medium"
     },
     {
       "name": "The Crew: Motorfest",
@@ -2410,8 +3121,12 @@
     {
       "name": "The Elder Scrolls IV: Oblivion Remastered",
       "year": 2025,
-      "main_story_hours": 28.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 28,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/267306",
+      "playtime_confidence": "medium"
     },
     {
       "name": "The Elder Scrolls Online",
@@ -2422,32 +3137,52 @@
     {
       "name": "The Elder Scrolls V: Skyrim - Special Edition",
       "year": 2016,
-      "main_story_hours": 26.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 26,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/19457",
+      "playtime_confidence": "medium"
     },
     {
       "name": "The Evil Within",
       "year": 2014,
-      "main_story_hours": 15.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 15,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/4786",
+      "playtime_confidence": "medium"
     },
     {
       "name": "The Evil Within 2",
       "year": 2017,
-      "main_story_hours": 15.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 15,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/36813",
+      "playtime_confidence": "medium"
     },
     {
       "name": "The Gunk",
       "year": 2021,
       "main_story_hours": 4.7,
-      "main_story_hours_type": "community_average"
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/136000",
+      "playtime_confidence": "medium"
     },
     {
       "name": "TheHunter: Call of the Wild",
       "year": 2017,
-      "main_story_hours": 25.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 25,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/26381",
+      "playtime_confidence": "medium"
     },
     {
       "name": "The Long Dark",
@@ -2457,31 +3192,51 @@
       "main_plus_extras_hours": 55,
       "completionist_hours": 248,
       "main_plus_extras_hours_type": "community_average",
-      "completionist_hours_type": "community_average"
+      "completionist_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/8347",
+      "playtime_confidence": "medium"
     },
     {
       "name": "The Outer Worlds",
       "year": 2019,
-      "main_story_hours": 13.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 13,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/113114",
+      "playtime_confidence": "medium"
     },
     {
       "name": "The Outer Worlds 2",
       "year": 2025,
-      "main_story_hours": 20.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 20,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/152246",
+      "playtime_confidence": "medium"
     },
     {
       "name": "The Outer Worlds: Spacer's Choice Edition",
       "year": 2023,
-      "main_story_hours": 18.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 18,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/239999",
+      "playtime_confidence": "medium"
     },
     {
       "name": "The Rogue Prince of Persia",
       "year": 2025,
-      "main_story_hours": 10.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 10,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/296843",
+      "playtime_confidence": "medium"
     },
     {
       "name": "The Séance of Blake Manor",
@@ -2504,8 +3259,12 @@
     {
       "name": "The Thaumaturge",
       "year": 2024,
-      "main_story_hours": 17.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 17,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/239942",
+      "playtime_confidence": "medium"
     },
     {
       "name": "The Walking Dead: Season Two",
@@ -2535,31 +3294,51 @@
       "name": "Titanfall 2",
       "year": 2016,
       "main_story_hours": 6.1,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/17447",
+      "playtime_confidence": "medium"
     },
     {
       "name": "To a T",
       "year": 2025,
       "main_story_hours": 5.6,
-      "main_story_hours_type": "community_average"
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/255090",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Tom Clancy's Ghost Recon: Wildlands",
       "year": 2017,
-      "main_story_hours": 27.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 27,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/11171",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Tom Clancy's Rainbow Six Extraction",
       "year": 2022,
-      "main_story_hours": 14.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 14,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/119262",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Tom Clancy's The Division",
       "year": 2016,
-      "main_story_hours": 24.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 24,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/2114",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Tony Hawk's Pro Skater 3+4",
@@ -2571,8 +3350,12 @@
     {
       "name": "Torment: Tides of Numenera",
       "year": 2017,
-      "main_story_hours": 25.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 25,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/2004",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Totally Accurate Battle Simulator",
@@ -2596,85 +3379,141 @@
       "name": "Transference",
       "year": 2018,
       "main_story_hours": 1.5,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/37064",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Trepang2",
       "year": 2023,
       "main_story_hours": 5.3,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/126212",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Trials Fusion",
       "year": 2014,
       "main_story_hours": 6.8,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/3191",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Trials of the Blood Dragon",
       "year": 2016,
       "main_story_hours": 3.2,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/19553",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Trials Rising",
       "year": 2019,
-      "main_story_hours": 18.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 18,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/103316",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Tunic",
       "year": 2022,
-      "main_story_hours": 12.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 12,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/23733",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Undisputed",
       "year": 2024,
-      "main_story_hours": 15.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 15,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/146957",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Uno",
       "year": 2016,
       "main_story_hours": 4.6,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/22739",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Unravel",
       "year": 2016,
       "main_story_hours": 6.2,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/11170",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Unravel Two",
       "year": 2018,
       "main_story_hours": 5.1,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/19241",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Valiant Hearts: The Great War",
       "year": 2014,
       "main_story_hours": 6.6,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/7327",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Valor Mortis",
       "year": 2026,
-      "main_story_hours": 18.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 18,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/361833",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Vampire Crawlers: The Turbo Wildcard from Vampire Survivors",
       "year": 2026,
-      "main_story_hours": 18.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 18,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/378229",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Visions of Mana",
       "year": 2024,
-      "main_story_hours": 30.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 30,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/279636",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Viva Piñata",
@@ -2718,8 +3557,12 @@
     {
       "name": "Wasteland 2: Director's Cut",
       "year": 2015,
-      "main_story_hours": 41.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 41,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/20046",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Watch Dogs 2",
@@ -2730,20 +3573,32 @@
     {
       "name": "We Happy Few",
       "year": 2018,
-      "main_story_hours": 21.0,
-      "main_story_hours_type": "community_average"
+      "main_story_hours": 21,
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/9182",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Wheel World",
       "year": 2025,
       "main_story_hours": 4.7,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/255091",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Wild Hearts",
       "year": 2023,
-      "main_story_hours": 39.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 39,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/218793",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Wobbly Life",
@@ -2754,32 +3609,52 @@
     {
       "name": "Wolfenstein II: The New Colossus",
       "year": 2017,
-      "main_story_hours": 11.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 11,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/36952",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Wolfenstein: The New Order",
       "year": 2014,
-      "main_story_hours": 11.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 11,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/2031",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Wolfenstein: The Old Blood",
       "year": 2015,
       "main_story_hours": 5.9,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/9192",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Wolfenstein: Youngblood",
       "year": 2019,
       "main_story_hours": 9.2,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/103301",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Wo Long: Fallen Dynasty",
       "year": 2023,
       "main_story_hours": 12,
-      "main_story_hours_type": "main_story"
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "community_main_story_average",
+      "playtime_estimate_type": "Archived community main-story average",
+      "playtime_source_url": "https://gamescriptions.com/game/204628",
+      "playtime_confidence": "medium"
     },
     {
       "name": "World War Z: Aftermath",
@@ -2796,20 +3671,32 @@
     {
       "name": "Wuchang: Fallen Feathers",
       "year": 2025,
-      "main_story_hours": 30.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 30,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/171225",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Zombi",
       "year": 2015,
-      "main_story_hours": 12.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 12,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/11491",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Zoo Tycoon: Ultimate Animal Collection",
       "year": 2017,
-      "main_story_hours": 14.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 14,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/74712",
+      "playtime_confidence": "medium"
     },
     {
       "name": "Zuma",
@@ -3726,6 +4613,478 @@
       "playtime_source_url": "https://www.dekudeals.com/items/age-of-empires-definitive-edition",
       "playtime_confidence": "medium",
       "last_verified": "2026-12-25"
+    },
+    {
+      "name": "Assassin's Creed® Chronicles: China",
+      "year": 2015,
+      "main_story_hours": 6.1,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/8223",
+      "playtime_confidence": "medium"
+    },
+    {
+      "name": "Assassin's Creed® Chronicles: India",
+      "year": 2016,
+      "main_story_hours": 5.6,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/14902",
+      "playtime_confidence": "medium"
+    },
+    {
+      "name": "Assassin's Creed® Chronicles: Russia",
+      "year": 2016,
+      "main_story_hours": 6.5,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/14903",
+      "playtime_confidence": "medium"
+    },
+    {
+      "name": "Call of Duty®: WWII",
+      "year": 2017,
+      "main_story_hours": 7,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/28204",
+      "playtime_confidence": "medium"
+    },
+    {
+      "name": "CloverPit",
+      "year": 2025,
+      "main_story_hours": 7.5,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/338902",
+      "playtime_confidence": "medium"
+    },
+    {
+      "name": "Command & Conquer™ Remastered Collection",
+      "year": 2020,
+      "main_story_hours": 32,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/112104",
+      "playtime_confidence": "medium"
+    },
+    {
+      "name": "Crash Bandicoot™ 4: It’s About Time",
+      "year": 2020,
+      "main_story_hours": 10,
+      "main_plus_extras_hours": 20,
+      "completionist_hours": 86,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/135254",
+      "playtime_confidence": "medium"
+    },
+    {
+      "name": "Crash™ Team Racing Nitro-Fueled",
+      "year": 2019,
+      "main_story_hours": 5.3,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/113113",
+      "playtime_confidence": "medium"
+    },
+    {
+      "name": "Crimson Skies®: High Road to Revenge™",
+      "year": 2003,
+      "main_story_hours": 7.9,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/5793",
+      "playtime_confidence": "medium"
+    },
+    {
+      "name": "DOOM + DOOM II",
+      "year": 2024,
+      "main_story_hours": 5,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/313126",
+      "playtime_confidence": "medium"
+    },
+    {
+      "name": "DOOM Eternal Standard Edition (PC)",
+      "year": 2020,
+      "main_story_hours": 14.5,
+      "main_plus_extras_hours": 20.5,
+      "completionist_hours": 29.5,
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://www.gog.com/en/game/doom_eternal",
+      "playtime_confidence": "medium"
+    },
+    {
+      "name": "DOOM: The Dark Ages",
+      "year": 2025,
+      "main_story_hours": 14,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/302704",
+      "playtime_confidence": "medium"
+    },
+    {
+      "name": "Dungeon Keeper™",
+      "year": 1997,
+      "main_story_hours": 17,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/35",
+      "playtime_confidence": "medium"
+    },
+    {
+      "name": "Dungeon Keeper™ 2",
+      "year": 1999,
+      "main_story_hours": 18,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/36",
+      "playtime_confidence": "medium"
+    },
+    {
+      "name": "Eternal Strands",
+      "year": 2025,
+      "main_story_hours": 19,
+      "main_plus_extras_hours": 31,
+      "completionist_hours": 42,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/295199",
+      "playtime_confidence": "medium"
+    },
+    {
+      "name": "Gears of War: Reloaded",
+      "year": 2025,
+      "main_story_hours": 7.2,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/342721",
+      "playtime_confidence": "medium"
+    },
+    {
+      "name": "Genesis Noir",
+      "year": 2021,
+      "main_story_hours": 4.6,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/27413",
+      "playtime_confidence": "medium"
+    },
+    {
+      "name": "Hellblade II: Senua's Saga",
+      "year": 2024,
+      "main_story_hours": 7.1,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/127342",
+      "playtime_confidence": "medium"
+    },
+    {
+      "name": "Heretic + Hexen",
+      "year": 2025,
+      "main_story_hours": 26,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/360141",
+      "playtime_confidence": "medium"
+    },
+    {
+      "name": "Immortals of Aveum™",
+      "year": 2023,
+      "main_story_hours": 14,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/228531",
+      "playtime_confidence": "medium"
+    },
+    {
+      "name": "Like a Dragon: Pirate Yakuza in Hawaii",
+      "year": 2025,
+      "main_story_hours": 17,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/317317",
+      "playtime_confidence": "medium"
+    },
+    {
+      "name": "MechWarrior 5: Clans",
+      "year": 2024,
+      "main_story_hours": 24,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/267011",
+      "playtime_confidence": "medium"
+    },
+    {
+      "name": "Need for Speed™ Hot Pursuit Remastered",
+      "year": 2020,
+      "main_story_hours": 14,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/139346",
+      "playtime_confidence": "medium"
+    },
+    {
+      "name": "Nine Sols",
+      "year": 2024,
+      "main_story_hours": 22,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/194821",
+      "playtime_confidence": "medium"
+    },
+    {
+      "name": "Pillars of Eternity: Complete Edition",
+      "year": 2017,
+      "main_story_hours": 36,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/38780",
+      "playtime_confidence": "medium"
+    },
+    {
+      "name": "Populous™",
+      "year": 1989,
+      "main_story_hours": 12,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/248",
+      "playtime_confidence": "medium"
+    },
+    {
+      "name": "Populous™ II: Trials of the Olympian Gods",
+      "year": 1991,
+      "main_story_hours": 17,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/8895",
+      "playtime_confidence": "medium"
+    },
+    {
+      "name": "Quake",
+      "year": 2021,
+      "main_story_hours": 5.4,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/165247",
+      "playtime_confidence": "medium"
+    },
+    {
+      "name": "RAGE 2",
+      "year": 2019,
+      "main_story_hours": 11,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/101211",
+      "playtime_confidence": "medium"
+    },
+    {
+      "name": "RAGE 2 (PC)",
+      "year": 2019,
+      "main_story_hours": 11,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/101211",
+      "playtime_confidence": "medium"
+    },
+    {
+      "name": "Resident Evil Village",
+      "year": 2021,
+      "main_story_hours": 9.9,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/55163",
+      "playtime_confidence": "medium"
+    },
+    {
+      "name": "RoboCop: Rogue City",
+      "year": 2023,
+      "main_story_hours": 12,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/154775",
+      "playtime_confidence": "medium"
+    },
+    {
+      "name": "South of Midnight",
+      "year": 2025,
+      "main_story_hours": 9.9,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/252826",
+      "playtime_confidence": "medium"
+    },
+    {
+      "name": "SPORE™",
+      "year": 2008,
+      "main_story_hours": 12,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/1876",
+      "playtime_confidence": "medium"
+    },
+    {
+      "name": "Spyro™ Reignited Trilogy",
+      "year": 2018,
+      "main_story_hours": 17,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/87683",
+      "playtime_confidence": "medium"
+    },
+    {
+      "name": "STAR WARS™: Squadrons",
+      "year": 2020,
+      "main_story_hours": 9.1,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/134706",
+      "playtime_confidence": "medium"
+    },
+    {
+      "name": "StarCraft® Remastered",
+      "year": 2017,
+      "main_story_hours": 25,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/25683",
+      "playtime_confidence": "medium"
+    },
+    {
+      "name": "The Alters",
+      "year": 2025,
+      "main_story_hours": 20,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/204634",
+      "playtime_confidence": "medium"
+    },
+    {
+      "name": "The Saboteur™",
+      "year": 2009,
+      "main_story_hours": 11,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/3171",
+      "playtime_confidence": "medium"
+    },
+    {
+      "name": "Tom Clancy’s The Division 2",
+      "year": 2019,
+      "main_story_hours": 26,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/90099",
+      "playtime_confidence": "medium"
+    },
+    {
+      "name": "Warhammer 40,000: Rogue Trader",
+      "year": 2023,
+      "main_story_hours": 72,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/203259",
+      "playtime_confidence": "medium"
+    },
+    {
+      "name": "Wasteland 3",
+      "year": 2020,
+      "main_story_hours": 36,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/24863",
+      "playtime_confidence": "medium"
+    },
+    {
+      "name": "Wasteland 3 (PC)",
+      "year": 2020,
+      "main_story_hours": 36,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/24863",
+      "playtime_confidence": "medium"
+    },
+    {
+      "name": "Wasteland Remastered",
+      "year": 2020,
+      "main_story_hours": 16,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/129143",
+      "playtime_confidence": "medium"
+    },
+    {
+      "name": "WATCH_DOGS™",
+      "year": 2014,
+      "main_story_hours": 20,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/1121",
+      "playtime_confidence": "medium"
+    },
+    {
+      "name": "Zombie Army 4: Dead War",
+      "year": 2020,
+      "main_story_hours": 12,
+      "main_story_hours_type": "main_story",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "playtime_estimate_type": "Archived HowLongToBeat community average",
+      "playtime_source_url": "https://gamescriptions.com/game/119234",
+      "playtime_confidence": "medium"
     }
   ]
 }
