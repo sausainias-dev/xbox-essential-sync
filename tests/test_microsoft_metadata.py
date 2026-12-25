@@ -144,6 +144,7 @@ class MicrosoftMetadataPipelineTests(unittest.TestCase):
             else {
                 "PID-1": {
                     "ProductType": "Game",
+                    "Image_Hero": {"URL": "https://images.example.test/mobile-hero.jpg"},
                     "Screenshots": [
                         {"URL": "https://images.example.test/remote.jpg"},
                         {"URL": "https://images.example.test/mobile.jpg"},
@@ -158,6 +159,10 @@ class MicrosoftMetadataPipelineTests(unittest.TestCase):
         self.assertEqual(len(product["Screenshots"]), 2)
         self.assertEqual(len(product["Trailers"]), 2)
         self.assertEqual(product["ProductType"], "Game")
+        self.assertEqual(
+            product["Image_Hero"]["URL"],
+            "https://images.example.test/mobile-hero.jpg",
+        )
 
 
 if __name__ == "__main__":
