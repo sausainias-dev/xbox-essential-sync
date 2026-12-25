@@ -10,10 +10,99 @@ def one(text: str, old: str, new: str, label: str) -> str:
     return text.replace(old, new, 1)
 
 
+def strip_legacy_cover_sources(source: str) -> str:
+    """Remove obsolete regional catalogue snapshots and manually curated cover overrides."""
+    s = source
+
+    # This file was a stale 660-row regional copy of Microsoft catalogue facts.
+    # The validated Microsoft storefront feed already contains the authoritative
+    # cover_url values, so the browser must not fetch or merge the duplicate.
+    promise_start = s.find("    const regionalCoverIndexPromise =")
+    if promise_start >= 0:
+        promise_end = s.find("    const regionalDescriptionFiles =", promise_start)
+        if promise_end < 0:
+            raise RuntimeError("Cannot safely remove the retired regional cover-index request.")
+        s = s[:promise_start] + s[promise_end:]
+
+    old_all = """        return Promise.all([
+          Promise.resolve(data), regionalCoverIndexPromise,
+          regionalDescriptionsPromise, regionalPlaytimeIndexPromise
+        ]);"""
+    new_all = """        return Promise.all([
+          Promise.resolve(data), regionalDescriptionsPromise, regionalPlaytimeIndexPromise
+        ]);"""
+    if old_all in s:
+        s = s.replace(old_all, new_all, 1)
+    if "regionalCoverIndexPromise" in s:
+        raise RuntimeError("The retired regional cover-index request is still referenced.")
+
+    s = s.replace(
+        "([data, coverIndex, regionalDescriptions, regionalPlaytime])",
+        "([data, regionalDescriptions, regionalPlaytime])",
+        1,
+    )
+    if "coverIndex" in s:
+        raise RuntimeError("The retired regional cover-index payload is still referenced.")
+
+    # Remove the title-keyed overlay that copied covers out of the regional snapshot.
+    cover_map = s.find("        const coverByName = new Map();")
+    if cover_map >= 0:
+        first_loop = s.find("        allGames.forEach(game => {", cover_map)
+        second_loop = s.find("        allGames.forEach(game => {", first_loop + 1)
+        if first_loop < 0 or second_loop < 0:
+            raise RuntimeError("Cannot safely remove the regional cover overlay.")
+        s = s[:cover_map] + s[second_loop:]
+    if "coverByName" in s:
+        raise RuntimeError("The obsolete regional cover overlay remains in the runtime.")
+
+    # Remove the last hand-entered third-party artwork fallback.
+    fallback_map = s.find("          const editorialCoverFallbacks = new Map([")
+    if fallback_map >= 0:
+        comment = "          // This artwork already exists in the linked Subli weekend guide."
+        start = s.rfind(comment, 0, fallback_map)
+        if start < 0:
+            start = fallback_map
+        end = s.find("          // The source feed controls which games belong to Ultimate.", fallback_map)
+        if end < 0:
+            raise RuntimeError("Cannot safely remove the editorial artwork fallback.")
+        s = s[:start] + s[end:]
+    if "editorialCoverFallbacks" in s:
+        raise RuntimeError("A hand-entered editorial cover fallback remains in the runtime.")
+
+    # The dependency-light regional recovery renderer must use the same
+    # Microsoft cover_url field as every other card.
+    old_basic = """            const key = regionalFold(game.name);
+            const cover = String(game.regional_cover_url || game.cover_url || regionalCleanCoverByName.get(key) || '').trim();"""
+    if old_basic in s:
+        s = s.replace(old_basic, "            const cover = String(game.cover_url || '').trim();", 1)
+
+    covered_start = s.find("          const covered = ultimate.filter(game => {")
+    if covered_start >= 0:
+        covered_end_marker = "          }).sort(byYear);"
+        covered_end = s.find(covered_end_marker, covered_start)
+        if covered_end < 0:
+            raise RuntimeError("Cannot safely remove the hand-curated regional cover check.")
+        replacement = "          const covered = ultimate.filter(game => String(game.cover_url || '').startsWith('https://')).sort(byYear);"
+        s = s[:covered_start] + replacement + s[covered_end + len(covered_end_marker):]
+
+    forbidden = (
+        "xbox-game-pass-ultimate-lt-catalog.json",
+        "regionalCoverIndexPromise",
+        "coverIndex",
+        "coverByName",
+        "editorialCoverFallbacks",
+        "regionalCleanCoverByName",
+        "regional_cover_url",
+    )
+    leftovers = [value for value in forbidden if value in s]
+    if leftovers:
+        raise RuntimeError("Legacy cover sources remain after patch: " + ", ".join(leftovers))
+    return s
+
 def patch_core(source: str) -> str:
     marker = "SUBLI_MICROSOFT_FILTERS_GALLERY_V1"
     if marker in source:
-        return source
+        return strip_legacy_cover_sources(source)
     s = source
     s = one(s,
         "  let games = [];\n  let planGames = [];\n  let uniquePlanGames = [];",
@@ -567,7 +656,7 @@ def patch_core(source: str) -> str:
         raise RuntimeError("Expected card/miniCard year anchors to occur exactly twice.")
     s = s.replace(year_description, year_description_replacement)
 
-    return s
+    return strip_legacy_cover_sources(s)
 
 
 def patch_styles(css: str) -> str:
@@ -685,6 +774,33 @@ def patch_styles(css: str) -> str:
 }
 """
         css = css.rstrip() + "\n" + card_improvements + "\n"
+
+
+    cover_marker = "/* SUBLI_FULL_COVER_ART_V1 */"
+    if cover_marker not in css:
+        cover_improvements = """
+/* SUBLI_FULL_COVER_ART_V1 */
+/* Keep every Microsoft poster fully visible on catalogue and regional cards. */
+.sa-xbox-essential-page .sa-xbox-game-card .sa-xbox-game-cover img,
+.sa-xbox-essential-page .sa-xbox-feature-card .sa-xbox-game-cover img,
+.gpul-page .sa-regional-game-card .sa-regional-game-cover img {
+  display:block;
+  width:100%!important;
+  height:100%!important;
+  max-width:100%;
+  object-fit:contain!important;
+  object-position:center center!important;
+  transform:none!important;
+  filter:none!important;
+}
+.sa-xbox-essential-page .sa-xbox-game-card:hover .sa-xbox-game-cover img,
+.sa-xbox-essential-page .sa-xbox-feature-card:hover .sa-xbox-game-cover img,
+.gpul-page .sa-regional-game-card:hover .sa-regional-game-cover img {
+  transform:none!important;
+  filter:none!important;
+}
+"""
+        css = css.rstrip() + "\n" + cover_improvements + "\n"
 
     return css
 
