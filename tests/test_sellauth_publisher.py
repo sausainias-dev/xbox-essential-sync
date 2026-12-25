@@ -222,6 +222,24 @@ class SellAuthPublisherTests(unittest.TestCase):
                 "updated_at": "2026-12-25T01:00:00+00:00",
                 "games": [{"name": "Upcoming Game"}]
             }), encoding="utf-8")
+            dlc_payload = {
+                "source": "Microsoft Xbox Game Pass public catalog",
+                "updated_at": "2026-12-25T01:00:00+00:00",
+                "count": 1,
+                "plan_counts": {"essential": 0, "pc": 0, "premium": 0, "ultimate": 1},
+                "products": [{
+                    "product_id": "DLC-123",
+                    "name": "Example Expansion",
+                    "product_type": "Durable",
+                    "entity_type": "dlc",
+                    "is_game": False,
+                    "is_dlc": True,
+                    "plans": ["ultimate"],
+                }],
+            }
+            (root / "xbox-essential-dlc.json").write_text(
+                json.dumps(dlc_payload, ensure_ascii=False), encoding="utf-8"
+            )
             editorial_locales = editorial_dir / "locales"
             editorial_locales.mkdir(parents=True)
             for locale in ("lt", "en", "de"):
@@ -236,7 +254,11 @@ class SellAuthPublisherTests(unittest.TestCase):
 
             self.assertTrue((assets / "keep-existing.css").is_file())
             self.assertTrue((assets / "xbox-essential.json").is_file())
+            self.assertTrue((assets / "xbox-essential-dlc.json").is_file())
             self.assertTrue((assets / "upcoming-game-pass-games.json").is_file())
+            copied_dlc = json.loads((assets / "xbox-essential-dlc.json").read_text(encoding="utf-8"))
+            self.assertEqual(copied_dlc["count"], 1)
+            self.assertEqual(copied_dlc["products"][0]["product_id"], "DLC-123")
             immutable_catalogues = list(assets.glob("xbox-essential-*.json"))
             immutable_upcoming = list(assets.glob("upcoming-game-pass-games-*.json"))
             self.assertEqual([x.name for x in immutable_catalogues], ["xbox-essential-legacy-backup.json"])
@@ -247,6 +269,8 @@ class SellAuthPublisherTests(unittest.TestCase):
             self.assertLess(compact_playtime.stat().st_size, source_playtime.stat().st_size)
             manifest_payload = json.loads((assets / "xbox-catalogue-publish-manifest.json").read_text(encoding="utf-8"))
             self.assertIn("GitHub main commit history", manifest_payload["rollback_source"])
+            self.assertEqual(manifest_payload["dlc_catalogue"]["product_count"], 1)
+            self.assertIn("xbox-essential-dlc.json", manifest_payload["dlc_catalogue"]["file"])
             self.assertEqual(
                 json.loads((theme / "locales" / "lt.json").read_text(encoding="utf-8"))["locale"],
                 "lt",
