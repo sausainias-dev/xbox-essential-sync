@@ -41,9 +41,6 @@ def strip_legacy_cover_sources(source: str) -> str:
         "([data, regionalDescriptions, regionalPlaytime])",
         1,
     )
-    if "coverIndex" in s:
-        raise RuntimeError("The retired regional cover-index payload is still referenced.")
-
     # Remove the title-keyed overlay that copied covers out of the regional snapshot.
     cover_map = s.find("        const coverByName = new Map();")
     if cover_map >= 0:
@@ -54,6 +51,8 @@ def strip_legacy_cover_sources(source: str) -> str:
         s = s[:cover_map] + s[second_loop:]
     if "coverByName" in s:
         raise RuntimeError("The obsolete regional cover overlay remains in the runtime.")
+    if "coverIndex" in s:
+        raise RuntimeError("The retired regional cover-index payload is still referenced.")
 
     # Remove the last hand-entered third-party artwork fallback.
     fallback_map = s.find("          const editorialCoverFallbacks = new Map([")
