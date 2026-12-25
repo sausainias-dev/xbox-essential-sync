@@ -139,7 +139,7 @@ def patch_core(core_path: Path) -> None:
     text = core_path.read_text(encoding="utf-8")
     text = replace_one(
         text,
-        r"const endpoint\\s*=\\s*'https://raw[.]githubusercontent[.]com/sausainias-dev/xbox-essential-sync/main/xbox-essential[.]json[^']*'\\s*;",
+        r"const endpoint\s*=\s*'https://raw[.]githubusercontent[.]com/sausainias-dev/xbox-essential-sync/main/xbox-essential[.]json[^']*'\s*;",
         "const endpoint = new URL('xbox-essential.json', catalogueAssetBase || window.location.href).href;",
         "Xbox catalogue endpoint",
     )
@@ -147,7 +147,7 @@ def patch_core(core_path: Path) -> None:
     # Replace the complete added-dates initializer, regardless of its original
     # fallback/catch formatting. JavaScript nesting is scanned, so inner
     # semicolons cannot truncate the expression.
-    declaration = re.search(r"(?m)^(\\s*)(?:const|let|var)\\s+addedDatesPromise\\s*=", text)
+    declaration = re.search(r"(?m)^(\s*)(?:const|let|var)\s+addedDatesPromise\s*=", text)
     if not declaration:
         if "xbox-catalogue-added-dates.json" not in text:
             raise RuntimeError("Could not locate the added-dates initializer in the catalogue core.")
@@ -157,9 +157,9 @@ def patch_core(core_path: Path) -> None:
         expression_start = declaration.end()
         statement_end = find_js_statement_end(text, expression_start)
         replacement = (
-            indent + "const addedDatesPromise = catalogueAssetBase\\n"
-            + indent + "  ? requestJson(new URL('xbox-catalogue-added-dates.json', catalogueAssetBase).href, { cache: 'force-cache' }, 9000)\\n"
-            + indent + "      .catch(() => ({ games: {} }))\\n"
+            indent + "const addedDatesPromise = catalogueAssetBase\n"
+            + indent + "  ? requestJson(new URL('xbox-catalogue-added-dates.json', catalogueAssetBase).href, { cache: 'force-cache' }, 9000)\n"
+            + indent + "      .catch(() => ({ games: {} }))\n"
             + indent + "  : Promise.resolve({ games: {} });"
         )
         text = text[:statement_start] + replacement + text[statement_end:]
