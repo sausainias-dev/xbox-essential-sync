@@ -2,20 +2,13 @@ name: Subli.one local Xbox catalogue sync and SellAuth publish
 
 on:
   workflow_dispatch:
+    inputs:
+      publish_sellauth:
+        description: "Publish the validated result to the live SellAuth theme"
+        required: true
+        default: false
+        type: boolean
   pull_request:
-    branches: [main]
-    paths:
-      - "microsoft_catalog.py"
-      - "microsoft_compat.py"
-      - "catalogue_helpers.py"
-      - "local_catalogue.py"
-      - "microsoft_sync.py"
-      - "scripts/**"
-      - "data/**"
-      - "requirements.txt"
-      - "tests/**"
-      - ".github/workflows/microsoft-sync.yml"
-  push:
     branches: [main]
     paths:
       - "microsoft_catalog.py"
@@ -42,7 +35,6 @@ concurrency:
 
 jobs:
   sync:
-    if: github.event_name != 'push' || github.actor != 'github-actions[bot]'
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
@@ -83,8 +75,8 @@ jobs:
             echo "SellAuth publishing is not configured; local Git database sync will still run."
           fi
 
-      - name: Pull current SellAuth theme without changing the live theme
-        if: steps.sellauth.outputs.enabled == 'true' && github.event_name != 'pull_request'
+      - name: Pull current SellAuth theme for an explicitly approved publish
+        if: steps.sellauth.outputs.enabled == 'true' && github.event_name == 'workflow_dispatch' && inputs.publish_sellauth == true && github.ref == 'refs/heads/main'
         shell: bash
         env:
           SELLAUTH_API_KEY: ${{ secrets.SELLAUTH_API_KEY }}
@@ -112,15 +104,6 @@ jobs:
           test -f "themes/$SELLAUTH_THEME_ID/layouts/master.njk"
           test -d "themes/$SELLAUTH_THEME_ID/assets"
 
-      - name: Import existing local editorial data from SellAuth once
-        if: steps.sellauth.outputs.enabled == 'true' && github.event_name != 'pull_request'
-        run: |
-          python scripts/import_theme_enrichment.py \
-            --theme-dir "themes/$SELLAUTH_THEME_ID" \
-            --output data/editorial
-        env:
-          SELLAUTH_THEME_ID: 257033
-
       - name: Fetch Microsoft facts and merge into persistent local database
         run: python microsoft_sync.py
 
@@ -136,7 +119,7 @@ jobs:
           PY
 
       - name: Commit local database, editorial data and validated feeds
-        if: github.event_name != 'pull_request'
+        if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main')
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -174,7 +157,7 @@ jobs:
 
 
       - name: Prepare local-only feeds and publish the theme to SellAuth
-        if: steps.sellauth.outputs.enabled == 'true' && github.event_name != 'pull_request'
+        if: steps.sellauth.outputs.enabled == 'true' && github.event_name == 'workflow_dispatch' && inputs.publish_sellauth == true && github.ref == 'refs/heads/main'
         shell: bash
         env:
           SELLAUTH_SHOP_ID: 197741
