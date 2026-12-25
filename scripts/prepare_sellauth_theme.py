@@ -304,7 +304,7 @@ def version_asset_references(theme_dir: Path) -> None:
         original = text
         for filename, digest in css_hashes.items():
             expression = re.escape("{{ '" + filename + "' | assetUrl }}")
-            pattern = re.compile("(" + expression + r")(?:\\?v=[^\\"'\\s]*)?")
+            pattern = re.compile("(" + expression + r")(?:\?v=[^\"'\s]*)?")
             text = pattern.sub(lambda match: match.group(1) + "?v=" + digest, text)
         if text != original:
             source.write_text(text, encoding="utf-8")
