@@ -202,6 +202,13 @@ def _all_images(product):
 
 
 def _trailers(product):
+    """Normalize Microsoft's FormatURL HLS/DASH trailer records.
+
+    Microsoft MobileDetailsForConsole returns an array such as:
+    {Caption, PreviewImageURL, FormatURL: {Hls, Dash, Smooth}}.
+    Prefer HLS (broad native/browser support via HLS.js), retain DASH as a
+    fallback link, and never manufacture a trailer URL from another field.
+    """
     source = product.get("Trailers") or []
     if isinstance(source, dict):
         for key in ("Items", "items", "Trailers", "trailers", "Results", "results"):
@@ -212,61 +219,100 @@ def _trailers(product):
             source = [source]
     if not isinstance(source, list):
         return []
+
     result = []
     seen = set()
     for entry in source:
         if not isinstance(entry, dict):
             continue
-        url = None
-        for key in ("URL", "URI", "Url", "Uri", "VideoUrl", "TrailerUrl", "StreamUrl", "PlaybackUrl"):
-            if entry.get(key):
-                url = _media_url(entry[key])
-                if url:
-                    break
+
+        format_urls = entry.get("FormatURL") or entry.get("FormatUrls") or entry.get("formatUrl") or {}
+        if not isinstance(format_urls, dict):
+            format_urls = {}
+
+        hls_url = _media_url(
+            format_urls.get("Hls") or format_urls.get("HLS")
+            or entry.get("Hls") or entry.get("HLS")
+        )
+        smooth_url = _media_url(
+            format_urls.get("Smooth") or entry.get("Smooth")
+        )
+        dash_url = _media_url(
+            format_urls.get("Dash") or format_urls.get("DASH")
+            or entry.get("Dash") or entry.get("DASH")
+        )
+        url = hls_url or smooth_url or dash_url
+
+        # Retain support for other Microsoft trailer shapes if the service
+        # adds a direct playback URL to the record.
+        if not url:
+            for key in ("URL", "URI", "Url", "Uri", "VideoUrl", "TrailerUrl", "StreamUrl", "PlaybackUrl"):
+                if entry.get(key):
+                    url = _media_url(entry[key])
+                    if url:
+                        break
         if not url or url in seen:
             continue
         seen.add(url)
-        title = next((entry.get(key) for key in (
-            "Title", "Name", "LocalizedTitle", "LocalizedName", "TrailerType", "Type"
-        ) if isinstance(entry.get(key), str) and entry.get(key).strip()), "Trailer")
-        thumbnail = next((candidate for candidate in (
-            entry.get("Thumbnail"), entry.get("ThumbnailUrl"),
-            entry.get("PreviewImage"), entry.get("PreviewImageUrl"),
-            entry.get("Image"), entry.get("ImageUrl")
-        ) if _media_url(candidate)), None)
-        result.append({
+
+        caption = entry.get("Caption")
+        title = caption if isinstance(caption, str) and caption.strip() else next((
+            entry.get(key) for key in (
+                "Title", "Name", "LocalizedTitle", "LocalizedName", "TrailerType", "Type"
+            ) if isinstance(entry.get(key), str) and entry.get(key).strip()
+        ), "Trailer")
+        thumbnail = _media_url(
+            entry.get("PreviewImageURL") or entry.get("PreviewImageUrl")
+            or entry.get("Thumbnail") or entry.get("ThumbnailUrl")
+            or entry.get("PreviewImage") or entry.get("PreviewImageUrl")
+            or entry.get("Image") or entry.get("ImageUrl")
+        )
+        item = {
             "title": str(title).strip()[:180],
             "url": url,
-            "type": str(entry.get("TrailerType") or entry.get("Type") or "trailer")[:80],
-            **({"thumbnail_url": _media_url(thumbnail)} if thumbnail else {}),
+            "type": "hls" if hls_url else ("smooth" if smooth_url else ("dash" if dash_url else "trailer")),
             "source": "Microsoft",
-        })
+        }
+        if dash_url and dash_url != url:
+            item["dash_url"] = dash_url
+        if smooth_url and smooth_url != url:
+            item["smooth_url"] = smooth_url
+        if thumbnail:
+            item["thumbnail_url"] = thumbnail
+        result.append(item)
+
     return result[:12]
 
 
 def _content_rating(product):
+    """Preserve Microsoft's rating object and expose its board, value and age."""
     raw = product.get("ContentRating")
     if raw in (None, "", [], {}):
         return None, None, None, None
+
     system = value = None
     age = None
     candidates = raw if isinstance(raw, list) else [raw]
     for entry in candidates:
         if isinstance(entry, str):
-            match = re.match(r"^\s*(ESRB|PEGI|IARC|USK|CERO|ACB)\s*[:\-]\s*(.+?)\s*$", entry, re.I)
+            match = re.match(r"^\\s*(ESRB|PEGI|IARC|USK|CERO|ACB)\\s*[:\\-]\\s*(.+?)\\s*$", entry, re.I)
             if match:
                 system = system or match.group(1).upper()
-                value = value or match.group(2)
+                value = value or match.group(2).strip()
             elif not value:
                 value = entry.strip()
             continue
         if not isinstance(entry, dict):
             continue
+
         for key in ("RatingSystem", "RatingSystemName", "System", "Board", "RatingBoard", "Organization"):
             candidate = entry.get(key)
             if isinstance(candidate, str) and candidate.strip():
                 system = system or candidate.strip()
-        for key in ("RatingValue", "Rating", "DisplayRating", "RatingDescription", "Value", "Name"):
+
+        # LongName is the Microsoft display label (for example "PEGI 12" or
+        # "ESRB Teen"). Prefer it over the longer legal/consumer description.
+        for key in ("LongName", "RatingValue", "Rating", "DisplayRating", "Name", "Value"):
             candidate = entry.get(key)
             if isinstance(candidate, str) and candidate.strip():
                 value = value or candidate.strip()
@@ -274,14 +320,25 @@ def _content_rating(product):
                 nested = candidate.get("Value") or candidate.get("Name") or candidate.get("Description")
                 if isinstance(nested, str) and nested.strip():
                     value = value or nested.strip()
+
         for key in ("Age", "MinimumAge", "MinimumAgeYears"):
             candidate = entry.get(key)
-            if isinstance(candidate, (int, float)) and not isinstance(candidate, bool) and candidate >= 0:
+            if isinstance(candidate, bool):
+                continue
+            if isinstance(candidate, (int, float)) and candidate >= 0:
                 age = age or int(candidate)
+            elif isinstance(candidate, str) and re.fullmatch(r"\\s*\\d{1,2}\\s*", candidate):
+                age = age or int(candidate.strip())
+
     if value and not system:
-        match = re.match(r"^\s*(ESRB|PEGI|IARC|USK|CERO|ACB)\s*[:\-]\s*(.+?)\s*$", value, re.I)
+        match = re.match(r"^\\s*(ESRB|PEGI|IARC|USK|CERO|ACB)\\s*[:\\-]?\\s*(.+?)\\s*$", value, re.I)
         if match:
-            system, value = match.group(1).upper(), match.group(2)
+            system, value = match.group(1).upper(), match.group(2).strip()
+    elif value and system:
+        prefix = re.match(r"^\\s*" + re.escape(system) + r"\\s*[:\\-]?\\s*(.+?)\\s*$", value, re.I)
+        if prefix:
+            value = prefix.group(1).strip()
+
     return copy.deepcopy(raw), system, value, age
 
 
