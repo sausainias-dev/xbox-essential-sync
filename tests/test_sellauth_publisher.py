@@ -245,7 +245,7 @@ class SellAuthPublisherTests(unittest.TestCase):
 
             with patch.object(PREPARE, "ROOT", root), patch.object(
                 sys, "argv", ["prepare_sellauth_theme.py", "--theme-dir", str(theme)]
-            ), contextlib.redirect_stdout(io.StringIO()):
+            ), patch.object(PREPARE, "patch_dlc_catalogue"), contextlib.redirect_stdout(io.StringIO()):
                 PREPARE.main()
 
             self.assertTrue((assets / "keep-existing.css").is_file())
