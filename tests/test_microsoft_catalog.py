@@ -1,7 +1,7 @@
 import unittest
 from unittest.mock import Mock, patch
 
-from microsoft_catalog import BATCH_SIZE, PLAN_LISTS, SIDE_LISTS, MicrosoftCatalog, MicrosoftCatalogError, PASS_IDS, PASS_UBISOFT_PC, canonicalize_products, derive_pass_memberships, filter_game_products
+from microsoft_catalog import BATCH_SIZE, PLAN_LISTS, SIDE_LISTS, MicrosoftCatalog, MicrosoftCatalogError, PASS_IDS, PASS_UBISOFT_PC, build_gamepass_dlc, canonicalize_products, derive_pass_memberships, filter_game_products
 
 
 class FakeResponse:
@@ -184,6 +184,70 @@ class MicrosoftCatalogTests(unittest.TestCase):
         included, excluded = filter_game_products(products)
         self.assertEqual(set(included), {"GAME", "UNKNOWN"})
         self.assertEqual(excluded, {"DLC": "Durable", "APPLICATION": "Application"})
+
+    def test_gamepass_dlc_uses_hydrated_product_objects_not_excluded_type_strings(self):
+        game = {
+            "ProductTitle": "Base Game",
+            "ProductType": "Game",
+            "XboxTitleId": "TITLE-001",
+        }
+        dlc = {
+            "ProductTitle": "Base Game Expansion",
+            "ProductType": "Durable",
+            "ParentProductId": "GAME000001",
+        }
+        application = {
+            "ProductTitle": "Companion App",
+            "ProductType": "Application",
+        }
+        non_member_durable = {
+            "ProductTitle": "Unlisted Expansion",
+            "ProductType": "Durable",
+        }
+        raw_products = {
+            "GAME000001": game,
+            "DLC0000001": dlc,
+            "APP00000001": application,
+            "DLC0000002": non_member_durable,
+        }
+        included, excluded = filter_game_products(raw_products)
+        self.assertEqual(set(included), {"GAME000001"})
+        self.assertEqual(
+            excluded,
+            {
+                "DLC0000001": "Durable",
+                "APP00000001": "Application",
+                "DLC0000002": "Durable",
+            },
+        )
+
+        rows = build_gamepass_dlc(
+            raw_products=raw_products,
+            excluded_products=excluded,
+            raw_membership={"DLC0000001": ["ultimate"]},
+            products={"GAME000001": game},
+            product_to_canonical={"GAME000001": "GAME000001"},
+            title_id_to_games={},
+        )
+
+        self.assertEqual(len(rows), 1)
+        self.assertEqual(rows[0]["product_id"], "DLC0000001")
+        self.assertEqual(rows[0]["product_type"], "Durable")
+        self.assertEqual(rows[0]["plans"], ["ultimate"])
+        self.assertEqual(rows[0]["base_game_product_id"], "GAME000001")
+        self.assertEqual(rows[0]["base_game_name"], "Base Game")
+        self.assertIs(rows[0]["product"], dlc)
+
+    def test_gamepass_dlc_rejects_missing_hydrated_durable_product(self):
+        with self.assertRaises(MicrosoftCatalogError):
+            build_gamepass_dlc(
+                raw_products={},
+                excluded_products={"DLC0000001": "Durable"},
+                raw_membership={"DLC0000001": ["ultimate"]},
+                products={},
+                product_to_canonical={},
+                title_id_to_games={},
+            )
 
     def test_pass_metadata_derives_plan_membership_and_respects_pc_platform(self):
         from datetime import datetime, timezone
