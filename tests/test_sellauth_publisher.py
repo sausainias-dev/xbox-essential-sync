@@ -180,7 +180,7 @@ class SellAuthPublisherTests(unittest.TestCase):
                 self.assertNotIn("raw.githubusercontent.com", result)
                 self.assertIn("new URL('upcoming-game-pass-games.json'", result)
 
-    def test_prepare_adds_local_and_versioned_feeds_without_removing_theme_files(self):
+    def test_prepare_adds_local_feeds_minifies_editorial_json_and_preserves_old_backups(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)
             theme = root / "themes" / "123"
@@ -193,6 +193,8 @@ class SellAuthPublisherTests(unittest.TestCase):
                 encoding="utf-8",
             )
             (assets / "keep-existing.css").write_text("body{}", encoding="utf-8")
+            (assets / "xbox-essential-legacy-backup.json").write_text('{"games":[]}', encoding="utf-8")
+            (assets / "upcoming-game-pass-games-legacy-backup.json").write_text('{"games":[]}', encoding="utf-8")
             (assets / "xbox-catalogue-core.js").write_text(self.make_core(), encoding="utf-8")
             (assets / "custom.js").write_text(
                 "const endpoint = 'https://raw.githubusercontent.com/sausainias-dev/xbox-essential-sync/main/xbox-essential.json?v=old';",
@@ -202,6 +204,15 @@ class SellAuthPublisherTests(unittest.TestCase):
                 (assets / name).write_text(self.make_upcoming(), encoding="utf-8")
 
             (root / "data").mkdir()
+            editorial_dir = root / "data" / "editorial"
+            editorial_dir.mkdir()
+            playtime_payload = {
+                "games": [
+                    {"name": "Example Game", "main_story_hours": 20, "completionist_hours": 55}
+                ]
+            }
+            source_playtime = editorial_dir / "xbox-catalogue-playtime.json"
+            source_playtime.write_text(json.dumps(playtime_payload, ensure_ascii=False, indent=2), encoding="utf-8")
             (root / "xbox-essential.json").write_text(json.dumps({
                 "updated_at": "2026-12-25T01:00:00+00:00",
                 "games": [{"name": "Example Game"}],
@@ -211,7 +222,7 @@ class SellAuthPublisherTests(unittest.TestCase):
                 "updated_at": "2026-12-25T01:00:00+00:00",
                 "games": [{"name": "Upcoming Game"}]
             }), encoding="utf-8")
-            editorial_locales = root / "data" / "editorial" / "locales"
+            editorial_locales = editorial_dir / "locales"
             editorial_locales.mkdir(parents=True)
             for locale in ("lt", "en", "de"):
                 (editorial_locales / f"{locale}.json").write_text(
@@ -228,9 +239,14 @@ class SellAuthPublisherTests(unittest.TestCase):
             self.assertTrue((assets / "upcoming-game-pass-games.json").is_file())
             immutable_catalogues = list(assets.glob("xbox-essential-*.json"))
             immutable_upcoming = list(assets.glob("upcoming-game-pass-games-*.json"))
-            self.assertTrue(immutable_catalogues)
-            self.assertTrue(immutable_upcoming)
+            self.assertEqual([x.name for x in immutable_catalogues], ["xbox-essential-legacy-backup.json"])
+            self.assertEqual([x.name for x in immutable_upcoming], ["upcoming-game-pass-games-legacy-backup.json"])
             self.assertTrue((assets / "xbox-catalogue-publish-manifest.json").is_file())
+            compact_playtime = assets / "xbox-catalogue-playtime.json"
+            self.assertEqual(json.loads(compact_playtime.read_text(encoding="utf-8")), playtime_payload)
+            self.assertLess(compact_playtime.stat().st_size, source_playtime.stat().st_size)
+            manifest_payload = json.loads((assets / "xbox-catalogue-publish-manifest.json").read_text(encoding="utf-8"))
+            self.assertIn("GitHub main commit history", manifest_payload["rollback_source"])
             self.assertEqual(
                 json.loads((theme / "locales" / "lt.json").read_text(encoding="utf-8"))["locale"],
                 "lt",
