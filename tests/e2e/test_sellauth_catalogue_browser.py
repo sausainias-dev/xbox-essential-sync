@@ -10,7 +10,9 @@ import argparse
 import functools
 import http.server
 import json
+import re
 import threading
+import unicodedata
 from pathlib import Path
 from typing import Any
 
@@ -158,6 +160,12 @@ def require(condition: bool, message: str) -> None:
         raise AssertionError(message)
 
 
+def facet_token(value: str) -> str:
+    text = unicodedata.normalize("NFKD", str(value or "").replace("™", "").replace("®", "").replace("©", ""))
+    text = "".join(char for char in text if not unicodedata.combining(char)).lower()
+    return re.sub(r"\s+", " ", re.sub(r"[^a-z0-9]+", " ", text)).strip()
+
+
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--theme-dir", required=True, type=Path)
@@ -198,6 +206,7 @@ def main() -> None:
     candidate_name = str(candidate["name"])
     candidate_year = str(candidate.get("year") or "")
     candidate_genre = str((candidate.get("genres") or [""])[0] or "")
+    candidate_genre_token = facet_token(candidate_genre)
 
     args.artifacts.mkdir(parents=True, exist_ok=True)
     handler = functools.partial(QuietHandler, directory=str(repo_root))
@@ -230,11 +239,9 @@ def main() -> None:
 
                 # Exercise a facet from each independent group; the selected game
                 # is known to satisfy the plan/year/genre combination.
-                for group, value in (("plans", "ultimate"), ("years", candidate_year), ("genres", candidate_genre)):
+                for group, value in (("plans", "ultimate"), ("years", candidate_year), ("genres", candidate_genre_token)):
                     if not value:
                         continue
-                    details = desktop.locator(f'[data-xbox-facet-group="{group}"]').first
-                    details.locator("..").locator("summary").click() if False else None
                     summary = desktop.locator(f'[data-xbox-facet-panel] .sa-xbox-facet-group').filter(
                         has=desktop.locator(f'[data-xbox-facet-group="{group}"][value="{value}"]')
                     ).locator("summary")
@@ -252,7 +259,7 @@ def main() -> None:
                 desktop.locator("[data-xbox-facet-clear]").click()
                 desktop.wait_for_timeout(150)
                 require("xf-plan" not in desktop.url, "Clearing facets did not clear the URL state.")
-                results.append({"case": "advanced facets + URL state", "selected": [v for v in ("ultimate", candidate_year, candidate_genre) if v]})
+                results.append({"case": "advanced facets + URL state", "selected": [v for v in ("ultimate", candidate_year, candidate_genre_token) if v]})
 
                 desktop.locator("[data-xbox-search]").fill(candidate_name)
                 desktop.wait_for_function(
