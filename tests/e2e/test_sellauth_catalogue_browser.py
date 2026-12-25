@@ -304,7 +304,7 @@ def main() -> None:
                     "element => ({hidden:element.hidden, ariaHidden:element.getAttribute('aria-hidden')})"
                 )
                 click_events = desktop.evaluate("() => window.__xboxE2eOpenClicks || []")
-                feed_match = await desktop.evaluate("""async key => {
+                feed_match = desktop.evaluate("""async key => {
                   const script = document.querySelector('script[src*="xbox-catalogue-core.js"]');
                   const feedUrl = new URL("xbox-essential.json", script.src).href;
                   const response = await fetch(feedUrl);
