@@ -180,6 +180,24 @@ def merge_preserving_empty(old: dict, new: dict) -> dict:
             result[key] = value
         elif isinstance(value, dict) and isinstance(result.get(key), dict):
             result[key] = merge_preserving_empty(result[key], value)
+        elif key == "dlc" and isinstance(value, list):
+            existing = result.get(key) if isinstance(result.get(key), list) else []
+            merged = list(existing)
+            positions = {
+                str(item.get("slug") or item.get("canonical_content_id") or item.get("name")): index
+                for index, item in enumerate(merged) if isinstance(item, dict)
+            }
+            for item in value:
+                if not isinstance(item, dict):
+                    continue
+                identity = str(item.get("slug") or item.get("canonical_content_id") or item.get("name"))
+                if identity in positions:
+                    index = positions[identity]
+                    merged[index] = merge_preserving_empty(merged[index], item)
+                else:
+                    positions[identity] = len(merged)
+                    merged.append(item)
+            result[key] = merged
         elif value not in (None, "", [], {}):
             result[key] = value
     return result
