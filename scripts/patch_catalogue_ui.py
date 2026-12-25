@@ -140,6 +140,11 @@ def patch_core(source: str) -> str:
   }
   loadFacetVisibility();
   readFacetUrl();
+  if (genre && genre !== 'all') {
+    const legacyGenre = facetToken(genre);
+    if (legacyGenre && !facetState.genres.includes(legacyGenre)) facetState.genres.push(legacyGenre);
+    genre = 'all';
+  }
   mobileFilterControls && mobileFilterControls.addEventListener('change', event => {
     const input = event.target;
     if (input.matches('[data-xbox-facet-group]')) {
@@ -159,7 +164,7 @@ def patch_core(source: str) -> str:
     if (event.target.closest('[data-xbox-facet-clear]')) {
       FACET_GROUPS.forEach(group => { facetState[group] = []; });
       visible = 24; renderFacetPanel(); render(); writeFacetUrl('push');
-    } else if (event.target.closest('[data-xbox-filter]')) renderFacetPanel();
+    } else if (event.target.closest('[data-xbox-filter]')) queueMicrotask(renderFacetPanel);
   });
 
 """
@@ -172,7 +177,7 @@ def patch_core(source: str) -> str:
         "      uniquePlanGames = uniqueGamesByIdentity(planGames);\n",
         "      uniquePlanGames = uniqueGamesByIdentity(planGames);\n      gamepassDlc = (Array.isArray(data.gamepass_dlc) ? data.gamepass_dlc : []).filter(game => game && Array.isArray(game.plans) && game.plans.includes(plan)).map(game => ({...game,is_dlc:true,entity_type:'dlc'}));\n      renderFacetPanel();\n",
         "Game Pass DLC load")
-    s = one(s, "    const state = readFilterStateFromUrl();\n", "    const state = readFilterStateFromUrl();\n    readFacetUrl();\n    renderFacetPanel();\n", "facet popstate")
+    s = one(s, "    const state = readFilterStateFromUrl();\n", "    const state = readFilterStateFromUrl();\n    readFacetUrl();\n    if (genre && genre !== 'all') { const legacyGenre = facetToken(genre); if (legacyGenre && !facetState.genres.includes(legacyGenre)) facetState.genres.push(legacyGenre); }\n    genre = 'all';\n    renderFacetPanel();\n", "facet popstate")
     s = one(s,
         "      ['xq', 'xlist', 'xgenre', 'xsort', 'xplatform', 'xplaytime'].forEach(key => params.delete(key));",
         "      ['xq', 'xlist', 'xgenre', 'xsort', 'xplatform', 'xplaytime', 'xf-year', 'xf-platform', 'xf-genre', 'xf-mode', 'xf-playtime', 'xf-size', 'xf-rating'].forEach(key => params.delete(key));",
