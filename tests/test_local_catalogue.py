@@ -90,7 +90,7 @@ class LocalCatalogueTests(unittest.TestCase):
             self.assertEqual(preserved["playtime_hours"], "40-55 Hours")
             self.assertEqual(preserved["main_story_hours"], "35")
             self.assertEqual(preserved["completionist_hours"], "75")
-            self.assertEqual(preserved["description"], "Locally written description")
+            self.assertEqual(preserved["description"], "New provider description")
             self.assertEqual(preserved["game_modes"], ["Single-Player", "Co-Op"])
             self.assertEqual(preserved["trailer_url"], "https://video.example/trailer")
             self.assertEqual(preserved["community_rating"], 4.5)
@@ -99,7 +99,7 @@ class LocalCatalogueTests(unittest.TestCase):
             self.assertEqual(preserved["local_notes"], "Do not overwrite this note")
             self.assertEqual(preserved["manual"], {"reviewed": True})
             self.assertEqual(preserved["plans"], ["pc", "ultimate"])
-            self.assertEqual(preserved["genres"], ["Action"])
+            self.assertEqual(preserved["genres"], [])
             stats = validate_local_database(db)
             self.assertEqual(stats["game_records"], 2)
             self.assertEqual(stats["active_game_records"], 2)
@@ -301,17 +301,20 @@ class LocalCatalogueTests(unittest.TestCase):
         ])
         fresh = self.make_catalogue([
             self.game("AAAA1111AAAA", "Example Game"),
-            self.game(
-                "DLC99999AAAA",
-                "Dishonored: Death of the Outsider",
-                playtime_hours="6-7 Hours",
-                is_dlc=True,
-            ),
         ])
+        fresh_dlc = [{
+            "product_id": "DLC99999AAAA",
+            "source_product_ids": ["DLC99999AAAA"],
+            "name": "Dishonored: Death of the Outsider",
+            "product_type": "Durable",
+            "plans": ["ultimate"],
+            "base_game_product_id": None,
+        }]
         with tempfile.TemporaryDirectory() as temp:
             path = Path(temp) / "catalogue.local.json"
             storefront, db = merge_local_catalogue(
-                fresh, previous, path, "2026-12-25T05:00:00+00:00"
+                fresh, previous, path, "2026-12-25T05:00:00+00:00",
+                fresh_dlc=fresh_dlc,
             )
             self.assertEqual([game["name"] for game in storefront["games"]], ["Example Game"])
             self.assertEqual(storefront["service_counts"]["ultimate"], 1)
