@@ -465,6 +465,93 @@ def patch_core(source: str) -> str:
         "      if (game) openGame(game, open);\n",
         "      if (game) {\n        openGame(game, open);\n        initializeMicrosoftHlsPlayers(modal);\n      }\n",
         "initialize HLS players after modal opens")
+    s = one(s,
+        "  function card(game) {\n",
+        r"""  function cardMediaPreviewMarkup(game) {
+    const labels = {
+      lt:{photos:'Nuotraukos',video:'Video'},
+      en:{photos:'Photos',video:'Video'},
+      de:{photos:'Bilder',video:'Video'},
+      fr:{photos:'Photos',video:'Vidéo'},
+      es:{photos:'Fotos',video:'Vídeo'}
+    }[facetLocale] || {photos:'Photos',video:'Video'};
+    const photos = [], seen = new Set([gameCoverUrl(game)]);
+    const addPhoto = value => {
+      const raw = value && typeof value === 'object' ? (value.url || value.URL || value.URI) : value;
+      const url = safeGameMediaUrl(raw);
+      if (!url || seen.has(url)) return;
+      seen.add(url);
+      photos.push(url);
+    };
+    (Array.isArray(game && game.screenshot_urls) ? game.screenshot_urls : []).forEach(addPhoto);
+    if (photos.length < 2) {
+      (Array.isArray(game && game.images) ? game.images : []).forEach(item => {
+        const kind = String(item && (item.kind || item.type || item.ImageType || item.image_type) || '').toLowerCase();
+        if (!/(poster|tile|cover)/.test(kind)) addPhoto(item);
+      });
+    }
+    const trailers = (Array.isArray(game && game.trailers) ? game.trailers : [])
+      .filter(item => item && safeGameMediaUrl(item.url));
+    const photoTiles = photos.slice(0,2).map((url,index) =>
+      '<span class="sa-xbox-card-media-thumb" data-xbox-card-photo><img loading="lazy" decoding="async" src="' +
+      esc(url) + '" alt="' + esc((game.name || '') + ' ' + labels.photos + ' ' + (index + 1)) + '"></span>'
+    ).join('');
+    const video = trailers[0];
+    const videoThumb = video ? safeGameMediaUrl(video.thumbnail_url || video.PreviewImageURL || video.PreviewImageUrl) : '';
+    const videoTile = video
+      ? '<span class="sa-xbox-card-media-thumb sa-xbox-card-media-thumb--video" data-xbox-card-video>' +
+        (videoThumb ? '<img loading="lazy" decoding="async" src="' + esc(videoThumb) + '" alt="' + esc((game.name || '') + ' ' + labels.video) + '">' : '') +
+        '<span class="sa-xbox-card-video-play" aria-hidden="true">▶</span><span class="sa-xbox-card-video-label">' + esc(labels.video) + '</span></span>'
+      : '';
+    if (!photoTiles && !videoTile) return '';
+    return '<div class="sa-xbox-card-media" data-xbox-card-media data-xbox-card-photo-count="' +
+      photos.length + '" data-xbox-card-video-count="' + trailers.length + '"><div class="sa-xbox-card-media-strip">' +
+      photoTiles + videoTile + '</div></div>';
+  }
+
+  function cardFactsMarkup(game) {
+    const size = formatMicrosoftSize(game && game.approximate_size_bytes);
+    const rating = microsoftRatingLabel(game);
+    const age = game && game.content_rating_age !== null && game.content_rating_age !== undefined &&
+      String(game.content_rating_age).trim() !== '' && Number.isFinite(Number(game.content_rating_age))
+      ? String(Math.max(0, Math.round(Number(game.content_rating_age)))) + '+'
+      : '';
+    const ratingValue = [rating, age && !new RegExp('(^|\\D)' + age.replace('+','\\+') + '($|\\D)').test(rating) ? age : ''].filter(Boolean).join(' · ');
+    const labels = {
+      lt:{size:'Dydis',age:'Amžius'},
+      en:{size:'Size',age:'Age'},
+      de:{size:'Größe',age:'Alter'},
+      fr:{size:'Taille',age:'Âge'},
+      es:{size:'Tamaño',age:'Edad'}
+    }[facetLocale] || {size:'Size',age:'Age'};
+    if (!size && !ratingValue) return '';
+    return '<div class="sa-xbox-card-facts" data-xbox-card-facts>' +
+      (size ? '<span class="sa-xbox-card-fact sa-xbox-card-fact--size" data-xbox-card-fact-size><small>' + esc(labels.size) +
+        '</small><strong>' + esc(size) + '</strong></span>' : '') +
+      (ratingValue ? '<span class="sa-xbox-card-fact sa-xbox-card-fact--rating" data-xbox-card-fact-rating><small>' + esc(labels.age) +
+        '</small><strong>' + esc(ratingValue) + '</strong></span>' : '') +
+      '</div>';
+  }
+
+  function card(game) {
+""",
+        "Microsoft media and facts on game cards")
+    const coverBody = `      <div class="sa-xbox-game-cover">${imageMarkup(game)}${badgesMarkup(game)}</div>
+        <div class="sa-xbox-game-body">`;
+    const coverBodyReplacement = `      <div class="sa-xbox-game-cover">${imageMarkup(game)}${badgesMarkup(game)}</div>
+        ${cardMediaPreviewMarkup(game)}
+        <div class="sa-xbox-game-body">`;
+    if (s.split(coverBody).length !== 3) throw new Error("Expected card/miniCard cover anchors to occur exactly twice.");
+    s = s.replaceAll(coverBody, coverBodyReplacement);
+
+    const yearDescription = `          <div class="sa-xbox-game-year">${catalogueReleaseYear(game) ? esc(catalogueReleaseYear(game)) : ''}</div>
+          ${localizedCardDescriptionMarkup(game)}`;
+    const yearDescriptionReplacement = `          <div class="sa-xbox-game-year">${catalogueReleaseYear(game) ? esc(catalogueReleaseYear(game)) : ''}</div>
+          ${cardFactsMarkup(game)}
+          ${localizedCardDescriptionMarkup(game)}`;
+    if (s.split(yearDescription).length !== 3) throw new Error("Expected card/miniCard year anchors to occur exactly twice.");
+    s = s.replaceAll(yearDescription, yearDescriptionReplacement);
+
     return s
 
 
@@ -550,6 +637,39 @@ def patch_styles(css: str) -> str:
 }
 """
         css = css.rstrip() + "\n" + detail_improvements + "\n"
+
+    card_marker = "SUBLI_CARD_MICROSOFT_MEDIA_FACTS_V1"
+    if card_marker not in css:
+        card_improvements = """
+/* SUBLI_CARD_MICROSOFT_MEDIA_FACTS_V1 — one filter surface + API media on cards. */
+.sa-xbox-essential-page .sa-xbox-essential-controls label:has([data-xbox-platform-filter]),
+.sa-xbox-essential-page .sa-xbox-essential-controls label:has([data-xbox-duration-filter]),
+.sa-xbox-essential-page .sa-xbox-essential-controls .sa-xbox-platform-control,
+.sa-xbox-essential-page .sa-xbox-essential-controls .sa-xbox-duration-control{display:none!important}
+.sa-xbox-essential-page .sa-xbox-game-card .sa-xbox-card-media,
+.sa-xbox-essential-page .sa-xbox-feature-card .sa-xbox-card-media{display:block;min-width:0;padding:7px 10px 0;background:transparent}
+.sa-xbox-essential-page .sa-xbox-card-media-strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
+.sa-xbox-essential-page .sa-xbox-card-media-thumb{position:relative;display:block;min-width:0;overflow:hidden;aspect-ratio:16/9;border:1px solid rgba(147,171,221,.18);border-radius:8px;background:linear-gradient(145deg,#243957,#101a2d)}
+.sa-xbox-essential-page .sa-xbox-card-media-thumb img{display:block;width:100%;height:100%;object-fit:cover}
+.sa-xbox-essential-page .sa-xbox-card-media-thumb--video{background:linear-gradient(145deg,rgba(43,75,123,.95),rgba(17,26,47,.98))}
+.sa-xbox-essential-page .sa-xbox-card-video-play{position:absolute;inset:0;display:grid;place-items:center;color:#fff;font-size:17px;text-shadow:0 2px 8px rgba(0,0,0,.7)}
+.sa-xbox-essential-page .sa-xbox-card-video-label{position:absolute;right:4px;bottom:4px;padding:2px 5px;border:1px solid rgba(255,255,255,.25);border-radius:5px;background:rgba(5,12,24,.82);color:#fff;font-size:9px;font-weight:800;line-height:1.2}
+.sa-xbox-essential-page .sa-xbox-game-card .sa-xbox-card-facts,
+.sa-xbox-essential-page .sa-xbox-feature-card .sa-xbox-card-facts{display:flex;flex-wrap:wrap;gap:5px;min-width:0}
+.sa-xbox-essential-page .sa-xbox-card-fact{display:inline-flex;align-items:center;gap:4px;max-width:100%;min-width:0;padding:4px 7px;border:1px solid rgba(135,164,218,.18);border-radius:7px;background:rgba(93,126,185,.10);color:#dbe7ff;font-size:.62rem;line-height:1.25}
+.sa-xbox-essential-page .sa-xbox-card-fact small{color:#9eafd0;font-size:.58rem;font-weight:700}
+.sa-xbox-essential-page .sa-xbox-card-fact strong{font-size:.64rem;font-weight:850;overflow-wrap:anywhere}
+@media(max-width:680px){
+ .sa-xbox-essential-page .sa-xbox-game-card .sa-xbox-card-media,
+ .sa-xbox-essential-page .sa-xbox-feature-card .sa-xbox-card-media{padding:6px 8px 0}
+ .sa-xbox-essential-page .sa-xbox-card-media-strip{gap:4px}
+ .sa-xbox-essential-page .sa-xbox-card-facts{gap:4px}
+ .sa-xbox-essential-page .sa-xbox-card-fact{padding:4px 5px;font-size:.58rem}
+ .sa-xbox-essential-page .sa-xbox-card-fact small{font-size:.54rem}
+ .sa-xbox-essential-page .sa-xbox-card-fact strong{font-size:.58rem}
+}
+"""
+        css = css.rstrip() + "\\n" + card_improvements + "\\n"
 
     return css
 
