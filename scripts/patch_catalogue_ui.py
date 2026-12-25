@@ -215,8 +215,8 @@ def patch_core(source: str) -> str:
         "facet active chip buttons")
     s = one(s,
         "  function renderGenres() {\n",
-        "  root.addEventListener('click', event => {\n    const chip = event.target.closest('[data-xbox-facet-remove]');\n    if (!chip) return;\n    const group = chip.dataset.xboxFacetRemove, value = chip.dataset.xboxFacetValue;\n    if (!FACET_GROUPS.includes(group)) return;\n    facetState[group] = facetState[group].filter(item => item !== value);\n    visible = 24; renderFacetPanel(); render(); writeFacetUrl('push');\n  });\n\n  function renderGenres() {\n",
-        "facet chip removal handler")
+        "  root.addEventListener('click', event => {\n    const chip = event.target.closest('[data-xbox-facet-remove]');\n    if (!chip) return;\n    const group = chip.dataset.xboxFacetRemove, value = chip.dataset.xboxFacetValue;\n    if (!FACET_GROUPS.includes(group)) return;\n    facetState[group] = facetState[group].filter(item => item !== value);\n    visible = 24; renderFacetPanel(); render(); writeFacetUrl('push');\n  });\n\n  const dismissMobileFilters = () => {\n    if (mobileFilterControls && mobileFilterControls.classList.contains('is-open')) closeMobileFilters();\n  };\n  document.addEventListener('keydown', event => {\n    if (event.key !== 'Escape' || !mobileFilterControls || !mobileFilterControls.classList.contains('is-open')) return;\n    event.preventDefault();\n    dismissMobileFilters();\n    mobileFiltersToggle && mobileFiltersToggle.focus();\n  });\n  document.addEventListener('click', event => {\n    const target = event.target instanceof Element ? event.target : null;\n    if (!target || !mobileFilterControls || !mobileFilterControls.classList.contains('is-open')) return;\n    if (mobileFilterControls.contains(target) || (mobileFiltersToggle && mobileFiltersToggle.contains(target))) return;\n    dismissMobileFilters();\n  }, true);\n\n  function renderGenres() {\n",
+        "facet chip removal handler and mobile dismiss")
 
     # Microsoft is the only artwork source, including regional landing shelves.
     cover_start = s.find("  function gameCoverUrl(game) {")
