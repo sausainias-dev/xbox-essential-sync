@@ -59,7 +59,10 @@ class SellAuthPublisherTests(unittest.TestCase):
     def test_sellauth_cli_guard_fails_before_deletion_and_uploads_binary_safely(self):
         with tempfile.TemporaryDirectory() as temp:
             path = Path(temp) / "sync-theme.js"
-            path.write_text(PATCH_CLI.OLD + "\n" + PATCH_CLI.UPLOAD_OLD, encoding="utf-8")
+            path.write_text(
+                PATCH_CLI.OLD + "\n" + PATCH_CLI.UPLOAD_OLD + "\n" + PATCH_CLI.DELETE_OLD,
+                encoding="utf-8",
+            )
             PATCH_CLI.patch_cli(path)
             patched = path.read_text(encoding="utf-8")
             self.assertIn("not on the audited delete allowlist", patched)
