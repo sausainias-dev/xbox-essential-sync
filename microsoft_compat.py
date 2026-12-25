@@ -512,6 +512,15 @@ def build_catalog(snapshot, previous_catalog=None, upcoming_feed=None):
             "microsoft_product_type": str(source_dlc.get("product_type") or "Durable"),
             "base_game_product_id": source_dlc.get("base_game_product_id"),
             "base_game_name": source_dlc.get("base_game_name"),
+            "base_game_url": (
+                _store_url(
+                    str(source_dlc.get("base_game_name")),
+                    str(source_dlc.get("base_game_product_id")),
+                    snapshot["language"],
+                )
+                if source_dlc.get("base_game_name") and source_dlc.get("base_game_product_id")
+                else None
+            ),
         })
         converted_dlc.append(dlc_item)
     converted_dlc.sort(key=lambda item: (item["name"].casefold(), item["product_id"]))
