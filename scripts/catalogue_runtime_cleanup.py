@@ -29,10 +29,29 @@ PLAYER = r'''  /* SUBLI_CINEMATIC_MEDIA_PLAYER_V2 */
     });
     return microsoftDashLibraryPromise;
   }
+  const microsoftVideoMessages = {
+    lt:{loading:'Ruošiamas vaizdo įrašas…',failed:'Šio anonso paleisti nepavyko šiame įrenginyje.'},
+    en:{loading:'Preparing trailer…',failed:'This trailer could not be played on this device.'},
+    de:{loading:'Trailer wird vorbereitet…',failed:'Dieser Trailer kann auf diesem Gerät nicht abgespielt werden.'},
+    fr:{loading:'Préparation de la bande-annonce…',failed:'Cette bande-annonce ne peut pas être lue sur cet appareil.'},
+    es:{loading:'Preparando el tráiler…',failed:'No se pudo reproducir este tráiler en este dispositivo.'},
+    it:{loading:'Preparazione del trailer…',failed:'Impossibile riprodurre questo trailer su questo dispositivo.'},
+    nl:{loading:'Trailer wordt voorbereid…',failed:'Deze trailer kan op dit apparaat niet worden afgespeeld.'},
+    pl:{loading:'Przygotowywanie zwiastuna…',failed:'Nie można odtworzyć tego zwiastuna na tym urządzeniu.'},
+    pt:{loading:'A preparar o trailer…',failed:'Não foi possível reproduzir este trailer neste dispositivo.'}
+  };
+  function microsoftVideoCopy(kind) {
+    const locale = String(catalogPageLocale || facetLocale || 'en').toLowerCase();
+    return (microsoftVideoMessages[locale] || microsoftVideoMessages.en)[kind] || microsoftVideoMessages.en.failed;
+  }
   function videoActive(video) { return !!(video && video.isConnected && modal && !modal.hidden); }
   function videoStatus(video, message, show = true) {
     const node = video && video.closest('.sa-xbox-media-video')?.querySelector('[data-xbox-media-status]');
-    if (node) { node.textContent = message || ''; node.hidden = !show; }
+    if (node) {
+      node.textContent = message || '';
+      node.hidden = !show;
+      node.dataset.state = show ? 'visible' : 'hidden';
+    }
   }
   function destroyMicrosoftVideoEngine(video) {
     if (video._subliHlsPlayer) { try { video._subliHlsPlayer.destroy(); } catch (_) {} video._subliHlsPlayer = null; }
@@ -50,7 +69,7 @@ PLAYER = r'''  /* SUBLI_CINEMATIC_MEDIA_PLAYER_V2 */
       const player = dashjs.MediaPlayer().create(); video._subliDashPlayer = player;
       const events = dashjs.MediaPlayer.events || {};
       if (events.STREAM_INITIALIZED) player.on(events.STREAM_INITIALIZED, () => videoStatus(video, '', false));
-      if (events.ERROR) player.on(events.ERROR, () => videoStatus(video, 'Trailer playback failed on this device.', true));
+      if (events.ERROR) player.on(events.ERROR, () => videoStatus(video, microsoftVideoCopy('failed'), true));
       player.initialize(video, source, false); return true;
     } catch (_) { destroyMicrosoftVideoEngine(video); return false; }
   }
@@ -69,7 +88,7 @@ PLAYER = r'''  /* SUBLI_CINEMATIC_MEDIA_PLAYER_V2 */
       const dashSource = safeGameMediaUrl(video.dataset.xboxDashSrc);
       if (!hlsSource && !dashSource) continue;
       video.dataset.xboxPlayerReady = 'true'; video.dataset.xboxDashFallbackAttempted = 'false';
-      videoStatus(video, 'Preparing trailer…', true);
+      videoStatus(video, microsoftVideoCopy('loading'), true);
       video.addEventListener('canplay', () => videoStatus(video, '', false), {once:true});
       if (hlsSource && video.canPlayType('application/vnd.apple.mpegurl')) {
         video.dataset.xboxPlayerMode = 'native-hls';
