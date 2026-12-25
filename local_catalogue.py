@@ -707,6 +707,10 @@ def merge_local_catalogue(
             continue
         old_data = old_record["data"]
         alias_key = _dlc_alias_key(old_data.get("name"))
+        # Microsoft ProductType=Game is authoritative. A historical/manual DLC
+        # title match must not override a current Microsoft game classification.
+        if str(old_data.get("product_type") or "").casefold() == "game":
+            continue
         if old_data.get("is_dlc") is not True and alias_key not in dlc_alias_lookup:
             continue
         dlc_key = dlc_alias_lookup.get(alias_key)
@@ -877,6 +881,11 @@ def merge_local_catalogue(
 
         merged = _merge_game_data(old_data, fresh)
         merged["product_id"] = pid
+        if str(fresh.get("product_type") or "").casefold() == "game":
+            # Never let stale manual DLC flags override Microsoft's product type.
+            merged["is_dlc"] = False
+            merged["is_game"] = True
+            merged["entity_type"] = "game"
 
         record_key = old_key or key
         if record_key not in records:
@@ -1025,7 +1034,7 @@ def save_local_database(db: dict, db_path: Path | None = None) -> None:
 
 
 def filter_dlc_from_upcoming(upcoming: dict, db: dict) -> dict:
-    """Remove only manually classified DLC from the Upcoming games feed."""
+    """Remove only currently listed Microsoft Durable products from Upcoming games."""
     aliases = set()
     for record in (db.get("dlc") or {}).values():
         if not isinstance(record, dict):
