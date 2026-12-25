@@ -47,9 +47,23 @@ class MicrosoftMetadataPipelineTests(unittest.TestCase):
                 {"URL": "https://images.example.test/shot-1.jpg"},
                 {"URI": "//images.example.test/shot-2.jpg"},
             ],
-            "Trailers": [
-                {"URI": "https://video.example.test/trailer-1.mp4"},
-                {"URL": "https://video.example.test/trailer-2.mp4"},
+            "Videos": [
+                {
+                    "Uri": "https://video.example.test/trailer-1.mp4",
+                    "VideoPurpose": "trailer",
+                    "Caption": "Main trailer",
+                    "Width": 1920,
+                    "Height": 1080,
+                },
+                {
+                    "Uri": "https://video.example.test/trailer-2.mp4",
+                    "VideoPurpose": "trailer",
+                    "Caption": "Launch trailer",
+                },
+                {
+                    "Uri": "https://video.example.test/preview.mp4",
+                    "VideoPurpose": "preview",
+                },
             ],
             "ApproximateSizeInBytes": "123456789",
             "ContentRating": original_rating,
@@ -73,6 +87,10 @@ class MicrosoftMetadataPipelineTests(unittest.TestCase):
             "https://video.example.test/trailer-1.mp4",
             "https://video.example.test/trailer-2.mp4",
         ])
+        self.assertEqual(
+            [item["Caption"] for item in row["trailer_metadata"]],
+            ["Main trailer", "Launch trailer"],
+        )
         self.assertEqual(row["size_bytes"], 123456789)
         self.assertEqual(row["content_rating"], original_rating)
         self.assertEqual(row["content_rating_system"], "ESRB")
@@ -137,7 +155,10 @@ class MicrosoftMetadataPipelineTests(unittest.TestCase):
                 "PID-1": {
                     "ProductTitle": "Example Game",
                     "Screenshots": [{"URL": "https://images.example.test/remote.jpg"}],
-                    "Trailers": [{"URL": "https://video.example.test/remote.mp4"}],
+                    "Videos": [{
+                        "Uri": "https://video.example.test/remote.mp4",
+                        "VideoPurpose": "trailer",
+                    }],
                 }
             }
             if hydration == "RemoteHighSapphire0"
@@ -149,7 +170,10 @@ class MicrosoftMetadataPipelineTests(unittest.TestCase):
                         {"URL": "https://images.example.test/remote.jpg"},
                         {"URL": "https://images.example.test/mobile.jpg"},
                     ],
-                    "Trailers": [{"URL": "https://video.example.test/mobile.mp4"}],
+                    "Videos": [{
+                        "Uri": "https://video.example.test/mobile.mp4",
+                        "VideoPurpose": "trailer",
+                    }],
                 }
             }
         )
