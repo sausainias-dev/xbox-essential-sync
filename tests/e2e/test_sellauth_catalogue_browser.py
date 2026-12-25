@@ -272,14 +272,26 @@ def main() -> None:
         feed_path = assets / "xbox-essential.json"
     feed = json.loads(feed_path.read_text(encoding="utf-8"))
     games = feed.get("games", [])
-    candidate = next((
+    ultimate_games = [
         game for game in games
-        if (game.get("ultimate") or "ultimate" in (game.get("plans") or []))
-        and (game.get("screenshot_urls") or game.get("image_hero_url") or game.get("images"))
-        and game.get("name")
+        if (game.get("ultimate") or "ultimate" in (game.get("plans") or [])) and game.get("name")
+    ]
+    media_candidates = [
+        game for game in ultimate_games
+        if game.get("screenshot_urls") and game.get("trailers")
+    ]
+    candidate = next(iter(media_candidates), None)
+    require(candidate is not None,
+            "No Ultimate game has both Microsoft screenshots and trailer data for card/media E2E.")
+    facts_candidate = next((
+        game for game in ultimate_games
+        if game.get("approximate_size_bytes")
+        and (game.get("content_rating_value") or game.get("content_rating_age") is not None)
     ), None)
-    require(candidate is not None, "No Ultimate game with Microsoft artwork found for the modal/gallery E2E.")
+    require(facts_candidate is not None,
+            "No Ultimate game has both Microsoft install size and parsed age rating for card-facts E2E.")
     candidate_name = str(candidate["name"])
+    facts_candidate_name = str(facts_candidate["name"])
     candidate_year = str(candidate.get("year") or "")
     candidate_genre = str((candidate.get("genres") or [""])[0] or "")
     candidate_genre_token = facet_token(candidate_genre)
@@ -308,6 +320,10 @@ def main() -> None:
                 )
                 desktop.wait_for_selector("[data-xbox-facet-panel] [data-xbox-facet-group]", state="attached", timeout=30000)
                 desktop.locator("[data-xbox-mobile-filters-toggle]").click()
+                require(not desktop.locator("[data-xbox-platform-filter]").is_visible(),
+                        "Legacy platform select is still visible outside the unified facet filters.")
+                require(not desktop.locator("[data-xbox-duration-filter]").is_visible(),
+                        "Legacy duration select is still visible outside the unified facet filters.")
                 desktop_cards = desktop.locator("[data-xbox-grid] [data-xbox-open]").count()
                 require(desktop_cards > 0, "Desktop catalogue loaded no game cards.")
                 desktop.evaluate("window.scrollTo(0, 0)")
@@ -319,7 +335,7 @@ def main() -> None:
                 # with the result set, so pre-filter genre values are not stable.
                 initial_groups = {
                     group: desktop.locator(f'[data-xbox-facet-group="{group}"]').count()
-                    for group in ("plans", "years", "platforms", "genres", "playtime", "sizes", "ratings")
+                    for group in ("plans", "years", "platforms", "genres", "modes", "playtime", "sizes", "ratings")
                 }
                 require(initial_groups["plans"] > 0, "Game Pass plan facets were not rendered.")
                 require(initial_groups["years"] > 0, "Release-year facets were not rendered.")
@@ -356,10 +372,26 @@ def main() -> None:
                 if desktop_filter_toggle.get_attribute("aria-expanded") == "true":
                     desktop_filter_toggle.click()
 
+                # Validate Microsoft API facts on a representative card before
+                # returning to the screenshot + video candidate for modal playback.
+                desktop.locator("[data-xbox-search]").fill(facts_candidate_name)
+                facts_card = desktop.locator("[data-xbox-grid] [data-xbox-open]").filter(has_text=facts_candidate_name).first
+                facts_card.wait_for(state="visible", timeout=30000)
+                require(facts_card.locator("[data-xbox-card-fact-size]").count() == 1,
+                        f"Microsoft install size is missing from the game card: {facts_candidate_name}")
+                require(facts_card.locator("[data-xbox-card-fact-rating]").count() == 1,
+                        f"Microsoft age rating is missing from the game card: {facts_candidate_name}")
+                card_facts = facts_card.locator("[data-xbox-card-facts]").inner_text()
                 desktop.locator("[data-xbox-search]").fill(candidate_name)
                 matching_card = desktop.locator("[data-xbox-grid] [data-xbox-open]").filter(has_text=candidate_name).first
                 matching_card.wait_for(state="visible", timeout=30000)
                 clicked_game_key = matching_card.get_attribute("data-xbox-open") or ""
+                card_media = matching_card.locator("[data-xbox-card-media]")
+                require(card_media.count() == 1, f"Microsoft media previews are missing from the card: {candidate_name}")
+                require(card_media.locator("[data-xbox-card-photo]").count() > 0,
+                        f"Microsoft screenshots are missing from the card: {candidate_name}")
+                require(card_media.locator("[data-xbox-card-video]").count() == 1,
+                        f"Microsoft video preview is missing from the card: {candidate_name}")
                 click_target = matching_card.evaluate("""element => {
                   const rect = element.getBoundingClientRect();
                   const x = rect.left + rect.width / 2;
@@ -461,7 +493,11 @@ def main() -> None:
                     timeout=10000,
                 )
                 require(not desktop_errors, "Desktop JavaScript errors: " + "; ".join(desktop_errors))
-                results.append({"case": "modal + Microsoft gallery + close", "title": modal_title, "gallery_images": gallery_count})
+                modal_video_count = desktop.locator(".sa-xbox-media-videos").count()
+                require(modal_video_count > 0, "Microsoft trailer player was not rendered in the game modal.")
+                results.append({"case": "card media + size + age + modal gallery/video", "title": modal_title,
+                                "gallery_images": gallery_count, "video_sections": modal_video_count,
+                                "card_facts": card_facts})
 
                 # Mobile viewport/touch emulation: ensure the real theme CSS and
                 # patched JavaScript keep the controls and modal within 390 px.
@@ -512,6 +548,11 @@ def main() -> None:
                 mobile.locator("[data-xbox-search]").fill(candidate_name)
                 mobile_card = mobile.locator("[data-xbox-grid] [data-xbox-open]").filter(has_text=candidate_name).first
                 mobile_card.wait_for(state="visible", timeout=30000)
+                mobile_card_media = mobile_card.locator("[data-xbox-card-media]")
+                require(mobile_card_media.locator("[data-xbox-card-photo]").count() > 0,
+                        "Mobile game card did not render Microsoft photo thumbnails.")
+                require(mobile_card_media.locator("[data-xbox-card-video]").count() == 1,
+                        "Mobile game card did not render the Microsoft video preview.")
                 mobile_title = mobile_card.locator(".sa-xbox-game-title")
                 mobile_title.wait_for(state="visible", timeout=10000)
                 mobile_title.scroll_into_view_if_needed()
