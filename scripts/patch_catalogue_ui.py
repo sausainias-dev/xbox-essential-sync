@@ -251,9 +251,6 @@ def patch_core(source: str) -> str:
       } else if (/\.m3u8(?:$|[?#])/i.test(url)) {
         const poster = safeGameMediaUrl(item.thumbnail_url || item.PreviewImageURL);
         videos.push('<div class="sa-xbox-media-video"><h3>' + esc(label) + '</h3><video controls preload="none" playsinline data-xbox-hls-src="' + esc(url) + '"' + (poster ? ' poster="' + esc(poster) + '"' : '') + '></video><p class="sa-xbox-media-link"><a href="' + esc(url) + '" target="_blank" rel="noopener noreferrer">Open trailer stream</a></p>' + (item.dash_url ? '<p class="sa-xbox-media-link"><a href="' + esc(safeGameMediaUrl(item.dash_url)) + '" target="_blank" rel="noopener noreferrer">Open DASH stream</a></p>' : '') + '</div>');
-      } else if (/\.m3u8(?:$|[?#])/i.test(url)) {
-        const poster = safeGameMediaUrl(item.thumbnail_url || item.PreviewImageURL);
-        videos.push('<div class="sa-xbox-media-video"><h3>' + esc(label) + '</h3><video controls preload="none" playsinline data-xbox-hls-src="' + esc(url) + '"' + (poster ? ' poster="' + esc(poster) + '"' : '') + '></video><p class="sa-xbox-media-link"><a href="' + esc(url) + '" target="_blank" rel="noopener noreferrer">Open trailer stream</a></p>' + (item.dash_url ? '<p class="sa-xbox-media-link"><a href="' + esc(safeGameMediaUrl(item.dash_url)) + '" target="_blank" rel="noopener noreferrer">Open DASH stream</a></p>' : '') + '</div>');
       } else if (/\.(mp4|webm|ogg)(?:$|[?#])/i.test(url)) {
         videos.push('<div class="sa-xbox-media-video"><h3>' + esc(label) + '</h3><video controls preload="metadata" playsinline src="' + esc(url) + '"></video></div>');
       } else {
@@ -318,58 +315,13 @@ def patch_core(source: str) -> str:
       }
     }
   }
-  const MICROSOFT_HLS_JS = 'https://cdn.jsdelivr.net/npm/hls.js@1.6.13/dist/hls.min.js';
-  let microsoftHlsLibraryPromise = null;
-  function loadMicrosoftHlsLibrary() {
-    if (window.Hls) return Promise.resolve(window.Hls);
-    if (!microsoftHlsLibraryPromise) {
-      microsoftHlsLibraryPromise = new Promise(resolve => {
-        const script = document.createElement('script');
-        script.src = MICROSOFT_HLS_JS;
-        script.async = true;
-        script.crossOrigin = 'anonymous';
-        script.onload = () => resolve(window.Hls || null);
-        script.onerror = () => resolve(null);
-        document.head.appendChild(script);
-      });
-    }
-    return microsoftHlsLibraryPromise;
-  }
-  async function initializeMicrosoftHlsPlayers(container) {
-    if (!container) return;
-    const videos = Array.from(container.querySelectorAll('video[data-xbox-hls-src]:not([data-xbox-hls-ready])'));
-    for (const video of videos) {
-      const source = safeGameMediaUrl(video.dataset.xboxHlsSrc);
-      if (!source) continue;
-      video.dataset.xboxHlsReady = 'true';
-      // Safari/iOS has native HLS support. Other browsers use HLS.js; explicit
-      // stream links remain available if the library cannot be loaded.
-      if (video.canPlayType('application/vnd.apple.mpegurl')) {
-        video.src = source;
-        continue;
-      }
-      const HlsClient = await loadMicrosoftHlsLibrary();
-      if (HlsClient && HlsClient.isSupported()) {
-        const player = new HlsClient({enableWorker:true});
-        player.loadSource(source);
-        player.attachMedia(video);
-        video._subliHlsPlayer = player;
-      } else {
-        video.dataset.xboxHlsReady = 'unsupported';
-      }
-    }
-  }
+
 """
     s = one(s, "  function openGame(game, trigger = null) {\n", size_helper + "  function openGame(game, trigger = null) {\n", "modal metadata helpers")
     s = one(s,
         "      playtimeMarkup +\n      mediaMarkup +",
         "      playtimeMarkup +\n      mediaMarkup +\n      detailRow(label('Install size','Žaidimo dydis'), formatMicrosoftSize(game.approximate_size_bytes)) +\n      detailRow(label('Age rating','Amžiaus reitingas'), microsoftRatingLabel(game)) +\n      (game.base_game_name ? detailRow(label('Base game','Pagrindinis žaidimas'), game.base_game_name) : '') +",
         "modal size rating base game")
-    s = one(s,
-        "    modal.hidden = false;\\n",
-        "    initializeMicrosoftHlsPlayers(details);\\n    modal.hidden = false;\\n",
-        "initialize HLS players on modal open")
-
     s = one(s,
         "    modal.hidden = false;\n",
         "    initializeMicrosoftHlsPlayers(details);\n    modal.hidden = false;\n",
