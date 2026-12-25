@@ -375,8 +375,8 @@ def patch_core(source: str) -> str:
     new_open = "      let game = games.find(item => item.url === open.dataset.xboxOpen || item.name === open.dataset.xboxOpen) || gamepassDlc.find(item => item.url === open.dataset.xboxOpen || item.name === open.dataset.xboxOpen);"
     s = one(s, old_open, new_open, "DLC modal lookup")
     s = one(s,
-        "      openGame(game, open);\n",
-        "      openGame(game, open);\n      initializeMicrosoftHlsPlayers(modal);\n",
+        "      if (game) openGame(game, open);\n",
+        "      if (game) {\n        openGame(game, open);\n        initializeMicrosoftHlsPlayers(modal);\n      }\n",
         "initialize HLS players after modal opens")
     return s
 
