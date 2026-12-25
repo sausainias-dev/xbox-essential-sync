@@ -155,7 +155,10 @@ jobs:
                   trailer_samples.append({"product_id":game.get("product_id"),"name":game.get("name"),"shape":sample_shape(trailers)})
               rating = game.get("content_rating")
               if rating not in (None, "", [], {}) and len(rating_samples) < 4:
-                  rating_samples.append({"product_id":game.get("product_id"),"name":game.get("name"),"shape":sample_shape(rating)})
+                  rating_fields = {key: rating.get(key) for key in ("LongName","Description","Age","RatingSystem","RatingSystemUrl")} if isinstance(rating, dict) else {}
+                  if isinstance(rating, list) and rating and isinstance(rating[0], dict):
+                      rating_fields = {key: rating[0].get(key) for key in ("LongName","Description","Age","RatingSystem","RatingSystemUrl")}
+                  rating_samples.append({"product_id":game.get("product_id"),"name":game.get("name"),"rating_fields":rating_fields,"shape":sample_shape(rating)})
           print(json.dumps({
               "games_with_raw_trailers":sum(bool(game.get("microsoft_trailers_raw")) for game in games),
               "games_with_raw_content_rating":sum(bool(game.get("content_rating")) for game in games),
