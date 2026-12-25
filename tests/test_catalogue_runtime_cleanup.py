@@ -226,7 +226,10 @@ class CatalogueRuntimePlaybackTests(unittest.TestCase):
     tile.remove();
     if (gallery && !gallery.querySelector('.sa-xbox-media-gallery-item')) gallery.remove();
   }, true);
-  root.addEventListener('click', event => {});
+  root.addEventListener('click', event => {
+    const target = event.target;
+    if (target) target.dataset.tested = 'true';
+  });
   /* SUBLI_CINEMATIC_MEDIA_PLAYER_V3 */
   const MICROSOFT_HLS_JS = 'https://cdn.jsdelivr.net/npm/hls.js@1.7.5/dist/hls.min.js';
   const MICROSOFT_DASH_JS = 'https://cdn.dashjs.org/v5.3.0/modern/umd/dash.all.min.js';
