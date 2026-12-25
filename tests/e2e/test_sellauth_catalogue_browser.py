@@ -578,9 +578,14 @@ def main() -> None:
                         + json.dumps({"game":candidate_name,"hit":mobile_hit,"tap_result":tap_result,
                                       "modal":modal_state,"diagnostics":mobile_diagnostics,
                                       "page_errors":mobile_errors},ensure_ascii=False))
-                modal_metrics = mobile.locator("[data-xbox-modal-card]").evaluate("""element => {
+                modal_metrics = mobile.locator(".sa-xbox-modal-card[role='dialog']").evaluate("""element => {
                   const rect = element.getBoundingClientRect();
-                  return {left:rect.left, right:rect.right, width:rect.width, viewport:window.innerWidth};
+                  const style = getComputedStyle(element);
+                  return {
+                    left:rect.left, right:rect.right, top:rect.top, bottom:rect.bottom,
+                    width:rect.width, height:rect.height, viewport:window.innerWidth,
+                    visible:style.display !== "none" && style.visibility !== "hidden"
+                  };
                 }""")
                 require(modal_metrics["left"] >= -1 and modal_metrics["right"] <= modal_metrics["viewport"] + 1,
                         f"Mobile game modal escapes the viewport: {modal_metrics}")
