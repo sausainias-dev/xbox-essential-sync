@@ -1,0 +1,235 @@
+#!/usr/bin/env python3
+"""Prune superseded catalogue runtime paths and unify modal HLS/DASH playback."""
+from __future__ import annotations
+import re
+
+
+PLAYER = r'''  /* SUBLI_CINEMATIC_MEDIA_PLAYER_V2 */
+  const MICROSOFT_HLS_JS = 'https://cdn.jsdelivr.net/npm/hls.js@1.7.5/dist/hls.min.js';
+  const MICROSOFT_DASH_JS = 'https://cdn.dashjs.org/v5.3.0/modern/umd/dash.all.min.js';
+  let microsoftHlsLibraryPromise = null;
+  let microsoftDashLibraryPromise = null;
+  function loadMicrosoftHlsLibrary() {
+    if (window.Hls) return Promise.resolve(window.Hls);
+    if (!microsoftHlsLibraryPromise) microsoftHlsLibraryPromise = new Promise(resolve => {
+      const script = document.createElement('script'); script.src = MICROSOFT_HLS_JS;
+      script.async = true; script.crossOrigin = 'anonymous';
+      script.onload = () => resolve(window.Hls || null); script.onerror = () => resolve(null);
+      document.head.appendChild(script);
+    });
+    return microsoftHlsLibraryPromise;
+  }
+  function loadMicrosoftDashLibrary() {
+    if (window.dashjs && typeof window.dashjs.MediaPlayer === 'function') return Promise.resolve(window.dashjs);
+    if (!microsoftDashLibraryPromise) microsoftDashLibraryPromise = new Promise(resolve => {
+      const script = document.createElement('script'); script.src = MICROSOFT_DASH_JS;
+      script.async = true; script.crossOrigin = 'anonymous';
+      script.onload = () => resolve(window.dashjs && typeof window.dashjs.MediaPlayer === 'function' ? window.dashjs : null);
+      script.onerror = () => resolve(null); document.head.appendChild(script);
+    });
+    return microsoftDashLibraryPromise;
+  }
+  function videoActive(video) { return !!(video && video.isConnected && modal && !modal.hidden); }
+  function videoStatus(video, message, show = true) {
+    const node = video && video.closest('.sa-xbox-media-video')?.querySelector('[data-xbox-media-status]');
+    if (node) { node.textContent = message || ''; node.hidden = !show; }
+  }
+  function destroyMicrosoftVideoEngine(video) {
+    if (video._subliHlsPlayer) { try { video._subliHlsPlayer.destroy(); } catch (_) {} video._subliHlsPlayer = null; }
+    if (video._subliDashPlayer) { try { video._subliDashPlayer.reset(); } catch (_) {} video._subliDashPlayer = null; }
+  }
+  function clearMicrosoftVideoSource(video) {
+    try { video.pause(); } catch (_) {}
+    video.removeAttribute('src'); video.load();
+  }
+  async function startMicrosoftDash(video, source) {
+    if (!source || !videoActive(video)) return false;
+    const dashjs = await loadMicrosoftDashLibrary();
+    if (!dashjs || !videoActive(video)) return false;
+    try {
+      const player = dashjs.MediaPlayer().create(); video._subliDashPlayer = player;
+      const events = dashjs.MediaPlayer.events || {};
+      if (events.STREAM_INITIALIZED) player.on(events.STREAM_INITIALIZED, () => videoStatus(video, '', false));
+      if (events.ERROR) player.on(events.ERROR, () => videoStatus(video, 'Trailer playback failed on this device.', true));
+      player.initialize(video, source, false); return true;
+    } catch (_) { destroyMicrosoftVideoEngine(video); return false; }
+  }
+  async function fallbackMicrosoftVideo(video, dashSource) {
+    if (!videoActive(video) || video.dataset.xboxDashFallbackAttempted === 'true') return;
+    video.dataset.xboxDashFallbackAttempted = 'true';
+    destroyMicrosoftVideoEngine(video); clearMicrosoftVideoSource(video);
+    if (dashSource && await startMicrosoftDash(video, dashSource)) return;
+    if (videoActive(video)) videoStatus(video, 'Trailer playback failed on this device.', true);
+  }
+  async function initializeMicrosoftHlsPlayers(container) {
+    if (!container) return;
+    for (const video of Array.from(container.querySelectorAll('video[data-xbox-hls-src],video[data-xbox-dash-src]'))) {
+      if (video.dataset.xboxPlayerReady === 'true') continue;
+      const hlsSource = safeGameMediaUrl(video.dataset.xboxHlsSrc);
+      const dashSource = safeGameMediaUrl(video.dataset.xboxDashSrc);
+      if (!hlsSource && !dashSource) continue;
+      video.dataset.xboxPlayerReady = 'true'; video.dataset.xboxDashFallbackAttempted = 'false';
+      videoStatus(video, 'Preparing trailer…', true);
+      video.addEventListener('canplay', () => videoStatus(video, '', false), {once:true});
+      if (hlsSource && video.canPlayType('application/vnd.apple.mpegurl')) {
+        video.dataset.xboxPlayerMode = 'native-hls';
+        video.addEventListener('error', () => { void fallbackMicrosoftVideo(video, dashSource); }, {once:true});
+        video.src = hlsSource; video.load(); continue;
+      }
+      if (hlsSource) {
+        const HlsClient = await loadMicrosoftHlsLibrary();
+        if (!videoActive(video)) continue;
+        if (HlsClient && HlsClient.isSupported()) {
+          try {
+            const player = new HlsClient({enableWorker:true, lowLatencyMode:false});
+            video._subliHlsPlayer = player; video.dataset.xboxPlayerMode = 'hls.js';
+            if (HlsClient.Events && HlsClient.Events.MANIFEST_PARSED) player.on(HlsClient.Events.MANIFEST_PARSED, () => videoStatus(video, '', false));
+            if (HlsClient.Events && HlsClient.Events.ERROR) player.on(HlsClient.Events.ERROR, (_event, data) => {
+              if (!data || !data.fatal) return;
+              const mediaError = HlsClient.ErrorTypes && data.type === HlsClient.ErrorTypes.MEDIA_ERROR;
+              if (mediaError && !video._subliHlsRecovery && typeof player.recoverMediaError === 'function') {
+                video._subliHlsRecovery = true; player.recoverMediaError(); return;
+              }
+              void fallbackMicrosoftVideo(video, dashSource);
+            });
+            player.loadSource(hlsSource); player.attachMedia(video); continue;
+          } catch (_) { destroyMicrosoftVideoEngine(video); }
+        }
+      }
+      if (dashSource && await startMicrosoftDash(video, dashSource)) continue;
+      if (videoActive(video)) videoStatus(video, 'Trailer playback failed on this device.', true);
+    }
+  }
+  function destroyMicrosoftVideoPlayers(container) {
+    if (!container) return;
+    container.querySelectorAll('video').forEach(video => {
+      destroyMicrosoftVideoEngine(video); clearMicrosoftVideoSource(video);
+      video.dataset.xboxPlayerReady = 'false'; video.dataset.xboxDashFallbackAttempted = 'false';
+    });
+  }
+
+'''
+
+
+def clean_catalogue_runtime(source: str) -> str:
+    """Idempotently remove retired catalogue code and improve detail media playback."""
+    if "SUBLI_CATALOGUE_RUNTIME_CLEANUP_V1" in source:
+        return source
+
+    source, _ = re.subn(r"\n  function catalogueFallbackTimestamp\(game\) \{.*?\n  \}\n\n(?=  function getPlanSourceOrder)", "\n", source, count=1, flags=re.S)
+    source, _ = re.subn(r"\n  function uniqueGameScreenshots\(values\) \{.*?\n  \}\n\n(?=\n  function gameMediaMarkup)", "\n", source, count=1, flags=re.S)
+
+    main_legacy = r'''    // The map script is loaded by master.njk before this core script. Prefer it
+    // to fetch(): script delivery works even on theme/CDN hosts that do not send
+    // the CORS headers required for a cross-origin JSON fetch.
+    const preloaded = window.subliGameDescriptionMaps && window.subliGameDescriptionMaps[lang];
+    if (hasDescriptions(preloaded)) {
+      root.dataset.localizedDescriptionMapSource = 'preloaded-script';
+      return Promise.resolve(preloaded);
+    }
+
+'''
+    source = source.replace(main_legacy, "    // Canonical locale copy is loaded from the JSON domain files.\n\n", 1)
+    regional_legacy = r'''      const preloadedLocalizedMap = window.subliGameDescriptionMaps && window.subliGameDescriptionMaps[copy.lang];
+      if (['de', 'fr', 'es'].includes(copy.lang) &&
+          preloadedLocalizedMap && typeof preloadedLocalizedMap === 'object') {
+        return Promise.resolve(normalizeDescriptionPayload(preloadedLocalizedMap));
+      }
+'''
+    source = source.replace(regional_legacy, '', 1)
+
+    start = source.find("  function cardMediaPreviewMarkup(game) {")
+    if start >= 0:
+        end = source.find("  function cardFactsMarkup(game) {", start)
+        if end < 0: raise RuntimeError("Card media renderer end anchor missing.")
+        source = source[:start] + source[end:]
+    source = source.replace("        ${cardMediaPreviewMarkup(game)}\n", '')
+
+    # Replace the obsolete HLS-only renderer. An already refactored player uses
+    # the richer localized HLS/DASH implementation and is deliberately retained.
+    stream_start = source.find("      } else if (/\\.m3u8(?:$|[?#])/i.test(url)) {")
+    if stream_start >= 0:
+        stream_end = source.find("      } else if (/\\.(mp4|webm|ogg)", stream_start)
+        if stream_end < 0: raise RuntimeError("HLS stream renderer end anchor missing.")
+        stream_branch = r'''      } else if (/\.(m3u8|mpd)(?:$|[?#])/i.test(url) || /^(hls|dash)$/i.test(String(item.type || ''))) {
+        const isDash = /\.mpd(?:$|[?#])/i.test(url) || /^dash$/i.test(String(item.type || ''));
+        const hls = isDash ? safeGameMediaUrl(item.hls_url || item.HlsUrl) : url;
+        const dash = isDash ? url : safeGameMediaUrl(item.dash_url || item.DashUrl);
+        const sources = (hls ? ' data-xbox-hls-src="' + esc(hls) + '"' : '') +
+          (dash ? ' data-xbox-dash-src="' + esc(dash) + '"' : '');
+        videos.push('<article class="sa-xbox-media-video" data-xbox-media-player><h3>' + esc(label) +
+          '</h3><div class="sa-xbox-media-video-frame"><video controls preload="none" playsinline' + sources +
+          (poster ? ' poster="' + esc(poster) + '"' : '') + '></video></div><p class="sa-xbox-media-status" data-xbox-media-status role="status" aria-live="polite" hidden></p></article>');
+'''
+        source = source[:stream_start] + stream_branch + source[stream_end:]
+
+    # Unknown stream formats are intentionally omitted instead of exposed as raw links.
+    source = re.sub(
+        r"\n      \} else \{\n        videos\.push\('<p class=\"sa-xbox-media-link\"><a href=\"' \+ esc\(url\).*?\n      \}",
+        "\n      }",
+        source,
+        count=1,
+        flags=re.S,
+    )
+
+    # Keep an already improved localized HLS/DASH player. Replace only the
+    # original HLS-only player from older theme revisions.
+    if "SUBLI_CINEMATIC_MEDIA_PLAYER_V2" not in source:
+        player_start = source.find("  const MICROSOFT_HLS_JS =")
+        if player_start >= 0:
+            player_end = source.find("  function openGame(game, trigger = null)", player_start)
+            if player_end < 0: raise RuntimeError("HLS player block end anchor missing.")
+            source = source[:player_start] + PLAYER + source[player_end:]
+        else:
+            raise RuntimeError("Neither old nor refactored media player block exists.")
+
+    close_start = source.find("  function closeGame() {")
+    close_end = source.find("\n  }", close_start) if close_start >= 0 else -1
+    if close_start < 0 or close_end < 0: raise RuntimeError("closeGame() not found for media cleanup.")
+    if "destroyMicrosoftVideoPlayers(modal);" not in source[close_start:close_end]:
+        source = source[:close_start] + source[close_start:close_end].replace(
+            "  function closeGame() {\n", "  function closeGame() {\n    destroyMicrosoftVideoPlayers(modal);\n", 1
+        ) + source[close_end:]
+
+    # Keep gallery image recovery; remove only the retired card-thumbnail branch.
+    error_start = source.find("  root.addEventListener('error', event => {\n", source.find("  let activeGalleryIndex"))
+    if error_start >= 0:
+        error_end = source.find("  root.addEventListener('click', event => {\n", error_start)
+        if error_end < 0: raise RuntimeError("Gallery click handler not found after image-error listener.")
+        gallery_error = r'''  root.addEventListener('error', event => {
+    const image = event.target;
+    if (!image || image.tagName !== 'IMG') return;
+    const tile = image.closest('.sa-xbox-media-gallery-item');
+    if (!tile) return;
+    const gallery = tile.closest('.sa-xbox-media-gallery');
+    tile.remove();
+    if (gallery && !gallery.querySelector('.sa-xbox-media-gallery-item')) gallery.remove();
+  }, true);
+'''
+        source = source[:error_start] + gallery_error + source[error_end:]
+
+    source = source.replace("/* Subli.one Xbox & partner game catalog\n", "/* Subli.one Xbox & partner game catalog\n * SUBLI_CATALOGUE_RUNTIME_CLEANUP_V1\n", 1)
+    forbidden = (
+        "cardMediaPreviewMarkup", "data-xbox-card-photo", "data-xbox-card-video", "sa-xbox-card-media-thumb",
+        "Open trailer stream", "Open DASH stream", "window.subliGameDescriptionMaps",
+        "catalogueFallbackTimestamp", "uniqueGameScreenshots",
+    )
+    for value in forbidden:
+        if value in source: raise RuntimeError("Obsolete Xbox catalogue runtime reference remains: " + value)
+    for value in ("SUBLI_CINEMATIC_MEDIA_PLAYER_V2", "data-xbox-hls-src", "data-xbox-dash-src", "loadMicrosoftDashLibrary", "fallbackMicrosoftVideo", "destroyMicrosoftVideoPlayers"):
+        if value not in source: raise RuntimeError("Required Xbox media runtime feature missing: " + value)
+    return source
+
+
+def clean_catalogue_styles(css: str) -> str:
+    """Remove CSS rules exclusively used by retired card media thumbnails."""
+    rule = re.compile(r"(?m)^[ \t]*([^{}]+)\{[^{}]*\}[ \t]*\n?")
+    for match in reversed(list(rule.finditer(css))):
+        selector = match.group(1)
+        if any(token in selector for token in (".sa-xbox-card-media", ".sa-xbox-card-media-strip", ".sa-xbox-card-media-thumb", ".sa-xbox-card-video-play", ".sa-xbox-card-video-label")):
+            css = css[:match.start()] + css[match.end():]
+    if "sa-xbox-card-media-strip" in css or "sa-xbox-card-media-thumb" in css:
+        raise RuntimeError("Obsolete card media-strip CSS could not be fully removed.")
+    if "SUBLI_CATALOGUE_CARD_MEDIA_REMOVED_V1" not in css:
+        css = css.rstrip() + "\n\n/* SUBLI_CATALOGUE_CARD_MEDIA_REMOVED_V1 */\n"
+    return css
