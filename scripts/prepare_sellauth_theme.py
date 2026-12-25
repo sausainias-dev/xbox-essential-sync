@@ -253,14 +253,14 @@ def patch_core(core_path: Path) -> None:
         text = text[:statement_start] + replacement + text[statement_end:]
     else:
         external_dates = re.compile(
-            r"(['\"])https://sausainias[.]github[.]io/xbox-essential-sync/xbox-essential-added-dates[.]json(?:\?[^'\"]*)?\1"
+            r"(['\"])https://sausainias-dev[.]github[.]io/xbox-essential-sync/xbox-essential-added-dates[.]json(?:\?[^'\"]*)?\1"
         )
         text = external_dates.sub(
             "new URL('xbox-catalogue-added-dates.json', catalogueAssetBase || window.location.href).href",
             text,
         )
 
-    if "sausainias.github.io/xbox-essential-sync/xbox-essential-added-dates.json" in text:
+    if "sausainias-dev.github.io/xbox-essential-sync/xbox-essential-added-dates.json" in text:
         raise RuntimeError("External GitHub Pages data URL remains in catalogue core.")
     if "raw.githubusercontent.com/sausainias-dev/xbox-essential-sync/main/xbox-essential.json" in text:
         raise RuntimeError("External GitHub catalogue URL remains in catalogue core.")
