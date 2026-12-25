@@ -414,6 +414,15 @@ def apply_manual_enrichment(catalog: dict, db: dict, overlay: dict | None = None
             if not isinstance(fields, dict):
                 raise RuntimeError(f"Manual fields for {pid} must be an object.")
             for field, value in fields.items():
+                # Older manual enrichment exports may still contain artwork or
+                # trailer fields. Ignore them: Microsoft Store media is now the
+                # sole source of truth for covers, galleries and trailers.
+                if field in {
+                    "cover_url", "regional_cover_url", "screenshot_urls", "images",
+                    "image_hero_url", "image_titled_hero_url", "trailers",
+                    "trailer_url", "gameplay_url",
+                }:
+                    continue
                 expected_type = MANUAL_FIELD_TYPES.get(field)
                 if expected_type is None:
                     raise RuntimeError(f"Field {field!r} is not editable through manual enrichment.")
@@ -749,7 +758,9 @@ def apply_specialized_editorial_data(catalog: dict, db: dict, editorial_dir: Pat
                 for map_key, map_value in value.items():
                     if map_value in (None, "", [], {}):
                         continue
-                    if overwrite or map_key not in merged_map or merged_map[map_key] in (None, "", [], {}):
+                    # Microsoft owns current plan membership and official dates.
+                    # Legacy/specialized date indexes may only fill missing values.
+                    if map_key not in merged_map or merged_map[map_key] in (None, "", [], {}):
                         merged_map[map_key] = copy.deepcopy(map_value)
                 if merged_map != current:
                     data[field] = merged_map
@@ -812,15 +823,15 @@ def apply_specialized_editorial_data(catalog: dict, db: dict, editorial_dir: Pat
         }
 
     # Language-specific files own only their language's description text.
-    locale_files = {
-        "lt": "xbox-game-pass-ultimate-lt-descriptions.json",
-        "en": "xbox-game-pass-ultimate-en-descriptions.json",
-        "de": "xbox-game-pass-ultimate-de-descriptions.json",
-        "fr": "xbox-game-pass-ultimate-fr-descriptions.json",
-        "es": "xbox-game-pass-ultimate-es-descriptions.json",
-    }
-    for locale, filename in locale_files.items():
-        rows = load_collection(filename)
+    # Every language file owns only its language-specific description field.
+    # This glob intentionally includes future/legacy language codes, so adding a
+    # specialized translation source does not require changing the merge pipeline.
+    for path in sorted(editorial.glob("xbox-game-pass-ultimate-*-descriptions.json")):
+        match = re.fullmatch(r"xbox-game-pass-ultimate-([a-z]{2})-descriptions\\.json", path.name)
+        if not match:
+            continue
+        locale = match.group(1).lower()
+        rows = load_collection(path.name)
         before = stats["applied_values"]
         for name, value in rows.items():
             if not isinstance(value, dict):
@@ -828,9 +839,9 @@ def apply_specialized_editorial_data(catalog: dict, db: dict, editorial_dir: Pat
             text = value.get("description_en") if locale == "en" else value.get("description")
             if not isinstance(text, str) or not text.strip():
                 continue
-            apply_item(filename, {"name": name, "localized_descriptions": {locale: text.strip()}},
+            apply_item(path.name, {"name": name, "localized_descriptions": {locale: text.strip()}},
                        {"localized_descriptions"})
-        stats["sources"][filename] = {
+        stats["sources"][path.name] = {
             "rows": len(rows),
             "applied_values": stats["applied_values"] - before,
         }
@@ -1344,6 +1355,28 @@ def validate_storefront_catalogue(catalogue: dict) -> dict:
                 raise RuntimeError(f"Duplicate product ID in storefront catalogue: {pid}")
             seen_ids.add(pid)
 
+
+    dlc_rows = catalogue.get("gamepass_dlc", [])
+    if not isinstance(dlc_rows, list):
+        raise RuntimeError("Storefront Game Pass DLC collection must be an array.")
+    seen_dlc_ids = set()
+    for dlc in dlc_rows:
+        if not isinstance(dlc, dict) or not dlc.get("name"):
+            raise RuntimeError("Storefront Game Pass DLC contains an invalid row.")
+        pid = str(dlc.get("product_id") or "").strip().upper()
+        if not pid or pid in seen_dlc_ids:
+            raise RuntimeError(f"Storefront Game Pass DLC has a missing or duplicate product ID: {pid!r}")
+        seen_dlc_ids.add(pid)
+        if str(dlc.get("microsoft_product_type") or "").casefold() != "durable":
+            raise RuntimeError(f"Non-Durable product leaked into Game Pass DLC: {dlc.get('name')}")
+        plans = dlc.get("plans")
+        if not isinstance(plans, list) or not plans or not set(plans).issubset(PLAN_ORDER):
+            raise RuntimeError(f"Game Pass DLC has invalid membership plans: {dlc.get('name')}")
+        if dlc.get("is_dlc") is not True or dlc.get("entity_type") != "dlc":
+            raise RuntimeError(f"Game Pass DLC has no explicit DLC classification: {dlc.get('name')}")
+    if catalogue.get("gamepass_dlc_count", len(dlc_rows)) != len(dlc_rows):
+        raise RuntimeError("Game Pass DLC count does not match the published DLC rows.")
+
     expected_counts = {
         plan: sum(plan in (game.get("plans") or []) for game in games)
         for plan in PLAN_ORDER
@@ -1383,11 +1416,25 @@ def validate_local_database(db: dict) -> dict:
         if (record.get("availability") or {}).get("is_current"):
             active += 1
 
+    active_dlc_ids = set()
     for key, record in dlc.items():
         if not isinstance(record, dict):
             raise RuntimeError(f"Invalid DLC record: {key}")
         if record.get("entity_type", "dlc") != "dlc":
             raise RuntimeError(f"Non-DLC record found in DLC collection: {key}")
+        availability = record.get("availability") or {}
+        if availability.get("is_current") is True:
+            pid = str(record.get("product_id") or "").strip().upper()
+            if not pid or pid in active_dlc_ids:
+                raise RuntimeError(f"Active DLC has a missing or duplicate Microsoft product ID: {key}")
+            active_dlc_ids.add(pid)
+            if str(record.get("microsoft_product_type") or "").casefold() != "durable":
+                raise RuntimeError(f"Active DLC is not a Microsoft Durable product: {key}")
+            plans = availability.get("plans")
+            if not isinstance(plans, list) or not plans or not set(plans).issubset(PLAN_ORDER):
+                raise RuntimeError(f"Active DLC has invalid Game Pass membership: {key}")
+            if not isinstance(record.get("microsoft"), dict):
+                raise RuntimeError(f"Active DLC is missing its Microsoft product data: {key}")
 
     return {
         "game_records": len(games),
