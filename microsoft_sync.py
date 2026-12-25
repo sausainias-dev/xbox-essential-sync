@@ -12,7 +12,7 @@ from pathlib import Path
 from urllib.parse import urlparse
 
 from catalogue_helpers import PLAN_ORDER, render_upcoming_html
-from microsoft_catalog import MicrosoftCatalog
+from microsoft_catalog import MicrosoftCatalog, _related_product_ids
 from microsoft_compat import (
     build_added_dates_index, build_catalog, build_upcoming_feed, title_key,
     _all_images, _content_rating, _image, _screenshots, _size_bytes, _trailers,
@@ -67,6 +67,11 @@ def validate_outputs(snapshot: dict, catalog: dict, upcoming: dict) -> dict:
     if any(not value for value in ids) or len(ids) != len(set(ids)):
         raise RuntimeError("Microsoft source contains missing or duplicate canonical product IDs.")
 
+    catalogue_by_pid = {
+        str(game.get("product_id") or "").strip().upper(): game for game in games
+    }
+    source_products = snapshot.get("products") or {}
+    product_to_canonical = snapshot.get("product_to_canonical") or {}
     urls = []
     normalized_titles = []
     for game in games:
@@ -88,9 +93,35 @@ def validate_outputs(snapshot: dict, catalog: dict, upcoming: dict) -> dict:
             raise RuntimeError(f"Non-Microsoft game URL found for {name}: {url}")
         urls.append(url)
         normalized_titles.append(title_key(name))
-        for field in ("genres", "game_modes", "game_style", "platforms"):
+        for field in ("genres", "game_modes", "game_style", "platforms", "related_games"):
             if not isinstance(game.get(field, []), list):
                 raise RuntimeError(f"{field} must be an array for {name}.")
+        source_product = source_products.get(str(game.get("product_id") or "").strip().upper())
+        expected_related = set()
+        if isinstance(source_product, dict):
+            for related_id in _related_product_ids(source_product):
+                canonical_id = str(product_to_canonical.get(related_id, related_id) or "").strip().upper()
+                if canonical_id and canonical_id != str(game.get("product_id") or "").strip().upper() and canonical_id in catalogue_by_pid:
+                    expected_related.add(canonical_id)
+        actual_related = set()
+        for relation in game.get("related_games", []):
+            if not isinstance(relation, dict):
+                raise RuntimeError(f"Related-game row is invalid for {name}.")
+            related_id = str(relation.get("product_id") or "").strip().upper()
+            if (
+                not related_id
+                or related_id == str(game.get("product_id") or "").strip().upper()
+                or related_id in actual_related
+                or related_id not in catalogue_by_pid
+                or relation.get("name") != catalogue_by_pid[related_id].get("name")
+            ):
+                raise RuntimeError(f"Related-game Product ID does not reconcile with Microsoft for {name}.")
+            relation_url = urlparse(str(relation.get("url") or ""))
+            if relation_url.scheme != "https" or relation_url.hostname != "www.xbox.com":
+                raise RuntimeError(f"Related-game Store URL is invalid for {name}.")
+            actual_related.add(related_id)
+        if actual_related != expected_related:
+            raise RuntimeError(f"Related-game Product IDs differ from Microsoft's explicit relationships for {name}.")
         for field in ("plan_added_dates", "plan_added_date_sources", "plan_added_date_precision", "plan_added_date_platforms"):
             if not isinstance(game.get(field, {}), dict):
                 raise RuntimeError(f"{field} must be an object for {name}.")
@@ -167,7 +198,7 @@ def validate_microsoft_field_flow(snapshot: dict, catalogue: dict, local_db: dic
         "cover_url", "image_hero_url", "image_titled_hero_url", "images",
         "screenshot_urls", "trailers", "microsoft_trailers_raw", "approximate_size_bytes",
         "content_rating", "content_rating_system", "content_rating_value",
-        "content_rating_age", "microsoft_product_type",
+        "content_rating_age", "microsoft_product_type", "related_games",
     )
     checked = 0
     nonempty_source_fields = {field: 0 for field in fields}
@@ -192,6 +223,7 @@ def validate_microsoft_field_flow(snapshot: dict, catalogue: dict, local_db: dic
             "content_rating_value": expected_rating[2],
             "content_rating_age": expected_rating[3],
             "microsoft_product_type": str(product.get("ProductType") or "Game"),
+            "related_games": copy.deepcopy(game.get("related_games") or []),
         }
         for field in fields:
             value = expected[field]
