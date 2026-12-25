@@ -169,6 +169,71 @@ def _related_product_ids(product: dict[str, Any]) -> list[str]:
     return found
 
 
+def build_gamepass_dlc(
+    raw_products: dict[str, dict[str, Any]],
+    excluded_products: dict[str, str],
+    raw_membership: dict[str, list[str]],
+    products: dict[str, dict[str, Any]],
+    product_to_canonical: dict[str, str],
+    title_id_to_games: dict[tuple[str, str], set[str]],
+) -> list[dict[str, Any]]:
+    """Build DLC rows from the excluded-type map and hydrated Microsoft objects."""
+    gamepass_dlc = []
+    for product_id, product_type in excluded_products.items():
+        if str(product_type or "").strip().casefold() != "durable":
+            continue
+
+        product = raw_products.get(product_id)
+        if not isinstance(product, dict):
+            raise MicrosoftCatalogError(
+                f"Microsoft Durable product {product_id!r} has no hydrated product object."
+            )
+        hydrated_type = str(product.get("ProductType") or "").strip().casefold()
+        if hydrated_type != "durable":
+            raise MicrosoftCatalogError(
+                f"Microsoft product type mismatch for DLC candidate {product_id!r}."
+            )
+
+        plans = [
+            plan for plan in PLAN_ORDER
+            if plan in raw_membership.get(product_id, [])
+        ]
+        if not plans:
+            continue
+
+        parent_ids = _related_product_ids(product)
+        parent_candidates = {
+            product_to_canonical[parent_id]
+            for parent_id in parent_ids if parent_id in product_to_canonical
+        }
+        if len(parent_candidates) != 1:
+            for field in ("XboxTitleId", "XCloudTitleId"):
+                value = product.get(field)
+                if value in (None, ""):
+                    continue
+                candidates = title_id_to_games.get((field, str(value)), set())
+                if len(candidates) == 1:
+                    parent_candidates = set(candidates)
+                    break
+
+        parent_id = next(iter(parent_candidates)) if len(parent_candidates) == 1 else None
+        parent_product = products.get(parent_id) if parent_id else None
+        gamepass_dlc.append({
+            "product_id": product_id,
+            "name": _product_title(product),
+            "plans": plans,
+            "product_type": str(product_type),
+            "base_game_product_id": parent_id,
+            "base_game_name": (
+                _product_title(parent_product) if parent_product else None
+            ),
+            "product": product,
+        })
+
+    gamepass_dlc.sort(key=lambda item: (item["name"].casefold(), item["product_id"]))
+    return gamepass_dlc
+
+
 def _normalised_title(value: Any) -> str:
     """Normalize store titles without retaining decomposed trademark suffixes."""
     if not isinstance(value, str):
@@ -769,45 +834,14 @@ class MicrosoftCatalog:
                 if value not in (None, ""):
                     title_id_to_games[(field, str(value))].add(canonical_id)
 
-        gamepass_dlc = []
-        for dlc_product_id, dlc_product in non_game_products.items():
-            if str(dlc_product.get("ProductType") or "").strip().casefold() != "durable":
-                continue
-            plans = [
-                plan for plan in PLAN_ORDER
-                if plan in raw_membership.get(dlc_product_id, [])
-            ]
-            if not plans:
-                continue
-
-            parent_ids = _related_product_ids(dlc_product)
-            parent_candidates = {
-                product_to_canonical[parent_id]
-                for parent_id in parent_ids if parent_id in product_to_canonical
-            }
-            if len(parent_candidates) != 1:
-                for field in ("XboxTitleId", "XCloudTitleId"):
-                    value = dlc_product.get(field)
-                    if value in (None, ""):
-                        continue
-                    candidates = title_id_to_games.get((field, str(value)), set())
-                    if len(candidates) == 1:
-                        parent_candidates = set(candidates)
-                        break
-            parent_id = next(iter(parent_candidates)) if len(parent_candidates) == 1 else None
-            parent_product = products.get(parent_id) if parent_id else None
-            gamepass_dlc.append({
-                "product_id": dlc_product_id,
-                "name": _product_title(dlc_product),
-                "plans": plans,
-                "product_type": str(dlc_product.get("ProductType") or ""),
-                "base_game_product_id": parent_id,
-                "base_game_name": (
-                    _product_title(parent_product) if parent_product else None
-                ),
-                "product": dlc_product,
-            })
-        gamepass_dlc.sort(key=lambda item: (item["name"].casefold(), item["product_id"]))
+        gamepass_dlc = build_gamepass_dlc(
+            raw_products,
+            non_game_products,
+            dict(raw_membership),
+            products,
+            product_to_canonical,
+            title_id_to_games,
+        )
 
         def remap_ids(values):
             return list(dict.fromkeys(
