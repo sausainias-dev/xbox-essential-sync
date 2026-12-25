@@ -15,6 +15,8 @@ from datetime import datetime, timezone
 from pathlib import Path
 import shutil
 
+from patch_catalogue_ui import patch_catalogue_theme
+
 ROOT = Path(__file__).resolve().parents[1]
 EDITORIAL_ASSETS = (
     "xbox-catalogue-local-metadata.json",
@@ -22,6 +24,7 @@ EDITORIAL_ASSETS = (
     "xbox-catalogue-added-dates.json",
     "xbox-ea-play-verified-overlay.json",
     "xbox-catalogue-dlc-index.json",
+    "xbox-catalogue-gamepass-dlc.json",
     "xbox-catalogue-data-contract.json",
     "xbox-catalogue-local-data-manifest.json",
     "xbox-game-pass-ultimate-lt-catalog.json",
@@ -290,6 +293,22 @@ def version_asset_references(theme_dir: Path) -> None:
         if text != original:
             source.write_text(text, encoding="utf-8")
 
+    # CSS files are versioned too: the Xbox catalogue stylesheet changes
+    # whenever the Microsoft gallery or filter-panel presentation is updated.
+    css_hashes = {
+        path.name: hashlib.sha256(path.read_bytes()).hexdigest()[:16]
+        for path in assets_dir.rglob("*.css")
+    }
+    for source in theme_dir.rglob("*.njk"):
+        text = source.read_text(encoding="utf-8")
+        original = text
+        for filename, digest in css_hashes.items():
+            expression = re.escape("{{ '" + filename + "' | assetUrl }}")
+            pattern = re.compile("(" + expression + r")(?:\\?v=[^\\"'\\s]*)?")
+            text = pattern.sub(lambda match: match.group(1) + "?v=" + digest, text)
+        if text != original:
+            source.write_text(text, encoding="utf-8")
+
     # Script URLs in templates are versioned from the final script content,
     # after their JSON dependencies already have their own hashes.
     script_hashes = {
@@ -319,6 +338,13 @@ def main() -> None:
 
     editorial_dir = ROOT / "data" / "editorial"
     copied_editorial = []
+    required_editorial_assets = ("xbox-catalogue-gamepass-dlc.json",)
+    missing_required = [name for name in required_editorial_assets if not (editorial_dir / name).is_file()]
+    if missing_required:
+        raise SystemExit(
+            "Required Microsoft Game Pass DLC feed is missing: " + ", ".join(missing_required)
+        )
+
     for name in EDITORIAL_ASSETS:
         source = editorial_dir / name
         if source.is_file():
@@ -366,6 +392,7 @@ def main() -> None:
     patch_upcoming(assets / "upcoming-game-pass-games-lt.js")
     patch_custom_js(assets / "custom.js")
     patch_theme_templates(theme_dir)
+    patch_catalogue_theme(theme_dir)
     version_asset_references(theme_dir)
 
     # Final hard gate: all browser catalogue feeds must resolve to theme assets.
