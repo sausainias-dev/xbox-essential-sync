@@ -645,6 +645,7 @@ def merge_local_catalogue(
     non_game_products: dict | None = None,
     excluded_count: int | None = None,
     persist: bool = True,
+    fresh_dlc_products: list[dict] | None = None,
 ) -> tuple[dict, dict]:
     """Upsert current Microsoft games into the durable local DB and return site view.
 
@@ -795,7 +796,11 @@ def merge_local_catalogue(
     active_dlc_keys: set[str] = set()
     new_count = 0
 
-    fresh_dlc_products = fresh_catalog.get("dlc_products", [])
+    fresh_dlc_products = (
+        fresh_dlc_products
+        if fresh_dlc_products is not None
+        else fresh_catalog.get("dlc_products", [])
+    )
     if not isinstance(fresh_dlc_products, list):
         raise RuntimeError("Microsoft DLC product collection must be an array.")
     for fresh_dlc in fresh_dlc_products:
