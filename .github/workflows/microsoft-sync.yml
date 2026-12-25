@@ -75,8 +75,8 @@ jobs:
             echo "SellAuth publishing is not configured; local Git database sync will still run."
           fi
 
-      - name: Pull current SellAuth theme for an explicitly approved publish
-        if: steps.sellauth.outputs.enabled == 'true' && github.event_name == 'workflow_dispatch' && inputs.publish_sellauth == true && github.ref == 'refs/heads/main'
+      - name: Pull current SellAuth theme for read-only validation or explicitly approved publish
+        if: steps.sellauth.outputs.enabled == 'true' && (github.event_name == 'pull_request' || (github.event_name == 'workflow_dispatch' && inputs.publish_sellauth == true && github.ref == 'refs/heads/main'))
         shell: bash
         env:
           SELLAUTH_API_KEY: ${{ secrets.SELLAUTH_API_KEY }}
@@ -103,6 +103,25 @@ jobs:
           fi
           test -f "themes/$SELLAUTH_THEME_ID/layouts/master.njk"
           test -d "themes/$SELLAUTH_THEME_ID/assets"
+
+      - name: Validate SellAuth UI patch on a read-only pulled theme
+        if: steps.sellauth.outputs.enabled == 'true' && github.event_name == 'pull_request'
+        shell: bash
+        env:
+          SELLAUTH_THEME_ID: 257033
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import sys
+          from pathlib import Path
+          sys.path.insert(0, "scripts")
+          from patch_catalogue_ui import patch_catalogue_theme
+          theme = Path("themes") / "257033"
+          patch_catalogue_theme(theme)
+          print("Advanced filters, DLC source and Microsoft media patch applied to local validation copy.")
+          PY
+          node --check "themes/$SELLAUTH_THEME_ID/assets/xbox-catalogue-core.js"
+          echo "Read-only SellAuth UI validation passed. No live theme write was performed."
 
       - name: Fetch Microsoft facts and merge into persistent local database
         run: python microsoft_sync.py
