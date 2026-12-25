@@ -417,8 +417,8 @@ class LocalCatalogueTests(unittest.TestCase):
             upcoming = {
                 "count": 2,
                 "games": [
-                    {"name": "Microsoft Durable Expansion"},
-                    {"name": "Dishonored: Death of the Outsider"},
+                    {"product_id": "DLC99999", "name": "Microsoft Durable Expansion"},
+                    {"product_id": "OTHER99999", "name": "Dishonored: Death of the Outsider"},
                 ]
             }
             result = filter_dlc_from_upcoming(upcoming, db)
