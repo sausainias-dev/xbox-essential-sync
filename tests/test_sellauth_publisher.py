@@ -312,6 +312,24 @@ class SellAuthPublisherTests(unittest.TestCase):
                 self.assertEqual(optimized.size, (640, 480))
             self.assertEqual(text_screenshot.read_bytes(), original_text_bytes)
 
+
+    def test_photo_webp_optimizer_skips_mislabeled_or_invalid_image_files(self):
+        with tempfile.TemporaryDirectory() as temp:
+            assets = Path(temp)
+            broken = assets / "catalogue-background.webp"
+            original = b"not-a-webp-payload"
+            broken.write_bytes(original)
+
+            result = PREPARE.optimize_photo_webp_assets(assets, quality=75)
+
+            self.assertEqual(result["scanned_photo_assets"], 1)
+            self.assertEqual(result["optimized_photo_assets"], 0)
+            self.assertEqual(broken.read_bytes(), original)
+            self.assertEqual(len(result["skipped_assets"]), 1)
+            self.assertEqual(result["skipped_assets"][0]["file"], broken.name)
+            self.assertIn("original retained", result["skipped_assets"][0]["reason"])
+
+
     def test_theme_storage_estimate_accounts_for_binary_base64_expansion(self):
         with tempfile.TemporaryDirectory() as temp:
             theme = Path(temp)
