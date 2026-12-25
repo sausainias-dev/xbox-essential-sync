@@ -529,12 +529,27 @@ class MicrosoftCatalog:
         data = _json_response(response, f"SIGL {sigl_id}/{platform}/{plan}")
         if not isinstance(data, list):
             raise MicrosoftCatalogError(f"SIGL {sigl_id}: expected a JSON array")
-        ids = list(dict.fromkeys(
-            entry["id"].strip() for entry in data
-            if isinstance(entry, dict)
-            and isinstance(entry.get("id"), str)
-            and entry["id"].strip()
-        ))
+        parsed_ids = []
+        for position, entry in enumerate(data):
+            if isinstance(entry, str):
+                product_id = entry
+            elif isinstance(entry, dict):
+                # v3 may return objects with an id; older/public SIGL responses
+                # return a compact JSON array of product ID strings.
+                product_id = entry.get("id")
+                if product_id is None:
+                    continue
+            else:
+                raise MicrosoftCatalogError(
+                    f"SIGL {sigl_id}: invalid product entry at position {position} "
+                    f"({type(entry).__name__})"
+                )
+            if not isinstance(product_id, str) or not product_id.strip():
+                raise MicrosoftCatalogError(
+                    f"SIGL {sigl_id}: invalid product ID at position {position}"
+                )
+            parsed_ids.append(product_id.strip().upper())
+        ids = list(dict.fromkeys(parsed_ids))
         if not ids and not allow_empty:
             raise MicrosoftCatalogError(f"SIGL {sigl_id}/{platform}/{plan} returned no product IDs")
         return ids
