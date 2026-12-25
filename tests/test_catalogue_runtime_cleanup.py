@@ -160,7 +160,6 @@ class CatalogueRuntimePlaybackTests(unittest.TestCase):
   function catalogueFallbackTimestamp(game) { return game.updated_at || ''; }
 
   function getPlanSourceOrder() { return []; }
-  function uniqueGameScreenshots(values) { return values || []; }
 
   function loadLocalizedDescriptions(lang) {
     // The map script is loaded by master.njk before this core script. Prefer it
@@ -173,6 +172,8 @@ class CatalogueRuntimePlaybackTests(unittest.TestCase):
     }
 
   }
+  function uniqueGameScreenshots(values) { return values || []; }
+
   function gameMediaMarkup(game) { return ''; }
   function cardMediaPreviewMarkup(game) { return ''; }
   function cardFactsMarkup(game) { return ''; }
