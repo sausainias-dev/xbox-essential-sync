@@ -496,9 +496,12 @@ class LocalCatalogueTests(unittest.TestCase):
             )
             stats = validate_local_database(db)
             self.assertEqual(stats["game_records"], 1)
-            self.assertEqual(stats["dlc_records"], 3)
-            self.assertEqual(stats["non_game_product_records"], 2)
-            self.assertEqual(db["non_game_products"]["DLC99999"]["classification_status"], "needs_manual_classification")
+            self.assertEqual(stats["dlc_records"], 4)
+            self.assertEqual(stats["non_game_product_records"], 1)
+            self.assertNotIn("DLC99999", db["non_game_products"])
+            inactive_dlc = db["dlc"]["dlc:dlc99999"]
+            self.assertFalse(inactive_dlc["availability"]["is_current"])
+            self.assertEqual(inactive_dlc["availability"]["status"], "not_currently_in_game_pass")
             self.assertEqual(db["non_game_product_audit"]["excluded_count_reported"], 12)
             self.assertFalse(db["non_game_product_audit"]["sample_is_complete"])
 
