@@ -163,15 +163,91 @@ def _store_url(name, product_id, language):
     return f"https://www.xbox.com/{quote(locale, safe='-')}/games/store/{slug}/{quote(product_id, safe='')}"
 
 
+def _trailer_urls(trailers):
+    """Extract only explicit video URL fields; keep raw trailer objects separately."""
+    result = []
+    url_keys = {
+        "url", "uri", "videourl", "trailerurl", "mediaurl",
+        "streamurl", "downloadurl", "hlsurl", "dashurl",
+    }
+
+    def walk(value, depth=0):
+        if depth > 5:
+            return
+        if isinstance(value, dict):
+            for key, child in value.items():
+                normalized = re.sub(r"[^a-z]", "", str(key).casefold())
+                if normalized in url_keys and isinstance(child, str):
+                    candidate = "https:" + child if child.startswith("//") else child
+                    if candidate.startswith("https://") and candidate not in result:
+                        result.append(candidate)
+                elif isinstance(child, (dict, list)):
+                    walk(child, depth + 1)
+        elif isinstance(value, list):
+            for child in value:
+                walk(child, depth + 1)
+
+    walk(trailers or [])
+    return result[:20]
+
+
+def _content_rating_parts(value):
+    """Expose common rating labels without altering Microsoft's original payload."""
+    system_keys = ("RatingSystem", "RatingSystemName", "ratingSystem", "AgencyName", "agencyName")
+    value_keys = ("RatingValue", "Rating", "rating", "Value", "value")
+
+    def walk(node, depth=0):
+        if depth > 5:
+            return None, None
+        if isinstance(node, dict):
+            system = next((node.get(key) for key in system_keys if isinstance(node.get(key), str) and node.get(key).strip()), None)
+            rating = next((node.get(key) for key in value_keys if isinstance(node.get(key), str) and node.get(key).strip()), None)
+            if system or rating:
+                return system, rating
+            for key in ("Ratings", "ContentRatings", "RatingInfo", "ContentRating"):
+                if key in node:
+                    found = walk(node[key], depth + 1)
+                    if found != (None, None):
+                        return found
+        elif isinstance(node, list):
+            for child in node:
+                found = walk(child, depth + 1)
+                if found != (None, None):
+                    return found
+        return None, None
+
+    return walk(value)
+
+
 def _microsoft_item(source_game, product, old, language):
-    item = {}
-    if old:
-        for field in PRESERVED_FIELDS:
-            if field in old:
-                item[field] = copy.deepcopy(old[field])
+    """Build only Microsoft-owned facts; local editorial sources are merged later."""
     name = str(source_game["name"]).strip()
-    product_id = str(source_game["product_id"])
-    item.update({
+    product_id = str(source_game["product_id"]).strip().upper()
+    release, year = _release_date(product.get("OriginalReleaseDate"))
+
+    description = product.get("ProductDescriptionShort") or product.get("ProductDescription")
+    description = helpers.short_description(description) if isinstance(description, str) else None
+
+    def clean_person(value):
+        if not isinstance(value, str) or not value.strip():
+            return None
+        return re.sub(r"^\(\s*\d{4}\s*\)\s*", "", value.strip())
+
+    cover = _image(product, "Image_Poster", "Image_Tile")
+    hero = _image(product, "Image_Hero")
+    titled_hero = _image(product, "Image_TitledHero")
+    screenshots = _screenshots(product)
+    raw_trailers = copy.deepcopy(product.get("Trailers")) if isinstance(product.get("Trailers"), list) else []
+    rating = copy.deepcopy(product.get("ContentRating"))
+    rating_system, rating_value = _content_rating_parts(rating)
+    platforms = _platforms(product)
+    categories = product.get("LocalizedCategories") or product.get("Categories") or []
+    genres = list(dict.fromkeys(
+        value.strip() for value in categories
+        if isinstance(value, str) and value.strip()
+    )) if isinstance(categories, list) else []
+
+    item = {
         "product_id": product_id,
         "source_product_ids": list(product.get("SourceProductIds") or [product_id]),
         "name": name,
@@ -181,65 +257,76 @@ def _microsoft_item(source_game, product, old, language):
         "leaving_plans": list(source_game.get("leaving_plans", [])),
         "new_plan_order": dict(source_game.get("new_plan_order", {})),
         "leaving_plan_order": dict(source_game.get("leaving_plan_order", {})),
-        "plan_added_dates": dict(item.get("plan_added_dates", {})),
+        "plan_added_dates": {},
         "leaving_dates": {},
-    })
-    # Microsoft is authoritative for core product facts. The previous published
-    # snapshot is only a research-metadata cache and never overrides fresh API data.
-    release, year = _release_date(product.get("OriginalReleaseDate"))
-    if release:
-        item["release_date"] = release
-    if year:
-        item["year"] = year
+        "release_date": release,
+        "year": year,
+        "description": description,
+        "developer": clean_person(product.get("DeveloperName")),
+        "publisher": clean_person(product.get("PublisherName")),
+        "cover_url": cover,
+        "hero_url": hero,
+        "titled_hero_url": titled_hero,
+        "screenshot_urls": screenshots,
+        "trailers": raw_trailers,
+        "trailer_urls": _trailer_urls(raw_trailers),
+        "platforms": platforms,
+        "genres": genres,
+        "approximate_size_in_bytes": copy.deepcopy(product.get("ApproximateSizeInBytes")),
+        # Preserve Microsoft's full source object and its original rating taxonomy.
+        "content_rating": rating,
+        "content_rating_system": rating_system,
+        "content_rating_value": rating_value,
+    }
 
-    description = product.get("ProductDescriptionShort") or product.get("ProductDescription")
-    if isinstance(description, str) and description.strip():
-        item["description"] = helpers.short_description(description)
-    elif old and old.get("description"):
-        item["description"] = old["description"]
-
-    for field, source_field in (("developer", "DeveloperName"), ("publisher", "PublisherName")):
-        current = product.get(source_field)
-        cached = old.get(field) if old else None
-        value = current.strip() if isinstance(current, str) else ""
-        if not value and isinstance(cached, str):
-            value = cached.strip()
-        value = re.sub(r"^\(\s*\d{4}\s*\)\s*", "", value).strip()
-        if value:
-            item[field] = value
-
-    cover = _image(product, "Image_Poster", "Image_Tile")
-    if cover:
-        item["cover_url"] = cover
-    shots = _screenshots(product)
-    if shots:
-        item["screenshot_urls"] = shots
-
-    categories = product.get("LocalizedCategories") or product.get("Categories") or []
-    if isinstance(categories, list) and categories:
-        item["genres"] = list(dict.fromkeys(v.strip() for v in categories if isinstance(v, str) and v.strip()))
-    platforms = _platforms(product)
-    if platforms:
-        item["platforms"] = platforms
-    sources = item.setdefault("plan_added_date_sources", {})
-    precision = item.setdefault("plan_added_date_precision", {})
-    date_platforms = item.setdefault("plan_added_date_platforms", {})
+    sources, precision, date_platforms = {}, {}, {}
     for plan in item["plans"]:
-        if not item["plan_added_dates"].get(plan):
-            added = _pass_date(product, DATE_PASSES.get(plan, ()), "EntryDateUTC")
-            if added:
-                item["plan_added_dates"][plan] = added
-                sources[plan] = "Microsoft PassMetadataByPassProductId"
-                precision[plan] = "day"
+        added = _pass_date(product, DATE_PASSES.get(plan, ()), "EntryDateUTC")
+        if added:
+            item["plan_added_dates"][plan] = added
+            sources[plan] = "Microsoft PassMetadataByPassProductId"
+            precision[plan] = "day"
         leaving = _pass_date(product, DATE_PASSES.get(plan, ()), "ExitDateUTC")
-        if leaving and plan in item["leaving_plans"] and not item["leaving_dates"].get(plan):
+        if leaving and plan in item["leaving_plans"]:
             item["leaving_dates"][plan] = leaving
-    item["plan_added_dates"] = {k:v for k,v in item["plan_added_dates"].items() if k in item["plans"] and v}
-    item["leaving_dates"] = {k:v for k,v in item["leaving_dates"].items() if k in item["leaving_plans"] and v}
-    item["plan_added_date_sources"] = {k:v for k,v in sources.items() if k in item["plan_added_dates"]}
-    item["plan_added_date_precision"] = {k:v for k,v in precision.items() if k in item["plan_added_dates"]}
-    item["plan_added_date_platforms"] = {k:v for k,v in date_platforms.items() if k in item["plan_added_dates"]}
+
+    item["plan_added_date_sources"] = sources
+    item["plan_added_date_precision"] = precision
+    item["plan_added_date_platforms"] = date_platforms
     return helpers.normalise(item)
+
+
+def build_dlc_catalog(snapshot):
+    """Convert Microsoft Durable products into the separate active DLC feed."""
+    result = []
+    for durable in snapshot.get("durable_products", []):
+        product = durable.get("_microsoft_product")
+        if not isinstance(product, dict):
+            raise RuntimeError(f"Microsoft DLC {durable.get('product_id')!r} has no hydrated product.")
+        source_game = {
+            "product_id": durable["product_id"],
+            "name": durable["name"],
+            "plans": durable["plans"],
+            "new_plans": [],
+            "leaving_plans": [],
+            "new_plan_order": {},
+            "leaving_plan_order": {},
+        }
+        item = _microsoft_item(source_game, product, None, snapshot["language"])
+        item.update({
+            "entity_type": "dlc",
+            "is_dlc": True,
+            "product_type": "Durable",
+            "base_game_product_id": durable.get("base_game_product_id"),
+            "microsoft_parent_product_id": durable.get("microsoft_parent_product_id"),
+            "relationship_source": durable.get("relationship_source"),
+        })
+        result.append(item)
+
+    ids = [row.get("product_id") for row in result]
+    if len(ids) != len(set(ids)):
+        raise RuntimeError("Converted Microsoft DLC feed contains duplicate product IDs.")
+    return sorted(result, key=lambda row: (row.get("name", "").casefold(), row.get("product_id", "")))
 
 def build_upcoming_feed(snapshot, previous_catalog):
     """Build only Microsoft's official Coming Soon list; previous data is metadata cache only."""
