@@ -77,6 +77,20 @@ Without `SELLAUTH_API_KEY`, the Microsoft-to-local-database sync still runs and 
 
 The official CLI documents the Theme ID in Storefront → Themes → Edit theme, and its pull/push commands in [sellauth-theme-cli](https://github.com/sellauth-com/sellauth-theme-cli).
 
+### One-time original editorial data recovery
+
+The live theme currently contains a reduced local metadata file (766 rows), while the previously supplied original theme backup contains the full 1,392-row local metadata set and 468 playtime records. The importer refuses to treat the reduced live copy as complete.
+
+Before the first SellAuth import can pass, upload the provided original recovery bundle to this exact repository path:
+
+`data/editorial/subli-original-editorial-recovery.zip`
+
+The bundle contains the original local metadata, playtime, fallback catalogue, added-date index, LT catalogue, all language description JSON files, the three existing locale-specific description JS files, Upcoming translations, and the original LT/EN/DE interface locale JSON files. Every included file has a SHA-256 checksum in `manifest.json`.
+
+The importer verifies the ZIP manifest, hashes, sizes, JSON validity and allowed file paths. It imports the archive before considering the smaller live-theme copy. Existing Git-owned editorial files are never overwritten. The archive is retained in Git as the recovery source; it is not copied into the live SellAuth theme.
+
+On mobile GitHub: open the repository → `data/editorial/` → **Add file** → **Upload files** → select the ZIP and commit it to `main`. That commit starts the workflow again. If the archive is missing or fails a check, publishing stops without changing the live theme.
+
 ## Manual enrichment workflow
 
 Edit the appropriate file in `data/editorial/` or the matching game's `data` object in `data/catalogue.local.json`, then commit the change to `main`.
