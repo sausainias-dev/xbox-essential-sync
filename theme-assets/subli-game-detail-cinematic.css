@@ -401,3 +401,6 @@
   .sa-xbox-essential-page .sa-xbox-modal-close,
   .sa-xbox-essential-page .sa-xbox-media-gallery-item img { transition: none !important; }
 }
+
+/* Upcoming-page detail modal content layer (shared layout component). */
+.subli-upcoming-modal-content{position:relative;z-index:1}
