@@ -51,16 +51,15 @@ An empty, malformed or partial catalogue fails closed. It cannot replace the las
 The official SellAuth Theme CLI pulls the current remote theme before each update. This is deliberate: the CLI compares the local and remote theme trees and can delete remote files that are absent locally. Publishing from a fresh pull prevents unrelated theme files from being removed.
 
 The publishing step:
-- uploads the validated local catalogue and upcoming feed to `assets/`;
-- keeps immutable versioned JSON copies for rollback;
-- copies the Git-owned editorial JSON assets to the theme;
+- uploads the validated local catalogue and upcoming feed to the stable SellAuth theme asset URLs;
+- copies the Git-owned editorial JSON assets and interface locales to the theme, minifying JSON copies without changing their decoded data;
+- does not create another full catalogue snapshot on every publish. Earlier SellAuth snapshot files remain untouched, and every prior catalogue version is recoverable from GitHub commit history;
 - changes `xbox-catalogue-core.js`, `custom.js`, both Upcoming scripts and Nunjucks `data-feed-url` / `data-live-url` attributes to read sibling SellAuth theme assets;
 - removes the obsolete GitHub Pages preconnect;
 - patches the installed Theme CLI with a preflight guard: if any remote file is missing from the freshly pulled local theme, the CLI aborts **before any upload or deletion**;
 - verifies that Theme CLI reports a completed push with **zero deletions**.
 
-The no-delete guard is fail-closed. If SellAuth changes the CLI implementation and the known sync block cannot be safely patched, the workflow stops rather than publishing with deletion behavior.
-
+SellAuth's theme storage limit is 20 MB. The no-new-snapshot policy avoids adding another 2.5 MB duplicate per sync; Git history is the durable rollback store. The no-delete guard is fail-closed. If SellAuth changes the CLI implementation and the known sync block cannot be safely patched, the workflow stops rather than publishing with deletion behavior.
 It does not apply or activate a different theme.
 
 ### GitHub Actions secret
