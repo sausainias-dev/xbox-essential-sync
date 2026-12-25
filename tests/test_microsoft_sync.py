@@ -95,8 +95,8 @@ class MicrosoftProductionPipelineTests(unittest.TestCase):
         self.assertFalse(feed["products"][0]["is_game"])
         self.assertTrue(feed["products"][0]["is_dlc"])
         self.assertIsNone(feed["products"][0]["base_game_product_id"])
-        self.assertEqual(catalog["dlc_products"], feed["products"])
-        result = validate_outputs(snapshot, catalog, upcoming)
+        self.assertEqual(build_dlc_feed(snapshot)["products"], feed["products"])
+        result = validate_outputs(snapshot, catalog, upcoming, feed)
         self.assertEqual(result["durable_dlc_count"], 1)
 
     def test_pipeline_rejects_dlc_without_active_game_pass_membership(self):
