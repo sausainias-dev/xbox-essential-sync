@@ -465,7 +465,7 @@ def patch_custom_js(path: Path) -> None:
         raise RuntimeError("External GitHub catalogue refresh URL remains in custom.js.")
 
     text = re.sub(
-        r"(?m)^\s*const endpointMirror\s*=\s*['\"]https://cdn[.]jsdelivr[.]net/gh/sausainias-dev/xbox-essential-sync@main/xbox-essential[.]json[^'\"]*['\"]\s*;\s*\n?",
+        r"const\s+endpointMirror\s*=\s*['\"]https://cdn[.]jsdelivr[.]net/gh/sausainias-dev/xbox-essential-sync@main/xbox-essential[.]json[^'\"]*['\"]\s*;",
         "",
         text,
     )
