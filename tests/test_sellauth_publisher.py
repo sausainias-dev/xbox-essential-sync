@@ -263,6 +263,11 @@ class SellAuthPublisherTests(unittest.TestCase):
             (assets / "xbox-catalogue-fallback.json").write_text(
                 '{"schema_version":1,"retired":true}', encoding="utf-8"
             )
+            (theme / "assets" / "xbox-catalogue-publish-manifest.json").write_text(
+                json.dumps({"retired_theme_assets": [{"file": "xbox-catalogue-fallback.json"}]}),
+                encoding="utf-8",
+            )
+            PREPARE.validate_retired_theme_assets_unreferenced(theme)
             (theme / "page.njk").write_text(
                 "{{ 'xbox-catalogue-fallback.json' | assetUrl }}", encoding="utf-8"
             )
