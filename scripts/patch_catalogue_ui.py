@@ -536,21 +536,23 @@ def patch_core(source: str) -> str:
   function card(game) {
 """,
         "Microsoft media and facts on game cards")
-    const coverBody = `      <div class="sa-xbox-game-cover">${imageMarkup(game)}${badgesMarkup(game)}</div>
-        <div class="sa-xbox-game-body">`;
-    const coverBodyReplacement = `      <div class="sa-xbox-game-cover">${imageMarkup(game)}${badgesMarkup(game)}</div>
+    cover_body = """      <div class="sa-xbox-game-cover">${imageMarkup(game)}${badgesMarkup(game)}</div>
+        <div class="sa-xbox-game-body">"""
+    cover_body_replacement = """      <div class="sa-xbox-game-cover">${imageMarkup(game)}${badgesMarkup(game)}</div>
         ${cardMediaPreviewMarkup(game)}
-        <div class="sa-xbox-game-body">`;
-    if (s.split(coverBody).length !== 3) throw new Error("Expected card/miniCard cover anchors to occur exactly twice.");
-    s = s.replaceAll(coverBody, coverBodyReplacement);
+        <div class="sa-xbox-game-body">"""
+    if s.count(cover_body) != 2:
+        raise RuntimeError("Expected card/miniCard cover anchors to occur exactly twice.")
+    s = s.replace(cover_body, cover_body_replacement)
 
-    const yearDescription = `          <div class="sa-xbox-game-year">${catalogueReleaseYear(game) ? esc(catalogueReleaseYear(game)) : ''}</div>
-          ${localizedCardDescriptionMarkup(game)}`;
-    const yearDescriptionReplacement = `          <div class="sa-xbox-game-year">${catalogueReleaseYear(game) ? esc(catalogueReleaseYear(game)) : ''}</div>
+    year_description = """          <div class="sa-xbox-game-year">${catalogueReleaseYear(game) ? esc(catalogueReleaseYear(game)) : ''}</div>
+          ${localizedCardDescriptionMarkup(game)}"""
+    year_description_replacement = """          <div class="sa-xbox-game-year">${catalogueReleaseYear(game) ? esc(catalogueReleaseYear(game)) : ''}</div>
           ${cardFactsMarkup(game)}
-          ${localizedCardDescriptionMarkup(game)}`;
-    if (s.split(yearDescription).length !== 3) throw new Error("Expected card/miniCard year anchors to occur exactly twice.");
-    s = s.replaceAll(yearDescription, yearDescriptionReplacement);
+          ${localizedCardDescriptionMarkup(game)}"""
+    if s.count(year_description) != 2:
+        raise RuntimeError("Expected card/miniCard year anchors to occur exactly twice.")
+    s = s.replace(year_description, year_description_replacement)
 
     return s
 
