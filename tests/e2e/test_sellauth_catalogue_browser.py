@@ -148,12 +148,24 @@ FIXTURE = r"""<!doctype html>
 </section>
 <script>
 window.__xboxE2eOpenClicks = [];
+window.__xboxE2eAllClicks = [];
 document.addEventListener("click", event => {
-  const button = event.target instanceof Element ? event.target.closest("[data-xbox-open]") : null;
-  if (button) window.__xboxE2eOpenClicks.push({phase:"capture", key:button.dataset.xboxOpen, defaultPrevented:event.defaultPrevented});
+  const target = event.target instanceof Element ? event.target : null;
+  const button = target ? target.closest("[data-xbox-open]") : null;
+  window.__xboxE2eAllClicks.push({
+    target:target && target.tagName,
+    targetClass:target && String(target.className || "").slice(0,120),
+    cardKey:button && button.dataset.xboxOpen,
+    trusted:event.isTrusted,
+    defaultPrevented:event.defaultPrevented
+  });
+  if (button) window.__xboxE2eOpenClicks.push({
+    phase:"capture", key:button.dataset.xboxOpen, defaultPrevented:event.defaultPrevented
+  });
 }, true);
 document.addEventListener("click", event => {
-  const button = event.target instanceof Element ? event.target.closest("[data-xbox-open]") : null;
+  const target = event.target instanceof Element ? event.target : null;
+  const button = target ? target.closest("[data-xbox-open]") : null;
   if (button) window.__xboxE2eOpenClicks.push({
     phase:"bubble", key:button.dataset.xboxOpen, defaultPrevented:event.defaultPrevented,
     modalHidden:document.querySelector("[data-xbox-modal]")?.hidden
@@ -312,12 +324,33 @@ def main() -> None:
                 matching_card = desktop.locator("[data-xbox-grid] [data-xbox-open]").filter(has_text=candidate_name).first
                 matching_card.wait_for(state="visible", timeout=30000)
                 clicked_game_key = matching_card.get_attribute("data-xbox-open") or ""
+                click_target = matching_card.evaluate("""element => {
+                  const rect = element.getBoundingClientRect();
+                  const x = rect.left + rect.width / 2;
+                  const y = rect.top + rect.height / 2;
+                  const hit = document.elementFromPoint(x, y);
+                  const describe = node => node && ({
+                    tag:node.tagName, className:String(node.className || "").slice(0,120),
+                    cardKey:node.closest && node.closest("[data-xbox-open]")?.dataset.xboxOpen || null,
+                    pointerEvents:getComputedStyle(node).pointerEvents
+                  });
+                  return {
+                    rect:{left:rect.left,top:rect.top,width:rect.width,height:rect.height},
+                    center:{x,y}, disabled:element.disabled,
+                    pointerEvents:getComputedStyle(element).pointerEvents,
+                    hit:describe(hit), ariaExpanded:document.querySelector("[data-xbox-mobile-filters-toggle]")?.getAttribute("aria-expanded"),
+                    filterPanelOpen:document.querySelector("[data-xbox-mobile-filter-controls]")?.classList.contains("is-open")
+                  };
+                }""")
                 matching_card.click()
                 desktop.wait_for_timeout(250)
                 modal_state = desktop.locator("[data-xbox-modal]").evaluate(
                     "element => ({hidden:element.hidden, ariaHidden:element.getAttribute('aria-hidden')})"
                 )
-                click_events = desktop.evaluate("() => window.__xboxE2eOpenClicks || []")
+                click_events = desktop.evaluate("""() => ({
+                  card:window.__xboxE2eOpenClicks || [],
+                  all:window.__xboxE2eAllClicks || []
+                })""")
                 feed_match = desktop.evaluate("""async key => {
                   const script = document.querySelector('script[src*="xbox-catalogue-core.js"]');
                   const feedUrl = new URL("xbox-essential.json", script.src).href;
@@ -331,7 +364,8 @@ def main() -> None:
                         "Game modal did not open after clicking the matching card. "
                         + json.dumps({"game": candidate_name, "key": clicked_game_key,
                                       "modal": modal_state, "page_errors": desktop_errors,
-                                      "click_events": click_events, "feed_match": feed_match}, ensure_ascii=False))
+                                      "click_target": click_target, "click_events": click_events,
+                                      "feed_match": feed_match}, ensure_ascii=False))
                 modal_title = desktop.locator("[data-xbox-modal-title]").inner_text()
                 require(candidate_name.lower() in modal_title.lower(), "Opened modal title does not match the selected game.")
                 gallery_items = desktop.locator("[data-xbox-gallery-open]")
