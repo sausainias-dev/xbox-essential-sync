@@ -19,7 +19,6 @@ ROOT = Path(__file__).resolve().parents[1]
 EDITORIAL_ASSETS = (
     "xbox-catalogue-local-metadata.json",
     "xbox-catalogue-playtime.json",
-    "xbox-catalogue-fallback.json",
     "xbox-catalogue-added-dates.json",
     "xbox-ea-play-verified-overlay.json",
     "xbox-catalogue-dlc-index.json",
