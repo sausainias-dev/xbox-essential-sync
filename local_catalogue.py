@@ -1061,6 +1061,119 @@ def filter_dlc_from_upcoming(upcoming: dict, db: dict) -> dict:
     return result
 
 
+def build_active_dlc_catalogue(db: dict, updated_at: str | None = None) -> dict:
+    """Render only currently listed Microsoft Durable products from the local DB."""
+    records = db.get("dlc")
+    if not isinstance(records, dict):
+        raise RuntimeError("Local DLC collection is invalid.")
+    products = []
+    for key, record in records.items():
+        if not isinstance(record, dict):
+            continue
+        availability = record.get("availability") or {}
+        if (
+            availability.get("is_current") is not True
+            or str(record.get("microsoft_product_type") or "").casefold() != "durable"
+        ):
+            continue
+        data = record.get("data")
+        if not isinstance(data, dict):
+            raise RuntimeError(f"Active Durable DLC record has no data: {key}")
+        item = copy.deepcopy(data)
+        item.update({
+            "canonical_content_id": record.get("canonical_content_id") or key,
+            "product_id": record.get("product_id") or product_id_from_game(data),
+            "name": record.get("name") or data.get("name"),
+            "entity_type": "dlc",
+            "product_type": "Durable",
+            "is_game": False,
+            "is_dlc": True,
+            "base_game_product_id": record.get("base_game_product_id"),
+            "base_game_name": record.get("base_game_name"),
+            "base_game_url": record.get("base_game_url"),
+            "base_game_link_status": record.get("base_game_link_status") or "unresolved",
+            "availability": copy.deepcopy(availability),
+        })
+        products.append(item)
+
+    products.sort(key=lambda item: (
+        str(item.get("name") or "").casefold(),
+        str(item.get("product_id") or ""),
+    ))
+    plans = ("essential", "pc", "premium", "ultimate")
+    plan_counts = {
+        plan: sum(plan in (item.get("plans") or []) for item in products)
+        for plan in plans
+    }
+    return {
+        "source": "Microsoft Xbox Game Pass public catalog",
+        "updated_at": updated_at or db.get("updated_at"),
+        "count": len(products),
+        "plan_counts": plan_counts,
+        "products": products,
+    }
+
+
+def validate_dlc_catalogue(catalogue: dict, db: dict) -> dict:
+    """Require the separate DLC feed to match active Durable rows in the local DB."""
+    products = catalogue.get("products")
+    if catalogue.get("source") != "Microsoft Xbox Game Pass public catalog":
+        raise RuntimeError("DLC feed is missing Microsoft source provenance.")
+    if not isinstance(products, list) or catalogue.get("count") != len(products):
+        raise RuntimeError("DLC feed count does not match its products array.")
+
+    expected = {
+        str(record.get("product_id") or product_id_from_game(record.get("data") or {})).upper()
+        for record in (db.get("dlc") or {}).values()
+        if isinstance(record, dict)
+        and (record.get("availability") or {}).get("is_current") is True
+        and str(record.get("microsoft_product_type") or "").casefold() == "durable"
+    }
+    seen = set()
+    for item in products:
+        if not isinstance(item, dict) or not item.get("name"):
+            raise RuntimeError("DLC feed contains an invalid product row.")
+        pid = str(item.get("product_id") or "").strip().upper()
+        if not pid or pid in seen:
+            raise RuntimeError("DLC feed contains a missing or duplicate Microsoft product ID.")
+        seen.add(pid)
+        if item.get("product_type") != "Durable" or item.get("entity_type") != "dlc":
+            raise RuntimeError(f"DLC feed row is not a Microsoft Durable: {item.get('name')}.")
+        if item.get("is_game") is not False or item.get("is_dlc") is not True:
+            raise RuntimeError(f"DLC feed row has invalid game/DLC classification: {item.get('name')}.")
+        plans = item.get("plans")
+        if (
+            not isinstance(plans, list)
+            or not plans
+            or not set(plans).issubset({"essential", "pc", "premium", "ultimate"})
+        ):
+            raise RuntimeError(f"DLC feed row has invalid Game Pass membership: {item.get('name')}.")
+        url = urlparse(str(item.get("url") or ""))
+        if url.scheme != "https" or url.hostname != "www.xbox.com":
+            raise RuntimeError(f"DLC feed row has a non-Microsoft Store URL: {item.get('name')}.")
+        parent_id = item.get("base_game_product_id")
+        if parent_id:
+            if str(parent_id).upper() == pid:
+                raise RuntimeError(f"DLC {pid} cannot be its own base game.")
+            if item.get("base_game_link_status") != "resolved" or not item.get("base_game_name") or not item.get("base_game_url"):
+                raise RuntimeError(f"DLC {pid} has an incomplete base-game relationship.")
+        elif item.get("base_game_link_status") != "unresolved":
+            raise RuntimeError(f"DLC {pid} has a fabricated or inconsistent base-game relationship.")
+
+    if seen != expected:
+        raise RuntimeError(
+            f"DLC feed differs from active Durable DB rows: feed={sorted(seen)!r}, "
+            f"database={sorted(expected)!r}"
+        )
+    expected_counts = {
+        plan: sum(plan in (item.get("plans") or []) for item in products)
+        for plan in ("essential", "pc", "premium", "ultimate")
+    }
+    if catalogue.get("plan_counts") != expected_counts:
+        raise RuntimeError("DLC Game Pass plan counts do not match its products.")
+    return {"active_dlc_count": len(products), "dlc_plan_counts": expected_counts}
+
+
 def validate_storefront_catalogue(catalogue: dict) -> dict:
     """Validate the filtered, local-first feed that is actually published."""
     games = catalogue.get("games")
