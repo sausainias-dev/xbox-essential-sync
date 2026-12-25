@@ -231,8 +231,9 @@ class SellAuthPublisherTests(unittest.TestCase):
 
             with patch.object(PREPARE, "ROOT", root), patch.object(
                 sys, "argv", ["prepare_sellauth_theme.py", "--theme-dir", str(theme)]
-            ), contextlib.redirect_stdout(io.StringIO()):
+            ), patch.object(PREPARE, "patch_catalogue_theme") as patch_theme, contextlib.redirect_stdout(io.StringIO()):
                 PREPARE.main()
+                patch_theme.assert_called_once_with(theme)
 
             self.assertTrue((assets / "keep-existing.css").is_file())
             self.assertTrue((assets / "xbox-essential.json").is_file())
