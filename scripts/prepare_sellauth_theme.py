@@ -346,11 +346,13 @@ def main() -> None:
             bytes_saved += compact_json_asset(theme_locales / source.name)
 
     catalogue_path = ROOT / "xbox-essential.json"
+    dlc_catalogue_path = ROOT / "xbox-essential-dlc.json"
     upcoming_path = ROOT / "upcoming-game-pass-games.json"
-    if not catalogue_path.is_file() or not upcoming_path.is_file():
-        raise SystemExit("Validated local catalogue output files are missing.")
+    if not catalogue_path.is_file() or not upcoming_path.is_file() or not dlc_catalogue_path.is_file():
+        raise SystemExit("Validated local game, DLC or upcoming catalogue output files are missing.")
 
     catalogue_text, catalogue_sha, catalogue = compact_json(catalogue_path)
+    dlc_text, dlc_sha, dlc_catalogue = compact_json(dlc_catalogue_path)
     upcoming_text, upcoming_sha, upcoming = compact_json(upcoming_path)
     updated_at = catalogue.get("updated_at") or datetime.now(timezone.utc).isoformat()
     digits = re.sub(r"[^0-9]", "", str(updated_at))[:14] or datetime.now(timezone.utc).strftime("%Y%m%d%H%M%S")
@@ -360,6 +362,7 @@ def main() -> None:
     # remain recoverable from Git history; do not upload another 2.5 MB duplicate
     # on every sync. Existing SellAuth snapshots are deliberately left untouched.
     (assets / "xbox-essential.json").write_text(catalogue_text, encoding="utf-8")
+    (assets / "xbox-essential-dlc.json").write_text(dlc_text, encoding="utf-8")
     (assets / "upcoming-game-pass-games.json").write_text(upcoming_text, encoding="utf-8")
 
     patch_core(assets / "xbox-catalogue-core.js")
@@ -387,6 +390,12 @@ def main() -> None:
             "game_count": len(catalogue.get("games", [])),
             "record_count": catalogue.get("local_catalogue", {}).get("record_count"),
         },
+        "dlc_catalogue": {
+            "file": "xbox-essential-dlc.json",
+            "sha256": dlc_sha,
+            "product_count": dlc_catalogue.get("count", len(dlc_catalogue.get("products", []))),
+            "plan_counts": dlc_catalogue.get("plan_counts", {}),
+        },
         "upcoming": {
             "file": "upcoming-game-pass-games.json",
             "sha256": upcoming_sha,
@@ -406,8 +415,10 @@ def main() -> None:
         "theme_dir": str(theme_dir),
         "version": version,
         "catalogue_games": len(catalogue.get("games", [])),
+        "dlc_products": dlc_catalogue.get("count", len(dlc_catalogue.get("products", []))),
         "upcoming_games": len(upcoming.get("games", [])),
         "catalogue_bytes": len(catalogue_text.encode("utf-8")),
+        "dlc_bytes": len(dlc_text.encode("utf-8")),
         "upcoming_bytes": len(upcoming_text.encode("utf-8")),
         "editorial_assets_copied": copied_editorial,
         "interface_locales_copied": copied_locales,
