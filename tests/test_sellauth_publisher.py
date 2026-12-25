@@ -62,8 +62,12 @@ class SellAuthPublisherTests(unittest.TestCase):
             path.write_text(PATCH_CLI.OLD + "\n" + PATCH_CLI.UPLOAD_OLD, encoding="utf-8")
             PATCH_CLI.patch_cli(path)
             patched = path.read_text(encoding="utf-8")
-            self.assertIn("remote SellAuth file is missing locally", patched)
-            self.assertNotIn("deletes.push(file)", patched)
+            self.assertIn("not on the audited delete allowlist", patched)
+            self.assertIn("allowedDeletes", patched)
+            self.assertIn("deletes.push(file)", patched)
+            self.assertIn("uploadPriority", patched)
+            self.assertIn("assets/xbox-essential.json", patched)
+            self.assertIn("xbox-catalogue-shard-", patched)
             self.assertIn("isBinaryAsset", patched)
             self.assertIn("api.uploadFile(themeId, folderName, fullPath)", patched)
             self.assertIn("api.updateFile(themeId, folderName, fileName, content)", patched)
@@ -229,9 +233,11 @@ class SellAuthPublisherTests(unittest.TestCase):
 
 
 
-    def test_retired_theme_database_assets_are_compacted_not_deleted(self):
+    def test_retired_theme_database_assets_are_removed_not_backed_up(self):
         with tempfile.TemporaryDirectory() as temp:
-            assets = Path(temp)
+            theme = Path(temp)
+            assets = theme / "assets"
+            assets.mkdir()
             originals = {}
             for filename in PREPARE.RETIRED_THEME_ASSETS:
                 if filename.endswith(".js"):
@@ -245,26 +251,19 @@ class SellAuthPublisherTests(unittest.TestCase):
                 (assets / filename).write_bytes(raw)
                 originals[filename] = len(raw)
 
-            result = PREPARE.compact_retired_theme_assets(assets)
+            PREPARE.validate_retired_theme_assets_unreferenced(theme)
+            result = PREPARE.remove_retired_theme_assets(assets)
 
-            self.assertEqual(result["updated_files"], len(originals))
-            self.assertEqual(result["deletions"], 0)
-            self.assertGreater(result["bytes_saved"], 5_000)
+            self.assertEqual(result["removed_files"], len(originals))
+            self.assertEqual(result["deletions"], len(originals))
+            self.assertEqual(result["bytes_saved"], sum(originals.values()))
             for filename in originals:
-                retired_path = assets / filename
-                self.assertTrue(retired_path.is_file(), filename)
-                if filename.endswith(".js"):
-                    retired = retired_path.read_text(encoding="utf-8")
-                    self.assertIn("SUBLI_RETIRED_LOCALIZED_MAP_V1", retired)
-                    self.assertIn("Canonical replacement:", retired)
-                else:
-                    tombstone = json.loads(retired_path.read_text(encoding="utf-8"))
-                    self.assertIs(tombstone["retired"], True)
-                    self.assertIn("replacement_asset", tombstone)
-                self.assertLess(retired_path.stat().st_size, 500)
-            second = PREPARE.compact_retired_theme_assets(assets)
-            self.assertEqual(second["updated_files"], 0)
+                self.assertFalse((assets / filename).exists(), filename)
+
+            second = PREPARE.remove_retired_theme_assets(assets)
+            self.assertEqual(second["removed_files"], 0)
             self.assertEqual(second["deletions"], 0)
+            self.assertEqual(list(theme.rglob("*backup*")), [])
 
     def test_retired_theme_assets_are_not_referenced_by_active_theme_sources(self):
         with tempfile.TemporaryDirectory() as temp:
@@ -399,6 +398,15 @@ class SellAuthPublisherTests(unittest.TestCase):
                 self.assertEqual(len(shard["games"]), descriptor["game_count"])
                 restored.extend(shard["games"])
             self.assertEqual(restored, games)
+            validation = PREPARE.validate_chunked_catalogue_assets(payload, assets, source_sha)
+            self.assertTrue(validation["valid"])
+            self.assertEqual(validation["game_count"], len(games))
+            self.assertEqual(validation["chunk_count"], len(result["chunks"]))
+
+            first_shard = assets / manifest["catalogue_chunks"][0]["file"]
+            first_shard.write_text('{"games":[]}', encoding="utf-8")
+            with self.assertRaisesRegex(RuntimeError, "byte count mismatch|SHA-256 mismatch"):
+                PREPARE.validate_chunked_catalogue_assets(payload, assets, source_sha)
 
     def test_core_catalogue_loader_reassembles_local_shards_and_bumps_cache(self):
         with tempfile.TemporaryDirectory() as temp:
