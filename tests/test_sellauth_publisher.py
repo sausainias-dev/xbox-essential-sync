@@ -9,6 +9,8 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
+from PIL import Image, ImageDraw
+
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -229,6 +231,53 @@ class SellAuthPublisherTests(unittest.TestCase):
             result = path.read_text(encoding="utf-8")
             self.assertNotIn("raw.githubusercontent.com", result)
             self.assertIn("new URL('xbox-essential.json', window.subliAssetBase", result)
+
+
+
+    def test_photo_webp_optimization_preserves_dimensions_and_skips_text_screenshots(self):
+        with tempfile.TemporaryDirectory() as temp:
+            assets = Path(temp)
+            photo = assets / "catalogue-hero.webp"
+            photo_image = Image.effect_noise((640, 480), 100).convert("RGB")
+            photo_image.save(photo, format="WEBP", quality=96, method=6)
+            original_photo_size = photo.stat().st_size
+
+            text_screenshot = assets / "xbox-game-pass-enter-password.webp"
+            text_image = Image.new("RGB", (480, 900), "white")
+            draw = ImageDraw.Draw(text_image)
+            draw.text((24, 24), "Enter your password", fill="black")
+            text_image.save(text_screenshot, format="WEBP", quality=96, method=6)
+            original_text_bytes = text_screenshot.read_bytes()
+
+            result = PREPARE.optimize_photo_webp_assets(assets, quality=75)
+
+            self.assertEqual(result["optimized_photo_assets"], 1)
+            self.assertGreater(result["bytes_saved"], 0)
+            self.assertLess(photo.stat().st_size, original_photo_size)
+            with Image.open(photo) as optimized:
+                self.assertEqual(optimized.format, "WEBP")
+                self.assertEqual(optimized.size, (640, 480))
+            self.assertEqual(text_screenshot.read_bytes(), original_text_bytes)
+
+    def test_theme_storage_estimate_accounts_for_binary_base64_expansion(self):
+        with tempfile.TemporaryDirectory() as temp:
+            theme = Path(temp)
+            assets = theme / "assets"
+            assets.mkdir()
+            (theme / "layouts").mkdir()
+            (theme / "layouts" / "master.njk").write_text("abc", encoding="utf-8")
+            Image.new("RGB", (32, 32), "blue").save(assets / "logo.webp", format="WEBP")
+
+            estimate = PREPARE.estimate_theme_storage_bytes(theme)
+            binary_size = (assets / "logo.webp").stat().st_size
+            expected_overhead = 4 * ((binary_size + 2) // 3) - binary_size
+            self.assertEqual(estimate["theme_file_count"], 2)
+            self.assertEqual(estimate["theme_binary_bytes"], binary_size)
+            self.assertEqual(estimate["theme_binary_base64_overhead_bytes"], expected_overhead)
+            self.assertEqual(
+                estimate["theme_serialized_estimate_bytes"],
+                estimate["theme_raw_bytes"] + expected_overhead,
+            )
 
 
     def test_chunked_catalogue_assets_preserve_all_game_data_and_respect_upload_limit(self):
