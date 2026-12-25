@@ -96,7 +96,7 @@ class SellAuthPublisherTests(unittest.TestCase):
         self.assertIn("baseGameMarkup(game) +", source)
         self.assertIn("relatedGameMarkup(game) +", source)
         self.assertIn("relatedDlcMarkup(game) +", source)
-        self.assertIn("const safeUrl = /^https:", source)
+        self.assertIn("return /^https:", source)
         self.assertIn("tile.remove();", source)
         self.assertIn("gallery.remove();", source)
 
