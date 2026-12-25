@@ -275,6 +275,10 @@ def main() -> None:
                         "Clearing facets did not clear the URL state.")
                 results.append({"case": "advanced facets + URL state", "selected": ["ultimate", selected_year],
                                 "facet_groups": initial_groups})
+                # Close the overlay before interacting with cards beneath the toolbar.
+                desktop_filter_toggle = desktop.locator("[data-xbox-mobile-filters-toggle]")
+                if desktop_filter_toggle.get_attribute("aria-expanded") == "true":
+                    desktop_filter_toggle.click()
 
                 desktop.locator("[data-xbox-search]").fill(candidate_name)
                 matching_card = desktop.locator("[data-xbox-grid] [data-xbox-open]").filter(has_text=candidate_name).first
