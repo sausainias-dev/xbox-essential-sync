@@ -114,7 +114,7 @@ class SellAuthPublisherTests(unittest.TestCase):
         from catalogue_runtime_cleanup import clean_catalogue_runtime, clean_catalogue_styles
         cleanup_source = Path(ROOT / "scripts" / "catalogue_runtime_cleanup.py").read_text(encoding="utf-8")
         self.assertIn("SUBLI_CATALOGUE_RUNTIME_CLEANUP_V1", cleanup_source)
-        self.assertIn("SUBLI_CINEMATIC_MEDIA_PLAYER_V2", cleanup_source)
+        self.assertIn("SUBLI_CINEMATIC_MEDIA_PLAYER_V3", cleanup_source)
         self.assertIn("loadMicrosoftDashLibrary", cleanup_source)
         self.assertIn("destroyMicrosoftVideoPlayers", cleanup_source)
         self.assertNotIn("cardMediaPreviewMarkup", source)
@@ -191,7 +191,7 @@ class SellAuthPublisherTests(unittest.TestCase):
         ):
             self.assertNotIn(retired, cleaned)
         self.assertIn("SUBLI_CATALOGUE_RUNTIME_CLEANUP_V1", cleaned)
-        self.assertIn("SUBLI_CINEMATIC_MEDIA_PLAYER_V2", cleaned)
+        self.assertIn("SUBLI_CINEMATIC_MEDIA_PLAYER_V3", cleaned)
         self.assertIn("destroyMicrosoftVideoPlayers(modal);", cleaned)
         self.assertIn("data-xbox-hls-src", cleaned)
         self.assertIn("data-xbox-dash-src", cleaned)
@@ -255,7 +255,7 @@ class SellAuthPublisherTests(unittest.TestCase):
             "uniqueGameScreenshots",
         ):
             self.assertNotIn(retired, cleaned)
-        self.assertIn("SUBLI_CINEMATIC_MEDIA_PLAYER_V2", cleaned)
+        self.assertIn("SUBLI_CINEMATIC_MEDIA_PLAYER_V3", cleaned)
         self.assertIn("data-xbox-hls-src", cleaned)
         self.assertIn("data-xbox-dash-src", cleaned)
         self.assertIn("destroyMicrosoftVideoPlayers(modal);", cleaned)
