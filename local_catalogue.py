@@ -255,6 +255,236 @@ def _merge_game_data(old_data: dict, fresh: dict) -> dict:
     return merged
 
 
+MANUAL_LOCALES = {"lt", "en", "de", "fr", "es"}
+MANUAL_FIELD_TYPES = {
+    "game_modes": list,
+    "game_style": list,
+    "trailer_url": str,
+    "gameplay_url": str,
+    "community_rating": (int, float),
+    "community_sentiment": str,
+    "community_rating_count": int,
+    "community_total": int,
+    "community_status_counts": dict,
+    "playtime_category": str,
+    "local_notes": str,
+    "seo": dict,
+    "editorial": dict,
+}
+
+
+def load_manual_enrichment(path: Path | None = None) -> dict:
+    """Load the human/assistant-owned overlay. Missing file means no overrides."""
+    source = path or (ROOT / "data" / "editorial" / "manual-game-enrichment.json")
+    if not source.is_file():
+        return {"schema_version": 1, "games": {}}
+    try:
+        payload = json.loads(source.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError) as exc:
+        raise RuntimeError(f"Cannot read manual game enrichment: {exc}") from exc
+    if not isinstance(payload, dict) or not isinstance(payload.get("games"), dict):
+        raise RuntimeError("Manual game enrichment must contain a games object.")
+    return payload
+
+
+def _manual_numeric(value: object, field: str, product_id: str) -> float | int:
+    if isinstance(value, bool) or not isinstance(value, (int, float)):
+        raise RuntimeError(f"{field} for {product_id} must be a number of hours.")
+    if value <= 0 or value > 50000:
+        raise RuntimeError(f"{field} for {product_id} must be between 0 and 50000.")
+    return value
+
+
+def apply_manual_enrichment(catalog: dict, db: dict, overlay: dict | None = None) -> dict:
+    """Apply the shared manual overlay to the local DB and the published site rows.
+
+    Only explicitly allowed editorial fields are accepted. Microsoft-owned
+    identity, plans and dates cannot be changed through this editor.
+    """
+    overlay = overlay if isinstance(overlay, dict) else load_manual_enrichment()
+    entries = overlay.get("games", {})
+    if not isinstance(entries, dict):
+        raise RuntimeError("Manual enrichment games must be an object.")
+
+    active_rows = catalog.get("games")
+    if not isinstance(active_rows, list):
+        raise RuntimeError("Cannot apply manual enrichment to an invalid catalogue.")
+
+    record_by_pid = {}
+    for key, record in (db.get("games") or {}).items():
+        if not isinstance(record, dict):
+            continue
+        pid = str(record.get("product_id") or key).strip().upper()
+        if pid:
+            record_by_pid[pid] = record
+
+    active_by_pid = {
+        str(row.get("product_id") or product_id_from_game(row) or "").strip().upper(): row
+        for row in active_rows if isinstance(row, dict)
+    }
+
+    for raw_pid, raw_entry in entries.items():
+        pid = str(raw_pid).strip().upper()
+        if not re.fullmatch(r"[A-Z0-9]{8,32}", pid):
+            raise RuntimeError(f"Invalid Microsoft product ID in manual enrichment: {raw_pid!r}")
+        if not isinstance(raw_entry, dict):
+            raise RuntimeError(f"Manual enrichment record for {pid} must be an object.")
+        record = record_by_pid.get(pid)
+        if record is None:
+            raise RuntimeError(
+                f"Manual enrichment references unknown product ID {pid}. "
+                "Select a game from the local catalogue first."
+            )
+
+        data = record.setdefault("data", {})
+        if not isinstance(data, dict):
+            raise RuntimeError(f"Local game data for {pid} is invalid.")
+        row = active_by_pid.get(pid)
+        if row is None:
+            row = data
+
+        playtime = raw_entry.get("playtime", {})
+        if playtime:
+            if not isinstance(playtime, dict):
+                raise RuntimeError(f"Playtime for {pid} must be an object.")
+            numeric_fields = (
+                "main_story_hours", "main_plus_extras_hours",
+                "completionist_hours",
+            )
+            for field in numeric_fields:
+                if playtime.get(field) not in (None, ""):
+                    value = _manual_numeric(playtime[field], field, pid)
+                    data[field] = value
+                    row[field] = value
+
+            metadata_fields = {
+                "estimate_type": "playtime_estimate_type",
+                "source_url": "playtime_source_url",
+                "confidence": "playtime_confidence",
+                "last_verified": "playtime_last_verified",
+            }
+            for source_field, target_field in metadata_fields.items():
+                value = playtime.get(source_field)
+                if value not in (None, ""):
+                    if not isinstance(value, str) or len(value) > 2000:
+                        raise RuntimeError(f"{source_field} for {pid} must be short text.")
+                    data[target_field] = value.strip()
+                    row[target_field] = value.strip()
+
+            main = data.get("main_story_hours")
+            complete = data.get("completionist_hours")
+            if main is not None and complete is not None:
+                low, high = sorted((main, complete))
+                label = f"{low:g}-{high:g} Hours"
+            elif main is not None:
+                label = f"{main:g} Hours"
+            else:
+                label = data.get("playtime_hours")
+            if label:
+                data["playtime_hours"] = label
+                row["playtime_hours"] = label
+
+        descriptions = raw_entry.get("descriptions", {})
+        if descriptions:
+            if not isinstance(descriptions, dict):
+                raise RuntimeError(f"Descriptions for {pid} must be keyed by language.")
+            localized = data.get("localized_descriptions")
+            if not isinstance(localized, dict):
+                localized = {}
+            for locale, text in descriptions.items():
+                locale = str(locale).lower().strip()
+                if locale not in MANUAL_LOCALES:
+                    raise RuntimeError(f"Unsupported description locale {locale!r} for {pid}.")
+                if not isinstance(text, str) or len(text) > 20000:
+                    raise RuntimeError(f"Description for {pid}/{locale} must be text up to 20000 chars.")
+                if text.strip():
+                    localized[locale] = text.strip()
+            data["localized_descriptions"] = localized
+            row["localized_descriptions"] = copy.deepcopy(localized)
+
+        fields = raw_entry.get("fields", {})
+        if fields:
+            if not isinstance(fields, dict):
+                raise RuntimeError(f"Manual fields for {pid} must be an object.")
+            for field, value in fields.items():
+                expected_type = MANUAL_FIELD_TYPES.get(field)
+                if expected_type is None:
+                    raise RuntimeError(f"Field {field!r} is not editable through manual enrichment.")
+                if not isinstance(value, expected_type):
+                    raise RuntimeError(f"Field {field!r} has an invalid value for {pid}.")
+                if isinstance(value, str) and len(value) > 20000:
+                    raise RuntimeError(f"Field {field!r} is too long for {pid}.")
+                data[field] = copy.deepcopy(value)
+                row[field] = copy.deepcopy(value)
+
+        dlc_items = raw_entry.get("dlc", [])
+        if dlc_items:
+            if not isinstance(dlc_items, list):
+                raise RuntimeError(f"DLC for {pid} must be an array.")
+            links = data.get("dlc")
+            if not isinstance(links, list):
+                links = []
+            seen = {
+                str(item.get("canonical_content_id"))
+                for item in links if isinstance(item, dict)
+            }
+            for item in dlc_items:
+                if not isinstance(item, dict) or not item.get("name"):
+                    raise RuntimeError(f"Each DLC entry for {pid} needs a name.")
+                name = str(item["name"]).strip()
+                slug = str(item.get("slug") or _normal_title(name).replace(" ", "-")).strip("-").lower()
+                if not re.fullmatch(r"[a-z0-9][a-z0-9-]{1,100}", slug):
+                    raise RuntimeError(f"Invalid DLC slug for {pid}: {slug!r}")
+                canonical_id = "manual-dlc:" + slug
+                if canonical_id in seen:
+                    continue
+                dlc_record = {
+                    "canonical_content_id": canonical_id,
+                    "name": name,
+                    "aliases": [name],
+                    "year": item.get("year"),
+                    "entity_type": "dlc",
+                    "is_game": False,
+                    "is_dlc": True,
+                    "base_game_id": pid,
+                    "base_game_name": data.get("name") or raw_entry.get("name"),
+                    "requires_base_game": item.get("requires_base_game"),
+                    "standalone_expansion": bool(item.get("standalone_expansion", False)),
+                    "url": item.get("url") or None,
+                    "availability": {"status": "manual", "is_current": None},
+                    "manual": True,
+                }
+                existing = db.setdefault("dlc", {}).get(canonical_id)
+                if isinstance(existing, dict):
+                    existing.update(copy.deepcopy(dlc_record))
+                else:
+                    db["dlc"][canonical_id] = dlc_record
+                links.append({
+                    "canonical_content_id": canonical_id,
+                    "name": name,
+                    "url": item.get("url") or None,
+                    "requires_base_game": item.get("requires_base_game"),
+                    "standalone_expansion": bool(item.get("standalone_expansion", False)),
+                })
+                seen.add(canonical_id)
+            data["dlc"] = links
+            row["dlc"] = copy.deepcopy(links)
+
+        data["manual_enrichment_updated_at"] = overlay.get("updated_at")
+        row["manual_enrichment_updated_at"] = overlay.get("updated_at")
+        record["data"] = data
+        db.setdefault("manual_records", {})[pid] = copy.deepcopy(raw_entry)
+        db["manual_records"][pid]["updated_at"] = overlay.get("updated_at")
+
+    return {
+        "manual_game_records": len(entries),
+        "manual_dlc_records": sum(
+            len(value.get("dlc") or []) for value in entries.values()
+            if isinstance(value, dict)
+        ),
+    }
+
+
 def merge_local_catalogue(
     fresh_catalog: dict,
     previous_catalog: dict,
