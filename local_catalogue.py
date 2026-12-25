@@ -524,6 +524,20 @@ def merge_local_catalogue(
     records = db.get("games")
     if not isinstance(records, dict):
         raise RuntimeError("Local DB games collection is invalid.")
+
+    # The former overlay has been migrated into the dedicated playtime,
+    # localization and gameplay-metadata sources. Remove its duplicated DB
+    # shadow fields on the next validated sync; the domain loader re-applies
+    # their current values and provenance later in the same pipeline.
+    for record in records.values():
+        if not isinstance(record, dict):
+            continue
+        data = record.get("data")
+        if not isinstance(data, dict):
+            continue
+        data.pop("editorial", None)
+        data.pop("manual_enrichment_updated_at", None)
+
     db["source_policy"] = {
         "microsoft": "product identity, Game Pass membership, official dates, descriptions, artwork, screenshots, trailers, approximate install size and content ratings",
         "local": "dedicated JSON domains own translations and their provenance, playtime and its provenance, game modes/style, community data and editorial notes; Microsoft-owned product facts and media cannot be overridden",
