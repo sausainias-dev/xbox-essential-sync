@@ -109,7 +109,7 @@ Example Game – Game Pass
         with tempfile.TemporaryDirectory() as temp:
             event_path = Path(temp) / "event.json"
             event_path.write_text(json.dumps(self.make_event("someone-else")), encoding="utf-8")
-            with self.assertRaisesRegex(ValueError, "only"):
+            with self.assertRaisesRegex(ValueError, "tik saugyklos savininkas"):
                 PARSER.apply_issue(event_path, Path(temp) / "output.json")
 
     def test_invalid_source_url_is_rejected(self):
