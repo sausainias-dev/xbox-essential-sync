@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""Patch SellAuth Theme CLI for no-delete sync and binary-safe theme uploads.
+"""Patch SellAuth Theme CLI for audited legacy deletions and binary-safe uploads.
 
-The official CLI otherwise uploads changes and then deletes remote files that are
-not present in the local theme directory. A fresh pull should make that deletion
-set empty. This guard makes any incomplete pull a hard stop before mutations.
+The official CLI uploads changed files before deleting removed files. This patch
+allows only the exact, reference-audited legacy asset allowlist, fails on every
+other remote-only file, and replaces the old catalogue manifest before uploading
+its larger shards so SellAuth's transient storage limit is not exceeded.
 """
 from __future__ import annotations
 
@@ -120,7 +121,7 @@ def main() -> None:
     if not args.sync_module.is_file():
         raise SystemExit(f"SellAuth Theme CLI sync module was not found: {args.sync_module}")
     patch_cli(args.sync_module)
-    print("SellAuth Theme CLI no-delete guard and binary-safe upload path are active.")
+    print("SellAuth Theme CLI audited-delete guard, ordered uploads and binary-safe upload path are active.")
 
 
 if __name__ == "__main__":
