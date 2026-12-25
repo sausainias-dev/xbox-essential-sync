@@ -32,6 +32,7 @@ The full ownership and identity contract is in [`data-source-ownership.md`](docs
 - `xbox-essential.json`, Upcoming feeds and the Game Pass DLC feed are generated outputs. They are not database backups and are never used to bootstrap the local database.
 - No duplicate full-catalogue snapshot is created on each sync or deployment. Git commit history is the rollback mechanism.
 - `data/editorial/locales/` contains SellAuth interface translations; these are separate from game-description data.
+- `theme-assets/subli-game-detail-cinematic.css` is the canonical source for the catalogue detail modal, gallery, responsive video player and focus states. The theme preparer copies it into SellAuth `assets/` and versions its URL from the content hash.
 - The old `xbox-catalogue-fallback.json` duplicate was removed after its audit. The audit report remains at `docs/xbox-catalogue-fallback-audit.md`; the original file is recoverable from Git history, not copied into runtime or SellAuth assets.
 - The previous `manual-game-enrichment.json` overlay has been migrated into the separate playtime, metadata and language-specific sources and is no longer part of the sync pipeline.
 
