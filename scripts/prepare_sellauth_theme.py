@@ -137,12 +137,15 @@ def find_js_statement_end(text: str, expression_start: int) -> int:
 
 def patch_core(core_path: Path) -> None:
     text = core_path.read_text(encoding="utf-8")
-    text = replace_one(
-        text,
-        r"const endpoint\s*=\s*'https://raw[.]githubusercontent[.]com/sausainias-dev/xbox-essential-sync/main/xbox-essential[.]json[^']*'\s*;",
-        "const endpoint = new URL('xbox-essential.json', catalogueAssetBase || window.location.href).href;",
-        "Xbox catalogue endpoint",
-    )
+    endpoint_pattern = r"const endpoint\s*=\s*['\"]https://raw[.]githubusercontent[.]com/sausainias-dev/xbox-essential-sync/main/xbox-essential[.]json[^'\"]*['\"]\s*;"
+    endpoint_replacement = "const endpoint = new URL('xbox-essential.json', catalogueAssetBase || window.location.href).href;"
+    text, endpoint_count = re.subn(endpoint_pattern, endpoint_replacement, text, count=1)
+    if endpoint_count == 0:
+        # A previously published/local-first theme is already valid. If it
+        # declares an endpoint, require it to point at the local catalogue.
+        endpoint_declaration = re.search(r"(?m)^\s*(?:const|let|var)\s+endpoint\s*=", text)
+        if endpoint_declaration and "xbox-essential.json" not in text[endpoint_declaration.start():endpoint_declaration.start() + 1200]:
+            raise RuntimeError("SellAuth catalogue core has an unknown endpoint; refusing to publish.")
 
     # Some SellAuth theme revisions do not contain the historical dates loader.
     # If it exists, replace the whole initializer. If a standalone obsolete URL
@@ -188,7 +191,11 @@ def patch_upcoming(path: Path) -> None:
         "    ? new URL('upcoming-game-pass-games.json', currentUpcomingScript.src).href\n"
         "    : new URL('/assets/upcoming-game-pass-games.json', window.location.origin).href;"
     )
-    text = replace_one(text, pattern, replacement, f"upcoming feed endpoint in {path.name}")
+    text, count = re.subn(pattern, replacement, text, count=1)
+    if count == 0:
+        endpoint_declaration = re.search(r"(?m)^\s*const endpoint\s*=", text)
+        if endpoint_declaration and "upcoming-game-pass-games.json" not in text[endpoint_declaration.start():endpoint_declaration.start() + 1600]:
+            raise RuntimeError(f"Unknown Upcoming feed endpoint in {path.name}; refusing to publish.")
     if "raw.githubusercontent.com/sausainias-dev/xbox-essential-sync/main/upcoming-game-pass-games.json" in text:
         raise RuntimeError(f"External GitHub upcoming feed remains in {path.name}.")
     path.write_text(text, encoding="utf-8")
@@ -196,9 +203,13 @@ def patch_upcoming(path: Path) -> None:
 
 def patch_custom_js(path: Path) -> None:
     text = path.read_text(encoding="utf-8")
-    pattern = r"const endpoint\s*=\s*'https://raw[.]githubusercontent[.]com/sausainias-dev/xbox-essential-sync/main/xbox-essential[.]json[^']*'\s*;"
+    pattern = r"const endpoint\s*=\s*['\"]https://raw[.]githubusercontent[.]com/sausainias-dev/xbox-essential-sync/main/xbox-essential[.]json[^'\"]*['\"]\s*;"
     replacement = "const endpoint = new URL('xbox-essential.json', window.subliAssetBase || window.location.href).href;"
-    text = replace_one(text, pattern, replacement, "custom.js catalogue refresh endpoint")
+    text, count = re.subn(pattern, replacement, text, count=1)
+    if count == 0:
+        endpoint_declaration = re.search(r"(?m)^\s*(?:const|let|var)\s+endpoint\s*=", text)
+        if endpoint_declaration and "xbox-essential.json" not in text[endpoint_declaration.start():endpoint_declaration.start() + 1200]:
+            raise RuntimeError("SellAuth custom.js has an unknown catalogue endpoint; refusing to publish.")
     if "raw.githubusercontent.com/sausainias-dev/xbox-essential-sync/main/xbox-essential.json" in text:
         raise RuntimeError("External GitHub catalogue refresh URL remains in custom.js.")
     path.write_text(text, encoding="utf-8")
