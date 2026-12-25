@@ -46,12 +46,6 @@ MICROSOFT_FIELDS = {
 # Microsoft is authoritative for every field in MICROSOFT_FIELDS, including
 # empty media and rating values. An API omission clears stale cached facts.
 
-DATE_MAP_FIELDS = {
-    "plan_added_dates", "leaving_dates",
-    "plan_added_date_sources", "plan_added_date_precision",
-    "plan_added_date_platforms",
-}
-
 LOCAL_ENRICHMENT_FIELDS = {
     "localized_descriptions", "localized_description_sources", "locales",
     "playtime_category", "playtime_hours", "playtime",
@@ -220,24 +214,14 @@ def _find_legacy_match(game: dict, records: dict, used: set[str]) -> str | None:
     return matches[0] if len(matches) == 1 else None
 
 
-def _merge_date_map(old: object, fresh: object) -> dict:
-    result = copy.deepcopy(old) if isinstance(old, dict) else {}
-    if isinstance(fresh, dict):
-        result.update(copy.deepcopy(fresh))
-    return result
-
-
 def _merge_game_data(old_data: dict, fresh: dict) -> dict:
-    """Refresh all Microsoft-owned fields, even when the upstream value is empty."""
+    """Replace Microsoft-owned values exactly, including empty values and maps."""
     merged = copy.deepcopy(old_data)
     for field in MICROSOFT_FIELDS:
-        if field not in fresh:
-            continue
-        value = fresh[field]
-        if field in DATE_MAP_FIELDS:
-            merged[field] = _merge_date_map(merged.get(field), value)
-        else:
-            merged[field] = copy.deepcopy(value)
+        if field in fresh:
+            # Microsoft is the only owner of these fields. Merging dictionaries
+            # here would retain stale membership dates or artwork provenance.
+            merged[field] = copy.deepcopy(fresh[field])
 
     pid = product_id_from_game(fresh) or product_id_from_game(merged)
     if pid:
