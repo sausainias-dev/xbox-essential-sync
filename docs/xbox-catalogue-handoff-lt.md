@@ -1,6 +1,6 @@
 # Xbox katalogo techninis perdavimas (LT)
 
-Šis dokumentas skirtas tęsti darbą kitame pokalbyje. Pagrindinis kodas: `sausainias-dev/xbox-essential-sync`, PR #14, šaka `feat/microsoft-details-dlc-gamepass`.
+Šis dokumentas skirtas tęsti darbą. Pagrindinis kodas: `sausainias-dev/xbox-essential-sync`. PR #14 sujungtas į `main` squash commit'u `522eac71d82cb66c377291da47985e20acda11a4`. Šaka `feat/microsoft-details-dlc-gamepass` yra sujungta.
 
 ## Trumpa architektūra
 
@@ -69,17 +69,17 @@ SellAuth theme 257033      -> naršyklė skaito publikuotus assetus
 - PR #14: https://github.com/sausainias-dev/xbox-essential-sync/pull/14
 - Šaka: `feat/microsoft-details-dlc-gamepass`
 - SellAuth shop ID: `197741`; aktyvios temos ID: `257033`.
-- CI #238 sėkmingai patvirtino dabartinį kortelių ir filtrų pakeitimą: unit testai, Microsoft sinchronizavimas ir validacija, laikinos temos paruošimas, desktop + 390×844 mobile E2E. Testas patikrino 8 filtrų grupes, kad nebūtų dubliuojamų platformos / trukmės select'ų, „33 Immortals“ nuotraukų ir video peržiūrą kortelėje, dydį 3.8 GB, reitingą ESRB Teen · 13+, modalą su 10 galerijos vaizdų ir vienu video; mobilioji touch seka praėjo.
-- CI #238 run ID: `51817265634`; tikrintas SHA: `7c7e0b621146257cd5549991ccbf07f24767368d`. Naujesni README / docs atnaujinimai po šio run neturėtų keisti vykdymo kodo, tačiau prieš merge vis tiek patikrinti dabartinį PR head ir jo paties CI būseną.
-- PR dar nesujungtas; gyva SellAuth tema dar nepakeista. E2E vykdomas laikinoje atsisiųstoje kopijoje, ne gyvoje temoje.
+- CI #243 sėkmingai patvirtino galutinį PR head: unit testai, Microsoft sinchronizavimas ir validacija, temos paruošimas, desktop + 390×844 mobile E2E. Testas patikrino 8 filtrų grupes, vieningą platformos / trukmės filtravimą, „33 Immortals“ kortelės screenshot ir video peržiūrą, dydį 3.8 GB, reitingą ESRB Teen · 13+, modalą su 10 galerijos vaizdų ir vienu video; mobilioji touch seka praėjo.
+- CI #243 run ID: `51818095690`; tikrintas SHA: `a9e31e132a1366287b3ae810eede8a462a566ba2`.
+- PR #14 sujungtas. `main` merge commit: `522eac71d82cb66c377291da47985e20acda11a4`. Produkcinė SellAuth tema dar nepakeista; CI tikrino laikiną parsisiųstą temos kopiją.
 - Prieš merge: palyginti PR su naujausiu `main` (šaka buvo vienu commit'u atsilikusi), patikrinti paskutinio CI sėkmę, PR diff ir workflow.
-- Po merge: paleisti GitHub Actions workflow **Subli.one local Xbox catalogue sync and SellAuth publish** ant `main`, sąmoningai nustatant `publish_sellauth=true`. Prieš tai workflow turi parsisiųsti esamą temą 257033; po push patikrinti, kad temos ID liko tas pats, push patvirtintas ir deleted files = 0.
-- Jei nėra aiškaus publish patvirtinimo arba trūksta SellAuth API credentials, sustoti — jokio deploy.
+- **Liko deploy:** GitHub → Actions → workflow **Subli.one local Xbox catalogue sync and SellAuth publish** → Run workflow → branch `main` → nustatyti `publish_sellauth=true`. Workflow iš naujo parsisiunčia esamą temą 257033, paruošia assetus ir tik tada publikuoja. Patikrinti, kad push patvirtintas ir deleted files = 0.
+- Šiame pokalbyje PR sujungtas, tačiau GitHub Actions `workflow_dispatch` paleidimo įrankis neprieinamas, todėl gyvo deploy automatiškai paleisti negalėjau. Deploy nėra atliktas.
+- Jei workflow neranda `SELLAUTH_API_KEY` ar push nepatvirtina `Deleted: 0`, sustoti ir netęsti jokio alternatyvaus trynimo / perrašymo.
 
 ## Kito darbo pradžios seka
 
 1. Perskaityti šį failą, `README.md`, `docs/data-source-ownership.md` ir `docs/xbox-catalogue-fallback-audit.md`.
-2. Gauti dabartinį PR #14 head SHA ir naujausio CI run būseną; nesiremti senais SHA.
-3. Patikrinti, ar `main` nepasistūmėjo; jei reikia, saugiai atnaujinti PR šaką ir pakartoti CI.
-4. Peržiūrėti visą PR diff, sujungti tik kai paskutinis CI žalias.
-5. Tik po merge ir aiškaus leidimo atlikti SellAuth deploy į temą 257033.
+2. Patikrinti dabartinį `main` commit ir GitHub Actions publish workflow.
+3. Paleisti manual workflow su `publish_sellauth=true` į esamą temą 257033.
+4. Patikrinti publikuoto feed'o / assetų būseną ir `Deleted: 0` patvirtinimą.
