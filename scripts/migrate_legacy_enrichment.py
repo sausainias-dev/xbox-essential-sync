@@ -36,6 +36,17 @@ LEGACY_META_PLAYTIME_FIELDS = PLAYTIME_FIELDS | {
     "estimated_playtime_max_hours", "main_story_hours_display",
     "early_access_initial_content_hours",
 }
+MICROSOFT_OWNED_METADATA_FIELDS = {
+    "url", "plans", "plan_added_dates", "plan_added_date_years",
+    "plan_added_date_precision", "plan_added_date_sources", "plan_added_date_notes",
+    "plan_added_date_force", "description", "description_en", "release_date",
+    "release_date_precision", "release_date_note", "release_date_region",
+    "original_release_year", "developer", "publisher", "genres", "platforms",
+    "cover_url", "new_plans", "new_plan_order", "leaving_plans", "leaving_dates",
+    "leaving", "essential", "pc_game_pass", "premium", "ultimate", "ea_play",
+    "ubisoft_classics", "new", "platform_re_release_date", "platform_release_year",
+    "platform_re_release_note", "year_force",
+}
 
 
 def _json(path: Path, default):
@@ -323,11 +334,12 @@ def migrate(root: Path = ROOT) -> dict:
             if _nonempty(dlc.get("base_game_product_id")) and not _nonempty(record.get("base_game_product_id")):
                 record["base_game_product_id"] = str(dlc["base_game_product_id"]).upper()
 
-    # Strip legacy playtime values from the broad metadata file only after
-    # they have been safely merged into the dedicated playtime file.
+    # Strip legacy playtime and Microsoft-owned facts from the broad metadata
+    # file only after the values are preserved in their correct domain or Git
+    # history. Keep name/year/product_id solely as migration/matching keys.
     for row in metadata_rows:
         if isinstance(row, dict):
-            for field in LEGACY_META_PLAYTIME_FIELDS:
+            for field in LEGACY_META_PLAYTIME_FIELDS | MICROSOFT_OWNED_METADATA_FIELDS:
                 row.pop(field, None)
 
     metadata["updated_at"] = datetime.now(timezone.utc).date().isoformat()
