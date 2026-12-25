@@ -268,7 +268,58 @@ def patch_core(core_path: Path) -> None:
     delivery_anchor = "  const catalogueDeliveryEndpoints = ["
     loader_marker = "SUBLI_CATALOGUE_CHUNK_LOADER_V1"
     if delivery_anchor in text or loader_marker in text:
-        loader = String.raw
+        loader = r"""  /* SUBLI_CATALOGUE_CHUNK_LOADER_V1 */
+  async function requestCataloguePayload(url, options = {}, timeoutMs = 15000) {
+    const payload = await requestJson(url, options, timeoutMs);
+    const descriptors = payload && payload.catalogue_chunks;
+    if (!Array.isArray(descriptors) || !descriptors.length) return payload;
+    const groups = await Promise.all(descriptors.map(async (descriptor, index) => {
+      if (!descriptor || typeof descriptor.file !== 'string' ||
+          !/^xbox-catalogue-shard-\d+\.json$/.test(descriptor.file)) {
+        throw new Error('Invalid Microsoft catalogue shard descriptor');
+      }
+      const chunkUrl = new URL(descriptor.file, url);
+      if (descriptor.sha256) chunkUrl.searchParams.set('v', String(descriptor.sha256).slice(0, 16));
+      const chunk = await requestJson(chunkUrl.href, options, timeoutMs);
+      if (!chunk || !Array.isArray(chunk.games) || chunk.games.length !== Number(descriptor.game_count)) {
+        throw new Error('Microsoft catalogue shard ' + (index + 1) + ' failed validation');
+      }
+      return chunk.games;
+    }));
+    const games = groups.flat();
+    if (games.length !== Number(payload.catalogue_chunk_game_count)) {
+      throw new Error('Microsoft catalogue shards do not match the manifest game count');
+    }
+    const complete = { ...payload, games };
+    delete complete.catalogue_chunks;
+    delete complete.catalogue_chunk_game_count;
+    delete complete.catalogue_payload_sha256;
+    delete complete.catalogue_asset_schema;
+    return complete;
+  }
+
+"""
+        if loader_marker not in text:
+            if text.count(delivery_anchor) != 1:
+                raise RuntimeError("Could not safely locate catalogue delivery endpoints for shard loader.")
+            text = text.replace(delivery_anchor, loader + delivery_anchor, 1)
+        if text.count("await requestCataloguePayload(delivery.url, {") == 0:
+            text, replaced = re.subn(
+                r"await requestJson\(delivery\.url,\s*\{",
+                "await requestCataloguePayload(delivery.url, {",
+                text,
+            )
+            if replaced != 2:
+                raise RuntimeError("Expected both catalogue delivery paths to use the shard-aware loader.")
+        if text.count("await requestCataloguePayload(delivery.url, {") != 2:
+            raise RuntimeError("Both catalogue delivery paths must use the shard-aware loader.")
+        text = text.replace(
+            "'microsoft-xbox-game-pass-v1'",
+            "'microsoft-xbox-game-pass-v2'",
+        )
+
+    core_path.write_text(text, encoding="utf-8")
+
 
 def patch_upcoming(path: Path) -> None:
     text = path.read_text(encoding="utf-8")
@@ -306,7 +357,59 @@ def patch_custom_js(path: Path) -> None:
     check_key = "  const CHECK_KEY = 'subli-microsoft-catalogue-last-check-v1';"
     loader_marker = "SUBLI_CATALOGUE_CHUNK_REFRESH_V1"
     if check_key in text or loader_marker in text:
-        loader = String.raw
+        loader = r"""  /* SUBLI_CATALOGUE_CHUNK_REFRESH_V1 */
+  async function subliFetchCataloguePayload(url, options, timeoutMs) {
+    const payload = await subliFetchJsonWithTimeout(url, options, timeoutMs);
+    const descriptors = payload && payload.catalogue_chunks;
+    if (!Array.isArray(descriptors) || !descriptors.length) return payload;
+    const groups = await Promise.all(descriptors.map(async (descriptor, index) => {
+      if (!descriptor || typeof descriptor.file !== 'string' ||
+          !/^xbox-catalogue-shard-\d+\.json$/.test(descriptor.file)) {
+        throw new Error('Invalid Microsoft catalogue shard descriptor');
+      }
+      const chunkUrl = new URL(descriptor.file, url);
+      if (descriptor.sha256) chunkUrl.searchParams.set('v', String(descriptor.sha256).slice(0, 16));
+      const chunk = await subliFetchJsonWithTimeout(chunkUrl.href, options, timeoutMs);
+      if (!chunk || !Array.isArray(chunk.games) || chunk.games.length !== Number(descriptor.game_count)) {
+        throw new Error('Microsoft catalogue shard ' + (index + 1) + ' failed validation');
+      }
+      return chunk.games;
+    }));
+    const games = groups.flat();
+    if (games.length !== Number(payload.catalogue_chunk_game_count)) {
+      throw new Error('Microsoft catalogue shards do not match the manifest game count');
+    }
+    const complete = { ...payload, games };
+    delete complete.catalogue_chunks;
+    delete complete.catalogue_chunk_game_count;
+    delete complete.catalogue_payload_sha256;
+    delete complete.catalogue_asset_schema;
+    return complete;
+  }
+
+"""
+        if loader_marker not in text:
+            if check_key not in text:
+                raise RuntimeError("Could not safely locate the catalogue auto-refresh loader.")
+            text = text.replace(
+                check_key,
+                loader + "  const CHECK_KEY = 'subli-microsoft-catalogue-last-check-v2';",
+                1,
+            )
+        else:
+            text = text.replace(check_key, "  const CHECK_KEY = 'subli-microsoft-catalogue-last-check-v2';")
+        if text.count("await subliFetchCataloguePayload(delivery, {") == 0:
+            text, replaced = re.subn(
+                r"await subliFetchJsonWithTimeout\(delivery,\s*\{",
+                "await subliFetchCataloguePayload(delivery, {",
+                text,
+            )
+            if replaced != 1:
+                raise RuntimeError("Could not switch the catalogue auto-refresh to the shard-aware loader.")
+        if text.count("await subliFetchCataloguePayload(delivery, {") != 1:
+            raise RuntimeError("The catalogue auto-refresh must use the shard-aware loader.")
+    path.write_text(text, encoding="utf-8")
+
 
 def patch_theme_templates(theme_dir: Path) -> None:
     for path in theme_dir.rglob("*.njk"):
