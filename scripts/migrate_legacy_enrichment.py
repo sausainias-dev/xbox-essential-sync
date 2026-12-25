@@ -142,7 +142,12 @@ def migrate(root: Path = ROOT) -> dict:
                 "The legacy overlay changed after its one-time migration. "
                 "It is frozen; edit the specialized domain files instead."
             )
-        return {"status": "already migrated", "migrated_games": manifest.get("migrated_games", 0)}
+        return {
+            "status": "already migrated",
+            "migrated_games": manifest.get("migrated_games", 0),
+            "source_sha256": source_hash,
+            "counts": manifest.get("counts", {}),
+        }
 
     overlay = _json(overlay_path, {})
     entries = overlay.get("games") if isinstance(overlay, dict) else None
