@@ -1,6 +1,13 @@
 """Patch a pulled SellAuth theme with advanced Game Pass filters and Microsoft media."""
 from __future__ import annotations
 from pathlib import Path
+import sys
+
+SCRIPTS_DIR = Path(__file__).resolve().parent
+if str(SCRIPTS_DIR) not in sys.path:
+    sys.path.insert(0, str(SCRIPTS_DIR))
+
+from catalogue_runtime_cleanup import clean_catalogue_runtime, clean_catalogue_styles
 
 
 def one(text: str, old: str, new: str, label: str) -> str:
@@ -101,7 +108,7 @@ def strip_legacy_cover_sources(source: str) -> str:
 def patch_core(source: str) -> str:
     marker = "SUBLI_MICROSOFT_FILTERS_GALLERY_V1"
     if marker in source:
-        return strip_legacy_cover_sources(source)
+        return clean_catalogue_runtime(strip_legacy_cover_sources(source))
     s = source
     s = one(s,
         "  let games = [];\n  let planGames = [];\n  let uniquePlanGames = [];",
@@ -667,7 +674,7 @@ def patch_core(source: str) -> str:
         raise RuntimeError("Expected card/miniCard year anchors to occur exactly twice.")
     s = s.replace(year_description, year_description_replacement)
 
-    return strip_legacy_cover_sources(s)
+    return clean_catalogue_runtime(strip_legacy_cover_sources(s))
 
 
 def patch_styles(css: str) -> str:
@@ -813,7 +820,7 @@ def patch_styles(css: str) -> str:
 """
         css = css.rstrip() + "\n" + cover_improvements + "\n"
 
-    return css
+    return clean_catalogue_styles(css)
 
 
 def patch_catalogue_theme(theme_dir: Path) -> None:
