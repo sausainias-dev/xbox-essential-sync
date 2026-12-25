@@ -14,7 +14,7 @@ from catalogue_helpers import PLAN_ORDER, render_upcoming_html
 from microsoft_catalog import MicrosoftCatalog
 from microsoft_compat import (
     build_added_dates_index, build_catalog, build_upcoming_feed, title_key,
-    _content_rating, _image, _screenshots, _size_bytes, _trailers,
+    _all_images, _content_rating, _image, _screenshots, _size_bytes, _trailers,
 )
 from local_catalogue import (
     apply_manual_enrichment,
@@ -195,7 +195,7 @@ def validate_microsoft_field_flow(snapshot: dict, catalogue: dict, local_db: dic
             "cover_url": _image(product, "Image_Poster", "Image_Tile"),
             "image_hero_url": _image(product, "Image_Hero"),
             "image_titled_hero_url": _image(product, "Image_TitledHero"),
-            "images": game.get("images", []),
+            "images": _all_images(product),
             "screenshot_urls": _screenshots(product),
             "trailers": _trailers(product),
             "approximate_size_bytes": _size_bytes(product),
