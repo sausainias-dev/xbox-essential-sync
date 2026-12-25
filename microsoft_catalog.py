@@ -706,7 +706,7 @@ class MicrosoftCatalog:
                 if values:
                     product[field] = values
 
-            for field in ("Screenshots", "Trailers", "Videos"):
+            for field in ("Screenshots", "Trailers"):
                 values = []
                 for source in (remote[product_id], mobile_product):
                     candidate = source.get(field)
@@ -716,6 +716,21 @@ class MicrosoftCatalog:
                                 values.append(item)
                 if values:
                     product[field] = values
+
+            videos = []
+            for source in (remote[product_id], mobile_product):
+                candidate = source.get("Videos")
+                if isinstance(candidate, list):
+                    for item in candidate:
+                        if isinstance(item, dict) and item not in videos:
+                            videos.append(item)
+            if product_id in display_videos:
+                for item in display_videos[product_id]:
+                    if item not in videos:
+                        videos.append(item)
+                product["Videos"] = videos
+            elif videos:
+                product["Videos"] = videos
 
             # Preserve the raw mobile response for auditability and future schema additions.
             product["_MobileDetailsForConsole"] = mobile_product
