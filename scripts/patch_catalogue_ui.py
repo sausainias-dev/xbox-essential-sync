@@ -109,13 +109,17 @@ def patch_core(source: str) -> str:
         "filter state")
 
     helper = r"""  /* SUBLI_MICROSOFT_FILTERS_GALLERY_V1 */
-  const facetLocale = isLithuanianUltimate || catalogPageLocale === 'lt' ? 'lt' : (['de','fr','es'].includes(catalogPageLocale) ? catalogPageLocale : 'en');
+  const facetLocale = isLithuanianUltimate || catalogPageLocale === 'lt' ? 'lt' : (['de','fr','es','it','nl','pl','pt'].includes(catalogPageLocale) ? catalogPageLocale : 'en');
   const facetText = {
-    lt:{plans:'Game Pass planas',years:'Išleidimo metai',platforms:'Platformos',genres:'Žanrai',modes:'Žaidimo režimai',playtime:'Įveikimo trukmė',sizes:'Žaidimo dydis',ratings:'Amžiaus reitingas',customize:'Rodyti / slėpti filtrus',clear:'Išvalyti pasirinkimus',unknown:'Nenurodyta'},
-    en:{plans:'Game Pass plan',years:'Release year',platforms:'Platforms',genres:'Genres',modes:'Game modes',playtime:'Playtime',sizes:'Install size',ratings:'Age rating',customize:'Show / hide filters',clear:'Clear selections',unknown:'Not specified'},
-    de:{plans:'Game-Pass-Tarif',years:'Erscheinungsjahr',platforms:'Plattformen',genres:'Genres',modes:'Spielmodi',playtime:'Spielzeit',sizes:'Installationsgröße',ratings:'Altersfreigabe',customize:'Filter anzeigen / ausblenden',clear:'Auswahl zurücksetzen',unknown:'Nicht angegeben'},
-    fr:{plans:'Offre Game Pass',years:'Année de sortie',platforms:'Plateformes',genres:'Genres',modes:'Modes de jeu',playtime:'Durée de jeu',sizes:'Taille d’installation',ratings:'Classification',customize:'Afficher / masquer les filtres',clear:'Effacer la sélection',unknown:'Non renseigné'},
-    es:{plans:'Plan de Game Pass',years:'Año de lanzamiento',platforms:'Plataformas',genres:'Géneros',modes:'Modos de juego',playtime:'Duración',sizes:'Tamaño de instalación',ratings:'Clasificación por edad',customize:'Mostrar / ocultar filtros',clear:'Borrar selección',unknown:'Sin especificar'}
+    lt:{plans:'Game Pass planas',years:'Išleidimo metai',platforms:'Platformos',genres:'Žanrai',modes:'Žaidimo režimai',playtime:'Įveikimo trukmė',sizes:'Žaidimo dydis',ratings:'Amžiaus reitingas',customize:'Rodyti / slėpti filtrus',clear:'Išvalyti pasirinkimus',unknown:'Nenurodyta',galleryOpen:'Atidaryti galerijos vaizdą'},
+    en:{plans:'Game Pass plan',years:'Release year',platforms:'Platforms',genres:'Genres',modes:'Game modes',playtime:'Playtime',sizes:'Install size',ratings:'Age rating',customize:'Show / hide filters',clear:'Clear selections',unknown:'Not specified',galleryOpen:'Open gallery image'},
+    de:{plans:'Game-Pass-Tarif',years:'Erscheinungsjahr',platforms:'Plattformen',genres:'Genres',modes:'Spielmodi',playtime:'Spielzeit',sizes:'Installationsgröße',ratings:'Altersfreigabe',customize:'Filter anzeigen / ausblenden',clear:'Auswahl zurücksetzen',unknown:'Nicht angegeben',galleryOpen:'Galeriebild öffnen'},
+    fr:{plans:'Offre Game Pass',years:'Année de sortie',platforms:'Plateformes',genres:'Genres',modes:'Modes de jeu',playtime:'Durée de jeu',sizes:'Taille d’installation',ratings:'Classification',customize:'Afficher / masquer les filtres',clear:'Effacer la sélection',unknown:'Non renseigné',galleryOpen:'Ouvrir la photo de la galerie'},
+    es:{plans:'Plan de Game Pass',years:'Año de lanzamiento',platforms:'Plataformas',genres:'Géneros',modes:'Modos de juego',playtime:'Duración',sizes:'Tamaño de instalación',ratings:'Clasificación por edad',customize:'Mostrar / ocultar filtros',clear:'Borrar selección',unknown:'Sin especificar',galleryOpen:'Abrir imagen de la galería'},
+    it:{plans:'Piano Game Pass',years:'Anno di uscita',platforms:'Piattaforme',genres:'Generi',modes:'Modalità di gioco',playtime:'Durata di gioco',sizes:'Dimensione di installazione',ratings:'Classificazione per età',customize:'Mostra / nascondi filtri',clear:'Azzera filtri',unknown:'Non specificato',galleryOpen:'Apri immagine della galleria'},,
+    nl:{plans:'Game Pass-abonnement',years:'Uitgavejaar',platforms:'Platforms',genres:'Genres',modes:'Spelmodi',playtime:'Speelduur',sizes:'Installatiegrootte',ratings:'Leeftijdsclassificatie',customize:'Filters tonen / verbergen',clear:'Filters wissen',unknown:'Niet vermeld',galleryOpen:'Galerijafbeelding openen'},,
+    pl:{plans:'Plan Game Pass',years:'Rok wydania',platforms:'Platformy',genres:'Gatunki',modes:'Tryby gry',playtime:'Czas gry',sizes:'Rozmiar instalacji',ratings:'Klasyfikacja wiekowa',customize:'Pokaż / ukryj filtry',clear:'Wyczyść filtry',unknown:'Nie podano',galleryOpen:'Otwórz obraz z galerii'},,
+    pt:{plans:'Plano Game Pass',years:'Ano de lançamento',platforms:'Plataformas',genres:'Géneros',modes:'Modos de jogo',playtime:'Duração',sizes:'Tamanho da instalação',ratings:'Classificação etária',customize:'Mostrar / ocultar filtros',clear:'Limpar filtros',unknown:'Não indicado',galleryOpen:'Abrir imagem da galeria'}
   };
   const facetCopy = facetText[facetLocale] || facetText.en;
   const facetToken = value => fold(String(value || '').replace(/[™®©]/g, '')).replace(/[^a-z0-9]+/g, ' ').trim().replace(/\s+/g, ' ');
@@ -355,7 +359,7 @@ def patch_core(source: str) -> str:
     const galleryItems = images.slice(0,10);
     const gallery = galleryItems.length
       ? '<section class="sa-xbox-media-gallery"><div class="sa-xbox-media-gallery-grid">' + galleryItems.map((item,index) =>
-          '<button type="button" class="sa-xbox-media-gallery-item" data-xbox-gallery-open="' + index + '" aria-label="' + esc((facetLocale === 'lt' ? 'Atidaryti galerijos vaizdą ' : 'Open gallery image ') + (index + 1)) + '"><img loading="lazy" src="' + esc(item.url) + '" alt="' + esc(item.label) + '"></button>'
+          '<button type="button" class="sa-xbox-media-gallery-item" data-xbox-gallery-open="' + index + '" aria-label="' + esc(facetCopy.galleryOpen + ' ' + (index + 1)) + '"><img loading="lazy" src="' + esc(item.url) + '" alt="' + esc(item.label) + '"></button>'
         ).join('') + '</div><div class="sa-xbox-gallery-lightbox" data-xbox-gallery-lightbox hidden aria-hidden="true" role="dialog" aria-modal="true" aria-label="' + esc(game.name || 'Game gallery') + '"><button type="button" data-xbox-gallery-close class="sa-xbox-gallery-lightbox-close" aria-label="Close">×</button><button type="button" data-xbox-gallery-prev class="sa-xbox-gallery-lightbox-nav" aria-label="Previous">‹</button><figure><img data-xbox-gallery-lightbox-image alt=""><figcaption data-xbox-gallery-lightbox-caption></figcaption></figure><button type="button" data-xbox-gallery-next class="sa-xbox-gallery-lightbox-nav" aria-label="Next">›</button></div></section>'
       : '';
     const trailers = Array.isArray(game.trailers) ? game.trailers : [];
@@ -574,7 +578,11 @@ def patch_core(source: str) -> str:
       en:{photos:'Photos',video:'Video'},
       de:{photos:'Bilder',video:'Video'},
       fr:{photos:'Photos',video:'Vidéo'},
-      es:{photos:'Fotos',video:'Vídeo'}
+      es:{photos:'Fotos',video:'Vídeo'},
+      it:{photos:'Foto',video:'Video'},
+      nl:{photos:'Afbeeldingen',video:'Video'},
+      pl:{photos:'Zdjęcia',video:'Wideo'},
+      pt:{photos:'Fotografias',video:'Vídeo'}
     }[facetLocale] || {photos:'Photos',video:'Video'};
     const photos = [], seen = new Set([gameCoverUrl(game)]);
     const addPhoto = value => {
@@ -623,7 +631,11 @@ def patch_core(source: str) -> str:
       en:{size:'Size',age:'Age'},
       de:{size:'Größe',age:'Alter'},
       fr:{size:'Taille',age:'Âge'},
-      es:{size:'Tamaño',age:'Edad'}
+      es:{size:'Tamaño',age:'Edad'},
+      it:{size:'Dimensione',age:'Età'},
+      nl:{size:'Grootte',age:'Leeftijd'},
+      pl:{size:'Rozmiar',age:'Wiek'},
+      pt:{size:'Tamanho',age:'Idade'}
     }[facetLocale] || {size:'Size',age:'Age'};
     if (!size && !ratingValue) return '';
     return '<div class="sa-xbox-card-facts" data-xbox-card-facts>' +
