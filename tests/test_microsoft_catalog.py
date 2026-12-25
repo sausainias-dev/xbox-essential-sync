@@ -204,11 +204,21 @@ class MicrosoftCatalogTests(unittest.TestCase):
             "ProductTitle": "Unlisted Expansion",
             "ProductType": "Durable",
         }
+        ea_only_durable = {
+            "ProductTitle": "EA Play Extra",
+            "ProductType": "Durable",
+        }
+        ubisoft_only_durable = {
+            "ProductTitle": "Ubisoft Classics Extra",
+            "ProductType": "Durable",
+        }
         raw_products = {
             "GAME000001": game,
             "DLC0000001": dlc,
             "APP00000001": application,
             "DLC0000002": non_member_durable,
+            "DLC0000003": ea_only_durable,
+            "DLC0000004": ubisoft_only_durable,
         }
         included, excluded = filter_game_products(raw_products)
         self.assertEqual(set(included), {"GAME000001"})
@@ -218,13 +228,19 @@ class MicrosoftCatalogTests(unittest.TestCase):
                 "DLC0000001": "Durable",
                 "APP00000001": "Application",
                 "DLC0000002": "Durable",
+                "DLC0000003": "Durable",
+                "DLC0000004": "Durable",
             },
         )
 
         rows = build_gamepass_dlc(
             raw_products=raw_products,
             excluded_products=excluded,
-            raw_membership={"DLC0000001": ["ultimate"]},
+            raw_membership={
+                "DLC0000001": ["ultimate"],
+                "DLC0000003": ["ea_play"],
+                "DLC0000004": ["ubisoft_classics"],
+            },
             products={"GAME000001": game},
             product_to_canonical={"GAME000001": "GAME000001"},
             title_id_to_games={},
