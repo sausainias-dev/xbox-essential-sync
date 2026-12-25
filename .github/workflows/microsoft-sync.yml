@@ -126,6 +126,37 @@ jobs:
       - name: Fetch Microsoft facts and merge into persistent local database
         run: python microsoft_sync.py
 
+      - name: Diagnose Microsoft trailer payload shape (PR only)
+        if: github.event_name == 'pull_request'
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          payload = json.loads(Path("xbox-essential.json").read_text(encoding="utf-8"))
+          games = payload.get("games", [])
+          samples = []
+          for game in games:
+              raw = game.get("microsoft_trailers_raw")
+              if raw in (None, "", [], {}):
+                  continue
+              if isinstance(raw, dict):
+                  shape = {"type":"object","keys":list(raw.keys())[:30]}
+                  for key, value in raw.items():
+                      if isinstance(value, list) and value:
+                          shape["first_list_key"] = key
+                          shape["first_item_type"] = type(value[0]).__name__
+                          shape["first_item"] = value[0]
+                          break
+              elif isinstance(raw, list):
+                  shape = {"type":"array","length":len(raw),"first_item_type":type(raw[0]).__name__ if raw else None,"first_item":raw[0] if raw else None}
+              else:
+                  shape = {"type":type(raw).__name__,"value":str(raw)[:1200]}
+              samples.append({"product_id":game.get("product_id"),"name":game.get("name"),"shape":shape})
+              if len(samples) >= 4:
+                  break
+          print(json.dumps({"games_with_raw_trailers":sum(bool(game.get("microsoft_trailers_raw")) for game in games),"samples":samples},ensure_ascii=False,indent=2)[:12000])
+          PY
+
       - name: Validate code, local data and synchronization rules
         run: |
           python -m unittest discover -s tests -v
