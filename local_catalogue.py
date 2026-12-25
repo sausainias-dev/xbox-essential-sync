@@ -1230,17 +1230,38 @@ def validate_local_database(db: dict) -> dict:
         if (record.get("availability") or {}).get("is_current"):
             active += 1
 
+    active_dlc = 0
+    active_dlc_ids = set()
     for key, record in dlc.items():
         if not isinstance(record, dict):
             raise RuntimeError(f"Invalid DLC record: {key}")
         if record.get("entity_type", "dlc") != "dlc":
             raise RuntimeError(f"Non-DLC record found in DLC collection: {key}")
+        availability = record.get("availability") or {}
+        if availability.get("is_current") is not True:
+            continue
+        if str(record.get("microsoft_product_type") or "").casefold() != "durable":
+            raise RuntimeError(f"Active DLC is not backed by Microsoft ProductType Durable: {key}")
+        data = record.get("data")
+        if not isinstance(data, dict) or data.get("product_type") != "Durable":
+            raise RuntimeError(f"Active Durable DLC has no matching Microsoft product data: {key}")
+        if record.get("is_game") is not False or record.get("is_dlc") is not True:
+            raise RuntimeError(f"Active Durable DLC has invalid entity flags: {key}")
+        pid = str(record.get("product_id") or product_id_from_game(data)).strip().upper()
+        if not pid or pid in active_dlc_ids:
+            raise RuntimeError(f"Missing or duplicate active Durable product ID: {key}")
+        active_dlc_ids.add(pid)
+        plans = availability.get("plans") or data.get("plans") or []
+        if not plans or not set(plans).issubset({"essential", "pc", "premium", "ultimate"}):
+            raise RuntimeError(f"Active Durable DLC has non-Game-Pass plan membership: {key}")
+        active_dlc += 1
 
     return {
         "game_records": len(games),
         "active_game_records": active,
         "retained_unavailable_records": len(games) - active,
         "dlc_records": len(dlc),
+        "active_dlc_records": active_dlc,
         "non_game_product_records": len(non_game),
         "manual_records": len(db.get("manual_records") or {}),
     }
