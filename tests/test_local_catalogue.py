@@ -460,7 +460,7 @@ class LocalCatalogueTests(unittest.TestCase):
             from local_catalogue import validate_storefront_catalogue
             self.assertEqual(validate_storefront_catalogue(storefront)["storefront_game_count"], 1)
 
-    def test_dlc_is_also_filtered_from_upcoming_feed(self):
+    def test_only_active_microsoft_durable_product_ids_are_filtered_from_upcoming(self):
         previous = self.make_catalogue([self.game("AAAA1111AAAA", "Example Game")])
         fresh = self.make_catalogue([self.game("AAAA1111AAAA", "Example Game")])
         from local_catalogue import filter_dlc_from_upcoming
@@ -469,16 +469,30 @@ class LocalCatalogueTests(unittest.TestCase):
                 fresh, previous, Path(temp) / "catalogue.local.json",
                 "2026-12-25T05:30:00+00:00"
             )
+            db["dlc"]["microsoft-durable:DLC99999"] = {
+                "product_id": "DLC99999",
+                "microsoft_product_ids": ["DLC99999"],
+                "microsoft_product_type": "Durable",
+                "availability": {
+                    "is_current": True,
+                    "plans": ["ultimate"],
+                },
+                "name": "Microsoft Durable Expansion",
+            }
             upcoming = {
-                "count": 2,
+                "count": 3,
                 "games": [
-                    {"name": "Dishonored: Death of the Outsider"},
+                    {"product_id": "DLC99999", "name": "Microsoft Durable Expansion"},
+                    {"product_id": "OTHER99999", "name": "Microsoft Durable Expansion"},
                     {"name": "An Upcoming Game"},
                 ]
             }
             result = filter_dlc_from_upcoming(upcoming, db)
-            self.assertEqual(result["count"], 1)
-            self.assertEqual(result["games"][0]["name"], "An Upcoming Game")
+            self.assertEqual(result["count"], 2)
+            self.assertEqual(
+                [game.get("product_id") for game in result["games"]],
+                ["OTHER99999", None],
+            )
             self.assertEqual(result["local_classification"]["excluded_dlc_count"], 1)
 
     def test_dlc_collection_is_kept_separate_from_game_collection(self):
