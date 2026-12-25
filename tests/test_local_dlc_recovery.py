@@ -114,9 +114,7 @@ class LocalDlcRecoveryTests(unittest.TestCase):
             with zipfile.ZipFile(path, "w") as archive:
                 archive.writestr("assets/xbox-catalogue-local-metadata.json", payload)
                 archive.writestr("manifest.json", json.dumps(manifest))
-            with unittest.mock.patch.object(
-                IMPORTER, "REQUIRED", {"xbox-catalogue-local-metadata.json"}
-            ):
+            with patch.object(IMPORTER, "REQUIRED", {"xbox-catalogue-local-metadata.json"}):
                 recovered = IMPORTER.load_recovery_archive(path)
             self.assertEqual(
                 json.loads(recovered["assets/xbox-catalogue-local-metadata.json"])["games"][0]["name"],
