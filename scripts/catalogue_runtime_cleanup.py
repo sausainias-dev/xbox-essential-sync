@@ -365,7 +365,7 @@ def clean_catalogue_runtime(source: str) -> str:
 
     # Keep gallery image recovery; remove only the retired card-thumbnail branch.
     error_anchor = source.find("  let activeGalleryIndex")
-    error_start = source.find("  root.addEventListener('error', event => {\\n", error_anchor)
+    error_start = source.find("  root.addEventListener('error', event => {\n", error_anchor)
     gallery_error = r'''  /* SUBLI_CATALOGUE_COVER_FALLBACK_RUNTIME_V1 */
   root.addEventListener('error', event => {
     const image = event.target;
@@ -383,7 +383,7 @@ def clean_catalogue_runtime(source: str) -> str:
       const titleNode = owner && owner.querySelector('.sa-xbox-game-title, [data-xbox-modal-title]');
       const title = String(image.alt || (titleNode && titleNode.textContent) || '').trim();
       const initials = title
-        .split(/\\s+/)
+        .split(/\s+/)
         .filter(Boolean)
         .slice(0, 2)
         .map(word => Array.from(word)[0] || '')
@@ -422,14 +422,14 @@ def clean_catalogue_runtime(source: str) -> str:
   }, true);
 '''
     if error_start >= 0:
-        error_end = source.find("  root.addEventListener('click', event => {\\n", error_start)
+        error_end = source.find("  root.addEventListener('click', event => {\n", error_start)
         if error_end < 0:
             raise RuntimeError("Gallery click handler not found after image-error listener.")
         source = source[:error_start] + gallery_error + source[error_end:]
     else:
         if error_anchor < 0:
             raise RuntimeError("Gallery anchor is missing; cannot install resilient cover handling.")
-        click_start = source.find("  root.addEventListener('click', event => {\\n", error_anchor)
+        click_start = source.find("  root.addEventListener('click', event => {\n", error_anchor)
         if click_start < 0:
             raise RuntimeError("Gallery click handler is missing; cannot install resilient cover handling.")
         source = source[:click_start] + gallery_error + source[click_start:]
