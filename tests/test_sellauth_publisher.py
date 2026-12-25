@@ -124,6 +124,33 @@ class SellAuthPublisherTests(unittest.TestCase):
             self.assertNotIn("raw.githubusercontent.com", result)
             self.assertNotIn("sausainias-dev.github.io", result)
 
+    def test_core_without_legacy_dates_initializer_is_supported(self):
+        with tempfile.TemporaryDirectory() as temp:
+            path = Path(temp) / "xbox-catalogue-core.js"
+            path.write_text(
+                "const endpoint = 'https://raw.githubusercontent.com/sausainias-dev/xbox-essential-sync/main/xbox-essential.json?v=old';\n"
+                "function loadCatalogue() { return fetch(endpoint); }\n",
+                encoding="utf-8",
+            )
+            PREPARE.patch_core(path)
+            result = path.read_text(encoding="utf-8")
+            self.assertNotIn("raw.githubusercontent.com", result)
+            self.assertIn("new URL('xbox-essential.json'", result)
+            self.assertNotIn("addedDatesPromise", result)
+
+    def test_core_standalone_external_dates_url_is_redirected(self):
+        with tempfile.TemporaryDirectory() as temp:
+            path = Path(temp) / "xbox-catalogue-core.js"
+            path.write_text(
+                "const endpoint = 'https://raw.githubusercontent.com/sausainias-dev/xbox-essential-sync/main/xbox-essential.json?v=old';\n"
+                "const dateEndpoint = 'https://sausainias-dev.github.io/xbox-essential-sync/xbox-essential-added-dates.json?v=old';\n",
+                encoding="utf-8",
+            )
+            PREPARE.patch_core(path)
+            result = path.read_text(encoding="utf-8")
+            self.assertNotIn("sausainias-dev.github.io", result)
+            self.assertIn("xbox-catalogue-added-dates.json", result)
+
     def test_patch_upcoming_scripts_reads_sibling_sell_auth_asset(self):
         with tempfile.TemporaryDirectory() as temp:
             for name in ("upcoming-game-pass-games.js", "upcoming-game-pass-games-lt.js"):
