@@ -15,6 +15,7 @@ from microsoft_catalog import MicrosoftCatalog
 from microsoft_compat import build_added_dates_index, build_catalog, build_upcoming_feed, title_key
 from local_catalogue import (
     apply_manual_enrichment,
+    build_manual_editorial_outputs,
     filter_dlc_from_upcoming,
     merge_local_catalogue,
     save_local_database,
@@ -201,6 +202,7 @@ def main() -> None:
         persist=False,
     )
     manual_summary = apply_manual_enrichment(catalog, local_db)
+    manual_editorial_outputs = build_manual_editorial_outputs(local_db)
     upcoming = filter_dlc_from_upcoming(upcoming, local_db)
     ultimate_page = (catalog.get("service_pages") or {}).get("ultimate")
     if isinstance(ultimate_page, dict):
@@ -236,6 +238,7 @@ def main() -> None:
         (UPCOMING_JSON_PATH, _json_text(upcoming)),
         (ADDED_DATES_PATH, _json_text(added_dates)),
         (UPCOMING_HTML_PATH, render_upcoming_html(upcoming)),
+        *manual_editorial_outputs.items(),
     )
     changed = []
     for path, content in outputs:
