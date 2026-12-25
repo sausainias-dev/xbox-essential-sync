@@ -62,6 +62,12 @@ class LegacyEnrichmentMigrationTests(unittest.TestCase):
                 "year": 2025,
                 "main_story_hours": 12,
                 "developer": "Legacy provider developer",
+            }, {
+                "name": "Example Expansion",
+                "year": 2024,
+                "is_dlc": True,
+                "main_story_hours": 7,
+                "requires_base_game": True,
             }]
         }), encoding="utf-8")
         (editorial / "xbox-catalogue-playtime.json").write_text(json.dumps({
@@ -69,6 +75,11 @@ class LegacyEnrichmentMigrationTests(unittest.TestCase):
                 "name": "Example Game",
                 "year": 2025,
                 "main_story_hours": 10,
+            }, {
+                "name": "Example Expansion",
+                "year": 2024,
+                "main_story_hours": 6,
+                "is_dlc": True,
             }]
         }), encoding="utf-8")
         for locale in ("lt", "en", "de", "fr", "es"):
@@ -97,6 +108,9 @@ class LegacyEnrichmentMigrationTests(unittest.TestCase):
             self.assertNotIn("description", meta)
             self.assertNotIn("developer", meta)
             self.assertNotIn("main_story_hours", meta)
+            explicit_dlc_meta = next(row for row in metadata["games"] if row["name"] == "Example Expansion")
+            self.assertTrue(explicit_dlc_meta["is_dlc"])
+            self.assertNotIn("main_story_hours", explicit_dlc_meta)
 
             playtime = json.loads((editorial / "xbox-catalogue-playtime.json").read_text(encoding="utf-8"))
             time_row = playtime["games"][0]
@@ -105,6 +119,9 @@ class LegacyEnrichmentMigrationTests(unittest.TestCase):
             self.assertEqual(time_row["completionist_hours"], 55)
             self.assertEqual(time_row["playtime_source_url"], "https://example.com/time")
             self.assertEqual(time_row["playtime_confidence"], "high")
+            dlc_time_row = next(row for row in playtime["games"] if row["name"] == "Example Expansion")
+            self.assertTrue(dlc_time_row["is_dlc"])
+            self.assertEqual(dlc_time_row["main_story_hours"], 6)
 
             lt = json.loads((editorial / "xbox-game-pass-ultimate-lt-descriptions.json").read_text(encoding="utf-8"))
             en = json.loads((editorial / "xbox-game-pass-ultimate-en-descriptions.json").read_text(encoding="utf-8"))
@@ -112,8 +129,9 @@ class LegacyEnrichmentMigrationTests(unittest.TestCase):
             self.assertEqual(en["games"]["Example Game"]["description_en"], "Existing translation")
 
             dlc_index = json.loads((editorial / "xbox-catalogue-dlc-index.json").read_text(encoding="utf-8"))
-            self.assertEqual(dlc_index["records"][0]["name"], "Example Expansion")
-            self.assertTrue(dlc_index["records"][0]["is_dlc"])
+            example_expansion = next(row for row in dlc_index["records"] if row["name"] == "Example Expansion")
+            self.assertTrue(example_expansion["is_dlc"])
+            self.assertEqual(example_expansion["canonical_content_id"], "dlc:example-expansion-2024")
             manifest = json.loads((editorial / "manual-enrichment-migration-manifest.json").read_text(encoding="utf-8"))
             self.assertTrue(manifest["source_sha256"])
 
