@@ -233,9 +233,15 @@ class SellAuthPublisherTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as temp:
             assets = Path(temp)
             originals = {}
-            for filename in PREPARE.RETIRED_THEME_JSON_ASSETS:
-                payload = {"games": [{"name": filename, "description": "legacy" * 200}]}
-                raw = json.dumps(payload, ensure_ascii=False).encode("utf-8")
+            for filename in PREPARE.RETIRED_THEME_ASSETS:
+                if filename.endswith(".js"):
+                    raw = (
+                        "window.subliGameDescriptionMaps = window.subliGameDescriptionMaps || {};"
+                        + "window.subliGameDescriptionMaps.de = {Legacy:{description:'old'}};"
+                    ).encode("utf-8")
+                else:
+                    payload = {"games": [{"name": filename, "description": "legacy" * 200}]}
+                    raw = json.dumps(payload, ensure_ascii=False).encode("utf-8")
                 (assets / filename).write_bytes(raw)
                 originals[filename] = len(raw)
 
@@ -245,12 +251,17 @@ class SellAuthPublisherTests(unittest.TestCase):
             self.assertEqual(result["deletions"], 0)
             self.assertGreater(result["bytes_saved"], 5_000)
             for filename in originals:
-                path = assets / filename
-                self.assertTrue(path.is_file(), filename)
-                tombstone = json.loads(path.read_text(encoding="utf-8"))
-                self.assertIs(tombstone["retired"], True)
-                self.assertIn("replacement_asset", tombstone)
-                self.assertLess(path.stat().st_size, 500)
+                retired_path = assets / filename
+                self.assertTrue(retired_path.is_file(), filename)
+                if filename.endswith(".js"):
+                    retired = retired_path.read_text(encoding="utf-8")
+                    self.assertIn("SUBLI_RETIRED_LOCALIZED_MAP_V1", retired)
+                    self.assertIn("Canonical replacement:", retired)
+                else:
+                    tombstone = json.loads(retired_path.read_text(encoding="utf-8"))
+                    self.assertIs(tombstone["retired"], True)
+                    self.assertIn("replacement_asset", tombstone)
+                self.assertLess(retired_path.stat().st_size, 500)
             second = PREPARE.compact_retired_theme_assets(assets)
             self.assertEqual(second["updated_files"], 0)
             self.assertEqual(second["deletions"], 0)
@@ -452,6 +463,51 @@ class SellAuthPublisherTests(unittest.TestCase):
             patched,
         )
 
+
+    def test_localized_description_preload_is_replaced_with_json_core_loader(self):
+        with tempfile.TemporaryDirectory() as temp:
+            theme = Path(temp)
+            (theme / "layouts").mkdir(parents=True)
+            template = theme / "layouts" / "master.njk"
+            template.write_text(
+                "  const localizedMapUrls = {\n"
+                "    'xbox-game-pass-ultimate-spiele': \\\"{{ 'xbox-game-pass-ultimate-de-descriptions.js' | assetUrl }}?v=old\\\",\n"
+                "    'jeux-xbox-game-pass-ultimate': \\\"{{ 'xbox-game-pass-ultimate-fr-descriptions.js' | assetUrl }}?v=old\\\",\n"
+                "    'juegos-xbox-game-pass-ultimate': \\\"{{ 'xbox-game-pass-ultimate-es-descriptions.js' | assetUrl }}?v=old\\\"\n"
+                "  };\n"
+                "  const coreUrl = \\\"{{ 'xbox-catalogue-core.js' | assetUrl }}?v=old\\\";\n"
+                "  const loadCore = () => {\n"
+                "    if (window.__subliCatalogueCoreRequested) return;\n"
+                "    window.__subliCatalogueCoreRequested = true;\n"
+                "    const script = document.createElement('script');\n"
+                "    script.src = coreUrl;\n"
+                "    script.async = false;\n"
+                "    document.head.appendChild(script);\n"
+  };\n"
+  const localizedMapUrl = localizedMapUrls[path];\n"
+  if (!localizedMapUrl) {\n"
+  loadCore();\n"
+  return;\n"
+  }\n"
+  const mapScript = document.createElement('script');\n"
+  mapScript.src = localizedMapUrl;\n"
+  mapScript.async = false;\n"
+  mapScript.onload = loadCore;\n"
+  mapScript.onerror = loadCore;\n"
+  document.head.appendChild(mapScript);\n"
+})();\n",
+                encoding="utf-8",
+            )
+            result = PREPARE.patch_localized_description_preload(theme)
+            patched = template.read_text(encoding="utf-8")
+            self.assertEqual(result["patched_templates"], ["layouts/master.njk"])
+            self.assertIn("SUBLI_LOCALIZED_JSON_MAPS_V1", patched)
+            self.assertIn("xbox-catalogue-core.js", patched)
+            self.assertNotIn("localizedMapUrls", patched)
+            self.assertNotIn("xbox-game-pass-ultimate-de-descriptions.js", patched)
+            self.assertNotIn("xbox-game-pass-ultimate-fr-descriptions.js", patched)
+            self.assertNotIn("xbox-game-pass-ultimate-es-descriptions.js", patched)
+            self.assertEqual(PREPARE.patch_localized_description_preload(theme)["patched_templates"], [])
     def test_nunjucks_feed_attributes_are_local_assets(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)
