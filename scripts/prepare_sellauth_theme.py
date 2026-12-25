@@ -51,6 +51,83 @@ EDITORIAL_ASSETS = (
     "upcoming-translations-es.json",
 )
 
+MAX_THEME_CATALOGUE_CHUNK_BYTES = 3_000_000
+MAX_SELLAUTH_THEME_ASSET_BYTES = 4_800_000
+
+
+def write_chunked_catalogue_assets(
+    catalogue: dict, assets_dir: Path, source_sha256: str,
+    max_chunk_bytes: int = MAX_THEME_CATALOGUE_CHUNK_BYTES,
+) -> dict:
+    """Write a small catalogue manifest plus ordered, size-limited game shards."""
+    games = catalogue.get("games")
+    if not isinstance(games, list) or not games:
+        raise SystemExit("Validated Microsoft catalogue has no game records.")
+
+    prefix = '{"games":['
+    suffix = "]}\\n"
+    wrapper_bytes = len((prefix + suffix).encode("utf-8"))
+    groups: list[list[str]] = []
+    current: list[str] = []
+    current_bytes = wrapper_bytes
+
+    for game in games:
+        encoded = json.dumps(game, ensure_ascii=False, separators=(",", ":"))
+        encoded_bytes = len(encoded.encode("utf-8"))
+        extra = encoded_bytes + (1 if current else 0)
+        if current and current_bytes + extra > max_chunk_bytes:
+            groups.append(current)
+            current = []
+            current_bytes = wrapper_bytes
+            extra = encoded_bytes
+        if current_bytes + extra > max_chunk_bytes:
+            raise SystemExit(
+                "A single Microsoft game record exceeds the safe SellAuth asset size limit."
+            )
+        current.append(encoded)
+        current_bytes += extra
+
+    if current:
+        groups.append(current)
+
+    descriptors = []
+    for index, entries in enumerate(groups, start=1):
+        filename = f"xbox-catalogue-shard-{index:03d}.json"
+        body = prefix + ",".join(entries) + suffix
+        raw = body.encode("utf-8")
+        if len(raw) > max_chunk_bytes:
+            raise RuntimeError(f"Catalogue shard exceeds configured size: {filename}")
+        (assets_dir / filename).write_bytes(raw)
+        descriptors.append({
+            "file": filename,
+            "game_count": len(entries),
+            "bytes": len(raw),
+            "sha256": hashlib.sha256(raw).hexdigest(),
+        })
+
+    manifest = {key: value for key, value in catalogue.items() if key != "games"}
+    manifest["games"] = []
+    manifest["catalogue_asset_schema"] = "sharded-v1"
+    manifest["catalogue_chunk_game_count"] = len(games)
+    manifest["catalogue_payload_sha256"] = source_sha256
+    manifest["catalogue_chunks"] = descriptors
+    manifest_text = json.dumps(manifest, ensure_ascii=False, separators=(",", ":")) + "\\n"
+    manifest_raw = manifest_text.encode("utf-8")
+    if len(manifest_raw) > max_chunk_bytes:
+        raise RuntimeError("Catalogue manifest exceeds configured SellAuth asset size limit.")
+    manifest_path = assets_dir / "xbox-essential.json"
+    manifest_path.write_bytes(manifest_raw)
+
+    return {
+        "manifest_sha256": hashlib.sha256(manifest_raw).hexdigest(),
+        "manifest_bytes": len(manifest_raw),
+        "source_sha256": source_sha256,
+        "source_bytes": len(json.dumps(catalogue, ensure_ascii=False, separators=(",", ":")).encode("utf-8")),
+        "game_count": len(games),
+        "chunks": descriptors,
+    }
+
+
 
 def compact_json(path: Path) -> tuple[str, str, dict]:
     payload = json.loads(path.read_text(encoding="utf-8"))
@@ -157,16 +234,10 @@ def patch_core(core_path: Path) -> None:
     endpoint_replacement = "const endpoint = new URL('xbox-essential.json', catalogueAssetBase || window.location.href).href;"
     text, endpoint_count = re.subn(endpoint_pattern, endpoint_replacement, text, count=1)
     if endpoint_count == 0:
-        # A previously published/local-first theme is already valid. If it
-        # declares an endpoint, require it to point at the local catalogue.
         endpoint_declaration = re.search(r"(?m)^\s*(?:const|let|var)\s+endpoint\s*=", text)
         if endpoint_declaration and "xbox-essential.json" not in text[endpoint_declaration.start():endpoint_declaration.start() + 1200]:
             raise RuntimeError("SellAuth catalogue core has an unknown endpoint; refusing to publish.")
 
-    # Some SellAuth theme revisions do not contain the historical dates loader.
-    # If it exists, replace the whole initializer. If a standalone obsolete URL
-    # exists, redirect that expression to the local theme asset. Absence of both
-    # is valid; the final external-feed hard gate still checks the entire theme.
     declaration = re.search(r"(?m)^(\s*)(?:const|let|var)\s+addedDatesPromise\s*=", text)
     if declaration:
         indent = declaration.group(1)
@@ -182,19 +253,22 @@ def patch_core(core_path: Path) -> None:
         text = text[:statement_start] + replacement + text[statement_end:]
     else:
         external_dates = re.compile(
-            r"(['\"])https://sausainias-dev[.]github[.]io/xbox-essential-sync/xbox-essential-added-dates[.]json(?:\?[^'\"]*)?\1"
+            r"(['\"])https://sausainias[.]dev[.]github[.]io/xbox-essential-sync/xbox-essential-added-dates[.]json(?:\?[^'\"]*)?\1"
         )
         text = external_dates.sub(
             "new URL('xbox-catalogue-added-dates.json', catalogueAssetBase || window.location.href).href",
             text,
         )
 
-    if "sausainias-dev.github.io/xbox-essential-sync/xbox-essential-added-dates.json" in text:
+    if "sausainias.dev.github.io/xbox-essential-sync/xbox-essential-added-dates.json" in text:
         raise RuntimeError("External GitHub Pages data URL remains in catalogue core.")
     if "raw.githubusercontent.com/sausainias-dev/xbox-essential-sync/main/xbox-essential.json" in text:
         raise RuntimeError("External GitHub catalogue URL remains in catalogue core.")
-    core_path.write_text(text, encoding="utf-8")
 
+    delivery_anchor = "  const catalogueDeliveryEndpoints = ["
+    loader_marker = "SUBLI_CATALOGUE_CHUNK_LOADER_V1"
+    if delivery_anchor in text or loader_marker in text:
+        loader = String.raw
 
 def patch_upcoming(path: Path) -> None:
     text = path.read_text(encoding="utf-8")
@@ -228,8 +302,11 @@ def patch_custom_js(path: Path) -> None:
             raise RuntimeError("SellAuth custom.js has an unknown catalogue endpoint; refusing to publish.")
     if "raw.githubusercontent.com/sausainias-dev/xbox-essential-sync/main/xbox-essential.json" in text:
         raise RuntimeError("External GitHub catalogue refresh URL remains in custom.js.")
-    path.write_text(text, encoding="utf-8")
 
+    check_key = "  const CHECK_KEY = 'subli-microsoft-catalogue-last-check-v1';"
+    loader_marker = "SUBLI_CATALOGUE_CHUNK_REFRESH_V1"
+    if check_key in text or loader_marker in text:
+        loader = String.raw
 
 def patch_theme_templates(theme_dir: Path) -> None:
     for path in theme_dir.rglob("*.njk"):
@@ -385,10 +462,9 @@ def main() -> None:
     digits = re.sub(r"[^0-9]", "", str(updated_at))[:14] or datetime.now(timezone.utc).strftime("%Y%m%d%H%M%S")
     version = digits.ljust(14, "0")
 
-    # Stable aliases are used by the storefront. Previous catalogue versions
-    # remain recoverable from Git history; do not upload another 2.5 MB duplicate
-    # on every sync. Existing SellAuth snapshots are deliberately left untouched.
-    (assets / "xbox-essential.json").write_text(catalogue_text, encoding="utf-8")
+    # Keep every Microsoft fact and media field intact while respecting SellAuth's
+    # 5 MB per-file upload limit. The theme receives a tiny manifest and ordered shards.
+    catalogue_assets = write_chunked_catalogue_assets(catalogue, assets, catalogue_sha)
     (assets / "upcoming-game-pass-games.json").write_text(upcoming_text, encoding="utf-8")
 
     patch_core(assets / "xbox-catalogue-core.js")
@@ -398,6 +474,16 @@ def main() -> None:
     patch_theme_templates(theme_dir)
     patch_catalogue_theme(theme_dir)
     version_asset_references(theme_dir)
+
+    oversized_assets = [
+        path.relative_to(assets).as_posix()
+        for path in assets.rglob("*")
+        if path.is_file() and path.stat().st_size > MAX_SELLAUTH_THEME_ASSET_BYTES
+    ]
+    if oversized_assets:
+        raise RuntimeError(
+            "SellAuth asset(s) exceed the safe 5 MB upload limit: " + ", ".join(oversized_assets)
+        )
 
     # Final hard gate: all browser catalogue feeds must resolve to theme assets.
     for source in list(theme_dir.rglob("*.js")) + list(theme_dir.rglob("*.njk")):
@@ -414,7 +500,11 @@ def main() -> None:
         "catalogue": {
             "file": "xbox-essential.json",
             "sha256": catalogue_sha,
+            "manifest_sha256": catalogue_assets["manifest_sha256"],
+            "asset_schema": "sharded-v1",
             "game_count": len(catalogue.get("games", [])),
+            "chunk_count": len(catalogue_assets["chunks"]),
+            "chunks": catalogue_assets["chunks"],
             "record_count": catalogue.get("local_catalogue", {}).get("record_count"),
         },
         "upcoming": {
@@ -437,7 +527,11 @@ def main() -> None:
         "version": version,
         "catalogue_games": len(catalogue.get("games", [])),
         "upcoming_games": len(upcoming.get("games", [])),
-        "catalogue_bytes": len(catalogue_text.encode("utf-8")),
+        "catalogue_source_bytes": catalogue_assets["source_bytes"],
+        "catalogue_manifest_bytes": catalogue_assets["manifest_bytes"],
+        "catalogue_chunk_count": len(catalogue_assets["chunks"]),
+        "catalogue_chunks": catalogue_assets["chunks"],
+        "largest_theme_asset_bytes": max((path.stat().st_size for path in assets.rglob("*") if path.is_file()), default=0),
         "upcoming_bytes": len(upcoming_text.encode("utf-8")),
         "editorial_assets_copied": copied_editorial,
         "interface_locales_copied": copied_locales,
