@@ -61,29 +61,109 @@ def replace_one(text: str, pattern: str, replacement: str, label: str) -> str:
     raise RuntimeError(f"Could not safely patch {label}: expected exactly one matching source expression.")
 
 
+def find_js_statement_end(text: str, expression_start: int) -> int:
+    """Find a top-level JavaScript semicolon, respecting nested expressions."""
+    paren = brace = bracket = 0
+    quote = None
+    escaped = False
+    line_comment = False
+    block_comment = False
+    template_expr_depth = 0
+    i = expression_start
+
+    while i < len(text):
+        char = text[i]
+        nxt = text[i + 1] if i + 1 < len(text) else ""
+
+        if line_comment:
+            if char == "\n":
+                line_comment = False
+            i += 1
+            continue
+        if block_comment:
+            if char == "*" and nxt == "/":
+                block_comment = False
+                i += 2
+            else:
+                i += 1
+            continue
+        if quote is not None:
+            if escaped:
+                escaped = False
+            elif char == "\\":
+                escaped = True
+            elif char == quote:
+                quote = None
+            elif quote == "`" and char == "$" and nxt == "{":
+                template_expr_depth += 1
+                brace += 1
+                i += 2
+                continue
+            i += 1
+            continue
+
+        if char == "/" and nxt == "/":
+            line_comment = True
+            i += 2
+            continue
+        if char == "/" and nxt == "*":
+            block_comment = True
+            i += 2
+            continue
+        if char in ("'", '"', "`"):
+            quote = char
+            escaped = False
+        elif char == "(":
+            paren += 1
+        elif char == ")":
+            paren -= 1
+        elif char == "{":
+            brace += 1
+        elif char == "}":
+            brace -= 1
+            if template_expr_depth and brace < template_expr_depth:
+                template_expr_depth = 0
+        elif char == "[":
+            bracket += 1
+        elif char == "]":
+            bracket -= 1
+        elif char == ";" and paren == 0 and brace == 0 and bracket == 0:
+            return i + 1
+
+        i += 1
+
+    raise RuntimeError("Could not locate the end of the added-dates JavaScript expression.")
+
+
 def patch_core(core_path: Path) -> None:
     text = core_path.read_text(encoding="utf-8")
     text = replace_one(
         text,
-        r"const endpoint\s*=\s*'https://raw[.]githubusercontent[.]com/sausainias-dev/xbox-essential-sync/main/xbox-essential[.]json[^']*'\s*;",
+        r"const endpoint\\s*=\\s*'https://raw[.]githubusercontent[.]com/sausainias-dev/xbox-essential-sync/main/xbox-essential[.]json[^']*'\\s*;",
         "const endpoint = new URL('xbox-essential.json', catalogueAssetBase || window.location.href).href;",
         "Xbox catalogue endpoint",
     )
 
-    # The previously preferred GitHub Pages date index is removed. The theme's
-    # local historical date index remains the only browser data source.
-    added_dates_replacement = (
-        "  const addedDatesPromise = catalogueAssetBase\n"
-        "    ? requestJson(new URL('xbox-catalogue-added-dates.json', catalogueAssetBase).href, { cache: 'force-cache' }, 9000)\n"
-        "        .catch(() => ({ games: {} }))\n"
-        "    : Promise.resolve({ games: {} });"
-    )
-    if added_dates_replacement not in text:
-        start = text.find("  const addedDatesPromise = requestJson(")
-        end = text.find("\n\n  function mergeVerifiedAddedDates", start)
-        if start < 0 or end < 0:
-            raise RuntimeError("Could not locate the added-dates block in the catalogue core.")
-        text = text[:start] + added_dates_replacement + text[end:]
+    # Replace the complete added-dates initializer, regardless of its original
+    # fallback/catch formatting. JavaScript nesting is scanned, so inner
+    # semicolons cannot truncate the expression.
+    declaration = re.search(r"(?m)^(\\s*)(?:const|let|var)\\s+addedDatesPromise\\s*=", text)
+    if not declaration:
+        if "xbox-catalogue-added-dates.json" not in text:
+            raise RuntimeError("Could not locate the added-dates initializer in the catalogue core.")
+    else:
+        indent = declaration.group(1)
+        statement_start = declaration.start()
+        expression_start = declaration.end()
+        statement_end = find_js_statement_end(text, expression_start)
+        replacement = (
+            indent + "const addedDatesPromise = catalogueAssetBase\\n"
+            + indent + "  ? requestJson(new URL('xbox-catalogue-added-dates.json', catalogueAssetBase).href, { cache: 'force-cache' }, 9000)\\n"
+            + indent + "      .catch(() => ({ games: {} }))\\n"
+            + indent + "  : Promise.resolve({ games: {} });"
+        )
+        text = text[:statement_start] + replacement + text[statement_end:]
+
     if "sausainias-dev.github.io/xbox-essential-sync/xbox-essential-added-dates.json" in text:
         raise RuntimeError("External GitHub Pages data URL remains in catalogue core.")
     if "raw.githubusercontent.com/sausainias-dev/xbox-essential-sync/main/xbox-essential.json" in text:
