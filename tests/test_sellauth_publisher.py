@@ -108,7 +108,9 @@ class SellAuthPublisherTests(unittest.TestCase):
         self.assertIn("function cardFactsMarkup(game)", source)
         self.assertIn("data-xbox-card-fact-size", source)
         self.assertIn("data-xbox-card-fact-rating", source)
-        self.assertIn("SUBLI_CARD_MICROSOFT_MEDIA_FACTS_V1", source)
+        self.assertIn("SUBLI_CARD_FACTS_V1", source)
+        self.assertNotIn("cardMediaPreviewMarkup", source)
+        self.assertIn("clean_catalogue_styles(css)", Path(PATCH_UI.__file__).read_text(encoding="utf-8"))
         from catalogue_runtime_cleanup import clean_catalogue_runtime, clean_catalogue_styles
         cleanup_source = Path(ROOT / "scripts" / "catalogue_runtime_cleanup.py").read_text(encoding="utf-8")
         self.assertIn("SUBLI_CATALOGUE_RUNTIME_CLEANUP_V1", cleanup_source)
