@@ -100,6 +100,15 @@ class SellAuthPublisherTests(unittest.TestCase):
         self.assertIn("tile.remove();", source)
         self.assertIn("gallery.remove();", source)
 
+    def test_mobile_modal_detail_styles_are_readable_and_patch_is_idempotent(self):
+        initial = "/* existing SellAuth styles */"
+        patched = PATCH_UI.patch_styles(initial)
+        self.assertIn("SUBLI_MOBILE_MODAL_DETAILS_V1", patched)
+        self.assertIn(".sa-xbox-details-heading>strong", patched)
+        self.assertIn(".sa-xbox-clock-track{fill:none!important", patched)
+        self.assertIn(".sa-xbox-clock-hands{fill:none!important", patched)
+        self.assertEqual(PATCH_UI.patch_styles(patched), patched)
+
     def test_patch_core_removes_external_catalogue_and_date_urls(self):
         with tempfile.TemporaryDirectory() as temp:
             path = Path(temp) / "xbox-catalogue-core.js"
