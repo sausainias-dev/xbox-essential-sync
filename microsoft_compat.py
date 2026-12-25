@@ -318,6 +318,7 @@ def build_dlc_catalog(snapshot):
             "is_dlc": True,
             "product_type": "Durable",
             "base_game_product_id": durable.get("base_game_product_id"),
+            "base_game_name": durable.get("base_game_name"),
             "microsoft_parent_product_id": durable.get("microsoft_parent_product_id"),
             "relationship_source": durable.get("relationship_source"),
         })
