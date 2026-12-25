@@ -56,9 +56,10 @@ UPLOAD_OLD = """  // Upload changed/new
     if (onProgress) onProgress('upload', file);
   }"""
 
-UPLOAD_NEW = """  // Upload changed/new. Binary files use the official multipart endpoint.
-  // Never decode WebP/images/fonts as UTF-8: invalid byte sequences expand to
-  // replacement characters and can exceed storage limits or corrupt the asset.
+UPLOAD_NEW = """  // Upload runtime code/templates first. They support both the old full catalogue
+  // and the new sharded manifest, and migrate locale pages away from legacy JS maps.
+  // Delete the exact approved legacy assets next to release storage, then replace
+  // the old multi-megabyte feed before uploading new catalogue shards.
   const uploadPriority = file => {
     if (/\\.(?:js|njk|css)$/i.test(file)) return 0;
     if (file === 'assets/xbox-essential.json') return 1;
@@ -67,7 +68,7 @@ UPLOAD_NEW = """  // Upload changed/new. Binary files use the official multipart
   };
   uploads.sort((a, b) => uploadPriority(a) - uploadPriority(b) || a.localeCompare(b));
 
-  for (const file of uploads) {
+  const uploadFile = async file => {
     const fullPath = path.join(localPath, file);
     const folder = path.dirname(file);
     const fileName = path.basename(file);
@@ -82,8 +83,45 @@ UPLOAD_NEW = """  // Upload changed/new. Binary files use the official multipart
     }
 
     if (onProgress) onProgress('upload', file);
+  };
+
+  const runtimeUploads = uploads.filter(file => uploadPriority(file) === 0);
+  const dataUploads = uploads.filter(file => uploadPriority(file) !== 0);
+
+  for (const file of runtimeUploads) {
+    await uploadFile(file);
+  }
+
+  // At this point the migrated templates no longer reference these old JS maps.
+  // Any unapproved remote-only path was rejected by the preflight guard above.
+  for (const file of deletes) {
+    const folder = path.dirname(file);
+    const fileName = path.basename(file);
+    const folderName = folder === '.' ? 'root' : folder;
+    await api.deleteFile(themeId, folderName, fileName);
+    if (onProgress) onProgress('delete', file);
+  }
+
+  for (const file of dataUploads) {
+    await uploadFile(file);
   }"""
 
+
+DELETE_OLD = """  // Delete removed
+  for (const file of deletes) {
+    const folder = path.dirname(file);
+    const fileName = path.basename(file);
+
+    const folderName = folder === '.' ? 'root' : folder;
+
+    await api.deleteFile(themeId, folderName, fileName);
+
+    if (onProgress) onProgress('delete', file);
+  }"""
+
+DELETE_NEW = """  // Legacy deletes are deliberately executed between runtime and data uploads.
+  // See the staged upload block above; do not add a second delete pass here.
+"""
 
 def patch_cli(path: Path) -> None:
     text = path.read_text(encoding="utf-8")
@@ -104,12 +142,23 @@ def patch_cli(path: Path) -> None:
             )
         text = text.replace(UPLOAD_OLD, UPLOAD_NEW, 1)
 
+    if "deleteFiles are staged" not in text and "Legacy deletes are deliberately executed between runtime and data uploads." not in text:
+        if text.count(DELETE_OLD) != 1:
+            raise RuntimeError(
+                "SellAuth Theme CLI delete implementation changed; refusing to run an unverified delete order."
+            )
+        text = text.replace(DELETE_OLD, DELETE_NEW, 1)
+
     if "remote SellAuth file is missing locally" not in text:
         raise RuntimeError("The SellAuth no-delete preflight guard was not installed.")
     if "api.uploadFile(themeId, folderName, fullPath)" not in text:
         raise RuntimeError("The SellAuth binary-safe multipart upload path was not installed.")
     if "allowedDeletes" not in text or "assets/xbox-game-pass-ultimate-de-descriptions.js" not in text:
         raise RuntimeError("SellAuth CLI exact legacy-asset deletion allowlist was not installed.")
+    if "Legacy deletes are deliberately executed between runtime and data uploads." not in text:
+        raise RuntimeError("SellAuth CLI staged legacy-delete order was not installed.")
+    if "const runtimeUploads = uploads.filter" not in text or "const dataUploads = uploads.filter" not in text:
+        raise RuntimeError("SellAuth CLI runtime/data upload phases were not installed.")
 
     path.write_text(text, encoding="utf-8")
 
