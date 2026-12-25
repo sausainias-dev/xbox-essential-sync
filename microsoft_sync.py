@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Build and validate Subli.one's production catalogue from Microsoft's public API."""
+# Local-first architecture: Microsoft is a server-side membership source only.
 from __future__ import annotations
 
 import argparse
