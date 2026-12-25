@@ -40,9 +40,12 @@ class MicrosoftCompatTests(unittest.TestCase):
         candidate = build_catalog(snapshot, old, new_up)
         self.assertEqual(set(candidate), {
             "source", "source_pages", "updated_at", "service_counts", "genre_counts",
-            "service_pages", "game_count_unique", "games", "addition_date_coverage"
+            "service_pages", "game_count_unique", "games", "addition_date_coverage",
+            "gamepass_dlc", "gamepass_dlc_count"
         })
         self.assertEqual(candidate["service_counts"], counts)
+        self.assertEqual(candidate["gamepass_dlc"], [])
+        self.assertEqual(candidate["gamepass_dlc_count"], 0)
         self.assertTrue(candidate["games"][0]["pc_game_pass"])
         self.assertTrue(candidate["games"][0]["essential"])
         self.assertEqual(candidate["service_pages"]["ultimate"]["description"], "Official Xbox Game Pass Ultimate game catalogue from Microsoft.")
