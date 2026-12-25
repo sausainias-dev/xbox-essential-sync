@@ -107,6 +107,119 @@ class LocalCatalogueTests(unittest.TestCase):
             saved = json.loads(path.read_text(encoding="utf-8"))
             self.assertEqual(saved["games"]["AAAA1111AAAA"]["data"]["playtime_hours"], "40-55 Hours")
 
+
+    def test_specialized_files_update_only_their_owned_fields(self):
+        from local_catalogue import apply_specialized_catalogue_sources
+
+        pid = "AAAA1111AAAA"
+        db = {
+            "games": {
+                pid: {
+                    "product_id": pid,
+                    "entity_type": "game",
+                    "availability": {"is_current": True},
+                    "data": {
+                        "name": "Example Game",
+                        "year": 2025,
+                        "description": "Microsoft description",
+                        "cover_url": "https://microsoft.example/cover.jpg",
+                        "plans": ["ultimate"],
+                    },
+                }
+            },
+            "dlc": {},
+            "non_game_products": {},
+            "manual_records": {},
+        }
+        catalogue = {
+            "games": [{
+                "product_id": pid,
+                "name": "Example Game",
+                "description": "Microsoft description",
+                "cover_url": "https://microsoft.example/cover.jpg",
+                "plans": ["ultimate"],
+            }],
+            "dlc": [],
+        }
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            editorial = root / "data" / "editorial"
+            editorial.mkdir(parents=True)
+            (editorial / "xbox-catalogue-local-metadata.json").write_text(json.dumps({
+                "games": [{
+                    "product_id": pid, "name": "Example Game", "year": 2025,
+                    "description": "Must not replace Microsoft description",
+                    "cover_url": "https://legacy.example/cover.jpg",
+                    "game_modes": ["Single-Player"],
+                    "community_rating": 4.7,
+                }]
+            }), encoding="utf-8")
+            (editorial / "xbox-catalogue-playtime.json").write_text(json.dumps({
+                "games": [{
+                    "product_id": pid, "name": "Example Game", "year": 2025,
+                    "main_story_hours": 20,
+                    "main_plus_extras_hours": 32,
+                    "completionist_hours": 55,
+                    "playtime_source_url": "https://howlongtobeat.com/game/1",
+                }]
+            }), encoding="utf-8")
+            for locale in ("lt", "en", "de", "fr", "es"):
+                filename = f"xbox-game-pass-ultimate-{locale}-descriptions.json"
+                desc_key = "description_en" if locale == "en" else "description"
+                (editorial / filename).write_text(json.dumps({
+                    "locale": locale,
+                    "games": {"Example Game": {desc_key: f"{locale} translation"}},
+                }), encoding="utf-8")
+            (editorial / "xbox-catalogue-dlc-index.json").write_text(json.dumps({
+                "records": [],
+            }), encoding="utf-8")
+
+            stats = apply_specialized_catalogue_sources(catalogue, db, root)
+            row = catalogue["games"][0]
+            self.assertEqual(row["description"], "Microsoft description")
+            self.assertEqual(row["cover_url"], "https://microsoft.example/cover.jpg")
+            self.assertEqual(row["game_modes"], ["Single-Player"])
+            self.assertEqual(row["community_rating"], 4.7)
+            self.assertEqual(row["main_story_hours"], 20)
+            self.assertEqual(row["playtime"]["completionist_hours"], 55)
+            self.assertEqual(row["localized_descriptions"]["lt"], "lt translation")
+            self.assertEqual(row["localized_descriptions"]["en"], "en translation")
+            self.assertEqual(stats["local_metadata"], 1)
+            self.assertEqual(stats["playtime"], 1)
+            self.assertEqual(stats["translations"]["lt"], 1)
+
+    def test_specialized_title_match_skips_ambiguous_editions(self):
+        from local_catalogue import apply_specialized_catalogue_sources
+
+        db = {
+            "games": {
+                "AAAA1111AAAA": {"product_id": "AAAA1111AAAA", "availability": {"is_current": True}, "data": {"name": "Same Game", "year": 2024}},
+                "BBBB2222BBBB": {"product_id": "BBBB2222BBBB", "availability": {"is_current": True}, "data": {"name": "Same Game", "year": 2025}},
+            },
+            "dlc": {}, "non_game_products": {}, "manual_records": {},
+        }
+        catalogue = {"games": [], "dlc": []}
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            editorial = root / "data" / "editorial"
+            editorial.mkdir(parents=True)
+            (editorial / "xbox-catalogue-local-metadata.json").write_text(json.dumps({
+                "games": [{"name": "Same Game", "game_modes": ["Co-Op"]}],
+            }), encoding="utf-8")
+            (editorial / "xbox-catalogue-playtime.json").write_text(json.dumps({
+                "games": [{"name": "Same Game", "main_story_hours": 12}],
+            }), encoding="utf-8")
+            for locale in ("lt", "en", "de", "fr", "es"):
+                filename = f"xbox-game-pass-ultimate-{locale}-descriptions.json"
+                (editorial / filename).write_text(json.dumps({"games": {"Same Game": {"description": "translation"}}}), encoding="utf-8")
+            (editorial / "xbox-catalogue-dlc-index.json").write_text(json.dumps({"records": []}), encoding="utf-8")
+
+            stats = apply_specialized_catalogue_sources(catalogue, db, root)
+            self.assertEqual(stats["ambiguous_or_unmatched"], 7)
+            for record in db["games"].values():
+                self.assertNotIn("game_modes", record["data"])
+                self.assertNotIn("main_story_hours", record["data"])
+
     def test_manual_overlay_applies_playtime_descriptions_fields_and_dlc(self):
         pid = "AAAA1111AAAA"
         db = {
