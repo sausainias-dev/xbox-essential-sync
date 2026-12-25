@@ -485,6 +485,155 @@ def apply_manual_enrichment(catalog: dict, db: dict, overlay: dict | None = None
     }
 
 
+def build_manual_editorial_outputs(db: dict, overlay: dict | None = None) -> dict[Path, str]:
+    """Render hand-entered data into existing playtime, translation and DLC assets."""
+    overlay = overlay if isinstance(overlay, dict) else load_manual_enrichment()
+    entries = overlay.get("games", {})
+    if not isinstance(entries, dict):
+        raise RuntimeError("Manual enrichment games must be an object.")
+
+    products = {}
+    for key, record in (db.get("games") or {}).items():
+        if isinstance(record, dict):
+            pid = str(record.get("product_id") or key).strip().upper()
+            products[pid] = record.get("data") if isinstance(record.get("data"), dict) else {}
+
+    outputs: dict[Path, str] = {}
+    editorial = ROOT / "data" / "editorial"
+
+    # Update the existing community playtime asset without dropping any records.
+    playtime_path = editorial / "xbox-catalogue-playtime.json"
+    if any((entry.get("playtime") or {}) for entry in entries.values() if isinstance(entry, dict)):
+        payload = json.loads(playtime_path.read_text(encoding="utf-8")) if playtime_path.is_file() else {"games": []}
+        rows = payload.setdefault("games", [])
+        if not isinstance(rows, list):
+            raise RuntimeError("The local playtime asset has an invalid games collection.")
+        for raw_pid, entry in entries.items():
+            if not isinstance(entry, dict) or not isinstance(entry.get("playtime"), dict):
+                continue
+            pid = str(raw_pid).strip().upper()
+            data = products.get(pid, {})
+            name = data.get("name") or entry.get("name")
+            if not name:
+                continue
+            year = data.get("year")
+            row = next((
+                item for item in rows
+                if isinstance(item, dict)
+                and _normal_title(item.get("name")) == _normal_title(name)
+                and (not year or not item.get("year") or str(item.get("year")) == str(year))
+            ), None)
+            if row is None:
+                row = {"name": name}
+                if year:
+                    row["year"] = year
+                rows.append(row)
+            values = entry["playtime"]
+            field_map = {
+                "main_story_hours": "main_story_hours",
+                "main_plus_extras_hours": "main_plus_extras_hours",
+                "completionist_hours": "completionist_hours",
+            }
+            for source_field, target_field in field_map.items():
+                if values.get(source_field) not in (None, ""):
+                    row[target_field] = values[source_field]
+            if values.get("estimate_type"):
+                row["playtime_estimate_type"] = values["estimate_type"]
+            if values.get("source_url"):
+                row["playtime_source_url"] = values["source_url"]
+            if values.get("confidence"):
+                row["playtime_confidence"] = values["confidence"]
+            if values.get("last_verified"):
+                row["last_verified"] = values["last_verified"]
+        payload["updated_at"] = overlay.get("updated_at")
+        outputs[playtime_path] = json.dumps(payload, ensure_ascii=False, indent=2) + "\n"
+
+    # Keep the existing per-language files in sync with the same manual text.
+    locale_files = {
+        "lt": ("xbox-game-pass-ultimate-lt-descriptions.json", "description"),
+        "en": ("xbox-game-pass-ultimate-en-descriptions.json", "description_en"),
+        "de": ("xbox-game-pass-ultimate-de-descriptions.json", "description"),
+        "fr": ("xbox-game-pass-ultimate-fr-descriptions.json", "description"),
+        "es": ("xbox-game-pass-ultimate-es-descriptions.json", "description"),
+    }
+    for locale, (filename, description_field) in locale_files.items():
+        relevant = [
+            (str(pid).strip().upper(), entry.get("descriptions", {}).get(locale))
+            for pid, entry in entries.items()
+            if isinstance(entry, dict)
+            and isinstance(entry.get("descriptions"), dict)
+            and entry["descriptions"].get(locale)
+        ]
+        if not relevant:
+            continue
+        path = editorial / filename
+        if not path.is_file():
+            raise RuntimeError(f"Cannot update missing localized description asset: {filename}")
+        payload = json.loads(path.read_text(encoding="utf-8"))
+        games = payload.get("games")
+        if not isinstance(games, dict):
+            raise RuntimeError(f"Localized description asset has an invalid games object: {filename}")
+        for pid, description in relevant:
+            data = products.get(pid, {})
+            name = data.get("name") or entries[pid].get("name")
+            if not name:
+                raise RuntimeError(f"Cannot resolve game title for localized description {pid}/{locale}.")
+            item = games.setdefault(name, {})
+            if not isinstance(item, dict):
+                item = {}
+                games[name] = item
+            item[description_field] = str(description).strip()
+        payload["updated_at"] = overlay.get("updated_at")
+        payload["description_count"] = len(games)
+        outputs[path] = json.dumps(payload, ensure_ascii=False, indent=2) + "\n"
+
+    # Mirror hand-entered DLC relations into the existing separate DLC index.
+    dlc_index_path = editorial / "xbox-catalogue-dlc-index.json"
+    if any(entry.get("dlc") for entry in entries.values() if isinstance(entry, dict)):
+        payload = json.loads(dlc_index_path.read_text(encoding="utf-8")) if dlc_index_path.is_file() else {"schema_version": 1, "records": []}
+        records = payload.setdefault("records", [])
+        if not isinstance(records, list):
+            raise RuntimeError("The local DLC index has an invalid records collection.")
+        by_id = {
+            str(item.get("canonical_content_id")): item
+            for item in records if isinstance(item, dict) and item.get("canonical_content_id")
+        }
+        for raw_pid, entry in entries.items():
+            if not isinstance(entry, dict):
+                continue
+            pid = str(raw_pid).strip().upper()
+            base_data = products.get(pid, {})
+            for item in entry.get("dlc") or []:
+                slug = str(item.get("slug") or _normal_title(item.get("name")).replace(" ", "-")).strip("-").lower()
+                canonical_id = "manual-dlc:" + slug
+                record = {
+                    "canonical_content_id": canonical_id,
+                    "name": item["name"],
+                    "aliases": [item["name"]],
+                    "year": item.get("year"),
+                    "entity_type": "dlc",
+                    "is_game": False,
+                    "is_dlc": True,
+                    "base_game_id": pid,
+                    "base_game_name": base_data.get("name") or entry.get("name"),
+                    "requires_base_game": item.get("requires_base_game"),
+                    "standalone_expansion": bool(item.get("standalone_expansion", False)),
+                    "url": item.get("url") or None,
+                    "manual": True,
+                    "sources": [{"kind": "manual_game_enrichment"}],
+                }
+                if canonical_id in by_id:
+                    by_id[canonical_id].update(record)
+                else:
+                    records.append(record)
+                    by_id[canonical_id] = record
+        payload["record_count"] = len(records)
+        payload["updated_at"] = overlay.get("updated_at")
+        outputs[dlc_index_path] = json.dumps(payload, ensure_ascii=False, indent=2) + "\n"
+
+    return outputs
+
+
 def merge_local_catalogue(
     fresh_catalog: dict,
     previous_catalog: dict,
