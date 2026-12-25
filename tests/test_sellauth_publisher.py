@@ -117,7 +117,7 @@ class SellAuthPublisherTests(unittest.TestCase):
         self.assertIn("SUBLI_CINEMATIC_MEDIA_PLAYER_V2", cleanup_source)
         self.assertIn("loadMicrosoftDashLibrary", cleanup_source)
         self.assertIn("destroyMicrosoftVideoPlayers", cleanup_source)
-        self.assertIn("cardMediaPreviewMarkup", cleanup_source)
+        self.assertNotIn("cardMediaPreviewMarkup", source)
         cleaned_css = clean_catalogue_styles("/* SUBLI_CARD_MICROSOFT_MEDIA_FACTS_V1 */\n.sa-xbox-card-media-thumb{display:grid}\n.sa-xbox-card-fact{display:flex}\n")
         self.assertNotIn("sa-xbox-card-media-thumb", cleaned_css)
         self.assertIn("sa-xbox-card-fact", cleaned_css)
