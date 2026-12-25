@@ -62,10 +62,10 @@ Vietiniai laukai nėra Microsoft API atsakomybė, tačiau fallback duomenų kopi
 | Žaidimo trukmė | 564 | 564 | 543 | 21 |
 | Žaidimo režimai | 18 | 18 | 7 | 11 |
 | Žaidimo stilius | 5 | 5 | 2 | 3 |
-| Lietuviški aprašymai | 172 | 172 | 142 | 30 |
-| Angliški papildomi aprašymai | 81 | 81 | 75 | 6 |
+| Lietuviški aprašymai | 172 | 172 | 137 | 35 |
+| Angliški papildomi aprašymai | 81 | 81 | 73 | 8 |
 
-Dabartinių domenų failų apimtis: `xbox-catalogue-playtime.json` — 619 įrašų; `xbox-catalogue-local-metadata.json` — 430 įrašų; LT lokalizacija — 798 įrašai; EN lokalizacija — 781 įrašas. Visos fallback eilutės, kuriose buvo vietinių trukmės, režimų / stiliaus ar LT / EN aprašymų reikšmių, turi atitikmenį dabartiniame specializuotame šaltinyje. 21 trukmės, 11 režimų, 3 stiliaus, 30 LT ir 6 EN reikšmės skiriasi — dabartinis specializuotas įrašas yra naudojamas, sena reikšmė jo neperrašo.
+Dabartinių domenų failų apimtis: `xbox-catalogue-playtime.json` — 619 įrašų; `xbox-catalogue-local-metadata.json` — 430 įrašų; LT lokalizacija — 798 įrašai; EN lokalizacija — 781 įrašas. Visos fallback eilutės, kuriose buvo vietinių trukmės, režimų / stiliaus ar LT / EN aprašymų reikšmių, turi atitikmenį dabartiniame specializuotame šaltinyje. Teksto palyginimui taikyta projekto `clean()` taisyklė (sujungti tarpai ir pašalinti kraštiniai tarpai), be fuzzy ar semantinio palyginimo. Trukmės eilutė laikyta identiška, kai visos joje buvusios netuščios reikšmės, turinčios atitinkamą reikšmę dabartiniame šaltinyje, sutapo. 21 trukmės, 11 režimų, 3 stiliaus, 35 LT ir 8 EN reikšmės skiriasi — dabartinis specializuotas įrašas yra naudojamas, sena reikšmė jo neperrašo.
 
 Fallback turėjo 469 įrašus su planų įtraukimo datomis; 431 iš jų turi URL atitikmenį dabartiniame `xbox-catalogue-added-dates.json` šaltinyje. Vis dėlto planų narystės datos turi būti tikrinamos pagal Microsoft dabartinį narystės metaduomenų srautą, o ne atkuriamos iš seno fallback.
 
