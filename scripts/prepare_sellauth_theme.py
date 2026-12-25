@@ -260,20 +260,32 @@ def validate_chunked_catalogue_assets(catalogue: dict, assets_dir: Path, source_
 
 
 def validate_localized_description_migration(theme_dir: Path, assets_dir: Path, migration: dict) -> dict:
-    """Require the migrated templates to load canonical JSON maps before deleting old JS maps."""
+    """Require canonical localized JSON maps and no active references before deleting old JS maps."""
+    legacy_names = (
+        "xbox-game-pass-ultimate-de-descriptions.js",
+        "xbox-game-pass-ultimate-fr-descriptions.js",
+        "xbox-game-pass-ultimate-es-descriptions.js",
+    )
+    present_legacy = [name for name in legacy_names if (assets_dir / name).is_file()]
     migrated = migration.get("patched_templates", [])
     marker = "SUBLI_LOCALIZED_JSON_MAPS_V1"
-    if not migrated:
-        raise RuntimeError("No localized catalogue template was migrated to canonical JSON maps.")
 
-    marker_found = False
+    # No old JS files means there is nothing destructive to migrate in this theme.
+    if not present_legacy:
+        return {
+            "valid": True,
+            "patched_templates": migrated,
+            "json_locale_maps": ["de", "fr", "es"],
+            "legacy_js_references": 0,
+            "legacy_files_to_delete": [],
+        }
+    if not migrated:
+        raise RuntimeError("Legacy localized JS maps exist but no localized catalogue template was migrated to canonical JSON maps.")
+
     for relative in migrated:
         template = theme_dir / relative
         if not template.is_file() or marker not in template.read_text(encoding="utf-8"):
             raise RuntimeError(f"Localized JSON migration marker is missing from {relative}.")
-        marker_found = True
-    if not marker_found:
-        raise RuntimeError("Localized JSON migration was not confirmed.")
 
     core_path = assets_dir / "xbox-catalogue-core.js"
     if not core_path.is_file():
@@ -294,13 +306,7 @@ def validate_localized_description_migration(theme_dir: Path, assets_dir: Path, 
         ):
             raise RuntimeError(f"Canonical localized description JSON has no descriptions: {filename}")
 
-    # The old maps may not be referenced by any active template; the exact file names
-    # are removed only after this check and the browser E2E step in the same workflow.
-    legacy_names = (
-        "xbox-game-pass-ultimate-de-descriptions.js",
-        "xbox-game-pass-ultimate-fr-descriptions.js",
-        "xbox-game-pass-ultimate-es-descriptions.js",
-    )
+    # The old maps may not be referenced by any active template or runtime file.
     stale_references = []
     text_extensions = {".js", ".njk", ".css", ".html", ".json", ".liquid"}
     for source in theme_dir.rglob("*"):
@@ -323,6 +329,7 @@ def validate_localized_description_migration(theme_dir: Path, assets_dir: Path, 
         "patched_templates": migrated,
         "json_locale_maps": ["de", "fr", "es"],
         "legacy_js_references": 0,
+        "legacy_files_to_delete": present_legacy,
     }
 
 
@@ -1103,6 +1110,7 @@ def main() -> None:
         },
         "editorial_assets_copied": copied_editorial,
         "retired_theme_assets": retired_asset_cleanup,
+        "retired_asset_delete_allowlist": sorted(item["file"] for item in retired_asset_cleanup["files"]),
         "localized_json_migration": localized_json_migration,
         "localized_json_validation": localized_json_validation,
         "shard_validation": shard_validation,
