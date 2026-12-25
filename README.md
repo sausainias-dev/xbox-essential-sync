@@ -22,6 +22,8 @@ The browser reads published SellAuth theme assets only; it does not call Microso
 
 The full ownership and identity contract is in [`data-source-ownership.md`](docs/data-source-ownership.md) and `data/editorial/xbox-catalogue-data-contract.json`.
 
+**Live-theme transition note:** this repository branch defines and tests the new backend ownership rules, but the currently active SellAuth theme still contains legacy regional-cover and hard-coded cover fallback logic. Its gallery renderer is disabled and it only shows the legacy manually supplied trailer fields. Those frontend overrides must be removed and the Microsoft gallery/trailer mapping completed in the later theme integration stage. No live theme has been changed in this stage, and this branch must not be published until that integration is complete.
+
 ## Durable database and generated feeds
 
 - `data/catalogue.local.json` is the canonical durable merged record store. It keeps active and unavailable games, DLC and non-game product records.
