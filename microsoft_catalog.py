@@ -639,7 +639,10 @@ class MicrosoftCatalog:
         mobile_fields = (
             "ProductType", "IsEAPlay", "ReviewScore", "ReviewCount",
             "ContentRating", "ApproximateSizeInBytes", "ConsoleComingSoonDate",
-            "AllowedPlatforms", "XboxConsoleGenCompatible", "XboxTitleId",
+            "AllowedPlatforms", "XboxConsoleGenCompatible", "XboxTitleId", "XCloudTitleId",
+            "ParentProductId", "ParentProductID", "ParentProductIds",
+            "BaseGameProductId", "BaseGameProductID", "GameProductId", "GameProductID",
+            "ParentProducts", "RelatedProduct", "RelatedProducts", "RelatedProductIds",
             "ImageTile", "ImagePoster", "ImageHero", "ImageTitledHero",
             "Trailers", "Screenshots",
         )
