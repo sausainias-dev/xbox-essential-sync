@@ -65,7 +65,7 @@ def write_chunked_catalogue_assets(
         raise SystemExit("Validated Microsoft catalogue has no game records.")
 
     prefix = '{"games":['
-    suffix = "]}\\n"
+    suffix = "]}" + chr(10)
     wrapper_bytes = len((prefix + suffix).encode("utf-8"))
     groups: list[list[str]] = []
     current: list[str] = []
@@ -111,7 +111,7 @@ def write_chunked_catalogue_assets(
     manifest["catalogue_chunk_game_count"] = len(games)
     manifest["catalogue_payload_sha256"] = source_sha256
     manifest["catalogue_chunks"] = descriptors
-    manifest_text = json.dumps(manifest, ensure_ascii=False, separators=(",", ":")) + "\\n"
+    manifest_text = json.dumps(manifest, ensure_ascii=False, separators=(",", ":")) + chr(10)
     manifest_raw = manifest_text.encode("utf-8")
     if len(manifest_raw) > max_chunk_bytes:
         raise RuntimeError("Catalogue manifest exceeds configured SellAuth asset size limit.")
@@ -253,14 +253,14 @@ def patch_core(core_path: Path) -> None:
         text = text[:statement_start] + replacement + text[statement_end:]
     else:
         external_dates = re.compile(
-            r"(['\"])https://sausainias[.]dev[.]github[.]io/xbox-essential-sync/xbox-essential-added-dates[.]json(?:\?[^'\"]*)?\1"
+            r"(['\"])https://sausainias[.]github[.]io/xbox-essential-sync/xbox-essential-added-dates[.]json(?:\?[^'\"]*)?\1"
         )
         text = external_dates.sub(
             "new URL('xbox-catalogue-added-dates.json', catalogueAssetBase || window.location.href).href",
             text,
         )
 
-    if "sausainias.dev.github.io/xbox-essential-sync/xbox-essential-added-dates.json" in text:
+    if "sausainias.github.io/xbox-essential-sync/xbox-essential-added-dates.json" in text:
         raise RuntimeError("External GitHub Pages data URL remains in catalogue core.")
     if "raw.githubusercontent.com/sausainias-dev/xbox-essential-sync/main/xbox-essential.json" in text:
         raise RuntimeError("External GitHub catalogue URL remains in catalogue core.")
