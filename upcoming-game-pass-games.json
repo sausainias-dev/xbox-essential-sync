@@ -1,6 +1,6 @@
 {
   "source": "Microsoft Xbox Game Pass public catalog",
-  "updated_at": "2026-12-25T17:59:15.444330+00:00",
+  "updated_at": "2026-12-25T18:07:40.700999+00:00",
   "count": 13,
   "games": [
     {
@@ -1672,9 +1672,9 @@
         "Simulation"
       ],
       "platforms": [
-        "PC (Microsoft Windows)",
         "Xbox One",
         "Xbox Series X|S",
+        "PC (Microsoft Windows)",
         "Handheld"
       ],
       "plan_added_date_sources": {
