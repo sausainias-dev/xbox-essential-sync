@@ -810,8 +810,14 @@ def validate_retired_theme_assets_unreferenced(theme_dir: Path) -> None:
             continue
         for filename in retired_names:
             if filename in content:
+                matching_lines = [
+                    f"{line_number}: {line[:500]}"
+                    for line_number, line in enumerate(content.splitlines(), start=1)
+                    if filename in line
+                ][:5]
                 raise RuntimeError(
-                    f"Refusing to retire {filename}: it is still referenced by {source.relative_to(theme_dir)}."
+                    f"Refusing to retire {filename}: it is still referenced by "
+                    f"{source.relative_to(theme_dir)}. Matching lines: {matching_lines}"
                 )
 
 
