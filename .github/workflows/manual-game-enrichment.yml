@@ -11,7 +11,7 @@ permissions:
 
 jobs:
   save-enrichment:
-    if: github.event.issue.user.login == 'sausainias-dev' && startsWith(github.event.issue.title, '[Game data]')
+    if: github.event.issue.user.login == 'sausainias-dev' && github.actor == 'sausainias-dev' && startsWith(github.event.issue.title, '[Game data]')
     runs-on: ubuntu-latest
     steps:
       - name: Check out local catalogue
