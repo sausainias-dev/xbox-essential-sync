@@ -679,6 +679,13 @@ def merge_local_catalogue(
         raise RuntimeError("Local DB DLC collection is invalid.")
     if not isinstance(db.get("non_game_products", {}), dict):
         db["non_game_products"] = {}
+    db["source_policy"] = {
+        "microsoft": "authoritative names, descriptions, artwork, screenshots, trailers, platforms, genres, release dates, developer/publisher facts, approximate size, original content ratings, and current Game Pass membership",
+        "local": "playtime estimates, localized descriptions, community fields, game modes/style, editorial notes/SEO, and curated DLC metadata",
+        "dlc_inclusion": "Microsoft ProductType=Durable plus explicit membership in a current core Game Pass plan SIGL; local DLC records never establish active membership",
+        "relationships": "Only explicit Microsoft parent/base-game relationships or separately reviewed local product-ID links; never title-inferred",
+        "deletion": "game, DLC and local editorial records are retained when absent from a single Microsoft snapshot; active status is refreshed separately",
+    }
 
     # Seed only missing records from the recovered, explicitly curated DLC index.
     # Existing manual DLC records always win and are never overwritten here.
@@ -916,7 +923,9 @@ def merge_local_catalogue(
             dlc_record["base_game_id"] = parent_key
             parent_record = records.get(parent_key) if parent_key else None
             parent_data = parent_record.get("data", {}) if isinstance(parent_record, dict) else {}
-            dlc_record["base_game_name"] = parent_data.get("name") if isinstance(parent_data, dict) else None
+            dlc_record["base_game_name"] = (
+                parent_data.get("name") if isinstance(parent_data, dict) else None
+            ) or fresh.get("base_game_name")
             dlc_record["relationship_source"] = fresh.get("relationship_source")
         else:
             # Preserve only a previously explicit/curated relationship. Do not
