@@ -266,6 +266,7 @@ def apply_specialized_editorial_data(catalog: dict, db: dict, editorial_dir: Pat
         "sources": {},
         "matched_records": 0,
         "applied_values": 0,
+        "unchanged_values": 0,
         "ambiguous_matches": 0,
         "unmatched_records": 0,
     }
@@ -315,6 +316,7 @@ def apply_specialized_editorial_data(catalog: dict, db: dict, editorial_dir: Pat
         data = record.setdefault("data", {})
         row = active_by_pid.get(pid, data)
         applied = 0
+        unchanged = 0
         for field in allowed:
             value = item.get(field)
             if value in (None, "", [] , {}):
@@ -331,6 +333,8 @@ def apply_specialized_editorial_data(catalog: dict, db: dict, editorial_dir: Pat
                     data[field] = merged_locales
                     row[field] = copy.deepcopy(merged_locales)
                     applied += 1
+                else:
+                    unchanged += 1
                 continue
             current = data.get(field)
             if overwrite or current in (None, "", [], {}):
@@ -338,6 +342,8 @@ def apply_specialized_editorial_data(catalog: dict, db: dict, editorial_dir: Pat
                     data[field] = copy.deepcopy(value)
                     row[field] = copy.deepcopy(value)
                     applied += 1
+                else:
+                    unchanged += 1
         source_map = item.get("localized_description_sources")
         if isinstance(source_map, dict):
             current_sources = data.get("localized_description_sources")
@@ -354,9 +360,12 @@ def apply_specialized_editorial_data(catalog: dict, db: dict, editorial_dir: Pat
                 data["localized_description_sources"] = merged_sources
                 row["localized_description_sources"] = copy.deepcopy(merged_sources)
                 applied += 1
-        if applied:
+            else:
+                unchanged += 1
+        if applied or unchanged:
             stats["matched_records"] += 1
             stats["applied_values"] += applied
+            stats["unchanged_values"] += unchanged
 
     local_fields = {"game_modes", "game_style"}
     playtime_fields = {
@@ -378,12 +387,16 @@ def apply_specialized_editorial_data(catalog: dict, db: dict, editorial_dir: Pat
     ):
         rows = load_collection(filename)
         before = stats["applied_values"]
+        before_matched = stats["matched_records"]
+        before_unchanged = stats["unchanged_values"]
         for item in rows:
             if isinstance(item, dict):
                 apply_item(filename, item, allowed)
         stats["sources"][filename] = {
             "rows": len(rows),
+            "matched_records": stats["matched_records"] - before_matched,
             "applied_values": stats["applied_values"] - before,
+            "unchanged_values": stats["unchanged_values"] - before_unchanged,
         }
 
     # Language-specific files own only their language's description text.
@@ -397,6 +410,8 @@ def apply_specialized_editorial_data(catalog: dict, db: dict, editorial_dir: Pat
         locale = match.group(1).lower()
         rows = load_collection(path.name)
         before = stats["applied_values"]
+        before_matched = stats["matched_records"]
+        before_unchanged = stats["unchanged_values"]
         for name, value in rows.items():
             if not isinstance(value, dict):
                 continue
@@ -414,7 +429,9 @@ def apply_specialized_editorial_data(catalog: dict, db: dict, editorial_dir: Pat
             apply_item(path.name, item, {"localized_descriptions"})
         stats["sources"][path.name] = {
             "rows": len(rows),
+            "matched_records": stats["matched_records"] - before_matched,
             "applied_values": stats["applied_values"] - before,
+            "unchanged_values": stats["unchanged_values"] - before_unchanged,
         }
 
     # Editorial DLC metadata may enrich a Microsoft-listed Durable row, but it
