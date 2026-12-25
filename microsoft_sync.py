@@ -19,6 +19,8 @@ from local_catalogue import (
     filter_dlc_from_upcoming,
     merge_local_catalogue,
     save_local_database,
+    build_active_dlc_catalogue,
+    validate_dlc_catalogue,
     validate_local_database,
     validate_storefront_catalogue,
 )
@@ -28,6 +30,7 @@ CATALOG_PATH = ROOT / "xbox-essential.json"
 UPCOMING_JSON_PATH = ROOT / "upcoming-game-pass-games.json"
 UPCOMING_HTML_PATH = ROOT / "upcoming-game-pass-games.html"
 ADDED_DATES_PATH = ROOT / "xbox-essential-added-dates.json"
+DLC_CATALOG_PATH = ROOT / "xbox-essential-dlc.json"
 SOURCE_NAME = "Microsoft Xbox Game Pass public catalog"
 LEGACY_HOST = "gamescriptions.com"
 
@@ -131,6 +134,42 @@ def validate_outputs(snapshot: dict, catalog: dict, upcoming: dict) -> dict:
     if any(not key for key in normalized_titles):
         raise RuntimeError("Converted catalogue contains an empty normalized title.")
 
+    durable_source = snapshot.get("durable_products", [])
+    dlc_rows = catalog.get("dlc_products", [])
+    if not isinstance(durable_source, list) or not isinstance(dlc_rows, list):
+        raise RuntimeError("Microsoft Durable DLC source/output must be arrays.")
+    source_dlc_ids = [str(row.get("product_id") or "").strip().upper()
+                      for row in durable_source if isinstance(row, dict)]
+    output_dlc_ids = [str(row.get("product_id") or "").strip().upper()
+                      for row in dlc_rows if isinstance(row, dict)]
+    if (
+        len(source_dlc_ids) != len(durable_source)
+        or len(output_dlc_ids) != len(dlc_rows)
+        or len(source_dlc_ids) != len(set(source_dlc_ids))
+        or set(source_dlc_ids) != set(output_dlc_ids)
+    ):
+        raise RuntimeError("Microsoft Durable product IDs do not reconcile with the DLC feed.")
+    raw_membership = snapshot.get("raw_membership") or {}
+    for item in dlc_rows:
+        name = str(item.get("name") or item.get("product_id") or "unknown DLC")
+        pid = str(item.get("product_id") or "").strip().upper()
+        plans = item.get("plans")
+        if item.get("product_type") != "Durable" or item.get("is_game") is not False or item.get("is_dlc") is not True:
+            raise RuntimeError(f"Microsoft DLC classification is invalid for {name}.")
+        if (
+            not isinstance(plans, list)
+            or not plans
+            or not set(plans).issubset({"essential", "pc", "premium", "ultimate"})
+        ):
+            raise RuntimeError(f"Microsoft Durable product is not in an active Game Pass plan: {name}.")
+        if not set(plans).issubset(set(raw_membership.get(pid, []))):
+            raise RuntimeError(f"Microsoft Durable product plan membership does not reconcile for {name}.")
+        parsed_dlc_url = urlparse(str(item.get("url") or ""))
+        if parsed_dlc_url.scheme != "https" or parsed_dlc_url.hostname != "www.xbox.com":
+            raise RuntimeError(f"Microsoft Durable product has a non-Microsoft Store URL: {name}.")
+        if item.get("base_game_product_id") is not None or item.get("base_game_link_status") != "unresolved":
+            raise RuntimeError(f"Unverified DLC parent relationship was unexpectedly populated for {name}.")
+
     upcoming_games = upcoming.get("games")
     if upcoming.get("source") != SOURCE_NAME or not isinstance(upcoming_games, list):
         raise RuntimeError("Upcoming games feed is not Microsoft-backed.")
@@ -173,6 +212,7 @@ def validate_outputs(snapshot: dict, catalog: dict, upcoming: dict) -> dict:
         "game_count": len(games),
         "service_counts": actual_counts,
         "upcoming_count": len(upcoming_games),
+        "durable_dlc_count": len(dlc_rows),
         "metadata_coverage": coverage,
     }
 
@@ -227,6 +267,7 @@ def main() -> None:
     manual_summary = apply_manual_enrichment(catalog, local_db)
     manual_editorial_outputs = build_manual_editorial_outputs(local_db)
     upcoming = filter_dlc_from_upcoming(upcoming, local_db)
+    dlc_catalogue = build_active_dlc_catalogue(local_db, snapshot.get("updated_at"))
     ultimate_page = (catalog.get("service_pages") or {}).get("ultimate")
     if isinstance(ultimate_page, dict):
         ultimate_page["upcoming_games"] = upcoming.get("games", [])
@@ -239,6 +280,7 @@ def main() -> None:
         ]
 
     summary["storefront"] = validate_storefront_catalogue(catalog)
+    summary["dlc_catalogue"] = validate_dlc_catalogue(dlc_catalogue, local_db)
     summary["manual_enrichment"] = manual_summary
     summary["local_database"] = validate_local_database(local_db)
     added_dates = build_added_dates_index(catalog)
@@ -260,6 +302,7 @@ def main() -> None:
         (CATALOG_PATH, _json_text(catalog)),
         (UPCOMING_JSON_PATH, _json_text(upcoming)),
         (ADDED_DATES_PATH, _json_text(added_dates)),
+        (DLC_CATALOG_PATH, _json_text(dlc_catalogue)),
         (UPCOMING_HTML_PATH, render_upcoming_html(upcoming)),
         *manual_editorial_outputs.items(),
     )
