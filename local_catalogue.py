@@ -1511,7 +1511,7 @@ def validate_local_database(db: dict, allow_legacy_durable: bool = False) -> dic
         source_ids = data.get("source_product_ids") if isinstance(data.get("source_product_ids"), list) else []
         for source_pid in source_ids:
             source_pid = str(source_pid).strip().upper()
-            if not source_pid:
+            if not source_pid or source_pid == str(pid or "").strip().upper():
                 continue
             if source_pid in ids:
                 raise RuntimeError(f"Duplicate Microsoft source product ID in local DB: {source_pid}")
