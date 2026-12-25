@@ -805,6 +805,7 @@ class SellAuthPublisherTests(unittest.TestCase):
             (theme / "layouts").mkdir(parents=True)
             assets.mkdir(parents=True)
             (theme / "layouts" / "master.njk").write_text(
+                '<link href="{{ \'subli-game-detail-cinematic.css\' | assetUrl }}?v=old" rel="stylesheet"/>\\n'
                 '<script src="{{ \'custom.js\' | assetUrl }}?v=old"></script>\\n'
                 '<script src="{{ \'xbox-catalogue-core.js\' | assetUrl }}?v=old"></script>',
                 encoding="utf-8",
@@ -861,6 +862,10 @@ class SellAuthPublisherTests(unittest.TestCase):
             self.assertTrue((assets / "keep-existing.css").is_file())
             self.assertTrue((assets / "xbox-essential.json").is_file())
             self.assertTrue((assets / "upcoming-game-pass-games.json").is_file())
+            self.assertEqual(
+                (assets / "subli-game-detail-cinematic.css").read_text(encoding="utf-8"),
+                theme_css_source.read_text(encoding="utf-8"),
+            )
             catalogue_asset_manifest = json.loads((assets / "xbox-essential.json").read_text(encoding="utf-8"))
             self.assertEqual(catalogue_asset_manifest["catalogue_asset_schema"], "sharded-v1")
             self.assertEqual(catalogue_asset_manifest["catalogue_chunk_game_count"], 1)
@@ -895,6 +900,7 @@ class SellAuthPublisherTests(unittest.TestCase):
             upcoming_hash = hashlib.sha256((assets / "upcoming-game-pass-games.json").read_bytes()).hexdigest()[:16]
             custom_hash = hashlib.sha256((assets / "custom.js").read_bytes()).hexdigest()[:16]
             core_hash = hashlib.sha256((assets / "xbox-catalogue-core.js").read_bytes()).hexdigest()[:16]
+            theme_css_hash = hashlib.sha256((assets / "subli-game-detail-cinematic.css").read_bytes()).hexdigest()[:16]
             core_js = (assets / "xbox-catalogue-core.js").read_text(encoding="utf-8")
             upcoming_js = (assets / "upcoming-game-pass-games.js").read_text(encoding="utf-8")
             master = (theme / "layouts" / "master.njk").read_text(encoding="utf-8")
@@ -902,6 +908,7 @@ class SellAuthPublisherTests(unittest.TestCase):
             self.assertIn("upcoming-game-pass-games.json?v=" + upcoming_hash, upcoming_js)
             self.assertIn("custom.js' | assetUrl }}?v=" + custom_hash, master)
             self.assertIn("xbox-catalogue-core.js' | assetUrl }}?v=" + core_hash, master)
+            self.assertIn("subli-game-detail-cinematic.css' | assetUrl }}?v=" + theme_css_hash, master)
 
 
 if __name__ == "__main__":
