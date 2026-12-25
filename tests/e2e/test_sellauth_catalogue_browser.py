@@ -151,17 +151,6 @@ window.__xboxE2eOpenClicks = [];
 window.__xboxE2eAllClicks = [];
 window.__xboxE2ePointerEvents = [];
 window.__xboxE2eWindowEvents = [];
-["pointerdown","pointerup","pointercancel","mousedown","mouseup","click"].includes(this.type)) {
-    const target = this.target instanceof Element ? this.target : null;
-    window.__xboxE2eCancelCalls.push({
-      type:this.type,
-      target:target && target.tagName,
-      targetClass:target && String(target.className || "").slice(0,120),
-      stack:(new Error("preventDefault trace")).stack
-    });
-  }
-  return __e2eOriginalPreventDefault.call(this);
-};
 ["pointerdown","pointerup","pointercancel","mousedown","mouseup","click"].forEach(type => {
   window.addEventListener(type, event => {
     const target = event.target instanceof Element ? event.target : null;
