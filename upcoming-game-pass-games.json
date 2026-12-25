@@ -1,6 +1,6 @@
 {
   "source": "Microsoft Xbox Game Pass public catalog",
-  "updated_at": "2026-12-25T01:29:09.292192+00:00",
+  "updated_at": "2026-12-25T05:16:42.589289+00:00",
   "count": 13,
   "games": [
     {
@@ -650,9 +650,9 @@
         "Simulation"
       ],
       "platforms": [
+        "PC (Microsoft Windows)",
         "Xbox One",
         "Xbox Series X|S",
-        "PC (Microsoft Windows)",
         "Handheld"
       ],
       "plan_added_date_sources": {
@@ -693,7 +693,7 @@
       "description": "Born from war's flames, a Phoenix ascends.",
       "developer": "KOEI TECMO GAMES",
       "publisher": "KOEI TECMO AMERICA",
-      "cover_url": "https://store-images.s-microsoft.com/image/apps.50577.13586768751060045.59b53a42-487d-46fa-9a75-05c79afc9f2d.203fd2fd-d7ed-473f-90d6-0da8a9d35979",
+      "cover_url": "https://store-images.s-microsoft.com/image/apps.3813.13586768751060045.255cd006-08dd-4023-8f63-fc87388fffb6.b911ec67-74c7-47f8-8cec-ddbaa2f0f531",
       "screenshot_urls": [
         "https://store-images.s-microsoft.com/image/apps.31622.13669779461150889.312a0566-3362-4b6e-baff-d7498fc314ca.56bd20ac-2e36-42cd-ae7b-af8010649bf1",
         "https://store-images.s-microsoft.com/image/apps.39273.13669779461150889.312a0566-3362-4b6e-baff-d7498fc314ca.7141bf13-88d6-4216-922c-83f546d99af4",
