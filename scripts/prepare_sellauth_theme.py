@@ -848,11 +848,31 @@ def main() -> None:
     version_asset_references(theme_dir)
 
     storage_estimate = estimate_theme_storage_bytes(theme_dir)
+    largest_theme_files = sorted(
+        (
+            {
+                "file": path.relative_to(theme_dir).as_posix(),
+                "bytes": path.stat().st_size,
+            }
+            for path in theme_dir.rglob("*")
+            if path.is_file()
+        ),
+        key=lambda item: item["bytes"],
+        reverse=True,
+    )[:30]
+    print(json.dumps({
+        "theme_storage_preflight": storage_estimate,
+        "retired_asset_cleanup": retired_asset_cleanup,
+        "largest_theme_files": largest_theme_files,
+    }, ensure_ascii=False, indent=2))
     if storage_estimate["theme_serialized_estimate_bytes"] > MAX_THEME_STORAGE_ESTIMATE_BYTES:
         raise RuntimeError(
             "SellAuth theme is still too close to or above its 20 MB serialized storage limit: "
-            f"{storage_estimate['theme_serialized_estimate_bytes']:,} bytes estimated. "
-            "Remove genuinely unused theme assets or reduce the store's theme storage allowance."
+            f"{storage_estimate['theme_serialized_estimate_bytes']:,} bytes estimated "
+            f"(raw={storage_estimate['theme_raw_bytes']:,}, "
+            f"binary_base64_overhead={storage_estimate['theme_binary_base64_overhead_bytes']:,}, "
+            f"retired_assets_compacted={retired_asset_cleanup['bytes_saved']:,} bytes). "
+            "See the theme_storage_preflight report above for the largest remaining files."
         )
 
     oversized_assets = [
