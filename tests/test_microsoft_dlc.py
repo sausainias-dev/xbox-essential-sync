@@ -37,7 +37,7 @@ class MicrosoftDlcTests(unittest.TestCase):
         }
         result = build_gamepass_dlc(self.products, memberships)
         self.assertEqual([row["product_id"] for row in result], [self.dlc_id])
-        self.assertEqual(result[0]["plans"], ["ultimate", "pc"])
+        self.assertEqual(result[0]["plans"], ["pc", "ultimate"])
         self.assertEqual(result[0]["product_type"], "Durable")
 
     def test_explicit_parent_is_verified_against_hydrated_game_product(self):
