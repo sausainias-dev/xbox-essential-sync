@@ -1,6 +1,6 @@
 import unittest
 
-from microsoft_compat import build_catalog, build_upcoming_feed, build_added_dates_index
+from microsoft_compat import build_catalog, build_upcoming_feed, build_added_dates_index, build_dlc_feed
 from microsoft_sync import validate_outputs
 from microsoft_catalog import PLAN_ORDER
 
@@ -65,6 +65,54 @@ class MicrosoftProductionPipelineTests(unittest.TestCase):
         self.assertEqual(catalog["games"][0]["description"], "Microsoft verified product description")
         self.assertEqual(catalog["games"][0]["plan_added_dates"], {})
         self.assertEqual(build_added_dates_index(catalog)["games"], {})
+
+    def test_dlc_feed_uses_only_microsoft_durable_membership(self):
+        snapshot, previous, _, upcoming = self.fixture()
+        snapshot["durable_products"] = [{
+            "product_id": "DLC-1",
+            "name": "Example Expansion",
+            "plans": ["ultimate"],
+            "new_plans": [],
+            "leaving_plans": [],
+            "new_plan_order": {},
+            "leaving_plan_order": {},
+        }]
+        snapshot["raw_products"] = {
+            "DLC-1": {
+                "ProductTitle": "Example Expansion",
+                "ProductType": "Durable",
+                "ProductDescriptionShort": "Official downloadable content.",
+                "AvailablePlatforms": ["XboxSeriesX"],
+                "Image_Poster": {"URL": "https://images.example.test/dlc.jpg"},
+            }
+        }
+        snapshot["raw_membership"] = {"DLC-1": ["ultimate"]}
+        catalog = build_catalog(snapshot, previous, upcoming)
+        feed = build_dlc_feed(snapshot)
+
+        self.assertEqual(feed["count"], 1)
+        self.assertEqual(feed["products"][0]["product_type"], "Durable")
+        self.assertFalse(feed["products"][0]["is_game"])
+        self.assertTrue(feed["products"][0]["is_dlc"])
+        self.assertIsNone(feed["products"][0]["base_game_product_id"])
+        self.assertEqual(catalog["dlc_products"], feed["products"])
+        result = validate_outputs(snapshot, catalog, upcoming)
+        self.assertEqual(result["durable_dlc_count"], 1)
+
+    def test_pipeline_rejects_dlc_without_active_game_pass_membership(self):
+        snapshot, previous, _, upcoming = self.fixture()
+        snapshot["durable_products"] = [{
+            "product_id": "DLC-1", "name": "Example Expansion", "plans": ["ultimate"],
+            "new_plans": [], "leaving_plans": [],
+            "new_plan_order": {}, "leaving_plan_order": {},
+        }]
+        snapshot["raw_products"] = {
+            "DLC-1": {"ProductTitle": "Example Expansion", "ProductType": "Durable"}
+        }
+        snapshot["raw_membership"] = {"DLC-1": ["ea_play"]}
+        catalog = build_catalog(snapshot, previous, upcoming)
+        with self.assertRaisesRegex(RuntimeError, "plan membership"):
+            validate_outputs(snapshot, catalog, upcoming)
 
     def test_pipeline_rejects_mismatched_plan_counts(self):
         snapshot, _, catalog, upcoming = self.fixture()
