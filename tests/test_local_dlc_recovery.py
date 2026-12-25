@@ -96,6 +96,73 @@ class LocalDlcRecoveryTests(unittest.TestCase):
             self.assertEqual(dlc["base_game_id"], None)
             self.assertEqual(result["explicit_dlc_rows_imported"], 2)
 
+    def test_recovery_zip_is_checksum_verified_and_only_allows_known_assets(self):
+        import hashlib
+        import zipfile
+        with tempfile.TemporaryDirectory() as temp:
+            path = Path(temp) / "recovery.zip"
+            payload = json.dumps({"games": [{"name": "Recovered"}]}).encode("utf-8")
+            manifest = {
+                "schema_version": 1,
+                "files": {
+                    "assets/xbox-catalogue-local-metadata.json": {
+                        "bytes": len(payload),
+                        "sha256": hashlib.sha256(payload).hexdigest(),
+                    }
+                },
+            }
+            with zipfile.ZipFile(path, "w") as archive:
+                archive.writestr("assets/xbox-catalogue-local-metadata.json", payload)
+                archive.writestr("manifest.json", json.dumps(manifest))
+            with unittest.mock.patch.object(
+                IMPORTER, "REQUIRED", {"xbox-catalogue-local-metadata.json"}
+            ):
+                recovered = IMPORTER.load_recovery_archive(path)
+            self.assertEqual(
+                json.loads(recovered["assets/xbox-catalogue-local-metadata.json"])["games"][0]["name"],
+                "Recovered",
+            )
+
+    def test_recovery_zip_rejects_checksum_mismatch(self):
+        import zipfile
+        with tempfile.TemporaryDirectory() as temp:
+            path = Path(temp) / "recovery.zip"
+            payload = b'{"games":[]}'
+            manifest = {
+                "files": {
+                    "assets/xbox-catalogue-local-metadata.json": {
+                        "bytes": len(payload),
+                        "sha256": "0" * 64,
+                    }
+                }
+            }
+            with zipfile.ZipFile(path, "w") as archive:
+                archive.writestr("assets/xbox-catalogue-local-metadata.json", payload)
+                archive.writestr("manifest.json", json.dumps(manifest))
+            with self.assertRaisesRegex(RuntimeError, "checksum mismatch"):
+                IMPORTER.load_recovery_archive(path)
+
+    def test_archive_locales_are_used_before_reduced_live_theme_locales(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            theme = root / "theme"
+            (theme / "locales").mkdir(parents=True)
+            editorial = root / "editorial"
+            for locale in ("lt", "en", "de"):
+                (theme / "locales" / f"{locale}.json").write_text(
+                    json.dumps({"hello": "Reduced " + locale}), encoding="utf-8"
+                )
+            recovery = {
+                f"locales/{locale}.json": json.dumps({"hello": "Original " + locale}).encode()
+                for locale in ("lt", "en", "de")
+            }
+            result = IMPORTER.import_theme_locales(theme, editorial, recovery)
+            self.assertEqual(len(result["imported"]), 3)
+            self.assertEqual(
+                json.loads((editorial / "locales" / "lt.json").read_text())["hello"],
+                "Original lt",
+            )
+
     def test_sell_auth_interface_locales_are_imported_once_without_overwrite(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)
