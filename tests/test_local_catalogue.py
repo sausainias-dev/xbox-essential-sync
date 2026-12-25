@@ -132,12 +132,9 @@ class LocalCatalogueTests(unittest.TestCase):
             "base_game_url": None,
             "base_game_link_status": "unresolved",
         }]
-        previous = {
-            "source": "Previous published catalogue",
-            "games": [],
-            "service_pages": {},
-            "addition_date_coverage": {},
-        }
+        previous = self.make_catalogue([
+            self.game("OLDGAME11111", "Previously Published Game")
+        ])
 
         with tempfile.TemporaryDirectory() as temp:
             path = Path(temp) / "catalogue.local.json"
