@@ -14,6 +14,7 @@ from catalogue_helpers import PLAN_ORDER, render_upcoming_html
 from microsoft_catalog import MicrosoftCatalog
 from microsoft_compat import build_added_dates_index, build_catalog, build_upcoming_feed, title_key
 from local_catalogue import (
+    apply_manual_enrichment,
     filter_dlc_from_upcoming,
     merge_local_catalogue,
     save_local_database,
@@ -199,6 +200,7 @@ def main() -> None:
         excluded_count=snapshot.get("product_type_excluded_count"),
         persist=False,
     )
+    manual_summary = apply_manual_enrichment(catalog, local_db)
     upcoming = filter_dlc_from_upcoming(upcoming, local_db)
     ultimate_page = (catalog.get("service_pages") or {}).get("ultimate")
     if isinstance(ultimate_page, dict):
@@ -212,6 +214,7 @@ def main() -> None:
         ]
 
     summary["storefront"] = validate_storefront_catalogue(catalog)
+    summary["manual_enrichment"] = manual_summary
     summary["local_database"] = validate_local_database(local_db)
     added_dates = build_added_dates_index(catalog)
 
