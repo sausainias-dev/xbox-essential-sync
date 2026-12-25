@@ -262,7 +262,8 @@ class SellAuthPublisherTests(unittest.TestCase):
             (assets / "xbox-catalogue-core.js").write_text(
                 "const maps = ['xbox-game-pass-ultimate-de-descriptions.json', "
                 "'xbox-game-pass-ultimate-fr-descriptions.json', "
-                "'xbox-game-pass-ultimate-es-descriptions.json'];",
+                "'xbox-game-pass-ultimate-es-descriptions.json']; "
+                "const cache = '?v=20261224-phase1-localized-maps-v1';",
                 encoding="utf-8",
             )
             for lang in ("de", "fr", "es"):
