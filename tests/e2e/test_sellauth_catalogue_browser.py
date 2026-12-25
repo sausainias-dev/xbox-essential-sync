@@ -132,6 +132,20 @@ FIXTURE = r"""<!doctype html>
     </div>
   </div>
 </section>
+<script>
+window.__xboxE2eOpenClicks = [];
+document.addEventListener("click", event => {
+  const button = event.target instanceof Element ? event.target.closest("[data-xbox-open]") : null;
+  if (button) window.__xboxE2eOpenClicks.push({phase:"capture", key:button.dataset.xboxOpen, defaultPrevented:event.defaultPrevented});
+}, true);
+document.addEventListener("click", event => {
+  const button = event.target instanceof Element ? event.target.closest("[data-xbox-open]") : null;
+  if (button) window.__xboxE2eOpenClicks.push({
+    phase:"bubble", key:button.dataset.xboxOpen, defaultPrevented:event.defaultPrevented,
+    modalHidden:document.querySelector("[data-xbox-modal]")?.hidden
+  });
+}, false);
+</script>
 <script src="/themes/257033/assets/xbox-catalogue-core.js"></script>
 </body>
 </html>
@@ -289,10 +303,21 @@ def main() -> None:
                 modal_state = desktop.locator("[data-xbox-modal]").evaluate(
                     "element => ({hidden:element.hidden, ariaHidden:element.getAttribute('aria-hidden')})"
                 )
+                click_events = desktop.evaluate("() => window.__xboxE2eOpenClicks || []")
+                feed_match = await desktop.evaluate("""async key => {
+                  const script = document.querySelector('script[src*="xbox-catalogue-core.js"]');
+                  const feedUrl = new URL("xbox-essential.json", script.src).href;
+                  const response = await fetch(feedUrl);
+                  const payload = await response.json();
+                  const games = Array.isArray(payload) ? payload : (payload.games || []);
+                  const match = games.find(game => game.url === key || game.name === key);
+                  return {feedUrl, matched:!!match, matchedName:match && match.name, matchedUrl:match && match.url};
+                }""", clicked_game_key)
                 require(not modal_state["hidden"],
                         "Game modal did not open after clicking the matching card. "
                         + json.dumps({"game": candidate_name, "key": clicked_game_key,
-                                      "modal": modal_state, "page_errors": desktop_errors}, ensure_ascii=False))
+                                      "modal": modal_state, "page_errors": desktop_errors,
+                                      "click_events": click_events, "feed_match": feed_match}, ensure_ascii=False))
                 modal_title = desktop.locator("[data-xbox-modal-title]").inner_text()
                 require(candidate_name.lower() in modal_title.lower(), "Opened modal title does not match the selected game.")
                 gallery_items = desktop.locator("[data-xbox-gallery-open]")
