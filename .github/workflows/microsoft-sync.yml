@@ -265,8 +265,15 @@ jobs:
             echo "::error::SellAuth theme push did not confirm completion."
             exit 1
           fi
-          if ! grep -Eq 'Deleted:[[:space:]]*0([^0-9]|$)' <<< "$output"; then
-            echo "::error::SellAuth reported a delete or did not confirm zero deletions. Review the theme sync log."
+          expected_deletes="$(python - <<'PY'
+          import json
+          from pathlib import Path
+          manifest = json.loads((Path("themes/257033/assets") / "xbox-catalogue-publish-manifest.json").read_text(encoding="utf-8"))
+          print(int(manifest.get("retired_theme_assets", {}).get("deletions", -1)))
+          PY
+          )"
+          if ! grep -Eq "Deleted:[[:space:]]*${expected_deletes}([^0-9]|$)" <<< "$output"; then
+            echo "::error::SellAuth deletion count did not match the explicit audited allowlist (${expected_deletes}). Review the theme sync log."
             exit 1
           fi
 
