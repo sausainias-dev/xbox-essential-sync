@@ -433,12 +433,8 @@ def main() -> None:
                 require(cover_style["naturalWidth"] > 0 and cover_style["naturalHeight"] > 0,
                         f"Microsoft cover image did not load: {cover_style}")
                 clicked_game_key = matching_card.get_attribute("data-xbox-open") or ""
-                card_media = matching_card.locator("[data-xbox-card-media]")
-                require(card_media.count() == 1, f"Microsoft media previews are missing from the card: {candidate_name}")
-                require(card_media.locator("[data-xbox-card-photo]").count() > 0,
-                        f"Microsoft screenshots are missing from the card: {candidate_name}")
-                require(card_media.locator("[data-xbox-card-video]").count() == 1,
-                        f"Microsoft video preview is missing from the card: {candidate_name}")
+                require(matching_card.locator("[data-xbox-card-media]").count() == 0,
+                        "Catalogue cards must not render screenshot/video thumbnail strips; media belongs in the detail modal.")
                 click_target = matching_card.evaluate("""element => {
                   const rect = element.getBoundingClientRect();
                   const x = rect.left + rect.width / 2;
@@ -542,7 +538,11 @@ def main() -> None:
                 require(not desktop_errors, "Desktop JavaScript errors: " + "; ".join(desktop_errors))
                 modal_video_count = desktop.locator(".sa-xbox-media-videos").count()
                 require(modal_video_count > 0, "Microsoft trailer player was not rendered in the game modal.")
-                results.append({"case": "card media + size + age + modal gallery/video", "title": modal_title,
+                require(desktop.locator(".sa-xbox-media-video a").count() == 0,
+                        "Raw Open trailer/DASH stream links must not be exposed; playback stays in the modal player.")
+                require(desktop.locator(".sa-xbox-media-video video, .sa-xbox-media-video iframe").count() > 0,
+                        "The modal trailer section must contain an embedded/native player.")
+                results.append({"case": "clean cover cards + size/age + modal gallery/video", "title": modal_title,
                                 "gallery_images": gallery_count, "video_sections": modal_video_count,
                                 "card_facts": card_facts})
 
@@ -606,11 +606,8 @@ def main() -> None:
                 )
                 require(mobile_cover_style["objectFit"] == "contain" and mobile_cover_style["transform"] == "none",
                         f"Mobile Microsoft cover is cropped or zoomed: {mobile_cover_style}")
-                mobile_card_media = mobile_card.locator("[data-xbox-card-media]")
-                require(mobile_card_media.locator("[data-xbox-card-photo]").count() > 0,
-                        "Mobile game card did not render Microsoft photo thumbnails.")
-                require(mobile_card_media.locator("[data-xbox-card-video]").count() == 1,
-                        "Mobile game card did not render the Microsoft video preview.")
+                require(mobile_card.locator("[data-xbox-card-media]").count() == 0,
+                        "Mobile catalogue cards must not render screenshot/video thumbnail strips.")
                 mobile_title = mobile_card.locator(".sa-xbox-game-title")
                 mobile_title.wait_for(state="visible", timeout=10000)
                 mobile_title.scroll_into_view_if_needed()
