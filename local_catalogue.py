@@ -575,7 +575,11 @@ def build_manual_editorial_outputs(db: dict, overlay: dict | None = None) -> dic
             raise RuntimeError(f"Localized description asset has an invalid games object: {filename}")
         for pid, description in relevant:
             data = products.get(pid, {})
-            name = data.get("name") or entries[pid].get("name")
+            source_entry = next(
+                (value for key, value in entries.items() if str(key).strip().upper() == pid and isinstance(value, dict)),
+                {},
+            )
+            name = data.get("name") or source_entry.get("name")
             if not name:
                 raise RuntimeError(f"Cannot resolve game title for localized description {pid}/{locale}.")
             item = games.setdefault(name, {})
