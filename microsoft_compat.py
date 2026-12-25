@@ -16,9 +16,8 @@ DATE_PASSES = {
     "ubisoft_classics": (PASS_IDS["ubisoft_classics"], PASS_UBISOFT_PC),
 }
 PRESERVED_FIELDS = (
-    # Editorial/research enrichment not currently exposed by Microsoft's API.
-    # All catalogue identity, membership and core product metadata comes from Microsoft.
-    "game_modes", "game_style", "trailer_url", "gameplay_url",
+    # Preserve only local community/editorial fields not owned by Microsoft's Store API.
+    "game_modes", "game_style",
     "playtime_category", "playtime_hours", "community_rating",
     "community_sentiment", "community_rating_count", "community_total",
     "community_status_counts",
@@ -145,17 +144,145 @@ def _image(product, *keys):
                     return "https:" + url if url.startswith("//") else url
     return None
 
+def _media_url(value):
+    if isinstance(value, dict):
+        value = value.get("URL") or value.get("URI") or value.get("Url") or value.get("Uri")
+    if not isinstance(value, str) or not value.strip():
+        return None
+    value = value.strip()
+    if value.startswith("//"):
+        value = "https:" + value
+    return value if value.startswith("https://") else None
+
+
 def _screenshots(product):
     result = []
     for shot in product.get("Screenshots") or []:
-        if not isinstance(shot, dict):
-            continue
-        url = shot.get("URL") or shot.get("URI")
-        if isinstance(url, str) and url:
-            url = "https:" + url if url.startswith("//") else url
-            if url.startswith("https://") and url not in result:
-                result.append(url)
+        url = _media_url(shot)
+        if url and url not in result:
+            result.append(url)
     return result[:40]
+
+
+def _all_images(product):
+    result = []
+    known = (
+        ("poster", ("Image_Poster", "ImagePoster")),
+        ("tile", ("Image_Tile", "ImageTile")),
+        ("hero", ("Image_Hero", "ImageHero")),
+        ("titled_hero", ("Image_TitledHero", "ImageTitledHero")),
+    )
+    for kind, keys in known:
+        url = _media_url(next((product.get(key) for key in keys if product.get(key)), None))
+        if url and all(item["url"] != url for item in result):
+            result.append({"kind": kind, "url": url, "source": "Microsoft"})
+    for key, value in product.items():
+        if not str(key).casefold().startswith("image"):
+            continue
+        url = _media_url(value)
+        if url and all(item["url"] != url for item in result):
+            result.append({
+                "kind": re.sub(r"[^a-z0-9]+", "_", str(key).casefold()).strip("_"),
+                "url": url,
+                "source": "Microsoft",
+            })
+    return result[:24]
+
+
+def _trailers(product):
+    source = product.get("Trailers") or []
+    if isinstance(source, dict):
+        for key in ("Items", "items", "Trailers", "trailers", "Results", "results"):
+            if isinstance(source.get(key), list):
+                source = source[key]
+                break
+        else:
+            source = [source]
+    if not isinstance(source, list):
+        return []
+    result = []
+    seen = set()
+    for entry in source:
+        if not isinstance(entry, dict):
+            continue
+        url = None
+        for key in ("URL", "URI", "Url", "Uri", "VideoUrl", "TrailerUrl", "StreamUrl", "PlaybackUrl"):
+            if entry.get(key):
+                url = _media_url(entry[key])
+                if url:
+                    break
+        if not url or url in seen:
+            continue
+        seen.add(url)
+        title = next((entry.get(key) for key in (
+            "Title", "Name", "LocalizedTitle", "LocalizedName", "TrailerType", "Type"
+        ) if isinstance(entry.get(key), str) and entry.get(key).strip()), "Trailer")
+        thumbnail = next((candidate for candidate in (
+            entry.get("Thumbnail"), entry.get("ThumbnailUrl"),
+            entry.get("PreviewImage"), entry.get("PreviewImageUrl"),
+            entry.get("Image"), entry.get("ImageUrl")
+        ) if _media_url(candidate)), None)
+        result.append({
+            "title": str(title).strip()[:180],
+            "url": url,
+            "type": str(entry.get("TrailerType") or entry.get("Type") or "trailer")[:80],
+            **({"thumbnail_url": _media_url(thumbnail)} if thumbnail else {}),
+            "source": "Microsoft",
+        })
+    return result[:12]
+
+
+def _content_rating(product):
+    raw = product.get("ContentRating")
+    if raw in (None, "", [], {}):
+        return None, None, None, None
+    system = value = None
+    age = None
+    candidates = raw if isinstance(raw, list) else [raw]
+    for entry in candidates:
+        if isinstance(entry, str):
+            match = re.match(r"^\\s*(ESRB|PEGI|IARC|USK|CERO|ACB)\\s*[:\\-]\\s*(.+?)\\s*$", entry, re.I)
+            if match:
+                system = system or match.group(1).upper()
+                value = value or match.group(2)
+            elif not value:
+                value = entry.strip()
+            continue
+        if not isinstance(entry, dict):
+            continue
+        for key in ("RatingSystem", "RatingSystemName", "System", "Board", "RatingBoard", "Organization"):
+            candidate = entry.get(key)
+            if isinstance(candidate, str) and candidate.strip():
+                system = system or candidate.strip()
+        for key in ("RatingValue", "Rating", "DisplayRating", "RatingDescription", "Value", "Name"):
+            candidate = entry.get(key)
+            if isinstance(candidate, str) and candidate.strip():
+                value = value or candidate.strip()
+            elif isinstance(candidate, dict):
+                nested = candidate.get("Value") or candidate.get("Name") or candidate.get("Description")
+                if isinstance(nested, str) and nested.strip():
+                    value = value or nested.strip()
+        for key in ("Age", "MinimumAge", "MinimumAgeYears"):
+            candidate = entry.get(key)
+            if isinstance(candidate, (int, float)) and not isinstance(candidate, bool) and candidate >= 0:
+                age = age or int(candidate)
+    if value and not system:
+        match = re.match(r"^\\s*(ESRB|PEGI|IARC|USK|CERO|ACB)\\s*[:\\-]\\s*(.+?)\\s*$", value, re.I)
+        if match:
+            system, value = match.group(1).upper(), match.group(2)
+    return copy.deepcopy(raw), system, value, age
+
+
+def _size_bytes(product):
+    value = product.get("ApproximateSizeInBytes")
+    if isinstance(value, bool):
+        return None
+    try:
+        parsed = int(value)
+    except (TypeError, ValueError, OverflowError):
+        return None
+    return parsed if 0 < parsed < 10**14 else None
+
 
 def _store_url(name, product_id, language):
     slug = re.sub(r"[^a-z0-9]+", "-", name.casefold()).strip("-") or "game"
@@ -208,12 +335,23 @@ def _microsoft_item(source_game, product, old, language):
         if value:
             item[field] = value
 
-    cover = _image(product, "Image_Poster", "Image_Tile")
-    if cover:
-        item["cover_url"] = cover
-    shots = _screenshots(product)
-    if shots:
-        item["screenshot_urls"] = shots
+    # These are Microsoft-owned fields. Explicit empty values clear stale
+    # hand-entered artwork/media so the live Store response remains authoritative.
+    item["cover_url"] = _image(product, "Image_Poster", "Image_Tile")
+    item["image_hero_url"] = _image(product, "Image_Hero")
+    item["image_titled_hero_url"] = _image(product, "Image_TitledHero")
+    item["images"] = _all_images(product)
+    item["screenshot_urls"] = _screenshots(product)
+    item["trailers"] = _trailers(product)
+    item["trailer_url"] = None
+    item["gameplay_url"] = None
+    item["approximate_size_bytes"] = _size_bytes(product)
+    rating_raw, rating_system, rating_value, rating_age = _content_rating(product)
+    item["content_rating"] = rating_raw
+    item["content_rating_system"] = rating_system
+    item["content_rating_value"] = rating_value
+    item["content_rating_age"] = rating_age
+    item["microsoft_product_type"] = str(product.get("ProductType") or "Game")
 
     categories = product.get("LocalizedCategories") or product.get("Categories") or []
     if isinstance(categories, list) and categories:
@@ -290,6 +428,29 @@ def build_catalog(snapshot, previous_catalog, upcoming_feed):
             source_game, products[source_game["product_id"]], old, snapshot["language"]
         ))
     converted_games.sort(key=lambda g:g["name"].casefold())
+    converted_dlc = []
+    for source_dlc in snapshot.get("gamepass_dlc", []):
+        product_id = str(source_dlc.get("product_id") or "")
+        product = source_dlc.get("product")
+        if not product_id or not isinstance(product, dict):
+            raise RuntimeError("Microsoft Game Pass DLC is missing its product ID or hydrated product.")
+        dlc_item = _microsoft_item({
+            "name": source_dlc.get("name") or _product_title(product),
+            "product_id": product_id,
+            "plans": list(source_dlc.get("plans") or []),
+            "new_plans": [],
+            "leaving_plans": [],
+        }, product, None, snapshot["language"])
+        dlc_item.update({
+            "entity_type": "dlc",
+            "is_dlc": True,
+            "is_game": False,
+            "microsoft_product_type": str(source_dlc.get("product_type") or "Durable"),
+            "base_game_product_id": source_dlc.get("base_game_product_id"),
+            "base_game_name": source_dlc.get("base_game_name"),
+        })
+        converted_dlc.append(dlc_item)
+    converted_dlc.sort(key=lambda item: (item["name"].casefold(), item["product_id"]))
     counts = {plan:sum(plan in g["plans"] for g in converted_games) for plan in PLAN_ORDER}
     if counts != snapshot["service_counts"]:
         raise RuntimeError(f"Converted plan counts differ from source counts: {counts} != {snapshot['service_counts']}")
@@ -336,6 +497,8 @@ def build_catalog(snapshot, previous_catalog, upcoming_feed):
         "updated_at":snapshot["updated_at"], "service_counts":counts,
         "genre_counts":genre_counts, "service_pages":service_pages,
         "game_count_unique":len(converted_games), "games":converted_games,
+        "gamepass_dlc": converted_dlc,
+        "gamepass_dlc_count": len(converted_dlc),
         "addition_date_coverage":coverage,
     }
 
