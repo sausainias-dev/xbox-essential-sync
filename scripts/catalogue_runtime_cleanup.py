@@ -130,13 +130,15 @@ def optimize_facet_index(source: str) -> str:
         raise RuntimeError("Facet index optimization could not find a unique renderFacetPanel() anchor.")
 
     builder = r"""  const facetIndexCache = new Map();
+  const facetIndexSources = new Map();
   const facetPlanLabels = {essential:'Essential',pc:'PC Game Pass',premium:'Premium',ultimate:'Ultimate',ea_play:'EA Play',ubisoft_classics:'Ubisoft Classics'};
   const facetPlaytimeLabels = {under3:'< 3 h','3to10':'3–10 h','10to20':'10–20 h','20to40':'20–40 h',over40:'> 40 h',unknown:facetCopy.unknown};
   const facetSizeLabels = {under10:'< 10 GB','10to30':'10–30 GB','30to60':'30–60 GB','60to100':'60–100 GB',over100:'> 100 GB',unknown:facetCopy.unknown};
   function buildFacetIndex() {
     const cacheKey = filter === 'dlc' ? 'dlc' : 'games';
+    const games = facetSource();
     const cached = facetIndexCache.get(cacheKey);
-    if (cached) return cached;
+    if (cached && facetIndexSources.get(cacheKey) === games) return cached;
     const maps = Object.fromEntries(FACET_GROUPS.map(key => [key, new Map()]));
     const add = (group, value, label) => {
       const token = facetToken(value);
@@ -145,7 +147,7 @@ def optimize_facet_index(source: str) -> str:
       item.count += 1;
       maps[group].set(token,item);
     };
-    facetSource().forEach(game => {
+    games.forEach(game => {
       (Array.isArray(game.plans) ? game.plans : []).forEach(value => add('plans',value,facetPlanLabels[value] || value));
       const year = catalogueReleaseYear(game) || releaseYear(game) || game.year;
       if (year) add('years',year,String(year));
@@ -160,6 +162,7 @@ def optimize_facet_index(source: str) -> str:
     });
     FACET_GROUPS.forEach(group => { facetOptions[group] = maps[group]; });
     facetIndexCache.set(cacheKey,maps);
+    facetIndexSources.set(cacheKey,games);
     return maps;
   }
 
