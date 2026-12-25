@@ -1,0 +1,403 @@
+/* SUBLI_GAME_DETAIL_CINEMATIC_V2 — canonical catalogue detail modal. */
+:root {
+  --subli-detail-blue: #377fe8;
+  --subli-detail-indigo: #526de4;
+  --subli-detail-violet: #8050d8;
+  --subli-detail-line: rgba(145,169,229,.18);
+  --subli-detail-muted: #aab7d0;
+  --subli-detail-surface: rgba(15,23,42,.96);
+}
+.sa-xbox-essential-page .sa-xbox-modal {
+  z-index: 100000;
+  padding: clamp(8px,2.2vw,26px);
+  background: rgba(4,8,18,.80);
+  -webkit-backdrop-filter: blur(14px) saturate(1.12);
+  backdrop-filter: blur(14px) saturate(1.12);
+}
+.sa-xbox-essential-page .sa-xbox-modal-backdrop {
+  background:
+    radial-gradient(ellipse at 12% 12%,rgba(39,112,223,.22),transparent 44%),
+    radial-gradient(ellipse at 88% 8%,rgba(111,65,201,.20),transparent 42%),
+    rgba(4,8,18,.76);
+}
+.sa-xbox-essential-page .sa-xbox-modal-card {
+  position: relative;
+  isolation: isolate;
+  width: min(940px,100%);
+  max-height: min(94dvh,1000px);
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  gap: clamp(18px,3vw,30px);
+  padding: clamp(20px,3.2vw,34px);
+  border: 1px solid rgba(145,170,235,.25);
+  border-radius: 26px;
+  background:
+    radial-gradient(ellipse at 0% 0%,rgba(42,111,219,.17),transparent 50%),
+    radial-gradient(ellipse at 100% 8%,rgba(111,65,201,.14),transparent 46%),
+    linear-gradient(145deg,rgba(18,28,50,.99),rgba(10,16,31,.995) 62%,rgba(18,17,42,.99));
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.065),0 34px 110px rgba(0,0,0,.56),0 0 0 1px rgba(79,116,211,.05);
+  scrollbar-width: thin;
+  scrollbar-color: rgba(111,143,221,.42) rgba(8,13,25,.28);
+}
+.sa-xbox-essential-page .sa-xbox-modal-card::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  pointer-events: none;
+  border-radius: inherit;
+  opacity: .30;
+  background:
+    linear-gradient(122deg,transparent 0 58%,rgba(118,153,236,.075) 58.2%,transparent 76%),
+    repeating-linear-gradient(0deg,transparent 0 78px,rgba(255,255,255,.014) 79px);
+}
+.sa-xbox-essential-page .sa-xbox-modal-cover {
+  position: sticky;
+  top: 0;
+  align-self: start;
+  display: grid;
+  place-items: center;
+  min-width: 0;
+  padding: 9px;
+  overflow: hidden;
+  border: 1px solid rgba(147,170,229,.2);
+  border-radius: 19px;
+  background: radial-gradient(ellipse at 50% 0%,rgba(52,113,217,.2),transparent 70%),linear-gradient(145deg,rgba(22,35,62,.9),rgba(11,18,34,.97));
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.06),0 18px 42px rgba(0,0,0,.24);
+}
+.sa-xbox-essential-page .sa-xbox-modal-cover img {
+  display: block;
+  width: 100%;
+  max-height: min(62dvh,510px);
+  object-fit: contain;
+  border-radius: 12px;
+  filter: drop-shadow(0 15px 25px rgba(0,0,0,.30));
+}
+.sa-xbox-essential-page .sa-xbox-modal-content {
+  min-width: 0;
+  align-self: start;
+  padding: 3px 2px 1px 0;
+}
+.sa-xbox-essential-page .sa-xbox-modal-content > [data-xbox-modal-badges] {
+  position: static;
+  display: block;
+  margin: 0 0 11px;
+}
+.sa-xbox-essential-page .sa-xbox-modal-content > [data-xbox-modal-badges] .sa-xbox-game-badges {
+  position: static;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 7px;
+  width: 100%;
+  pointer-events: none;
+}
+.sa-xbox-essential-page .sa-xbox-modal-content .sa-xbox-game-badge {
+  min-height: 27px;
+  padding: 0 10px;
+  border: 1px solid rgba(134,164,235,.25);
+  border-radius: 999px;
+  background: linear-gradient(105deg,#2b75d8,#6656ce);
+  color: #fff;
+  font-size: .66rem;
+  font-weight: 850;
+  letter-spacing: .055em;
+  box-shadow: 0 5px 16px rgba(26,78,164,.2);
+}
+.sa-xbox-essential-page .sa-xbox-modal-content .sa-xbox-game-badge--leaving {
+  border-color: rgba(255,130,135,.30);
+  background: linear-gradient(105deg,#ba3e52,#da5363);
+}
+.sa-xbox-essential-page .sa-xbox-modal-content .sa-xbox-game-badge--new {
+  border-color: rgba(93,218,178,.28);
+  background: linear-gradient(105deg,#167e70,#269b8c);
+}
+.sa-xbox-essential-page .sa-xbox-modal-content h2 {
+  display: block;
+  margin: 0 42px 7px 0;
+  color: #f7f9ff;
+  font-size: clamp(1.55rem,3.1vw,2.35rem);
+  font-weight: 850;
+  line-height: 1.06;
+  letter-spacing: -.045em;
+  text-wrap: balance;
+}
+.sa-xbox-essential-page .sa-xbox-modal-year {
+  margin: 0 0 17px;
+  color: #9caecf;
+  font-size: .9rem;
+  font-weight: 650;
+}
+.sa-xbox-essential-page .sa-xbox-modal-description {
+  max-width: 72ch;
+  color: rgba(218,227,245,.88);
+  font-size: .96rem;
+  line-height: 1.72;
+}
+.sa-xbox-essential-page .sa-xbox-modal-details {
+  display: grid;
+  gap: 0;
+  margin: 18px 0;
+  padding: 13px 17px;
+  border: 1px solid rgba(140,164,224,.18);
+  border-radius: 17px;
+  background: linear-gradient(115deg,rgba(35,78,148,.16),rgba(75,52,142,.12)),rgba(8,15,29,.64);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.035);
+}
+.sa-xbox-essential-page .sa-xbox-detail-row {
+  display: grid;
+  grid-template-columns: minmax(112px,145px) minmax(0,1fr);
+  gap: 12px;
+  padding: 11px 0;
+  border-bottom: 1px solid rgba(145,166,218,.11);
+  color: rgba(208,220,241,.80);
+  font-size: .84rem;
+  line-height: 1.5;
+}
+.sa-xbox-essential-page .sa-xbox-detail-row:last-child { border-bottom: 0; }
+.sa-xbox-essential-page .sa-xbox-detail-row > span { color: #92a3c2; font-weight: 650; }
+.sa-xbox-essential-page .sa-xbox-detail-row > strong { color: #edf2ff; font-weight: 720; }
+.sa-xbox-essential-page .sa-xbox-detail-row--chips strong { gap: 7px; }
+.sa-xbox-essential-page .sa-xbox-detail-chip {
+  min-height: 27px;
+  padding: 5px 9px;
+  border: 1px solid rgba(126,155,223,.2);
+  border-radius: 8px;
+  background: rgba(67,101,170,.13);
+  color: #d7e3ff;
+  font-size: .73rem;
+  font-weight: 720;
+}
+.sa-xbox-essential-page .sa-xbox-playtime {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin: 3px 0 12px;
+  padding: 13px 15px;
+  border: 1px solid rgba(111,153,239,.22);
+  border-radius: 14px;
+  background: linear-gradient(112deg,rgba(38,105,205,.19),rgba(99,70,186,.16)),rgba(12,21,40,.72);
+}
+.sa-xbox-essential-page .sa-xbox-playtime-icon {
+  display: grid;
+  place-items: center;
+  flex: 0 0 40px;
+  width: 40px;
+  height: 40px;
+  border: 1px solid rgba(119,161,247,.24);
+  border-radius: 12px;
+  background: rgba(46,112,220,.17);
+  color: #91b8ff;
+  font-size: 23px;
+}
+.sa-xbox-essential-page .sa-xbox-playtime small {
+  margin-bottom: 3px;
+  color: #a9badb;
+  font-size: .68rem;
+  letter-spacing: .09em;
+}
+.sa-xbox-essential-page .sa-xbox-playtime strong { color: #f4f7ff; font-size: 1.18rem; font-weight: 820; }
+.sa-xbox-essential-page .sa-xbox-modal-close {
+  z-index: 6;
+  top: 13px;
+  right: 13px;
+  width: 40px;
+  height: 40px;
+  border: 1px solid rgba(145,169,226,.22);
+  border-radius: 50%;
+  background: rgba(12,20,38,.88);
+  color: #f4f7ff;
+  font-size: 21px;
+  box-shadow: 0 8px 22px rgba(0,0,0,.2);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+  transition: background .18s ease,border-color .18s ease,transform .18s ease;
+}
+.sa-xbox-essential-page .sa-xbox-modal-close:hover {
+  transform: rotate(90deg);
+  border-color: rgba(125,164,255,.55);
+  background: rgba(38,80,151,.9);
+}
+.sa-xbox-essential-page .sa-xbox-modal-actions { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 6px; }
+.sa-xbox-essential-page .sa-xbox-modal-actions .sa-xbox-filter {
+  min-height: 42px;
+  padding-inline: 16px;
+  border: 1px solid rgba(133,160,227,.23);
+  border-radius: 11px;
+  background: rgba(38,92,177,.16);
+  color: #e5edff;
+  font-weight: 760;
+}
+.sa-xbox-essential-page .sa-xbox-modal :focus-visible { outline: 3px solid rgba(122,165,255,.88); outline-offset: 3px; }
+
+/* Detail gallery and embedded video: media appears only inside the modal. */
+.sa-xbox-essential-page .sa-xbox-media-gallery {
+  margin: 18px 0;
+  padding: 12px;
+  border: 1px solid rgba(135,160,223,.16);
+  border-radius: 18px;
+  background: linear-gradient(130deg,rgba(28,66,125,.15),rgba(70,49,133,.11)),rgba(7,13,25,.42);
+}
+.sa-xbox-essential-page .sa-xbox-media-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(4,minmax(0,1fr));
+  gap: 9px;
+}
+.sa-xbox-essential-page .sa-xbox-media-gallery-item {
+  display: block;
+  overflow: hidden;
+  padding: 0;
+  aspect-ratio: 16/9;
+  border: 1px solid rgba(147,170,229,.19);
+  border-radius: 11px;
+  background: #0b111c;
+  cursor: zoom-in;
+}
+.sa-xbox-essential-page .sa-xbox-media-gallery-item img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .24s ease;
+}
+@media (hover:hover) and (pointer:fine) {
+  .sa-xbox-essential-page .sa-xbox-media-gallery-item:hover img { transform: scale(1.045); }
+}
+.sa-xbox-essential-page .sa-xbox-gallery-lightbox[hidden] { display: none; }
+.sa-xbox-essential-page .sa-xbox-gallery-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 100001;
+  display: grid;
+  grid-template-columns: 52px minmax(0,1fr) 52px;
+  align-items: center;
+  justify-items: center;
+  gap: 10px;
+  padding: 26px;
+  background: rgba(2,7,12,.95);
+  -webkit-backdrop-filter: blur(16px);
+  backdrop-filter: blur(16px);
+}
+.sa-xbox-essential-page .sa-xbox-gallery-lightbox figure { grid-column: 2; margin: 0; max-width: min(1100px,80vw); text-align: center; }
+.sa-xbox-essential-page .sa-xbox-gallery-lightbox figure img {
+  display: block;
+  max-width: min(80vw,1100px);
+  max-height: 78vh;
+  object-fit: contain;
+}
+.sa-xbox-essential-page .sa-xbox-gallery-lightbox figure figcaption { padding: 9px; color: #c5d0dc; font-size: 12px; }
+.sa-xbox-essential-page .sa-xbox-gallery-lightbox-close {
+  position: absolute;
+  top: 18px;
+  right: 20px;
+  width: 42px;
+  height: 42px;
+  border: 1px solid rgba(255,255,255,.24);
+  border-radius: 50%;
+  background: #17212b;
+  color: white;
+  font-size: 26px;
+  cursor: pointer;
+}
+.sa-xbox-essential-page .sa-xbox-gallery-lightbox-nav {
+  width: 44px;
+  height: 44px;
+  border: 1px solid rgba(255,255,255,.2);
+  border-radius: 50%;
+  background: #17212b;
+  color: white;
+  font-size: 28px;
+  cursor: pointer;
+}
+.sa-xbox-essential-page .sa-xbox-media-video {
+  margin: 20px 0;
+  padding: clamp(13px,2vw,20px);
+  border: 1px solid rgba(132,159,223,.19);
+  border-radius: 18px;
+  background: linear-gradient(135deg,rgba(31,71,134,.15),rgba(76,51,139,.11)),rgba(6,12,24,.66);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.035);
+}
+.sa-xbox-essential-page .sa-xbox-media-video h3 {
+  margin: 0 0 12px;
+  color: #eaf0ff;
+  font-size: 1rem;
+  font-weight: 820;
+  letter-spacing: -.015em;
+}
+.sa-xbox-essential-page .sa-xbox-media-video-frame {
+  overflow: hidden;
+  border: 1px solid rgba(144,168,228,.18);
+  border-radius: 14px;
+  background: #02050b;
+}
+.sa-xbox-essential-page .sa-xbox-media-video-frame iframe,
+.sa-xbox-essential-page .sa-xbox-media-video-frame video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16/9;
+  border: 0;
+  background: #02050b;
+  object-fit: contain;
+}
+.sa-xbox-essential-page .sa-xbox-media-status {
+  margin: 10px 2px 0;
+  color: #a9badc;
+  font-size: .78rem;
+  font-weight: 650;
+  line-height: 1.5;
+}
+.sa-xbox-essential-page .sa-xbox-media-status[data-state="visible"] { display: block; }
+.sa-xbox-essential-page .sa-xbox-media-status[hidden] { display: none !important; }
+@media (max-width: 760px) {
+  .sa-xbox-essential-page .sa-xbox-modal { place-items: end center; padding: 9px; }
+  .sa-xbox-essential-page .sa-xbox-modal-card {
+    display: grid;
+    grid-template-columns: minmax(0,1fr);
+    grid-template-rows: auto auto;
+    align-content: start;
+    width: min(660px,100%);
+    max-height: min(94dvh,960px);
+    gap: 14px;
+    padding: 20px 18px 18px;
+    border-radius: 24px 24px 18px 18px;
+  }
+  .sa-xbox-essential-page .sa-xbox-modal-cover {
+    position: relative;
+    top: auto;
+    grid-column: 1;
+    justify-self: center;
+    width: clamp(150px,38vw,220px);
+    max-width: 220px;
+    max-height: min(35dvh,300px);
+    margin: 0 auto;
+    padding: 7px;
+    border-radius: 17px;
+  }
+  .sa-xbox-essential-page .sa-xbox-modal-cover img { width: 100%; max-height: min(34dvh,286px); object-fit: contain; }
+  .sa-xbox-essential-page .sa-xbox-modal-content { grid-column: 1; width: 100%; padding: 0; }
+  .sa-xbox-essential-page .sa-xbox-modal-content h2 { margin-right: 42px; font-size: clamp(1.42rem,6vw,1.9rem); line-height: 1.08; }
+  .sa-xbox-essential-page .sa-xbox-modal-description { font-size: .93rem; line-height: 1.65; }
+  .sa-xbox-essential-page .sa-xbox-modal-details { margin: 15px 0 16px; padding: 10px 13px; }
+  .sa-xbox-essential-page .sa-xbox-detail-row { grid-template-columns: minmax(100px,34%) minmax(0,1fr); gap: 10px; padding: 10px 0; font-size: .82rem; }
+  .sa-xbox-essential-page .sa-xbox-media-gallery { margin: 15px 0; padding: 8px; border-radius: 17px; }
+  .sa-xbox-essential-page .sa-xbox-media-gallery-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 7px; }
+  .sa-xbox-essential-page .sa-xbox-media-gallery-item { border-radius: 11px; }
+  .sa-xbox-essential-page .sa-xbox-media-video { margin: 15px 0; padding: 10px; border-radius: 17px; }
+  .sa-xbox-essential-page .sa-xbox-media-video h3 { margin-bottom: 10px; font-size: .94rem; }
+  .sa-xbox-essential-page .sa-xbox-media-video-frame { border-radius: 13px; }
+}
+@media (max-width: 420px) {
+  .sa-xbox-essential-page .sa-xbox-modal { padding: 6px; }
+  .sa-xbox-essential-page .sa-xbox-modal-card { gap: 12px; padding: 17px 14px 15px; }
+  .sa-xbox-essential-page .sa-xbox-modal-cover { width: clamp(140px,41vw,184px); max-height: min(31dvh,250px); }
+  .sa-xbox-essential-page .sa-xbox-modal-cover img { max-height: min(30dvh,240px); }
+  .sa-xbox-essential-page .sa-xbox-detail-row { grid-template-columns: 1fr; gap: 4px; }
+  .sa-xbox-essential-page .sa-xbox-gallery-lightbox { grid-template-columns: 36px minmax(0,1fr) 36px; gap: 4px; padding: 8px; }
+  .sa-xbox-essential-page .sa-xbox-gallery-lightbox figure img { max-width: calc(100vw - 96px); max-height: 76vh; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sa-xbox-essential-page .sa-xbox-modal-close,
+  .sa-xbox-essential-page .sa-xbox-media-gallery-item img { transition: none !important; }
+}
