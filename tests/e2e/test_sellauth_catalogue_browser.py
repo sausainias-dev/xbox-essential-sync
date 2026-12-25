@@ -249,7 +249,7 @@ def main() -> None:
                     checkbox = desktop.locator(f'[data-xbox-facet-group="{group}"][value="{value}"]')
                     checkbox.check()
                     desktop.wait_for_timeout(150)
-                query = desktop.evaluate("() => new URLSearchParams(location.search)")
+                query = desktop.evaluate("() => Object.fromEntries(new URLSearchParams(location.search).entries())")
                 require(query.get("xf-plan") == "ultimate", "Game Pass plan facet was not serialized to the URL.")
                 if candidate_year:
                     require(query.get("xf-year") == candidate_year, "Year facet was not serialized to the URL.")
