@@ -80,11 +80,8 @@
     }
   },
   "retired_sources_pending_cleanup": [
-    "data/editorial/manual-game-enrichment.json",
-    "data/editorial/xbox-catalogue-fallback.json",
-    "scripts/apply_game_enrichment_issue.py",
-    ".github/workflows/manual-game-enrichment.yml",
-    ".github/ISSUE_TEMPLATE/game-enrichment.yml"
+    "data/editorial/xbox-catalogue-fallback.json (legacy audit artifact; no sync or theme-publication use)",
+    "scripts/import_theme_enrichment.py and data/editorial/subli-original-editorial-recovery.zip (one-time legacy migration tooling; removed from the scheduled/manual workflow)"
   ],
   "safety": {
     "canonical_database": "data/catalogue.local.json",
