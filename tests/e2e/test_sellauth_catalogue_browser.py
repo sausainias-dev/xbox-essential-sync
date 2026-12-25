@@ -542,16 +542,20 @@ def main() -> None:
                   const rect = panel.getBoundingClientRect();
                   return {
                     viewport: window.innerWidth,
+                    viewportHeight: window.innerHeight,
                     document: document.documentElement.scrollWidth,
                     panelLeft: rect.left,
                     panelRight: rect.right,
-                    panelWidth: rect.width
+                    panelWidth: rect.width,
+                    panelHeight: rect.height
                   };
                 }""")
                 require(mobile_metrics["document"] <= mobile_metrics["viewport"] + 1,
                         f"Mobile page has horizontal overflow: {mobile_metrics}")
                 require(mobile_metrics["panelLeft"] >= -1 and mobile_metrics["panelRight"] <= mobile_metrics["viewport"] + 1,
                         f"Mobile filter panel escapes the viewport: {mobile_metrics}")
+                require(mobile_metrics["panelHeight"] <= mobile_metrics["viewportHeight"] * 0.68,
+                        f"Mobile filter panel covers too much of the screen: {mobile_metrics}")
                 mobile.screenshot(path=str(args.artifacts / "catalogue-mobile-390.png"), full_page=False)
                 mobile.keyboard.press("Escape")
                 mobile.wait_for_function(

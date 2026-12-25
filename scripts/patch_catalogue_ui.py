@@ -697,7 +697,7 @@ def patch_styles(css: str) -> str:
 .sa-xbox-essential-page .sa-xbox-gallery-lightbox-nav{width:44px;height:44px;border:1px solid rgba(255,255,255,.2);border-radius:50%;background:#17212b;color:white;font-size:28px;cursor:pointer}
 .sa-xbox-essential-page .sa-xbox-media-video iframe,.sa-xbox-essential-page .sa-xbox-media-video video{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:14px;background:#05080c}
 @media(max-width:700px){
- .sa-xbox-essential-page .sa-xbox-essential-controls{position:fixed;top:auto;right:12px;bottom:12px;left:12px;width:auto;max-height:82vh;padding:14px;border-radius:18px;grid-template-columns:1fr}
+ .sa-xbox-essential-page .sa-xbox-essential-controls{position:fixed;top:auto;right:12px;bottom:12px;left:12px;width:auto;max-height:min(64vh,520px);padding:12px;border-radius:18px;grid-template-columns:1fr;overscroll-behavior:contain}
  .sa-xbox-essential-page .sa-xbox-facet-panel{grid-template-columns:1fr}
  .sa-xbox-essential-page .sa-xbox-facet-options{grid-template-columns:repeat(2,minmax(0,1fr))}
  .sa-xbox-essential-page .sa-xbox-facet-visibility-options{grid-template-columns:repeat(2,minmax(0,1fr))}
