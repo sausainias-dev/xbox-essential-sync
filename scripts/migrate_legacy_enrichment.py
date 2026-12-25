@@ -215,6 +215,9 @@ def migrate(root: Path = ROOT) -> dict:
         payload = _json(editorial / filename, {})
         if not isinstance(payload.get("games"), dict):
             raise RuntimeError(f"{filename} must contain a games object.")
+        if not isinstance(payload.get("by_product_id", {}), dict):
+            raise RuntimeError(f"{filename} by_product_id must be an object.")
+        payload.setdefault("by_product_id", {})
         locale_payloads[locale] = payload
         counts["localized_descriptions_added"][locale] = 0
 
@@ -282,20 +285,33 @@ def migrate(root: Path = ROOT) -> dict:
         # A localized file is a domain source, not a generic overlay. Fill
         # only missing language entries and retain the original translations.
         descriptions = entry.get("descriptions") if isinstance(entry.get("descriptions"), dict) else {}
+        same_title_records = [
+            value for value in identities.values()
+            if _title(value.get("name")) == _title(name)
+        ]
         for locale, text in descriptions.items():
             locale = str(locale).lower()
             if locale not in locale_payloads or not isinstance(text, str) or not text.strip():
                 continue
-            games = locale_payloads[locale]["games"]
-            old = games.get(name)
-            old_text = None
-            if isinstance(old, dict):
-                old_text = old.get("description") or old.get("description_en")
-            elif isinstance(old, str):
-                old_text = old
-            if not _nonempty(old_text):
-                games[name] = {"description_en" if locale == "en" else "description": text.strip()}
+            description_field = "description_en" if locale == "en" else "description"
+            payload = locale_payloads[locale]
+            by_id = payload["by_product_id"].setdefault(pid, {})
+            if not _nonempty(by_id.get(description_field)):
+                by_id[description_field] = text.strip()
                 counts["localized_descriptions_added"][locale] += 1
+
+            # Legacy title-keyed frontend compatibility is safe only when the
+            # canonical DB has exactly one edition with this normalized name.
+            if len(same_title_records) == 1:
+                games = payload["games"]
+                old = games.get(name)
+                old_text = None
+                if isinstance(old, dict):
+                    old_text = old.get("description") or old.get("description_en")
+                elif isinstance(old, str):
+                    old_text = old
+                if not _nonempty(old_text):
+                    games[name] = {description_field: text.strip()}
 
         # The local DLC index is allowed to hold curated DLC metadata, but it
         # cannot establish Game Pass membership. Only explicit parent IDs are kept.
