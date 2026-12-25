@@ -171,7 +171,25 @@ def validate_outputs(snapshot: dict, catalog: dict, upcoming: dict, dlc_feed: di
         parsed_dlc_url = urlparse(str(item.get("url") or ""))
         if parsed_dlc_url.scheme != "https" or parsed_dlc_url.hostname != "www.xbox.com":
             raise RuntimeError(f"Microsoft Durable product has a non-Microsoft Store URL: {name}.")
-        if item.get("base_game_product_id") is not None or item.get("base_game_link_status") != "unresolved":
+        parent_id = item.get("base_game_product_id")
+        if parent_id:
+            parent = (snapshot.get("raw_products") or {}).get(str(parent_id).upper())
+            parent_url = urlparse(str(item.get("base_game_url") or ""))
+            if (
+                not isinstance(parent, dict)
+                or str(parent.get("ProductType") or "").strip().casefold() != "game"
+                or str(parent_id).upper() == pid
+                or item.get("base_game_link_status") != "resolved"
+                or not item.get("base_game_name")
+                or parent_url.scheme != "https"
+                or parent_url.hostname != "www.xbox.com"
+            ):
+                raise RuntimeError(f"Microsoft DLC parent relationship is not validated for {name}.")
+        elif (
+            item.get("base_game_link_status") != "unresolved"
+            or item.get("base_game_name") is not None
+            or item.get("base_game_url") is not None
+        ):
             raise RuntimeError(f"Unverified DLC parent relationship was unexpectedly populated for {name}.")
 
     upcoming_games = upcoming.get("games")
