@@ -50,11 +50,12 @@ SellAuth theme 257033      -> naršyklė skaito publikuotus assetus
 
 ## UI ir SellAuth
 
-`scripts/patch_catalogue_ui.py` pritaiko filtrus ir žaidimo modalą SellAuth temos JS/CSS:
-- daugiareikšmiai filtrai: planas, metai, platformos, žanrai, režimai, trukmė, dydis, amžiaus reitingas;
+`scripts/patch_catalogue_ui.py` pritaiko vieningą filtrų sistemą ir žaidimo korteles / modalą SellAuth temos JS/CSS:
+- vienas daugiareikšmių filtrų skydelis: planas, metai, platformos, žanrai, režimai, trukmė, dydis, amžiaus reitingas; seni atskiri platformos ir trukmės select'ai paslėpti;
 - ARBA tos pačios filtro grupės viduje, IR tarp skirtingų grupių;
 - aktyvūs filtrų žetonai, išvalymas, URL parametrai ir mobilus valdymas;
-- Microsoft galerija, screenshots, lightbox, anonsų atkūrimas;
+- Microsoft screenshots miniatiūros ir video peržiūros žymos žaidimų kortelėse; kortelės rodo Microsoft diegimo dydį bei amžiaus lentą / reitingą / amžių;
+- modalas turi pilną Microsoft galeriją, screenshots, lightbox ir anonsų atkūrimą;
 - modalas su dydžiu, reitingu, DLC ir patvirtintais ryšiais.
 
 `scripts/prepare_sellauth_theme.py` veikia su **šviežiai parsisiųsta temos kopija**, pritaiko patch'ą, paruošia assetus ir manifest/checksum. Deploy workflow turi išsaugoti esamą temos ID **257033** ir reikalauja sėkmingo push patvirtinimo bei nulio ištrintų nuotolinių failų.
@@ -68,8 +69,8 @@ SellAuth theme 257033      -> naršyklė skaito publikuotus assetus
 - PR #14: https://github.com/sausainias-dev/xbox-essential-sync/pull/14
 - Šaka: `feat/microsoft-details-dlc-gamepass`
 - SellAuth shop ID: `197741`; aktyvios temos ID: `257033`.
-- CI #226 buvo sėkmingas: unit testai, Microsoft sync/validacija, laikinos temos paruošimas ir desktop + 390×844 mobile browser E2E. Mobile E2E tikrino filtrų sąveiką, kortelės touch paspaudimą, modalo atidarymą ir Escape uždarymą. Ekrano nuotraukose po CSS pataisos patvirtintas tvarkingas modalo antraštės ir laikrodžio SVG vaizdas.
-- Po fallback pašalinimo CI #228 ir vėlesni bandymai buvo atšaukti, kai PR head atsinaujino; galutinis patvirtinimas turi būti pagal paskutinį sėkmingą run ir tiksliai jo tikrintą head SHA.
+- CI #238 sėkmingai patvirtino dabartinį kortelių ir filtrų pakeitimą: unit testai, Microsoft sinchronizavimas ir validacija, laikinos temos paruošimas, desktop + 390×844 mobile E2E. Testas patikrino 8 filtrų grupes, kad nebūtų dubliuojamų platformos / trukmės select'ų, „33 Immortals“ nuotraukų ir video peržiūrą kortelėje, dydį 3.8 GB, reitingą ESRB Teen · 13+, modalą su 10 galerijos vaizdų ir vienu video; mobilioji touch seka praėjo.
+- CI #238 run ID: `51817265634`; tikrintas SHA: `7c7e0b621146257cd5549991ccbf07f24767368d`. Naujesni README / docs atnaujinimai po šio run neturėtų keisti vykdymo kodo, tačiau prieš merge vis tiek patikrinti dabartinį PR head ir jo paties CI būseną.
 - PR dar nesujungtas; gyva SellAuth tema dar nepakeista. E2E vykdomas laikinoje atsisiųstoje kopijoje, ne gyvoje temoje.
 - Prieš merge: palyginti PR su naujausiu `main` (šaka buvo vienu commit'u atsilikusi), patikrinti paskutinio CI sėkmę, PR diff ir workflow.
 - Po merge: paleisti GitHub Actions workflow **Subli.one local Xbox catalogue sync and SellAuth publish** ant `main`, sąmoningai nustatant `publish_sellauth=true`. Prieš tai workflow turi parsisiųsti esamą temą 257033; po push patikrinti, kad temos ID liko tas pats, push patvirtintas ir deleted files = 0.
