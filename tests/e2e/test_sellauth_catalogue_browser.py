@@ -230,7 +230,8 @@ def main() -> None:
                     "() => document.querySelectorAll('[data-xbox-grid] [data-xbox-open]').length > 0",
                     timeout=90000,
                 )
-                desktop.wait_for_selector("[data-xbox-facet-panel] [data-xbox-facet-group]", timeout=30000)
+                desktop.wait_for_selector("[data-xbox-facet-panel] [data-xbox-facet-group]", state="attached", timeout=30000)
+                desktop.locator("[data-xbox-mobile-filters-toggle]").click()
                 desktop_cards = desktop.locator("[data-xbox-grid] [data-xbox-open]").count()
                 require(desktop_cards > 0, "Desktop catalogue loaded no game cards.")
                 desktop.evaluate("window.scrollTo(0, 0)")
@@ -308,7 +309,7 @@ def main() -> None:
                     "() => document.querySelectorAll('[data-xbox-grid] [data-xbox-open]').length > 0",
                     timeout=90000,
                 )
-                mobile.wait_for_selector("[data-xbox-facet-panel]", timeout=30000)
+                mobile.wait_for_selector("[data-xbox-facet-panel]", state="attached", timeout=30000)
                 toggle = mobile.locator("[data-xbox-mobile-filters-toggle]")
                 toggle.click()
                 require(toggle.get_attribute("aria-expanded") == "true", "Mobile filter toggle did not set aria-expanded=true.")
