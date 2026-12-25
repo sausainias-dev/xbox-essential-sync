@@ -753,6 +753,19 @@ def apply_specialized_editorial_data(catalog: dict, db: dict, editorial_dir: Pat
             value = item.get(field)
             if value in (None, "", [] , {}):
                 continue
+            if field == "localized_descriptions" and isinstance(value, dict):
+                current = data.get(field) if isinstance(data.get(field), dict) else {}
+                merged_locales = copy.deepcopy(current)
+                for locale, description in value.items():
+                    if not isinstance(locale, str) or not re.fullmatch(r"[a-z]{2}", locale):
+                        continue
+                    if isinstance(description, str) and description.strip():
+                        merged_locales[locale] = description.strip()
+                if merged_locales != current:
+                    data[field] = merged_locales
+                    row[field] = copy.deepcopy(merged_locales)
+                    applied += 1
+                continue
             if field in DATE_MAP_FIELDS and isinstance(value, dict):
                 current = data.get(field) if isinstance(data.get(field), dict) else {}
                 merged_map = copy.deepcopy(current)
