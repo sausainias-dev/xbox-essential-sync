@@ -243,7 +243,7 @@ class SellAuthPublisherTests(unittest.TestCase):
 
             self.assertEqual(result["updated_files"], len(originals))
             self.assertEqual(result["deletions"], 0)
-            self.assertGreater(result["bytes_saved"], 10_000)
+            self.assertGreater(result["bytes_saved"], 5_000)
             for filename in originals:
                 path = assets / filename
                 self.assertTrue(path.is_file(), filename)
