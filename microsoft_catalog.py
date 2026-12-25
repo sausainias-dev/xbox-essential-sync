@@ -15,7 +15,7 @@ import unicodedata
 
 import requests
 
-from microsoft_dlc import build_gamepass_dlc
+from microsoft_dlc import build_gamepass_dlc, referenced_parent_product_ids
 
 SIGL_URL = "https://catalog.gamepass.com/sigls/v3"
 PRODUCTS_URL = "https://catalog.gamepass.com/products"
@@ -719,6 +719,20 @@ class MicrosoftCatalog:
         all_ids.extend(product_id for values in coming_ids.values() for product_id in values)
         raw_products = self.get_products(all_ids)
 
+        # Resolve explicit Microsoft base-game links with a bounded supplementary
+        # hydration. These products are NOT added to Game Pass membership lists.
+        parent_ids = referenced_parent_product_ids(raw_products)
+        missing_parent_ids = [value for value in parent_ids if value not in raw_products]
+        relationship_hydration = {"requested": len(missing_parent_ids), "resolved": 0, "unresolved": []}
+        if missing_parent_ids:
+            try:
+                parent_products = self.get_products(missing_parent_ids)
+                raw_products.update(parent_products)
+                relationship_hydration["resolved"] = len(parent_products)
+            except (MicrosoftCatalogError, requests.exceptions.RequestException, RuntimeError) as exc:
+                relationship_hydration["unresolved"] = missing_parent_ids
+                relationship_hydration["error"] = str(exc)[:300]
+
         durable_products = build_gamepass_dlc(raw_products, dict(raw_membership))
         durable_ids = {row["product_id"] for row in durable_products}
         game_raw_products, non_game_products = filter_game_products(raw_products)
@@ -827,6 +841,7 @@ class MicrosoftCatalog:
             "services": services,
             "games": list(games.values()),
             "durable_products": durable_products,
+            "relationship_hydration": relationship_hydration,
             "upcoming_games": list(upcoming.values()),
             "products": products,
             "raw_products": raw_products,
