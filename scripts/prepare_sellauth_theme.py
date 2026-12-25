@@ -269,6 +269,12 @@ def validate_localized_description_migration(theme_dir: Path, assets_dir: Path, 
     present_legacy = [name for name in legacy_names if (assets_dir / name).is_file()]
     migrated = migration.get("patched_templates", [])
     marker = "SUBLI_LOCALIZED_JSON_MAPS_V1"
+    existing_migrations = [
+        path.relative_to(theme_dir).as_posix()
+        for path in theme_dir.rglob("*.njk")
+        if marker in path.read_text(encoding="utf-8")
+    ]
+    validated_templates = migrated or existing_migrations
 
     # No old JS files means there is nothing destructive to migrate in this theme.
     if not present_legacy:
@@ -279,10 +285,10 @@ def validate_localized_description_migration(theme_dir: Path, assets_dir: Path, 
             "legacy_js_references": 0,
             "legacy_files_to_delete": [],
         }
-    if not migrated:
+    if not validated_templates:
         raise RuntimeError("Legacy localized JS maps exist but no localized catalogue template was migrated to canonical JSON maps.")
 
-    for relative in migrated:
+    for relative in validated_templates:
         template = theme_dir / relative
         if not template.is_file() or marker not in template.read_text(encoding="utf-8"):
             raise RuntimeError(f"Localized JSON migration marker is missing from {relative}.")
@@ -327,6 +333,7 @@ def validate_localized_description_migration(theme_dir: Path, assets_dir: Path, 
     return {
         "valid": True,
         "patched_templates": migrated,
+        "validated_templates": existing_migrations,
         "json_locale_maps": ["de", "fr", "es"],
         "legacy_js_references": 0,
         "legacy_files_to_delete": present_legacy,
@@ -674,7 +681,6 @@ def patch_localized_description_preload(theme_dir: Path) -> dict:
     for path in theme_dir.rglob("*.njk"):
         text = path.read_text(encoding="utf-8")
         if marker in text:
-            patched_files.append(path.relative_to(theme_dir).as_posix())
             continue
         match = pattern.search(text)
         if not match:
