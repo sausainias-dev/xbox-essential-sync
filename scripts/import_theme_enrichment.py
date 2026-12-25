@@ -96,6 +96,12 @@ def load_recovery_archive(archive_path: Path | None) -> dict[str, bytes]:
             files = manifest.get("files") if isinstance(manifest, dict) else None
             if not isinstance(files, dict) or not files:
                 raise RuntimeError("Recovery ZIP manifest has no file checksums.")
+            unlisted = names - {"manifest.json"} - set(files)
+            if unlisted:
+                raise RuntimeError(
+                    "Recovery ZIP contains files not listed in its manifest: "
+                    + ", ".join(sorted(unlisted))
+                )
 
             recovered: dict[str, bytes] = {}
             for path, expected in files.items():
@@ -401,10 +407,18 @@ def main() -> None:
             actual_count = payload_count(payload)
             minimum_count = MINIMUM_GAME_COUNTS[name]
             if actual_count < minimum_count:
+                if not recovery_files:
+                    raise SystemExit(
+                        f"Live SellAuth theme is missing recovered local data: {name} has "
+                        f"{actual_count}, expected at least {minimum_count}. "
+                        "Upload subli-original-editorial-recovery.zip to "
+                        "data/editorial/ and rerun the workflow. The live theme was not changed."
+                    )
                 raise SystemExit(
-                    f"Editorial asset is shorter than its recovered baseline: "
+                    f"Git-owned editorial asset is shorter than its recovered baseline: "
                     f"{name} has {actual_count}, expected at least {minimum_count}. "
-                    "Refusing to replace or publish a reduced local data set."
+                    "The original recovery ZIP cannot overwrite an existing local file. "
+                    "Review the Git file manually before publishing."
                 )
         manifest[name] = {
             "sha256": sha256(current),
