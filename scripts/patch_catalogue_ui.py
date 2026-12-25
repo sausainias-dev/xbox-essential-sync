@@ -274,7 +274,7 @@ def patch_core(source: str) -> str:
     const rating = String(game && (game.content_rating_value || (game.content_rating_age != null ? String(game.content_rating_age) + '+' : '')) || '').trim();
     return rating ? (system ? system + ' ' + rating : rating) : '';
   }
-  const MICROSOFT_HLS_JS = 'https://cdn.jsdelivr.net/npm/hls.js@1.6.13/dist/hls.min.js';
+  const MICROSOFT_HLS_JS = 'https://cdn.jsdelivr.net/npm/hls.js@1.7.5/dist/hls.min.js';
   let microsoftHlsLibraryPromise = null;
   function loadMicrosoftHlsLibrary() {
     if (window.Hls) return Promise.resolve(window.Hls);
