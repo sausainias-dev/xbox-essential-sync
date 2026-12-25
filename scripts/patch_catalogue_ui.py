@@ -17,21 +17,21 @@ def patch_core(source: str) -> str:
     s = source
     s = one(s,
         "  let games = [];\n  let planGames = [];\n  let uniquePlanGames = [];",
-        "  let games = [];\n  let planGames = [];\n  let uniquePlanGames = [];\n  let gamepassDlc = [];\n  const FACET_GROUPS = ['years','platforms','genres','modes','playtime','sizes','ratings'];\n  const facetState = Object.fromEntries(FACET_GROUPS.map(key => [key, []]));\n  const facetVisibilityKey = 'subli-xbox-filter-visibility-v1';\n  let visibleFacetGroups = new Set(FACET_GROUPS);\n  const facetOptions = Object.fromEntries(FACET_GROUPS.map(key => [key, new Map()]));",
+        "  let games = [];\n  let planGames = [];\n  let uniquePlanGames = [];\n  let gamepassDlc = [];\n  const FACET_GROUPS = ['plans','years','platforms','genres','modes','playtime','sizes','ratings'];\n  const facetState = Object.fromEntries(FACET_GROUPS.map(key => [key, []]));\n  const facetVisibilityKey = 'subli-xbox-filter-visibility-v1';\n  let visibleFacetGroups = new Set(FACET_GROUPS);\n  const facetOptions = Object.fromEntries(FACET_GROUPS.map(key => [key, new Map()]));",
         "filter state")
 
     helper = r"""  /* SUBLI_MICROSOFT_FILTERS_GALLERY_V1 */
   const facetLocale = isLithuanianUltimate || catalogPageLocale === 'lt' ? 'lt' : (['de','fr','es'].includes(catalogPageLocale) ? catalogPageLocale : 'en');
   const facetText = {
-    lt:{years:'Išleidimo metai',platforms:'Platformos',genres:'Žanrai',modes:'Žaidimo režimai',playtime:'Įveikimo trukmė',sizes:'Žaidimo dydis',ratings:'Amžiaus reitingas',customize:'Rodyti / slėpti filtrus',clear:'Išvalyti pasirinkimus',unknown:'Nenurodyta'},
-    en:{years:'Release year',platforms:'Platforms',genres:'Genres',modes:'Game modes',playtime:'Playtime',sizes:'Install size',ratings:'Age rating',customize:'Show / hide filters',clear:'Clear selections',unknown:'Not specified'},
-    de:{years:'Erscheinungsjahr',platforms:'Plattformen',genres:'Genres',modes:'Spielmodi',playtime:'Spielzeit',sizes:'Installationsgröße',ratings:'Altersfreigabe',customize:'Filter anzeigen / ausblenden',clear:'Auswahl zurücksetzen',unknown:'Nicht angegeben'},
-    fr:{years:'Année de sortie',platforms:'Plateformes',genres:'Genres',modes:'Modes de jeu',playtime:'Durée de jeu',sizes:'Taille d’installation',ratings:'Classification',customize:'Afficher / masquer les filtres',clear:'Effacer la sélection',unknown:'Non renseigné'},
-    es:{years:'Año de lanzamiento',platforms:'Plataformas',genres:'Géneros',modes:'Modos de juego',playtime:'Duración',sizes:'Tamaño de instalación',ratings:'Clasificación por edad',customize:'Mostrar / ocultar filtros',clear:'Borrar selección',unknown:'Sin especificar'}
+    lt:{plans:'Game Pass planas',years:'Išleidimo metai',platforms:'Platformos',genres:'Žanrai',modes:'Žaidimo režimai',playtime:'Įveikimo trukmė',sizes:'Žaidimo dydis',ratings:'Amžiaus reitingas',customize:'Rodyti / slėpti filtrus',clear:'Išvalyti pasirinkimus',unknown:'Nenurodyta'},
+    en:{plans:'Game Pass plan',years:'Release year',platforms:'Platforms',genres:'Genres',modes:'Game modes',playtime:'Playtime',sizes:'Install size',ratings:'Age rating',customize:'Show / hide filters',clear:'Clear selections',unknown:'Not specified'},
+    de:{plans:'Game-Pass-Tarif',years:'Erscheinungsjahr',platforms:'Plattformen',genres:'Genres',modes:'Spielmodi',playtime:'Spielzeit',sizes:'Installationsgröße',ratings:'Altersfreigabe',customize:'Filter anzeigen / ausblenden',clear:'Auswahl zurücksetzen',unknown:'Nicht angegeben'},
+    fr:{plans:'Offre Game Pass',years:'Année de sortie',platforms:'Plateformes',genres:'Genres',modes:'Modes de jeu',playtime:'Durée de jeu',sizes:'Taille d’installation',ratings:'Classification',customize:'Afficher / masquer les filtres',clear:'Effacer la sélection',unknown:'Non renseigné'},
+    es:{plans:'Plan de Game Pass',years:'Año de lanzamiento',platforms:'Plataformas',genres:'Géneros',modes:'Modos de juego',playtime:'Duración',sizes:'Tamaño de instalación',ratings:'Clasificación por edad',customize:'Mostrar / ocultar filtros',clear:'Borrar selección',unknown:'Sin especificar'}
   };
   const facetCopy = facetText[facetLocale] || facetText.en;
   const facetToken = value => fold(String(value || '').replace(/[™®©]/g, '')).replace(/[^a-z0-9]+/g, ' ').trim().replace(/\s+/g, ' ');
-  const facetKeys = {years:'xf-year',platforms:'xf-platform',genres:'xf-genre',modes:'xf-mode',playtime:'xf-playtime',sizes:'xf-size',ratings:'xf-rating'};
+  const facetKeys = {plans:'xf-plan',years:'xf-year',platforms:'xf-platform',genres:'xf-genre',modes:'xf-mode',playtime:'xf-playtime',sizes:'xf-size',ratings:'xf-rating'};
   const readFacetUrl = () => {
     const params = new URLSearchParams(window.location.search || '');
     FACET_GROUPS.forEach(group => { facetState[group] = [...new Set(params.getAll(facetKeys[group]).map(facetToken).filter(Boolean))].slice(0,40); });
@@ -69,7 +69,8 @@ def patch_core(source: str) -> str:
     const chosen = facetState[group];
     if (!chosen.length) return true;
     let values = [];
-    if (group === 'years') {
+    if (group === 'plans') values = (Array.isArray(game.plans) ? game.plans : []).map(facetToken);
+    else if (group === 'years') {
       const year = catalogueReleaseYear(game) || releaseYear(game) || game.year;
       values = year ? [facetToken(year)] : [];
     } else if (group === 'platforms') values = platformsOf(game).map(facetToken);
@@ -100,6 +101,8 @@ def patch_core(source: str) -> str:
       maps[group].set(token,item);
     };
     facetSource().forEach(game => {
+      const planLabels = {essential:'Essential',pc:'PC Game Pass',premium:'Premium',ultimate:'Ultimate',ea_play:'EA Play',ubisoft_classics:'Ubisoft Classics'};
+      (Array.isArray(game.plans) ? game.plans : []).forEach(value => add('plans',value,planLabels[value] || value));
       const year = catalogueReleaseYear(game) || releaseYear(game) || game.year;
       if (year) add('years',year,String(year));
       platformsOf(game).forEach(value => add('platforms',value,value));
