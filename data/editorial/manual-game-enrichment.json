@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T00:00:00+00:00",
+  "updated_at": "2026-12-25T01:15:00+00:00",
   "policy": {
     "identity": "Uppercase Microsoft product ID",
     "ownership": "This file is the authoritative overlay for manually researched enrichment. Microsoft synchronization must never overwrite these fields.",
@@ -1515,6 +1515,336 @@
           "playtime_source_label": "Deku Deals / HowLongToBeat",
           "playtime_source_url": "https://www.dekudeals.com/items/pba-pro-bowling-2026",
           "playtime_last_verified": "2026-12-25"
+        }
+      }
+    },
+    "BWVBNCMF22ZK": {
+      "name": "A Way Out",
+      "playtime": {
+        "main_story_hours": 6,
+        "main_plus_extras_hours": 6.5,
+        "completionist_hours": 7.5,
+        "main_story_hours_type": "community_average",
+        "main_story_hours_estimate_type": "howlongtobeat_average",
+        "main_plus_extras_hours_type": "community_average",
+        "completionist_hours_type": "community_average",
+        "estimate_type": "HowLongToBeat community averages",
+        "source_url": "https://www.dekudeals.com/items/a-way-out",
+        "confidence": "high",
+        "last_verified": "2026-12-25"
+      },
+      "descriptions": {
+        "lt": "Leo ir Vincentas atsiduria už grotų dėl skirtingų priežasčių, tačiau laisvės siekis juos paverčia netikėta komanda. Ši istorija kuriama dviem žaidėjams: teks slapta tartis, spręsti užduotis, rizikuoti ir pasitikėti partneriu net tada, kai sprendimai išskiria jų kelius.",
+        "en": "Leo and Vincent have very different reasons for ending up behind bars, but the desire for freedom brings them into an uneasy partnership. Designed for two players, the story asks you to plan escapes, solve problems together and decide how much to trust a companion when the path ahead becomes dangerous.",
+        "de": "Leo und Vincent sitzen aus ganz unterschiedlichen Gründen im Gefängnis, doch ihr Wunsch nach Freiheit führt sie in eine Zweckgemeinschaft. Das Abenteuer ist für zwei Personen gedacht und verbindet Fluchtplanung, Rätsel und wechselnde Spielsituationen, bei denen Vertrauen und Zusammenarbeit entscheidend sind.",
+        "fr": "Leo et Vincent n'ont presque rien en commun, sinon leur désir de retrouver la liberté. Cette aventure pensée exclusivement pour deux joueurs mêle évasion, énigmes et situations variées, où la coopération et la confiance deviennent aussi importantes que les réflexes.",
+        "es": "Leo y Vincent llegan a prisión por motivos muy distintos, pero ambos necesitan recuperar su libertad. Esta aventura creada para dos jugadores combina planes de fuga, rompecabezas y situaciones cambiantes en las que coordinarse y confiar en la otra persona resulta esencial."
+      },
+      "fields": {
+        "game_modes": [
+          "Co-Op",
+          "Local Co-Op",
+          "Online Co-Op"
+        ],
+        "game_style": [
+          "Cinematic Adventure",
+          "Story Rich"
+        ],
+        "editorial": {
+          "playtime_source_label": "HowLongToBeat community data via Deku Deals",
+          "playtime_source_url": "https://www.dekudeals.com/items/a-way-out",
+          "description_source_url": "https://store.epicgames.com/p/a-way-out-635680",
+          "description_last_verified": "2026-12-25",
+          "description_style": "Original editorial copy based on official EA and Hazelight game materials"
+        }
+      }
+    },
+    "9P4NV23Q6QC2": {
+      "name": "Abiotic Factor",
+      "playtime": {
+        "main_story_hours": 54.5,
+        "main_plus_extras_hours": 75.5,
+        "completionist_hours": 93.5,
+        "main_story_hours_type": "community_average",
+        "main_story_hours_estimate_type": "hltb_indexed_average",
+        "main_plus_extras_hours_type": "community_average",
+        "completionist_hours_type": "community_average",
+        "estimate_type": "HowLongToBeat community estimates indexed by Lerna; completion range cross-checked with TrueAchievements",
+        "source_url": "https://lerna.gg/en/game/steam/427410",
+        "confidence": "medium",
+        "last_verified": "2026-12-25"
+      },
+      "descriptions": {
+        "lt": "GATE tyrimų komplekse mokslinis smalsumas virsta kova dėl išlikimo, kai sugenda paranormalūs objektai ir į požemines laboratorijas plūsta pavojingos būtybės. Rink išteklius, kurk įrangą, įsirenk saugią bazę ir kartu su kitais mokslininkais ieškok kelio į paviršių.",
+        "en": "Inside the GATE research complex, scientific curiosity turns into a fight for survival after containment systems fail and dangerous anomalies spread through the underground facility. Scavenge supplies, craft equipment, build a refuge and work with fellow scientists to find a way out of a place that was never meant to be explored by its own staff.",
+        "de": "Im Forschungskomplex von GATE wird wissenschaftliche Neugier zum Überlebenskampf, als die Sicherheitsanlagen versagen und gefährliche Anomalien durch die unterirdischen Labore streifen. Sammle Materialien, fertige Ausrüstung, baue einen sicheren Rückzugsort und arbeite mit anderen Forschenden an einem Weg zurück an die Oberfläche.",
+        "fr": "Dans le complexe scientifique de GATE, la curiosité devient une lutte pour survivre lorsque les systèmes de confinement cèdent et que des anomalies envahissent les laboratoires souterrains. Récupérez des ressources, fabriquez votre équipement, aménagez un refuge et unissez-vous aux autres chercheurs pour trouver une issue.",
+        "es": "En el complejo científico de GATE, la curiosidad se convierte en una lucha por sobrevivir cuando fallan los sistemas de contención y las anomalías invaden las instalaciones subterráneas. Reúne recursos, fabrica herramientas, construye un refugio y coopera con otros investigadores para encontrar una salida."
+      },
+      "fields": {
+        "game_modes": [
+          "Single-Player",
+          "Co-Op",
+          "Online Co-Op"
+        ],
+        "game_style": [
+          "Survival Crafting",
+          "Base Building",
+          "Sci-Fi Horror"
+        ],
+        "editorial": {
+          "playtime_source_label": "HowLongToBeat data indexed by Lerna, cross-check with TrueAchievements",
+          "playtime_source_url": "https://lerna.gg/en/game/steam/427410",
+          "playtime_cross_check_url": "https://www.trueachievements.com/game/Abiotic-Factor/completiontime",
+          "description_source_url": "https://store.steampowered.com/app/427410/Abiotic_Factor/",
+          "description_last_verified": "2026-12-25",
+          "description_style": "Original editorial copy based on official Deep Field Games and Playstack materials"
+        }
+      }
+    },
+    "9NR6NJ401NBS": {
+      "name": "Absolum",
+      "playtime": {
+        "main_story_hours": 9.5,
+        "main_plus_extras_hours": 15.5,
+        "completionist_hours": 27,
+        "main_story_hours_type": "community_average",
+        "main_story_hours_estimate_type": "howlongtobeat_average",
+        "main_plus_extras_hours_type": "community_average",
+        "completionist_hours_type": "community_average",
+        "estimate_type": "HowLongToBeat community averages",
+        "source_url": "https://www.dekudeals.com/items/absolum",
+        "confidence": "medium",
+        "last_verified": "2026-12-25"
+      },
+      "descriptions": {
+        "lt": "Talamh pasaulį sudaužė maginė katastrofa, o Saulės karalius Azra pasinaudojo chaosu, kad pavergtų burtininkus. Į pasipriešinimą stoja keturi skirtingi herojai, kurių kovos stiliai ir gebėjimai atsiskleidžia per greitas muštynes, magiją ir kaskart kitaip susiklostančius roguelite nuotykius.",
+        "en": "A magical catastrophe has broken Talamh, allowing Sun King Azra to tighten his rule and imprison those who wield magic. Four rebels answer the call, each bringing a different fighting style to a fast brawler built around spellcraft, branching routes and runs that reward fresh tactics.",
+        "de": "Eine magische Katastrophe hat Talamh verwüstet und Sonnenkönig Azra die Gelegenheit gegeben, Magiebegabte zu unterwerfen. Vier Rebellen stellen sich seiner Herrschaft entgegen. Ihre unterschiedlichen Kampfstile verbinden schnelle Prügeleien mit Zaubern, verzweigten Wegen und immer neuen Roguelite-Durchläufen.",
+        "fr": "Une catastrophe magique a ravagé Talamh et permis au roi-soleil Azra d'asservir celles et ceux qui maîtrisent la magie. Quatre rebelles prennent les armes contre son régime. Leurs styles de combat complémentaires donnent du relief à un beat'em up nerveux, enrichi de pouvoirs, de chemins ramifiés et de parties toujours renouvelées.",
+        "es": "Una catástrofe mágica ha destrozado Talamh y ha permitido que el rey solar Azra someta a quienes dominan la magia. Cuatro rebeldes se alzan contra su régimen con estilos de combate distintos. Sus golpes, hechizos y rutas alternativas convierten cada intento en una nueva oportunidad para cambiar de estrategia."
+      },
+      "fields": {
+        "game_modes": [
+          "Single-Player",
+          "Co-Op",
+          "Online Co-Op"
+        ],
+        "game_style": [
+          "Beat 'em Up",
+          "Roguelite",
+          "Fantasy Action"
+        ],
+        "editorial": {
+          "playtime_source_label": "HowLongToBeat community data via Deku Deals",
+          "playtime_source_url": "https://www.dekudeals.com/items/absolum",
+          "description_source_url": "https://www.dotemu.com/games/absolum/",
+          "description_last_verified": "2026-12-25",
+          "description_style": "Original editorial copy based on official Dotemu, Guard Crush Games and Supamonks materials"
+        }
+      }
+    },
+    "9NR7XDNVP5SW": {
+      "name": "As Dusk Falls",
+      "playtime": {
+        "main_story_hours": 6.5,
+        "main_plus_extras_hours": 8.5,
+        "completionist_hours": 13.5,
+        "main_story_hours_type": "community_average",
+        "main_story_hours_estimate_type": "howlongtobeat_average",
+        "main_plus_extras_hours_type": "community_average",
+        "completionist_hours_type": "community_average",
+        "estimate_type": "HowLongToBeat community averages",
+        "source_url": "https://www.gog.com/en/game/as_dusk_falls",
+        "confidence": "high",
+        "last_verified": "2026-12-25"
+      },
+      "descriptions": {
+        "lt": "1998 metais mažame Arizonos miestelyje nepavykęs apiplėšimas susieja dviejų šeimų likimus keliems dešimtmečiams. Šioje interaktyvioje dramoje kiekvienas pasirinkimas gali pakeisti santykius, iškelti senas paslaptis ir nuvesti veikėjus visai kitu keliu, todėl istoriją įdomu patirti dar kartą.",
+        "en": "A robbery gone wrong in a small Arizona town in 1998 draws two families into a story that unfolds across three decades. This interactive drama turns difficult choices into lasting consequences, reshaping relationships and revealing how the same turning point can lead people toward very different futures.",
+        "de": "Ein missglückter Raubüberfall in einer Kleinstadt Arizonas bringt 1998 zwei Familien zusammen und prägt ihr Leben über drei Jahrzehnte. In diesem interaktiven Drama ziehen Entscheidungen weitreichende Folgen nach sich, verändern Beziehungen und enthüllen, wie unterschiedlich Menschen auf denselben Wendepunkt reagieren können.",
+        "fr": "En 1998, un braquage qui tourne mal dans une petite ville d'Arizona fait basculer le destin de deux familles pour les trente années suivantes. Ce drame interactif donne du poids à chaque décision, transforme les relations et dévoile des trajectoires très différentes selon les choix du joueur.",
+        "es": "En 1998, un atraco fallido en un pequeño pueblo de Arizona entrelaza las vidas de dos familias durante tres décadas. Este drama interactivo convierte cada decisión en una consecuencia duradera, altera las relaciones y muestra cómo un mismo momento puede cambiar el rumbo de muchas vidas."
+      },
+      "fields": {
+        "game_modes": [
+          "Single-Player",
+          "Local Co-Op"
+        ],
+        "game_style": [
+          "Interactive Drama",
+          "Choice Driven",
+          "Narrative Adventure"
+        ],
+        "editorial": {
+          "playtime_source_label": "HowLongToBeat community data via GOG",
+          "playtime_source_url": "https://www.gog.com/en/game/as_dusk_falls",
+          "description_source_url": "https://www.gog.com/en/game/as_dusk_falls",
+          "description_last_verified": "2026-12-25",
+          "description_style": "Original editorial copy based on official INTERIOR/NIGHT synopsis"
+        }
+      }
+    },
+    "9PGMNX4HG2C7": {
+      "name": "Assassin's Creed Brotherhood",
+      "playtime": {
+        "main_story_hours": 15,
+        "main_plus_extras_hours": 26,
+        "completionist_hours": 42,
+        "main_story_hours_type": "community_average",
+        "main_story_hours_estimate_type": "howlongtobeat_average",
+        "main_plus_extras_hours_type": "community_average",
+        "completionist_hours_type": "community_average",
+        "estimate_type": "HowLongToBeat community averages",
+        "source_url": "https://keys.gg/games/assassins-creed-brotherhood",
+        "confidence": "medium",
+        "last_verified": "2026-12-25"
+      },
+      "descriptions": {
+        "lt": "Ezio atvyksta į Romą, kur Templierių įtaka persmelkia politiką, prekybą ir miesto valdžią. Norint išardyti jų tinklą, vien slaptojo žudiko įgūdžių nepakaks: teks suburti broliją, padėti sąjungininkams ir išlaisvinti miestą rajoną po rajono.",
+        "en": "Ezio travels to Rome, where the Templars have woven their influence into the city's power structures. Bringing them down takes more than the skills of a master assassin: he must rebuild his Brotherhood, rally allies and turn a city ruled by corrupt tyrants into the centre of a wider resistance.",
+        "de": "Ezio reist nach Rom, wo die Templer ihre Macht tief in den Strukturen der Stadt verankert haben. Um sie zu stürzen, reichen die Fähigkeiten eines Meisterassassinen allein nicht aus. Er muss seine Bruderschaft stärken, Verbündete gewinnen und die Stadt Schritt für Schritt aus der Herrschaft korrupter Tyrannen befreien.",
+        "fr": "Ezio se rend à Rome, une ville où les Templiers ont infiltré les centres du pouvoir. Pour les déloger, les talents d'un maître assassin ne suffisent pas. Il doit reconstruire sa confrérie, rallier des alliés et libérer les quartiers de la capitale un à un.",
+        "es": "Ezio llega a Roma, donde los templarios han extendido su influencia por los centros de poder. Para derrotarlos no bastan las habilidades de un maestro asesino: tendrá que fortalecer su hermandad, reunir aliados y recuperar una ciudad sometida por gobernantes corruptos."
+      },
+      "fields": {
+        "game_modes": [
+          "Single-Player"
+        ],
+        "game_style": [
+          "Stealth Action",
+          "Open World",
+          "Historical Adventure"
+        ],
+        "editorial": {
+          "playtime_source_label": "HowLongToBeat community data indexed by Keys.gg",
+          "playtime_source_url": "https://keys.gg/games/assassins-creed-brotherhood",
+          "description_source_url": "https://www.ubisoft.com/en-us/game/assassins-creed/brotherhood",
+          "description_last_verified": "2026-12-25",
+          "description_style": "Original editorial copy based on official Ubisoft game overview"
+        }
+      }
+    },
+    "BRKMHZX1RCF2": {
+      "name": "Assassin's Creed IV Black Flag",
+      "playtime": {
+        "main_story_hours": 23.5,
+        "main_plus_extras_hours": 41,
+        "completionist_hours": 62,
+        "main_story_hours_type": "community_average",
+        "main_story_hours_estimate_type": "howlongtobeat_average",
+        "main_plus_extras_hours_type": "community_average",
+        "completionist_hours_type": "community_average",
+        "estimate_type": "HowLongToBeat community averages",
+        "source_url": "https://platprices.com/game/3613-assassins-creed-iv-black-flag?lang=en",
+        "confidence": "medium",
+        "last_verified": "2026-12-25"
+      },
+      "descriptions": {
+        "lt": "1715 metų Karibai priklauso piratams, o jaunas kapitonas Edwardas Kenway'us trokšta turtų, šlovės ir laisvės. Vadovaudamas laivui Džekdovui jis medžioja lobius, puola priešo laivus ir susitinka su legendiniais piratais, kol jo nuotykiai įtraukia į seną konfliktą tarp žudikų ir templierių.",
+        "en": "The Caribbean of 1715 belongs to pirates, and young captain Edward Kenway is eager to claim his share of its riches and freedom. At the helm of the Jackdaw he hunts for treasure, raids enemy ships and crosses paths with notorious captains, until a life of adventure pulls him into the ancient struggle between Assassins and Templars.",
+        "de": "In der Karibik des Jahres 1715 bestimmen Piraten das Geschehen, und der junge Kapitän Edward Kenway will Reichtum und Unabhängigkeit gewinnen. Mit der Jackdaw jagt er Schätze, überfällt feindliche Schiffe und begegnet berüchtigten Piraten, bis ihn sein Abenteuer in den uralten Konflikt zwischen Assassinen und Templern hineinzieht.",
+        "fr": "Dans les Caraïbes de 1715, les pirates font la loi et le jeune capitaine Edward Kenway compte bien profiter de cette époque tumultueuse. À la barre du Jackdaw, il chasse les trésors, attaque les navires ennemis et croise des figures légendaires de la piraterie, avant de se retrouver mêlé à la lutte séculaire entre Assassins et Templiers.",
+        "es": "En el Caribe de 1715, los piratas dominan las rutas marítimas y el joven capitán Edward Kenway quiere abrirse camino entre ellos. Al mando del Jackdaw busca tesoros, asalta barcos rivales y conoce a figuras legendarias de la piratería, hasta verse envuelto en el antiguo enfrentamiento entre asesinos y templarios."
+      },
+      "fields": {
+        "game_modes": [
+          "Single-Player",
+          "Multiplayer"
+        ],
+        "game_style": [
+          "Open World",
+          "Naval Combat",
+          "Stealth Action"
+        ],
+        "editorial": {
+          "playtime_source_label": "HowLongToBeat community data via PlatPrices",
+          "playtime_source_url": "https://platprices.com/game/3613-assassins-creed-iv-black-flag?lang=en",
+          "description_source_url": "https://www.ubisoft.com/en-us/game/assassins-creed/iv-black-flag",
+          "description_last_verified": "2026-12-25",
+          "description_style": "Original editorial copy based on official Ubisoft game overview"
+        }
+      }
+    },
+    "9PK087LNGJC5": {
+      "name": "Balatro",
+      "playtime": {
+        "main_story_hours": 7.5,
+        "main_plus_extras_hours": 46.5,
+        "completionist_hours": 250,
+        "main_story_hours_type": "community_average",
+        "main_story_hours_estimate_type": "howlongtobeat_average",
+        "main_plus_extras_hours_type": "community_average",
+        "completionist_hours_type": "community_average",
+        "estimate_type": "HowLongToBeat community averages",
+        "source_url": "https://www.dekudeals.com/items/balatro",
+        "confidence": "medium",
+        "last_verified": "2026-12-25"
+      },
+      "descriptions": {
+        "lt": "Balatro paverčia pokerio kombinacijas gudriu kortų konstravimo galvosūkiu, kuriame svarbiausia ne sėkmė, o gebėjimas atrasti stiprias sąveikas. Juokdariai, taro ir planetų kortos keičia taisykles, todėl net nedidelis pasirinkimas gali sukurti netikėtai galingą kombinaciją ir nuvesti iki vis sudėtingesnių statymų.",
+        "en": "Balatro turns poker hands into a clever deckbuilding puzzle where success comes from finding powerful combinations rather than relying on a single lucky draw. Jokers, Tarot and Planet cards reshape your strategy, and one well-timed choice can turn an ordinary run into a spectacular chain of synergies.",
+        "de": "Balatro verwandelt Pokerhände in ein raffiniertes Deckbuilding-Rätsel, bei dem starke Kombinationen wichtiger sind als ein glücklicher Einzelzug. Joker, Tarot- und Planetenkarten verändern deine Strategie, sodass eine einzige kluge Entscheidung eine gewöhnliche Runde in eine überraschend mächtige Synergie verwandeln kann.",
+        "fr": "Balatro transforme les mains de poker en un jeu de construction de paquet où la victoire dépend surtout des synergies que vous savez créer. Jokers, cartes de Tarot et cartes Planète bouleversent votre stratégie, et un choix bien placé peut métamorphoser une partie ordinaire en une combinaison spectaculaire.",
+        "es": "Balatro convierte las manos de póquer en un rompecabezas de construcción de mazos donde lo decisivo es descubrir sinergias potentes. Los comodines y las cartas de Tarot y Planeta cambian tus posibilidades, y una elección acertada puede transformar una partida normal en una combinación extraordinaria."
+      },
+      "fields": {
+        "game_modes": [
+          "Single-Player"
+        ],
+        "game_style": [
+          "Roguelike Deckbuilder",
+          "Strategy",
+          "Card Game"
+        ],
+        "editorial": {
+          "playtime_source_label": "HowLongToBeat community data via Deku Deals",
+          "playtime_source_url": "https://www.dekudeals.com/items/balatro",
+          "description_source_url": "https://store.steampowered.com/app/2379780/Balatro/",
+          "description_last_verified": "2026-12-25",
+          "description_style": "Original editorial copy based on official LocalThunk and Playstack materials"
+        }
+      }
+    },
+    "9NJWTJSVGVLJ": {
+      "name": "Age of Empires Definitive Edition",
+      "playtime": {
+        "main_story_hours": 32.5,
+        "main_plus_extras_hours": 54,
+        "completionist_hours": 76.5,
+        "main_story_hours_type": "community_average",
+        "main_story_hours_estimate_type": "howlongtobeat_average",
+        "main_plus_extras_hours_type": "community_average",
+        "completionist_hours_type": "community_average",
+        "estimate_type": "HowLongToBeat community averages",
+        "source_url": "https://www.dekudeals.com/items/age-of-empires-definitive-edition",
+        "confidence": "medium",
+        "last_verified": "2026-12-25"
+      },
+      "descriptions": {
+        "lt": "Sugrįžta klasikinė realaus laiko strategija, kurioje nuo mažos gyvenvietės kuriama klestinti civilizacija. Rink išteklius, plėsk miestus, tyrinėk technologijas ir vadovauk kariuomenei istoriniuose žygiuose, o sukurtus scenarijus arba savo strateginius įgūdžius išbandyk daugelio žaidėjų kovose.",
+        "en": "The classic real-time strategy returns with a refreshed presentation and a broad collection of historical campaigns. Build settlements into thriving civilizations, gather resources, research technologies and lead armies through changing eras, then test your plans in competitive battles or create scenarios of your own.",
+        "de": "Der Klassiker der Echtzeitstrategie kehrt in überarbeiteter Form mit einer umfangreichen Auswahl historischer Kampagnen zurück. Entwickle kleine Siedlungen zu mächtigen Zivilisationen, sammle Rohstoffe, erforsche Technologien und führe Armeen durch verschiedene Epochen. Anschließend kannst du deine Strategien in Mehrspielerpartien testen oder eigene Szenarien gestalten.",
+        "fr": "Ce classique de la stratégie en temps réel revient avec une présentation modernisée et un vaste ensemble de campagnes historiques. Faites grandir vos premières colonies, récoltez des ressources, découvrez de nouvelles technologies et commandez vos armées à travers les âges, avant de mesurer votre sens tactique en multijoueur ou de créer vos propres scénarios.",
+        "es": "Este clásico de la estrategia en tiempo real regresa con una presentación renovada y una amplia colección de campañas históricas. Convierte pequeños asentamientos en civilizaciones prósperas, reúne recursos, investiga tecnologías y dirige ejércitos a través de distintas épocas. Después podrás poner a prueba tus planes en batallas multijugador o crear tus propios escenarios."
+      },
+      "fields": {
+        "game_modes": [
+          "Single-Player",
+          "Multiplayer",
+          "Online PvP"
+        ],
+        "game_style": [
+          "Real-Time Strategy",
+          "Historical Strategy",
+          "Base Building"
+        ],
+        "editorial": {
+          "playtime_source_label": "HowLongToBeat community data via Deku Deals",
+          "playtime_source_url": "https://www.dekudeals.com/items/age-of-empires-definitive-edition",
+          "description_source_url": "https://www.xbox.com/lt-lt/games/store/age-of-empires-definitive-edition/9njwtjsvgvlj",
+          "description_last_verified": "2026-12-25",
+          "description_style": "Original editorial copy based on official Xbox Game Studios description"
         }
       }
     }
