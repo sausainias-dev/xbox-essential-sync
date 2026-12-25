@@ -280,9 +280,10 @@ def _microsoft_item(source_game, product, old, language):
     item["hero_url"] = _image(product, "Image_Hero")
     item["titled_hero_url"] = _image(product, "Image_TitledHero")
     item["screenshot_urls"] = _screenshots(product)
-    trailer_assets = _trailer_assets(product)
-    item["trailer_urls"] = [asset["url"] for asset in trailer_assets]
-    item["trailer_metadata"] = trailer_assets
+    if "Videos" in product or "Trailers" in product:
+        trailer_assets = _trailer_assets(product)
+        item["trailer_urls"] = [asset["url"] for asset in trailer_assets]
+        item["trailer_metadata"] = trailer_assets
     item["size_bytes"] = _size_bytes(product.get("ApproximateSizeInBytes"))
     content_rating = copy.deepcopy(product.get("ContentRating"))
     rating_system, rating_value = _content_rating_parts(content_rating)
