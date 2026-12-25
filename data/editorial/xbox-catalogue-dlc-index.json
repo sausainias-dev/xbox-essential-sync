@@ -26,7 +26,7 @@
         "main_story_hours": 6.5,
         "main_story_hours_type": "main_story",
         "main_plus_extras_hours": 11.5,
-        "completionist_hours": 18.0,
+        "completionist_hours": 18,
         "completionist_hours_type": "community_average",
         "main_story_hours_estimate_type": "hltb_main_story_average",
         "main_plus_extras_hours_type": "community_average"
@@ -43,14 +43,6 @@
         {
           "file": "xbox-catalogue-playtime.json",
           "row": 122
-        },
-        {
-          "file": "xbox-catalogue-fallback.json",
-          "row": 298
-        },
-        {
-          "file": "xbox-game-pass-ultimate-lt-catalog.json",
-          "row": 210
         },
         {
           "file": "xbox-catalogue-local-metadata.json",
@@ -103,7 +95,7 @@
         "is_dlc": true,
         "main_plus_extras_hours": 11.5,
         "main_plus_extras_hours_type": "community_average",
-        "completionist_hours": 18.0,
+        "completionist_hours": 18,
         "completionist_hours_type": "community_average"
       }
     },
@@ -126,7 +118,7 @@
         "PC"
       ],
       "playtime": {
-        "main_story_hours": 5.0,
+        "main_story_hours": 5,
         "main_story_hours_type": "main_story",
         "main_plus_extras_hours": 6.5,
         "completionist_hours": 7.5,
@@ -170,7 +162,7 @@
       "local_data": {
         "name": "DOOM Eternal: The Ancient Gods - Part One",
         "year": 2020,
-        "main_story_hours": 5.0,
+        "main_story_hours": 5,
         "main_story_hours_type": "main_story",
         "main_story_hours_estimate_type": "hltb_main_story_average",
         "main_plus_extras_hours": 6.5,
@@ -199,10 +191,10 @@
         "PC"
       ],
       "playtime": {
-        "main_story_hours": 4.0,
+        "main_story_hours": 4,
         "main_story_hours_type": "main_story",
-        "main_plus_extras_hours": 4.0,
-        "completionist_hours": 5.0,
+        "main_plus_extras_hours": 4,
+        "completionist_hours": 5,
         "completionist_hours_type": "community_average",
         "main_story_hours_estimate_type": "hltb_main_story_average",
         "main_plus_extras_hours_type": "community_average"
@@ -243,12 +235,12 @@
       "local_data": {
         "name": "DOOM Eternal: The Ancient Gods - Part Two",
         "year": 2021,
-        "main_story_hours": 4.0,
+        "main_story_hours": 4,
         "main_story_hours_type": "main_story",
         "main_story_hours_estimate_type": "hltb_main_story_average",
-        "main_plus_extras_hours": 4.0,
+        "main_plus_extras_hours": 4,
         "main_plus_extras_hours_type": "community_average",
-        "completionist_hours": 5.0,
+        "completionist_hours": 5,
         "completionist_hours_type": "community_average",
         "is_dlc": true
       }
