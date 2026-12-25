@@ -1,0 +1,365 @@
+#!/usr/bin/env python3
+"""Browser E2E checks for the patched SellAuth catalogue theme copy.
+
+Runs only against the disposable theme directory pulled by the PR workflow.
+It does not connect to SellAuth or mutate the live storefront.
+"""
+from __future__ import annotations
+
+import argparse
+import functools
+import http.server
+import json
+import threading
+from pathlib import Path
+from typing import Any
+
+from playwright.sync_api import sync_playwright
+
+
+FIXTURE = r"""<!doctype html>
+<html lang="lt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SellAuth Xbox catalogue E2E</title>
+  <link rel="stylesheet" href="/themes/257033/assets/custom.css">
+</head>
+<body>
+<section class="sa-xbox-essential-page"
+  data-xbox-essential
+  data-xbox-plan="ultimate"
+  data-xbox-label="Game Pass Ultimate"
+  data-xbox-locale="lt"
+  data-xbox-independent-catalog="shared">
+  <div class="wrap pt-section pb-section">
+    <header class="sa-xbox-hero">
+      <p class="sa-xbox-essential-eyebrow">SUBLI.ONE · GAME PASS</p>
+      <h1 class="sa-xbox-essential-title">Xbox Game Pass Ultimate žaidimų katalogas</h1>
+    </header>
+    <div class="sa-xbox-discovery">
+      <h2>Katalogas</h2>
+      <p>Ieškokite ir filtruokite Game Pass žaidimus.</p>
+    </div>
+    <div class="sa-xbox-essential-meta">
+      <div class="sa-xbox-essential-status" data-xbox-status role="status" aria-live="polite">Įkeliamas katalogas…</div>
+      <div data-xbox-updated></div>
+    </div>
+    <div class="sa-xbox-essential-toolbar" role="search">
+      <label class="sa-xbox-essential-search">
+        <span class="sr-only">Ieškoti žaidimų</span>
+        <input type="search" data-xbox-search placeholder="Ieškoti žaidimų…" autocomplete="off">
+      </label>
+      <button type="button" class="sa-xbox-mobile-filter-toggle"
+        data-xbox-mobile-filters-toggle aria-expanded="false"
+        aria-controls="xbox-filter-controls">
+        <span>Filtrai</span><span data-xbox-mobile-filter-count aria-hidden="true"></span>
+        <span aria-hidden="true">⌄</span>
+      </button>
+      <div id="xbox-filter-controls" class="sa-xbox-essential-controls" data-xbox-mobile-filter-controls>
+        <label for="xbox-sort">Rikiuoti
+          <select id="xbox-sort" data-xbox-sort>
+            <option value="default">Rekomenduojami</option>
+            <option value="az">A–Z</option>
+            <option value="za">Z–A</option>
+            <option value="year">Naujausi pagal metus</option>
+            <option value="added_newest">Neseniausiai įtraukti</option>
+            <option value="added_oldest">Seniausiai įtraukti</option>
+          </select>
+        </label>
+        <label for="xbox-platform-filter">Platforma
+          <select id="xbox-platform-filter" data-xbox-platform-filter>
+            <option value="all">Visos platformos</option>
+            <option value="xbox-one">Xbox One</option>
+            <option value="xbox-series">Xbox Series</option>
+            <option value="pc">PC</option>
+          </select>
+        </label>
+        <label class="sa-xbox-duration-control" for="xbox-duration-filter">
+          <span>Žaidimo trukmė</span>
+          <select id="xbox-duration-filter" data-xbox-duration-filter>
+            <option value="all">Visos trukmės</option>
+          </select>
+          <small data-xbox-duration-note>Trukmės duomenys pildomi</small>
+        </label>
+        <button type="button" class="sa-xbox-reset-filters" data-xbox-reset>Išvalyti filtrus</button>
+      </div>
+    </div>
+    <div class="sa-xbox-active-filters" data-xbox-active-filters aria-live="polite" hidden></div>
+    <div class="sa-xbox-list-filter" role="group" aria-label="Sąrašai">
+      <span class="sa-xbox-filter-label">Sąrašai</span>
+      <button type="button" class="sa-xbox-filter is-active" data-xbox-filter="all">Visi žaidimai</button>
+      <button type="button" class="sa-xbox-filter" data-xbox-filter="new">Nauji žaidimai</button>
+      <button type="button" class="sa-xbox-filter" data-xbox-filter="leaving">Netrukus pašalinami</button>
+      <button type="button" class="sa-xbox-filter" data-xbox-filter="favorites">Mėgstamiausi</button>
+      <button type="button" class="sa-xbox-filter" data-xbox-filter="dlc">DLC</button>
+      <button type="button" class="sa-xbox-filter" data-xbox-filter="single">Vieno žaidėjo</button>
+      <button type="button" class="sa-xbox-filter" data-xbox-filter="multi">Kelių žaidėjų</button>
+      <button type="button" class="sa-xbox-filter" data-xbox-filter="coop">Kooperacija</button>
+    </div>
+    <div data-xbox-genres><button type="button" data-xbox-genre="all" class="is-active">Visi žanrai</button></div>
+    <section class="sa-xbox-featured" data-xbox-featured>
+      <div class="sa-xbox-featured-grid" data-xbox-featured-grid></div>
+    </section>
+    <section class="sa-xbox-featured" data-xbox-leaving>
+      <div class="sa-xbox-featured-grid" data-xbox-leaving-grid></div>
+    </section>
+    <div class="sa-xbox-essential-grid" data-xbox-grid aria-live="polite"></div>
+    <p data-xbox-empty hidden>Nerasta žaidimų.</p>
+    <button type="button" data-xbox-more>Rodyti daugiau</button>
+    <button type="button" data-xbox-show-all>Rodyti naujus</button>
+    <button type="button" data-xbox-show-leaving>Rodyti pašalinamus</button>
+  </div>
+  <div class="sa-xbox-modal" data-xbox-modal hidden aria-hidden="true">
+    <div class="sa-xbox-modal-backdrop" data-xbox-close></div>
+    <div class="sa-xbox-modal-card" role="dialog" aria-modal="true" aria-labelledby="xbox-modal-title">
+      <button type="button" class="sa-xbox-modal-close" data-xbox-close aria-label="Uždaryti">×</button>
+      <div class="sa-xbox-modal-cover" data-xbox-modal-cover></div>
+      <div class="sa-xbox-modal-content">
+        <div data-xbox-modal-badges></div>
+        <h2 id="xbox-modal-title" data-xbox-modal-title></h2>
+        <div class="sa-xbox-modal-year" data-xbox-modal-year></div>
+        <div class="sa-xbox-modal-description-wrap" data-xbox-modal-description-wrap hidden>
+          <h3 data-xbox-modal-about-heading>Apie žaidimą</h3>
+          <p data-xbox-modal-description></p>
+          <small data-xbox-description-source hidden></small>
+        </div>
+        <div class="sa-xbox-modal-details" data-xbox-modal-details></div>
+        <div class="sa-xbox-modal-actions"><button type="button" data-xbox-share>Dalintis</button></div>
+      </div>
+    </div>
+  </div>
+</section>
+<script src="/themes/257033/assets/xbox-catalogue-core.js"></script>
+</body>
+</html>
+"""
+
+
+class QuietHandler(http.server.SimpleHTTPRequestHandler):
+    fixture_html = FIXTURE.encode("utf-8")
+
+    def do_GET(self) -> None:
+        if self.path.split("?", 1)[0].rstrip("/") == "/game-pass-ultimate-zaidimu-katalogas":
+            self.send_response(200)
+            self.send_header("Content-Type", "text/html; charset=utf-8")
+            self.send_header("Content-Length", str(len(self.fixture_html)))
+            self.end_headers()
+            self.wfile.write(self.fixture_html)
+            return
+        super().do_GET()
+
+    def log_message(self, _format: str, *args: Any) -> None:
+        pass
+
+
+def require(condition: bool, message: str) -> None:
+    if not condition:
+        raise AssertionError(message)
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--theme-dir", required=True, type=Path)
+    parser.add_argument("--repo-root", type=Path, default=Path.cwd())
+    parser.add_argument("--artifacts", type=Path, default=Path("artifacts"))
+    args = parser.parse_args()
+
+    theme_dir = args.theme_dir.resolve()
+    repo_root = args.repo_root.resolve()
+    assets = theme_dir / "assets"
+    required = [
+        assets / "custom.css",
+        assets / "xbox-catalogue-core.js",
+        assets / "xbox-essential.json",
+        assets / "xbox-catalogue-local-metadata.json",
+        assets / "xbox-catalogue-playtime.json",
+        assets / "xbox-catalogue-gamepass-dlc.json",
+    ]
+    missing = [str(path) for path in required if not path.is_file()]
+    require(not missing, "Prepared SellAuth theme is missing browser assets: " + ", ".join(missing))
+    # The legacy fallback is intentionally retained in the downloaded theme;
+    # the prepare/publish process must not delete it during this rollout.
+    require((assets / "xbox-catalogue-fallback.json").exists(),
+            "Legacy fallback asset disappeared from the pulled theme copy.")
+
+    feed_path = repo_root / "xbox-essential.json"
+    if not feed_path.is_file():
+        feed_path = assets / "xbox-essential.json"
+    feed = json.loads(feed_path.read_text(encoding="utf-8"))
+    games = feed.get("games", [])
+    candidate = next((
+        game for game in games
+        if (game.get("ultimate") or "ultimate" in (game.get("plans") or []))
+        and (game.get("screenshot_urls") or game.get("image_hero_url") or game.get("images"))
+        and game.get("name")
+    ), None)
+    require(candidate is not None, "No Ultimate game with Microsoft artwork found for the modal/gallery E2E.")
+    candidate_name = str(candidate["name"])
+    candidate_year = str(candidate.get("year") or "")
+    candidate_genre = str((candidate.get("genres") or [""])[0] or "")
+
+    args.artifacts.mkdir(parents=True, exist_ok=True)
+    handler = functools.partial(QuietHandler, directory=str(repo_root))
+    server = http.server.ThreadingHTTPServer(("127.0.0.1", 0), handler)
+    thread = threading.Thread(target=server.serve_forever, daemon=True)
+    thread.start()
+    base_url = f"http://127.0.0.1:{server.server_port}/game-pass-ultimate-zaidimu-katalogas?lang=lt"
+    results: list[dict[str, Any]] = []
+
+    try:
+        with sync_playwright() as playwright:
+            browser = playwright.chromium.launch(headless=True)
+            try:
+                # Desktop: feed, facet state, URL persistence, modal and image lightbox.
+                desktop = browser.new_page(viewport={"width": 1440, "height": 1000}, device_scale_factor=1)
+                desktop_errors: list[str] = []
+                desktop.on("pageerror", lambda error: desktop_errors.append(str(error)))
+                response = desktop.goto(base_url, wait_until="domcontentloaded")
+                require(response is not None and response.status == 200, "Desktop fixture did not load.")
+                desktop.wait_for_function(
+                    "() => document.querySelectorAll('[data-xbox-grid] [data-xbox-open]').length > 0",
+                    timeout=90000,
+                )
+                desktop.wait_for_selector("[data-xbox-facet-panel] [data-xbox-facet-group]", timeout=30000)
+                desktop_cards = desktop.locator("[data-xbox-grid] [data-xbox-open]").count()
+                require(desktop_cards > 0, "Desktop catalogue loaded no game cards.")
+                desktop.evaluate("window.scrollTo(0, 0)")
+                desktop.screenshot(path=str(args.artifacts / "catalogue-desktop.png"), full_page=True)
+                results.append({"case": "desktop catalogue load", "cards": desktop_cards, "status": desktop.locator("[data-xbox-status]").inner_text()})
+
+                # Exercise a facet from each independent group; the selected game
+                # is known to satisfy the plan/year/genre combination.
+                for group, value in (("plans", "ultimate"), ("years", candidate_year), ("genres", candidate_genre)):
+                    if not value:
+                        continue
+                    details = desktop.locator(f'[data-xbox-facet-group="{group}"]').first
+                    details.locator("..").locator("summary").click() if False else None
+                    summary = desktop.locator(f'[data-xbox-facet-panel] .sa-xbox-facet-group').filter(
+                        has=desktop.locator(f'[data-xbox-facet-group="{group}"][value="{value}"]')
+                    ).locator("summary")
+                    summary.click()
+                    checkbox = desktop.locator(f'[data-xbox-facet-group="{group}"][value="{value}"]')
+                    checkbox.check()
+                    desktop.wait_for_timeout(150)
+                query = desktop.evaluate("() => new URLSearchParams(location.search)")
+                require(query.get("xf-plan") == "ultimate", "Game Pass plan facet was not serialized to the URL.")
+                if candidate_year:
+                    require(query.get("xf-year") == candidate_year, "Year facet was not serialized to the URL.")
+                if candidate_genre:
+                    require(query.get("xf-genre") is not None, "Genre facet was not serialized to the URL.")
+                require(desktop.locator("[data-xbox-facet-clear]").count() == 1, "Facet clear control was not rendered.")
+                desktop.locator("[data-xbox-facet-clear]").click()
+                desktop.wait_for_timeout(150)
+                require("xf-plan" not in desktop.url, "Clearing facets did not clear the URL state.")
+                results.append({"case": "advanced facets + URL state", "selected": [v for v in ("ultimate", candidate_year, candidate_genre) if v]})
+
+                desktop.locator("[data-xbox-search]").fill(candidate_name)
+                desktop.wait_for_function(
+                    "() => document.querySelectorAll('[data-xbox-grid] [data-xbox-open]').length > 0",
+                    timeout=30000,
+                )
+                desktop.locator("[data-xbox-grid] [data-xbox-open]").first.click()
+                desktop.wait_for_function(
+                    "() => { const el=document.querySelector('[data-xbox-modal]'); return el && !el.hidden; }",
+                    timeout=10000,
+                )
+                modal_title = desktop.locator("[data-xbox-modal-title]").inner_text()
+                require(candidate_name.lower() in modal_title.lower(), "Opened modal title does not match the selected game.")
+                gallery_items = desktop.locator("[data-xbox-gallery-open]")
+                gallery_count = gallery_items.count()
+                if gallery_count:
+                    gallery_items.first.click()
+                    lightbox = desktop.locator("[data-xbox-gallery-lightbox]")
+                    desktop.wait_for_function(
+                        "() => { const el=document.querySelector('[data-xbox-gallery-lightbox]'); return el && !el.hidden; }",
+                        timeout=10000,
+                    )
+                    require(lightbox.locator("[data-xbox-gallery-lightbox-image]").get_attribute("src") is not None,
+                            "Gallery lightbox did not receive an image URL.")
+                    lightbox.locator("[data-xbox-gallery-close]").click()
+                desktop.keyboard.press("Escape")
+                desktop.wait_for_function(
+                    "() => { const el=document.querySelector('[data-xbox-modal]'); return el && el.hidden; }",
+                    timeout=10000,
+                )
+                require(not desktop_errors, "Desktop JavaScript errors: " + "; ".join(desktop_errors))
+                results.append({"case": "modal + Microsoft gallery + close", "title": modal_title, "gallery_images": gallery_count})
+
+                # Mobile viewport/touch emulation: ensure the real theme CSS and
+                # patched JavaScript keep the controls and modal within 390 px.
+                mobile = browser.new_page(
+                    viewport={"width": 390, "height": 844},
+                    device_scale_factor=3,
+                    is_mobile=True,
+                    has_touch=True,
+                )
+                mobile_errors: list[str] = []
+                mobile.on("pageerror", lambda error: mobile_errors.append(str(error)))
+                mobile.goto(base_url, wait_until="domcontentloaded")
+                mobile.wait_for_function(
+                    "() => document.querySelectorAll('[data-xbox-grid] [data-xbox-open]').length > 0",
+                    timeout=90000,
+                )
+                mobile.wait_for_selector("[data-xbox-facet-panel]", timeout=30000)
+                toggle = mobile.locator("[data-xbox-mobile-filters-toggle]")
+                toggle.click()
+                require(toggle.get_attribute("aria-expanded") == "true", "Mobile filter toggle did not set aria-expanded=true.")
+                panel_open = mobile.locator("[data-xbox-mobile-filter-controls]").evaluate(
+                    "element => element.classList.contains('is-open')"
+                )
+                require(panel_open, "Mobile filter panel did not open.")
+                mobile_metrics = mobile.evaluate("""() => {
+                  const panel = document.querySelector('[data-xbox-mobile-filter-controls]');
+                  const rect = panel.getBoundingClientRect();
+                  return {
+                    viewport: window.innerWidth,
+                    document: document.documentElement.scrollWidth,
+                    panelLeft: rect.left,
+                    panelRight: rect.right,
+                    panelWidth: rect.width
+                  };
+                }""")
+                require(mobile_metrics["document"] <= mobile_metrics["viewport"] + 1,
+                        f"Mobile page has horizontal overflow: {mobile_metrics}")
+                require(mobile_metrics["panelLeft"] >= -1 and mobile_metrics["panelRight"] <= mobile_metrics["viewport"] + 1,
+                        f"Mobile filter panel escapes the viewport: {mobile_metrics}")
+                mobile.screenshot(path=str(args.artifacts / "catalogue-mobile-390.png"), full_page=True)
+                toggle.click()
+                mobile.locator("[data-xbox-search]").fill(candidate_name)
+                mobile.wait_for_function(
+                    "() => document.querySelectorAll('[data-xbox-grid] [data-xbox-open]').length > 0",
+                    timeout=30000,
+                )
+                mobile.locator("[data-xbox-grid] [data-xbox-open]").first.click()
+                mobile.wait_for_function(
+                    "() => { const el=document.querySelector('[data-xbox-modal]'); return el && !el.hidden; }",
+                    timeout=10000,
+                )
+                modal_metrics = mobile.locator("[data-xbox-modal-card]").evaluate("""element => {
+                  const rect = element.getBoundingClientRect();
+                  return {left:rect.left, right:rect.right, width:rect.width, viewport:window.innerWidth};
+                }""")
+                require(modal_metrics["left"] >= -1 and modal_metrics["right"] <= modal_metrics["viewport"] + 1,
+                        f"Mobile game modal escapes the viewport: {modal_metrics}")
+                mobile.screenshot(path=str(args.artifacts / "catalogue-mobile-modal.png"), full_page=True)
+                mobile.keyboard.press("Escape")
+                mobile.wait_for_function(
+                    "() => { const el=document.querySelector('[data-xbox-modal]'); return el && el.hidden; }",
+                    timeout=10000,
+                )
+                require(not mobile_errors, "Mobile JavaScript errors: " + "; ".join(mobile_errors))
+                results.append({"case": "mobile 390x844 touch viewport", "filter_panel": mobile_metrics, "modal": modal_metrics})
+
+            finally:
+                browser.close()
+    finally:
+        server.shutdown()
+        server.server_close()
+        thread.join(timeout=3)
+
+    print(json.dumps({"status": "passed", "results": results}, ensure_ascii=False, indent=2))
+
+
+if __name__ == "__main__":
+    main()
