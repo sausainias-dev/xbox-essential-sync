@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import argparse
 import hashlib
+import io
 import json
 import re
 from datetime import datetime, timezone
@@ -19,6 +20,8 @@ import sys
 SCRIPTS_DIR = Path(__file__).resolve().parent
 if str(SCRIPTS_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPTS_DIR))
+
+from PIL import Image
 
 from patch_catalogue_ui import patch_catalogue_theme
 
@@ -53,6 +56,8 @@ EDITORIAL_ASSETS = (
 
 MAX_THEME_CATALOGUE_CHUNK_BYTES = 3_000_000
 MAX_SELLAUTH_THEME_ASSET_BYTES = 4_800_000
+MAX_THEME_STORAGE_ESTIMATE_BYTES = 19_750_000
+PHOTO_WEBP_MARKERS = ("hero", "background", "discover")
 
 
 def write_chunked_catalogue_assets(
@@ -558,6 +563,89 @@ def version_asset_references(theme_dir: Path) -> None:
             source.write_text(text, encoding="utf-8")
 
 
+
+def optimize_photo_webp_assets(assets_dir: Path, quality: int = 75) -> dict:
+    """Re-encode only photographic WebP heroes/backgrounds; keep paths and dimensions."""
+    if not 50 <= quality <= 90:
+        raise ValueError("Photo WebP quality must be between 50 and 90.")
+
+    optimized = []
+    bytes_saved = 0
+    scanned = 0
+    for path in sorted(assets_dir.rglob("*.webp")):
+        name = path.name.lower()
+        is_photo = (
+            any(marker in name for marker in PHOTO_WEBP_MARKERS)
+            or name.endswith(("-pc.webp", "-console.webp"))
+        )
+        if not is_photo:
+            continue
+
+        scanned += 1
+        original = path.read_bytes()
+        with Image.open(io.BytesIO(original)) as image:
+            if image.format != "WEBP" or image.mode not in ("RGB", "L"):
+                continue
+            original_size = image.size
+            options = {"format": "WEBP", "quality": quality, "method": 6}
+            for metadata_key in ("icc_profile", "exif", "xmp"):
+                metadata = image.info.get(metadata_key)
+                if metadata:
+                    options[metadata_key] = metadata
+            buffer = io.BytesIO()
+            image.save(buffer, **options)
+
+        compressed = buffer.getvalue()
+        if len(compressed) >= len(original):
+            continue
+        with Image.open(io.BytesIO(compressed)) as check:
+            if check.format != "WEBP" or check.size != original_size:
+                raise RuntimeError(f"Optimized WebP failed format/dimension validation: {path}")
+            check.verify()
+
+        path.write_bytes(compressed)
+        saved = len(original) - len(compressed)
+        bytes_saved += saved
+        optimized.append({
+            "file": path.relative_to(assets_dir).as_posix(),
+            "before_bytes": len(original),
+            "after_bytes": len(compressed),
+            "saved_bytes": saved,
+            "dimensions": list(original_size),
+        })
+
+    return {
+        "scanned_photo_assets": scanned,
+        "optimized_photo_assets": len(optimized),
+        "bytes_saved": bytes_saved,
+        "quality": quality,
+        "files": optimized,
+    }
+
+
+def estimate_theme_storage_bytes(theme_dir: Path) -> dict:
+    """Estimate SellAuth's serialized theme footprint, including binary Base64 expansion."""
+    files = [path for path in theme_dir.rglob("*") if path.is_file()]
+    raw_bytes = sum(path.stat().st_size for path in files)
+    binary_extensions = {
+        ".png", ".jpg", ".jpeg", ".webp", ".gif", ".ico",
+        ".woff", ".woff2", ".ttf", ".otf",
+    }
+    binary_bytes = sum(
+        path.stat().st_size for path in files
+        if path.suffix.lower() in binary_extensions
+    )
+    base64_bytes = 4 * ((binary_bytes + 2) // 3)
+    overhead = base64_bytes - binary_bytes
+    return {
+        "theme_file_count": len(files),
+        "theme_raw_bytes": raw_bytes,
+        "theme_binary_bytes": binary_bytes,
+        "theme_binary_base64_overhead_bytes": overhead,
+        "theme_serialized_estimate_bytes": raw_bytes + overhead,
+    }
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--theme-dir", required=True, type=Path)
@@ -618,6 +706,7 @@ def main() -> None:
     catalogue_assets = write_chunked_catalogue_assets(catalogue, assets, catalogue_sha)
     (assets / "upcoming-game-pass-games.json").write_text(upcoming_text, encoding="utf-8")
 
+    photo_optimization = optimize_photo_webp_assets(assets)
     patch_core(assets / "xbox-catalogue-core.js")
     patch_upcoming(assets / "upcoming-game-pass-games.js")
     patch_upcoming(assets / "upcoming-game-pass-games-lt.js")
@@ -625,6 +714,14 @@ def main() -> None:
     patch_theme_templates(theme_dir)
     patch_catalogue_theme(theme_dir)
     version_asset_references(theme_dir)
+
+    storage_estimate = estimate_theme_storage_bytes(theme_dir)
+    if storage_estimate["theme_serialized_estimate_bytes"] > MAX_THEME_STORAGE_ESTIMATE_BYTES:
+        raise RuntimeError(
+            "SellAuth theme is still too close to or above its 20 MB serialized storage limit: "
+            f"{storage_estimate['theme_serialized_estimate_bytes']:,} bytes estimated. "
+            "Remove genuinely unused theme assets or reduce the store's theme storage allowance."
+        )
 
     oversized_assets = [
         path.relative_to(assets).as_posix()
@@ -683,6 +780,8 @@ def main() -> None:
         "catalogue_chunk_count": len(catalogue_assets["chunks"]),
         "catalogue_chunks": catalogue_assets["chunks"],
         "largest_theme_asset_bytes": max((path.stat().st_size for path in assets.rglob("*") if path.is_file()), default=0),
+        "photo_optimization": photo_optimization,
+        "theme_storage_estimate": storage_estimate,
         "upcoming_bytes": len(upcoming_text.encode("utf-8")),
         "editorial_assets_copied": copied_editorial,
         "interface_locales_copied": copied_locales,
