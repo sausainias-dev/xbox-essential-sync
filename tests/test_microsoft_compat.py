@@ -1,7 +1,8 @@
 import unittest
 
 from microsoft_compat import (
-    _display_date, _platforms, build_added_dates_index, build_catalog, build_upcoming_feed,
+    _display_date, _index_previous, _match_previous, _platforms,
+    build_added_dates_index, build_catalog, build_upcoming_feed,
 )
 
 
@@ -14,6 +15,28 @@ class MicrosoftCompatTests(unittest.TestCase):
         self.assertIsNone(_display_date("9998-12-30T00:00:00Z"))
         self.assertIsNone(_display_date("not-a-date"))
         self.assertEqual(_display_date("2026-12-24T00:00:00Z"), "Dec 24, 2026")
+
+    def test_legacy_reuse_requires_product_id_or_unique_exact_title_year(self):
+        same_title = [
+            {"product_id": "OLD2024", "name": "Same Game", "year": 2024},
+            {"product_id": "OLD2025", "name": "Same Game", "year": 2025},
+        ]
+        index = _index_previous(same_title)
+
+        self.assertIsNone(
+            _match_previous({"name": "Same Game", "year": 2026}, index, set())
+        )
+        self.assertIsNone(
+            _match_previous({"name": "Same Game"}, index, set())
+        )
+        self.assertIs(
+            _match_previous({"name": "Same Game", "year": 2025}, index, set()),
+            same_title[1],
+        )
+        self.assertIs(
+            _match_previous({"name": "Renamed Game", "product_id": "OLD2024"}, index, set()),
+            same_title[0],
+        )
 
     def test_existing_schema_and_counts_are_preserved(self):
         counts = {"essential": 1, "pc": 1, "premium": 1, "ultimate": 1, "ea_play": 0, "ubisoft_classics": 0}
