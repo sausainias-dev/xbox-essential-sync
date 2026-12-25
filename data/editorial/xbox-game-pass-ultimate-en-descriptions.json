@@ -1,7 +1,7 @@
 {
   "locale": "en-US",
   "updated_at": "2026-12-25T00:00:00+00:00",
-  "description_count": 757,
+  "description_count": 765,
   "games": {
     "FreeStyle Football 2": {
       "description_en": "FreeStyle Football 2 brings online football to fast 5v5 matches built around distinct player roles. Choose a character, make use of their individual skills and work with teammates to create openings against the opposition. Official game materials highlight a colourful cast, iconic pitches from around the world and controller feedback that helps bring each match to life. Individual flair matters, but coordinated team play is at the centre of every match."
@@ -586,7 +586,7 @@
       "description_en": "Ark: Survival Ascended is a next-generation remaster of our beloved ARK: Survival Evolved, harnessing the power of Unreal Engine 5. The base game will include SOTF and all the Ark: Survival Evolved DLC maps (which will be added to ASA over time)."
     },
     "Dead Island 2": {
-      "description_en": "Dead Island 2 is a survival horror first-person shooter set in a zombie apocalypse in Los Angeles. Players explore an open world, gathering resources, interacting with survivors, and battling swarms of zombies in fast-paced combat. Set fifteen years after the events of Dead Island: Riptide, the game features a new cast of characters and n..."
+      "description_en": "Los Angeles has become HELL-A, a sunlit city overrun by zombies with wildly different mutations and attacks. Choose one of six survivors, customise their abilities and develop a fighting style that suits you. Chain together strikes, blocks and dodges, turn everyday objects into weapons and explore the city from Beverly Hills to the Venice promenade. Team up with friends for quests and co-op battles in a colourful but dangerous pulp adventure."
     },
     "Control: Ultimate Edition": {
       "description_en": "Control Ultimate Edition contains the main game and all previously released Expansions (The Foundation and AWE) in one great value package. Winner of over 80 awards, Control is a visually stunning third-person action-adventure that will keep you on the edge of your seat."
@@ -2273,6 +2273,30 @@
     },
     "ANNO : Mutationem": {
       "description_en": "Ann Flores lives in a neon-lit cyberpunk metropolis where powerful corporations, underground groups and strange creatures hide secrets behind the city's polished surface. Joined by her hacker partner Ayane, she sets out to find her missing brother and uncovers a mystery far larger than expected. The adventure shifts seamlessly between 2D combat and platforming and 3D exploration, while weapons, gear and abilities can be collected, crafted and upgraded."
+    },
+    "Dante's Inferno™": {
+      "description_en": "After returning from the Crusades, Dante finds his home destroyed and his beloved Beatrice taken by Lucifer. To reclaim her soul, he descends through the nine circles of Hell, each shaped by a different human sin. Battle demons and monstrous guardians, face increasingly dangerous encounters and choose between holy and unholy powers as you decide how far you are willing to go to save the person you love."
+    },
+    "Diablo III: Reaper of Souls – Ultimate Evil Edition": {
+      "description_en": "A fallen star signals that an ancient evil is stirring once more in the world of Sanctuary. A new generation of heroes returns to Tristram, explores corrupted ruins and fights through hordes of demons and powerful bosses. Choose from distinct character classes, develop new abilities and gather legendary equipment as you shape a build suited to your preferred style. Each new adventure brings fresh enemies, treasures and reasons to descend again."
+    },
+    "DOOM 3": {
+      "description_en": "A UAC experiment at a remote Mars research facility opens a path for a demonic invasion, leaving the station in chaos. As one of the few surviving Marines, you must fight through dark corridors, laboratories and ancient ruins where every sound can signal another threat. Search for weapons and supplies, use the environment to survive and uncover how to close the gateway before the forces of Hell overwhelm the base."
+    },
+    "DOOM 64": {
+      "description_en": "Years after Hell's invasion of Earth was stopped, the abandoned UAC facilities on Mars are believed to be harmless. A damaged satellite signal suggests that a single entity may still be capable of resurrecting the demon armies. The last Marine who fought Hell's forces is sent to hunt the Mother of Demons and prevent another invasion. This enhanced edition preserves the classic experience while adding modern display support, controller options and additional levels."
+    },
+    "DREDGE": {
+      "description_en": "You inherit a small fishing trawler and set out across a remote archipelago where the locals keep troubling secrets. Spend your days catching fish, selling your haul, upgrading your boat and learning the stories behind each island. After dark, familiar waters become unsettling and strange shapes begin to surface through the fog. The deeper you explore, the more you discover about what lies beneath the waves and why some things should stay forgotten."
+    },
+    "DEATHLOOP": {
+      "description_en": "Every morning on Blackreef begins the same day, and Colt is the only one trying to break the cycle. To escape, he must eliminate eight key targets before the day resets, learning their routines and discovering new routes with every attempt. Rival assassin Julianna is hunting him, so a carefully planned run can turn into an unexpected duel. Learn from each failure, change your weapons and abilities, and find a new way to break the loop."
+    },
+    "Dead Island 2 (Windows)": {
+      "description_en": "The Windows edition brings the HELL-A outbreak to PC, where Los Angeles remains sealed behind quarantine and overrun by the undead. Choose from six survivors with distinct personalities and strengths, then shape their abilities to match your preferred combat style. Explore open areas of the city, complete quests, collect an arsenal of weapons and join friends to face increasingly dangerous infected variants."
+    },
+    "DEATH STRANDING DIRECTOR'S CUT": {
+      "description_en": "Sam Bridges is tasked with reconnecting scattered communities and rebuilding links across a fractured America. Travel through harsh and lonely landscapes, deliver essential cargo and plan routes across mountains, rivers and dangerous terrain. The Director's Cut adds new missions, tools, vehicles and activities to the original journey, while the shared strand system lets players leave useful structures and supplies that can help others on their own journeys."
     }
   }
 }

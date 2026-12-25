@@ -1,7 +1,7 @@
 {
   "locale": "lt-LT",
   "updated_at": "2026-12-25T00:00:00+00:00",
-  "description_count": 774,
+  "description_count": 782,
   "games": {
     "1000xResist": {
       "description": "1000xRESIST - tai kvapą gniaužiantis mokslinės fantastikos nuotykis, nukeliantis į nežinomus ateities metus. Žemę užklupo mirtina liga, kurią paskleidė pražūtinga ateivių invazija, privertusi žmonijos likučius slėptis giliuose požemiuose. Šiame tamsiame ir pavojingame pasaulyje jūs tampate Stebėtoju, kurio sprendimai lems išlikimą."
@@ -415,7 +415,7 @@
       "description": "Įstrigę amžiams baisioje blogio karalystėje, kur net mirtis nėra išeitis, keturi ryžtingi išgyventojai susiduria su kraujo ištroškusiu žudiku nuožmiame nervų ir išmonės žaidime. Pasirinkite savo pusę ir ženkite į įtampos bei siaubo kupiną pasaulį šiame itin populiariame asimetriniame daugelio žaidėjų išgyvenimo šedevre."
     },
     "Dead Island 2": {
-      "description": "Dead Island 2 yra pirmojo asmens išgyvenimo siaubo šaudyklė, nukelianti į zombių apokalipsę saulėtajame Los Andžele. Žaidėjai tyrinėja atvirą pasaulį, renka resursus, bendrauja su išgyvenusiais ir kovoja su zombių ordomis itin dinamiškose kovose. Veiksmas vyksta praėjus penkiolikai metų po pirmosios dalies įvykių."
+      "description": "Los Andželas virto HELL-A, kur gatvėmis klajoja skirtingų mutacijų užkrėstieji, o išgyvenusieji ieško būdo ištrūkti iš karantino zonos. Pasirink vieną iš šešių veikėjų, pritaikyk gebėjimus ir kurk savo kovos stilių. Artimoje kovoje derink smūgius, išsisukimus ir improvizuotus ginklus, o kartu su draugais leiskis į spalvingą, bet pavojingą kelionę po Beverli Hilsą, Venecijos pakrantę ir kitas miesto vietas."
     },
     "Dead Space 2": {
       "description": "Praėjus trejiems metams po infekcijos laive, Aizekas Klarkas pabunda iš komos pasimetęs milžiniškoje erdvėlaivių stotyje The Sprawl. Kai jo sveikata pradeda gerėti, stotį užplūsta dar labiau pažengusios ateivių ir zombių hibridų formos. Pasiruoškite dar vienam mirtinam košmarui ir kovai dėl savo paties gyvybės."
@@ -2324,6 +2324,30 @@
     },
     "ANNO : Mutationem": {
       "description": "Ann Flores gyvena neoninėmis šviesomis apšviestame kiberpanko didmiestyje, kuriame galingos korporacijos, slaptos grupuotės ir keistos būtybės slepia daugiau nei atrodo. Ieškodama dingusio brolio ji kartu su hakerių partnere Ayane leidžiasi į asmeninį tyrimą, kuris išauga į pavojingą sąmokslą. Žaidimas kaitalioja 2D kovą ir platforminius iššūkius su 3D tyrinėjimu, o ginklus gali rinkti, kurti ir tobulinti."
+    },
+    "Dante's Inferno™": {
+      "description": "Po sugrįžimo iš kryžiaus žygio Dante randa savo namus nuniokotus, o mylimąją Beatričę pagrobtą Liuciferio. Norėdamas ją išgelbėti jis leidžiasi per devynis pragaro ratus, kurių kiekvienas atskleidžia vis kitą žmogaus nuodėmę. Kovok su demonais, milžiniškais priešais ir siaubingais sargais, rinkis šventąją ar prakeiktą galią ir spręsk, kokią kainą esi pasiruošęs sumokėti už išganymą."
+    },
+    "Diablo III: Reaper of Souls – Ultimate Evil Edition": {
+      "description": "Sanctuary pasaulio ramybė baigiasi, kai iš dangaus nukritusi žvaigždė tampa artėjančio blogio ženklu. Naujos kartos herojai keliauja į Tristramą, tyrinėja tamsius požemius ir stoja prieš demonų ordas bei pavojingus bosus. Pasirink vieną iš skirtingų klasių, augink jo gebėjimus, rink legendinę įrangą ir keisk kovos stilių pagal tai, kokį lobį randi."
+    },
+    "DOOM 3": {
+      "description": "Marsų tyrimų bazėje UAC eksperimentas atveria kelią demonų invazijai, o didžioji dalis įgulos žūsta arba dingsta. Likęs gyvas jūrų pėstininkas turi išgyventi siauruose koridoriuose, laboratorijose ir senovės griuvėsiuose, kur kiekvienas garsas gali pranešti apie artėjantį priešą. Rinkis galingus ginklus, išnaudok aplinką ir kovok tamsoje, kol atrasi būdą užverti pragaro vartus."
+    },
+    "DOOM 64": {
+      "description": "Po pragaro invazijos Žemė buvo išlaisvinta, o Marsų tyrimų kompleksai palikti likimo valiai. Tačiau palydovo signalas rodo, kad viena būtybė dar gali atgaivinti demonų armiją. Sugrįžęs jūrų pėstininkas leidžiasi į vienišą medžioklę, kad surastų Demonų Motiną ir užkirstų kelią naujam puolimui. Patobulinta versija išsaugo klasikinę patirtį, bet suteikia patogesnį valdymą, platesnį vaizdą ir papildomus lygius."
+    },
+    "DREDGE": {
+      "description": "Paveldėjęs mažą žvejybos laivą išplauki į atokų salyną, kur vietos gyventojai slepia senas paslaptis. Dienomis gaudyk žuvis, parduok laimikį, remontuok laivą ir gilinkis į kiekvienos salos istoriją. Saulei nusileidus vandenys tampa vis mažiau pažįstami, o migloje ima rodytis dalykai, kurių geriau nebūtų sutikti. Kuo giliau tyrinėsi, tuo daugiau sužinosi apie tai, kas glūdi po bangomis."
+    },
+    "DEATHLOOP": {
+      "description": "Juodojo Rifo sala kiekvieną rytą grįžta į tą pačią dieną, o Koltas vienintelis nori nutraukti šį uždarą ciklą. Kad pabėgtum, turi per vieną dieną pašalinti aštuonis svarbius taikinius, tyrinėdamas jų įpročius ir atrasdamas naujus maršrutus. Tave medžioja kita žudikė Julianna, todėl kiekvienas bandymas gali virsti netikėta dvikova. Mokykis iš nesėkmių, keisk ginklus, gebėjimus ir taktiką."
+    },
+    "Dead Island 2 (Windows)": {
+      "description": "HELL-A pasiekia ir Windows versiją, kurioje laukia tas pats kruvinas nuotykis po karantino uždarytą Los Andželą. Rinkis vieną iš šešių išgyvenusiųjų, kurių kiekvienas pasižymi skirtingomis savybėmis, ir pritaikyk gebėjimų korteles pagal savo kovos stilių. Tyrinėk atviras miesto vietoves, vykdyk užduotis, rink ginklus ir kartu su draugais kovok su vis pavojingesnėmis užkrėstųjų atmainomis."
+    },
+    "DEATH STRANDING DIRECTOR'S CUT": {
+      "description": "Sam Bridges turi sujungti po katastrofos išsibarsčiusius žmones ir atkurti ryšius tarp atskirų gyvenviečių. Keliauk per atšiaurią, tuščią Ameriką, gabenk gyvybiškai svarbius krovinius ir planuok maršrutus per kalnus, upes bei pavojingas zonas. Director's Cut prideda naujų misijų, įrankių, transporto priemonių ir papildomų veiklų, o bendruomenės palikti objektai gali palengvinti kelią kitiems keliautojams."
     }
   }
 }

@@ -1,7 +1,7 @@
 {
   "locale": "es-ES",
   "updated_at": "2026-12-25T00:00:00+00:00",
-  "description_count": 778,
+  "description_count": 786,
   "games": {
     "1000xResist": {
       "description": "1000xRESIST es una aventura narrativa de ciencia ficción ambientada mil años después de que una ocupación alienígena devastara a la humanidad. Una enfermedad mortal obligó a los supervivientes a refugiarse bajo tierra; la única persona inmune, Iris, acabó creando una sociedad de clones que la venera como la ALLMOTHER. Te pones en la piel de WATCHER, encargada de revivir e interpretar sus recuerdos mediante las llamadas Comuniones. Explora momentos clave de distintas épocas, cambia de un instante a otro dentro de los recuerdos para resolver puzles y descubre qué se oculta tras la historia oficial. El juego combina aventura en tercera persona, novela visual y exploración en primera persona. Su relato supera las 10 horas e incluye más de 15.000 líneas de diálogo con voz, una propuesta especialmente atractiva para quienes buscan juegos narrativos, misterios de ciencia ficción e historias sobre memoria e identidad."
@@ -409,7 +409,7 @@
       "description": "Entra en una partida de terror asimétrico con Dead by Daylight, un juego multijugador en el que cuatro supervivientes intentan escapar de un asesino controlado por otro jugador. Los supervivientes deben reparar generadores, coordinarse para abrir las salidas y rescatar a sus compañeros, mientras el asesino utiliza habilidades propias para rastrear y capturar a sus presas. Cada personaje dispone de ventajas que permiten especializarse en curación, sigilo, apoyo o persecución, y los mapas cambian la disposición de rutas, obstáculos y escondites. La colección reúne personajes originales y figuras conocidas del cine y los videojuegos de terror. Aprende a leer los movimientos del rival, gestionar el riesgo y colaborar bajo presión en partidas donde ningún plan garantiza la huida."
     },
     "Dead Island 2": {
-      "description": "Lucha por sobrevivir en una versión infestada de zombis de Los Ángeles, conocida como HELL-A, en Dead Island 2, un RPG de acción en primera persona centrado en el combate cuerpo a cuerpo. Elige entre seis cazadores con habilidades personalizables y recorre barrios como Beverly Hills y Venice mientras investigas el brote y ayudas a otros supervivientes. El sistema FLESH ofrece desmembramientos detallados y reacciones físicas que hacen que cada arma tenga un impacto distinto contra los muertos vivientes. Recoge materiales, modifica tu equipo y combina habilidades para crear un estilo de combate propio. Puedes jugar en solitario o formar un grupo cooperativo de hasta tres personas. Una aventura sangrienta y desenfadada para fans de los juegos de zombis, la exploración urbana y la acción visceral."
+      "description": "Los Ángeles se ha convertido en HELL-A, una ciudad soleada infestada de zombis con mutaciones y ataques muy distintos. Elige a uno de seis supervivientes, personaliza sus habilidades y desarrolla tu propio estilo de combate. Combina golpes, bloqueos y esquivas, convierte objetos cotidianos en armas y explora la ciudad desde Beverly Hills hasta el paseo marítimo de Venice. Únete a tus amigos en misiones y combates cooperativos."
     },
     "Dead Space": {
       "description": "El ingeniero Isaac Clarke llega a la enorme nave minera USG Ishimura para realizar una reparación rutinaria, pero encuentra a la tripulación masacrada y a Nicole desaparecida. Los necromorfos recorren los pasillos y cada paso hacia el interior se convierte en una lucha por sobrevivir. Esta reconstrucción mejora la atmósfera, el sonido y el apartado visual sin perder el terror del original."
@@ -2336,6 +2336,30 @@
     },
     "ANNO : Mutationem": {
       "description": "Ann Flores vive en una metrópolis ciberpunk iluminada por neones, donde las grandes corporaciones, los grupos clandestinos y las criaturas extrañas ocultan secretos. Junto a su compañera hacker Ayane, busca a su hermano desaparecido y descubre un misterio mucho mayor de lo que esperaba. La aventura alterna con fluidez entre combates y plataformas en 2D y exploración en 3D, mientras puedes conseguir, fabricar y mejorar armas y habilidades."
+    },
+    "Dante's Inferno™": {
+      "description": "Al regresar de las cruzadas, Dante encuentra su hogar destruido y descubre que Lucifer ha secuestrado a su amada Beatriz. Para recuperar su alma desciende por los nueve círculos del Infierno, cada uno marcado por un pecado humano. Enfréntate a demonios y guardianes monstruosos, supera combates cada vez más peligrosos y elige entre poderes sagrados o malditos mientras decides qué precio pagarías por salvar a quien amas."
+    },
+    "Diablo III: Reaper of Souls – Ultimate Evil Edition": {
+      "description": "Una estrella caída anuncia que un mal antiguo vuelve a despertar en el mundo de Santuario. Una nueva generación de héroes regresa a Tristram, explora ruinas corrompidas y combate hordas de demonios y jefes poderosos. Elige entre varias clases, desarrolla nuevas habilidades y reúne equipo legendario para crear un personaje a tu medida. Cada nueva aventura ofrece enemigos y tesoros distintos."
+    },
+    "DOOM 3": {
+      "description": "Un experimento de la UAC en una estación de investigación remota de Marte abre el camino a una invasión demoníaca y sume la instalación en el caos. Como uno de los pocos marines supervivientes, debes avanzar por pasillos oscuros, laboratorios y ruinas antiguas donde cualquier sonido puede anunciar un peligro. Busca armas y suministros, aprovecha el entorno y descubre cómo cerrar el portal antes de que las fuerzas del Infierno dominen la base."
+    },
+    "DOOM 64": {
+      "description": "Años después de detener la invasión del Infierno en la Tierra, las instalaciones abandonadas de la UAC en Marte parecen inofensivas. Sin embargo, una señal de satélite dañada indica que una entidad podría resucitar a los ejércitos demoníacos. El último marine que combatió a las fuerzas del Infierno recibe la misión de perseguir a la Madre de los Demonios y evitar una nueva invasión. Esta versión mejorada conserva la experiencia clásica y añade opciones visuales modernas, compatibilidad con mando y niveles adicionales."
+    },
+    "DREDGE": {
+      "description": "Heredas un pequeño barco pesquero y te adentras en un archipiélago remoto cuyos habitantes esconden secretos inquietantes. Durante el día pescas, vendes tus capturas, mejoras la embarcación y descubres la historia de cada isla. Al caer la noche, las aguas conocidas se vuelven amenazadoras y surgen formas extrañas entre la niebla. Cuanto más exploras, más descubres sobre lo que se oculta bajo las olas y por qué algunas cosas deberían permanecer olvidadas."
+    },
+    "DEATHLOOP": {
+      "description": "En Blackreef cada mañana comienza el mismo día y Colt es el único que intenta romper el ciclo. Para escapar debe eliminar a ocho objetivos importantes antes de que todo se reinicie, aprendiendo sus rutinas y descubriendo nuevas rutas en cada intento. La asesina rival Julianna lo persigue, así que un plan cuidadosamente preparado puede convertirse en un duelo inesperado. Aprende de cada fracaso, cambia de armas y poderes y encuentra una nueva forma de romper el bucle."
+    },
+    "Dead Island 2 (Windows)": {
+      "description": "La edición para Windows lleva el brote de HELL-A a PC, con Los Ángeles todavía bajo cuarentena y plagada de muertos vivientes. Elige entre seis supervivientes con personalidades y fortalezas distintas, y adapta sus habilidades a tu estilo de combate. Explora zonas abiertas de la ciudad, completa misiones, reúne un arsenal y lucha junto a tus amigos contra variantes de infectados cada vez más peligrosas."
+    },
+    "DEATH STRANDING DIRECTOR'S CUT": {
+      "description": "Sam Bridges debe reconectar comunidades dispersas y reconstruir los vínculos de una América fragmentada. Viaja por paisajes duros y solitarios, entrega cargamentos esenciales y planifica rutas entre montañas, ríos y zonas peligrosas. Director's Cut añade nuevas misiones, herramientas, vehículos y actividades a la aventura original. Su sistema social permite dejar estructuras y suministros que pueden ayudar a otros jugadores durante sus propios recorridos."
     }
   }
 }

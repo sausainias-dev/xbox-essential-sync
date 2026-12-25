@@ -1,7 +1,7 @@
 {
   "locale": "fr-FR",
   "updated_at": "2026-12-25T00:00:00+00:00",
-  "description_count": 777,
+  "description_count": 785,
   "games": {
     "1000xResist": {
       "description": "Dans cette aventure de science-fiction narrative, l’humanité a presque disparu après l’arrivée d’envahisseurs extraterrestres et d’une maladie dévastatrice. Mille ans plus tard, explorez les souvenirs de différentes personnes et découvrez les secrets qui entourent la MÈRE-DE-TOUTES. Une histoire ambitieuse sur la mémoire, l’identité et les traumatismes."
@@ -412,7 +412,7 @@
       "description": "Entrez dans un jeu d’horreur multijoueur asymétrique où quatre survivants tentent d’échapper à un tueur contrôlé par un autre joueur. Réparez des générateurs, coopérez et utilisez les décors pour gagner du temps, ou traquez vos proies avec des capacités uniques. Ses collaborations avec de nombreuses licences d’horreur en font un véritable carrefour du genre."
     },
     "Dead Island 2": {
-      "description": "Survivez à une épidémie de zombies dans une version dévastée et ensoleillée de Los Angeles, surnommée HELL-A. Choisissez votre survivant, fabriquez des armes improvisées et affrontez des morts-vivants avec un système de dégâts particulièrement détaillé. L’action mêle combats au corps à corps, humour noir et exploration de quartiers emblématiques."
+      "description": "Los Angeles est devenue HELL-A, une ville ensoleillée envahie par des zombies aux mutations et aux attaques variées. Choisissez l'un des six survivants, adaptez ses compétences et façonnez votre propre style de combat. Enchaînez frappes, parades et esquives, transformez des objets du quotidien en armes et explorez la ville de Beverly Hills à la promenade de Venice. Rejoignez des amis pour des missions et des combats coopératifs."
     },
     "Dead Space": {
       "description": "L'ingénieur Isaac Clarke arrive sur le gigantesque vaisseau minier USG Ishimura pour une réparation de routine. Il découvre un équipage massacré et Nicole, sa compagne, introuvable. Des nécromorphes rôdent dans les couloirs et chaque avancée devient un combat pour survivre. Ce remake enrichit l'atmosphère, le son et les détails visuels tout en préservant la tension du jeu original."
@@ -2333,6 +2333,30 @@
     },
     "ANNO : Mutationem": {
       "description": "Ann Flores vit dans une métropole cyberpunk illuminée de néons, où les grandes corporations, les groupes clandestins et des créatures étranges dissimulent de nombreux secrets. Avec sa partenaire hackeuse Ayane, elle part à la recherche de son frère disparu et découvre une intrigue bien plus vaste que prévu. L'aventure alterne sans rupture entre combats et plateformes en 2D et exploration en 3D, tandis que les armes et compétences peuvent être récupérées et améliorées."
+    },
+    "Dante's Inferno™": {
+      "description": "À son retour des croisades, Dante découvre sa maison détruite et sa bien-aimée Béatrice emportée par Lucifer. Pour reprendre son âme, il descend à travers les neuf cercles de l'Enfer, chacun façonné par un péché humain. Affrontez démons et gardiens monstrueux, survivez à des combats toujours plus dangereux et choisissez entre pouvoirs sacrés et maudits, tout en décidant jusqu'où vous êtes prêt à aller pour sauver celle que vous aimez."
+    },
+    "Diablo III: Reaper of Souls – Ultimate Evil Edition": {
+      "description": "Une étoile tombée du ciel annonce le réveil d'un mal ancien dans le monde de Sanctuaire. Une nouvelle génération de héros revient à Tristram, explore des ruines corrompues et affronte des hordes de démons ainsi que de puissants boss. Choisissez une classe, développez vos compétences et rassemblez des objets légendaires pour créer un personnage adapté à votre style. Chaque aventure réserve de nouveaux ennemis et trésors."
+    },
+    "DOOM 3": {
+      "description": "Une expérience de l'UAC dans un centre de recherche isolé sur Mars ouvre la voie à une invasion démoniaque et plonge la station dans le chaos. En tant que l'un des rares marines survivants, vous devez traverser des couloirs sombres, des laboratoires et des ruines anciennes où chaque bruit peut annoncer une menace. Récupérez des armes et des ressources, exploitez l'environnement et trouvez comment refermer le passage vers l'Enfer."
+    },
+    "DOOM 64": {
+      "description": "Des années après avoir repoussé l'invasion de l'Enfer sur Terre, les installations abandonnées de l'UAC sur Mars semblent sans danger. Un signal satellite dégradé indique pourtant qu'une entité pourrait encore ressusciter les armées démoniaques. Le dernier marine ayant combattu les forces infernales repart traquer la Mère des Démons pour empêcher une nouvelle invasion. Cette version améliorée conserve l'expérience classique tout en ajoutant des options d'affichage modernes, la prise en charge des manettes et des niveaux supplémentaires."
+    },
+    "DREDGE": {
+      "description": "Vous héritez d'un petit chalutier et partez explorer un archipel isolé dont les habitants cachent de lourds secrets. Le jour, pêchez, vendez votre prise, améliorez votre bateau et découvrez l'histoire de chaque île. Après le coucher du soleil, les eaux familières deviennent inquiétantes et des formes étranges apparaissent dans le brouillard. Plus vous explorez les profondeurs, plus vous découvrez ce qui se cache sous les vagues et ce qui aurait dû rester oublié."
+    },
+    "DEATHLOOP": {
+      "description": "Sur Blackreef, chaque matin ramène la même journée et Colt est le seul à vouloir briser ce cycle. Pour s'échapper, il doit éliminer huit cibles importantes avant la réinitialisation, en apprenant leurs habitudes et en découvrant de nouveaux itinéraires à chaque tentative. L'assassine rivale Julianna le traque, transformant parfois un plan soigneusement préparé en duel imprévu. Tirez des leçons de chaque échec, changez d'armes et de pouvoirs et trouvez la voie vers la liberté."
+    },
+    "Dead Island 2 (Windows)": {
+      "description": "L'édition Windows transpose l'épidémie de HELL-A sur PC, dans un Los Angeles toujours placé en quarantaine et envahi par les morts-vivants. Choisissez parmi six survivants aux personnalités et aux forces différentes, puis adaptez leurs compétences à votre style de combat. Explorez les quartiers ouverts, accomplissez des missions, rassemblez un arsenal et affrontez avec vos amis des infectés toujours plus dangereux."
+    },
+    "DEATH STRANDING DIRECTOR'S CUT": {
+      "description": "Sam Bridges doit renouer les liens entre des communautés dispersées et reconstruire les connexions d'une Amérique fragmentée. Traversez des paysages rudes et isolés, livrez des cargaisons essentielles et planifiez vos itinéraires à travers montagnes, rivières et zones dangereuses. La Director's Cut ajoute des missions, outils, véhicules et activités à l'aventure originale. Son système social permet aussi de laisser des structures et des ressources utiles aux autres voyageurs."
     }
   }
 }

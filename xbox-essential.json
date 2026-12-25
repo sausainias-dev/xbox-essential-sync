@@ -8,7 +8,7 @@
     "ea_play": "https://www.xbox.com/en-US/xbox-game-pass/games",
     "ubisoft_classics": "https://www.xbox.com/en-US/xbox-game-pass/games"
   },
-  "updated_at": "2026-12-25T01:19:35.330961+00:00",
+  "updated_at": "2026-12-25T01:22:59.239037+00:00",
   "service_counts": {
     "essential": 114,
     "pc": 572,
@@ -14390,9 +14390,9 @@
         "Shooter"
       ],
       "platforms": [
+        "PC (Microsoft Windows)",
         "Xbox One",
         "Xbox Series X|S",
-        "PC (Microsoft Windows)",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {
@@ -15151,8 +15151,8 @@
         "Shooter"
       ],
       "platforms": [
-        "PC (Microsoft Windows)",
         "Xbox Series X|S",
+        "PC (Microsoft Windows)",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {
@@ -18473,9 +18473,19 @@
       "editorial": {
         "playtime_source_label": "Original archived local metadata / HowLongToBeat-tagged estimate",
         "playtime_source_url": "https://gamescriptions.com/game/6958",
-        "source_record_type": "hltb_main_story_average"
+        "source_record_type": "hltb_main_story_average",
+        "description_source_url": "https://news.ea.com/press-releases/press-releases-details/2010/EA-Welcomes-Players-to-Hell-with-the-Release-of-Dantes-Inferno/default.aspx",
+        "description_last_verified": "2026-12-25",
+        "description_style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
       },
-      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00"
+      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00",
+      "localized_descriptions": {
+        "lt": "Po sugrįžimo iš kryžiaus žygio Dante randa savo namus nuniokotus, o mylimąją Beatričę pagrobtą Liuciferio. Norėdamas ją išgelbėti jis leidžiasi per devynis pragaro ratus, kurių kiekvienas atskleidžia vis kitą žmogaus nuodėmę. Kovok su demonais, milžiniškais priešais ir siaubingais sargais, rinkis šventąją ar prakeiktą galią ir spręsk, kokią kainą esi pasiruošęs sumokėti už išganymą.",
+        "en": "After returning from the Crusades, Dante finds his home destroyed and his beloved Beatrice taken by Lucifer. To reclaim her soul, he descends through the nine circles of Hell, each shaped by a different human sin. Battle demons and monstrous guardians, face increasingly dangerous encounters and choose between holy and unholy powers as you decide how far you are willing to go to save the person you love.",
+        "de": "Nach seiner Rückkehr aus den Kreuzzügen findet Dante sein Zuhause zerstört und seine geliebte Beatrice von Luzifer entführt. Um ihre Seele zurückzuholen, steigt er durch die neun Höllenkreise hinab, die jeweils von einer menschlichen Sünde geprägt sind. Kämpfe gegen Dämonen und monströse Wächter, stelle dich immer gefährlicheren Gegnern und wähle zwischen heiligen und unheiligen Kräften, während du entscheidest, welchen Preis du für die Rettung deiner Geliebten zahlen willst.",
+        "fr": "À son retour des croisades, Dante découvre sa maison détruite et sa bien-aimée Béatrice emportée par Lucifer. Pour reprendre son âme, il descend à travers les neuf cercles de l'Enfer, chacun façonné par un péché humain. Affrontez démons et gardiens monstrueux, survivez à des combats toujours plus dangereux et choisissez entre pouvoirs sacrés et maudits, tout en décidant jusqu'où vous êtes prêt à aller pour sauver celle que vous aimez.",
+        "es": "Al regresar de las cruzadas, Dante encuentra su hogar destruido y descubre que Lucifer ha secuestrado a su amada Beatriz. Para recuperar su alma desciende por los nueve círculos del Infierno, cada uno marcado por un pecado humano. Enfréntate a demonios y guardianes monstruosos, supera combates cada vez más peligrosos y elige entre poderes sagrados o malditos mientras decides qué precio pagarías por salvar a quien amas."
+      }
     },
     {
       "game_modes": [
@@ -18863,9 +18873,19 @@
       "editorial": {
         "playtime_source_label": "Original archived local metadata / HowLongToBeat-tagged estimate",
         "playtime_source_url": "https://gamescriptions.com/game/7329",
-        "source_record_type": "hltb_main_story_average"
+        "source_record_type": "hltb_main_story_average",
+        "description_source_url": "https://www.deepsilver.com/games/dead-island-2",
+        "description_last_verified": "2026-12-25",
+        "description_style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
       },
-      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00"
+      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00",
+      "localized_descriptions": {
+        "lt": "Los Andželas virto HELL-A, kur gatvėmis klajoja skirtingų mutacijų užkrėstieji, o išgyvenusieji ieško būdo ištrūkti iš karantino zonos. Pasirink vieną iš šešių veikėjų, pritaikyk gebėjimus ir kurk savo kovos stilių. Artimoje kovoje derink smūgius, išsisukimus ir improvizuotus ginklus, o kartu su draugais leiskis į spalvingą, bet pavojingą kelionę po Beverli Hilsą, Venecijos pakrantę ir kitas miesto vietas.",
+        "en": "Los Angeles has become HELL-A, a sunlit city overrun by zombies with wildly different mutations and attacks. Choose one of six survivors, customise their abilities and develop a fighting style that suits you. Chain together strikes, blocks and dodges, turn everyday objects into weapons and explore the city from Beverly Hills to the Venice promenade. Team up with friends for quests and co-op battles in a colourful but dangerous pulp adventure.",
+        "de": "Los Angeles ist zu HELL-A geworden, einer sonnigen Stadt, die von Zombies mit ganz unterschiedlichen Mutationen und Angriffen überrannt wird. Wähle einen von sechs Überlebenden, passe seine Fähigkeiten an und entwickle deinen eigenen Kampfstil. Kombiniere Schläge, Blocks und Ausweichmanöver, verwandle Alltagsgegenstände in Waffen und erkunde die Stadt von Beverly Hills bis zur Strandpromenade von Venice. Gemeinsam mit Freunden meisterst du Missionen und Kämpfe.",
+        "fr": "Los Angeles est devenue HELL-A, une ville ensoleillée envahie par des zombies aux mutations et aux attaques variées. Choisissez l'un des six survivants, adaptez ses compétences et façonnez votre propre style de combat. Enchaînez frappes, parades et esquives, transformez des objets du quotidien en armes et explorez la ville de Beverly Hills à la promenade de Venice. Rejoignez des amis pour des missions et des combats coopératifs.",
+        "es": "Los Ángeles se ha convertido en HELL-A, una ciudad soleada infestada de zombis con mutaciones y ataques muy distintos. Elige a uno de seis supervivientes, personaliza sus habilidades y desarrolla tu propio estilo de combate. Combina golpes, bloqueos y esquivas, convierte objetos cotidianos en armas y explora la ciudad desde Beverly Hills hasta el paseo marítimo de Venice. Únete a tus amigos en misiones y combates cooperativos."
+      }
     },
     {
       "name": "Dead Island 2 (Windows)",
@@ -18930,7 +18950,20 @@
       "product_id": "9N92LSHFZ935",
       "source_product_ids": [
         "9N92LSHFZ935"
-      ]
+      ],
+      "localized_descriptions": {
+        "lt": "HELL-A pasiekia ir Windows versiją, kurioje laukia tas pats kruvinas nuotykis po karantino uždarytą Los Andželą. Rinkis vieną iš šešių išgyvenusiųjų, kurių kiekvienas pasižymi skirtingomis savybėmis, ir pritaikyk gebėjimų korteles pagal savo kovos stilių. Tyrinėk atviras miesto vietoves, vykdyk užduotis, rink ginklus ir kartu su draugais kovok su vis pavojingesnėmis užkrėstųjų atmainomis.",
+        "en": "The Windows edition brings the HELL-A outbreak to PC, where Los Angeles remains sealed behind quarantine and overrun by the undead. Choose from six survivors with distinct personalities and strengths, then shape their abilities to match your preferred combat style. Explore open areas of the city, complete quests, collect an arsenal of weapons and join friends to face increasingly dangerous infected variants.",
+        "de": "Die Windows-Edition bringt den Ausbruch von HELL-A auf den PC. Los Angeles bleibt unter Quarantäne und wird von Untoten überrannt. Wähle einen von sechs Überlebenden mit eigenen Stärken und passe seine Fähigkeiten an deinen Kampfstil an. Erkunde offene Stadtgebiete, erledige Missionen, sammle Waffen und stelle dich gemeinsam mit Freunden immer gefährlicheren Varianten der Infizierten.",
+        "fr": "L'édition Windows transpose l'épidémie de HELL-A sur PC, dans un Los Angeles toujours placé en quarantaine et envahi par les morts-vivants. Choisissez parmi six survivants aux personnalités et aux forces différentes, puis adaptez leurs compétences à votre style de combat. Explorez les quartiers ouverts, accomplissez des missions, rassemblez un arsenal et affrontez avec vos amis des infectés toujours plus dangereux.",
+        "es": "La edición para Windows lleva el brote de HELL-A a PC, con Los Ángeles todavía bajo cuarentena y plagada de muertos vivientes. Elige entre seis supervivientes con personalidades y fortalezas distintas, y adapta sus habilidades a tu estilo de combate. Explora zonas abiertas de la ciudad, completa misiones, reúne un arsenal y lucha junto a tus amigos contra variantes de infectados cada vez más peligrosas."
+      },
+      "editorial": {
+        "description_source_url": "https://www.deepsilver.com/games/dead-island-2",
+        "description_last_verified": "2026-12-25",
+        "description_style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
+      },
+      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00"
     },
     {
       "game_modes": [
@@ -19630,7 +19663,20 @@
       "product_id": "9NQGN8TGNT8P",
       "source_product_ids": [
         "9NQGN8TGNT8P"
-      ]
+      ],
+      "localized_descriptions": {
+        "lt": "Sam Bridges turi sujungti po katastrofos išsibarsčiusius žmones ir atkurti ryšius tarp atskirų gyvenviečių. Keliauk per atšiaurią, tuščią Ameriką, gabenk gyvybiškai svarbius krovinius ir planuok maršrutus per kalnus, upes bei pavojingas zonas. Director's Cut prideda naujų misijų, įrankių, transporto priemonių ir papildomų veiklų, o bendruomenės palikti objektai gali palengvinti kelią kitiems keliautojams.",
+        "en": "Sam Bridges is tasked with reconnecting scattered communities and rebuilding links across a fractured America. Travel through harsh and lonely landscapes, deliver essential cargo and plan routes across mountains, rivers and dangerous terrain. The Director's Cut adds new missions, tools, vehicles and activities to the original journey, while the shared strand system lets players leave useful structures and supplies that can help others on their own journeys.",
+        "de": "Sam Bridges soll verstreute Gemeinschaften wieder miteinander verbinden und die Verbindungen in einem zerrissenen Amerika wiederherstellen. Reise durch eine raue, menschenleere Landschaft, liefere lebenswichtige Fracht aus und plane Routen über Berge, Flüsse und gefährliches Gelände. Die Director's Cut erweitert das ursprüngliche Abenteuer um neue Missionen, Werkzeuge, Fahrzeuge und Aktivitäten. Über das soziale Strang-System können Spieler hilfreiche Bauwerke und Vorräte für andere hinterlassen.",
+        "fr": "Sam Bridges doit renouer les liens entre des communautés dispersées et reconstruire les connexions d'une Amérique fragmentée. Traversez des paysages rudes et isolés, livrez des cargaisons essentielles et planifiez vos itinéraires à travers montagnes, rivières et zones dangereuses. La Director's Cut ajoute des missions, outils, véhicules et activités à l'aventure originale. Son système social permet aussi de laisser des structures et des ressources utiles aux autres voyageurs.",
+        "es": "Sam Bridges debe reconectar comunidades dispersas y reconstruir los vínculos de una América fragmentada. Viaja por paisajes duros y solitarios, entrega cargamentos esenciales y planifica rutas entre montañas, ríos y zonas peligrosas. Director's Cut añade nuevas misiones, herramientas, vehículos y actividades a la aventura original. Su sistema social permite dejar estructuras y suministros que pueden ayudar a otros jugadores durante sus propios recorridos."
+      },
+      "editorial": {
+        "description_source_url": "https://www.kojimaproductions.jp/index.php/en/death-stranding-directors-cut-on-ps5",
+        "description_last_verified": "2026-12-25",
+        "description_style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
+      },
+      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00"
     },
     {
       "name": "DEATHLOOP",
@@ -19700,7 +19746,20 @@
       "product_id": "9P5Z4530318L",
       "source_product_ids": [
         "9P5Z4530318L"
-      ]
+      ],
+      "localized_descriptions": {
+        "lt": "Juodojo Rifo sala kiekvieną rytą grįžta į tą pačią dieną, o Koltas vienintelis nori nutraukti šį uždarą ciklą. Kad pabėgtum, turi per vieną dieną pašalinti aštuonis svarbius taikinius, tyrinėdamas jų įpročius ir atrasdamas naujus maršrutus. Tave medžioja kita žudikė Julianna, todėl kiekvienas bandymas gali virsti netikėta dvikova. Mokykis iš nesėkmių, keisk ginklus, gebėjimus ir taktiką.",
+        "en": "Every morning on Blackreef begins the same day, and Colt is the only one trying to break the cycle. To escape, he must eliminate eight key targets before the day resets, learning their routines and discovering new routes with every attempt. Rival assassin Julianna is hunting him, so a carefully planned run can turn into an unexpected duel. Learn from each failure, change your weapons and abilities, and find a new way to break the loop.",
+        "de": "Auf Blackreef beginnt jeder Morgen mit demselben Tag, und Colt ist der Einzige, der den Kreislauf durchbrechen will. Um zu entkommen, muss er acht wichtige Ziele ausschalten, bevor der Tag zurückgesetzt wird. Mit jedem Versuch lernt er neue Abläufe kennen und entdeckt weitere Wege. Die rivalisierende Assassinin Julianna jagt ihn, sodass selbst ein sorgfältig geplanter Durchlauf in ein Duell münden kann. Nutze jede Erfahrung, passe Waffen und Fähigkeiten an und finde einen Ausweg.",
+        "fr": "Sur Blackreef, chaque matin ramène la même journée et Colt est le seul à vouloir briser ce cycle. Pour s'échapper, il doit éliminer huit cibles importantes avant la réinitialisation, en apprenant leurs habitudes et en découvrant de nouveaux itinéraires à chaque tentative. L'assassine rivale Julianna le traque, transformant parfois un plan soigneusement préparé en duel imprévu. Tirez des leçons de chaque échec, changez d'armes et de pouvoirs et trouvez la voie vers la liberté.",
+        "es": "En Blackreef cada mañana comienza el mismo día y Colt es el único que intenta romper el ciclo. Para escapar debe eliminar a ocho objetivos importantes antes de que todo se reinicie, aprendiendo sus rutinas y descubriendo nuevas rutas en cada intento. La asesina rival Julianna lo persigue, así que un plan cuidadosamente preparado puede convertirse en un duelo inesperado. Aprende de cada fracaso, cambia de armas y poderes y encuentra una nueva forma de romper el bucle."
+      },
+      "editorial": {
+        "description_source_url": "https://bethesda.net/en/game/deathloop",
+        "description_last_verified": "2026-12-25",
+        "description_style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
+      },
+      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00"
     },
     {
       "game_modes": [
@@ -20124,9 +20183,19 @@
       "editorial": {
         "playtime_source_label": "Original archived local metadata / HowLongToBeat-tagged estimate",
         "playtime_source_url": "https://gamescriptions.com/game/47452",
-        "source_record_type": "hltb_main_story_average"
+        "source_record_type": "hltb_main_story_average",
+        "description_source_url": "https://diablo3.blizzard.com/en-us/?locale=en_US",
+        "description_last_verified": "2026-12-25",
+        "description_style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
       },
-      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00"
+      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00",
+      "localized_descriptions": {
+        "lt": "Sanctuary pasaulio ramybė baigiasi, kai iš dangaus nukritusi žvaigždė tampa artėjančio blogio ženklu. Naujos kartos herojai keliauja į Tristramą, tyrinėja tamsius požemius ir stoja prieš demonų ordas bei pavojingus bosus. Pasirink vieną iš skirtingų klasių, augink jo gebėjimus, rink legendinę įrangą ir keisk kovos stilių pagal tai, kokį lobį randi.",
+        "en": "A fallen star signals that an ancient evil is stirring once more in the world of Sanctuary. A new generation of heroes returns to Tristram, explores corrupted ruins and fights through hordes of demons and powerful bosses. Choose from distinct character classes, develop new abilities and gather legendary equipment as you shape a build suited to your preferred style. Each new adventure brings fresh enemies, treasures and reasons to descend again.",
+        "de": "Ein gefallener Stern kündigt an, dass ein uraltes Übel in Sanctuary erneut erwacht. Eine neue Generation von Helden kehrt nach Tristram zurück, erkundet verdorbene Ruinen und kämpft gegen Dämonenhorden und mächtige Bosse. Wähle eine von mehreren Klassen, entwickle neue Fähigkeiten und sammle legendäre Ausrüstung, um deinen eigenen Spielstil zu formen. Jeder neue Durchlauf bringt andere Gegner und Schätze.",
+        "fr": "Une étoile tombée du ciel annonce le réveil d'un mal ancien dans le monde de Sanctuaire. Une nouvelle génération de héros revient à Tristram, explore des ruines corrompues et affronte des hordes de démons ainsi que de puissants boss. Choisissez une classe, développez vos compétences et rassemblez des objets légendaires pour créer un personnage adapté à votre style. Chaque aventure réserve de nouveaux ennemis et trésors.",
+        "es": "Una estrella caída anuncia que un mal antiguo vuelve a despertar en el mundo de Santuario. Una nueva generación de héroes regresa a Tristram, explora ruinas corrompidas y combate hordas de demonios y jefes poderosos. Elige entre varias clases, desarrolla nuevas habilidades y reúne equipo legendario para crear un personaje a tu medida. Cada nueva aventura ofrece enemigos y tesoros distintos."
+      }
     },
     {
       "name": "Diablo®",
@@ -22025,9 +22094,19 @@
       "editorial": {
         "playtime_source_label": "Original archived local metadata / HowLongToBeat-tagged estimate",
         "playtime_source_url": "https://gamescriptions.com/game/211243",
-        "source_record_type": "hltb_main_story_average"
+        "source_record_type": "hltb_main_story_average",
+        "description_source_url": "https://store.steampowered.com/app/208200/DOOM/",
+        "description_last_verified": "2026-12-25",
+        "description_style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
       },
-      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00"
+      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00",
+      "localized_descriptions": {
+        "lt": "Marsų tyrimų bazėje UAC eksperimentas atveria kelią demonų invazijai, o didžioji dalis įgulos žūsta arba dingsta. Likęs gyvas jūrų pėstininkas turi išgyventi siauruose koridoriuose, laboratorijose ir senovės griuvėsiuose, kur kiekvienas garsas gali pranešti apie artėjantį priešą. Rinkis galingus ginklus, išnaudok aplinką ir kovok tamsoje, kol atrasi būdą užverti pragaro vartus.",
+        "en": "A UAC experiment at a remote Mars research facility opens a path for a demonic invasion, leaving the station in chaos. As one of the few surviving Marines, you must fight through dark corridors, laboratories and ancient ruins where every sound can signal another threat. Search for weapons and supplies, use the environment to survive and uncover how to close the gateway before the forces of Hell overwhelm the base.",
+        "de": "Ein Experiment der UAC in einer abgelegenen Mars-Forschungsstation öffnet den Weg für eine Dämoneninvasion und stürzt die Anlage ins Chaos. Als einer der wenigen überlebenden Marines kämpfst du dich durch dunkle Korridore, Labore und uralte Ruinen, in denen jedes Geräusch eine neue Gefahr ankündigen kann. Suche Waffen und Vorräte, nutze die Umgebung und finde einen Weg, das Tor zur Hölle zu schließen.",
+        "fr": "Une expérience de l'UAC dans un centre de recherche isolé sur Mars ouvre la voie à une invasion démoniaque et plonge la station dans le chaos. En tant que l'un des rares marines survivants, vous devez traverser des couloirs sombres, des laboratoires et des ruines anciennes où chaque bruit peut annoncer une menace. Récupérez des armes et des ressources, exploitez l'environnement et trouvez comment refermer le passage vers l'Enfer.",
+        "es": "Un experimento de la UAC en una estación de investigación remota de Marte abre el camino a una invasión demoníaca y sume la instalación en el caos. Como uno de los pocos marines supervivientes, debes avanzar por pasillos oscuros, laboratorios y ruinas antiguas donde cualquier sonido puede anunciar un peligro. Busca armas y suministros, aprovecha el entorno y descubre cómo cerrar el portal antes de que las fuerzas del Infierno dominen la base."
+      }
     },
     {
       "game_modes": [
@@ -22127,9 +22206,19 @@
       "editorial": {
         "playtime_source_label": "Original archived local metadata / HowLongToBeat-tagged estimate",
         "playtime_source_url": "https://gamescriptions.com/game/224522",
-        "source_record_type": "hltb_main_story_average"
+        "source_record_type": "hltb_main_story_average",
+        "description_source_url": "https://store.steampowered.com/app/1148590/DOOM_64/",
+        "description_last_verified": "2026-12-25",
+        "description_style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
       },
-      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00"
+      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00",
+      "localized_descriptions": {
+        "lt": "Po pragaro invazijos Žemė buvo išlaisvinta, o Marsų tyrimų kompleksai palikti likimo valiai. Tačiau palydovo signalas rodo, kad viena būtybė dar gali atgaivinti demonų armiją. Sugrįžęs jūrų pėstininkas leidžiasi į vienišą medžioklę, kad surastų Demonų Motiną ir užkirstų kelią naujam puolimui. Patobulinta versija išsaugo klasikinę patirtį, bet suteikia patogesnį valdymą, platesnį vaizdą ir papildomus lygius.",
+        "en": "Years after Hell's invasion of Earth was stopped, the abandoned UAC facilities on Mars are believed to be harmless. A damaged satellite signal suggests that a single entity may still be capable of resurrecting the demon armies. The last Marine who fought Hell's forces is sent to hunt the Mother of Demons and prevent another invasion. This enhanced edition preserves the classic experience while adding modern display support, controller options and additional levels.",
+        "de": "Jahre nach dem Ende der Hölleninvasion gelten die verlassenen UAC-Anlagen auf dem Mars als ungefährlich. Ein beschädigtes Satellitensignal deutet jedoch darauf hin, dass ein Wesen die Dämonenarmeen wiederbeleben könnte. Der letzte Marine, der einst gegen die Höllenmächte kämpfte, wird ausgesandt, um die Mutter der Dämonen zu jagen und eine neue Invasion zu verhindern. Die überarbeitete Version bewahrt das klassische Spielgefühl und ergänzt moderne Anzeigeoptionen, Controller-Unterstützung und zusätzliche Level.",
+        "fr": "Des années après avoir repoussé l'invasion de l'Enfer sur Terre, les installations abandonnées de l'UAC sur Mars semblent sans danger. Un signal satellite dégradé indique pourtant qu'une entité pourrait encore ressusciter les armées démoniaques. Le dernier marine ayant combattu les forces infernales repart traquer la Mère des Démons pour empêcher une nouvelle invasion. Cette version améliorée conserve l'expérience classique tout en ajoutant des options d'affichage modernes, la prise en charge des manettes et des niveaux supplémentaires.",
+        "es": "Años después de detener la invasión del Infierno en la Tierra, las instalaciones abandonadas de la UAC en Marte parecen inofensivas. Sin embargo, una señal de satélite dañada indica que una entidad podría resucitar a los ejércitos demoníacos. El último marine que combatió a las fuerzas del Infierno recibe la misión de perseguir a la Madre de los Demonios y evitar una nueva invasión. Esta versión mejorada conserva la experiencia clásica y añade opciones visuales modernas, compatibilidad con mando y niveles adicionales."
+      }
     },
     {
       "name": "DOOM Eternal Standard Edition",
@@ -23196,9 +23285,19 @@
       "editorial": {
         "playtime_source_label": "Original archived local metadata / HowLongToBeat-tagged estimate",
         "playtime_source_url": "https://gamescriptions.com/game/164867",
-        "source_record_type": "hltb_main_story_average"
+        "source_record_type": "hltb_main_story_average",
+        "description_source_url": "https://www.blacksaltgames.com/",
+        "description_last_verified": "2026-12-25",
+        "description_style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
       },
-      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00"
+      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00",
+      "localized_descriptions": {
+        "lt": "Paveldėjęs mažą žvejybos laivą išplauki į atokų salyną, kur vietos gyventojai slepia senas paslaptis. Dienomis gaudyk žuvis, parduok laimikį, remontuok laivą ir gilinkis į kiekvienos salos istoriją. Saulei nusileidus vandenys tampa vis mažiau pažįstami, o migloje ima rodytis dalykai, kurių geriau nebūtų sutikti. Kuo giliau tyrinėsi, tuo daugiau sužinosi apie tai, kas glūdi po bangomis.",
+        "en": "You inherit a small fishing trawler and set out across a remote archipelago where the locals keep troubling secrets. Spend your days catching fish, selling your haul, upgrading your boat and learning the stories behind each island. After dark, familiar waters become unsettling and strange shapes begin to surface through the fog. The deeper you explore, the more you discover about what lies beneath the waves and why some things should stay forgotten.",
+        "de": "Du erbst einen kleinen Fischkutter und fährst in einen abgelegenen Archipel, dessen Bewohner beunruhigende Geheimnisse hüten. Tagsüber fängst du Fische, verkaufst deinen Fang, verbesserst dein Boot und erfährst mehr über die Inseln. Nach Einbruch der Dunkelheit wirken vertraute Gewässer plötzlich fremd und im Nebel tauchen seltsame Gestalten auf. Je tiefer du vordringst, desto mehr entdeckst du über die Geheimnisse unter den Wellen.",
+        "fr": "Vous héritez d'un petit chalutier et partez explorer un archipel isolé dont les habitants cachent de lourds secrets. Le jour, pêchez, vendez votre prise, améliorez votre bateau et découvrez l'histoire de chaque île. Après le coucher du soleil, les eaux familières deviennent inquiétantes et des formes étranges apparaissent dans le brouillard. Plus vous explorez les profondeurs, plus vous découvrez ce qui se cache sous les vagues et ce qui aurait dû rester oublié.",
+        "es": "Heredas un pequeño barco pesquero y te adentras en un archipiélago remoto cuyos habitantes esconden secretos inquietantes. Durante el día pescas, vendes tus capturas, mejoras la embarcación y descubres la historia de cada isla. Al caer la noche, las aguas conocidas se vuelven amenazadoras y surgen formas extrañas entre la niebla. Cuanto más exploras, más descubres sobre lo que se oculta bajo las olas y por qué algunas cosas deberían permanecer olvidadas."
+      }
     },
     {
       "name": "Drop Duchy - Complete Edition",
@@ -29435,8 +29534,8 @@
         "Racing & flying"
       ],
       "platforms": [
-        "Xbox Series X|S",
         "PC (Microsoft Windows)",
+        "Xbox Series X|S",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {
@@ -29997,9 +30096,9 @@
         "Shooter"
       ],
       "platforms": [
-        "PC (Microsoft Windows)",
         "Xbox One",
         "Xbox Series X|S",
+        "PC (Microsoft Windows)",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {
@@ -30872,9 +30971,9 @@
         "Strategy"
       ],
       "platforms": [
-        "PC (Microsoft Windows)",
         "Xbox One",
         "Xbox Series X|S",
+        "PC (Microsoft Windows)",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {
@@ -32473,9 +32572,9 @@
         "Shooter"
       ],
       "platforms": [
-        "PC (Microsoft Windows)",
         "Xbox One",
         "Xbox Series X|S",
+        "PC (Microsoft Windows)",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {
@@ -40190,8 +40289,8 @@
         "Simulation"
       ],
       "platforms": [
-        "Xbox Series X|S",
         "PC (Microsoft Windows)",
+        "Xbox Series X|S",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {
@@ -59688,9 +59787,9 @@
         "Role playing"
       ],
       "platforms": [
-        "PC (Microsoft Windows)",
         "Xbox One",
         "Xbox Series X|S",
+        "PC (Microsoft Windows)",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {
@@ -70850,7 +70949,7 @@
   },
   "local_catalogue": {
     "source": "Subli.one persistent local catalogue",
-    "generated_at": "2026-12-25T01:19:35+00:00",
+    "generated_at": "2026-12-25T01:22:59+00:00",
     "record_count": 771,
     "active_count": 771,
     "dlc_record_count": 3,

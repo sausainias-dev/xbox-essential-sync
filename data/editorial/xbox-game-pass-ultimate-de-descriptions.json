@@ -1,7 +1,7 @@
 {
   "locale": "de-DE",
   "updated_at": "2026-12-25T00:00:00+00:00",
-  "description_count": 774,
+  "description_count": 782,
   "games": {
     "1000xResist": {
       "description": "1000xRESIST ist ein atmosphärisches Science-Fiction-Abenteuer über Erinnerung, Identität und das Überleben der Menschheit. Eine außerirdische Spezies hat eine tödliche Krankheit auf die Erde gebracht; die wenigen Überlebenden leben tausend Jahre später unter der Führung der unsterblichen ALLMUTTER Iris in unterirdischen Anlagen. Du spielst eine Beobachterin, die Erinnerungen aus verschiedenen Perspektiven erlebt - bis eine verstörende Wahrheit das gesamte Weltbild ins Wanken bringt. Besonders spannend ist die Erzählweise, die Themen wie Trauma, Loyalität und Macht miteinander verknüpft."
@@ -412,7 +412,7 @@
       "description": "Vier Überlebende versuchen, einem unbarmherzigen Killer zu entkommen, der sie in einem übernatürlichen Albtraum jagt. Arbeite mit deinem Team zusammen, repariere Generatoren und nutze Verstecke, während der Killer die Umgebung kontrolliert. Das asymmetrische Mehrspieler-Horrorspiel sorgt durch wechselnde Rollen und Figuren für unvorhersehbare Jagden."
     },
     "Dead Island 2": {
-      "description": "Ein Zombieausbruch verwandelt Los Angeles - im Spiel liebevoll HELL-A genannt - in ein blutiges Überlebensgebiet. Erkunde unterschiedliche Stadtteile, kämpfe dich durch Horden Infizierter und nutze ein Arsenal aus improvisierten und spezialisierten Waffen. Das FLESH-System stellt Verletzungen und Treffer besonders detailliert dar; Waffen können Zombies auf unterschiedliche Weise verstümmeln. Wähle aus mehreren Überlebenden mit eigenen Persönlichkeiten und Fähigkeiten und kombiniere Nahkampf, Fernwaffen und Umgebungsfallen, um dich durch die chaotischen Straßen zu schlagen."
+      "description": "Los Angeles ist zu HELL-A geworden, einer sonnigen Stadt, die von Zombies mit ganz unterschiedlichen Mutationen und Angriffen überrannt wird. Wähle einen von sechs Überlebenden, passe seine Fähigkeiten an und entwickle deinen eigenen Kampfstil. Kombiniere Schläge, Blocks und Ausweichmanöver, verwandle Alltagsgegenstände in Waffen und erkunde die Stadt von Beverly Hills bis zur Strandpromenade von Venice. Gemeinsam mit Freunden meisterst du Missionen und Kämpfe."
     },
     "Dead Space": {
       "description": "Der Ingenieur Isaac Clarke kommt zu einem Routineeinsatz an Bord des gewaltigen Bergbauschiffs USG Ishimura. Dort findet er eine getötete Besatzung und seine verschwundene Partnerin Nicole. Nekromorphs durchstreifen die Gänge und jeder weitere Schritt wird zum Kampf ums Überleben. Das Remake vertieft Atmosphäre, Klang und Bilddetails und bewahrt zugleich den beklemmenden Horror des Originals."
@@ -2324,6 +2324,30 @@
     },
     "ANNO : Mutationem": {
       "description": "Ann Flores lebt in einer neonbeleuchteten Cyberpunk-Metropole, in der mächtige Konzerne, Untergrundgruppen und seltsame Kreaturen Geheimnisse verbergen. Gemeinsam mit ihrer Hacker-Partnerin Ayane sucht sie nach ihrem verschwundenen Bruder und stößt auf ein weitaus größeres Rätsel. Das Spiel wechselt fließend zwischen 2D-Kämpfen und Plattformpassagen sowie 3D-Erkundung. Waffen, Ausrüstung und Fähigkeiten lassen sich sammeln, herstellen und verbessern."
+    },
+    "Dante's Inferno™": {
+      "description": "Nach seiner Rückkehr aus den Kreuzzügen findet Dante sein Zuhause zerstört und seine geliebte Beatrice von Luzifer entführt. Um ihre Seele zurückzuholen, steigt er durch die neun Höllenkreise hinab, die jeweils von einer menschlichen Sünde geprägt sind. Kämpfe gegen Dämonen und monströse Wächter, stelle dich immer gefährlicheren Gegnern und wähle zwischen heiligen und unheiligen Kräften, während du entscheidest, welchen Preis du für die Rettung deiner Geliebten zahlen willst."
+    },
+    "Diablo III: Reaper of Souls – Ultimate Evil Edition": {
+      "description": "Ein gefallener Stern kündigt an, dass ein uraltes Übel in Sanctuary erneut erwacht. Eine neue Generation von Helden kehrt nach Tristram zurück, erkundet verdorbene Ruinen und kämpft gegen Dämonenhorden und mächtige Bosse. Wähle eine von mehreren Klassen, entwickle neue Fähigkeiten und sammle legendäre Ausrüstung, um deinen eigenen Spielstil zu formen. Jeder neue Durchlauf bringt andere Gegner und Schätze."
+    },
+    "DOOM 3": {
+      "description": "Ein Experiment der UAC in einer abgelegenen Mars-Forschungsstation öffnet den Weg für eine Dämoneninvasion und stürzt die Anlage ins Chaos. Als einer der wenigen überlebenden Marines kämpfst du dich durch dunkle Korridore, Labore und uralte Ruinen, in denen jedes Geräusch eine neue Gefahr ankündigen kann. Suche Waffen und Vorräte, nutze die Umgebung und finde einen Weg, das Tor zur Hölle zu schließen."
+    },
+    "DOOM 64": {
+      "description": "Jahre nach dem Ende der Hölleninvasion gelten die verlassenen UAC-Anlagen auf dem Mars als ungefährlich. Ein beschädigtes Satellitensignal deutet jedoch darauf hin, dass ein Wesen die Dämonenarmeen wiederbeleben könnte. Der letzte Marine, der einst gegen die Höllenmächte kämpfte, wird ausgesandt, um die Mutter der Dämonen zu jagen und eine neue Invasion zu verhindern. Die überarbeitete Version bewahrt das klassische Spielgefühl und ergänzt moderne Anzeigeoptionen, Controller-Unterstützung und zusätzliche Level."
+    },
+    "DREDGE": {
+      "description": "Du erbst einen kleinen Fischkutter und fährst in einen abgelegenen Archipel, dessen Bewohner beunruhigende Geheimnisse hüten. Tagsüber fängst du Fische, verkaufst deinen Fang, verbesserst dein Boot und erfährst mehr über die Inseln. Nach Einbruch der Dunkelheit wirken vertraute Gewässer plötzlich fremd und im Nebel tauchen seltsame Gestalten auf. Je tiefer du vordringst, desto mehr entdeckst du über die Geheimnisse unter den Wellen."
+    },
+    "DEATHLOOP": {
+      "description": "Auf Blackreef beginnt jeder Morgen mit demselben Tag, und Colt ist der Einzige, der den Kreislauf durchbrechen will. Um zu entkommen, muss er acht wichtige Ziele ausschalten, bevor der Tag zurückgesetzt wird. Mit jedem Versuch lernt er neue Abläufe kennen und entdeckt weitere Wege. Die rivalisierende Assassinin Julianna jagt ihn, sodass selbst ein sorgfältig geplanter Durchlauf in ein Duell münden kann. Nutze jede Erfahrung, passe Waffen und Fähigkeiten an und finde einen Ausweg."
+    },
+    "Dead Island 2 (Windows)": {
+      "description": "Die Windows-Edition bringt den Ausbruch von HELL-A auf den PC. Los Angeles bleibt unter Quarantäne und wird von Untoten überrannt. Wähle einen von sechs Überlebenden mit eigenen Stärken und passe seine Fähigkeiten an deinen Kampfstil an. Erkunde offene Stadtgebiete, erledige Missionen, sammle Waffen und stelle dich gemeinsam mit Freunden immer gefährlicheren Varianten der Infizierten."
+    },
+    "DEATH STRANDING DIRECTOR'S CUT": {
+      "description": "Sam Bridges soll verstreute Gemeinschaften wieder miteinander verbinden und die Verbindungen in einem zerrissenen Amerika wiederherstellen. Reise durch eine raue, menschenleere Landschaft, liefere lebenswichtige Fracht aus und plane Routen über Berge, Flüsse und gefährliches Gelände. Die Director's Cut erweitert das ursprüngliche Abenteuer um neue Missionen, Werkzeuge, Fahrzeuge und Aktivitäten. Über das soziale Strang-System können Spieler hilfreiche Bauwerke und Vorräte für andere hinterlassen."
     }
   }
 }
