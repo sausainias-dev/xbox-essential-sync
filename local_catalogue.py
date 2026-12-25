@@ -1100,7 +1100,7 @@ def merge_local_catalogue(
             "entity_type": "dlc",
             "is_dlc": True,
             "product_type": "Durable",
-            "product_ids": list(record.get("microsoft_product_ids") or []),
+            "product_ids": list(record.get("active_microsoft_product_ids") or []),
             "availability": copy.deepcopy(record.get("availability") or {}),
             "base_game_product_id": record.get("base_game_product_id"),
             "base_game_id": record.get("base_game_id"),
