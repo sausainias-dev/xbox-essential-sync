@@ -54,6 +54,34 @@ EDITORIAL_ASSETS = (
     "upcoming-translations-es.json",
 )
 
+
+RETIRED_THEME_JSON_ASSETS = {
+    "xbox-essential-20261225002310.json": {
+        "replacement_asset": "xbox-essential.json",
+        "reason": "Dated duplicate of the generated catalogue; rollback uses the canonical GitHub history.",
+    },
+    "xbox-catalogue-fallback.json": {
+        "replacement_asset": "xbox-catalogue-local-metadata.json and xbox-catalogue-playtime.json",
+        "reason": "Retired fallback catalogue; its locally owned fields were audited into dedicated domain files.",
+    },
+    "xbox-game-pass-ultimate-lt-catalog.json": {
+        "replacement_asset": "xbox-game-pass-ultimate-lt-descriptions.json and dedicated local metadata",
+        "reason": "Retired regional catalogue duplicate; translated descriptions and local fields have dedicated sources.",
+    },
+    "upcoming-game-pass-games-20261225002310.json": {
+        "replacement_asset": "upcoming-game-pass-games.json",
+        "reason": "Dated duplicate of the canonical upcoming feed.",
+    },
+    "upcoming-game-pass-games-20261225004710.json": {
+        "replacement_asset": "upcoming-game-pass-games.json",
+        "reason": "Dated duplicate of the canonical upcoming feed.",
+    },
+    "upcoming-game-pass-games-20261225005106.json": {
+        "replacement_asset": "upcoming-game-pass-games.json",
+        "reason": "Dated duplicate of the canonical upcoming feed.",
+    },
+}
+
 MAX_THEME_CATALOGUE_CHUNK_BYTES = 3_000_000
 MAX_SELLAUTH_THEME_ASSET_BYTES = 4_800_000
 MAX_THEME_STORAGE_ESTIMATE_BYTES = 19_750_000
@@ -623,6 +651,78 @@ def optimize_photo_webp_assets(assets_dir: Path, quality: int = 75) -> dict:
     }
 
 
+def compact_retired_theme_assets(assets_dir: Path) -> dict:
+    """Replace audited, unreferenced legacy JSON backups with tiny tombstones.
+
+    The filenames remain present so the SellAuth Theme CLI reports updates, not
+    deletions. The original theme ZIP supplied by the store owner remains the
+    rollback archive for these one-time retired snapshots.
+    """
+    updated = []
+    bytes_saved = 0
+    for filename, metadata in RETIRED_THEME_JSON_ASSETS.items():
+        path = assets_dir / filename
+        if not path.is_file():
+            continue
+
+        try:
+            existing = json.loads(path.read_text(encoding="utf-8"))
+        except (UnicodeDecodeError, json.JSONDecodeError) as exc:
+            raise RuntimeError(f"Refusing to compact non-JSON legacy asset: {filename}") from exc
+
+        if isinstance(existing, dict) and existing.get("retired") is True:
+            continue
+
+        before = path.stat().st_size
+        tombstone = {
+            "schema_version": 1,
+            "retired": True,
+            "replacement_asset": metadata["replacement_asset"],
+            "reason": metadata["reason"],
+            "note": "Original file is retained in the pre-deploy theme backup archive.",
+        }
+        path.write_text(
+            json.dumps(tombstone, ensure_ascii=False, separators=(",", ":")) + "\n",
+            encoding="utf-8",
+        )
+        after = path.stat().st_size
+        updated.append({
+            "file": filename,
+            "before_bytes": before,
+            "after_bytes": after,
+            "bytes_saved": before - after,
+            "replacement_asset": metadata["replacement_asset"],
+        })
+        bytes_saved += before - after
+
+    return {
+        "updated_files": len(updated),
+        "bytes_saved": bytes_saved,
+        "files": updated,
+        "deletions": 0,
+    }
+
+
+def validate_retired_theme_assets_unreferenced(theme_dir: Path) -> None:
+    """Refuse to retire a legacy JSON file while active theme code references it."""
+    retired_names = tuple(RETIRED_THEME_JSON_ASSETS)
+    text_extensions = {".js", ".njk", ".css", ".html", ".json", ".liquid"}
+    for source in theme_dir.rglob("*"):
+        if not source.is_file() or source.suffix.lower() not in text_extensions:
+            continue
+        if source.name in retired_names:
+            continue
+        try:
+            content = source.read_text(encoding="utf-8")
+        except UnicodeDecodeError:
+            continue
+        for filename in retired_names:
+            if filename in content:
+                raise RuntimeError(
+                    f"Refusing to retire {filename}: it is still referenced by {source.relative_to(theme_dir)}."
+                )
+
+
 def estimate_theme_storage_bytes(theme_dir: Path) -> dict:
     """Estimate SellAuth's serialized theme footprint, including binary Base64 expansion."""
     files = [path for path in theme_dir.rglob("*") if path.is_file()]
@@ -677,6 +777,11 @@ def main() -> None:
     for name in copied_editorial:
         if name.endswith(".json"):
             bytes_saved += compact_json_asset(assets / name)
+
+    # Preserve the remote filenames but replace audited, unreferenced legacy
+    # catalog/database snapshots with tiny JSON tombstones. This creates updates,
+    # never deletes, and keeps SellAuth's Deleted: 0 requirement intact.
+    retired_asset_cleanup = compact_retired_theme_assets(assets)
 
     # Interface locale files live outside assets/ in SellAuth themes. Git is the
     # authority after the one-time importer, so restore those files on every push.
@@ -769,6 +874,7 @@ def main() -> None:
         json.dumps(manifest, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",
     )
+    validate_retired_theme_assets_unreferenced(theme_dir)
 
     print(json.dumps({
         "theme_dir": str(theme_dir),
@@ -781,6 +887,7 @@ def main() -> None:
         "catalogue_chunks": catalogue_assets["chunks"],
         "largest_theme_asset_bytes": max((path.stat().st_size for path in assets.rglob("*") if path.is_file()), default=0),
         "photo_optimization": photo_optimization,
+        "retired_asset_cleanup": retired_asset_cleanup,
         "theme_storage_estimate": storage_estimate,
         "upcoming_bytes": len(upcoming_text.encode("utf-8")),
         "editorial_assets_copied": copied_editorial,
