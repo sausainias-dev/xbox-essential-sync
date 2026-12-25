@@ -277,15 +277,18 @@ def main() -> None:
                                 "facet_groups": initial_groups})
 
                 desktop.locator("[data-xbox-search]").fill(candidate_name)
-                desktop.wait_for_function(
-                    "() => document.querySelectorAll('[data-xbox-grid] [data-xbox-open]').length > 0",
-                    timeout=30000,
+                matching_card = desktop.locator("[data-xbox-grid] [data-xbox-open]").filter(has_text=candidate_name).first
+                matching_card.wait_for(state="visible", timeout=30000)
+                clicked_game_key = matching_card.get_attribute("data-xbox-open") or ""
+                matching_card.click()
+                desktop.wait_for_timeout(250)
+                modal_state = desktop.locator("[data-xbox-modal]").evaluate(
+                    "element => ({hidden:element.hidden, ariaHidden:element.getAttribute('aria-hidden')})"
                 )
-                desktop.locator("[data-xbox-grid] [data-xbox-open]").first.click()
-                desktop.wait_for_function(
-                    "() => { const el=document.querySelector('[data-xbox-modal]'); return el && !el.hidden; }",
-                    timeout=10000,
-                )
+                require(not modal_state["hidden"],
+                        "Game modal did not open after clicking the matching card. "
+                        + json.dumps({"game": candidate_name, "key": clicked_game_key,
+                                      "modal": modal_state, "page_errors": desktop_errors}, ensure_ascii=False))
                 modal_title = desktop.locator("[data-xbox-modal-title]").inner_text()
                 require(candidate_name.lower() in modal_title.lower(), "Opened modal title does not match the selected game.")
                 gallery_items = desktop.locator("[data-xbox-gallery-open]")
