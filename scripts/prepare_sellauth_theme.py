@@ -809,7 +809,7 @@ def validate_retired_theme_assets_unreferenced(theme_dir: Path) -> None:
         except UnicodeDecodeError:
             continue
         for filename in retired_names:
-            if filename in content:
+            if re.search(re.escape(filename) + r"(?![A-Za-z0-9_])", content):
                 matching_lines = [
                     f"{line_number}: {line[:500]}"
                     for line_number, line in enumerate(content.splitlines(), start=1)
