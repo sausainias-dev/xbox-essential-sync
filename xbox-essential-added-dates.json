@@ -1,6 +1,6 @@
 {
   "source": "Microsoft PassMetadataByPassProductId",
-  "updated_at": "2026-12-25T05:16:42.589289+00:00",
+  "updated_at": "2026-12-25T17:47:05.244280+00:00",
   "games": {
     "https://www.xbox.com/en-US/games/store/33-immortals/9P8LR42PTRGJ": {
       "plan_added_dates": {
@@ -3218,6 +3218,39 @@
       },
       "plan_added_date_platforms": {}
     },
+    "https://www.xbox.com/en-US/games/store/dishonored-death-of-the-outsider/C5F2XDQPPJKZ": {
+      "plan_added_dates": {
+        "premium": "Aug 12, 2024",
+        "ultimate": "Jun 13, 2021"
+      },
+      "plan_added_date_sources": {
+        "premium": "Microsoft PassMetadataByPassProductId",
+        "ultimate": "Microsoft PassMetadataByPassProductId"
+      },
+      "plan_added_date_precision": {
+        "premium": "day",
+        "ultimate": "day"
+      },
+      "plan_added_date_platforms": {}
+    },
+    "https://www.xbox.com/en-US/games/store/dishonored-death-of-the-outsider-pc/9MVF0PGV94F7": {
+      "plan_added_dates": {
+        "pc": "Jun 13, 2021",
+        "premium": "Oct 1, 2025",
+        "ultimate": "Jun 13, 2021"
+      },
+      "plan_added_date_sources": {
+        "pc": "Microsoft PassMetadataByPassProductId",
+        "premium": "Microsoft PassMetadataByPassProductId",
+        "ultimate": "Microsoft PassMetadataByPassProductId"
+      },
+      "plan_added_date_precision": {
+        "pc": "day",
+        "premium": "day",
+        "ultimate": "day"
+      },
+      "plan_added_date_platforms": {}
+    },
     "https://www.xbox.com/en-US/games/store/disney-dreamlight-valley/9NSF0BGH8D86": {
       "plan_added_dates": {
         "essential": "Oct 1, 2025",
@@ -3401,6 +3434,84 @@
         "pc": "Dec 3, 2020",
         "premium": "Oct 1, 2025",
         "ultimate": "Dec 3, 2020"
+      },
+      "plan_added_date_sources": {
+        "essential": "Microsoft PassMetadataByPassProductId",
+        "pc": "Microsoft PassMetadataByPassProductId",
+        "premium": "Microsoft PassMetadataByPassProductId",
+        "ultimate": "Microsoft PassMetadataByPassProductId"
+      },
+      "plan_added_date_precision": {
+        "essential": "day",
+        "pc": "day",
+        "premium": "day",
+        "ultimate": "day"
+      },
+      "plan_added_date_platforms": {}
+    },
+    "https://www.xbox.com/en-US/games/store/doom-eternal-the-ancient-gods-part-one/9P66MC9GR6F0": {
+      "plan_added_dates": {
+        "essential": "Dec 1, 2026",
+        "premium": "Dec 1, 2026",
+        "ultimate": "Dec 1, 2026"
+      },
+      "plan_added_date_sources": {
+        "essential": "Microsoft PassMetadataByPassProductId",
+        "premium": "Microsoft PassMetadataByPassProductId",
+        "ultimate": "Microsoft PassMetadataByPassProductId"
+      },
+      "plan_added_date_precision": {
+        "essential": "day",
+        "premium": "day",
+        "ultimate": "day"
+      },
+      "plan_added_date_platforms": {}
+    },
+    "https://www.xbox.com/en-US/games/store/doom-eternal-the-ancient-gods-part-one-pc/9PLHDCMXH1TL": {
+      "plan_added_dates": {
+        "essential": "Dec 1, 2026",
+        "pc": "Dec 1, 2026",
+        "premium": "Dec 1, 2026",
+        "ultimate": "Dec 1, 2026"
+      },
+      "plan_added_date_sources": {
+        "essential": "Microsoft PassMetadataByPassProductId",
+        "pc": "Microsoft PassMetadataByPassProductId",
+        "premium": "Microsoft PassMetadataByPassProductId",
+        "ultimate": "Microsoft PassMetadataByPassProductId"
+      },
+      "plan_added_date_precision": {
+        "essential": "day",
+        "pc": "day",
+        "premium": "day",
+        "ultimate": "day"
+      },
+      "plan_added_date_platforms": {}
+    },
+    "https://www.xbox.com/en-US/games/store/doom-eternal-the-ancient-gods-part-two/9NJL0P4CT2NZ": {
+      "plan_added_dates": {
+        "essential": "Dec 1, 2026",
+        "premium": "Dec 1, 2026",
+        "ultimate": "Dec 1, 2026"
+      },
+      "plan_added_date_sources": {
+        "essential": "Microsoft PassMetadataByPassProductId",
+        "premium": "Microsoft PassMetadataByPassProductId",
+        "ultimate": "Microsoft PassMetadataByPassProductId"
+      },
+      "plan_added_date_precision": {
+        "essential": "day",
+        "premium": "day",
+        "ultimate": "day"
+      },
+      "plan_added_date_platforms": {}
+    },
+    "https://www.xbox.com/en-US/games/store/doom-eternal-the-ancient-gods-part-two-pc/9N9LXX68LKWF": {
+      "plan_added_dates": {
+        "essential": "Dec 1, 2026",
+        "pc": "Dec 1, 2026",
+        "premium": "Dec 1, 2026",
+        "ultimate": "Dec 1, 2026"
       },
       "plan_added_date_sources": {
         "essential": "Microsoft PassMetadataByPassProductId",

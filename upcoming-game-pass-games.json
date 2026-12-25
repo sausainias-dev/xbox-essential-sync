@@ -1,6 +1,6 @@
 {
   "source": "Microsoft Xbox Game Pass public catalog",
-  "updated_at": "2026-12-25T05:16:42.589289+00:00",
+  "updated_at": "2026-12-25T17:47:05.244280+00:00",
   "count": 13,
   "games": [
     {
@@ -11,10 +11,36 @@
       "name": "Alien Deathstorm",
       "plan_added_dates": {},
       "leaving_dates": {},
+      "release_date": null,
+      "year": null,
       "description": "Explore a devastated off-world colony that is ravaged by a cataclysmic mega-storm and overrun by bloodthirsty aliens in a desperate fight to survive.",
       "developer": "Rebellion",
       "publisher": "Rebellion",
       "cover_url": "https://store-images.s-microsoft.com/image/apps.60822.13561971669109153.93d30f7b-f745-4d96-830c-7e9fad9ee280.b2df7f97-23f2-4b56-aebb-a60d24c44037",
+      "image_hero_url": "https://store-images.s-microsoft.com/image/apps.40747.13561971669109153.93d30f7b-f745-4d96-830c-7e9fad9ee280.42a8e903-caec-43d1-8b98-cb3254ee4dc7",
+      "image_titled_hero_url": "https://store-images.s-microsoft.com/image/apps.19479.13561971669109153.93d30f7b-f745-4d96-830c-7e9fad9ee280.e09211db-2b31-4901-b61c-e8bf8120f7b4",
+      "images": [
+        {
+          "kind": "poster",
+          "url": "https://store-images.s-microsoft.com/image/apps.60822.13561971669109153.93d30f7b-f745-4d96-830c-7e9fad9ee280.b2df7f97-23f2-4b56-aebb-a60d24c44037",
+          "source": "Microsoft"
+        },
+        {
+          "kind": "tile",
+          "url": "https://store-images.s-microsoft.com/image/apps.33831.13561971669109153.93d30f7b-f745-4d96-830c-7e9fad9ee280.b1da37d9-76af-4025-b18b-a74f186568c4",
+          "source": "Microsoft"
+        },
+        {
+          "kind": "hero",
+          "url": "https://store-images.s-microsoft.com/image/apps.40747.13561971669109153.93d30f7b-f745-4d96-830c-7e9fad9ee280.42a8e903-caec-43d1-8b98-cb3254ee4dc7",
+          "source": "Microsoft"
+        },
+        {
+          "kind": "titled_hero",
+          "url": "https://store-images.s-microsoft.com/image/apps.19479.13561971669109153.93d30f7b-f745-4d96-830c-7e9fad9ee280.e09211db-2b31-4901-b61c-e8bf8120f7b4",
+          "source": "Microsoft"
+        }
+      ],
       "screenshot_urls": [
         "https://store-images.s-microsoft.com/image/apps.13271.13561971669109153.544c09c5-8e13-4892-bf43-9eb97d779697.3baf3c76-e2c7-487a-b45e-29d6c1ef7f00",
         "https://store-images.s-microsoft.com/image/apps.23862.13561971669109153.544c09c5-8e13-4892-bf43-9eb97d779697.e81268dc-91f2-4bc3-a053-ae7557a20dbb",
@@ -25,6 +51,53 @@
         "https://store-images.s-microsoft.com/image/apps.6380.13561971669109153.544c09c5-8e13-4892-bf43-9eb97d779697.be949bfc-9af7-4d36-99b9-e33b355d6917",
         "https://store-images.s-microsoft.com/image/apps.46318.13561971669109153.544c09c5-8e13-4892-bf43-9eb97d779697.0052747c-91a2-4cb6-896f-bcc6d8f63a66"
       ],
+      "trailers": [
+        {
+          "title": "Gamescom Trailer",
+          "url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/13561971669109153/f4920aa6-dab8-4ba6-8be2-6293f91252b8/manifest.m3u8",
+          "type": "hls",
+          "source": "Microsoft",
+          "dash_url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/13561971669109153/f4920aa6-dab8-4ba6-8be2-6293f91252b8/manifest.mpd",
+          "thumbnail_url": "https://store-images.s-microsoft.com/image/apps.14810.13561971669109153.544c09c5-8e13-4892-bf43-9eb97d779697.58a89eee-d49a-4da7-a1d8-f8ee7266ca8a"
+        }
+      ],
+      "microsoft_trailers_raw": [
+        {
+          "ClosedCaptionsURL": null,
+          "FormatURL": {
+            "Smooth": null,
+            "Dash": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/13561971669109153/f4920aa6-dab8-4ba6-8be2-6293f91252b8/manifest.mpd",
+            "Hls": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/13561971669109153/f4920aa6-dab8-4ba6-8be2-6293f91252b8/manifest.m3u8"
+          },
+          "PreviewImageURL": "https://store-images.s-microsoft.com/image/apps.14810.13561971669109153.544c09c5-8e13-4892-bf43-9eb97d779697.58a89eee-d49a-4da7-a1d8-f8ee7266ca8a",
+          "Caption": "Gamescom Trailer"
+        }
+      ],
+      "trailer_url": null,
+      "gameplay_url": null,
+      "approximate_size_bytes": 356585472,
+      "content_rating": {
+        "LongName": "MATURE 17+",
+        "Description": "For ages 17 and up",
+        "Age": 17,
+        "LogoUrl": "https://store-images.microsoft.com/image/global.53975.image.32437939-2f27-4e79-8431-5f5866f32908.3dc74b18-4153-423c-b367-bdcfd34ac658",
+        "RatingSystemUrl": "https://www.esrb.org/ratings-guide/",
+        "RatingSystem": "ESRB",
+        "LocalizedDescriptors": [
+          "Intense Violence",
+          "Blood and Gore",
+          "Language"
+        ],
+        "LocalizedDisclaimers": [],
+        "LocalizedInteractiveElements": [
+          "Users Interact",
+          "In-Game Purchases"
+        ]
+      },
+      "content_rating_system": "ESRB",
+      "content_rating_value": "MATURE 17+",
+      "content_rating_age": 17,
+      "microsoft_product_type": "Game",
       "genres": [
         "Shooter",
         "Action & adventure"
@@ -66,6 +139,30 @@
       "developer": "Counterplay Games",
       "publisher": "Fictions",
       "cover_url": "https://store-images.s-microsoft.com/image/apps.62290.13769921059881190.e5d31f81-4180-4e28-8f45-8e4ea469adc6.c7e5a862-cbe8-4a3f-9be4-b8263783607b",
+      "image_hero_url": "https://store-images.s-microsoft.com/image/apps.22864.13769921059881190.e5d31f81-4180-4e28-8f45-8e4ea469adc6.5f48bc6d-4e6e-4dd4-b62b-b8fa3ec03e12",
+      "image_titled_hero_url": "https://store-images.s-microsoft.com/image/apps.49185.13769921059881190.e5d31f81-4180-4e28-8f45-8e4ea469adc6.5755bc1b-c7a3-4f78-8e9f-e5d9078a40fe",
+      "images": [
+        {
+          "kind": "poster",
+          "url": "https://store-images.s-microsoft.com/image/apps.62290.13769921059881190.e5d31f81-4180-4e28-8f45-8e4ea469adc6.c7e5a862-cbe8-4a3f-9be4-b8263783607b",
+          "source": "Microsoft"
+        },
+        {
+          "kind": "tile",
+          "url": "https://store-images.s-microsoft.com/image/apps.38176.13769921059881190.e5d31f81-4180-4e28-8f45-8e4ea469adc6.b14b0d74-d7cd-4de4-82dc-aed597682e68",
+          "source": "Microsoft"
+        },
+        {
+          "kind": "hero",
+          "url": "https://store-images.s-microsoft.com/image/apps.22864.13769921059881190.e5d31f81-4180-4e28-8f45-8e4ea469adc6.5f48bc6d-4e6e-4dd4-b62b-b8fa3ec03e12",
+          "source": "Microsoft"
+        },
+        {
+          "kind": "titled_hero",
+          "url": "https://store-images.s-microsoft.com/image/apps.49185.13769921059881190.e5d31f81-4180-4e28-8f45-8e4ea469adc6.5755bc1b-c7a3-4f78-8e9f-e5d9078a40fe",
+          "source": "Microsoft"
+        }
+      ],
       "screenshot_urls": [
         "https://store-images.s-microsoft.com/image/apps.37509.13769921059881190.e5d31f81-4180-4e28-8f45-8e4ea469adc6.d130d435-ae13-46eb-8ae7-39f2ed2ad73b",
         "https://store-images.s-microsoft.com/image/apps.28548.13769921059881190.e5d31f81-4180-4e28-8f45-8e4ea469adc6.a6636a82-26b6-4240-b389-32f6751919cc",
@@ -78,6 +175,67 @@
         "https://store-images.s-microsoft.com/image/apps.14454.13769921059881190.8436dd7a-b751-4c85-8b88-53acd9f5c826.a64f9b0f-4de2-4126-9220-c2cdd8ef7c5e",
         "https://store-images.s-microsoft.com/image/apps.48243.13769921059881190.8436dd7a-b751-4c85-8b88-53acd9f5c826.f027dfb7-8d13-45a1-9be3-24f09440790a"
       ],
+      "trailers": [
+        {
+          "title": "Armatus - Release Date Trailer",
+          "url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/13769921059881190/75095051-2129-4a68-b943-47d5909620f7/manifest.m3u8",
+          "type": "hls",
+          "source": "Microsoft",
+          "dash_url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/13769921059881190/75095051-2129-4a68-b943-47d5909620f7/manifest.mpd",
+          "thumbnail_url": "https://store-images.s-microsoft.com/image/apps.10857.13769921059881190.50c0c2f3-ae92-4ee7-a09f-f9d0645d5142.0234e622-aee5-444d-9e79-47ae1abf4526"
+        },
+        {
+          "title": "Armatus - Launch Trailer",
+          "url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/13769921059881190/f30ba412-6ec4-4a1b-a647-73db69994ecc/manifest.m3u8",
+          "type": "hls",
+          "source": "Microsoft",
+          "dash_url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/13769921059881190/f30ba412-6ec4-4a1b-a647-73db69994ecc/manifest.mpd",
+          "thumbnail_url": "https://store-images.s-microsoft.com/image/apps.47595.13769921059881190.8436dd7a-b751-4c85-8b88-53acd9f5c826.adcdefe1-4559-435d-b3eb-aede01bcc5fc"
+        }
+      ],
+      "microsoft_trailers_raw": [
+        {
+          "ClosedCaptionsURL": null,
+          "FormatURL": {
+            "Smooth": null,
+            "Dash": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/13769921059881190/75095051-2129-4a68-b943-47d5909620f7/manifest.mpd",
+            "Hls": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/13769921059881190/75095051-2129-4a68-b943-47d5909620f7/manifest.m3u8"
+          },
+          "PreviewImageURL": "https://store-images.s-microsoft.com/image/apps.10857.13769921059881190.50c0c2f3-ae92-4ee7-a09f-f9d0645d5142.0234e622-aee5-444d-9e79-47ae1abf4526",
+          "Caption": "Armatus - Release Date Trailer"
+        },
+        {
+          "ClosedCaptionsURL": null,
+          "FormatURL": {
+            "Smooth": null,
+            "Dash": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/13769921059881190/f30ba412-6ec4-4a1b-a647-73db69994ecc/manifest.mpd",
+            "Hls": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/13769921059881190/f30ba412-6ec4-4a1b-a647-73db69994ecc/manifest.m3u8"
+          },
+          "PreviewImageURL": "https://store-images.s-microsoft.com/image/apps.47595.13769921059881190.8436dd7a-b751-4c85-8b88-53acd9f5c826.adcdefe1-4559-435d-b3eb-aede01bcc5fc",
+          "Caption": "Armatus - Launch Trailer"
+        }
+      ],
+      "trailer_url": null,
+      "gameplay_url": null,
+      "approximate_size_bytes": 30333140992,
+      "content_rating": {
+        "LongName": "TEEN",
+        "Description": "For ages 13 and up",
+        "Age": 13,
+        "LogoUrl": "https://store-images.microsoft.com/image/global.17268.image.4cc004ee-a56d-4f11-ae99-67a89379b743.13d51d69-d3ba-4760-8fdf-f996abafa50a",
+        "RatingSystemUrl": "https://www.esrb.org/ratings-guide/",
+        "RatingSystem": "ESRB",
+        "LocalizedDescriptors": [
+          "Violence",
+          "Blood"
+        ],
+        "LocalizedDisclaimers": [],
+        "LocalizedInteractiveElements": []
+      },
+      "content_rating_system": "ESRB",
+      "content_rating_value": "TEEN",
+      "content_rating_age": 13,
+      "microsoft_product_type": "Game",
       "genres": [
         "Shooter",
         "Action & adventure"
@@ -126,6 +284,30 @@
       "developer": "Playground Games",
       "publisher": "Xbox Game Studios",
       "cover_url": "https://store-images.s-microsoft.com/image/apps.56021.14290525987645563.8ba4ca8a-8b94-47d0-8e18-118d652b84b5.b5f92b08-52e2-44cd-a105-0de1d8ed3a8a",
+      "image_hero_url": "https://store-images.s-microsoft.com/image/apps.20236.14290525987645563.ac36f3cb-a4c1-4cdf-9022-ed312589b36e.009a5ffb-fc8d-46b9-b636-a4a4ede4cddd",
+      "image_titled_hero_url": "https://store-images.s-microsoft.com/image/apps.49062.14290525987645563.8ba4ca8a-8b94-47d0-8e18-118d652b84b5.47cc0183-5a57-4926-9dbd-2615aebe5feb",
+      "images": [
+        {
+          "kind": "poster",
+          "url": "https://store-images.s-microsoft.com/image/apps.56021.14290525987645563.8ba4ca8a-8b94-47d0-8e18-118d652b84b5.b5f92b08-52e2-44cd-a105-0de1d8ed3a8a",
+          "source": "Microsoft"
+        },
+        {
+          "kind": "tile",
+          "url": "https://store-images.s-microsoft.com/image/apps.63371.14290525987645563.8ba4ca8a-8b94-47d0-8e18-118d652b84b5.f3a19cfe-2c56-4c22-b3a2-38011aef24cf",
+          "source": "Microsoft"
+        },
+        {
+          "kind": "hero",
+          "url": "https://store-images.s-microsoft.com/image/apps.20236.14290525987645563.ac36f3cb-a4c1-4cdf-9022-ed312589b36e.009a5ffb-fc8d-46b9-b636-a4a4ede4cddd",
+          "source": "Microsoft"
+        },
+        {
+          "kind": "titled_hero",
+          "url": "https://store-images.s-microsoft.com/image/apps.49062.14290525987645563.8ba4ca8a-8b94-47d0-8e18-118d652b84b5.47cc0183-5a57-4926-9dbd-2615aebe5feb",
+          "source": "Microsoft"
+        }
+      ],
       "screenshot_urls": [
         "https://store-images.s-microsoft.com/image/apps.49433.14290525987645563.e2805e7f-29e9-4174-910d-8af0c5ede5c7.6ecd8977-3dba-4820-9230-84c4c738ccf2",
         "https://store-images.s-microsoft.com/image/apps.43309.14290525987645563.602884c5-009f-4dd4-bdb5-5ea73caa8dfb.8836ffc4-d427-4718-8a4d-1e3d110680de",
@@ -143,6 +325,87 @@
         "https://store-images.s-microsoft.com/image/apps.21785.14290525987645563.602884c5-009f-4dd4-bdb5-5ea73caa8dfb.9296e850-0bd8-4922-81d7-cdf3d5ddc9ab",
         "https://store-images.s-microsoft.com/image/apps.3515.14290525987645563.602884c5-009f-4dd4-bdb5-5ea73caa8dfb.bda6c07b-9071-4ede-9eb7-01a2c79c59fc"
       ],
+      "trailers": [
+        {
+          "title": "Fable 2023 Trailer",
+          "url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/0ac870a8-901f-4aef-afe7-4aed609f5c30-AVS.m3u8?packagedStreaming=true",
+          "type": "hls",
+          "source": "Microsoft",
+          "dash_url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/0ac870a8-901f-4aef-afe7-4aed609f5c30-AVS.mpd",
+          "thumbnail_url": "https://store-images.s-microsoft.com/image/apps.30964.14290525987645563.eeaf40b2-d192-40d0-83cd-be1423be489e.21d63537-c8ec-443f-b85f-9ccba85c346c"
+        },
+        {
+          "title": "Fable 2024 Trailer",
+          "url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/d3c8b0a5-2af6-47e7-a12d-f45c9969354d-AVS.m3u8?packagedStreaming=true",
+          "type": "hls",
+          "source": "Microsoft",
+          "dash_url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/d3c8b0a5-2af6-47e7-a12d-f45c9969354d-AVS.mpd",
+          "thumbnail_url": "https://store-images.s-microsoft.com/image/apps.30964.14290525987645563.eeaf40b2-d192-40d0-83cd-be1423be489e.21d63537-c8ec-443f-b85f-9ccba85c346c"
+        },
+        {
+          "title": "Fable - XBOX Games Showcase 2026",
+          "url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/14290525987645563/f22e7201-46ef-46fe-a32d-d66c8962a5c0/manifest.m3u8",
+          "type": "hls",
+          "source": "Microsoft",
+          "dash_url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/14290525987645563/f22e7201-46ef-46fe-a32d-d66c8962a5c0/manifest.mpd",
+          "thumbnail_url": "https://store-images.s-microsoft.com/image/apps.65455.14290525987645563.602884c5-009f-4dd4-bdb5-5ea73caa8dfb.c7489da7-24f7-4690-a4ef-85db154cf2cb"
+        }
+      ],
+      "microsoft_trailers_raw": [
+        {
+          "ClosedCaptionsURL": null,
+          "FormatURL": {
+            "Smooth": null,
+            "Dash": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/0ac870a8-901f-4aef-afe7-4aed609f5c30-AVS.mpd",
+            "Hls": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/0ac870a8-901f-4aef-afe7-4aed609f5c30-AVS.m3u8?packagedStreaming=true"
+          },
+          "PreviewImageURL": "https://store-images.s-microsoft.com/image/apps.30964.14290525987645563.eeaf40b2-d192-40d0-83cd-be1423be489e.21d63537-c8ec-443f-b85f-9ccba85c346c",
+          "Caption": "Fable 2023 Trailer"
+        },
+        {
+          "ClosedCaptionsURL": null,
+          "FormatURL": {
+            "Smooth": null,
+            "Dash": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/d3c8b0a5-2af6-47e7-a12d-f45c9969354d-AVS.mpd",
+            "Hls": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/d3c8b0a5-2af6-47e7-a12d-f45c9969354d-AVS.m3u8?packagedStreaming=true"
+          },
+          "PreviewImageURL": "https://store-images.s-microsoft.com/image/apps.30964.14290525987645563.eeaf40b2-d192-40d0-83cd-be1423be489e.21d63537-c8ec-443f-b85f-9ccba85c346c",
+          "Caption": "Fable 2024 Trailer"
+        },
+        {
+          "ClosedCaptionsURL": null,
+          "FormatURL": {
+            "Smooth": null,
+            "Dash": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/14290525987645563/f22e7201-46ef-46fe-a32d-d66c8962a5c0/manifest.mpd",
+            "Hls": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/14290525987645563/f22e7201-46ef-46fe-a32d-d66c8962a5c0/manifest.m3u8"
+          },
+          "PreviewImageURL": "https://store-images.s-microsoft.com/image/apps.65455.14290525987645563.602884c5-009f-4dd4-bdb5-5ea73caa8dfb.c7489da7-24f7-4690-a4ef-85db154cf2cb",
+          "Caption": "Fable - XBOX Games Showcase 2026"
+        }
+      ],
+      "trailer_url": null,
+      "gameplay_url": null,
+      "approximate_size_bytes": 392753152,
+      "content_rating": {
+        "LongName": "MATURE 17+",
+        "Description": "For ages 17 and up",
+        "Age": 17,
+        "LogoUrl": "https://store-images.microsoft.com/image/global.53975.image.32437939-2f27-4e79-8431-5f5866f32908.3dc74b18-4153-423c-b367-bdcfd34ac658",
+        "RatingSystemUrl": "https://www.esrb.org/ratings-guide/",
+        "RatingSystem": "ESRB",
+        "LocalizedDescriptors": [
+          "Blood",
+          "Violence",
+          "Sexual Themes",
+          "Strong Language"
+        ],
+        "LocalizedDisclaimers": [],
+        "LocalizedInteractiveElements": []
+      },
+      "content_rating_system": "ESRB",
+      "content_rating_value": "MATURE 17+",
+      "content_rating_age": 17,
+      "microsoft_product_type": "Game",
       "genres": [
         "Action & adventure"
       ],
@@ -181,10 +444,36 @@
       "name": "JOIN US",
       "plan_added_dates": {},
       "leaving_dates": {},
+      "release_date": null,
+      "year": null,
       "description": "Start a doomsday cult of your very own! Recruit followers, build your compound, customize your cult’s beliefs, and defeat enemies in this 1-4 player co-op, action-packed, open-world survival experience. Can you survive the Apocalypse?",
       "developer": "Wolf Haus Games",
       "publisher": "Wolf Haus Games",
       "cover_url": "https://store-images.s-microsoft.com/image/apps.10499.14432151404377533.388ff169-7994-4b2e-9729-0d3005ea3260.2de6ab81-b868-4aac-b993-5681a2e8ec37",
+      "image_hero_url": "https://store-images.s-microsoft.com/image/apps.13186.14432151404377533.388ff169-7994-4b2e-9729-0d3005ea3260.5d90fca9-2be5-446d-8dc0-fe5228fb1adc",
+      "image_titled_hero_url": "https://store-images.s-microsoft.com/image/apps.62721.14432151404377533.388ff169-7994-4b2e-9729-0d3005ea3260.848e7e28-e6f5-4ae1-b2bf-f39712907295",
+      "images": [
+        {
+          "kind": "poster",
+          "url": "https://store-images.s-microsoft.com/image/apps.10499.14432151404377533.388ff169-7994-4b2e-9729-0d3005ea3260.2de6ab81-b868-4aac-b993-5681a2e8ec37",
+          "source": "Microsoft"
+        },
+        {
+          "kind": "tile",
+          "url": "https://store-images.s-microsoft.com/image/apps.34944.14432151404377533.388ff169-7994-4b2e-9729-0d3005ea3260.eb276ea4-c6d9-4b13-8950-837bcd456c22",
+          "source": "Microsoft"
+        },
+        {
+          "kind": "hero",
+          "url": "https://store-images.s-microsoft.com/image/apps.13186.14432151404377533.388ff169-7994-4b2e-9729-0d3005ea3260.5d90fca9-2be5-446d-8dc0-fe5228fb1adc",
+          "source": "Microsoft"
+        },
+        {
+          "kind": "titled_hero",
+          "url": "https://store-images.s-microsoft.com/image/apps.62721.14432151404377533.388ff169-7994-4b2e-9729-0d3005ea3260.848e7e28-e6f5-4ae1-b2bf-f39712907295",
+          "source": "Microsoft"
+        }
+      ],
       "screenshot_urls": [
         "https://store-images.s-microsoft.com/image/apps.64442.14432151404377533.388ff169-7994-4b2e-9729-0d3005ea3260.ac2b4b2b-a133-4174-8115-a772a06cbc72",
         "https://store-images.s-microsoft.com/image/apps.29311.14432151404377533.388ff169-7994-4b2e-9729-0d3005ea3260.26248b04-c0f7-4d83-a280-108cea0466b2",
@@ -202,6 +491,51 @@
         "https://store-images.s-microsoft.com/image/apps.25386.14432151404377533.388ff169-7994-4b2e-9729-0d3005ea3260.f2cb040c-482b-4086-b92d-20e43ec8f8b2",
         "https://store-images.s-microsoft.com/image/apps.25065.14432151404377533.388ff169-7994-4b2e-9729-0d3005ea3260.937fecbe-13a3-44c4-a125-4434424fa6ef"
       ],
+      "trailers": [
+        {
+          "title": "Trailer 2 Thumbnail - JOIN US",
+          "url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/3b27753a-6b3a-44e4-abc8-2791115c1fdd-AVS.m3u8?packagedStreaming=true",
+          "type": "hls",
+          "source": "Microsoft",
+          "dash_url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/3b27753a-6b3a-44e4-abc8-2791115c1fdd-AVS.mpd",
+          "thumbnail_url": "https://store-images.s-microsoft.com/image/apps.4249.14432151404377533.388ff169-7994-4b2e-9729-0d3005ea3260.4014c9ed-6336-40dd-92ad-b66ab4fcb9b3"
+        }
+      ],
+      "microsoft_trailers_raw": [
+        {
+          "ClosedCaptionsURL": null,
+          "FormatURL": {
+            "Smooth": null,
+            "Dash": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/3b27753a-6b3a-44e4-abc8-2791115c1fdd-AVS.mpd",
+            "Hls": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/3b27753a-6b3a-44e4-abc8-2791115c1fdd-AVS.m3u8?packagedStreaming=true"
+          },
+          "PreviewImageURL": "https://store-images.s-microsoft.com/image/apps.4249.14432151404377533.388ff169-7994-4b2e-9729-0d3005ea3260.4014c9ed-6336-40dd-92ad-b66ab4fcb9b3",
+          "Caption": "Trailer 2 Thumbnail - JOIN US"
+        }
+      ],
+      "trailer_url": null,
+      "gameplay_url": null,
+      "approximate_size_bytes": 358678528,
+      "content_rating": {
+        "LongName": "MATURE 17+",
+        "Description": "For ages 17 and up",
+        "Age": 17,
+        "LogoUrl": "https://store-images.microsoft.com/image/global.53975.image.32437939-2f27-4e79-8431-5f5866f32908.3dc74b18-4153-423c-b367-bdcfd34ac658",
+        "RatingSystemUrl": "https://www.esrb.org/ratings-guide/",
+        "RatingSystem": "ESRB",
+        "LocalizedDescriptors": [
+          "Intense Violence",
+          "Blood",
+          "Use of Drugs",
+          "Language"
+        ],
+        "LocalizedDisclaimers": [],
+        "LocalizedInteractiveElements": []
+      },
+      "content_rating_system": "ESRB",
+      "content_rating_value": "MATURE 17+",
+      "content_rating_age": 17,
+      "microsoft_product_type": "Game",
       "genres": [
         "Simulation",
         "Action & adventure",
@@ -246,6 +580,30 @@
       "developer": "MogDogBlog Productions",
       "publisher": "PolyCrunch Games",
       "cover_url": "https://store-images.s-microsoft.com/image/apps.13949.14030266842823522.e5da8c18-e284-4327-a678-f462f616ccbd.df2b0402-5fe5-448d-ab1f-b8fc88ddc565",
+      "image_hero_url": "https://store-images.s-microsoft.com/image/apps.40263.14030266842823522.e5da8c18-e284-4327-a678-f462f616ccbd.3faa6703-1981-4c6f-bff1-3a9a17623f03",
+      "image_titled_hero_url": "https://store-images.s-microsoft.com/image/apps.46410.14030266842823522.e5da8c18-e284-4327-a678-f462f616ccbd.4cc2ab93-52df-48d7-94cf-4e9224474ce7",
+      "images": [
+        {
+          "kind": "poster",
+          "url": "https://store-images.s-microsoft.com/image/apps.13949.14030266842823522.e5da8c18-e284-4327-a678-f462f616ccbd.df2b0402-5fe5-448d-ab1f-b8fc88ddc565",
+          "source": "Microsoft"
+        },
+        {
+          "kind": "tile",
+          "url": "https://store-images.s-microsoft.com/image/apps.65209.14030266842823522.e5da8c18-e284-4327-a678-f462f616ccbd.7b1c5088-98ce-40c7-91f6-776ffc70aed3",
+          "source": "Microsoft"
+        },
+        {
+          "kind": "hero",
+          "url": "https://store-images.s-microsoft.com/image/apps.40263.14030266842823522.e5da8c18-e284-4327-a678-f462f616ccbd.3faa6703-1981-4c6f-bff1-3a9a17623f03",
+          "source": "Microsoft"
+        },
+        {
+          "kind": "titled_hero",
+          "url": "https://store-images.s-microsoft.com/image/apps.46410.14030266842823522.e5da8c18-e284-4327-a678-f462f616ccbd.4cc2ab93-52df-48d7-94cf-4e9224474ce7",
+          "source": "Microsoft"
+        }
+      ],
       "screenshot_urls": [
         "https://store-images.s-microsoft.com/image/apps.60532.14030266842823522.e5da8c18-e284-4327-a678-f462f616ccbd.ad84c8f6-5492-4fb5-8d9c-fac56518d37f",
         "https://store-images.s-microsoft.com/image/apps.28506.14030266842823522.e5da8c18-e284-4327-a678-f462f616ccbd.6563de3e-1972-4622-9551-d7a2f730ef19",
@@ -257,6 +615,48 @@
         "https://store-images.s-microsoft.com/image/apps.25570.14030266842823522.e5da8c18-e284-4327-a678-f462f616ccbd.98e64600-2dcd-4b8d-8b37-d0ccfa1de665",
         "https://store-images.s-microsoft.com/image/apps.62594.14030266842823522.e5da8c18-e284-4327-a678-f462f616ccbd.40d6cae2-5f9a-4d7d-8c15-09f72ef0eab0"
       ],
+      "trailers": [
+        {
+          "title": "Trailer",
+          "url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/14030266842823522/1edc6605-e6b5-4e4f-ab49-92992f58d4e7/manifest.m3u8",
+          "type": "hls",
+          "source": "Microsoft",
+          "dash_url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/14030266842823522/1edc6605-e6b5-4e4f-ab49-92992f58d4e7/manifest.mpd",
+          "thumbnail_url": "https://store-images.s-microsoft.com/image/apps.46410.14030266842823522.e5da8c18-e284-4327-a678-f462f616ccbd.4cc2ab93-52df-48d7-94cf-4e9224474ce7"
+        }
+      ],
+      "microsoft_trailers_raw": [
+        {
+          "ClosedCaptionsURL": null,
+          "FormatURL": {
+            "Smooth": null,
+            "Dash": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/14030266842823522/1edc6605-e6b5-4e4f-ab49-92992f58d4e7/manifest.mpd",
+            "Hls": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/14030266842823522/1edc6605-e6b5-4e4f-ab49-92992f58d4e7/manifest.m3u8"
+          },
+          "PreviewImageURL": "https://store-images.s-microsoft.com/image/apps.46410.14030266842823522.e5da8c18-e284-4327-a678-f462f616ccbd.4cc2ab93-52df-48d7-94cf-4e9224474ce7",
+          "Caption": "Trailer"
+        }
+      ],
+      "trailer_url": null,
+      "gameplay_url": null,
+      "approximate_size_bytes": 1091108864,
+      "content_rating": {
+        "LongName": "EVERYONE",
+        "Description": "For all ages",
+        "Age": 1,
+        "LogoUrl": "https://store-images.microsoft.com/image/global.23456.image.87f616db-3cfc-4611-b3b8-c57bbb87de71.7e7baf95-3edb-4b7c-a960-75e7537b07c9",
+        "RatingSystemUrl": "https://www.esrb.org/ratings-guide/",
+        "RatingSystem": "ESRB",
+        "LocalizedDescriptors": [
+          "Comic Mischief"
+        ],
+        "LocalizedDisclaimers": [],
+        "LocalizedInteractiveElements": []
+      },
+      "content_rating_system": "ESRB",
+      "content_rating_value": "EVERYONE",
+      "content_rating_age": 1,
+      "microsoft_product_type": "Game",
       "genres": [
         "Strategy",
         "Puzzle & trivia",
@@ -303,10 +703,36 @@
         "ultimate": "Feb 18, 2027"
       },
       "leaving_dates": {},
+      "release_date": null,
+      "year": null,
       "description": "Step into a Supernatural Turn-Based RPG Adventure Solve Mysteries, Strengthen Bonds, and Awaken Your Persona Who’s on Air? Legend has it that a mysterious broadcast known as the \"Midnight Channel\" appears only on rainy nights. The day after it airs, a corpse is found in Inaba, a quiet and peaceful town in rural Japan suddenly thrown into turmoil.",
       "developer": "ATLUS",
       "publisher": "SEGA",
       "cover_url": "https://store-images.s-microsoft.com/image/apps.3243.13997265158724115.da7e9054-83e4-4e3b-a886-38b4e41a4a71.71b704d3-3f57-473e-974f-34360bd5656f",
+      "image_hero_url": "https://store-images.s-microsoft.com/image/apps.55482.13997265158724115.da7e9054-83e4-4e3b-a886-38b4e41a4a71.ddb8122a-2828-4c66-a484-a88b5d5305b0",
+      "image_titled_hero_url": "https://store-images.s-microsoft.com/image/apps.64367.13997265158724115.da7e9054-83e4-4e3b-a886-38b4e41a4a71.e1e96afc-7f2c-4256-bec1-a8e2c728cbff",
+      "images": [
+        {
+          "kind": "poster",
+          "url": "https://store-images.s-microsoft.com/image/apps.3243.13997265158724115.da7e9054-83e4-4e3b-a886-38b4e41a4a71.71b704d3-3f57-473e-974f-34360bd5656f",
+          "source": "Microsoft"
+        },
+        {
+          "kind": "tile",
+          "url": "https://store-images.s-microsoft.com/image/apps.57756.13997265158724115.da7e9054-83e4-4e3b-a886-38b4e41a4a71.e674fcb6-6dd6-41d1-a789-39bf92298e47",
+          "source": "Microsoft"
+        },
+        {
+          "kind": "hero",
+          "url": "https://store-images.s-microsoft.com/image/apps.55482.13997265158724115.da7e9054-83e4-4e3b-a886-38b4e41a4a71.ddb8122a-2828-4c66-a484-a88b5d5305b0",
+          "source": "Microsoft"
+        },
+        {
+          "kind": "titled_hero",
+          "url": "https://store-images.s-microsoft.com/image/apps.64367.13997265158724115.da7e9054-83e4-4e3b-a886-38b4e41a4a71.e1e96afc-7f2c-4256-bec1-a8e2c728cbff",
+          "source": "Microsoft"
+        }
+      ],
       "screenshot_urls": [
         "https://store-images.s-microsoft.com/image/apps.59218.13997265158724115.da7e9054-83e4-4e3b-a886-38b4e41a4a71.80ccb1d8-fd94-4d52-bed3-0a77b9422998",
         "https://store-images.s-microsoft.com/image/apps.42998.13997265158724115.da7e9054-83e4-4e3b-a886-38b4e41a4a71.255ccf06-645f-4331-a5e1-1c42a273c4ee",
@@ -314,6 +740,71 @@
         "https://store-images.s-microsoft.com/image/apps.37615.13997265158724115.da7e9054-83e4-4e3b-a886-38b4e41a4a71.421c04c7-bd06-4115-8f7d-6713d143e2c7",
         "https://store-images.s-microsoft.com/image/apps.55884.13997265158724115.da7e9054-83e4-4e3b-a886-38b4e41a4a71.c059cc30-6467-45a7-866c-adaf12fc1fdb"
       ],
+      "trailers": [
+        {
+          "title": "Teaser Trailer",
+          "url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/5078430a-96ad-4cd6-a090-a960b0f60b93-AVS.m3u8?packagedStreaming=true",
+          "type": "hls",
+          "source": "Microsoft",
+          "dash_url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/5078430a-96ad-4cd6-a090-a960b0f60b93-AVS.mpd",
+          "thumbnail_url": "https://store-images.s-microsoft.com/image/apps.51007.13997265158724115.c98f6c17-d0be-4a8e-84eb-60a849f566cb.5ac92191-798c-47a8-99fe-a5a93faf2981"
+        },
+        {
+          "title": "Persona 4 Revival - Pre-Order Trailer",
+          "url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/e856114b-af93-48a4-898e-695a412cfb9e-AVS.m3u8?packagedStreaming=true",
+          "type": "hls",
+          "source": "Microsoft",
+          "dash_url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/e856114b-af93-48a4-898e-695a412cfb9e-AVS.mpd",
+          "thumbnail_url": "https://store-images.s-microsoft.com/image/apps.14818.13997265158724115.da7e9054-83e4-4e3b-a886-38b4e41a4a71.bb7ada0c-27bb-4b27-b19d-650a5a58ae3e"
+        }
+      ],
+      "microsoft_trailers_raw": [
+        {
+          "ClosedCaptionsURL": null,
+          "FormatURL": {
+            "Smooth": null,
+            "Dash": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/5078430a-96ad-4cd6-a090-a960b0f60b93-AVS.mpd",
+            "Hls": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/5078430a-96ad-4cd6-a090-a960b0f60b93-AVS.m3u8?packagedStreaming=true"
+          },
+          "PreviewImageURL": "https://store-images.s-microsoft.com/image/apps.51007.13997265158724115.c98f6c17-d0be-4a8e-84eb-60a849f566cb.5ac92191-798c-47a8-99fe-a5a93faf2981",
+          "Caption": "Teaser Trailer"
+        },
+        {
+          "ClosedCaptionsURL": null,
+          "FormatURL": {
+            "Smooth": null,
+            "Dash": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/e856114b-af93-48a4-898e-695a412cfb9e-AVS.mpd",
+            "Hls": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/e856114b-af93-48a4-898e-695a412cfb9e-AVS.m3u8?packagedStreaming=true"
+          },
+          "PreviewImageURL": "https://store-images.s-microsoft.com/image/apps.14818.13997265158724115.da7e9054-83e4-4e3b-a886-38b4e41a4a71.bb7ada0c-27bb-4b27-b19d-650a5a58ae3e",
+          "Caption": "Persona 4 Revival - Pre-Order Trailer"
+        }
+      ],
+      "trailer_url": null,
+      "gameplay_url": null,
+      "approximate_size_bytes": 343339008,
+      "content_rating": {
+        "LongName": "MATURE 17+",
+        "Description": "For ages 17 and up",
+        "Age": 17,
+        "LogoUrl": "https://store-images.microsoft.com/image/global.53975.image.32437939-2f27-4e79-8431-5f5866f32908.3dc74b18-4153-423c-b367-bdcfd34ac658",
+        "RatingSystemUrl": "https://www.esrb.org/ratings-guide/",
+        "RatingSystem": "ESRB",
+        "LocalizedDescriptors": [
+          "Mild Blood",
+          "Violence",
+          "Sexual Themes",
+          "Partial Nudity",
+          "Strong Language",
+          "Alcohol Reference"
+        ],
+        "LocalizedDisclaimers": [],
+        "LocalizedInteractiveElements": []
+      },
+      "content_rating_system": "ESRB",
+      "content_rating_value": "MATURE 17+",
+      "content_rating_age": 17,
+      "microsoft_product_type": "Game",
       "genres": [
         "Role playing"
       ],
@@ -352,10 +843,36 @@
       "name": "Persona 6",
       "plan_added_dates": {},
       "leaving_dates": {},
+      "release_date": null,
+      "year": null,
       "description": "With over 30 million copies sold worldwide, the Persona series has defined a generation of RPG storytelling. Now, after years of anticipation, the next installment is finally revealed. Persona 6 brings everything beloved about the series into a bold new story.",
       "developer": "ATLUS",
       "publisher": "SEGA",
       "cover_url": "https://store-images.s-microsoft.com/image/apps.37218.14014240657828280.0e8d040d-3489-4fa2-90d3-60d1b5e6e395.d606758e-d970-4f4d-b013-c2d07d8a6c08",
+      "image_hero_url": "https://store-images.s-microsoft.com/image/apps.12920.14014240657828280.0e8d040d-3489-4fa2-90d3-60d1b5e6e395.76bd1d48-7944-4494-a661-3e99c1562ff8",
+      "image_titled_hero_url": "https://store-images.s-microsoft.com/image/apps.16603.14014240657828280.0e8d040d-3489-4fa2-90d3-60d1b5e6e395.b2c5623e-42f2-4181-970d-baca575a2ee5",
+      "images": [
+        {
+          "kind": "poster",
+          "url": "https://store-images.s-microsoft.com/image/apps.37218.14014240657828280.0e8d040d-3489-4fa2-90d3-60d1b5e6e395.d606758e-d970-4f4d-b013-c2d07d8a6c08",
+          "source": "Microsoft"
+        },
+        {
+          "kind": "tile",
+          "url": "https://store-images.s-microsoft.com/image/apps.33088.14014240657828280.0e8d040d-3489-4fa2-90d3-60d1b5e6e395.cd532a22-358e-49e5-a791-18aa2258acc1",
+          "source": "Microsoft"
+        },
+        {
+          "kind": "hero",
+          "url": "https://store-images.s-microsoft.com/image/apps.12920.14014240657828280.0e8d040d-3489-4fa2-90d3-60d1b5e6e395.76bd1d48-7944-4494-a661-3e99c1562ff8",
+          "source": "Microsoft"
+        },
+        {
+          "kind": "titled_hero",
+          "url": "https://store-images.s-microsoft.com/image/apps.16603.14014240657828280.0e8d040d-3489-4fa2-90d3-60d1b5e6e395.b2c5623e-42f2-4181-970d-baca575a2ee5",
+          "source": "Microsoft"
+        }
+      ],
       "screenshot_urls": [
         "https://store-images.s-microsoft.com/image/apps.55423.14014240657828280.0e8d040d-3489-4fa2-90d3-60d1b5e6e395.37fa5dbb-880b-4a9c-882a-aa257a1291cb",
         "https://store-images.s-microsoft.com/image/apps.50027.14014240657828280.0e8d040d-3489-4fa2-90d3-60d1b5e6e395.473a8a51-c2d0-4745-8691-c10830f7ab08",
@@ -363,6 +880,48 @@
         "https://store-images.s-microsoft.com/image/apps.42208.14014240657828280.0e8d040d-3489-4fa2-90d3-60d1b5e6e395.8977f1e9-1a68-43fe-a9a5-f23412562620",
         "https://store-images.s-microsoft.com/image/apps.46510.14014240657828280.0e8d040d-3489-4fa2-90d3-60d1b5e6e395.01597eaa-c9c9-4da9-9815-3ead6250c78a"
       ],
+      "trailers": [
+        {
+          "title": "Persona 6 - Teaser Trailer",
+          "url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/40b6117e-295e-40af-bcff-9fbcb69bcd08-AVS.m3u8?packagedStreaming=true",
+          "type": "hls",
+          "source": "Microsoft",
+          "dash_url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/40b6117e-295e-40af-bcff-9fbcb69bcd08-AVS.mpd",
+          "thumbnail_url": "https://store-images.s-microsoft.com/image/apps.49987.14014240657828280.35b19e52-f7fc-4b84-a9ba-80bc2194bffa.f21f24a4-f8ad-4f6a-b283-fc0f70a69c77"
+        }
+      ],
+      "microsoft_trailers_raw": [
+        {
+          "ClosedCaptionsURL": null,
+          "FormatURL": {
+            "Smooth": null,
+            "Dash": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/40b6117e-295e-40af-bcff-9fbcb69bcd08-AVS.mpd",
+            "Hls": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/40b6117e-295e-40af-bcff-9fbcb69bcd08-AVS.m3u8?packagedStreaming=true"
+          },
+          "PreviewImageURL": "https://store-images.s-microsoft.com/image/apps.49987.14014240657828280.35b19e52-f7fc-4b84-a9ba-80bc2194bffa.f21f24a4-f8ad-4f6a-b283-fc0f70a69c77",
+          "Caption": "Persona 6 - Teaser Trailer"
+        }
+      ],
+      "trailer_url": null,
+      "gameplay_url": null,
+      "approximate_size_bytes": 356589568,
+      "content_rating": {
+        "LongName": "RATING PENDING LIKELY MATURE 17+",
+        "Description": "RATING PENDING LIKELY MATURE 17+",
+        "Age": 17,
+        "LogoUrl": "https://store-images.s-microsoft.com/image/global.37308.image.5c660d72-e6ad-498e-ae00-c9031461348a.eb5ff3eb-a6d5-4697-ac0c-e0f0cc1740c8",
+        "RatingSystemUrl": "https://www.esrb.org/ratings-guide/",
+        "RatingSystem": "ESRB",
+        "LocalizedDescriptors": [],
+        "LocalizedDisclaimers": [
+          "May contain content inappropriate for children. Visit ESRB.org for rating information."
+        ],
+        "LocalizedInteractiveElements": []
+      },
+      "content_rating_system": "ESRB",
+      "content_rating_value": "RATING PENDING LIKELY MATURE 17+",
+      "content_rating_age": 17,
+      "microsoft_product_type": "Game",
       "genres": [
         "Role playing"
       ],
@@ -401,8 +960,33 @@
       "release_date": "June 7th, 2026",
       "year": 2026,
       "description": "Soar to new heights as Spyro™ the Dragon and explore Emestria, an enchanting realm filled with ancient mysteries to solve, magical gems to collect, charming characters to befriend and an all-new epic adventure to experience.",
+      "developer": null,
       "publisher": "Activision Publishing Inc.",
       "cover_url": "https://store-images.s-microsoft.com/image/apps.5199.14235317625552967.947f5add-0668-4746-80b0-d632e37c229c.17981b36-5b84-4bfd-9c64-83f9d9a12683",
+      "image_hero_url": "https://store-images.s-microsoft.com/image/apps.42606.14235317625552967.947f5add-0668-4746-80b0-d632e37c229c.ee48a75f-62f2-40d3-bb7f-d2e0b5d9a0e2",
+      "image_titled_hero_url": "https://store-images.s-microsoft.com/image/apps.6795.14235317625552967.947f5add-0668-4746-80b0-d632e37c229c.424dca7f-ffef-42e4-935a-0e8b01255996",
+      "images": [
+        {
+          "kind": "poster",
+          "url": "https://store-images.s-microsoft.com/image/apps.5199.14235317625552967.947f5add-0668-4746-80b0-d632e37c229c.17981b36-5b84-4bfd-9c64-83f9d9a12683",
+          "source": "Microsoft"
+        },
+        {
+          "kind": "tile",
+          "url": "https://store-images.s-microsoft.com/image/apps.55443.14235317625552967.947f5add-0668-4746-80b0-d632e37c229c.deb9bade-f770-468a-a9e7-752f5e9d2f1f",
+          "source": "Microsoft"
+        },
+        {
+          "kind": "hero",
+          "url": "https://store-images.s-microsoft.com/image/apps.42606.14235317625552967.947f5add-0668-4746-80b0-d632e37c229c.ee48a75f-62f2-40d3-bb7f-d2e0b5d9a0e2",
+          "source": "Microsoft"
+        },
+        {
+          "kind": "titled_hero",
+          "url": "https://store-images.s-microsoft.com/image/apps.6795.14235317625552967.947f5add-0668-4746-80b0-d632e37c229c.424dca7f-ffef-42e4-935a-0e8b01255996",
+          "source": "Microsoft"
+        }
+      ],
       "screenshot_urls": [
         "https://store-images.s-microsoft.com/image/apps.56756.14235317625552967.947f5add-0668-4746-80b0-d632e37c229c.436eebb7-9d12-4188-9df7-7d64b53852e1",
         "https://store-images.s-microsoft.com/image/apps.44189.14235317625552967.947f5add-0668-4746-80b0-d632e37c229c.0a48613e-2c6f-40a9-a542-4ab77ba10fa2",
@@ -413,6 +997,31 @@
         "https://store-images.s-microsoft.com/image/apps.562.14235317625552967.947f5add-0668-4746-80b0-d632e37c229c.ef5d3170-2647-4074-b0b7-6154fc23f935",
         "https://store-images.s-microsoft.com/image/apps.11228.14235317625552967.947f5add-0668-4746-80b0-d632e37c229c.40c2d69d-027c-4415-9933-1dae59acbde7"
       ],
+      "trailers": [],
+      "microsoft_trailers_raw": [],
+      "trailer_url": null,
+      "gameplay_url": null,
+      "approximate_size_bytes": 357978112,
+      "content_rating": {
+        "LongName": "EVERYONE 10+",
+        "Description": "For ages 10 and up",
+        "Age": 10,
+        "LogoUrl": "https://store-images.microsoft.com/image/global.56093.image.e3da543f-ed61-47ce-bc12-683dab90c502.5e57d206-3b82-4a7b-9b98-d1548cd450a8",
+        "RatingSystemUrl": "https://www.esrb.org/ratings-guide/",
+        "RatingSystem": "ESRB",
+        "LocalizedDescriptors": [
+          "Crude Humor",
+          "Fantasy Violence"
+        ],
+        "LocalizedDisclaimers": [],
+        "LocalizedInteractiveElements": [
+          "In-Game Purchases"
+        ]
+      },
+      "content_rating_system": "ESRB",
+      "content_rating_value": "EVERYONE 10+",
+      "content_rating_age": 10,
+      "microsoft_product_type": "Game",
       "genres": [
         "Action & adventure"
       ],
@@ -452,10 +1061,36 @@
         "ultimate": "Jan 15, 2027"
       },
       "leaving_dates": {},
+      "release_date": null,
+      "year": null,
       "description": "■FACE DOWN FATE A fifty-year saga of those with nowhere to go and their desperate struggle to find a home. San Francisco, 1915. Our story begins as a young boy sneaks aboard a mysterious ship in the dead of night.",
       "developer": "Ryu Ga Gotoku Studio",
       "publisher": "SEGA",
       "cover_url": "https://store-images.s-microsoft.com/image/apps.18571.14079022428011502.e067f712-d657-4566-b910-743112de5a54.c13a4ae4-f23d-49f1-9965-c08a918ad608",
+      "image_hero_url": "https://store-images.s-microsoft.com/image/apps.53849.14079022428011502.e067f712-d657-4566-b910-743112de5a54.92ce3a54-e538-4523-aa7a-b7b96f845b1b",
+      "image_titled_hero_url": "https://store-images.s-microsoft.com/image/apps.33334.14079022428011502.e067f712-d657-4566-b910-743112de5a54.8cb1b409-796f-4dfe-afec-6eff94678cb8",
+      "images": [
+        {
+          "kind": "poster",
+          "url": "https://store-images.s-microsoft.com/image/apps.18571.14079022428011502.e067f712-d657-4566-b910-743112de5a54.c13a4ae4-f23d-49f1-9965-c08a918ad608",
+          "source": "Microsoft"
+        },
+        {
+          "kind": "tile",
+          "url": "https://store-images.s-microsoft.com/image/apps.49069.14079022428011502.e067f712-d657-4566-b910-743112de5a54.f0636c52-2568-43da-92aa-f46314bb32ae",
+          "source": "Microsoft"
+        },
+        {
+          "kind": "hero",
+          "url": "https://store-images.s-microsoft.com/image/apps.53849.14079022428011502.e067f712-d657-4566-b910-743112de5a54.92ce3a54-e538-4523-aa7a-b7b96f845b1b",
+          "source": "Microsoft"
+        },
+        {
+          "kind": "titled_hero",
+          "url": "https://store-images.s-microsoft.com/image/apps.33334.14079022428011502.e067f712-d657-4566-b910-743112de5a54.8cb1b409-796f-4dfe-afec-6eff94678cb8",
+          "source": "Microsoft"
+        }
+      ],
       "screenshot_urls": [
         "https://store-images.s-microsoft.com/image/apps.736.14079022428011502.f7c76b1a-6626-4fcf-aa4b-1ca0471da0c7.440bb392-f038-4622-bd86-a906f8df74a1",
         "https://store-images.s-microsoft.com/image/apps.32010.14079022428011502.f7c76b1a-6626-4fcf-aa4b-1ca0471da0c7.71394159-e7da-4f16-991d-1e2843905a1e",
@@ -468,6 +1103,90 @@
         "https://store-images.s-microsoft.com/image/apps.3666.14079022428011502.f7c76b1a-6626-4fcf-aa4b-1ca0471da0c7.d73e45a6-4188-43ef-a83a-1984ad0b2688",
         "https://store-images.s-microsoft.com/image/apps.606.14079022428011502.f7c76b1a-6626-4fcf-aa4b-1ca0471da0c7.8891bae4-9415-48fe-8ac1-4f660e2ced60"
       ],
+      "trailers": [
+        {
+          "title": "STRANGER THAN HEAVEN | Cast & Story Reveal Trailer",
+          "url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/14079022428011502/b03673ab-8997-41cc-91a9-27e9ae150f02/manifest.m3u8",
+          "type": "hls",
+          "source": "Microsoft",
+          "dash_url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/14079022428011502/b03673ab-8997-41cc-91a9-27e9ae150f02/manifest.mpd",
+          "thumbnail_url": "https://store-images.s-microsoft.com/image/apps.11271.14079022428011502.12baf389-f26f-465b-b0c0-642a199a8c68.74edb861-1da1-4189-b3fb-b06b49ff5465"
+        },
+        {
+          "title": "STRANGER THAN HEAVEN | Tupac & Cast Reveal Trailer",
+          "url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/8bccbc7d-ef68-413b-9f93-b28e7c791b68-AVS.m3u8?packagedStreaming=true",
+          "type": "hls",
+          "source": "Microsoft",
+          "dash_url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/8bccbc7d-ef68-413b-9f93-b28e7c791b68-AVS.mpd",
+          "thumbnail_url": "https://store-images.s-microsoft.com/image/apps.23411.14079022428011502.84eab6b9-ee88-4be4-970f-f7a84b8cca23.e9c0313c-8807-4b28-a543-9caab9dfd0d8"
+        },
+        {
+          "title": "STRANGER THAN HEAVEN | Teaser Trailer",
+          "url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/82dd46c9-ad25-4e8d-afd2-7c49b73304c2-AVS.m3u8?packagedStreaming=true",
+          "type": "hls",
+          "source": "Microsoft",
+          "dash_url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/82dd46c9-ad25-4e8d-afd2-7c49b73304c2-AVS.mpd",
+          "thumbnail_url": "https://store-images.s-microsoft.com/image/apps.25359.14079022428011502.79a35f2a-162b-4a13-b351-516693fedc5c.0d5d7a21-fb53-47d1-b41f-7eae435be509"
+        }
+      ],
+      "microsoft_trailers_raw": [
+        {
+          "ClosedCaptionsURL": null,
+          "FormatURL": {
+            "Smooth": null,
+            "Dash": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/14079022428011502/b03673ab-8997-41cc-91a9-27e9ae150f02/manifest.mpd",
+            "Hls": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/14079022428011502/b03673ab-8997-41cc-91a9-27e9ae150f02/manifest.m3u8"
+          },
+          "PreviewImageURL": "https://store-images.s-microsoft.com/image/apps.11271.14079022428011502.12baf389-f26f-465b-b0c0-642a199a8c68.74edb861-1da1-4189-b3fb-b06b49ff5465",
+          "Caption": "STRANGER THAN HEAVEN | Cast & Story Reveal Trailer"
+        },
+        {
+          "ClosedCaptionsURL": null,
+          "FormatURL": {
+            "Smooth": null,
+            "Dash": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/8bccbc7d-ef68-413b-9f93-b28e7c791b68-AVS.mpd",
+            "Hls": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/8bccbc7d-ef68-413b-9f93-b28e7c791b68-AVS.m3u8?packagedStreaming=true"
+          },
+          "PreviewImageURL": "https://store-images.s-microsoft.com/image/apps.23411.14079022428011502.84eab6b9-ee88-4be4-970f-f7a84b8cca23.e9c0313c-8807-4b28-a543-9caab9dfd0d8",
+          "Caption": "STRANGER THAN HEAVEN | Tupac & Cast Reveal Trailer"
+        },
+        {
+          "ClosedCaptionsURL": null,
+          "FormatURL": {
+            "Smooth": null,
+            "Dash": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/82dd46c9-ad25-4e8d-afd2-7c49b73304c2-AVS.mpd",
+            "Hls": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/82dd46c9-ad25-4e8d-afd2-7c49b73304c2-AVS.m3u8?packagedStreaming=true"
+          },
+          "PreviewImageURL": "https://store-images.s-microsoft.com/image/apps.25359.14079022428011502.79a35f2a-162b-4a13-b351-516693fedc5c.0d5d7a21-fb53-47d1-b41f-7eae435be509",
+          "Caption": "STRANGER THAN HEAVEN | Teaser Trailer"
+        }
+      ],
+      "trailer_url": null,
+      "gameplay_url": null,
+      "approximate_size_bytes": 52642910208,
+      "content_rating": {
+        "LongName": "MATURE 17+",
+        "Description": "For ages 17 and up",
+        "Age": 17,
+        "LogoUrl": "https://store-images.microsoft.com/image/global.53975.image.32437939-2f27-4e79-8431-5f5866f32908.3dc74b18-4153-423c-b367-bdcfd34ac658",
+        "RatingSystemUrl": "https://www.esrb.org/ratings-guide/",
+        "RatingSystem": "ESRB",
+        "LocalizedDescriptors": [
+          "Intense Violence",
+          "Blood and Gore",
+          "Suggestive Themes",
+          "Use of Drugs",
+          "Strong Language"
+        ],
+        "LocalizedDisclaimers": [],
+        "LocalizedInteractiveElements": [
+          "In-Game Purchases"
+        ]
+      },
+      "content_rating_system": "ESRB",
+      "content_rating_value": "MATURE 17+",
+      "content_rating_age": 17,
+      "microsoft_product_type": "Game",
       "genres": [
         "Action & adventure"
       ],
@@ -502,10 +1221,36 @@
       "name": "The Expanse: Osiris Reborn",
       "plan_added_dates": {},
       "leaving_dates": {},
+      "release_date": null,
+      "year": null,
       "description": "The Expanse: Osiris Reborn is a third-person Action RPG set in The Expanse universe. You’re no hero — just a merc caught in the wrong place at the wrong time. Now it is time to gather a crew and find your own path through the web of lies to leave your mark on the solar system.",
       "developer": "Owlcat Games",
       "publisher": "Owlcat Games",
       "cover_url": "https://store-images.s-microsoft.com/image/apps.41970.13827430416006392.813bce4e-b06b-449d-a04f-c4033a066b63.4db1458b-ee6a-4d86-818c-04314947c55c",
+      "image_hero_url": "https://store-images.s-microsoft.com/image/apps.5606.13827430416006392.813bce4e-b06b-449d-a04f-c4033a066b63.849bc309-c934-40ea-9deb-36dd05ef343c",
+      "image_titled_hero_url": "https://store-images.s-microsoft.com/image/apps.19707.13827430416006392.813bce4e-b06b-449d-a04f-c4033a066b63.50e85edb-704c-4ded-9aee-dfc18453a92a",
+      "images": [
+        {
+          "kind": "poster",
+          "url": "https://store-images.s-microsoft.com/image/apps.41970.13827430416006392.813bce4e-b06b-449d-a04f-c4033a066b63.4db1458b-ee6a-4d86-818c-04314947c55c",
+          "source": "Microsoft"
+        },
+        {
+          "kind": "tile",
+          "url": "https://store-images.s-microsoft.com/image/apps.24599.13827430416006392.813bce4e-b06b-449d-a04f-c4033a066b63.392b1ea4-e731-4ea3-b937-9236bf389b34",
+          "source": "Microsoft"
+        },
+        {
+          "kind": "hero",
+          "url": "https://store-images.s-microsoft.com/image/apps.5606.13827430416006392.813bce4e-b06b-449d-a04f-c4033a066b63.849bc309-c934-40ea-9deb-36dd05ef343c",
+          "source": "Microsoft"
+        },
+        {
+          "kind": "titled_hero",
+          "url": "https://store-images.s-microsoft.com/image/apps.19707.13827430416006392.813bce4e-b06b-449d-a04f-c4033a066b63.50e85edb-704c-4ded-9aee-dfc18453a92a",
+          "source": "Microsoft"
+        }
+      ],
       "screenshot_urls": [
         "https://store-images.s-microsoft.com/image/apps.22477.13827430416006392.c3a41aaa-2b19-4b2d-8d02-26986326e093.dbc5fe73-e7de-412d-9512-e2fb823e6df6",
         "https://store-images.s-microsoft.com/image/apps.36175.13827430416006392.c3a41aaa-2b19-4b2d-8d02-26986326e093.9dff1d44-9e4f-4be6-91f2-9ccfb6cd65cd",
@@ -523,6 +1268,71 @@
         "https://store-images.s-microsoft.com/image/apps.60490.13827430416006392.c3a41aaa-2b19-4b2d-8d02-26986326e093.d8fc3c80-807f-486b-888e-0c15a3725fc3",
         "https://store-images.s-microsoft.com/image/apps.5025.13827430416006392.c3a41aaa-2b19-4b2d-8d02-26986326e093.7c413174-2aa1-4341-8ea2-569e87dbe438"
       ],
+      "trailers": [
+        {
+          "title": "Trailer",
+          "url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/6a124557-c2a6-4475-86a6-3d0fe58d3683-AVS.m3u8?packagedStreaming=true",
+          "type": "hls",
+          "source": "Microsoft",
+          "dash_url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/6a124557-c2a6-4475-86a6-3d0fe58d3683-AVS.mpd",
+          "thumbnail_url": "https://store-images.s-microsoft.com/image/apps.61812.13827430416006392.813bce4e-b06b-449d-a04f-c4033a066b63.0dfe0797-0fa1-424d-a217-d3d11a58bade"
+        },
+        {
+          "title": "Gameplay",
+          "url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/8cb4f771-cdc7-43f0-afda-67ce06b6dff2-AVS.m3u8?packagedStreaming=true",
+          "type": "hls",
+          "source": "Microsoft",
+          "dash_url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/8cb4f771-cdc7-43f0-afda-67ce06b6dff2-AVS.mpd",
+          "thumbnail_url": "https://store-images.s-microsoft.com/image/apps.59597.13827430416006392.c3a41aaa-2b19-4b2d-8d02-26986326e093.5796318a-5e40-49bd-80ca-66756f933675"
+        }
+      ],
+      "microsoft_trailers_raw": [
+        {
+          "ClosedCaptionsURL": null,
+          "FormatURL": {
+            "Smooth": null,
+            "Dash": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/6a124557-c2a6-4475-86a6-3d0fe58d3683-AVS.mpd",
+            "Hls": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/6a124557-c2a6-4475-86a6-3d0fe58d3683-AVS.m3u8?packagedStreaming=true"
+          },
+          "PreviewImageURL": "https://store-images.s-microsoft.com/image/apps.61812.13827430416006392.813bce4e-b06b-449d-a04f-c4033a066b63.0dfe0797-0fa1-424d-a217-d3d11a58bade",
+          "Caption": "Trailer"
+        },
+        {
+          "ClosedCaptionsURL": null,
+          "FormatURL": {
+            "Smooth": null,
+            "Dash": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/8cb4f771-cdc7-43f0-afda-67ce06b6dff2-AVS.mpd",
+            "Hls": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/8cb4f771-cdc7-43f0-afda-67ce06b6dff2-AVS.m3u8?packagedStreaming=true"
+          },
+          "PreviewImageURL": "https://store-images.s-microsoft.com/image/apps.59597.13827430416006392.c3a41aaa-2b19-4b2d-8d02-26986326e093.5796318a-5e40-49bd-80ca-66756f933675",
+          "Caption": "Gameplay"
+        }
+      ],
+      "trailer_url": null,
+      "gameplay_url": null,
+      "approximate_size_bytes": null,
+      "content_rating": {
+        "LongName": "MATURE 17+",
+        "Description": "For ages 17 and up",
+        "Age": 17,
+        "LogoUrl": "https://store-images.microsoft.com/image/global.53975.image.32437939-2f27-4e79-8431-5f5866f32908.3dc74b18-4153-423c-b367-bdcfd34ac658",
+        "RatingSystemUrl": "https://www.esrb.org/ratings-guide/",
+        "RatingSystem": "ESRB",
+        "LocalizedDescriptors": [
+          "Violence",
+          "Blood",
+          "Sexual Content",
+          "Nudity",
+          "Use of Drugs",
+          "Strong Language"
+        ],
+        "LocalizedDisclaimers": [],
+        "LocalizedInteractiveElements": []
+      },
+      "content_rating_system": "ESRB",
+      "content_rating_value": "MATURE 17+",
+      "content_rating_age": 17,
+      "microsoft_product_type": "Game",
       "genres": [
         "Action & adventure",
         "Shooter",
@@ -567,6 +1377,30 @@
       "developer": "Gaming Minds Studios",
       "publisher": "Kalypso Media",
       "cover_url": "https://store-images.s-microsoft.com/image/apps.48110.14455119713035941.84e0350f-81fd-4391-bcff-5b99fe504c0c.949dd08d-c35f-435a-9d49-e6ffb9dc015a",
+      "image_hero_url": "https://store-images.s-microsoft.com/image/apps.56898.14455119713035941.84e0350f-81fd-4391-bcff-5b99fe504c0c.e6e1ddfa-7b93-40be-9681-5a4ea47f29a6",
+      "image_titled_hero_url": "https://store-images.s-microsoft.com/image/apps.13121.14455119713035941.84e0350f-81fd-4391-bcff-5b99fe504c0c.8551d508-5df3-4390-8588-4a6f8f8308fa",
+      "images": [
+        {
+          "kind": "poster",
+          "url": "https://store-images.s-microsoft.com/image/apps.48110.14455119713035941.84e0350f-81fd-4391-bcff-5b99fe504c0c.949dd08d-c35f-435a-9d49-e6ffb9dc015a",
+          "source": "Microsoft"
+        },
+        {
+          "kind": "tile",
+          "url": "https://store-images.s-microsoft.com/image/apps.5707.14455119713035941.84e0350f-81fd-4391-bcff-5b99fe504c0c.e66f9dd6-0907-492a-9861-23f7ad21567b",
+          "source": "Microsoft"
+        },
+        {
+          "kind": "hero",
+          "url": "https://store-images.s-microsoft.com/image/apps.56898.14455119713035941.84e0350f-81fd-4391-bcff-5b99fe504c0c.e6e1ddfa-7b93-40be-9681-5a4ea47f29a6",
+          "source": "Microsoft"
+        },
+        {
+          "kind": "titled_hero",
+          "url": "https://store-images.s-microsoft.com/image/apps.13121.14455119713035941.84e0350f-81fd-4391-bcff-5b99fe504c0c.8551d508-5df3-4390-8588-4a6f8f8308fa",
+          "source": "Microsoft"
+        }
+      ],
       "screenshot_urls": [
         "https://store-images.s-microsoft.com/image/apps.55216.14455119713035941.3e200651-7b81-4a03-b4d3-527f1c357b94.9380aed9-1888-4edd-a8bd-6074d215dc77",
         "https://store-images.s-microsoft.com/image/apps.52734.14455119713035941.3e200651-7b81-4a03-b4d3-527f1c357b94.9967bc42-e157-4107-a19c-3f38a6bba8a9",
@@ -585,6 +1419,108 @@
         "https://store-images.s-microsoft.com/image/apps.10155.14392770344682799.7d1f6bdb-501e-48cc-b073-d5de5ad8a87e.ebf89718-4f12-4513-8be1-54663951718e",
         "https://store-images.s-microsoft.com/image/apps.32746.14392770344682799.7d1f6bdb-501e-48cc-b073-d5de5ad8a87e.4a75463d-96d7-48e3-8967-aa49faf5cfc7"
       ],
+      "trailers": [
+        {
+          "title": "Tropico 7 - Gameplay Trailer",
+          "url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/14455119713035941/88f4fd53-2cef-4355-9927-07d1f3afb3be/manifest.m3u8",
+          "type": "hls",
+          "source": "Microsoft",
+          "dash_url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/14455119713035941/88f4fd53-2cef-4355-9927-07d1f3afb3be/manifest.mpd",
+          "thumbnail_url": "https://store-images.s-microsoft.com/image/apps.13121.14455119713035941.84e0350f-81fd-4391-bcff-5b99fe504c0c.8551d508-5df3-4390-8588-4a6f8f8308fa"
+        },
+        {
+          "title": "Tropico 7 - Story Trailer",
+          "url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/14455119713035941/ba77709c-99fa-4806-8a1d-c47193b475d6/manifest.m3u8",
+          "type": "hls",
+          "source": "Microsoft",
+          "dash_url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/14455119713035941/ba77709c-99fa-4806-8a1d-c47193b475d6/manifest.mpd",
+          "thumbnail_url": "https://store-images.s-microsoft.com/image/apps.13121.14455119713035941.84e0350f-81fd-4391-bcff-5b99fe504c0c.8551d508-5df3-4390-8588-4a6f8f8308fa"
+        },
+        {
+          "title": "Tropico 7 - Gameplay Trailer",
+          "url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/14392770344682799/ac445f58-0e41-4ad3-99d0-940ead0502d4/manifest.m3u8",
+          "type": "hls",
+          "source": "Microsoft",
+          "dash_url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/14392770344682799/ac445f58-0e41-4ad3-99d0-940ead0502d4/manifest.mpd",
+          "thumbnail_url": "https://store-images.s-microsoft.com/image/apps.13121.14392770344682799.8aedc749-f22e-458a-bd6f-90d2c31120f1.5a7bf23e-ae91-4bf1-b433-81dadce7a015"
+        },
+        {
+          "title": "Tropico 7 - Story Trailer",
+          "url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/14392770344682799/837503fa-45e5-44ea-a6b5-8850ad70766e/manifest.m3u8",
+          "type": "hls",
+          "source": "Microsoft",
+          "dash_url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/14392770344682799/837503fa-45e5-44ea-a6b5-8850ad70766e/manifest.mpd",
+          "thumbnail_url": "https://store-images.s-microsoft.com/image/apps.13121.14392770344682799.8aedc749-f22e-458a-bd6f-90d2c31120f1.5a7bf23e-ae91-4bf1-b433-81dadce7a015"
+        }
+      ],
+      "microsoft_trailers_raw": [
+        {
+          "ClosedCaptionsURL": null,
+          "FormatURL": {
+            "Smooth": null,
+            "Dash": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/14455119713035941/88f4fd53-2cef-4355-9927-07d1f3afb3be/manifest.mpd",
+            "Hls": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/14455119713035941/88f4fd53-2cef-4355-9927-07d1f3afb3be/manifest.m3u8"
+          },
+          "PreviewImageURL": "https://store-images.s-microsoft.com/image/apps.13121.14455119713035941.84e0350f-81fd-4391-bcff-5b99fe504c0c.8551d508-5df3-4390-8588-4a6f8f8308fa",
+          "Caption": "Tropico 7 - Gameplay Trailer"
+        },
+        {
+          "ClosedCaptionsURL": null,
+          "FormatURL": {
+            "Smooth": null,
+            "Dash": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/14455119713035941/ba77709c-99fa-4806-8a1d-c47193b475d6/manifest.mpd",
+            "Hls": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/14455119713035941/ba77709c-99fa-4806-8a1d-c47193b475d6/manifest.m3u8"
+          },
+          "PreviewImageURL": "https://store-images.s-microsoft.com/image/apps.13121.14455119713035941.84e0350f-81fd-4391-bcff-5b99fe504c0c.8551d508-5df3-4390-8588-4a6f8f8308fa",
+          "Caption": "Tropico 7 - Story Trailer"
+        },
+        {
+          "ClosedCaptionsURL": null,
+          "FormatURL": {
+            "Smooth": null,
+            "Dash": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/14392770344682799/ac445f58-0e41-4ad3-99d0-940ead0502d4/manifest.mpd",
+            "Hls": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/14392770344682799/ac445f58-0e41-4ad3-99d0-940ead0502d4/manifest.m3u8"
+          },
+          "PreviewImageURL": "https://store-images.s-microsoft.com/image/apps.13121.14392770344682799.8aedc749-f22e-458a-bd6f-90d2c31120f1.5a7bf23e-ae91-4bf1-b433-81dadce7a015",
+          "Caption": "Tropico 7 - Gameplay Trailer"
+        },
+        {
+          "ClosedCaptionsURL": null,
+          "FormatURL": {
+            "Smooth": null,
+            "Dash": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/14392770344682799/837503fa-45e5-44ea-a6b5-8850ad70766e/manifest.mpd",
+            "Hls": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/14392770344682799/837503fa-45e5-44ea-a6b5-8850ad70766e/manifest.m3u8"
+          },
+          "PreviewImageURL": "https://store-images.s-microsoft.com/image/apps.13121.14392770344682799.8aedc749-f22e-458a-bd6f-90d2c31120f1.5a7bf23e-ae91-4bf1-b433-81dadce7a015",
+          "Caption": "Tropico 7 - Story Trailer"
+        }
+      ],
+      "trailer_url": null,
+      "gameplay_url": null,
+      "approximate_size_bytes": 12342329344,
+      "content_rating": {
+        "LongName": "TEEN",
+        "Description": "For ages 13 and up",
+        "Age": 13,
+        "LogoUrl": "https://store-images.microsoft.com/image/global.17268.image.4cc004ee-a56d-4f11-ae99-67a89379b743.13d51d69-d3ba-4760-8fdf-f996abafa50a",
+        "RatingSystemUrl": "https://www.esrb.org/ratings-guide/",
+        "RatingSystem": "ESRB",
+        "LocalizedDescriptors": [
+          "Mild Violence",
+          "Mild Suggestive Themes",
+          "Drug Reference",
+          "Language"
+        ],
+        "LocalizedDisclaimers": [],
+        "LocalizedInteractiveElements": [
+          "In-Game Purchases",
+          "Users Interact"
+        ]
+      },
+      "content_rating_system": "ESRB",
+      "content_rating_value": "TEEN",
+      "content_rating_age": 13,
+      "microsoft_product_type": "Game",
       "genres": [
         "Simulation",
         "Strategy",
@@ -628,10 +1564,36 @@
         "ultimate": "Jan 28, 2027"
       },
       "leaving_dates": {},
+      "release_date": null,
+      "year": null,
       "description": "A spellbinding witch life-sim for up to 4 players!",
       "developer": "Chucklefish, Robotality",
       "publisher": "Chucklefish",
       "cover_url": "https://store-images.s-microsoft.com/image/apps.42134.14576195458012072.94076868-8c06-4dc3-8ba8-3fa8de681ca5.b86f129e-fb8e-4c58-8c94-376e4461ad39",
+      "image_hero_url": "https://store-images.s-microsoft.com/image/apps.5120.14576195458012072.b85778c5-f1b5-40e0-b145-97031a538f8b.00bde7e6-01ad-40a9-935a-ce3ef6d86d94",
+      "image_titled_hero_url": "https://store-images.s-microsoft.com/image/apps.60503.14576195458012072.94076868-8c06-4dc3-8ba8-3fa8de681ca5.606a8e46-b4c7-4d5f-964f-f1b503fe4acb",
+      "images": [
+        {
+          "kind": "poster",
+          "url": "https://store-images.s-microsoft.com/image/apps.42134.14576195458012072.94076868-8c06-4dc3-8ba8-3fa8de681ca5.b86f129e-fb8e-4c58-8c94-376e4461ad39",
+          "source": "Microsoft"
+        },
+        {
+          "kind": "tile",
+          "url": "https://store-images.s-microsoft.com/image/apps.45878.14576195458012072.94076868-8c06-4dc3-8ba8-3fa8de681ca5.a99ddf79-9587-48d3-b06d-71ded7515b16",
+          "source": "Microsoft"
+        },
+        {
+          "kind": "hero",
+          "url": "https://store-images.s-microsoft.com/image/apps.5120.14576195458012072.b85778c5-f1b5-40e0-b145-97031a538f8b.00bde7e6-01ad-40a9-935a-ce3ef6d86d94",
+          "source": "Microsoft"
+        },
+        {
+          "kind": "titled_hero",
+          "url": "https://store-images.s-microsoft.com/image/apps.60503.14576195458012072.94076868-8c06-4dc3-8ba8-3fa8de681ca5.606a8e46-b4c7-4d5f-964f-f1b503fe4acb",
+          "source": "Microsoft"
+        }
+      ],
       "screenshot_urls": [
         "https://store-images.s-microsoft.com/image/apps.47823.14576195458012072.94076868-8c06-4dc3-8ba8-3fa8de681ca5.1db69732-cd57-49fb-9375-f82c3d4dbf8a",
         "https://store-images.s-microsoft.com/image/apps.3913.14576195458012072.94076868-8c06-4dc3-8ba8-3fa8de681ca5.6d6a4b5c-0bc0-423b-9175-232e99cf4e71",
@@ -644,15 +1606,75 @@
         "https://store-images.s-microsoft.com/image/apps.24687.14576195458012072.94076868-8c06-4dc3-8ba8-3fa8de681ca5.23f36e75-2057-4327-962b-95f9f34c09b5",
         "https://store-images.s-microsoft.com/image/apps.45711.14576195458012072.94076868-8c06-4dc3-8ba8-3fa8de681ca5.b1d6201a-9ff5-4d93-9be3-ecaf720c811c"
       ],
+      "trailers": [
+        {
+          "title": "Witchbrook - First Look Trailer",
+          "url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/2f710087-4998-4727-bf84-5155cafc1891-AVS.m3u8?packagedStreaming=true",
+          "type": "hls",
+          "source": "Microsoft",
+          "dash_url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/2f710087-4998-4727-bf84-5155cafc1891-AVS.mpd",
+          "thumbnail_url": "https://store-images.s-microsoft.com/image/apps.53520.14576195458012072.e78cc198-ae6e-488d-9acd-312b5327dc63.4902c725-4fbf-4f78-827d-f738cc7d072e"
+        },
+        {
+          "title": "Witchbrook Release Date Trailer",
+          "url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/14576195458012072/6ed4aeba-6669-4476-9404-fd1d599ba75a/manifest.m3u8",
+          "type": "hls",
+          "source": "Microsoft",
+          "dash_url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/14576195458012072/6ed4aeba-6669-4476-9404-fd1d599ba75a/manifest.mpd",
+          "thumbnail_url": "https://store-images.s-microsoft.com/image/apps.32141.14576195458012072.94076868-8c06-4dc3-8ba8-3fa8de681ca5.1642b89f-0e42-4a97-a4c8-f158d7d95eda"
+        }
+      ],
+      "microsoft_trailers_raw": [
+        {
+          "ClosedCaptionsURL": null,
+          "FormatURL": {
+            "Smooth": null,
+            "Dash": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/2f710087-4998-4727-bf84-5155cafc1891-AVS.mpd",
+            "Hls": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/2f710087-4998-4727-bf84-5155cafc1891-AVS.m3u8?packagedStreaming=true"
+          },
+          "PreviewImageURL": "https://store-images.s-microsoft.com/image/apps.53520.14576195458012072.e78cc198-ae6e-488d-9acd-312b5327dc63.4902c725-4fbf-4f78-827d-f738cc7d072e",
+          "Caption": "Witchbrook - First Look Trailer"
+        },
+        {
+          "ClosedCaptionsURL": null,
+          "FormatURL": {
+            "Smooth": null,
+            "Dash": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/14576195458012072/6ed4aeba-6669-4476-9404-fd1d599ba75a/manifest.mpd",
+            "Hls": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/14576195458012072/6ed4aeba-6669-4476-9404-fd1d599ba75a/manifest.m3u8"
+          },
+          "PreviewImageURL": "https://store-images.s-microsoft.com/image/apps.32141.14576195458012072.94076868-8c06-4dc3-8ba8-3fa8de681ca5.1642b89f-0e42-4a97-a4c8-f158d7d95eda",
+          "Caption": "Witchbrook Release Date Trailer "
+        }
+      ],
+      "trailer_url": null,
+      "gameplay_url": null,
+      "approximate_size_bytes": null,
+      "content_rating": {
+        "LongName": "TEEN",
+        "Description": "For ages 13 and up",
+        "Age": 13,
+        "LogoUrl": "https://store-images.microsoft.com/image/global.17268.image.4cc004ee-a56d-4f11-ae99-67a89379b743.13d51d69-d3ba-4760-8fdf-f996abafa50a",
+        "RatingSystemUrl": "https://www.esrb.org/ratings-guide/",
+        "RatingSystem": "ESRB",
+        "LocalizedDescriptors": [
+          "Suggestive Themes"
+        ],
+        "LocalizedDisclaimers": [],
+        "LocalizedInteractiveElements": []
+      },
+      "content_rating_system": "ESRB",
+      "content_rating_value": "TEEN",
+      "content_rating_age": 13,
+      "microsoft_product_type": "Game",
       "genres": [
         "Role playing",
         "Action & adventure",
         "Simulation"
       ],
       "platforms": [
-        "PC (Microsoft Windows)",
         "Xbox One",
         "Xbox Series X|S",
+        "PC (Microsoft Windows)",
         "Handheld"
       ],
       "plan_added_date_sources": {
@@ -694,6 +1716,30 @@
       "developer": "KOEI TECMO GAMES",
       "publisher": "KOEI TECMO AMERICA",
       "cover_url": "https://store-images.s-microsoft.com/image/apps.3813.13586768751060045.255cd006-08dd-4023-8f63-fc87388fffb6.b911ec67-74c7-47f8-8cec-ddbaa2f0f531",
+      "image_hero_url": "https://store-images.s-microsoft.com/image/apps.3443.13586768751060045.255cd006-08dd-4023-8f63-fc87388fffb6.90765646-4db2-47ea-9c44-7229925214d6",
+      "image_titled_hero_url": "https://store-images.s-microsoft.com/image/apps.43891.13586768751060045.255cd006-08dd-4023-8f63-fc87388fffb6.13b995e9-8156-4008-9095-b0667b1d040f",
+      "images": [
+        {
+          "kind": "poster",
+          "url": "https://store-images.s-microsoft.com/image/apps.3813.13586768751060045.255cd006-08dd-4023-8f63-fc87388fffb6.b911ec67-74c7-47f8-8cec-ddbaa2f0f531",
+          "source": "Microsoft"
+        },
+        {
+          "kind": "tile",
+          "url": "https://store-images.s-microsoft.com/image/apps.14074.13586768751060045.255cd006-08dd-4023-8f63-fc87388fffb6.97a76ea5-59a3-49ac-b965-18d4e19f3608",
+          "source": "Microsoft"
+        },
+        {
+          "kind": "hero",
+          "url": "https://store-images.s-microsoft.com/image/apps.3443.13586768751060045.255cd006-08dd-4023-8f63-fc87388fffb6.90765646-4db2-47ea-9c44-7229925214d6",
+          "source": "Microsoft"
+        },
+        {
+          "kind": "titled_hero",
+          "url": "https://store-images.s-microsoft.com/image/apps.43891.13586768751060045.255cd006-08dd-4023-8f63-fc87388fffb6.13b995e9-8156-4008-9095-b0667b1d040f",
+          "source": "Microsoft"
+        }
+      ],
       "screenshot_urls": [
         "https://store-images.s-microsoft.com/image/apps.31622.13669779461150889.312a0566-3362-4b6e-baff-d7498fc314ca.56bd20ac-2e36-42cd-ae7b-af8010649bf1",
         "https://store-images.s-microsoft.com/image/apps.39273.13669779461150889.312a0566-3362-4b6e-baff-d7498fc314ca.7141bf13-88d6-4216-922c-83f546d99af4",
@@ -703,6 +1749,70 @@
         "https://store-images.s-microsoft.com/image/apps.9716.13669779461150889.312a0566-3362-4b6e-baff-d7498fc314ca.4d7269c8-e2ee-4d25-99b9-0bed65dd8597",
         "https://store-images.s-microsoft.com/image/apps.18696.13669779461150889.312a0566-3362-4b6e-baff-d7498fc314ca.91c7aa3c-7175-440a-9ee3-000cbfcbd512"
       ],
+      "trailers": [
+        {
+          "title": "Wo Long 2: Wings of Ember - Announcement Trailer",
+          "url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/bd0e7f9b-119e-4d77-b5a7-a9f1318d0402-AVS.m3u8?packagedStreaming=true",
+          "type": "hls",
+          "source": "Microsoft",
+          "dash_url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/bd0e7f9b-119e-4d77-b5a7-a9f1318d0402-AVS.mpd",
+          "thumbnail_url": "https://store-images.s-microsoft.com/image/apps.55532.13586768751060045.59b53a42-487d-46fa-9a75-05c79afc9f2d.d5417738-e809-4e7d-8b2c-bf20a07e7e77"
+        },
+        {
+          "title": "Wo Long 2: Wings of Ember - Release Date Trailer",
+          "url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/13586768751060045/702eaed3-44bb-4c93-ad00-ad54399a2c40/manifest.m3u8",
+          "type": "hls",
+          "source": "Microsoft",
+          "dash_url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/13586768751060045/702eaed3-44bb-4c93-ad00-ad54399a2c40/manifest.mpd",
+          "thumbnail_url": "https://store-images.s-microsoft.com/image/apps.14797.13669779461150889.f764b163-6333-40a2-a5a1-3e8b18f409c2.83a22106-d39c-4c66-97b6-7ec7d76dfe80"
+        }
+      ],
+      "microsoft_trailers_raw": [
+        {
+          "ClosedCaptionsURL": null,
+          "FormatURL": {
+            "Smooth": null,
+            "Dash": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/bd0e7f9b-119e-4d77-b5a7-a9f1318d0402-AVS.mpd",
+            "Hls": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/bd0e7f9b-119e-4d77-b5a7-a9f1318d0402-AVS.m3u8?packagedStreaming=true"
+          },
+          "PreviewImageURL": "https://store-images.s-microsoft.com/image/apps.55532.13586768751060045.59b53a42-487d-46fa-9a75-05c79afc9f2d.d5417738-e809-4e7d-8b2c-bf20a07e7e77",
+          "Caption": "Wo Long 2: Wings of Ember - Announcement Trailer"
+        },
+        {
+          "ClosedCaptionsURL": null,
+          "FormatURL": {
+            "Smooth": null,
+            "Dash": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/13586768751060045/702eaed3-44bb-4c93-ad00-ad54399a2c40/manifest.mpd",
+            "Hls": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/13586768751060045/702eaed3-44bb-4c93-ad00-ad54399a2c40/manifest.m3u8"
+          },
+          "PreviewImageURL": "https://store-images.s-microsoft.com/image/apps.14797.13669779461150889.f764b163-6333-40a2-a5a1-3e8b18f409c2.83a22106-d39c-4c66-97b6-7ec7d76dfe80",
+          "Caption": "Wo Long 2: Wings of Ember - Release Date Trailer"
+        }
+      ],
+      "trailer_url": null,
+      "gameplay_url": null,
+      "approximate_size_bytes": 356589568,
+      "content_rating": {
+        "LongName": "MATURE 17+",
+        "Description": "For ages 17 and up",
+        "Age": 17,
+        "LogoUrl": "https://store-images.microsoft.com/image/global.53975.image.32437939-2f27-4e79-8431-5f5866f32908.3dc74b18-4153-423c-b367-bdcfd34ac658",
+        "RatingSystemUrl": "https://www.esrb.org/ratings-guide/",
+        "RatingSystem": "ESRB",
+        "LocalizedDescriptors": [
+          "Violence",
+          "Blood"
+        ],
+        "LocalizedDisclaimers": [],
+        "LocalizedInteractiveElements": [
+          "In-Game Purchases",
+          "Users Interact"
+        ]
+      },
+      "content_rating_system": "ESRB",
+      "content_rating_value": "MATURE 17+",
+      "content_rating_age": 17,
+      "microsoft_product_type": "Game",
       "genres": [
         "Action & adventure",
         "Role playing",
@@ -738,6 +1848,6 @@
   ],
   "local_classification": {
     "excluded_dlc_count": 0,
-    "source": "Subli.one local DLC registry"
+    "source": "Microsoft active Durable product IDs"
   }
 }

@@ -1,0 +1,911 @@
+{
+  "source": "Microsoft Xbox Game Pass public catalog",
+  "updated_at": "2026-12-25T17:47:05.244280+00:00",
+  "count": 8,
+  "games": [
+    {
+      "product_id": "9MSVGC96BBHP",
+      "source_product_ids": [
+        "9MSVGC96BBHP"
+      ],
+      "name": "Prey®: Mooncrash (Add-On)",
+      "url": "https://www.xbox.com/en-US/games/store/prey-mooncrash-add-on/9MSVGC96BBHP",
+      "plans": [
+        "pc",
+        "premium",
+        "ultimate"
+      ],
+      "new_plans": [],
+      "leaving_plans": [],
+      "new_plan_order": {},
+      "leaving_plan_order": {},
+      "plan_added_dates": {
+        "pc": "Dec 1, 2026",
+        "premium": "Dec 1, 2026",
+        "ultimate": "Dec 1, 2026"
+      },
+      "leaving_dates": {},
+      "release_date": "August 3rd, 2023",
+      "year": 2023,
+      "description": "Fight overwhelming odds to escape a secret TranStar moon base where the enemies you encounter, the hazards you face, the goals you complete, and the loot you collect are different each time you play. With changing environments as dangerous as they are dynamic, the Mooncrash campaign for Prey will offer a fun, infinitely replayable challenge to test even the most skilled players. Requires the Prey full game.",
+      "developer": "Arkane Studios",
+      "publisher": "Bethesda Softworks",
+      "cover_url": "https://store-images.s-microsoft.com/image/apps.57782.63767185039999944.b6dc0b4f-adad-40d8-acee-1b89ad960d0a.252c2f78-e749-46b8-b21f-0c648bcd406a",
+      "image_hero_url": "https://store-images.s-microsoft.com/image/apps.33918.63767185039999944.b6dc0b4f-adad-40d8-acee-1b89ad960d0a.4be663e7-9ec3-4efe-8269-3c82da608cc9",
+      "image_titled_hero_url": null,
+      "images": [
+        {
+          "kind": "poster",
+          "url": "https://store-images.s-microsoft.com/image/apps.57782.63767185039999944.b6dc0b4f-adad-40d8-acee-1b89ad960d0a.252c2f78-e749-46b8-b21f-0c648bcd406a",
+          "source": "Microsoft"
+        },
+        {
+          "kind": "tile",
+          "url": "https://store-images.s-microsoft.com/image/apps.16187.63767185039999944.b6dc0b4f-adad-40d8-acee-1b89ad960d0a.a3e45cd7-0a30-477e-ba70-5f5eb20ce627",
+          "source": "Microsoft"
+        },
+        {
+          "kind": "hero",
+          "url": "https://store-images.s-microsoft.com/image/apps.33918.63767185039999944.b6dc0b4f-adad-40d8-acee-1b89ad960d0a.4be663e7-9ec3-4efe-8269-3c82da608cc9",
+          "source": "Microsoft"
+        }
+      ],
+      "screenshot_urls": [],
+      "trailers": [],
+      "microsoft_trailers_raw": [],
+      "trailer_url": null,
+      "gameplay_url": null,
+      "approximate_size_bytes": null,
+      "content_rating": {
+        "LongName": "MATURE 17+",
+        "Description": "For ages 17 and up",
+        "Age": 17,
+        "LogoUrl": "https://store-images.microsoft.com/image/global.53975.image.32437939-2f27-4e79-8431-5f5866f32908.3dc74b18-4153-423c-b367-bdcfd34ac658",
+        "RatingSystemUrl": "https://www.esrb.org/ratings-guide/",
+        "RatingSystem": "ESRB",
+        "LocalizedDescriptors": [
+          "Use of Alcohol",
+          "Blood",
+          "Violence",
+          "Language"
+        ],
+        "LocalizedDisclaimers": [],
+        "LocalizedInteractiveElements": []
+      },
+      "content_rating_system": "ESRB",
+      "content_rating_value": "MATURE 17+",
+      "content_rating_age": 17,
+      "microsoft_product_type": "Durable",
+      "genres": [
+        "Action & adventure"
+      ],
+      "platforms": [
+        "PC (Microsoft Windows)"
+      ],
+      "plan_added_date_sources": {
+        "pc": "Microsoft PassMetadataByPassProductId",
+        "premium": "Microsoft PassMetadataByPassProductId",
+        "ultimate": "Microsoft PassMetadataByPassProductId"
+      },
+      "plan_added_date_precision": {
+        "pc": "day",
+        "premium": "day",
+        "ultimate": "day"
+      },
+      "plan_added_date_platforms": {},
+      "game_modes": [],
+      "game_style": [],
+      "essential": false,
+      "pc_game_pass": true,
+      "premium": true,
+      "ultimate": true,
+      "ea_play": false,
+      "ubisoft_classics": false,
+      "new": false,
+      "leaving": false,
+      "entity_type": "dlc",
+      "is_dlc": true,
+      "is_game": false,
+      "base_game_product_id": null,
+      "base_game_name": null,
+      "base_game_url": null
+    },
+    {
+      "product_id": "BZMZ7NTDW331",
+      "source_product_ids": [
+        "BZMZ7NTDW331"
+      ],
+      "name": "Prey®: Mooncrash (Add-On)",
+      "url": "https://www.xbox.com/en-US/games/store/prey-mooncrash-add-on/BZMZ7NTDW331",
+      "plans": [
+        "premium",
+        "ultimate"
+      ],
+      "new_plans": [],
+      "leaving_plans": [],
+      "new_plan_order": {},
+      "leaving_plan_order": {},
+      "plan_added_dates": {
+        "premium": "Dec 1, 2026",
+        "ultimate": "Dec 1, 2026"
+      },
+      "leaving_dates": {},
+      "release_date": "June 11th, 2018",
+      "year": 2018,
+      "description": "Fight overwhelming odds to escape a secret TranStar moon base where the enemies you encounter, the hazards you face, the goals you complete, and the loot you collect are different each time you play. With changing environments as dangerous as they are dynamic, the Mooncrash campaign for Prey will offer a fun, infinitely replayable challenge to test even the most skilled players.",
+      "developer": "Arkane Studios",
+      "publisher": "Bethesda Softworks",
+      "cover_url": "https://store-images.s-microsoft.com/image/apps.57782.63767185039999944.b6dc0b4f-adad-40d8-acee-1b89ad960d0a.252c2f78-e749-46b8-b21f-0c648bcd406a",
+      "image_hero_url": "https://store-images.s-microsoft.com/image/apps.33918.63767185039999944.b6dc0b4f-adad-40d8-acee-1b89ad960d0a.4be663e7-9ec3-4efe-8269-3c82da608cc9",
+      "image_titled_hero_url": null,
+      "images": [
+        {
+          "kind": "poster",
+          "url": "https://store-images.s-microsoft.com/image/apps.57782.63767185039999944.b6dc0b4f-adad-40d8-acee-1b89ad960d0a.252c2f78-e749-46b8-b21f-0c648bcd406a",
+          "source": "Microsoft"
+        },
+        {
+          "kind": "tile",
+          "url": "https://store-images.s-microsoft.com/image/apps.16187.63767185039999944.b6dc0b4f-adad-40d8-acee-1b89ad960d0a.a3e45cd7-0a30-477e-ba70-5f5eb20ce627",
+          "source": "Microsoft"
+        },
+        {
+          "kind": "hero",
+          "url": "https://store-images.s-microsoft.com/image/apps.33918.63767185039999944.b6dc0b4f-adad-40d8-acee-1b89ad960d0a.4be663e7-9ec3-4efe-8269-3c82da608cc9",
+          "source": "Microsoft"
+        }
+      ],
+      "screenshot_urls": [],
+      "trailers": [],
+      "microsoft_trailers_raw": [],
+      "trailer_url": null,
+      "gameplay_url": null,
+      "approximate_size_bytes": 16431558656,
+      "content_rating": {
+        "LongName": "MATURE 17+",
+        "Description": "For ages 17 and up",
+        "Age": 17,
+        "LogoUrl": "https://store-images.microsoft.com/image/global.53975.image.32437939-2f27-4e79-8431-5f5866f32908.3dc74b18-4153-423c-b367-bdcfd34ac658",
+        "RatingSystemUrl": "https://www.esrb.org/ratings-guide/",
+        "RatingSystem": "ESRB",
+        "LocalizedDescriptors": [
+          "Use of Alcohol",
+          "Blood",
+          "Violence",
+          "Language"
+        ],
+        "LocalizedDisclaimers": [],
+        "LocalizedInteractiveElements": []
+      },
+      "content_rating_system": "ESRB",
+      "content_rating_value": "MATURE 17+",
+      "content_rating_age": 17,
+      "microsoft_product_type": "Durable",
+      "genres": [
+        "Action & adventure"
+      ],
+      "platforms": [
+        "Xbox One",
+        "Xbox Series X|S"
+      ],
+      "plan_added_date_sources": {
+        "premium": "Microsoft PassMetadataByPassProductId",
+        "ultimate": "Microsoft PassMetadataByPassProductId"
+      },
+      "plan_added_date_precision": {
+        "premium": "day",
+        "ultimate": "day"
+      },
+      "plan_added_date_platforms": {},
+      "game_modes": [],
+      "game_style": [],
+      "essential": false,
+      "pc_game_pass": false,
+      "premium": true,
+      "ultimate": true,
+      "ea_play": false,
+      "ubisoft_classics": false,
+      "new": false,
+      "leaving": false,
+      "entity_type": "dlc",
+      "is_dlc": true,
+      "is_game": false,
+      "base_game_product_id": null,
+      "base_game_name": null,
+      "base_game_url": null
+    },
+    {
+      "product_id": "9N77PDNB7CWZ",
+      "source_product_ids": [
+        "9N77PDNB7CWZ"
+      ],
+      "name": "Starfield: Shattered Space",
+      "url": "https://www.xbox.com/en-US/games/store/starfield-shattered-space/9N77PDNB7CWZ",
+      "plans": [
+        "pc",
+        "premium",
+        "ultimate"
+      ],
+      "new_plans": [],
+      "leaving_plans": [],
+      "new_plan_order": {},
+      "leaving_plan_order": {},
+      "plan_added_dates": {
+        "pc": "Dec 17, 2026",
+        "premium": "Dec 17, 2026",
+        "ultimate": "Dec 17, 2026"
+      },
+      "leaving_dates": {},
+      "release_date": "September 30th, 2024",
+      "year": 2024,
+      "description": "Shattered Space is a new story expansion for Starfield, Bethesda Game Studios’ epic role-playing game and first new universe in more than twenty-five years. A mysterious power stirs in the city of Dazra on House Va’Ruun’s hidden homeworld. Investigate a frightening cosmic threat, explore a new planet, and find unique weapons, spacesuits, and gear in this all-new adventure.",
+      "developer": "Bethesda Game Studios",
+      "publisher": "Bethesda Softworks",
+      "cover_url": "https://store-images.s-microsoft.com/image/apps.4818.14069770394742460.24ecbf87-d7cc-4aa3-b208-d1bb12cb1681.671f16a7-fee8-49fc-b70c-69f7bdc03feb",
+      "image_hero_url": "https://store-images.s-microsoft.com/image/apps.2362.14069770394742460.24ecbf87-d7cc-4aa3-b208-d1bb12cb1681.85fa53b6-25f9-4520-837d-82d24d3d3519",
+      "image_titled_hero_url": "https://store-images.s-microsoft.com/image/apps.45340.14069770394742460.24ecbf87-d7cc-4aa3-b208-d1bb12cb1681.3c5e1329-c2cd-423d-94b4-c40786ae41e3",
+      "images": [
+        {
+          "kind": "poster",
+          "url": "https://store-images.s-microsoft.com/image/apps.4818.14069770394742460.24ecbf87-d7cc-4aa3-b208-d1bb12cb1681.671f16a7-fee8-49fc-b70c-69f7bdc03feb",
+          "source": "Microsoft"
+        },
+        {
+          "kind": "tile",
+          "url": "https://store-images.s-microsoft.com/image/apps.58318.14069770394742460.24ecbf87-d7cc-4aa3-b208-d1bb12cb1681.05959b4e-1388-40d9-b0c4-feb0d76b0625",
+          "source": "Microsoft"
+        },
+        {
+          "kind": "hero",
+          "url": "https://store-images.s-microsoft.com/image/apps.2362.14069770394742460.24ecbf87-d7cc-4aa3-b208-d1bb12cb1681.85fa53b6-25f9-4520-837d-82d24d3d3519",
+          "source": "Microsoft"
+        },
+        {
+          "kind": "titled_hero",
+          "url": "https://store-images.s-microsoft.com/image/apps.45340.14069770394742460.24ecbf87-d7cc-4aa3-b208-d1bb12cb1681.3c5e1329-c2cd-423d-94b4-c40786ae41e3",
+          "source": "Microsoft"
+        }
+      ],
+      "screenshot_urls": [
+        "https://store-images.s-microsoft.com/image/apps.45107.14069770394742460.24ecbf87-d7cc-4aa3-b208-d1bb12cb1681.864a6fe0-2de7-4a9d-a9ec-5ac3f5cf08fb",
+        "https://store-images.s-microsoft.com/image/apps.48929.14069770394742460.24ecbf87-d7cc-4aa3-b208-d1bb12cb1681.1e198bc3-9e65-43db-8240-ae41cbbb628f",
+        "https://store-images.s-microsoft.com/image/apps.65189.14069770394742460.24ecbf87-d7cc-4aa3-b208-d1bb12cb1681.cedbd31b-7942-40b3-9b12-ec8498148397",
+        "https://store-images.s-microsoft.com/image/apps.41802.14069770394742460.90daf063-a757-4c01-a3ba-5052c89e38bb.121b22c0-50ce-4a7c-b6e5-2befe9966562",
+        "https://store-images.s-microsoft.com/image/apps.25765.14069770394742460.24ecbf87-d7cc-4aa3-b208-d1bb12cb1681.65224eda-02ff-419a-9dd4-2a4c3bd092df"
+      ],
+      "trailers": [
+        {
+          "title": "Shattered Space Official Trailer",
+          "url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/562280eb-ecb8-4933-ad7c-3e463b2eec73-AVS.m3u8?packagedStreaming=true",
+          "type": "hls",
+          "source": "Microsoft",
+          "dash_url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/562280eb-ecb8-4933-ad7c-3e463b2eec73-AVS.mpd",
+          "thumbnail_url": "https://store-images.s-microsoft.com/image/apps.27688.14069770394742460.24ecbf87-d7cc-4aa3-b208-d1bb12cb1681.5dd9a3b0-0ef9-4c78-a405-9128e937e01e"
+        },
+        {
+          "title": "Launch Trailer",
+          "url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/d5716dc6-4f69-410e-ba44-0df6f58d4a99-AVS.m3u8?packagedStreaming=true",
+          "type": "hls",
+          "source": "Microsoft",
+          "dash_url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/d5716dc6-4f69-410e-ba44-0df6f58d4a99-AVS.mpd",
+          "thumbnail_url": "https://store-images.s-microsoft.com/image/apps.22006.14069770394742460.cf990aa4-c1a0-4d7f-83ae-6376a8dcd6a9.c0c3a4ba-66dc-4665-9bba-33bf0ea6ca4c"
+        }
+      ],
+      "microsoft_trailers_raw": [
+        {
+          "ClosedCaptionsURL": null,
+          "FormatURL": {
+            "Smooth": null,
+            "Dash": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/562280eb-ecb8-4933-ad7c-3e463b2eec73-AVS.mpd",
+            "Hls": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/562280eb-ecb8-4933-ad7c-3e463b2eec73-AVS.m3u8?packagedStreaming=true"
+          },
+          "PreviewImageURL": "https://store-images.s-microsoft.com/image/apps.27688.14069770394742460.24ecbf87-d7cc-4aa3-b208-d1bb12cb1681.5dd9a3b0-0ef9-4c78-a405-9128e937e01e",
+          "Caption": "Shattered Space Official Trailer"
+        },
+        {
+          "ClosedCaptionsURL": null,
+          "FormatURL": {
+            "Smooth": null,
+            "Dash": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/d5716dc6-4f69-410e-ba44-0df6f58d4a99-AVS.mpd",
+            "Hls": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/d5716dc6-4f69-410e-ba44-0df6f58d4a99-AVS.m3u8?packagedStreaming=true"
+          },
+          "PreviewImageURL": "https://store-images.s-microsoft.com/image/apps.22006.14069770394742460.cf990aa4-c1a0-4d7f-83ae-6376a8dcd6a9.c0c3a4ba-66dc-4665-9bba-33bf0ea6ca4c",
+          "Caption": "Launch Trailer"
+        }
+      ],
+      "trailer_url": null,
+      "gameplay_url": null,
+      "approximate_size_bytes": 16119312384,
+      "content_rating": {
+        "LongName": "MATURE 17+",
+        "Description": "For ages 17 and up",
+        "Age": 17,
+        "LogoUrl": "https://store-images.microsoft.com/image/global.53975.image.32437939-2f27-4e79-8431-5f5866f32908.3dc74b18-4153-423c-b367-bdcfd34ac658",
+        "RatingSystemUrl": "https://www.esrb.org/ratings-guide/",
+        "RatingSystem": "ESRB",
+        "LocalizedDescriptors": [
+          "Blood",
+          "Strong Language",
+          "Suggestive Themes",
+          "Violence",
+          "Use of Drugs"
+        ],
+        "LocalizedDisclaimers": [],
+        "LocalizedInteractiveElements": [
+          "In-Game Purchases"
+        ]
+      },
+      "content_rating_system": "ESRB",
+      "content_rating_value": "MATURE 17+",
+      "content_rating_age": 17,
+      "microsoft_product_type": "Durable",
+      "genres": [
+        "Role playing"
+      ],
+      "platforms": [
+        "PC (Microsoft Windows)",
+        "Xbox Series X|S"
+      ],
+      "plan_added_date_sources": {
+        "pc": "Microsoft PassMetadataByPassProductId",
+        "premium": "Microsoft PassMetadataByPassProductId",
+        "ultimate": "Microsoft PassMetadataByPassProductId"
+      },
+      "plan_added_date_precision": {
+        "pc": "day",
+        "premium": "day",
+        "ultimate": "day"
+      },
+      "plan_added_date_platforms": {},
+      "game_modes": [],
+      "game_style": [],
+      "essential": false,
+      "pc_game_pass": true,
+      "premium": true,
+      "ultimate": true,
+      "ea_play": false,
+      "ubisoft_classics": false,
+      "new": false,
+      "leaving": false,
+      "entity_type": "dlc",
+      "is_dlc": true,
+      "is_game": false,
+      "base_game_product_id": null,
+      "base_game_name": null,
+      "base_game_url": null
+    },
+    {
+      "product_id": "C1C88LBLFLPM",
+      "source_product_ids": [
+        "C1C88LBLFLPM"
+      ],
+      "name": "The Evil Within Season Pass",
+      "url": "https://www.xbox.com/en-US/games/store/the-evil-within-season-pass/C1C88LBLFLPM",
+      "plans": [
+        "premium",
+        "ultimate"
+      ],
+      "new_plans": [],
+      "leaving_plans": [],
+      "new_plan_order": {},
+      "leaving_plan_order": {},
+      "plan_added_dates": {
+        "premium": "Dec 1, 2026",
+        "ultimate": "Dec 1, 2026"
+      },
+      "leaving_dates": {},
+      "release_date": "October 1st, 2014",
+      "year": 2014,
+      "description": "Buy The Evil Within Season Pass and get three new upcoming content packs at a discounted rate over individual purchases. If you purchase The Evil Within Season Pass, all future content that is part of this pass will be accessible in-game once it is available. The Evil Within game required; sold separately.",
+      "developer": "Tango Gameworks",
+      "publisher": "Bethesda Softworks",
+      "cover_url": "https://store-images.s-microsoft.com/image/apps.44240.64793413389423150.8107c816-22d0-4a72-b18e-a2ad421f4277.a6f7194b-2e6e-43b4-b8bc-4340faaa93e8",
+      "image_hero_url": "https://store-images.s-microsoft.com/image/apps.62569.64793413389423150.8107c816-22d0-4a72-b18e-a2ad421f4277.6fe38f2c-e6a7-4f34-b005-43bbb21e5cf1",
+      "image_titled_hero_url": null,
+      "images": [
+        {
+          "kind": "poster",
+          "url": "https://store-images.s-microsoft.com/image/apps.44240.64793413389423150.8107c816-22d0-4a72-b18e-a2ad421f4277.a6f7194b-2e6e-43b4-b8bc-4340faaa93e8",
+          "source": "Microsoft"
+        },
+        {
+          "kind": "tile",
+          "url": "https://store-images.s-microsoft.com/image/apps.36312.64793413389423150.8107c816-22d0-4a72-b18e-a2ad421f4277.ceb2fb70-82d1-46b6-8810-422168aa0056",
+          "source": "Microsoft"
+        },
+        {
+          "kind": "hero",
+          "url": "https://store-images.s-microsoft.com/image/apps.62569.64793413389423150.8107c816-22d0-4a72-b18e-a2ad421f4277.6fe38f2c-e6a7-4f34-b005-43bbb21e5cf1",
+          "source": "Microsoft"
+        }
+      ],
+      "screenshot_urls": [],
+      "trailers": [],
+      "microsoft_trailers_raw": [],
+      "trailer_url": null,
+      "gameplay_url": null,
+      "approximate_size_bytes": 9965568,
+      "content_rating": {
+        "LongName": "MATURE 17+",
+        "Description": "For ages 17 and up",
+        "Age": 17,
+        "LogoUrl": "https://store-images.microsoft.com/image/global.53975.image.32437939-2f27-4e79-8431-5f5866f32908.3dc74b18-4153-423c-b367-bdcfd34ac658",
+        "RatingSystemUrl": "https://www.esrb.org/ratings-guide/",
+        "RatingSystem": "ESRB",
+        "LocalizedDescriptors": [
+          "Blood and Gore",
+          "Strong Language",
+          "Intense Violence"
+        ],
+        "LocalizedDisclaimers": [],
+        "LocalizedInteractiveElements": []
+      },
+      "content_rating_system": "ESRB",
+      "content_rating_value": "MATURE 17+",
+      "content_rating_age": 17,
+      "microsoft_product_type": "Durable",
+      "genres": [
+        "Action & adventure"
+      ],
+      "platforms": [
+        "Xbox One",
+        "Xbox Series X|S"
+      ],
+      "plan_added_date_sources": {
+        "premium": "Microsoft PassMetadataByPassProductId",
+        "ultimate": "Microsoft PassMetadataByPassProductId"
+      },
+      "plan_added_date_precision": {
+        "premium": "day",
+        "ultimate": "day"
+      },
+      "plan_added_date_platforms": {},
+      "game_modes": [],
+      "game_style": [],
+      "essential": false,
+      "pc_game_pass": false,
+      "premium": true,
+      "ultimate": true,
+      "ea_play": false,
+      "ubisoft_classics": false,
+      "new": false,
+      "leaving": false,
+      "entity_type": "dlc",
+      "is_dlc": true,
+      "is_game": false,
+      "base_game_product_id": null,
+      "base_game_name": null,
+      "base_game_url": null
+    },
+    {
+      "product_id": "BSP93M3CQ01C",
+      "source_product_ids": [
+        "BSP93M3CQ01C"
+      ],
+      "name": "The Scorchers",
+      "url": "https://www.xbox.com/en-US/games/store/the-scorchers/BSP93M3CQ01C",
+      "plans": [
+        "premium",
+        "ultimate"
+      ],
+      "new_plans": [],
+      "leaving_plans": [],
+      "new_plan_order": {},
+      "leaving_plan_order": {},
+      "plan_added_dates": {
+        "premium": "Dec 1, 2026",
+        "ultimate": "Dec 1, 2026"
+      },
+      "leaving_dates": {},
+      "release_date": "December 18th, 2012",
+      "year": 2012,
+      "description": "The Scorchers aim to eliminate all life though a sadistic plot to destroy the Wasteland. What they didn’t count on… a hero who fears nothing.",
+      "developer": "id Software",
+      "publisher": "Bethesda Softworks",
+      "cover_url": "https://store-images.s-microsoft.com/image/apps.47797.69855364956487790.3cc0b052-77c0-4c87-8382-ca94da389a3e.f9de0452-9b3f-4df6-838a-d663fbb976bc",
+      "image_hero_url": "https://store-images.s-microsoft.com/image/apps.43824.69855364956487790.3cc0b052-77c0-4c87-8382-ca94da389a3e.e177ecb7-e1a9-425d-9604-46cdb57032f5",
+      "image_titled_hero_url": null,
+      "images": [
+        {
+          "kind": "poster",
+          "url": "https://store-images.s-microsoft.com/image/apps.47797.69855364956487790.3cc0b052-77c0-4c87-8382-ca94da389a3e.f9de0452-9b3f-4df6-838a-d663fbb976bc",
+          "source": "Microsoft"
+        },
+        {
+          "kind": "tile",
+          "url": "https://store-images.s-microsoft.com/image/apps.11825.69855364956487790.3cc0b052-77c0-4c87-8382-ca94da389a3e.1e85361d-d2ff-4f4a-be20-63c04e2a0955",
+          "source": "Microsoft"
+        },
+        {
+          "kind": "hero",
+          "url": "https://store-images.s-microsoft.com/image/apps.43824.69855364956487790.3cc0b052-77c0-4c87-8382-ca94da389a3e.e177ecb7-e1a9-425d-9604-46cdb57032f5",
+          "source": "Microsoft"
+        }
+      ],
+      "screenshot_urls": [],
+      "trailers": [],
+      "microsoft_trailers_raw": [],
+      "trailer_url": null,
+      "gameplay_url": null,
+      "approximate_size_bytes": 2408534016,
+      "content_rating": {
+        "LongName": "MATURE 17+",
+        "Description": "For ages 17 and up",
+        "Age": 17,
+        "LogoUrl": "https://store-images.microsoft.com/image/global.53975.image.32437939-2f27-4e79-8431-5f5866f32908.3dc74b18-4153-423c-b367-bdcfd34ac658",
+        "RatingSystemUrl": "https://www.esrb.org/ratings-guide/",
+        "RatingSystem": "ESRB",
+        "LocalizedDescriptors": [
+          "Blood and Gore",
+          "Intense Violence",
+          "Strong Language"
+        ],
+        "LocalizedDisclaimers": [],
+        "LocalizedInteractiveElements": []
+      },
+      "content_rating_system": "ESRB",
+      "content_rating_value": "MATURE 17+",
+      "content_rating_age": 17,
+      "microsoft_product_type": "Durable",
+      "genres": [
+        "Action & adventure",
+        "Shooter"
+      ],
+      "platforms": [
+        "Xbox One",
+        "Xbox Series X|S"
+      ],
+      "plan_added_date_sources": {
+        "premium": "Microsoft PassMetadataByPassProductId",
+        "ultimate": "Microsoft PassMetadataByPassProductId"
+      },
+      "plan_added_date_precision": {
+        "premium": "day",
+        "ultimate": "day"
+      },
+      "plan_added_date_platforms": {},
+      "game_modes": [],
+      "game_style": [],
+      "essential": false,
+      "pc_game_pass": false,
+      "premium": true,
+      "ultimate": true,
+      "ea_play": false,
+      "ubisoft_classics": false,
+      "new": false,
+      "leaving": false,
+      "entity_type": "dlc",
+      "is_dlc": true,
+      "is_game": false,
+      "base_game_product_id": null,
+      "base_game_name": null,
+      "base_game_url": null
+    },
+    {
+      "product_id": "BXPMMFDPQF0G",
+      "source_product_ids": [
+        "BXPMMFDPQF0G"
+      ],
+      "name": "Wasteland Sewer Missions",
+      "url": "https://www.xbox.com/en-US/games/store/wasteland-sewer-missions/BXPMMFDPQF0G",
+      "plans": [
+        "premium",
+        "ultimate"
+      ],
+      "new_plans": [],
+      "leaving_plans": [],
+      "new_plan_order": {},
+      "leaving_plan_order": {},
+      "plan_added_dates": {
+        "premium": "Dec 1, 2026",
+        "ultimate": "Dec 1, 2026"
+      },
+      "leaving_dates": {},
+      "release_date": "February 19th, 2013",
+      "year": 2013,
+      "description": "Download Wasteland Sewer Missions and explore a dangerous side of the Wasteland most don't dare enter. This RAGE Add-on content is included in all new copies of the game sold at retail. If you have purchased a new retail copy of RAGE, please do not purchase this content as you will be charged again.",
+      "developer": "id Software",
+      "publisher": "Bethesda Softworks",
+      "cover_url": "https://store-images.s-microsoft.com/image/apps.47797.63198746382729669.e7ab89c6-c9b5-4369-a4d5-aa8b59fdbc1d.5fb5948e-59e5-401e-a817-8913f9bf9b71",
+      "image_hero_url": "https://store-images.s-microsoft.com/image/apps.43824.63198746382729669.e7ab89c6-c9b5-4369-a4d5-aa8b59fdbc1d.79f0867c-ccff-4eb1-a3d7-93842e24dfd6",
+      "image_titled_hero_url": null,
+      "images": [
+        {
+          "kind": "poster",
+          "url": "https://store-images.s-microsoft.com/image/apps.47797.63198746382729669.e7ab89c6-c9b5-4369-a4d5-aa8b59fdbc1d.5fb5948e-59e5-401e-a817-8913f9bf9b71",
+          "source": "Microsoft"
+        },
+        {
+          "kind": "tile",
+          "url": "https://store-images.s-microsoft.com/image/apps.11825.63198746382729669.e7ab89c6-c9b5-4369-a4d5-aa8b59fdbc1d.e2068009-5634-4be7-8622-bfb68c84ddad",
+          "source": "Microsoft"
+        },
+        {
+          "kind": "hero",
+          "url": "https://store-images.s-microsoft.com/image/apps.43824.63198746382729669.e7ab89c6-c9b5-4369-a4d5-aa8b59fdbc1d.79f0867c-ccff-4eb1-a3d7-93842e24dfd6",
+          "source": "Microsoft"
+        }
+      ],
+      "screenshot_urls": [],
+      "trailers": [],
+      "microsoft_trailers_raw": [],
+      "trailer_url": null,
+      "gameplay_url": null,
+      "approximate_size_bytes": 418271232,
+      "content_rating": {
+        "LongName": "MATURE 17+",
+        "Description": "For ages 17 and up",
+        "Age": 17,
+        "LogoUrl": "https://store-images.microsoft.com/image/global.53975.image.32437939-2f27-4e79-8431-5f5866f32908.3dc74b18-4153-423c-b367-bdcfd34ac658",
+        "RatingSystemUrl": "https://www.esrb.org/ratings-guide/",
+        "RatingSystem": "ESRB",
+        "LocalizedDescriptors": [
+          "Blood and Gore",
+          "Intense Violence",
+          "Strong Language"
+        ],
+        "LocalizedDisclaimers": [],
+        "LocalizedInteractiveElements": []
+      },
+      "content_rating_system": "ESRB",
+      "content_rating_value": "MATURE 17+",
+      "content_rating_age": 17,
+      "microsoft_product_type": "Durable",
+      "genres": [
+        "Action & adventure",
+        "Shooter"
+      ],
+      "platforms": [
+        "Xbox One",
+        "Xbox Series X|S"
+      ],
+      "plan_added_date_sources": {
+        "premium": "Microsoft PassMetadataByPassProductId",
+        "ultimate": "Microsoft PassMetadataByPassProductId"
+      },
+      "plan_added_date_precision": {
+        "premium": "day",
+        "ultimate": "day"
+      },
+      "plan_added_date_platforms": {},
+      "game_modes": [],
+      "game_style": [],
+      "essential": false,
+      "pc_game_pass": false,
+      "premium": true,
+      "ultimate": true,
+      "ea_play": false,
+      "ubisoft_classics": false,
+      "new": false,
+      "leaving": false,
+      "entity_type": "dlc",
+      "is_dlc": true,
+      "is_game": false,
+      "base_game_product_id": null,
+      "base_game_name": null,
+      "base_game_url": null
+    },
+    {
+      "product_id": "9NQT9MRSFSZ5",
+      "source_product_ids": [
+        "9NQT9MRSFSZ5"
+      ],
+      "name": "Wolfenstein II: The Freedom Chronicles Season Pass",
+      "url": "https://www.xbox.com/en-US/games/store/wolfenstein-ii-the-freedom-chronicles-season-pass/9NQT9MRSFSZ5",
+      "plans": [
+        "pc",
+        "premium",
+        "ultimate"
+      ],
+      "new_plans": [],
+      "leaving_plans": [],
+      "new_plan_order": {},
+      "leaving_plan_order": {},
+      "plan_added_dates": {
+        "pc": "Dec 1, 2026",
+        "premium": "Dec 1, 2026",
+        "ultimate": "Dec 1, 2026"
+      },
+      "leaving_dates": {},
+      "release_date": "June 9th, 2019",
+      "year": 2019,
+      "description": "Continue the fight with the Wolfenstein® II: The Freedom Chronicles Season Pass and get access to all three DLC packs. Play as larger-than-life American heroes Joseph Stallion, Jessica Valiant, and Gerald Wilkins! Visit never-before-seen American locations corrupted by the Nazis!",
+      "developer": "Bethesda Softworks",
+      "publisher": "Bethesda Softworks",
+      "cover_url": "https://store-images.s-microsoft.com/image/apps.26785.13763040652954020.d38ab74b-e18c-4964-9f46-0a5071953fab.bf759e32-9021-421c-b88c-e0fdbc6fd3d9",
+      "image_hero_url": "https://store-images.s-microsoft.com/image/apps.60274.13763040652954020.d38ab74b-e18c-4964-9f46-0a5071953fab.a49ef36a-1904-490f-b5d1-a6d8bfc88f20",
+      "image_titled_hero_url": "https://store-images.s-microsoft.com/image/apps.11876.13763040652954020.d38ab74b-e18c-4964-9f46-0a5071953fab.0545d5a6-ef7e-46c8-8a30-eb65bee51c6a",
+      "images": [
+        {
+          "kind": "poster",
+          "url": "https://store-images.s-microsoft.com/image/apps.26785.13763040652954020.d38ab74b-e18c-4964-9f46-0a5071953fab.bf759e32-9021-421c-b88c-e0fdbc6fd3d9",
+          "source": "Microsoft"
+        },
+        {
+          "kind": "tile",
+          "url": "https://store-images.s-microsoft.com/image/apps.57308.13763040652954020.d38ab74b-e18c-4964-9f46-0a5071953fab.65714041-6917-4535-aff8-3adf3421c8d0",
+          "source": "Microsoft"
+        },
+        {
+          "kind": "hero",
+          "url": "https://store-images.s-microsoft.com/image/apps.60274.13763040652954020.d38ab74b-e18c-4964-9f46-0a5071953fab.a49ef36a-1904-490f-b5d1-a6d8bfc88f20",
+          "source": "Microsoft"
+        },
+        {
+          "kind": "titled_hero",
+          "url": "https://store-images.s-microsoft.com/image/apps.11876.13763040652954020.d38ab74b-e18c-4964-9f46-0a5071953fab.0545d5a6-ef7e-46c8-8a30-eb65bee51c6a",
+          "source": "Microsoft"
+        }
+      ],
+      "screenshot_urls": [],
+      "trailers": [],
+      "microsoft_trailers_raw": [],
+      "trailer_url": null,
+      "gameplay_url": null,
+      "approximate_size_bytes": null,
+      "content_rating": {
+        "LongName": "MATURE 17+",
+        "Description": "For ages 17 and up",
+        "Age": 17,
+        "LogoUrl": "https://store-images.microsoft.com/image/global.53975.image.32437939-2f27-4e79-8431-5f5866f32908.3dc74b18-4153-423c-b367-bdcfd34ac658",
+        "RatingSystemUrl": "https://www.esrb.org/ratings-guide/",
+        "RatingSystem": "ESRB",
+        "LocalizedDescriptors": [
+          "Intense Violence",
+          "Blood and Gore",
+          "Sexual Themes",
+          "Partial Nudity",
+          "Drug Reference",
+          "Strong Language",
+          "Crude Humor"
+        ],
+        "LocalizedDisclaimers": [],
+        "LocalizedInteractiveElements": []
+      },
+      "content_rating_system": "ESRB",
+      "content_rating_value": "MATURE 17+",
+      "content_rating_age": 17,
+      "microsoft_product_type": "Durable",
+      "genres": [
+        "Shooter"
+      ],
+      "platforms": [
+        "PC (Microsoft Windows)"
+      ],
+      "plan_added_date_sources": {
+        "pc": "Microsoft PassMetadataByPassProductId",
+        "premium": "Microsoft PassMetadataByPassProductId",
+        "ultimate": "Microsoft PassMetadataByPassProductId"
+      },
+      "plan_added_date_precision": {
+        "pc": "day",
+        "premium": "day",
+        "ultimate": "day"
+      },
+      "plan_added_date_platforms": {},
+      "game_modes": [],
+      "game_style": [],
+      "essential": false,
+      "pc_game_pass": true,
+      "premium": true,
+      "ultimate": true,
+      "ea_play": false,
+      "ubisoft_classics": false,
+      "new": false,
+      "leaving": false,
+      "entity_type": "dlc",
+      "is_dlc": true,
+      "is_game": false,
+      "base_game_product_id": null,
+      "base_game_name": null,
+      "base_game_url": null
+    },
+    {
+      "product_id": "BRTZ2V76K66M",
+      "source_product_ids": [
+        "BRTZ2V76K66M"
+      ],
+      "name": "Wolfenstein® II: The Freedom Chronicles Season Pass",
+      "url": "https://www.xbox.com/en-US/games/store/wolfenstein-ii-the-freedom-chronicles-season-pass/BRTZ2V76K66M",
+      "plans": [
+        "premium",
+        "ultimate"
+      ],
+      "new_plans": [],
+      "leaving_plans": [],
+      "new_plan_order": {},
+      "leaving_plan_order": {},
+      "plan_added_dates": {
+        "premium": "Dec 1, 2026",
+        "ultimate": "Dec 1, 2026"
+      },
+      "leaving_dates": {},
+      "release_date": "October 27th, 2017",
+      "year": 2017,
+      "description": "Your mission to liberate America from the Nazis has only just begun. Play as new larger-than-life American heroes Joseph Stallion, Jessica Valiant, and Gerald Wilkins! Visit never-before-seen American locations corrupted by the Nazis!",
+      "developer": "MachineGames",
+      "publisher": "Bethesda Softworks",
+      "cover_url": "https://store-images.s-microsoft.com/image/apps.26785.69373219787994544.20c5dcb0-d2f8-41e6-9cff-2b9800d5eb13.b368f569-62cd-420e-a905-e94a38a9d77e",
+      "image_hero_url": "https://store-images.s-microsoft.com/image/apps.60274.69373219787994544.20c5dcb0-d2f8-41e6-9cff-2b9800d5eb13.e182e137-9d8e-4e83-ab51-ed84d7d0f851",
+      "image_titled_hero_url": null,
+      "images": [
+        {
+          "kind": "poster",
+          "url": "https://store-images.s-microsoft.com/image/apps.26785.69373219787994544.20c5dcb0-d2f8-41e6-9cff-2b9800d5eb13.b368f569-62cd-420e-a905-e94a38a9d77e",
+          "source": "Microsoft"
+        },
+        {
+          "kind": "tile",
+          "url": "https://store-images.s-microsoft.com/image/apps.57308.69373219787994544.20c5dcb0-d2f8-41e6-9cff-2b9800d5eb13.f4c95e6a-9a51-4624-bbcf-f34ffeeb1911",
+          "source": "Microsoft"
+        },
+        {
+          "kind": "hero",
+          "url": "https://store-images.s-microsoft.com/image/apps.60274.69373219787994544.20c5dcb0-d2f8-41e6-9cff-2b9800d5eb13.e182e137-9d8e-4e83-ab51-ed84d7d0f851",
+          "source": "Microsoft"
+        }
+      ],
+      "screenshot_urls": [],
+      "trailers": [],
+      "microsoft_trailers_raw": [],
+      "trailer_url": null,
+      "gameplay_url": null,
+      "approximate_size_bytes": 11382808576,
+      "content_rating": {
+        "LongName": "MATURE 17+",
+        "Description": "For ages 17 and up",
+        "Age": 17,
+        "LogoUrl": "https://store-images.microsoft.com/image/global.53975.image.32437939-2f27-4e79-8431-5f5866f32908.3dc74b18-4153-423c-b367-bdcfd34ac658",
+        "RatingSystemUrl": "https://www.esrb.org/ratings-guide/",
+        "RatingSystem": "ESRB",
+        "LocalizedDescriptors": [
+          "Blood and Gore",
+          "Sexual Content",
+          "Partial Nudity",
+          "Use of Drugs",
+          "Strong Language",
+          "Intense Violence"
+        ],
+        "LocalizedDisclaimers": [],
+        "LocalizedInteractiveElements": []
+      },
+      "content_rating_system": "ESRB",
+      "content_rating_value": "MATURE 17+",
+      "content_rating_age": 17,
+      "microsoft_product_type": "Durable",
+      "genres": [
+        "Action & adventure",
+        "Shooter"
+      ],
+      "platforms": [
+        "Xbox One",
+        "Xbox Series X|S"
+      ],
+      "plan_added_date_sources": {
+        "premium": "Microsoft PassMetadataByPassProductId",
+        "ultimate": "Microsoft PassMetadataByPassProductId"
+      },
+      "plan_added_date_precision": {
+        "premium": "day",
+        "ultimate": "day"
+      },
+      "plan_added_date_platforms": {},
+      "game_modes": [],
+      "game_style": [],
+      "essential": false,
+      "pc_game_pass": false,
+      "premium": true,
+      "ultimate": true,
+      "ea_play": false,
+      "ubisoft_classics": false,
+      "new": false,
+      "leaving": false,
+      "entity_type": "dlc",
+      "is_dlc": true,
+      "is_game": false,
+      "base_game_product_id": null,
+      "base_game_name": null,
+      "base_game_url": null
+    }
+  ]
+}
