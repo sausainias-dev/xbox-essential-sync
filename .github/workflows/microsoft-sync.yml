@@ -2,20 +2,13 @@ name: Subli.one local Xbox catalogue sync and SellAuth publish
 
 on:
   workflow_dispatch:
+    inputs:
+      publish_sellauth:
+        description: "Publish the validated result to the live SellAuth theme"
+        required: true
+        default: false
+        type: boolean
   pull_request:
-    branches: [main]
-    paths:
-      - "microsoft_catalog.py"
-      - "microsoft_compat.py"
-      - "catalogue_helpers.py"
-      - "local_catalogue.py"
-      - "microsoft_sync.py"
-      - "scripts/**"
-      - "data/**"
-      - "requirements.txt"
-      - "tests/**"
-      - ".github/workflows/microsoft-sync.yml"
-  push:
     branches: [main]
     paths:
       - "microsoft_catalog.py"
@@ -42,7 +35,6 @@ concurrency:
 
 jobs:
   sync:
-    if: github.event_name != 'push' || github.actor != 'github-actions[bot]'
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
@@ -83,8 +75,8 @@ jobs:
             echo "SellAuth publishing is not configured; local Git database sync will still run."
           fi
 
-      - name: Pull current SellAuth theme without changing the live theme
-        if: steps.sellauth.outputs.enabled == 'true' && github.event_name != 'pull_request'
+      - name: Pull current SellAuth theme for read-only validation or explicitly approved publish
+        if: steps.sellauth.outputs.enabled == 'true' && (github.event_name == 'pull_request' || (github.event_name == 'workflow_dispatch' && inputs.publish_sellauth == true && github.ref == 'refs/heads/main'))
         shell: bash
         env:
           SELLAUTH_API_KEY: ${{ secrets.SELLAUTH_API_KEY }}
@@ -112,17 +104,69 @@ jobs:
           test -f "themes/$SELLAUTH_THEME_ID/layouts/master.njk"
           test -d "themes/$SELLAUTH_THEME_ID/assets"
 
-      - name: Import existing local editorial data from SellAuth once
-        if: steps.sellauth.outputs.enabled == 'true' && github.event_name != 'pull_request'
-        run: |
-          python scripts/import_theme_enrichment.py \
-            --theme-dir "themes/$SELLAUTH_THEME_ID" \
-            --output data/editorial
+      - name: Validate SellAuth UI patch on a read-only pulled theme
+        if: steps.sellauth.outputs.enabled == 'true' && github.event_name == 'pull_request'
+        shell: bash
         env:
           SELLAUTH_THEME_ID: 257033
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import sys
+          from pathlib import Path
+          sys.path.insert(0, "scripts")
+          from patch_catalogue_ui import patch_catalogue_theme
+          theme = Path("themes") / "257033"
+          patch_catalogue_theme(theme)
+          print("Advanced filters, DLC source and Microsoft media patch applied to local validation copy.")
+          PY
+          node --check "themes/$SELLAUTH_THEME_ID/assets/xbox-catalogue-core.js"
+          echo "Read-only SellAuth UI validation passed. No live theme write was performed."
 
       - name: Fetch Microsoft facts and merge into persistent local database
         run: python microsoft_sync.py
+
+      - name: Diagnose Microsoft trailer and content-rating payload shapes (PR only)
+        if: github.event_name == 'pull_request'
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          payload = json.loads(Path("xbox-essential.json").read_text(encoding="utf-8"))
+          games = payload.get("games", [])
+
+          def sample_shape(raw):
+              if isinstance(raw, dict):
+                  out = {"type":"object","keys":list(raw.keys())[:30]}
+                  for key, value in raw.items():
+                      if isinstance(value, list) and value:
+                          out.update({"first_list_key":key,"first_item_type":type(value[0]).__name__,"first_item":value[0]})
+                          break
+                  return out
+              if isinstance(raw, list):
+                  return {"type":"array","length":len(raw),"first_item_type":type(raw[0]).__name__ if raw else None,"first_item":raw[0] if raw else None}
+              return {"type":type(raw).__name__,"value":str(raw)[:1200]}
+
+          trailer_samples = []
+          rating_samples = []
+          for game in games:
+              trailers = game.get("microsoft_trailers_raw")
+              if trailers not in (None, "", [], {}) and len(trailer_samples) < 4:
+                  trailer_samples.append({"product_id":game.get("product_id"),"name":game.get("name"),"shape":sample_shape(trailers)})
+              rating = game.get("content_rating")
+              if rating not in (None, "", [], {}) and len(rating_samples) < 4:
+                  rating_fields = {key: rating.get(key) for key in ("LongName","Description","Age","RatingSystem","RatingSystemUrl")} if isinstance(rating, dict) else {}
+                  if isinstance(rating, list) and rating and isinstance(rating[0], dict):
+                      rating_fields = {key: rating[0].get(key) for key in ("LongName","Description","Age","RatingSystem","RatingSystemUrl")}
+                  rating_samples.append({"product_id":game.get("product_id"),"name":game.get("name"),"rating_fields":rating_fields,"shape":sample_shape(rating)})
+          print(json.dumps({
+              "games_with_raw_trailers":sum(bool(game.get("microsoft_trailers_raw")) for game in games),
+              "games_with_raw_content_rating":sum(bool(game.get("content_rating")) for game in games),
+              "games_with_parsed_rating_value":sum(bool(game.get("content_rating_value")) for game in games),
+              "trailer_samples":trailer_samples,
+              "rating_samples":rating_samples
+          },ensure_ascii=False,indent=2)[:16000])
+          PY
 
       - name: Validate code, local data and synchronization rules
         run: |
@@ -135,8 +179,40 @@ jobs:
           print(json.dumps(validate_local_database(db), ensure_ascii=False, indent=2))
           PY
 
+      - name: Prepare disposable SellAuth theme assets for browser E2E
+        if: steps.sellauth.outputs.enabled == 'true' && github.event_name == 'pull_request'
+        run: python scripts/prepare_sellauth_theme.py --theme-dir "themes/257033"
+
+      - name: Archive patched catalogue runtime assets for E2E diagnostics
+        if: steps.sellauth.outputs.enabled == 'true' && github.event_name == 'pull_request'
+        uses: actions/upload-artifact@v4
+        with:
+          name: sellauth-catalogue-runtime-assets
+          path: |
+            themes/257033/assets/xbox-catalogue-core.js
+            themes/257033/assets/custom*.css
+          if-no-files-found: error
+
+      - name: Install Chromium for desktop and mobile browser E2E
+        if: steps.sellauth.outputs.enabled == 'true' && github.event_name == 'pull_request'
+        run: |
+          python -m pip install playwright
+          python -m playwright install --with-deps chromium
+
+      - name: Run desktop and mobile browser E2E against patched theme copy
+        if: steps.sellauth.outputs.enabled == 'true' && github.event_name == 'pull_request'
+        run: python tests/e2e/test_sellauth_catalogue_browser.py --theme-dir themes/257033 --repo-root .
+
+      - name: Upload browser E2E screenshots
+        if: always() && steps.sellauth.outputs.enabled == 'true' && github.event_name == 'pull_request'
+        uses: actions/upload-artifact@v4
+        with:
+          name: sellauth-catalogue-browser-e2e
+          path: artifacts/catalogue-*.png
+          if-no-files-found: ignore
+
       - name: Commit local database, editorial data and validated feeds
-        if: github.event_name != 'pull_request'
+        if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main')
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -174,7 +250,7 @@ jobs:
 
 
       - name: Prepare local-only feeds and publish the theme to SellAuth
-        if: steps.sellauth.outputs.enabled == 'true' && github.event_name != 'pull_request'
+        if: steps.sellauth.outputs.enabled == 'true' && github.event_name == 'workflow_dispatch' && inputs.publish_sellauth == true && github.ref == 'refs/heads/main'
         shell: bash
         env:
           SELLAUTH_SHOP_ID: 197741

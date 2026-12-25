@@ -24,6 +24,7 @@ def load_script(name, filename):
 
 PREPARE = load_script("prepare_sellauth_theme_test", "prepare_sellauth_theme.py")
 PATCH_CLI = load_script("patch_sellauth_cli_test", "patch_sellauth_cli.py")
+PATCH_UI = load_script("patch_catalogue_ui_test", "patch_catalogue_ui.py")
 
 
 class SellAuthPublisherTests(unittest.TestCase):
@@ -81,6 +82,51 @@ class SellAuthPublisherTests(unittest.TestCase):
             path.write_text("export function syncTheme() { return true; }", encoding="utf-8")
             with self.assertRaisesRegex(RuntimeError, "changed"):
                 PATCH_CLI.patch_cli(path)
+
+    def test_catalogue_ui_patch_contains_plan_filter_parent_link_and_gallery_fallback(self):
+        source = Path(PATCH_UI.__file__).read_text(encoding="utf-8")
+        self.assertIn("FACET_GROUPS = ['plans','years'", source)
+        self.assertIn("plans:'xf-plan'", source)
+        self.assertIn("'xf-plan', 'xf-year'", source)
+        self.assertIn("params.append(({plans:'xf-plan'", source)
+        self.assertIn("values = (Array.isArray(game.plans) ? game.plans : []).map(facetToken)", source)
+        self.assertIn("function baseGameMarkup(game)", source)
+        self.assertIn("function relatedGameMarkup(game)", source)
+        self.assertIn("function relatedDlcMarkup(game)", source)
+        self.assertIn("baseGameMarkup(game) +", source)
+        self.assertIn("relatedGameMarkup(game) +", source)
+        self.assertIn("relatedDlcMarkup(game) +", source)
+        self.assertIn("return /^https:", source)
+        self.assertIn("tile.remove();", source)
+        self.assertIn("gallery.remove();", source)
+        self.assertIn("const cardTile = image.closest('.sa-xbox-card-media-thumb')", source)
+        self.assertIn("cardTile.classList.contains('sa-xbox-card-media-thumb--video')", source)
+        self.assertIn("cardTile.remove();", source)
+        self.assertIn("function cardMediaPreviewMarkup(game)", source)
+        self.assertIn("data-xbox-card-photo", source)
+        self.assertIn("data-xbox-card-video", source)
+        self.assertIn("function cardFactsMarkup(game)", source)
+        self.assertIn("data-xbox-card-fact-size", source)
+        self.assertIn("data-xbox-card-fact-rating", source)
+        self.assertIn("SUBLI_CARD_MICROSOFT_MEDIA_FACTS_V1", source)
+
+    def test_legacy_fallback_is_not_published_as_a_theme_asset(self):
+        assets = PREPARE.EDITORIAL_ASSETS
+        self.assertNotIn("xbox-catalogue-fallback.json", assets)
+        audit = (ROOT / "docs" / "xbox-catalogue-fallback-audit.md").read_text(encoding="utf-8")
+        self.assertIn("failas pašalintas", audit)
+        self.assertFalse((ROOT / "data" / "editorial" / "xbox-catalogue-fallback.json").exists())
+
+    def test_mobile_modal_detail_styles_are_readable_and_patch_is_idempotent(self):
+        initial = "/* existing SellAuth styles */"
+        patched = PATCH_UI.patch_styles(initial)
+        self.assertIn("SUBLI_MOBILE_MODAL_DETAILS_V1", patched)
+        self.assertIn("SUBLI_CARD_MICROSOFT_MEDIA_FACTS_V1", patched)
+        self.assertIn("label:has([data-xbox-platform-filter])", patched)
+        self.assertIn(".sa-xbox-details-heading>strong", patched)
+        self.assertIn(".sa-xbox-clock-track{fill:none!important", patched)
+        self.assertIn(".sa-xbox-clock-hands{fill:none!important", patched)
+        self.assertEqual(PATCH_UI.patch_styles(patched), patched)
 
     def test_patch_core_removes_external_catalogue_and_date_urls(self):
         with tempfile.TemporaryDirectory() as temp:
@@ -206,6 +252,10 @@ class SellAuthPublisherTests(unittest.TestCase):
             (root / "data").mkdir()
             editorial_dir = root / "data" / "editorial"
             editorial_dir.mkdir()
+            (editorial_dir / "xbox-catalogue-gamepass-dlc.json").write_text(
+                json.dumps({"source":"Microsoft Xbox Game Pass public catalog","count":0,"games":[]}),
+                encoding="utf-8",
+            )
             playtime_payload = {
                 "games": [
                     {"name": "Example Game", "main_story_hours": 20, "completionist_hours": 55}
@@ -231,8 +281,9 @@ class SellAuthPublisherTests(unittest.TestCase):
 
             with patch.object(PREPARE, "ROOT", root), patch.object(
                 sys, "argv", ["prepare_sellauth_theme.py", "--theme-dir", str(theme)]
-            ), contextlib.redirect_stdout(io.StringIO()):
+            ), patch.object(PREPARE, "patch_catalogue_theme") as patch_theme, contextlib.redirect_stdout(io.StringIO()):
                 PREPARE.main()
+                patch_theme.assert_called_once_with(theme)
 
             self.assertTrue((assets / "keep-existing.css").is_file())
             self.assertTrue((assets / "xbox-essential.json").is_file())

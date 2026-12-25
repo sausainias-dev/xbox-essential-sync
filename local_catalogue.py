@@ -1,9 +1,10 @@
 """Persistent local catalogue store.
 
-Microsoft is an input for subscription facts only. This module keeps a durable
-local record for every known game and never deletes a record when Microsoft
-stops listing it. Editorial, localization, playtime, DLC and community fields
-remain locally owned.
+Microsoft is authoritative for product facts, Game Pass membership and Microsoft
+store media. This module retains a durable record for every known game and never
+deletes a record merely because it disappears from a Microsoft snapshot.
+Independent editorial domains own translations, playtime, gameplay classification,
+DLC relationship hints and community data.
 """
 from __future__ import annotations
 
@@ -23,8 +24,8 @@ ROOT = Path(__file__).resolve().parent
 DEFAULT_DB_PATH = ROOT / "data" / "catalogue.local.json"
 
 # Only these fields may be refreshed from the Microsoft snapshot.
-# Unknown/new fields are preserved by default, which makes the merge
-# forward-compatible and protects later manual enrichment fields.
+# Unknown/new fields are preserved by default, keeping the merge forward-compatible
+# without allowing local domain files to override Microsoft-owned facts.
 MICROSOFT_FIELDS = {
     "product_id", "source_product_ids", "name", "url",
     "plans", "new_plans", "leaving_plans",
@@ -35,31 +36,27 @@ MICROSOFT_FIELDS = {
     "essential", "pc_game_pass", "premium", "ultimate",
     "ea_play", "ubisoft_classics", "new", "leaving",
     "release_date", "year",
-    "developer", "publisher", "genres", "platforms",
+    "developer", "publisher", "genres", "platforms", "description",
+    "cover_url", "screenshot_urls", "image_hero_url", "image_titled_hero_url",
+    "images", "trailers", "microsoft_trailers_raw", "approximate_size_bytes", "content_rating",
+    "content_rating_system", "content_rating_value", "content_rating_age",
+    "microsoft_product_type", "trailer_url", "gameplay_url", "related_games",
 }
 
-# Empty API fields must not erase a researched value. Plan membership and
-# flags are intentionally excluded: those are authoritative source facts.
-KEEP_EXISTING_WHEN_EMPTY = {
-    "developer", "publisher", "genres", "platforms", "release_date", "year",
-    "cover_url", "screenshot_urls", "description",
-}
-
-DATE_MAP_FIELDS = {
-    "plan_added_dates", "leaving_dates",
-    "plan_added_date_sources", "plan_added_date_precision",
-    "plan_added_date_platforms",
-}
+# Microsoft is authoritative for every field in MICROSOFT_FIELDS, including
+# empty media and rating values. An API omission clears stale cached facts.
 
 LOCAL_ENRICHMENT_FIELDS = {
-    "localized_descriptions", "locales",
+    "localized_descriptions", "localized_description_sources", "locales",
     "playtime_category", "playtime_hours", "playtime",
+    "playtime_source_label", "playtime_cross_check_url", "source_record_type",
+    "playtime_archive_note", "last_verified",
     "main_story_hours", "main_story_with_extras_hours",
     "completionist_hours", "completion_100_hours",
-    "game_modes", "game_style", "trailer_url", "gameplay_url",
+    "game_modes", "game_style",
     "community_rating", "community_sentiment", "community_rating_count",
     "community_total", "community_status_counts",
-    "is_dlc", "entity_type", "dlc", "dlc_for", "related_games",
+    "is_dlc", "entity_type", "dlc", "dlc_for",
     "editorial", "manual", "seo", "local_notes",
 }
 
@@ -185,14 +182,14 @@ def bootstrap_database(previous_catalog: dict, db_path: Path | None = None, pers
         "created_at": now,
         "updated_at": now,
         "source_policy": {
-            "microsoft": "subscription membership, product identity and official dates only",
-            "local": "editorial copy, translations, playtime, DLC links, screenshots, community data and manual fields",
+            "microsoft": "product identity, Game Pass membership, official dates, descriptions, artwork, screenshots, trailers, approximate install size and content ratings",
+            "local": "dedicated JSON domains own translations and their provenance, playtime and its provenance, game modes/style, community data and editorial notes; Microsoft-owned product facts and media cannot be overridden",
+            "dlc": "only Microsoft Durable products currently listed in a Game Pass plan are active; base-game relations require an explicit or unambiguous Microsoft product identity",
             "deletion": "records are never deleted by automated synchronization",
         },
         "games": records,
         "dlc": {},
         "non_game_products": {},
-        "manual_records": {},
         "sync_history": [],
     }
     if persist:
@@ -201,8 +198,11 @@ def bootstrap_database(previous_catalog: dict, db_path: Path | None = None, pers
 
 
 def _find_legacy_match(game: dict, records: dict, used: set[str]) -> str | None:
+    """Match legacy records only on one exact normalized title and equal known year."""
     title = _normal_title(game.get("name"))
     year = game.get("year")
+    if not title or year in (None, ""):
+        return None
     matches = []
     for key, record in records.items():
         if key in used:
@@ -211,453 +211,352 @@ def _find_legacy_match(game: dict, records: dict, used: set[str]) -> str | None:
         if not isinstance(data, dict) or _normal_title(data.get("name")) != title:
             continue
         old_year = data.get("year")
-        if year and old_year and str(year) != str(old_year):
+        if old_year in (None, "") or str(year) != str(old_year):
             continue
         matches.append(key)
     return matches[0] if len(matches) == 1 else None
 
 
-def _merge_date_map(old: object, fresh: object) -> dict:
-    result = copy.deepcopy(old) if isinstance(old, dict) else {}
-    if isinstance(fresh, dict):
-        result.update(copy.deepcopy(fresh))
-    return result
-
-
 def _merge_game_data(old_data: dict, fresh: dict) -> dict:
+    """Replace Microsoft-owned values exactly, including empty values and maps."""
     merged = copy.deepcopy(old_data)
-
-    # Refresh the explicitly source-owned fields. The default behavior for
-    # every unlisted field is preservation, not replacement.
     for field in MICROSOFT_FIELDS:
-        if field not in fresh:
-            continue
-        value = fresh[field]
-        if field in KEEP_EXISTING_WHEN_EMPTY and (value is None or value == "" or value == []):
-            if merged.get(field) not in (None, "", []):
-                continue
-        if field in DATE_MAP_FIELDS:
-            merged[field] = _merge_date_map(merged.get(field), value)
-        else:
-            merged[field] = copy.deepcopy(value)
+        if field in fresh:
+            # Microsoft is the only owner of these fields. Merging dictionaries
+            # here would retain stale membership dates or artwork provenance.
+            merged[field] = copy.deepcopy(fresh[field])
 
-    # Keep manual descriptions and media if the current API has no value.
-    for field in ("description", "cover_url", "screenshot_urls", "developer", "publisher", "genres", "platforms"):
-        value = fresh.get(field)
-        if (merged.get(field) in (None, "", []) or field not in merged) and value not in (None, "", []):
-            merged[field] = copy.deepcopy(value)
-
-    # Preserve the full legacy/local object while ensuring identity is explicit.
     pid = product_id_from_game(fresh) or product_id_from_game(merged)
     if pid:
         merged["product_id"] = pid
-
     return merged
 
 
-MANUAL_LOCALES = {"lt", "en", "de", "fr", "es"}
-MANUAL_FIELD_TYPES = {
-    "game_modes": list,
-    "game_style": list,
-    "trailer_url": str,
-    "gameplay_url": str,
-    "community_rating": (int, float),
-    "community_sentiment": str,
-    "community_rating_count": int,
-    "community_total": int,
-    "community_status_counts": dict,
-    "playtime_category": str,
-    "local_notes": str,
-    "seo": dict,
-    "editorial": dict,
-}
+def apply_specialized_editorial_data(catalog: dict, db: dict, editorial_dir: Path | None = None) -> dict:
+    """Merge the dedicated JSON source for each locally owned data domain.
 
-
-def load_manual_enrichment(path: Path | None = None) -> dict:
-    """Load the human/assistant-owned overlay. Missing file means no overrides."""
-    source = path or (ROOT / "data" / "editorial" / "manual-game-enrichment.json")
-    if not source.is_file():
-        return {"schema_version": 1, "games": {}}
-    try:
-        payload = json.loads(source.read_text(encoding="utf-8"))
-    except (OSError, json.JSONDecodeError) as exc:
-        raise RuntimeError(f"Cannot read manual game enrichment: {exc}") from exc
-    if not isinstance(payload, dict) or not isinstance(payload.get("games"), dict):
-        raise RuntimeError("Manual game enrichment must contain a games object.")
-    return payload
-
-
-def _manual_numeric(value: object, field: str, product_id: str) -> float | int:
-    if isinstance(value, bool) or not isinstance(value, (int, float)):
-        raise RuntimeError(f"{field} for {product_id} must be a number of hours.")
-    if value <= 0 or value > 50000:
-        raise RuntimeError(f"{field} for {product_id} must be between 0 and 50000.")
-    return value
-
-
-def apply_manual_enrichment(catalog: dict, db: dict, overlay: dict | None = None) -> dict:
-    """Apply the shared manual overlay to the local DB and the published site rows.
-
-    Only explicitly allowed editorial fields are accepted. Microsoft-owned
-    identity, plans and dates cannot be changed through this editor.
+    Stable Microsoft product IDs are preferred. A unique exact title/year match
+    is accepted only for legacy rows without an ID; ambiguous rows are skipped.
+    Microsoft-owned facts and media are never edited by these sources.
     """
-    overlay = overlay if isinstance(overlay, dict) else load_manual_enrichment()
-    entries = overlay.get("games", {})
-    if not isinstance(entries, dict):
-        raise RuntimeError("Manual enrichment games must be an object.")
+    editorial = editorial_dir or (ROOT / "data" / "editorial")
+    records = db.get("games")
+    if not isinstance(records, dict):
+        raise RuntimeError("Cannot merge editorial files into an invalid local games collection.")
 
-    active_rows = catalog.get("games")
-    if not isinstance(active_rows, list):
-        raise RuntimeError("Cannot apply manual enrichment to an invalid catalogue.")
-
-    record_by_pid = {}
-    for key, record in (db.get("games") or {}).items():
-        if not isinstance(record, dict):
+    record_by_pid: dict[str, dict] = {}
+    by_title: dict[str, list[tuple[str, dict]]] = {}
+    for key, record in records.items():
+        if not isinstance(record, dict) or not isinstance(record.get("data"), dict):
             continue
-        pid = str(record.get("product_id") or key).strip().upper()
+        data = record["data"]
+        pid = str(record.get("product_id") or product_id_from_game(data) or key).strip().upper()
         if pid:
             record_by_pid[pid] = record
+        title = _normal_title(data.get("name"))
+        if title:
+            by_title.setdefault(title, []).append((pid, record))
 
     active_by_pid = {
         str(row.get("product_id") or product_id_from_game(row) or "").strip().upper(): row
-        for row in active_rows if isinstance(row, dict)
+        for row in catalog.get("games", []) if isinstance(row, dict)
     }
 
-    for raw_pid, raw_entry in entries.items():
-        pid = str(raw_pid).strip().upper()
-        if not re.fullmatch(r"[A-Z0-9]{8,32}", pid):
-            raise RuntimeError(f"Invalid Microsoft product ID in manual enrichment: {raw_pid!r}")
-        if not isinstance(raw_entry, dict):
-            raise RuntimeError(f"Manual enrichment record for {pid} must be an object.")
-        record = record_by_pid.get(pid)
-        if record is None:
-            raise RuntimeError(
-                f"Manual enrichment references unknown product ID {pid}. "
-                "Select a game from the local catalogue first."
-            )
-
-        data = record.setdefault("data", {})
-        if not isinstance(data, dict):
-            raise RuntimeError(f"Local game data for {pid} is invalid.")
-        row = active_by_pid.get(pid)
-        if row is None:
-            row = data
-
-        playtime = raw_entry.get("playtime", {})
-        if playtime:
-            if not isinstance(playtime, dict):
-                raise RuntimeError(f"Playtime for {pid} must be an object.")
-            numeric_fields = (
-                "main_story_hours", "main_plus_extras_hours",
-                "completionist_hours",
-            )
-            for field in numeric_fields:
-                if playtime.get(field) not in (None, ""):
-                    value = _manual_numeric(playtime[field], field, pid)
-                    data[field] = value
-                    row[field] = value
-
-            metadata_fields = {
-                "estimate_type": "playtime_estimate_type",
-                "source_url": "playtime_source_url",
-                "confidence": "playtime_confidence",
-                "last_verified": "playtime_last_verified",
-                "main_story_hours_type": "main_story_hours_type",
-                "main_story_hours_estimate_type": "main_story_hours_estimate_type",
-                "main_plus_extras_hours_type": "main_plus_extras_hours_type",
-                "completionist_hours_type": "completionist_hours_type",
-            }
-            for source_field, target_field in metadata_fields.items():
-                value = playtime.get(source_field)
-                if value not in (None, ""):
-                    if not isinstance(value, str) or len(value) > 2000:
-                        raise RuntimeError(f"{source_field} for {pid} must be short text.")
-                    data[target_field] = value.strip()
-                    row[target_field] = value.strip()
-
-            main = data.get("main_story_hours")
-            complete = data.get("completionist_hours")
-            if main is not None and complete is not None:
-                low, high = sorted((main, complete))
-                label = f"{low:g}-{high:g} Hours"
-            elif main is not None:
-                label = f"{main:g} Hours"
-            else:
-                label = data.get("playtime_hours")
-            if label:
-                data["playtime_hours"] = label
-                row["playtime_hours"] = label
-
-        descriptions = raw_entry.get("descriptions", {})
-        if descriptions:
-            if not isinstance(descriptions, dict):
-                raise RuntimeError(f"Descriptions for {pid} must be keyed by language.")
-            localized = data.get("localized_descriptions")
-            if not isinstance(localized, dict):
-                localized = {}
-            for locale, text in descriptions.items():
-                locale = str(locale).lower().strip()
-                if locale not in MANUAL_LOCALES:
-                    raise RuntimeError(f"Unsupported description locale {locale!r} for {pid}.")
-                if not isinstance(text, str) or len(text) > 20000:
-                    raise RuntimeError(f"Description for {pid}/{locale} must be text up to 20000 chars.")
-                if text.strip():
-                    localized[locale] = text.strip()
-            data["localized_descriptions"] = localized
-            row["localized_descriptions"] = copy.deepcopy(localized)
-
-        fields = raw_entry.get("fields", {})
-        if fields:
-            if not isinstance(fields, dict):
-                raise RuntimeError(f"Manual fields for {pid} must be an object.")
-            for field, value in fields.items():
-                expected_type = MANUAL_FIELD_TYPES.get(field)
-                if expected_type is None:
-                    raise RuntimeError(f"Field {field!r} is not editable through manual enrichment.")
-                if not isinstance(value, expected_type):
-                    raise RuntimeError(f"Field {field!r} has an invalid value for {pid}.")
-                if isinstance(value, str) and len(value) > 20000:
-                    raise RuntimeError(f"Field {field!r} is too long for {pid}.")
-                data[field] = copy.deepcopy(value)
-                row[field] = copy.deepcopy(value)
-
-        dlc_items = raw_entry.get("dlc", [])
-        if dlc_items:
-            if not isinstance(dlc_items, list):
-                raise RuntimeError(f"DLC for {pid} must be an array.")
-            links = data.get("dlc")
-            if not isinstance(links, list):
-                links = []
-            seen = {
-                str(item.get("canonical_content_id"))
-                for item in links if isinstance(item, dict)
-            }
-            for item in dlc_items:
-                if not isinstance(item, dict) or not item.get("name"):
-                    raise RuntimeError(f"Each DLC entry for {pid} needs a name.")
-                name = str(item["name"]).strip()
-                slug = str(item.get("slug") or _normal_title(name).replace(" ", "-")).strip("-").lower()
-                if not re.fullmatch(r"[a-z0-9][a-z0-9-]{1,100}", slug):
-                    raise RuntimeError(f"Invalid DLC slug for {pid}: {slug!r}")
-                canonical_id = "manual-dlc:" + slug
-                if canonical_id in seen:
-                    continue
-                dlc_record = {
-                    "canonical_content_id": canonical_id,
-                    "name": name,
-                    "aliases": [name],
-                    "year": item.get("year"),
-                    "entity_type": "dlc",
-                    "is_game": False,
-                    "is_dlc": True,
-                    "base_game_id": pid,
-                    "base_game_name": data.get("name") or raw_entry.get("name"),
-                    "requires_base_game": item.get("requires_base_game"),
-                    "standalone_expansion": bool(item.get("standalone_expansion", False)),
-                    "url": item.get("url") or None,
-                    "availability": {"status": "manual", "is_current": None},
-                    "manual": True,
-                }
-                existing = db.setdefault("dlc", {}).get(canonical_id)
-                if isinstance(existing, dict):
-                    existing.update(copy.deepcopy(dlc_record))
-                else:
-                    db["dlc"][canonical_id] = dlc_record
-                links.append({
-                    "canonical_content_id": canonical_id,
-                    "name": name,
-                    "url": item.get("url") or None,
-                    "requires_base_game": item.get("requires_base_game"),
-                    "standalone_expansion": bool(item.get("standalone_expansion", False)),
-                })
-                seen.add(canonical_id)
-            data["dlc"] = links
-            row["dlc"] = copy.deepcopy(links)
-
-        data["manual_enrichment_updated_at"] = overlay.get("updated_at")
-        row["manual_enrichment_updated_at"] = overlay.get("updated_at")
-        record["data"] = data
-        db.setdefault("manual_records", {})[pid] = copy.deepcopy(raw_entry)
-        db["manual_records"][pid]["updated_at"] = overlay.get("updated_at")
-
-    return {
-        "manual_game_records": len(entries),
-        "manual_dlc_records": sum(
-            len(value.get("dlc") or []) for value in entries.values()
-            if isinstance(value, dict)
-        ),
+    stats = {
+        "sources": {},
+        "matched_records": 0,
+        "applied_values": 0,
+        "unchanged_values": 0,
+        "ambiguous_matches": 0,
+        "unmatched_records": 0,
     }
 
-
-def build_manual_editorial_outputs(db: dict, overlay: dict | None = None) -> dict[Path, str]:
-    """Render hand-entered data into existing playtime, translation and DLC assets."""
-    overlay = overlay if isinstance(overlay, dict) else load_manual_enrichment()
-    entries = overlay.get("games", {})
-    if not isinstance(entries, dict):
-        raise RuntimeError("Manual enrichment games must be an object.")
-
-    products = {}
-    for key, record in (db.get("games") or {}).items():
-        if isinstance(record, dict):
-            pid = str(record.get("product_id") or key).strip().upper()
-            products[pid] = record.get("data") if isinstance(record.get("data"), dict) else {}
-
-    outputs: dict[Path, str] = {}
-    editorial = ROOT / "data" / "editorial"
-
-    # Update the existing community playtime asset without dropping any records.
-    playtime_path = editorial / "xbox-catalogue-playtime.json"
-    if any((entry.get("playtime") or {}) for entry in entries.values() if isinstance(entry, dict)):
-        payload = json.loads(playtime_path.read_text(encoding="utf-8")) if playtime_path.is_file() else {"games": []}
-        rows = payload.setdefault("games", [])
-        if not isinstance(rows, list):
-            raise RuntimeError("The local playtime asset has an invalid games collection.")
-        for raw_pid, entry in entries.items():
-            if not isinstance(entry, dict) or not isinstance(entry.get("playtime"), dict):
-                continue
-            pid = str(raw_pid).strip().upper()
-            data = products.get(pid, {})
-            name = data.get("name") or entry.get("name")
-            if not name:
-                continue
-            year = data.get("year")
-            row = next((
-                item for item in rows
-                if isinstance(item, dict)
-                and _normal_title(item.get("name")) == _normal_title(name)
-                and (not year or not item.get("year") or str(item.get("year")) == str(year))
-            ), None)
-            if row is None:
-                row = {"name": name}
-                if year:
-                    row["year"] = year
-                rows.append(row)
-            values = entry["playtime"]
-            field_map = {
-                "main_story_hours": "main_story_hours",
-                "main_plus_extras_hours": "main_plus_extras_hours",
-                "completionist_hours": "completionist_hours",
-            }
-            for source_field, target_field in field_map.items():
-                if values.get(source_field) not in (None, ""):
-                    row[target_field] = values[source_field]
-            for field in (
-                "main_story_hours_type",
-                "main_story_hours_estimate_type",
-                "main_plus_extras_hours_type",
-                "completionist_hours_type",
-            ):
-                if values.get(field) not in (None, ""):
-                    row[field] = values[field]
-            if values.get("estimate_type"):
-                row["playtime_estimate_type"] = values["estimate_type"]
-            if values.get("source_url"):
-                row["playtime_source_url"] = values["source_url"]
-            if values.get("confidence"):
-                row["playtime_confidence"] = values["confidence"]
-            if values.get("last_verified"):
-                row["last_verified"] = values["last_verified"]
-        payload["updated_at"] = overlay.get("updated_at")
-        outputs[playtime_path] = json.dumps(payload, ensure_ascii=False, indent=2) + "\n"
-
-    # Keep the existing per-language files in sync with the same manual text.
-    locale_files = {
-        "lt": ("xbox-game-pass-ultimate-lt-descriptions.json", "description"),
-        "en": ("xbox-game-pass-ultimate-en-descriptions.json", "description_en"),
-        "de": ("xbox-game-pass-ultimate-de-descriptions.json", "description"),
-        "fr": ("xbox-game-pass-ultimate-fr-descriptions.json", "description"),
-        "es": ("xbox-game-pass-ultimate-es-descriptions.json", "description"),
-    }
-    for locale, (filename, description_field) in locale_files.items():
-        relevant = [
-            (str(pid).strip().upper(), entry.get("descriptions", {}).get(locale))
-            for pid, entry in entries.items()
-            if isinstance(entry, dict)
-            and isinstance(entry.get("descriptions"), dict)
-            and entry["descriptions"].get(locale)
-        ]
-        if not relevant:
-            continue
+    def load_collection(filename: str, key: str = "games", *, required: bool = False):
         path = editorial / filename
         if not path.is_file():
-            raise RuntimeError(f"Cannot update missing localized description asset: {filename}")
-        payload = json.loads(path.read_text(encoding="utf-8"))
-        games = payload.get("games")
-        if not isinstance(games, dict):
-            raise RuntimeError(f"Localized description asset has an invalid games object: {filename}")
-        for pid, description in relevant:
-            data = products.get(pid, {})
-            source_entry = next(
-                (value for key, value in entries.items() if str(key).strip().upper() == pid and isinstance(value, dict)),
-                {},
-            )
-            name = data.get("name") or source_entry.get("name")
-            if not name:
-                raise RuntimeError(f"Cannot resolve game title for localized description {pid}/{locale}.")
-            item = games.setdefault(name, {})
-            if not isinstance(item, dict):
-                item = {}
-                games[name] = item
-            item[description_field] = str(description).strip()
-        payload["updated_at"] = overlay.get("updated_at")
-        payload["description_count"] = len(games)
-        outputs[path] = json.dumps(payload, ensure_ascii=False, indent=2) + "\n"
+            if required:
+                raise RuntimeError(f"Required specialized editorial source is missing: {filename}")
+            return []
+        try:
+            payload = json.loads(path.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError) as exc:
+            raise RuntimeError(f"Cannot read specialized editorial source {filename}: {exc}") from exc
+        values = payload.get(key) if isinstance(payload, dict) else None
+        if isinstance(values, dict):
+            return values
+        if isinstance(values, list):
+            return values
+        raise RuntimeError(f"Specialized editorial source {filename} must contain a {key} collection.")
 
-    # Mirror hand-entered DLC relations into the existing separate DLC index.
-    dlc_index_path = editorial / "xbox-catalogue-dlc-index.json"
-    if any(entry.get("dlc") for entry in entries.values() if isinstance(entry, dict)):
-        payload = json.loads(dlc_index_path.read_text(encoding="utf-8")) if dlc_index_path.is_file() else {"schema_version": 1, "records": []}
-        records = payload.setdefault("records", [])
-        if not isinstance(records, list):
-            raise RuntimeError("The local DLC index has an invalid records collection.")
-        by_id = {
-            str(item.get("canonical_content_id")): item
-            for item in records if isinstance(item, dict) and item.get("canonical_content_id")
-        }
-        for raw_pid, entry in entries.items():
-            if not isinstance(entry, dict):
+    def resolve(item: dict):
+        pid = str(item.get("product_id") or product_id_from_game(item) or "").strip().upper()
+        if pid and pid in record_by_pid:
+            return pid, record_by_pid[pid], None
+        title = _normal_title(item.get("name"))
+        if not title:
+            return None, None, "unmatched"
+        candidates = by_title.get(title, [])
+        year = item.get("year") or item.get("release_year")
+        if year:
+            candidates = [
+                candidate for candidate in candidates
+                if str(candidate[1].get("data", {}).get("year") or "") == str(year)
+            ]
+            if not candidates:
+                return None, None, "unmatched"
+        if len(candidates) == 1:
+            return candidates[0][0], candidates[0][1], None
+        return None, None, "ambiguous" if candidates else "unmatched"
+
+    def apply_item(source_name: str, item: dict, allowed: set[str], *, overwrite: bool = True):
+        pid, record, issue = resolve(item)
+        if issue:
+            stats["ambiguous_matches" if issue == "ambiguous" else "unmatched_records"] += 1
+            return
+        data = record.setdefault("data", {})
+        row = active_by_pid.get(pid, data)
+        applied = 0
+        unchanged = 0
+        for field in allowed:
+            value = item.get(field)
+            if value in (None, "", [] , {}):
                 continue
-            pid = str(raw_pid).strip().upper()
-            base_data = products.get(pid, {})
-            for item in entry.get("dlc") or []:
-                slug = str(item.get("slug") or _normal_title(item.get("name")).replace(" ", "-")).strip("-").lower()
-                canonical_id = "manual-dlc:" + slug
-                record = {
-                    "canonical_content_id": canonical_id,
-                    "name": item["name"],
-                    "aliases": [item["name"]],
-                    "year": item.get("year"),
-                    "entity_type": "dlc",
-                    "is_game": False,
-                    "is_dlc": True,
-                    "base_game_id": pid,
-                    "base_game_name": base_data.get("name") or entry.get("name"),
-                    "requires_base_game": item.get("requires_base_game"),
-                    "standalone_expansion": bool(item.get("standalone_expansion", False)),
-                    "url": item.get("url") or None,
-                    "manual": True,
-                    "sources": [{"kind": "manual_game_enrichment"}],
-                }
-                if canonical_id in by_id:
-                    by_id[canonical_id].update(record)
+            if field == "localized_descriptions" and isinstance(value, dict):
+                current = data.get(field) if isinstance(data.get(field), dict) else {}
+                merged_locales = copy.deepcopy(current)
+                for locale, description in value.items():
+                    if not isinstance(locale, str) or not re.fullmatch(r"[a-z]{2}", locale):
+                        continue
+                    if isinstance(description, str) and description.strip():
+                        merged_locales[locale] = description.strip()
+                if merged_locales != current:
+                    data[field] = merged_locales
+                    row[field] = copy.deepcopy(merged_locales)
+                    applied += 1
                 else:
-                    records.append(record)
-                    by_id[canonical_id] = record
-        payload["record_count"] = len(records)
-        payload["updated_at"] = overlay.get("updated_at")
-        outputs[dlc_index_path] = json.dumps(payload, ensure_ascii=False, indent=2) + "\n"
+                    unchanged += 1
+                continue
+            current = data.get(field)
+            if overwrite or current in (None, "", [], {}):
+                if current != value:
+                    data[field] = copy.deepcopy(value)
+                    row[field] = copy.deepcopy(value)
+                    applied += 1
+                else:
+                    unchanged += 1
+        source_map = item.get("localized_description_sources")
+        if isinstance(source_map, dict):
+            current_sources = data.get("localized_description_sources")
+            merged_sources = copy.deepcopy(current_sources) if isinstance(current_sources, dict) else {}
+            for locale, provenance in source_map.items():
+                if (
+                    isinstance(locale, str)
+                    and re.fullmatch(r"[a-z]{2}", locale)
+                    and isinstance(provenance, dict)
+                    and provenance
+                ):
+                    merged_sources[locale] = copy.deepcopy(provenance)
+            if merged_sources != current_sources:
+                data["localized_description_sources"] = merged_sources
+                row["localized_description_sources"] = copy.deepcopy(merged_sources)
+                applied += 1
+            else:
+                unchanged += 1
+        if applied or unchanged:
+            stats["matched_records"] += 1
+            stats["applied_values"] += applied
+            stats["unchanged_values"] += unchanged
 
-    return outputs
+    local_fields = {"game_modes", "game_style"}
+    playtime_fields = {
+        "playtime_category", "playtime_hours", "main_story_hours",
+        "main_story_hours_display", "main_story_hours_type",
+        "main_story_hours_estimate_type", "playtime_estimate_type",
+        "playtime_source_url", "playtime_source_label", "playtime_confidence",
+        "playtime_last_verified", "last_verified", "source_record_type",
+        "playtime_cross_check_url", "playtime_archive_note",
+        "estimated_playtime_min_hours", "estimated_playtime_max_hours",
+        "estimated_average_playtime_hours", "main_plus_extras_hours",
+        "main_plus_extras_hours_type", "main_plus_extras_hours_estimate_type",
+        "completionist_hours", "completionist_hours_type",
+        "completionist_hours_estimate_type",
+    }
+    for filename, allowed in (
+        ("xbox-catalogue-local-metadata.json", local_fields),
+        ("xbox-catalogue-playtime.json", playtime_fields),
+    ):
+        rows = load_collection(filename)
+        before = stats["applied_values"]
+        before_matched = stats["matched_records"]
+        before_unchanged = stats["unchanged_values"]
+        for item in rows:
+            if isinstance(item, dict):
+                apply_item(filename, item, allowed)
+        stats["sources"][filename] = {
+            "rows": len(rows),
+            "matched_records": stats["matched_records"] - before_matched,
+            "applied_values": stats["applied_values"] - before,
+            "unchanged_values": stats["unchanged_values"] - before_unchanged,
+        }
+
+    # Language-specific files own only their language's description text.
+    # Every language file owns only its language-specific description field.
+    # This glob intentionally includes future/legacy language codes, so adding a
+    # specialized translation source does not require changing the merge pipeline.
+    for path in sorted(editorial.glob("xbox-game-pass-ultimate-*-descriptions.json")):
+        match = re.fullmatch(r"xbox-game-pass-ultimate-([a-z]{2})-descriptions\.json", path.name)
+        if not match:
+            continue
+        locale = match.group(1).lower()
+        rows = load_collection(path.name)
+        before = stats["applied_values"]
+        before_matched = stats["matched_records"]
+        before_unchanged = stats["unchanged_values"]
+        for name, value in rows.items():
+            if not isinstance(value, dict):
+                continue
+            text = value.get("description_en") if locale == "en" else value.get("description")
+            if not isinstance(text, str) or not text.strip():
+                continue
+            editorial_provenance = value.get("editorial_provenance")
+            item = {
+                "product_id": value.get("product_id"),
+                "name": name,
+                "localized_descriptions": {locale: text.strip()},
+            }
+            if isinstance(editorial_provenance, dict) and editorial_provenance:
+                item["localized_description_sources"] = {locale: editorial_provenance}
+            apply_item(path.name, item, {"localized_descriptions"})
+        stats["sources"][path.name] = {
+            "rows": len(rows),
+            "matched_records": stats["matched_records"] - before_matched,
+            "applied_values": stats["applied_values"] - before,
+            "unchanged_values": stats["unchanged_values"] - before_unchanged,
+        }
+
+    # Editorial DLC metadata may enrich a Microsoft-listed Durable row, but it
+    # cannot create Game Pass membership or publish an inactive DLC.
+    dlc_index = load_collection("xbox-catalogue-dlc-index.json", key="records")
+    dlc_by_alias = {}
+    for entry in dlc_index:
+        if not isinstance(entry, dict):
+            continue
+        for alias in [entry.get("name"), *(entry.get("aliases") or [])]:
+            key = _dlc_alias_key(alias)
+            if key:
+                dlc_by_alias[key] = entry
+    for dlc in catalog.get("gamepass_dlc", []):
+        if not isinstance(dlc, dict):
+            continue
+        entry = dlc_by_alias.get(_dlc_alias_key(dlc.get("name")))
+        if not entry:
+            continue
+        base_id = entry.get("base_game_product_id") or entry.get("base_game_id")
+        base_name = entry.get("base_game_name")
+        if base_id and str(base_id).strip().upper() in record_by_pid:
+            dlc["base_game_product_id"] = str(base_id).strip().upper()
+            base_data = record_by_pid[dlc["base_game_product_id"]].get("data", {})
+            dlc["base_game_name"] = base_data.get("name") or base_name
+            base_game = active_by_pid.get(dlc["base_game_product_id"])
+            base_game_url = (
+                base_game.get("url") if isinstance(base_game, dict)
+                else base_data.get("url") if isinstance(base_data, dict)
+                else None
+            )
+            if isinstance(base_game_url, str) and base_game_url.startswith("https://www.xbox.com/"):
+                dlc["base_game_url"] = base_game_url
+        elif base_name:
+            candidates = [
+                game for game in catalog.get("games", [])
+                if _normal_title(game.get("name")) == _normal_title(base_name)
+            ]
+            if len(candidates) == 1:
+                dlc["base_game_product_id"] = product_id_from_game(candidates[0])
+                dlc["base_game_name"] = candidates[0].get("name")
+                dlc["base_game_url"] = candidates[0].get("url")
+
+    return stats
+
+
+def _quarantine_unverified_legacy_dlc(db: dict) -> int:
+    """Deactivate legacy DLC rows that lack verified Microsoft Durable identity.
+
+    The legacy database could mark curated editorial rows as active based on old
+    title/plan data. Keep their metadata, IDs and former-game history intact, but
+    do not expose them as Game Pass DLC until a current Microsoft snapshot proves
+    an exact Product ID, Durable product type and active Game Pass membership.
+    """
+    collection = db.get("dlc")
+    if not isinstance(collection, dict):
+        raise RuntimeError("Local DB DLC collection is invalid.")
+
+    quarantined = 0
+    for key, record in collection.items():
+        if not isinstance(record, dict):
+            raise RuntimeError(f"Invalid DLC record: {key}")
+        availability = record.get("availability")
+        if not isinstance(availability, dict) or availability.get("is_current") is not True:
+            continue
+
+        product_id = str(record.get("product_id") or "").strip().upper()
+        product_type = str(record.get("microsoft_product_type") or "").strip().casefold()
+        plans = availability.get("plans")
+        microsoft = record.get("microsoft")
+        verified = (
+            bool(product_id)
+            and product_type == "durable"
+            and isinstance(plans, list)
+            and bool(plans)
+            and set(plans).issubset(PLAN_ORDER)
+            and isinstance(microsoft, dict)
+            and str(microsoft.get("product_id") or "").strip().upper() == product_id
+        )
+        if verified:
+            continue
+
+        # Copy the legacy status exactly once, so repeated loads remain idempotent.
+        if "legacy_unverified_availability" not in record:
+            record["legacy_unverified_availability"] = copy.deepcopy(availability)
+        record["availability"] = {
+            **availability,
+            "status": "unverified",
+            "is_current": False,
+            "plans": [],
+            "last_sync_source": "legacy-dlc-quarantine",
+        }
+        record["eligibility_status"] = "awaiting_microsoft_confirmation"
+        record["legacy_eligibility_reason"] = (
+            "Legacy active status did not include a verified Microsoft Product ID, "
+            "Durable product type and matching Microsoft product record."
+        )
+        quarantined += 1
+
+    return quarantined
+
+
+def load_local_database(db_path: Path | None = None) -> dict:
+    """Load the durable DB and quarantine unverified legacy DLC without deleting it."""
+    path = db_path or DEFAULT_DB_PATH
+    db = _load_json(path)
+    if db is None:
+        raise RuntimeError(
+            f"Persistent local database is missing: {path}. "
+            "Refusing to bootstrap from a generated storefront catalogue."
+        )
+    _quarantine_unverified_legacy_dlc(db)
+    validate_local_database(db)
+    return db
 
 
 def merge_local_catalogue(
     fresh_catalog: dict,
-    previous_catalog: dict,
+    previous_catalog: dict | None = None,
     db_path: Path | None = None,
     now: str | None = None,
     non_game_products: dict | None = None,
     excluded_count: int | None = None,
     persist: bool = True,
+    local_database: dict | None = None,
 ) -> tuple[dict, dict]:
     """Upsert current Microsoft games into the durable local DB and return site view.
 
@@ -666,13 +565,38 @@ def merge_local_catalogue(
     """
     path = db_path or DEFAULT_DB_PATH
     timestamp = now or utc_now()
-    db = _load_json(path)
+    db = copy.deepcopy(local_database) if isinstance(local_database, dict) else _load_json(path)
     if db is None:
-        db = bootstrap_database(previous_catalog, path, persist=persist)
+        raise RuntimeError(
+            "Persistent local database is missing. Refusing to regenerate it from xbox-essential.json."
+        )
+    if not isinstance(db, dict):
+        raise RuntimeError("Persistent local database is invalid.")
+    db.pop("manual_records", None)
 
     records = db.get("games")
     if not isinstance(records, dict):
         raise RuntimeError("Local DB games collection is invalid.")
+
+    # The former overlay has been migrated into the dedicated playtime,
+    # localization and gameplay-metadata sources. Remove its duplicated DB
+    # shadow fields on the next validated sync; the domain loader re-applies
+    # their current values and provenance later in the same pipeline.
+    for record in records.values():
+        if not isinstance(record, dict):
+            continue
+        data = record.get("data")
+        if not isinstance(data, dict):
+            continue
+        data.pop("editorial", None)
+        data.pop("manual_enrichment_updated_at", None)
+
+    db["source_policy"] = {
+        "microsoft": "product identity, Game Pass membership, official dates, descriptions, artwork, screenshots, trailers, approximate install size and content ratings",
+        "local": "dedicated JSON domains own translations and their provenance, playtime and its provenance, game modes/style, community data and editorial notes; Microsoft-owned product facts and media cannot be overridden",
+        "dlc": "only Microsoft Durable products currently listed in a Game Pass plan are active; base-game relations require an explicit or unambiguous Microsoft product identity",
+        "deletion": "records are never deleted by automated synchronization",
+    }
     if not isinstance(db.get("dlc", {}), dict):
         raise RuntimeError("Local DB DLC collection is invalid.")
     if not isinstance(db.get("non_game_products", {}), dict):
@@ -811,42 +735,9 @@ def merge_local_catalogue(
         if not pid:
             raise RuntimeError(f"Microsoft game has no stable product ID: {fresh.get('name')!r}")
 
-        dlc_key = dlc_alias_lookup.get(_dlc_alias_key(fresh.get("name")))
-        if dlc_key:
-            dlc_record = db["dlc"][dlc_key]
-            product_ids = dlc_record.setdefault("microsoft_product_ids", [])
-            if pid not in product_ids:
-                product_ids.append(pid)
-            old_dlc_availability = dlc_record.get("availability")
-            first_dlc_seen = (
-                old_dlc_availability.get("first_imported_at")
-                if isinstance(old_dlc_availability, dict) else None
-            ) or timestamp
-            dlc_record["availability"] = {
-                "status": "active",
-                "is_current": True,
-                "plans": list(fresh.get("plans") or []),
-                "first_imported_at": first_dlc_seen,
-                "last_seen_at": timestamp,
-                "last_sync_source": "Microsoft Xbox Game Pass public catalog",
-            }
-            dlc_record["microsoft"] = {
-                field: copy.deepcopy(fresh[field])
-                for field in (
-                    "product_id", "source_product_ids", "name", "url",
-                    "plans", "new_plans", "leaving_plans",
-                    "plan_added_dates", "leaving_dates",
-                    "release_date", "year", "developer", "publisher",
-                    "genres", "platforms",
-                )
-                if field in fresh
-            }
-            dlc_record["entity_type"] = "dlc"
-            dlc_record["is_game"] = False
-            dlc_record["is_dlc"] = True
-            active_dlc_keys.add(dlc_key)
-            continue
-
+        # A Microsoft ProductType=Game row is always a game, even when a
+        # similarly named editorial DLC record exists. Only the separate
+        # Microsoft-listed Durable feed below can activate a DLC record.
         key = pid
         old_key = key if key in records else None
         if old_key is None:
@@ -888,6 +779,71 @@ def merge_local_catalogue(
         records[record_key] = record
         used.add(record_key)
         active_rows.append(merged)
+
+    # Upsert only Durable products Microsoft explicitly lists in a Game Pass
+    # plan. The editorial DLC registry is a metadata hint, never a membership source.
+    fresh_dlc = fresh_catalog.get("gamepass_dlc", [])
+    if not isinstance(fresh_dlc, list):
+        raise RuntimeError("Microsoft Game Pass DLC collection must be an array.")
+    seen_dlc_products = set()
+    for fresh_item in fresh_dlc:
+        if not isinstance(fresh_item, dict):
+            raise RuntimeError("Microsoft Game Pass DLC contains an invalid record.")
+        product_id = str(fresh_item.get("product_id") or "").strip().upper()
+        name = str(fresh_item.get("name") or "").strip()
+        plans = fresh_item.get("plans")
+        if not product_id or not name or not isinstance(plans, list) or not plans:
+            raise RuntimeError("Microsoft Game Pass DLC requires a product ID, name and active plan.")
+        if str(fresh_item.get("microsoft_product_type") or fresh_item.get("product_type") or "").casefold() != "durable":
+            raise RuntimeError(f"Non-Durable product was included in the DLC feed: {name}")
+        if product_id in seen_dlc_products:
+            raise RuntimeError(f"Duplicate Microsoft DLC product ID: {product_id}")
+        seen_dlc_products.add(product_id)
+
+        key = "microsoft-dlc:" + product_id
+        old_key = next((
+            candidate_key for candidate_key, candidate in db["dlc"].items()
+            if isinstance(candidate, dict) and (
+                str(candidate.get("product_id") or "").strip().upper() == product_id
+                or product_id in {
+                    str(value).strip().upper()
+                    for value in (candidate.get("microsoft_product_ids") or [])
+                }
+            )
+        ), None)
+        if old_key and old_key != key:
+            key = old_key
+        record = copy.deepcopy(db["dlc"].get(key) or {})
+        previous_availability = record.get("availability")
+        first_seen = (
+            previous_availability.get("first_imported_at")
+            if isinstance(previous_availability, dict) else None
+        ) or timestamp
+        record.update({
+            "canonical_content_id": record.get("canonical_content_id") or key,
+            "product_id": product_id,
+            "microsoft_product_ids": [product_id],
+            "name": name,
+            "aliases": list(dict.fromkeys([name, *(record.get("aliases") or [])])),
+            "year": fresh_item.get("year"),
+            "entity_type": "dlc",
+            "is_game": False,
+            "is_dlc": True,
+            "base_game_product_id": fresh_item.get("base_game_product_id"),
+            "base_game_name": fresh_item.get("base_game_name"),
+            "microsoft_product_type": "Durable",
+            "microsoft": copy.deepcopy(fresh_item),
+            "availability": {
+                "status": "active",
+                "is_current": True,
+                "plans": list(plans),
+                "first_imported_at": first_seen,
+                "last_seen_at": timestamp,
+                "last_sync_source": "Microsoft Xbox Game Pass public catalog",
+            },
+        })
+        db["dlc"][key] = record
+        active_dlc_keys.add(key)
 
     # DLC is retained separately and only marked inactive when Microsoft no longer
     # lists it. Its editorial metadata and playtime are never removed.
@@ -942,6 +898,14 @@ def merge_local_catalogue(
 
     site_view = copy.deepcopy(fresh_catalog)
     site_view["games"] = active_rows
+    site_view["gamepass_dlc"] = [
+        copy.deepcopy(record.get("microsoft"))
+        for record in db["dlc"].values()
+        if isinstance(record, dict)
+        and (record.get("availability") or {}).get("is_current") is True
+        and isinstance(record.get("microsoft"), dict)
+    ]
+    site_view["gamepass_dlc_count"] = len(site_view["gamepass_dlc"])
 
     # Recalculate storefront counts after explicit DLC rows are excluded.
     site_counts = {
@@ -1007,19 +971,23 @@ def save_local_database(db: dict, db_path: Path | None = None) -> None:
 
 
 def filter_dlc_from_upcoming(upcoming: dict, db: dict) -> dict:
-    """Remove only manually classified DLC from the Upcoming games feed."""
-    aliases = set()
+    """Exclude upcoming entries only when the exact Microsoft Product ID is active Durable DLC."""
+    durable_ids = set()
     for record in (db.get("dlc") or {}).values():
         if not isinstance(record, dict):
             continue
-        values = [record.get("name"), *(record.get("aliases") or [])]
-        local_data = record.get("local_data")
-        if isinstance(local_data, dict):
-            values.append(local_data.get("name"))
-        for value in values:
-            key = _dlc_alias_key(value)
-            if key:
-                aliases.add(key)
+        availability = record.get("availability") or {}
+        if (
+            availability.get("is_current") is not True
+            or str(record.get("microsoft_product_type") or "").casefold() != "durable"
+        ):
+            continue
+        product_ids = record.get("microsoft_product_ids") or []
+        product_ids = [*product_ids, record.get("product_id")]
+        durable_ids.update(
+            str(pid).strip().upper()
+            for pid in product_ids if isinstance(pid, str) and pid.strip()
+        )
 
     result = copy.deepcopy(upcoming)
     games = result.get("games")
@@ -1027,12 +995,12 @@ def filter_dlc_from_upcoming(upcoming: dict, db: dict) -> dict:
         raise RuntimeError("Upcoming feed games collection is invalid.")
     result["games"] = [
         game for game in games
-        if not isinstance(game, dict) or _dlc_alias_key(game.get("name")) not in aliases
+        if not isinstance(game, dict) or product_id_from_game(game) not in durable_ids
     ]
     result["count"] = len(result["games"])
     result["local_classification"] = {
         "excluded_dlc_count": len(games) - len(result["games"]),
-        "source": "Subli.one local DLC registry",
+        "source": "Microsoft active Durable product IDs",
     }
     return result
 
@@ -1053,6 +1021,28 @@ def validate_storefront_catalogue(catalogue: dict) -> dict:
             if pid in seen_ids:
                 raise RuntimeError(f"Duplicate product ID in storefront catalogue: {pid}")
             seen_ids.add(pid)
+
+
+    dlc_rows = catalogue.get("gamepass_dlc", [])
+    if not isinstance(dlc_rows, list):
+        raise RuntimeError("Storefront Game Pass DLC collection must be an array.")
+    seen_dlc_ids = set()
+    for dlc in dlc_rows:
+        if not isinstance(dlc, dict) or not dlc.get("name"):
+            raise RuntimeError("Storefront Game Pass DLC contains an invalid row.")
+        pid = str(dlc.get("product_id") or "").strip().upper()
+        if not pid or pid in seen_dlc_ids:
+            raise RuntimeError(f"Storefront Game Pass DLC has a missing or duplicate product ID: {pid!r}")
+        seen_dlc_ids.add(pid)
+        if str(dlc.get("microsoft_product_type") or "").casefold() != "durable":
+            raise RuntimeError(f"Non-Durable product leaked into Game Pass DLC: {dlc.get('name')}")
+        plans = dlc.get("plans")
+        if not isinstance(plans, list) or not plans or not set(plans).issubset(PLAN_ORDER):
+            raise RuntimeError(f"Game Pass DLC has invalid membership plans: {dlc.get('name')}")
+        if dlc.get("is_dlc") is not True or dlc.get("entity_type") != "dlc":
+            raise RuntimeError(f"Game Pass DLC has no explicit DLC classification: {dlc.get('name')}")
+    if catalogue.get("gamepass_dlc_count", len(dlc_rows)) != len(dlc_rows):
+        raise RuntimeError("Game Pass DLC count does not match the published DLC rows.")
 
     expected_counts = {
         plan: sum(plan in (game.get("plans") or []) for game in games)
@@ -1093,11 +1083,25 @@ def validate_local_database(db: dict) -> dict:
         if (record.get("availability") or {}).get("is_current"):
             active += 1
 
+    active_dlc_ids = set()
     for key, record in dlc.items():
         if not isinstance(record, dict):
             raise RuntimeError(f"Invalid DLC record: {key}")
         if record.get("entity_type", "dlc") != "dlc":
             raise RuntimeError(f"Non-DLC record found in DLC collection: {key}")
+        availability = record.get("availability") or {}
+        if availability.get("is_current") is True:
+            pid = str(record.get("product_id") or "").strip().upper()
+            if not pid or pid in active_dlc_ids:
+                raise RuntimeError(f"Active DLC has a missing or duplicate Microsoft product ID: {key}")
+            active_dlc_ids.add(pid)
+            if str(record.get("microsoft_product_type") or "").casefold() != "durable":
+                raise RuntimeError(f"Active DLC is not a Microsoft Durable product: {key}")
+            plans = availability.get("plans")
+            if not isinstance(plans, list) or not plans or not set(plans).issubset(PLAN_ORDER):
+                raise RuntimeError(f"Active DLC has invalid Game Pass membership: {key}")
+            if not isinstance(record.get("microsoft"), dict):
+                raise RuntimeError(f"Active DLC is missing its Microsoft product data: {key}")
 
     return {
         "game_records": len(games),
@@ -1105,5 +1109,4 @@ def validate_local_database(db: dict) -> dict:
         "retained_unavailable_records": len(games) - active,
         "dlc_records": len(dlc),
         "non_game_product_records": len(non_game),
-        "manual_records": len(db.get("manual_records") or {}),
     }

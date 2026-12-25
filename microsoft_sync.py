@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import argparse
+import copy
 import json
 import os
 import tempfile
@@ -11,12 +12,15 @@ from pathlib import Path
 from urllib.parse import urlparse
 
 from catalogue_helpers import PLAN_ORDER, render_upcoming_html
-from microsoft_catalog import MicrosoftCatalog
-from microsoft_compat import build_added_dates_index, build_catalog, build_upcoming_feed, title_key
+from microsoft_catalog import MicrosoftCatalog, _related_product_ids
+from microsoft_compat import (
+    build_added_dates_index, build_catalog, build_upcoming_feed, title_key,
+    _all_images, _content_rating, _image, _screenshots, _size_bytes, _trailers,
+)
 from local_catalogue import (
-    apply_manual_enrichment,
-    build_manual_editorial_outputs,
+    apply_specialized_editorial_data,
     filter_dlc_from_upcoming,
+    load_local_database,
     merge_local_catalogue,
     save_local_database,
     validate_local_database,
@@ -28,22 +32,9 @@ CATALOG_PATH = ROOT / "xbox-essential.json"
 UPCOMING_JSON_PATH = ROOT / "upcoming-game-pass-games.json"
 UPCOMING_HTML_PATH = ROOT / "upcoming-game-pass-games.html"
 ADDED_DATES_PATH = ROOT / "xbox-essential-added-dates.json"
+GAMEPASS_DLC_PATH = ROOT / "data" / "editorial" / "xbox-catalogue-gamepass-dlc.json"
 SOURCE_NAME = "Microsoft Xbox Game Pass public catalog"
 LEGACY_HOST = "gamescriptions.com"
-
-
-def load_previous_catalog() -> dict:
-    if not CATALOG_PATH.exists():
-        raise RuntimeError(
-            "The previous published catalogue is missing. Refusing to publish without a metadata cache."
-        )
-    try:
-        payload = json.loads(CATALOG_PATH.read_text(encoding="utf-8"))
-    except (OSError, json.JSONDecodeError) as exc:
-        raise RuntimeError(f"Cannot read the previous published catalogue: {exc}") from exc
-    if not isinstance(payload, dict) or not isinstance(payload.get("games"), list):
-        raise RuntimeError("The previous catalogue does not match the expected site schema.")
-    return payload
 
 
 def _count_plan_rows(games: list[dict]) -> dict[str, int]:
@@ -76,6 +67,11 @@ def validate_outputs(snapshot: dict, catalog: dict, upcoming: dict) -> dict:
     if any(not value for value in ids) or len(ids) != len(set(ids)):
         raise RuntimeError("Microsoft source contains missing or duplicate canonical product IDs.")
 
+    catalogue_by_pid = {
+        str(game.get("product_id") or "").strip().upper(): game for game in games
+    }
+    source_products = snapshot.get("products") or {}
+    product_to_canonical = snapshot.get("product_to_canonical") or {}
     urls = []
     normalized_titles = []
     for game in games:
@@ -97,9 +93,35 @@ def validate_outputs(snapshot: dict, catalog: dict, upcoming: dict) -> dict:
             raise RuntimeError(f"Non-Microsoft game URL found for {name}: {url}")
         urls.append(url)
         normalized_titles.append(title_key(name))
-        for field in ("genres", "game_modes", "game_style", "platforms"):
+        for field in ("genres", "game_modes", "game_style", "platforms", "related_games"):
             if not isinstance(game.get(field, []), list):
                 raise RuntimeError(f"{field} must be an array for {name}.")
+        source_product = source_products.get(str(game.get("product_id") or "").strip().upper())
+        expected_related = set()
+        if isinstance(source_product, dict):
+            for related_id in _related_product_ids(source_product):
+                canonical_id = str(product_to_canonical.get(related_id, related_id) or "").strip().upper()
+                if canonical_id and canonical_id != str(game.get("product_id") or "").strip().upper() and canonical_id in catalogue_by_pid:
+                    expected_related.add(canonical_id)
+        actual_related = set()
+        for relation in game.get("related_games", []):
+            if not isinstance(relation, dict):
+                raise RuntimeError(f"Related-game row is invalid for {name}.")
+            related_id = str(relation.get("product_id") or "").strip().upper()
+            if (
+                not related_id
+                or related_id == str(game.get("product_id") or "").strip().upper()
+                or related_id in actual_related
+                or related_id not in catalogue_by_pid
+                or relation.get("name") != catalogue_by_pid[related_id].get("name")
+            ):
+                raise RuntimeError(f"Related-game Product ID does not reconcile with Microsoft for {name}.")
+            relation_url = urlparse(str(relation.get("url") or ""))
+            if relation_url.scheme != "https" or relation_url.hostname != "www.xbox.com":
+                raise RuntimeError(f"Related-game Store URL is invalid for {name}.")
+            actual_related.add(related_id)
+        if actual_related != expected_related:
+            raise RuntimeError(f"Related-game Product IDs differ from Microsoft's explicit relationships for {name}.")
         for field in ("plan_added_dates", "plan_added_date_sources", "plan_added_date_precision", "plan_added_date_platforms"):
             if not isinstance(game.get(field, {}), dict):
                 raise RuntimeError(f"{field} must be an object for {name}.")
@@ -154,6 +176,94 @@ def validate_outputs(snapshot: dict, catalog: dict, upcoming: dict) -> dict:
     }
 
 
+def validate_microsoft_field_flow(snapshot: dict, catalogue: dict, local_db: dict) -> dict:
+    """Fail closed if Microsoft-owned fields disappear in mapping or local persistence."""
+    products = snapshot.get("products")
+    if not isinstance(products, dict):
+        raise RuntimeError("Microsoft product hydration is missing from the validated snapshot.")
+    local_games = local_db.get("games")
+    if not isinstance(local_games, dict):
+        raise RuntimeError("Local DB games collection is invalid during Microsoft field-flow validation.")
+
+    records_by_pid = {}
+    for key, record in local_games.items():
+        if not isinstance(record, dict):
+            continue
+        data = record.get("data") if isinstance(record.get("data"), dict) else {}
+        pid = str(record.get("product_id") or data.get("product_id") or key).strip().upper()
+        if pid:
+            records_by_pid[pid] = data
+
+    fields = (
+        "cover_url", "image_hero_url", "image_titled_hero_url", "images",
+        "screenshot_urls", "trailers", "microsoft_trailers_raw", "approximate_size_bytes",
+        "content_rating", "content_rating_system", "content_rating_value",
+        "content_rating_age", "microsoft_product_type", "related_games",
+    )
+    checked = 0
+    nonempty_source_fields = {field: 0 for field in fields}
+    for game in catalogue.get("games", []):
+        pid = str(game.get("product_id") or "").strip().upper()
+        product = products.get(pid)
+        local = records_by_pid.get(pid)
+        if not pid or not isinstance(product, dict) or not isinstance(local, dict):
+            raise RuntimeError(f"Cannot trace Microsoft game {game.get('name')!r} into its local DB record.")
+        expected_rating = _content_rating(product)
+        expected = {
+            "cover_url": _image(product, "Image_Poster", "Image_Tile"),
+            "image_hero_url": _image(product, "Image_Hero"),
+            "image_titled_hero_url": _image(product, "Image_TitledHero"),
+            "images": _all_images(product),
+            "screenshot_urls": _screenshots(product),
+            "trailers": _trailers(product),
+            "microsoft_trailers_raw": copy.deepcopy(product.get("Trailers") or []),
+            "approximate_size_bytes": _size_bytes(product),
+            "content_rating": expected_rating[0],
+            "content_rating_system": expected_rating[1],
+            "content_rating_value": expected_rating[2],
+            "content_rating_age": expected_rating[3],
+            "microsoft_product_type": str(product.get("ProductType") or "Game"),
+            "related_games": copy.deepcopy(game.get("related_games") or []),
+        }
+        for field in fields:
+            value = expected[field]
+            if value not in (None, "", [], {}):
+                nonempty_source_fields[field] += 1
+            if game.get(field) != value:
+                raise RuntimeError(
+                    f"Microsoft-to-catalogue mapping lost or changed {field} for {game.get('name')!r}."
+                )
+            if local.get(field) != value:
+                raise RuntimeError(
+                    f"Microsoft-to-local-DB persistence lost or changed {field} for {game.get('name')!r}."
+                )
+        checked += 1
+
+    source_dlc = snapshot.get("gamepass_dlc", [])
+    published_dlc = catalogue.get("gamepass_dlc", [])
+    if not isinstance(source_dlc, list) or not isinstance(published_dlc, list):
+        raise RuntimeError("Microsoft Game Pass DLC is not represented as an array.")
+    source_ids = {str(item.get("product_id") or "").strip().upper() for item in source_dlc}
+    published_ids = {str(item.get("product_id") or "").strip().upper() for item in published_dlc}
+    if "" in source_ids or source_ids != published_ids:
+        raise RuntimeError("Microsoft-listed Game Pass DLC IDs differ from the final catalogue.")
+    active_dlc = {
+        str(record.get("product_id") or "").strip().upper()
+        for record in (local_db.get("dlc") or {}).values()
+        if isinstance(record, dict) and (record.get("availability") or {}).get("is_current") is True
+    }
+    if source_ids != active_dlc:
+        raise RuntimeError("Microsoft Game Pass DLC IDs differ from active local DB DLC records.")
+
+    return {
+        "microsoft_game_rows_checked": checked,
+        "microsoft_fields_checked": list(fields),
+        "nonempty_source_field_coverage": nonempty_source_fields,
+        "gamepass_dlc_rows_checked": len(source_dlc),
+        "gamepass_dlc_local_records_reconciled": len(active_dlc),
+    }
+
+
 def _atomic_write(path: Path, text: str) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     fd, temp_name = tempfile.mkstemp(prefix=path.name + ".", suffix=".tmp", dir=str(path.parent))
@@ -182,27 +292,24 @@ def main() -> None:
     parser.add_argument("--language", default=os.getenv("XBOX_LANGUAGE", "en-US"))
     args = parser.parse_args()
 
-    previous_catalog = load_previous_catalog()
+    # The durable local DB is the only persistence source. The generated
+    # storefront JSON is an output, never a bootstrap or backup dependency.
+    local_db_seed = load_local_database()
     snapshot = MicrosoftCatalog(args.market, args.language).snapshot()
-    upcoming = build_upcoming_feed(snapshot, previous_catalog)
-    source_catalog = build_catalog(snapshot, previous_catalog, upcoming)
+    upcoming = build_upcoming_feed(snapshot)
+    source_catalog = build_catalog(snapshot, upcoming_feed=upcoming)
 
     # First validate the complete upstream snapshot before any local mutation.
-    # This still checks the exact Microsoft plan counts and source consistency.
     summary = validate_outputs(snapshot, source_catalog, upcoming)
 
-    # The persistent local database is the source of truth for all data that
-    # Microsoft does not own. Sync updates only explicit Microsoft fields;
-    # previously known games are retained as unavailable records, never deleted.
     catalog, local_db = merge_local_catalogue(
         source_catalog,
-        previous_catalog,
         non_game_products=snapshot.get("product_type_excluded_sample"),
         excluded_count=snapshot.get("product_type_excluded_count"),
         persist=False,
+        local_database=local_db_seed,
     )
-    manual_summary = apply_manual_enrichment(catalog, local_db)
-    manual_editorial_outputs = build_manual_editorial_outputs(local_db)
+    specialized_summary = apply_specialized_editorial_data(catalog, local_db)
     upcoming = filter_dlc_from_upcoming(upcoming, local_db)
     ultimate_page = (catalog.get("service_pages") or {}).get("ultimate")
     if isinstance(ultimate_page, dict):
@@ -216,9 +323,16 @@ def main() -> None:
         ]
 
     summary["storefront"] = validate_storefront_catalogue(catalog)
-    summary["manual_enrichment"] = manual_summary
+    summary["specialized_editorial"] = specialized_summary
     summary["local_database"] = validate_local_database(local_db)
+    summary["microsoft_field_flow"] = validate_microsoft_field_flow(snapshot, catalog, local_db)
     added_dates = build_added_dates_index(catalog)
+    gamepass_dlc_payload = {
+        "source": SOURCE_NAME,
+        "updated_at": catalog.get("updated_at"),
+        "count": len(catalog.get("gamepass_dlc", [])),
+        "games": catalog.get("gamepass_dlc", []),
+    }
 
     print("Microsoft catalogue validated.")
     print(json.dumps({
@@ -227,6 +341,8 @@ def main() -> None:
         "updated_at": snapshot.get("updated_at"),
         **summary,
         "added_date_entries": len(added_dates.get("games", {})),
+        "gamepass_dlc_entries": gamepass_dlc_payload["count"],
+        "specialized_editorial_sources": len(specialized_summary.get("sources", {})),
     }, ensure_ascii=False, indent=2))
 
     if args.check:
@@ -237,8 +353,8 @@ def main() -> None:
         (CATALOG_PATH, _json_text(catalog)),
         (UPCOMING_JSON_PATH, _json_text(upcoming)),
         (ADDED_DATES_PATH, _json_text(added_dates)),
+        (GAMEPASS_DLC_PATH, _json_text(gamepass_dlc_payload)),
         (UPCOMING_HTML_PATH, render_upcoming_html(upcoming)),
-        *manual_editorial_outputs.items(),
     )
     changed = []
     for path, content in outputs:

@@ -6,7 +6,7 @@ from collections import Counter, defaultdict
 from datetime import datetime, timezone
 from urllib.parse import quote
 import catalogue_helpers as helpers
-from microsoft_catalog import PLAN_ORDER, PASS_IDS, PASS_CONSOLE, PASS_UBISOFT_PC
+from microsoft_catalog import PLAN_ORDER, PASS_IDS, PASS_CONSOLE, PASS_UBISOFT_PC, _related_product_ids
 
 DATE_PASSES = {
     "essential": (PASS_IDS["essential"],), "pc": (PASS_IDS["pc"],),
@@ -16,9 +16,8 @@ DATE_PASSES = {
     "ubisoft_classics": (PASS_IDS["ubisoft_classics"], PASS_UBISOFT_PC),
 }
 PRESERVED_FIELDS = (
-    # Editorial/research enrichment not currently exposed by Microsoft's API.
-    # All catalogue identity, membership and core product metadata comes from Microsoft.
-    "game_modes", "game_style", "trailer_url", "gameplay_url",
+    # Preserve only local community/editorial fields not owned by Microsoft's Store API.
+    "game_modes", "game_style",
     "playtime_category", "playtime_hours", "community_rating",
     "community_sentiment", "community_rating_count", "community_total",
     "community_status_counts",
@@ -35,47 +34,59 @@ def _index_previous(items):
     return result
 
 def _match_previous(item, index, used, product=None):
-    """Reuse research metadata only for an unambiguous same-title/year match."""
-    candidates = [x for x in index.get(title_key(str(item.get("name", ""))), []) if id(x) not in used]
+    """Reuse legacy data only by product ID or one exact title/year match."""
+    all_candidates = [
+        candidate
+        for group in index.values()
+        for candidate in group
+        if id(candidate) not in used
+    ]
+    product_id = str(item.get("product_id") or "").strip().upper()
+    if product_id:
+        by_id = [
+            candidate for candidate in all_candidates
+            if str(candidate.get("product_id") or "").strip().upper() == product_id
+        ]
+        if len(by_id) == 1:
+            selected = by_id[0]
+            used.add(id(selected))
+            return selected
+
+    title = title_key(str(item.get("name", "")))
+    candidates = [
+        candidate for candidate in index.get(title, [])
+        if id(candidate) not in used
+    ]
     if not candidates:
         return None
 
-    source_year = item.get("year") if isinstance(item.get("year"), int) else None
+    source_year = item.get("year")
+    try:
+        source_year = int(source_year) if source_year not in (None, "") else None
+    except (TypeError, ValueError):
+        source_year = None
     if source_year is None and isinstance(product, dict):
         raw_date = product.get("OriginalReleaseDate")
         if isinstance(raw_date, str):
             match = re.match(r"^(\d{4})-", raw_date.strip())
             if match and int(match.group(1)) < 9990:
                 source_year = int(match.group(1))
-    if source_year is not None:
-        same_year = [x for x in candidates if int(x.get("year") or x.get("release_year") or 0) == source_year]
-        if len(same_year) == 1:
-            selected = same_year[0]
-            used.add(id(selected))
-            return selected
-        if same_year:
-            candidates = same_year
-        else:
-            # Do not let an old edition's researched data leak onto another year.
-            return None
-
-    if len(candidates) == 1:
-        selected = candidates[0]
-        used.add(id(selected))
-        return selected
-
-    scored = []
-    source_plans = set(item.get("plans", []))
-    source_platforms = {str(x).casefold() for x in item.get("platforms", [])}
-    for candidate in candidates:
-        overlap = len(source_plans & set(candidate.get("plans", [])))
-        candidate_platforms = {str(x).casefold() for x in candidate.get("platforms", [])}
-        platform_overlap = len(source_platforms & candidate_platforms)
-        scored.append(((overlap, platform_overlap), candidate))
-    scored.sort(key=lambda pair: pair[0], reverse=True)
-    if len(scored) > 1 and scored[0][0] == scored[1][0]:
+    if source_year is None:
         return None
-    selected = scored[0][1]
+
+    same_year = []
+    for candidate in candidates:
+        candidate_year = candidate.get("year") or candidate.get("release_year")
+        try:
+            candidate_year = int(candidate_year) if candidate_year not in (None, "") else None
+        except (TypeError, ValueError):
+            candidate_year = None
+        if candidate_year == source_year:
+            same_year.append(candidate)
+    if len(same_year) != 1:
+        return None
+
+    selected = same_year[0]
     used.add(id(selected))
     return selected
 
@@ -145,17 +156,202 @@ def _image(product, *keys):
                     return "https:" + url if url.startswith("//") else url
     return None
 
+def _media_url(value):
+    if isinstance(value, dict):
+        value = value.get("URL") or value.get("URI") or value.get("Url") or value.get("Uri")
+    if not isinstance(value, str) or not value.strip():
+        return None
+    value = value.strip()
+    if value.startswith("//"):
+        value = "https:" + value
+    return value if value.startswith("https://") else None
+
+
 def _screenshots(product):
     result = []
     for shot in product.get("Screenshots") or []:
-        if not isinstance(shot, dict):
-            continue
-        url = shot.get("URL") or shot.get("URI")
-        if isinstance(url, str) and url:
-            url = "https:" + url if url.startswith("//") else url
-            if url.startswith("https://") and url not in result:
-                result.append(url)
+        url = _media_url(shot)
+        if url and url not in result:
+            result.append(url)
     return result[:40]
+
+
+def _all_images(product):
+    result = []
+    known = (
+        ("poster", ("Image_Poster", "ImagePoster")),
+        ("tile", ("Image_Tile", "ImageTile")),
+        ("hero", ("Image_Hero", "ImageHero")),
+        ("titled_hero", ("Image_TitledHero", "ImageTitledHero")),
+    )
+    for kind, keys in known:
+        url = _media_url(next((product.get(key) for key in keys if product.get(key)), None))
+        if url and all(item["url"] != url for item in result):
+            result.append({"kind": kind, "url": url, "source": "Microsoft"})
+    for key, value in product.items():
+        if not str(key).casefold().startswith("image"):
+            continue
+        url = _media_url(value)
+        if url and all(item["url"] != url for item in result):
+            result.append({
+                "kind": re.sub(r"[^a-z0-9]+", "_", str(key).casefold()).strip("_"),
+                "url": url,
+                "source": "Microsoft",
+            })
+    return result[:24]
+
+
+def _trailers(product):
+    """Normalize Microsoft's FormatURL HLS/DASH trailer records.
+
+    Microsoft MobileDetailsForConsole returns an array such as:
+    {Caption, PreviewImageURL, FormatURL: {Hls, Dash, Smooth}}.
+    Prefer HLS (broad native/browser support via HLS.js), retain DASH as a
+    fallback link, and never manufacture a trailer URL from another field.
+    """
+    source = product.get("Trailers") or []
+    if isinstance(source, dict):
+        for key in ("Items", "items", "Trailers", "trailers", "Results", "results"):
+            if isinstance(source.get(key), list):
+                source = source[key]
+                break
+        else:
+            source = [source]
+    if not isinstance(source, list):
+        return []
+
+    result = []
+    seen = set()
+    for entry in source:
+        if not isinstance(entry, dict):
+            continue
+
+        format_urls = entry.get("FormatURL") or entry.get("FormatUrls") or entry.get("formatUrl") or {}
+        if not isinstance(format_urls, dict):
+            format_urls = {}
+
+        hls_url = _media_url(
+            format_urls.get("Hls") or format_urls.get("HLS")
+            or entry.get("Hls") or entry.get("HLS")
+        )
+        smooth_url = _media_url(
+            format_urls.get("Smooth") or entry.get("Smooth")
+        )
+        dash_url = _media_url(
+            format_urls.get("Dash") or format_urls.get("DASH")
+            or entry.get("Dash") or entry.get("DASH")
+        )
+        url = hls_url or smooth_url or dash_url
+
+        # Retain support for other Microsoft trailer shapes if the service
+        # adds a direct playback URL to the record.
+        if not url:
+            for key in ("URL", "URI", "Url", "Uri", "VideoUrl", "TrailerUrl", "StreamUrl", "PlaybackUrl"):
+                if entry.get(key):
+                    url = _media_url(entry[key])
+                    if url:
+                        break
+        if not url or url in seen:
+            continue
+        seen.add(url)
+
+        caption = entry.get("Caption")
+        title = caption if isinstance(caption, str) and caption.strip() else next((
+            entry.get(key) for key in (
+                "Title", "Name", "LocalizedTitle", "LocalizedName", "TrailerType", "Type"
+            ) if isinstance(entry.get(key), str) and entry.get(key).strip()
+        ), "Trailer")
+        thumbnail = _media_url(
+            entry.get("PreviewImageURL") or entry.get("PreviewImageUrl")
+            or entry.get("Thumbnail") or entry.get("ThumbnailUrl")
+            or entry.get("PreviewImage") or entry.get("PreviewImageUrl")
+            or entry.get("Image") or entry.get("ImageUrl")
+        )
+        item = {
+            "title": str(title).strip()[:180],
+            "url": url,
+            "type": "hls" if hls_url else ("smooth" if smooth_url else ("dash" if dash_url else "trailer")),
+            "source": "Microsoft",
+        }
+        if dash_url and dash_url != url:
+            item["dash_url"] = dash_url
+        if smooth_url and smooth_url != url:
+            item["smooth_url"] = smooth_url
+        if thumbnail:
+            item["thumbnail_url"] = thumbnail
+        result.append(item)
+
+    return result[:12]
+
+
+def _content_rating(product):
+    """Preserve Microsoft's rating object and expose its board, value and age."""
+    raw = product.get("ContentRating")
+    if raw in (None, "", [], {}):
+        return None, None, None, None
+
+    system = value = None
+    age = None
+    candidates = raw if isinstance(raw, list) else [raw]
+    for entry in candidates:
+        if isinstance(entry, str):
+            match = re.match(r"^\s*(ESRB|PEGI|IARC|USK|CERO|ACB)\s*[:\-]\s*(.+?)\s*$", entry, re.I)
+            if match:
+                system = system or match.group(1).upper()
+                value = value or match.group(2).strip()
+            elif not value:
+                value = entry.strip()
+            continue
+        if not isinstance(entry, dict):
+            continue
+
+        for key in ("RatingSystem", "RatingSystemName", "System", "Board", "RatingBoard", "Organization"):
+            candidate = entry.get(key)
+            if isinstance(candidate, str) and candidate.strip():
+                system = system or candidate.strip()
+
+        # LongName is the Microsoft display label (for example "PEGI 12" or
+        # "ESRB Teen"). Prefer it over the longer legal/consumer description.
+        for key in ("LongName", "RatingValue", "Rating", "DisplayRating", "Name", "Value"):
+            candidate = entry.get(key)
+            if isinstance(candidate, str) and candidate.strip():
+                value = value or candidate.strip()
+            elif isinstance(candidate, dict):
+                nested = candidate.get("Value") or candidate.get("Name") or candidate.get("Description")
+                if isinstance(nested, str) and nested.strip():
+                    value = value or nested.strip()
+
+        for key in ("Age", "MinimumAge", "MinimumAgeYears"):
+            candidate = entry.get(key)
+            if isinstance(candidate, bool):
+                continue
+            if isinstance(candidate, (int, float)) and candidate >= 0:
+                age = age or int(candidate)
+            elif isinstance(candidate, str) and re.fullmatch(r"\s*\d{1,2}\s*", candidate):
+                age = age or int(candidate.strip())
+
+    if value and not system:
+        match = re.match(r"^\s*(ESRB|PEGI|IARC|USK|CERO|ACB)\s*[:\-]?\s*(.+?)\s*$", value, re.I)
+        if match:
+            system, value = match.group(1).upper(), match.group(2).strip()
+    elif value and system:
+        prefix = re.match(r"^\s*" + re.escape(system) + r"\s*[:\-]?\s*(.+?)\s*$", value, re.I)
+        if prefix:
+            value = prefix.group(1).strip()
+
+    return copy.deepcopy(raw), system, value, age
+
+
+def _size_bytes(product):
+    value = product.get("ApproximateSizeInBytes")
+    if isinstance(value, bool):
+        return None
+    try:
+        parsed = int(value)
+    except (TypeError, ValueError, OverflowError):
+        return None
+    return parsed if 0 < parsed < 10**14 else None
+
 
 def _store_url(name, product_id, language):
     slug = re.sub(r"[^a-z0-9]+", "-", name.casefold()).strip("-") or "game"
@@ -187,40 +383,46 @@ def _microsoft_item(source_game, product, old, language):
     # Microsoft is authoritative for core product facts. The previous published
     # snapshot is only a research-metadata cache and never overrides fresh API data.
     release, year = _release_date(product.get("OriginalReleaseDate"))
-    if release:
-        item["release_date"] = release
-    if year:
-        item["year"] = year
+    item["release_date"] = release
+    item["year"] = year
 
     description = product.get("ProductDescriptionShort") or product.get("ProductDescription")
-    if isinstance(description, str) and description.strip():
-        item["description"] = helpers.short_description(description)
-    elif old and old.get("description"):
-        item["description"] = old["description"]
+    item["description"] = (
+        helpers.short_description(description)
+        if isinstance(description, str) and description.strip() else None
+    )
 
     for field, source_field in (("developer", "DeveloperName"), ("publisher", "PublisherName")):
         current = product.get(source_field)
-        cached = old.get(field) if old else None
         value = current.strip() if isinstance(current, str) else ""
-        if not value and isinstance(cached, str):
-            value = cached.strip()
         value = re.sub(r"^\(\s*\d{4}\s*\)\s*", "", value).strip()
-        if value:
-            item[field] = value
+        item[field] = value or None
 
-    cover = _image(product, "Image_Poster", "Image_Tile")
-    if cover:
-        item["cover_url"] = cover
-    shots = _screenshots(product)
-    if shots:
-        item["screenshot_urls"] = shots
+    # These are Microsoft-owned fields. Explicit empty values clear stale
+    # hand-entered artwork/media so the live Store response remains authoritative.
+    item["cover_url"] = _image(product, "Image_Poster", "Image_Tile")
+    item["image_hero_url"] = _image(product, "Image_Hero")
+    item["image_titled_hero_url"] = _image(product, "Image_TitledHero")
+    item["images"] = _all_images(product)
+    item["screenshot_urls"] = _screenshots(product)
+    item["trailers"] = _trailers(product)
+    item["microsoft_trailers_raw"] = copy.deepcopy(product.get("Trailers") or [])
+    item["trailer_url"] = None
+    item["gameplay_url"] = None
+    item["approximate_size_bytes"] = _size_bytes(product)
+    rating_raw, rating_system, rating_value, rating_age = _content_rating(product)
+    item["content_rating"] = rating_raw
+    item["content_rating_system"] = rating_system
+    item["content_rating_value"] = rating_value
+    item["content_rating_age"] = rating_age
+    item["microsoft_product_type"] = str(product.get("ProductType") or "Game")
 
     categories = product.get("LocalizedCategories") or product.get("Categories") or []
-    if isinstance(categories, list) and categories:
-        item["genres"] = list(dict.fromkeys(v.strip() for v in categories if isinstance(v, str) and v.strip()))
-    platforms = _platforms(product)
-    if platforms:
-        item["platforms"] = platforms
+    item["genres"] = (
+        list(dict.fromkeys(v.strip() for v in categories if isinstance(v, str) and v.strip()))
+        if isinstance(categories, list) else []
+    )
+    item["platforms"] = _platforms(product)
     sources = item.setdefault("plan_added_date_sources", {})
     precision = item.setdefault("plan_added_date_precision", {})
     date_platforms = item.setdefault("plan_added_date_platforms", {})
@@ -241,9 +443,9 @@ def _microsoft_item(source_game, product, old, language):
     item["plan_added_date_platforms"] = {k:v for k,v in date_platforms.items() if k in item["plan_added_dates"]}
     return helpers.normalise(item)
 
-def build_upcoming_feed(snapshot, previous_catalog):
+def build_upcoming_feed(snapshot, previous_catalog=None):
     """Build only Microsoft's official Coming Soon list; previous data is metadata cache only."""
-    catalog_index = _index_previous(previous_catalog.get("games", []))
+    catalog_index = _index_previous((previous_catalog or {}).get("games", []))
     used_catalog = set()
     products = snapshot["products"]
     games = []
@@ -280,8 +482,8 @@ def build_upcoming_feed(snapshot, previous_catalog):
 
 
 
-def build_catalog(snapshot, previous_catalog, upcoming_feed):
-    old_index = _index_previous(previous_catalog.get("games", []))
+def build_catalog(snapshot, previous_catalog=None, upcoming_feed=None):
+    old_index = _index_previous((previous_catalog or {}).get("games", []))
     used, converted_games = set(), []
     products = snapshot["products"]
     for source_game in snapshot.get("games", []):
@@ -290,6 +492,66 @@ def build_catalog(snapshot, previous_catalog, upcoming_feed):
             source_game, products[source_game["product_id"]], old, snapshot["language"]
         ))
     converted_games.sort(key=lambda g:g["name"].casefold())
+
+    # Attach only Microsoft-explicit related Game product IDs which also resolve
+    # to another current, hydrated Game record in this catalogue.
+    converted_by_id = {
+        str(game.get("product_id") or "").strip().upper(): game
+        for game in converted_games
+    }
+    product_to_canonical = snapshot.get("product_to_canonical") or {}
+    for game in converted_games:
+        product_id = str(game.get("product_id") or "").strip().upper()
+        source_product = products.get(game.get("product_id"))
+        related_rows = []
+        seen_related = set()
+        if isinstance(source_product, dict):
+            for related_source_id in _related_product_ids(source_product):
+                canonical_id = product_to_canonical.get(related_source_id, related_source_id)
+                canonical_id = str(canonical_id or "").strip().upper()
+                related_game = converted_by_id.get(canonical_id)
+                if not canonical_id or canonical_id == product_id or not related_game or canonical_id in seen_related:
+                    continue
+                seen_related.add(canonical_id)
+                related_rows.append({
+                    "product_id": canonical_id,
+                    "name": related_game.get("name"),
+                    "url": related_game.get("url"),
+                })
+        game["related_games"] = related_rows
+
+    converted_dlc = []
+    for source_dlc in snapshot.get("gamepass_dlc", []):
+        product_id = str(source_dlc.get("product_id") or "")
+        product = source_dlc.get("product")
+        if not product_id or not isinstance(product, dict):
+            raise RuntimeError("Microsoft Game Pass DLC is missing its product ID or hydrated product.")
+        dlc_item = _microsoft_item({
+            "name": source_dlc.get("name") or _product_title(product),
+            "product_id": product_id,
+            "plans": list(source_dlc.get("plans") or []),
+            "new_plans": [],
+            "leaving_plans": [],
+        }, product, None, snapshot["language"])
+        dlc_item.update({
+            "entity_type": "dlc",
+            "is_dlc": True,
+            "is_game": False,
+            "microsoft_product_type": str(source_dlc.get("product_type") or "Durable"),
+            "base_game_product_id": source_dlc.get("base_game_product_id"),
+            "base_game_name": source_dlc.get("base_game_name"),
+            "base_game_url": (
+                _store_url(
+                    str(source_dlc.get("base_game_name")),
+                    str(source_dlc.get("base_game_product_id")),
+                    snapshot["language"],
+                )
+                if source_dlc.get("base_game_name") and source_dlc.get("base_game_product_id")
+                else None
+            ),
+        })
+        converted_dlc.append(dlc_item)
+    converted_dlc.sort(key=lambda item: (item["name"].casefold(), item["product_id"]))
     counts = {plan:sum(plan in g["plans"] for g in converted_games) for plan in PLAN_ORDER}
     if counts != snapshot["service_counts"]:
         raise RuntimeError(f"Converted plan counts differ from source counts: {counts} != {snapshot['service_counts']}")
@@ -336,6 +598,8 @@ def build_catalog(snapshot, previous_catalog, upcoming_feed):
         "updated_at":snapshot["updated_at"], "service_counts":counts,
         "genre_counts":genre_counts, "service_pages":service_pages,
         "game_count_unique":len(converted_games), "games":converted_games,
+        "gamepass_dlc": converted_dlc,
+        "gamepass_dlc_count": len(converted_dlc),
         "addition_date_coverage":coverage,
     }
 

@@ -36,6 +36,11 @@ PASS_IDS = {
 }
 PASS_CONSOLE = "CFQ7TTC0K6L8"
 PASS_UBISOFT_PC = "CFQ7TTBZT8LN"
+
+# Only these subscriptions qualify for the active Game Pass DLC catalogue.
+# EA Play and Ubisoft Classics are linked service benefits, not standalone
+# Game Pass catalogue membership for Durable products.
+GAMEPASS_DLC_PLANS = ("essential", "pc", "premium", "ultimate")
 PLATFORM_CONTEXT = {"console": "ConsoleGen8;ConsoleGen9", "pc": "pc"}
 
 _ALL_GAMES = "97c6c862-d28a-4907-a3d5-c401f2296a53"
@@ -133,6 +138,105 @@ def filter_game_products(
         if product_id not in excluded
     }
     return included, excluded
+
+
+def _related_product_ids(product: dict[str, Any]) -> list[str]:
+    """Extract explicit parent/base-game product IDs without guessing by title."""
+    fields = {
+        "ParentProductId", "ParentProductID", "ParentProductIds", "BaseGameProductId",
+        "BaseGameProductID", "GameProductId", "GameProductID", "ParentProducts",
+        "RelatedProduct", "RelatedProducts", "RelatedProductIds", "IncludedProductIds",
+    }
+    found: list[str] = []
+
+    def collect(value: Any, depth: int = 0) -> None:
+        if depth > 4 or value is None:
+            return
+        if isinstance(value, str):
+            candidate = value.strip()
+            if re.fullmatch(r"[A-Za-z0-9-]{8,40}", candidate) and candidate.upper() not in found:
+                found.append(candidate.upper())
+            return
+        if isinstance(value, list):
+            for item in value:
+                collect(item, depth + 1)
+            return
+        if isinstance(value, dict):
+            for key, item in value.items():
+                if key in {"ProductId", "ProductID", "productId", "Id", "id"}:
+                    collect(item, depth + 1)
+                elif isinstance(item, (dict, list)):
+                    collect(item, depth + 1)
+
+    for field in fields:
+        if field in product:
+            collect(product[field])
+    return found
+
+
+def build_gamepass_dlc(
+    raw_products: dict[str, dict[str, Any]],
+    excluded_products: dict[str, str],
+    raw_membership: dict[str, list[str]],
+    products: dict[str, dict[str, Any]],
+    product_to_canonical: dict[str, str],
+    title_id_to_games: dict[tuple[str, str], set[str]],
+) -> list[dict[str, Any]]:
+    """Build DLC rows from the excluded-type map and hydrated Microsoft objects."""
+    gamepass_dlc = []
+    for product_id, product_type in excluded_products.items():
+        if str(product_type or "").strip().casefold() != "durable":
+            continue
+
+        product = raw_products.get(product_id)
+        if not isinstance(product, dict):
+            raise MicrosoftCatalogError(
+                f"Microsoft Durable product {product_id!r} has no hydrated product object."
+            )
+        hydrated_type = str(product.get("ProductType") or "").strip().casefold()
+        if hydrated_type != "durable":
+            raise MicrosoftCatalogError(
+                f"Microsoft product type mismatch for DLC candidate {product_id!r}."
+            )
+
+        plans = [
+            plan for plan in GAMEPASS_DLC_PLANS
+            if plan in raw_membership.get(product_id, [])
+        ]
+        if not plans:
+            continue
+
+        parent_ids = _related_product_ids(product)
+        parent_candidates = {
+            product_to_canonical[parent_id]
+            for parent_id in parent_ids if parent_id in product_to_canonical
+        }
+        if len(parent_candidates) != 1:
+            for field in ("XboxTitleId", "XCloudTitleId"):
+                value = product.get(field)
+                if value in (None, ""):
+                    continue
+                candidates = title_id_to_games.get((field, str(value)), set())
+                if len(candidates) == 1:
+                    parent_candidates = set(candidates)
+                    break
+
+        parent_id = next(iter(parent_candidates)) if len(parent_candidates) == 1 else None
+        parent_product = products.get(parent_id) if parent_id else None
+        gamepass_dlc.append({
+            "product_id": product_id,
+            "name": _product_title(product),
+            "plans": plans,
+            "product_type": str(product_type),
+            "base_game_product_id": parent_id,
+            "base_game_name": (
+                _product_title(parent_product) if parent_product else None
+            ),
+            "product": product,
+        })
+
+    gamepass_dlc.sort(key=lambda item: (item["name"].casefold(), item["product_id"]))
+    return gamepass_dlc
 
 
 def _normalised_title(value: Any) -> str:
@@ -605,8 +709,12 @@ class MicrosoftCatalog:
         mobile_fields = (
             "ProductType", "IsEAPlay", "ReviewScore", "ReviewCount",
             "ContentRating", "ApproximateSizeInBytes", "ConsoleComingSoonDate",
-            "AllowedPlatforms", "XboxConsoleGenCompatible", "XboxTitleId",
+            "AllowedPlatforms", "XboxConsoleGenCompatible", "XboxTitleId", "XCloudTitleId",
+            "ParentProductId", "ParentProductID", "ParentProductIds",
+            "BaseGameProductId", "BaseGameProductID", "GameProductId", "GameProductID",
+            "ParentProducts", "RelatedProduct", "RelatedProducts", "RelatedProductIds",
             "ImageTile", "ImagePoster", "ImageHero", "ImageTitledHero",
+            "Trailers", "Screenshots",
         )
         merged: dict[str, dict[str, Any]] = {}
         for product_id in ids:
@@ -622,6 +730,18 @@ class MicrosoftCatalog:
                     field not in product or product[field] in (None, "", [], {})
                 ):
                     product[field] = value
+
+            # Merge media from both hydrations, preserving complementary URL entries.
+            for field in ("Screenshots", "Trailers"):
+                combined = []
+                for source in (remote[product_id], mobile_product):
+                    entries = source.get(field)
+                    if isinstance(entries, list):
+                        for entry in entries:
+                            if isinstance(entry, (dict, str)) and entry not in combined:
+                                combined.append(entry)
+                if combined:
+                    product[field] = combined
 
             # Merge categories rather than allowing either hydration to erase the other.
             for field in ("Categories", "LocalizedCategories"):
@@ -704,6 +824,29 @@ class MicrosoftCatalog:
 
         game_raw_products, non_game_products = filter_game_products(raw_products)
         products, product_to_canonical, identity_groups = canonicalize_products(game_raw_products)
+
+        # A Durable store product is an add-on/DLC candidate. It is published as
+        # DLC only when Microsoft's own Game Pass catalogue lists that product
+        # in a current plan. Applications, consumables and non-membership
+        # products stay excluded.
+        title_id_to_games: dict[tuple[str, str], set[str]] = defaultdict(set)
+        for source_id, source_product in game_raw_products.items():
+            canonical_id = product_to_canonical.get(source_id)
+            if not canonical_id:
+                continue
+            for field in ("XboxTitleId", "XCloudTitleId"):
+                value = source_product.get(field)
+                if value not in (None, ""):
+                    title_id_to_games[(field, str(value))].add(canonical_id)
+
+        gamepass_dlc = build_gamepass_dlc(
+            raw_products,
+            non_game_products,
+            dict(raw_membership),
+            products,
+            product_to_canonical,
+            title_id_to_games,
+        )
 
         def remap_ids(values):
             return list(dict.fromkeys(
@@ -803,6 +946,7 @@ class MicrosoftCatalog:
             "service_counts": {key: value["count"] for key, value in services.items()},
             "services": services,
             "games": list(games.values()),
+            "gamepass_dlc": gamepass_dlc,
             "upcoming_games": list(upcoming.values()),
             "products": products,
             "raw_products": raw_products,

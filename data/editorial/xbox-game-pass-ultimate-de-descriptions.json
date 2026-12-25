@@ -1,6 +1,6 @@
 {
   "locale": "de-DE",
-  "updated_at": "2026-12-25T00:00:00+00:00",
+  "updated_at": "2026-12-25",
   "description_count": 798,
   "games": {
     "1000xResist": {
@@ -16,13 +16,31 @@
       "description": "Der Name ist Programm: In A Game About Digging A Hole beginnst du im Garten eines neu gekauften Hauses und gräbst dich Schritt für Schritt in die Tiefe. Sammle Rohstoffe, verkaufe deine Funde und investiere den Erlös in bessere Werkzeuge, damit du immer tiefer vordringen kannst. Hinter dem minimalistischen Konzept steckt ein angenehm motivierender Kreislauf aus Graben, Aufrüsten und Entdecken. Was verbirgt sich wohl ganz unten?"
     },
     "A Way Out": {
-      "description": "Leo und Vincent sitzen aus ganz unterschiedlichen Gründen im Gefängnis, doch ihr Wunsch nach Freiheit führt sie in eine Zweckgemeinschaft. Das Abenteuer ist für zwei Personen gedacht und verbindet Fluchtplanung, Rätsel und wechselnde Spielsituationen, bei denen Vertrauen und Zusammenarbeit entscheidend sind."
+      "description": "Leo und Vincent sitzen aus ganz unterschiedlichen Gründen im Gefängnis, doch ihr Wunsch nach Freiheit führt sie in eine Zweckgemeinschaft. Das Abenteuer ist für zwei Personen gedacht und verbindet Fluchtplanung, Rätsel und wechselnde Spielsituationen, bei denen Vertrauen und Zusammenarbeit entscheidend sind.",
+      "product_id": "BWVBNCMF22ZK",
+      "editorial_provenance": {
+        "source_url": "https://store.epicgames.com/p/a-way-out-635680",
+        "last_verified": "2026-12-25",
+        "style": "Original editorial copy based on official EA and Hazelight game materials"
+      }
     },
     "Abiotic Factor": {
-      "description": "Im Forschungskomplex von GATE wird wissenschaftliche Neugier zum Überlebenskampf, als die Sicherheitsanlagen versagen und gefährliche Anomalien durch die unterirdischen Labore streifen. Sammle Materialien, fertige Ausrüstung, baue einen sicheren Rückzugsort und arbeite mit anderen Forschenden an einem Weg zurück an die Oberfläche."
+      "description": "Im Forschungskomplex von GATE wird wissenschaftliche Neugier zum Überlebenskampf, als die Sicherheitsanlagen versagen und gefährliche Anomalien durch die unterirdischen Labore streifen. Sammle Materialien, fertige Ausrüstung, baue einen sicheren Rückzugsort und arbeite mit anderen Forschenden an einem Weg zurück an die Oberfläche.",
+      "product_id": "9P4NV23Q6QC2",
+      "editorial_provenance": {
+        "source_url": "https://store.steampowered.com/app/427410/Abiotic_Factor/",
+        "last_verified": "2026-12-25",
+        "style": "Original editorial copy based on official Deep Field Games and Playstack materials"
+      }
     },
     "Absolum": {
-      "description": "Eine magische Katastrophe hat Talamh verwüstet und Sonnenkönig Azra die Gelegenheit gegeben, Magiebegabte zu unterwerfen. Vier Rebellen stellen sich seiner Herrschaft entgegen. Ihre unterschiedlichen Kampfstile verbinden schnelle Prügeleien mit Zaubern, verzweigten Wegen und immer neuen Roguelite-Durchläufen."
+      "description": "Eine magische Katastrophe hat Talamh verwüstet und Sonnenkönig Azra die Gelegenheit gegeben, Magiebegabte zu unterwerfen. Vier Rebellen stellen sich seiner Herrschaft entgegen. Ihre unterschiedlichen Kampfstile verbinden schnelle Prügeleien mit Zaubern, verzweigten Wegen und immer neuen Roguelite-Durchläufen.",
+      "product_id": "9NR6NJ401NBS",
+      "editorial_provenance": {
+        "source_url": "https://www.dotemu.com/games/absolum/",
+        "last_verified": "2026-12-25",
+        "style": "Original editorial copy based on official Dotemu, Guard Crush Games and Supamonks materials"
+      }
     },
     "Abyssus": {
       "description": "Abyssus ist ein rasanter Koop-Shooter, der dich und dein Team in eine geheimnisvolle Unterwasserwelt führt. Mit ungewöhnlichen Waffen und Brine-getriebener Technologie kämpft ihr euch durch handgefertigte Areale voller gefährlicher Kreaturen. Roguelite-Elemente sorgen dafür, dass sich Ausrüstung und Fähigkeiten von Durchlauf zu Durchlauf anders kombinieren lassen. Wer vorankommen will, muss seine Waffen-Builds abstimmen und im Gefecht zusammenarbeiten."
@@ -82,13 +100,25 @@
       "description": "Arx Fatalis ist ein atmosphärisches First-Person-Rollenspiel, dessen Handlung tief unter der Oberfläche in einer Welt ohne Sonne spielt. Nachdem die Sonne erloschen ist, suchen verschiedene Völker Schutz in einem weit verzweigten Höhlensystem. Du erkundest Dungeons, löst Rätsel, kämpfst mit Waffen und Magie und beeinflusst deinen Weg durch Gespräche und Entscheidungen. Ein besonderes Merkmal ist das Zaubersystem: Magische Zeichen werden mit Mausbewegungen gezeichnet, statt einfach aus einer Liste ausgewählt zu werden."
     },
     "As Dusk Falls": {
-      "description": "Ein missglückter Raubüberfall in einer Kleinstadt Arizonas bringt 1998 zwei Familien zusammen und prägt ihr Leben über drei Jahrzehnte. In diesem interaktiven Drama ziehen Entscheidungen weitreichende Folgen nach sich, verändern Beziehungen und enthüllen, wie unterschiedlich Menschen auf denselben Wendepunkt reagieren können."
+      "description": "Ein missglückter Raubüberfall in einer Kleinstadt Arizonas bringt 1998 zwei Familien zusammen und prägt ihr Leben über drei Jahrzehnte. In diesem interaktiven Drama ziehen Entscheidungen weitreichende Folgen nach sich, verändern Beziehungen und enthüllen, wie unterschiedlich Menschen auf denselben Wendepunkt reagieren können.",
+      "product_id": "9NR7XDNVP5SW",
+      "editorial_provenance": {
+        "source_url": "https://www.gog.com/en/game/as_dusk_falls",
+        "last_verified": "2026-12-25",
+        "style": "Original editorial copy based on official INTERIOR/NIGHT synopsis"
+      }
     },
     "Ascend to Zero": {
       "description": "Ascend to ZERO ist ein Action-Roguelike, dessen zentrale Fähigkeit darin besteht, die Zeit anzuhalten. Friere den Kampf ein, verschaffe dir einen Moment gegen herannahende Gefahren und kämpfe dich weiter nach oben. Entscheidend ist, wann du diese Kraft einsetzt und wie du die Kontrolle über das Schlachtfeld nutzt. Das Einzelspieler-Spiel von Flyway Games und KRAFTON stellt die Manipulation des Zeitflusses in den Mittelpunkt seiner Action."
     },
     "Assassin's Creed Brotherhood": {
-      "description": "Ezio reist nach Rom, wo die Templer ihre Macht tief in den Strukturen der Stadt verankert haben. Um sie zu stürzen, reichen die Fähigkeiten eines Meisterassassinen allein nicht aus. Er muss seine Bruderschaft stärken, Verbündete gewinnen und die Stadt Schritt für Schritt aus der Herrschaft korrupter Tyrannen befreien."
+      "description": "Ezio reist nach Rom, wo die Templer ihre Macht tief in den Strukturen der Stadt verankert haben. Um sie zu stürzen, reichen die Fähigkeiten eines Meisterassassinen allein nicht aus. Er muss seine Bruderschaft stärken, Verbündete gewinnen und die Stadt Schritt für Schritt aus der Herrschaft korrupter Tyrannen befreien.",
+      "product_id": "9PGMNX4HG2C7",
+      "editorial_provenance": {
+        "source_url": "https://www.ubisoft.com/en-us/game/assassins-creed/brotherhood",
+        "last_verified": "2026-12-25",
+        "style": "Original editorial copy based on official Ubisoft game overview"
+      }
     },
     "Assassin's Creed Chronicles: China": {
       "description": "Assassin's Creed Chronicles: China erzählt die Geschichte von Shao Jun, die 1526 in ihre Heimat zurückkehrt, um sich an den Templern zu rächen und den Assassinenorden wieder aufzubauen. Statt einer offenen 3D-Welt erwartet dich ein stilisiertes 2,5D-Abenteuer mit Schleichen, präzisem Timing und kreativer Nutzung der Umgebung. Verstecke dich in Schatten, lenke Wachen ab und finde alternative Wege durch die kunstvoll gestalteten Level. Der visuelle Stil ist von chinesischer Kunst und Malerei inspiriert."
@@ -106,7 +136,13 @@
       "description": "Assassin's Creed III Remastered versetzt dich in die Zeit der Amerikanischen Revolution. Als Connor, ein Assassine mit indigener und britischer Herkunft, kämpfst du für den Schutz seines Volkes und gerätst mitten in den Konflikt zwischen Kolonien und Krone. Erkunde Städte und weitläufige Wildnisgebiete, nutze Parkour, Jagd und ein vielseitiges Waffenarsenal. Die Remastered-Version bringt verbesserte Grafik und überarbeitete Spielmechaniken mit und enthält außerdem zusätzliche Einzelspieler-Inhalte."
     },
     "Assassin's Creed IV Black Flag": {
-      "description": "In der Karibik des Jahres 1715 bestimmen Piraten das Geschehen, und der junge Kapitän Edward Kenway will Reichtum und Unabhängigkeit gewinnen. Mit der Jackdaw jagt er Schätze, überfällt feindliche Schiffe und begegnet berüchtigten Piraten, bis ihn sein Abenteuer in den uralten Konflikt zwischen Assassinen und Templern hineinzieht."
+      "description": "In der Karibik des Jahres 1715 bestimmen Piraten das Geschehen, und der junge Kapitän Edward Kenway will Reichtum und Unabhängigkeit gewinnen. Mit der Jackdaw jagt er Schätze, überfällt feindliche Schiffe und begegnet berüchtigten Piraten, bis ihn sein Abenteuer in den uralten Konflikt zwischen Assassinen und Templern hineinzieht.",
+      "product_id": "BRKMHZX1RCF2",
+      "editorial_provenance": {
+        "source_url": "https://www.ubisoft.com/en-us/game/assassins-creed/iv-black-flag",
+        "last_verified": "2026-12-25",
+        "style": "Original editorial copy based on official Ubisoft game overview"
+      }
     },
     "Assassin's Creed Mirage": {
       "description": "Assassin's Creed Mirage konzentriert sich wieder stärker auf Schleichen, Parkour und gezielte Attentate. Du begleitest Basim im Bagdad des 9. Jahrhunderts, wo er sich vom Straßendieb zum Mitglied der Verborgenen entwickelt. Beobachte Wachen, nutze Dächer und Gassen und plane deine Wege durch dicht bevölkerte Stadtviertel. Die historische Kulisse des Goldenen Zeitalters von Bagdad und der fokussierte Aufbau greifen bewusst die Wurzeln der Reihe auf."
@@ -115,16 +151,34 @@
       "description": "Assassin's Creed Odyssey führt dich in das antike Griechenland während des Peloponnesischen Krieges. Wähle Kassandra oder Alexios und begib dich auf eine Reise, in der Dialogentscheidungen, Beziehungen und wichtige Entscheidungen den Verlauf der Geschichte beeinflussen. Erkunde Inseln und Städte, kämpfe zu Land und auf See und entwickle deinen Charakter mit unterschiedlichen Fähigkeiten weiter. Das weitläufige Abenteuer verbindet historische Schauplätze mit griechischen Mythen und einer persönlichen Familiengeschichte."
     },
     "Assassin's Creed Origins": {
-      "description": "Das alte Ägypten befindet sich im Umbruch, während rivalisierende Mächte um die Kontrolle über ein geschwächtes Königreich kämpfen. Du spielst Bayek, einen Beschützer, dessen persönlicher Verlust ihn zu einer Verschwörung mit weitreichenden Folgen führt. Reise auf dem Nil, erkunde Pyramiden und verborgene Gräber, kämpfe gegen gefährliche Fraktionen und entdecke die Ursprünge der Assassinen-Bruderschaft."
+      "description": "Das alte Ägypten befindet sich im Umbruch, während rivalisierende Mächte um die Kontrolle über ein geschwächtes Königreich kämpfen. Du spielst Bayek, einen Beschützer, dessen persönlicher Verlust ihn zu einer Verschwörung mit weitreichenden Folgen führt. Reise auf dem Nil, erkunde Pyramiden und verborgene Gräber, kämpfe gegen gefährliche Fraktionen und entdecke die Ursprünge der Assassinen-Bruderschaft.",
+      "product_id": "9P2CHXX6D861",
+      "editorial_provenance": {
+        "source_url": "https://www.ubisoft.com/en-us/game/assassins-creed/origins",
+        "last_verified": "2026-12-25",
+        "style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
+      }
     },
     "Assassin's Creed Revelations": {
-      "description": "Ezio Auditore reist nach Konstantinopel, wo der wachsende Einfluss der Templer das Gleichgewicht der Region bedroht. Auf den Spuren seines Mentors Altaïr sucht er nach vergessenen Geheimnissen der Bruderschaft und nach Antworten auf seine eigene Bestimmung. Nutze die Hakenklinge, um dich schneller durch die Stadt zu bewegen, stelle spezielle Bomben her und entscheide, wie du Gegner in engen Gassen und auf den Dächern ausschaltest."
+      "description": "Ezio Auditore reist nach Konstantinopel, wo der wachsende Einfluss der Templer das Gleichgewicht der Region bedroht. Auf den Spuren seines Mentors Altaïr sucht er nach vergessenen Geheimnissen der Bruderschaft und nach Antworten auf seine eigene Bestimmung. Nutze die Hakenklinge, um dich schneller durch die Stadt zu bewegen, stelle spezielle Bomben her und entscheide, wie du Gegner in engen Gassen und auf den Dächern ausschaltest.",
+      "product_id": "9MZG3KH0PVZC",
+      "editorial_provenance": {
+        "source_url": "https://www.ubisoft.com/en-us/games/assassins-creed-revelations",
+        "last_verified": "2026-12-25",
+        "style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
+      }
     },
     "Assassin's Creed Syndicate": {
       "description": "Assassin's Creed Syndicate spielt im London des Jahres 1868, mitten in der industriellen Revolution. Die Zwillingsgeschwister Jacob und Evie Frye kämpfen gegen die Kontrolle der Templer und versuchen, die Stadtviertel aus den Händen rivalisierender Banden zu befreien. Wechsle zwischen zwei spielbaren Figuren mit unterschiedlichen Stärken, nutze den Greifhaken für schnelle Wege über Dächer und steuere Kutschen durch die Straßen. Fabriken, Bahnhöfe und viktorianische Viertel bilden eine lebendige Kulisse für deine Missionen."
     },
     "Assassin's Creed Unity": {
-      "description": "Paris im Jahr 1789. Die Französische Revolution verwandelt eine einst prächtige Stadt in einen Ort voller Unruhe und Gefahr. Arno Dorian gerät in einen Konflikt, in dem er die Kräfte aufdecken muss, die im Hintergrund die Ereignisse lenken. Erkunde ein detailreiches Paris, passe Waffen, Kleidung und Fähigkeiten an und meistere ausgewählte Missionen gemeinsam mit Freunden."
+      "description": "Paris im Jahr 1789. Die Französische Revolution verwandelt eine einst prächtige Stadt in einen Ort voller Unruhe und Gefahr. Arno Dorian gerät in einen Konflikt, in dem er die Kräfte aufdecken muss, die im Hintergrund die Ereignisse lenken. Erkunde ein detailreiches Paris, passe Waffen, Kleidung und Fähigkeiten an und meistere ausgewählte Missionen gemeinsam mit Freunden.",
+      "product_id": "BRQH27C9RGXS",
+      "editorial_provenance": {
+        "source_url": "https://www.ubisoft.com/en-us/game/assassins-creed/unity",
+        "last_verified": "2026-12-25",
+        "style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
+      }
     },
     "Assassin's Creed Valhalla": {
       "description": "Assassin's Creed Valhalla erzählt die Geschichte von Eivor, einem Wikinger, der im 9. Jahrhundert mit seinem Clan von Norwegen nach England zieht. Baue eine Siedlung auf, schmiede Bündnisse mit rivalisierenden Königreichen und entscheide, wie dein Clan in der neuen Heimat Fuß fasst. Erkunde Flüsse und Landschaften, überfalle Klöster und Festungen und passe deinen Kampfstil mit Waffen und Fähigkeiten an. Neben der historischen Handlung greift das Abenteuer auch nordische Mythologie und Eivors persönliche Visionen auf."
@@ -145,13 +199,25 @@
       "description": "Astroneer ist ein farbenfrohes Weltraum-Sandbox-Abenteuer, in dem du fremde Planeten erkundest und ihre Oberfläche nach deinen Vorstellungen formst. Mit deinem Terrain-Werkzeug gräbst du Tunnel, errichtest Rampen und sammelst Rohstoffe für Basen, Fahrzeuge und Maschinen. Jeder Planet bringt eigene Landschaften und Herausforderungen mit sich, während du Schritt für Schritt ein Netzwerk aus Außenposten aufbaust. Das Spiel lässt sich allein oder gemeinsam erleben und belohnt Neugier und kreatives Experimentieren."
     },
     "Avatar: Frontiers of Pandora": {
-      "description": "Nach Jahren in einem Trainingsprogramm der RDA erwachst du auf Pandora und fühlst dich in deiner eigenen Heimat fremd. In der Westlichen Grenze musst du deine Na'vi-Wurzeln wiederentdecken und dich den Clans anschließen, die sich gegen die zurückgekehrte Menschenorganisation wehren. Erkunde eine lebendige offene Welt, verbinde dich mit einem Banshee, nutze traditionelle Na'vi-Waffen oder menschliche Technologie und verteidige deine Heimat."
+      "description": "Nach Jahren in einem Trainingsprogramm der RDA erwachst du auf Pandora und fühlst dich in deiner eigenen Heimat fremd. In der Westlichen Grenze musst du deine Na'vi-Wurzeln wiederentdecken und dich den Clans anschließen, die sich gegen die zurückgekehrte Menschenorganisation wehren. Erkunde eine lebendige offene Welt, verbinde dich mit einem Banshee, nutze traditionelle Na'vi-Waffen oder menschliche Technologie und verteidige deine Heimat.",
+      "product_id": "9N21G14CVS5L",
+      "editorial_provenance": {
+        "source_url": "https://www.avatar.com/games/avatar-frontiers-of-pandora",
+        "last_verified": "2026-12-25",
+        "style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
+      }
     },
     "Avowed": {
       "description": "Avowed ist ein Fantasy-Action-Rollenspiel von Obsidian Entertainment und spielt in den Lebenden Landen, einer geheimnisvollen Region aus dem Universum von Pillars of Eternity. Als Gesandter des Aedyrischen Reiches untersuchst du eine rätselhafte Seuche und gerätst in Konflikte, die das Schicksal der Region bestimmen können. Kombiniere Schwerter, Schilde, Schusswaffen und Magie, passe deinen Kampfstil an und triff Entscheidungen mit Folgen für deine Begleiter und die Welt. Die Erkundung und die unterschiedlichen Lösungswege stehen im Mittelpunkt."
     },
     "Balatro": {
-      "description": "Balatro verwandelt Pokerhände in ein raffiniertes Deckbuilding-Rätsel, bei dem starke Kombinationen wichtiger sind als ein glücklicher Einzelzug. Joker, Tarot- und Planetenkarten verändern deine Strategie, sodass eine einzige kluge Entscheidung eine gewöhnliche Runde in eine überraschend mächtige Synergie verwandeln kann."
+      "description": "Balatro verwandelt Pokerhände in ein raffiniertes Deckbuilding-Rätsel, bei dem starke Kombinationen wichtiger sind als ein glücklicher Einzelzug. Joker, Tarot- und Planetenkarten verändern deine Strategie, sodass eine einzige kluge Entscheidung eine gewöhnliche Runde in eine überraschend mächtige Synergie verwandeln kann.",
+      "product_id": "9PK087LNGJC5",
+      "editorial_provenance": {
+        "source_url": "https://store.steampowered.com/app/2379780/Balatro/",
+        "last_verified": "2026-12-25",
+        "style": "Original editorial copy based on official LocalThunk and Playstack materials"
+      }
     },
     "Baldur's Gate and Baldur's Gate II: Enhanced Editions": {
       "description": "Erlebe zwei wegweisende Rollenspielklassiker in einer Sammlung: In Baldur’s Gate beginnt deine Reise an der Schwertküste, wo ein geheimnisvolles Erbe und politische Intrigen das Land bedrohen. Baldur’s Gate II führt die Geschichte mit einer größeren Welt, komplexen Gefährten und taktischen Echtzeitkämpfen fort. Stelle deine Gruppe zusammen, triff folgenreiche Entscheidungen und forme deinen eigenen Helden."
@@ -187,7 +253,13 @@
       "description": "Schlüpfe in die Rolle des US-Marines Henry Blackburn und kämpfe dich durch eine internationale Militärkrise. Die Kampagne führt dich unter anderem nach Paris, Teheran und New York; im Mehrspielermodus treffen Infanterie, Panzer und Luftfahrzeuge aufeinander. DICE verbindet intensive Gefechte mit zerstörbaren Umgebungen und einer filmisch inszenierten Handlung."
     },
     "Battlefield 4": {
-      "description": "Feindliche Kräfte übernehmen die Kontrolle über Shanghai, und das Tombstone-Team soll wichtige Personen aus der Stadt bringen. Der Einsatz ist erst der Anfang eines Kampfes um den Heimweg. Battlefield 4 verbindet weitläufige Gefechtsgebiete, zerstörbare Umgebungen, Land- und Seefahrzeuge sowie teamorientierte Mehrspieleraction."
+      "description": "Feindliche Kräfte übernehmen die Kontrolle über Shanghai, und das Tombstone-Team soll wichtige Personen aus der Stadt bringen. Der Einsatz ist erst der Anfang eines Kampfes um den Heimweg. Battlefield 4 verbindet weitläufige Gefechtsgebiete, zerstörbare Umgebungen, Land- und Seefahrzeuge sowie teamorientierte Mehrspieleraction.",
+      "product_id": "BP15SF17LH13",
+      "editorial_provenance": {
+        "source_url": "https://www.ea.com/games/battlefield/battlefield-4",
+        "last_verified": "2026-12-25",
+        "style": "Original multilingual editorial paraphrase based on official developer or publisher materials"
+      }
     },
     "Battlefield 6": {
       "description": "Erlebe moderne Gefechte in einer actionreichen Einzelspielerkampagne und in teambasierten Mehrspielermodi. Kämpfe zu Fuß oder steuere Militärfahrzeuge, nutze ein breites Arsenal und passe deine Taktik an zerstörbare Umgebungen an. Der Portal-Modus eröffnet zusätzlich kreative Möglichkeiten, eigene Spielerlebnisse und Regeln zusammenzustellen."
@@ -385,7 +457,13 @@
       "description": "In einer alternativen Version der 1930er-Jahre beherrschen Luftpiraten und waghalsige Piloten den Himmel. Steuere schwer bewaffnete Flugzeuge durch rasante Luftkämpfe und nutze die Umgebung taktisch zu deinem Vorteil: Bringe beispielsweise Gebäude, Brücken oder Wassertürme zum Einsturz, um Gegner aufzuhalten. Die unterschiedlichen Maschinen verfügen über eigene Waffen und Eigenschaften - von Napalmraketen bis zu magnetischen Greifhaken. Neben der actionreichen Einzelspieler-Kampagne kannst du dich in Mehrspieler-Dogfights mit bis zu vier Personen messen. Zusätzliche Geheimnisse und Stuntbereiche belohnen neugierige Piloten mit versteckten Waffen und Boni. Statt einer realistischen Flugsimulation setzt das Spiel auf zugängliche Steuerung und spektakuläre Arcade-Luftkämpfe."
     },
     "Crysis": {
-      "description": "Auf einer Insel im Südchinesischen Meer bricht der Kontakt zu einem Forscherteam ab, woraufhin eine US-Spezialeinheit zur Aufklärung entsandt wird. Aus einer Rettungsmission wird eine Konfrontation mit nordkoreanischen Truppen und einer außerirdischen Bedrohung. Der Nanosuit passt sich deinem Vorgehen an und ermöglicht Tarnung, verstärkten Schutz oder einen direkten Angriff."
+      "description": "Auf einer Insel im Südchinesischen Meer bricht der Kontakt zu einem Forscherteam ab, woraufhin eine US-Spezialeinheit zur Aufklärung entsandt wird. Aus einer Rettungsmission wird eine Konfrontation mit nordkoreanischen Truppen und einer außerirdischen Bedrohung. Der Nanosuit passt sich deinem Vorgehen an und ermöglicht Tarnung, verstärkten Schutz oder einen direkten Angriff.",
+      "product_id": "BNN7BPDZ6GQB",
+      "editorial_provenance": {
+        "source_url": "https://www.ea.com/games/crysis/crysis",
+        "last_verified": "2026-12-25",
+        "style": "Original multilingual editorial paraphrase based on official developer or publisher materials"
+      }
     },
     "Crysis 2": {
       "description": "New York wird von einer außerirdischen Invasion und einer tödlichen Seuche heimgesucht. Im hochentwickelten Nanosuit kämpfst du dich durch die zerstörte Metropole und passt Tarnung, Panzerung und Mobilität an die jeweilige Situation an. Die Mischung aus futuristischer Technologie und urbanen Gefechten macht jeden Einsatz zu einer taktischen Herausforderung."
@@ -412,10 +490,22 @@
       "description": "Vier Überlebende versuchen, einem unbarmherzigen Killer zu entkommen, der sie in einem übernatürlichen Albtraum jagt. Arbeite mit deinem Team zusammen, repariere Generatoren und nutze Verstecke, während der Killer die Umgebung kontrolliert. Das asymmetrische Mehrspieler-Horrorspiel sorgt durch wechselnde Rollen und Figuren für unvorhersehbare Jagden."
     },
     "Dead Island 2": {
-      "description": "Los Angeles ist zu HELL-A geworden, einer sonnigen Stadt, die von Zombies mit ganz unterschiedlichen Mutationen und Angriffen überrannt wird. Wähle einen von sechs Überlebenden, passe seine Fähigkeiten an und entwickle deinen eigenen Kampfstil. Kombiniere Schläge, Blocks und Ausweichmanöver, verwandle Alltagsgegenstände in Waffen und erkunde die Stadt von Beverly Hills bis zur Strandpromenade von Venice. Gemeinsam mit Freunden meisterst du Missionen und Kämpfe."
+      "description": "Los Angeles ist zu HELL-A geworden, einer sonnigen Stadt, die von Zombies mit ganz unterschiedlichen Mutationen und Angriffen überrannt wird. Wähle einen von sechs Überlebenden, passe seine Fähigkeiten an und entwickle deinen eigenen Kampfstil. Kombiniere Schläge, Blocks und Ausweichmanöver, verwandle Alltagsgegenstände in Waffen und erkunde die Stadt von Beverly Hills bis zur Strandpromenade von Venice. Gemeinsam mit Freunden meisterst du Missionen und Kämpfe.",
+      "product_id": "C3L4J3H7H12R",
+      "editorial_provenance": {
+        "source_url": "https://www.deepsilver.com/games/dead-island-2",
+        "last_verified": "2026-12-25",
+        "style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
+      }
     },
     "Dead Space": {
-      "description": "Der Ingenieur Isaac Clarke kommt zu einem Routineeinsatz an Bord des gewaltigen Bergbauschiffs USG Ishimura. Dort findet er eine getötete Besatzung und seine verschwundene Partnerin Nicole. Nekromorphs durchstreifen die Gänge und jeder weitere Schritt wird zum Kampf ums Überleben. Das Remake vertieft Atmosphäre, Klang und Bilddetails und bewahrt zugleich den beklemmenden Horror des Originals."
+      "description": "Der Ingenieur Isaac Clarke kommt zu einem Routineeinsatz an Bord des gewaltigen Bergbauschiffs USG Ishimura. Dort findet er eine getötete Besatzung und seine verschwundene Partnerin Nicole. Nekromorphs durchstreifen die Gänge und jeder weitere Schritt wird zum Kampf ums Überleben. Das Remake vertieft Atmosphäre, Klang und Bilddetails und bewahrt zugleich den beklemmenden Horror des Originals.",
+      "product_id": "9NLB6V0GNC9P",
+      "editorial_provenance": {
+        "source_url": "https://www.ea.com/games/dead-space/dead-space",
+        "last_verified": "2026-12-25",
+        "style": "Original multilingual editorial paraphrase based on official developer or publisher materials"
+      }
     },
     "Dead Space 2": {
       "description": "Drei Jahre nach den Ereignissen auf der Ishimura erwacht Isaac Clarke auf der Raumstation The Sprawl, die erneut von Necromorphs überrannt wird. Während er versucht, die Ursache des Ausbruchs zu verstehen, wird er von verstörenden Erinnerungen verfolgt. Verbesserte Beweglichkeit und neue Waffen erweitern den intensiven Survival-Horror."
@@ -478,7 +568,13 @@
       "description": "In Disco Elysium: The Final Cut erwachst du als schwer angeschlagener Ermittler in der heruntergekommenen Stadt Revachol - ohne klare Erinnerung an deine Vergangenheit. Untersuche einen Mordfall, befrage Bewohner und entscheide, welche Art von Polizist du sein willst. Deine Gedanken und inneren Stimmen werden zu einem eigenen Fähigkeitssystem, das Gespräche und Entscheidungen beeinflusst. Die vollständig vertonte Final-Cut-Fassung macht dieses ungewöhnliche Rollenspiel zu einer dichten Mischung aus Krimi, politischer Satire und persönlicher Charakterstudie."
     },
     "Dishonored 2": {
-      "description": "Fünfzehn Jahre nach der Rattenplage wird Kaiserin Emily Kaldwin von einer übernatürlichen Usurpatorin vom Thron gestoßen. Spiele Emily oder Corvo Attano und reise nach Karnaca, einer einst prächtigen Küstenstadt, die den Schlüssel zur Rückkehr an die Macht birgt. Schleiche über Dächer oder stelle dich Gegnern offen, kombiniere übernatürliche Kräfte mit Werkzeugen und Waffen und bestimme mit deinen Entscheidungen das Schicksal der Menschen um dich herum."
+      "description": "Fünfzehn Jahre nach der Rattenplage wird Kaiserin Emily Kaldwin von einer übernatürlichen Usurpatorin vom Thron gestoßen. Spiele Emily oder Corvo Attano und reise nach Karnaca, einer einst prächtigen Küstenstadt, die den Schlüssel zur Rückkehr an die Macht birgt. Schleiche über Dächer oder stelle dich Gegnern offen, kombiniere übernatürliche Kräfte mit Werkzeugen und Waffen und bestimme mit deinen Entscheidungen das Schicksal der Menschen um dich herum.",
+      "product_id": "BSZM480TSWGP",
+      "editorial_provenance": {
+        "source_url": "https://bethesda.net/en/game/dishonored2",
+        "last_verified": "2026-12-25",
+        "style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
+      }
     },
     "Dishonored: Death of the Outsider": {
       "description": "In Dishonored: Death of the Outsider schlüpfst du in die Rolle der Auftragskillerin Billie Lurk und begibst dich auf eine gefährliche Mission: den Outsider aufzuspüren und zu Fall zu bringen. Mit besonderen Fähigkeiten, ungewöhnlichen Werkzeugen und viel Bewegungsfreiheit planst du deine Einsätze selbst. Beobachte Patrouillen, entdecke alternative Zugänge und entscheide, ob du unbemerkt bleibst oder deine Gegner direkt konfrontierst. Das eigenständige Abenteuer erweitert das Dishonored-Universum um eine düstere Geschichte über Macht und Konsequenzen."
@@ -616,7 +712,13 @@
       "description": "Fallout 3 versetzt dich in das Ödland rund um Washington, D.C., Jahrzehnte nach dem Atomkrieg. Du verlässt Vault 101 und begibst dich auf die Suche nach deinem Vater, während du eine zerstörte Welt voller Fraktionen, Mutanten und Überlebender erkundest. Das V.A.T.S.-System erlaubt es dir, Kämpfe taktisch zu pausieren und gezielt Körperteile anzuvisieren. Deine Entscheidungen beeinflussen, wie Bewohner und Gruppen auf dich reagieren - und welches Schicksal die Region nimmt."
     },
     "Fallout 4": {
-      "description": "Ein Atomkrieg hat die Welt verwüstet. Du verlässt Vault 111 und betrittst das gefährliche Commonwealth, um deinen verschwundenen Sohn zu finden. Jede Begegnung kann zu einem Bündnis oder zu einem neuen Konflikt führen. Erkunde verlassene Städte, sammle Ressourcen, errichte Siedlungen, verbessere Waffen und Rüstungen und gestalte deine eigene Zukunft in einer offenen Welt."
+      "description": "Ein Atomkrieg hat die Welt verwüstet. Du verlässt Vault 111 und betrittst das gefährliche Commonwealth, um deinen verschwundenen Sohn zu finden. Jede Begegnung kann zu einem Bündnis oder zu einem neuen Konflikt führen. Erkunde verlassene Städte, sammle Ressourcen, errichte Siedlungen, verbessere Waffen und Rüstungen und gestalte deine eigene Zukunft in einer offenen Welt.",
+      "product_id": "C3KLDKZBHNCZ",
+      "editorial_provenance": {
+        "source_url": "https://fallout.bethesda.net/en-US/games/fallout-4",
+        "last_verified": "2026-12-25",
+        "style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
+      }
     },
     "Fallout 76": {
       "description": "Fallout 76 führt dich in die Appalachen von West Virginia, wo du als Bewohner von Vault 76 in eine gefährliche, aber faszinierende Wildnis aufbrichst. Erkunde verlassene Städte, sammle Materialien und baue mit deinem C.A.M.P. einen eigenen Stützpunkt. Gemeinsam mit anderen Spielern kannst du Ereignisse bestehen, Kreaturen bekämpfen und Geheimnisse der Region aufdecken. Die Welt entwickelt sich durch neue Inhalte und Aktivitäten weiter, während dein Charakter immer bessere Ausrüstung und Fähigkeiten erhält."
@@ -2104,10 +2206,16 @@
       "description": "Doki Doki Literature Club Plus! erweitert den psychologischen Horror-Visual-Novel-Klassiker um zusätzliche Geschichten und exklusive Inhalte. Tritt dem Literaturclub bei, schreibe Gedichte und lerne die Mitglieder kennen – hinter der zunächst fröhlichen Schulgeschichte verbirgt sich nach und nach eine deutlich düsterere Seite. Die Plus-Version ergänzt das ursprüngliche Erlebnis um weitere Erzählungen und Extras."
     },
     "Dead Space (2023)": {
-      "description": "Als Ingenieur Isaac Clarke untersuchst du das verlassene Bergbauschiff USG Ishimura, doch an Bord lauern grotesk mutierte Kreaturen. Statt einfach auf den Kopf zu zielen, musst du die Gliedmaßen der Necromorphs gezielt abtrennen, um sie aufzuhalten. Das Remake überarbeitet Grafik, Sound und Atmosphäre des Science-Fiction-Survival-Horrors grundlegend."
+      "description": "Der Ingenieur Isaac Clarke kommt zu einem Routineeinsatz an Bord des gewaltigen Bergbauschiffs USG Ishimura. Dort findet er eine getötete Besatzung und seine verschwundene Partnerin Nicole. Nekromorphs durchstreifen die Gänge und jeder weitere Schritt wird zum Kampf ums Überleben. Das Remake vertieft Atmosphäre, Klang und Bilddetails und bewahrt zugleich den beklemmenden Horror des Originals."
     },
     "Dead Space (2008)": {
-      "description": "Isaac Clarke ist Ingenieur und kein Soldat, doch er muss den Albtraum an Bord der verlassenen USG Ishimura überleben. Die Besatzung wurde zu furchterregenden Nekromorphs, gegen die gewöhnliche Waffen kaum helfen. Setze industrielle Werkzeuge ein, verwalte knappe Vorräte und plane jeden Schritt, denn selbst während du Ausrüstung reparierst, kann Gefahr lauern."
+      "description": "Isaac Clarke ist Ingenieur und kein Soldat, doch er muss den Albtraum an Bord der verlassenen USG Ishimura überleben. Die Besatzung wurde zu furchterregenden Nekromorphs, gegen die gewöhnliche Waffen kaum helfen. Setze industrielle Werkzeuge ein, verwalte knappe Vorräte und plane jeden Schritt, denn selbst während du Ausrüstung reparierst, kann Gefahr lauern.",
+      "product_id": "BRJLJ6RPLQTJ",
+      "editorial_provenance": {
+        "source_url": "https://www.gog.com/en/game/dead_space",
+        "last_verified": "2026-12-25",
+        "style": "Original multilingual editorial paraphrase based on official developer or publisher materials"
+      }
     },
     "BioShock: Legacy Edition": {
       "description": "Tief unter dem Atlantik liegt Rapture, eine Stadt, die einst als Zuflucht für Menschen mit grenzenlosen Ambitionen gedacht war. Genetische Experimente und der Wunsch nach Macht haben das Unterwasserparadies jedoch in einen gefährlichen Ort verwandelt. Erkunde verlassene Viertel, sammle Tonaufnahmen, entwickle Fähigkeiten mit Plasmiden und entscheide, wem du vertrauen kannst. Diese Edition enthält die überarbeitete Fassung sowie die nach Veröffentlichung erschienenen Zusatzinhalte."
@@ -2167,235 +2275,697 @@
       "description": "Führe die Saga des DOOM Slayers in einem letzten Kampf zu ihrem Höhepunkt. Nachdem du ein uraltes Übel geweckt hast, musst du die verstreuten Sentinel-Krieger vereinen, die letzte Festung der Hölle belagern und dich bis zum Dunklen Lord vorkämpfen. Der zweite Teil der Kampagnenerweiterung bringt neue Schlachtfelder, mächtige Gegner und die entscheidende Konfrontation. Ein kompromissloses Finale, in dem jeder Treffer und jede Bewegung zählt."
     },
     "Age of Empires IV: Anniversary Edition": {
-      "description": "Führe dein Reich von der ersten Siedlung bis zu einer mächtigen mittelalterlichen Macht. Sammle Rohstoffe, entwickle deine Städte, stelle ein Heer auf und entscheide, wann Diplomatie genügt und wann du kämpfen musst. Historische Kampagnen erzählen vom Aufstieg verschiedener Völker, während jede Zivilisation eigene Stärken und Strategien mitbringt."
+      "description": "Führe dein Reich von der ersten Siedlung bis zu einer mächtigen mittelalterlichen Macht. Sammle Rohstoffe, entwickle deine Städte, stelle ein Heer auf und entscheide, wann Diplomatie genügt und wann du kämpfen musst. Historische Kampagnen erzählen vom Aufstieg verschiedener Völker, während jede Zivilisation eigene Stärken und Strategien mitbringt.",
+      "product_id": "9PHH1ZWRSZ41",
+      "editorial_provenance": {
+        "source_url": "https://www.dekudeals.com/items/age-of-empires-iv-anniversary-edition",
+        "last_verified": "2026-12-25",
+        "style": "Original concise editorial copy, based on official developer or publisher synopsis"
+      }
     },
     "Assassin's Creed 2": {
-      "description": "Im Italien der Renaissance gerät der junge Adlige Ezio Auditore in eine Verschwörung, die seine Familie und seine Zukunft verändert. Erkunde Florenz und Venedig, bewege dich über Dächer und belebte Plätze, triff Leonardo da Vinci und stelle dich den Mächtigen, die im Verborgenen die Fäden ziehen."
+      "description": "Im Italien der Renaissance gerät der junge Adlige Ezio Auditore in eine Verschwörung, die seine Familie und seine Zukunft verändert. Erkunde Florenz und Venedig, bewege dich über Dächer und belebte Plätze, triff Leonardo da Vinci und stelle dich den Mächtigen, die im Verborgenen die Fäden ziehen.",
+      "product_id": "9NN1M88HL5M6",
+      "editorial_provenance": {
+        "source_url": "https://www.ubisoft.com/en-us/games/assassins-creed-ii",
+        "last_verified": "2026-12-25",
+        "style": "Original concise editorial copy, based on official developer or publisher synopsis"
+      }
     },
     "Assassin's Creed Rogue": {
-      "description": "Shay Cormac beginnt seine Laufbahn als Assassine, doch eine verhängnisvolle Mission verändert seine Überzeugungen und stellt ihn gegen seine früheren Gefährten. Segle durch den eisigen Nordatlantik, erkunde das Flusstal und entdecke New York im 18. Jahrhundert. Diesmal erlebst du den Konflikt aus der Sicht eines Mannes, der die Bruderschaft jagt."
+      "description": "Shay Cormac beginnt seine Laufbahn als Assassine, doch eine verhängnisvolle Mission verändert seine Überzeugungen und stellt ihn gegen seine früheren Gefährten. Segle durch den eisigen Nordatlantik, erkunde das Flusstal und entdecke New York im 18. Jahrhundert. Diesmal erlebst du den Konflikt aus der Sicht eines Mannes, der die Bruderschaft jagt.",
+      "product_id": "9NV01PJJLXN2",
+      "editorial_provenance": {
+        "source_url": "https://www.ubisoft.com/en-us/games/assassins-creed-rogue",
+        "last_verified": "2026-12-25",
+        "style": "Original concise editorial copy, based on official developer or publisher synopsis"
+      }
     },
     "Avowed Standard Edition": {
-      "description": "In den Lebenden Landen breitet sich eine geheimnisvolle Seelenpest aus. Als Gesandter von Aedyr sollst du ihre Ursache aufdecken. Erkunde wilde Regionen, begegne ihren Bewohnern und entscheide, wessen Interessen du unterstützt. Kombiniere Schwerter, Zauber, Schilde und Fernkampfwaffen, während deine Entscheidungen das Schicksal der Insel prägen."
+      "description": "In den Lebenden Landen breitet sich eine geheimnisvolle Seelenpest aus. Als Gesandter von Aedyr sollst du ihre Ursache aufdecken. Erkunde wilde Regionen, begegne ihren Bewohnern und entscheide, wessen Interessen du unterstützt. Kombiniere Schwerter, Zauber, Schilde und Fernkampfwaffen, während deine Entscheidungen das Schicksal der Insel prägen.",
+      "product_id": "9MSVPJCHHRPR",
+      "editorial_provenance": {
+        "source_url": "https://www.obsidian.net/news/obsidian/avowed-is-available-now",
+        "last_verified": "2026-12-25",
+        "style": "Original concise editorial copy, based on official developer or publisher synopsis"
+      }
     },
     "Control Ultimate Edition": {
-      "description": "Eine übernatürliche Macht dringt in das geheime Federal Bureau of Control ein und Jesse Faden wird zur neuen Direktorin. Erkunde ein Gebäude, dessen vertraute Büros seltsame und unmögliche Ereignisse verbergen. Meistere paranormale Fähigkeiten, verändere deine Waffe und nutze die Umgebung, während du das Geheimnis der Behörde aufdeckst."
+      "description": "Eine übernatürliche Macht dringt in das geheime Federal Bureau of Control ein und Jesse Faden wird zur neuen Direktorin. Erkunde ein Gebäude, dessen vertraute Büros seltsame und unmögliche Ereignisse verbergen. Meistere paranormale Fähigkeiten, verändere deine Waffe und nutze die Umgebung, während du das Geheimnis der Behörde aufdeckst.",
+      "product_id": "9P7LVXNVQ6K7",
+      "editorial_provenance": {
+        "source_url": "https://www.remedygames.com/games/control",
+        "last_verified": "2026-12-25",
+        "style": "Original concise editorial copy, based on official developer or publisher synopsis"
+      }
     },
     "DOOM Eternal Standard Edition": {
-      "description": "Dämonische Legionen haben die Erde überrannt und die Menschheit an den Rand der Auslöschung gebracht. Der Slayer kehrt zurück und jagt durch zerstörte Städte, höllische Festungen und feindliche Welten. Schnelle Bewegungen, mächtige Waffen und riskante Nahkämpfe belohnen alle, die ständig in Bewegung bleiben und ihr Arsenal gezielt einsetzen."
+      "description": "Dämonische Legionen haben die Erde überrannt und die Menschheit an den Rand der Auslöschung gebracht. Der Slayer kehrt zurück und jagt durch zerstörte Städte, höllische Festungen und feindliche Welten. Schnelle Bewegungen, mächtige Waffen und riskante Nahkämpfe belohnen alle, die ständig in Bewegung bleiben und ihr Arsenal gezielt einsetzen.",
+      "product_id": "9P5S26314HWQ",
+      "editorial_provenance": {
+        "source_url": "https://www.gog.com/en/game/doom_eternal",
+        "last_verified": "2026-12-25",
+        "style": "Original concise editorial copy, based on official developer or publisher synopsis"
+      }
     },
     "Fallout 3: Game of the Year Edition": {
-      "description": "Nach Jahren in der Sicherheit von Vault 101 verlässt du den Bunker und betrittst das verwüstete Ödland rund um Washington. Auf der Suche nach deinem verschwundenen Vater triffst du auf fragile Siedlungen, feindliche Gruppen und schwierige moralische Entscheidungen. Erkunde die Welt in deinem Tempo, wähle deinen eigenen Umgang mit Konflikten und setze das V.A.T.S.-System zur gezielten Kampfsteuerung ein."
+      "description": "Nach Jahren in der Sicherheit von Vault 101 verlässt du den Bunker und betrittst das verwüstete Ödland rund um Washington. Auf der Suche nach deinem verschwundenen Vater triffst du auf fragile Siedlungen, feindliche Gruppen und schwierige moralische Entscheidungen. Erkunde die Welt in deinem Tempo, wähle deinen eigenen Umgang mit Konflikten und setze das V.A.T.S.-System zur gezielten Kampfsteuerung ein.",
+      "product_id": "9NBZ9JF6TFMD",
+      "editorial_provenance": {
+        "source_url": "https://fallout.bethesda.net/en-US/games/fallout-3",
+        "last_verified": "2026-12-25",
+        "style": "Original concise editorial copy, based on official developer or publisher synopsis"
+      }
     },
     "Diablo® IV - Standard Edition": {
-      "description": "Sanctuary wird zum Schauplatz des Kampfes gegen Dämonen, Kulte und uralte Mächte, als Liliths Rückkehr das fragile Gleichgewicht bedroht. Erstelle deinen Helden, erkunde eine düstere offene Welt, stelle dich Quests und Dungeons und entwickle deinen Charakter mit neuen Fertigkeiten und legendärer Ausrüstung. Jeder Sieg bereitet dich auf noch größere Gefahren aus der Hölle vor."
+      "description": "Sanctuary wird zum Schauplatz des Kampfes gegen Dämonen, Kulte und uralte Mächte, als Liliths Rückkehr das fragile Gleichgewicht bedroht. Erstelle deinen Helden, erkunde eine düstere offene Welt, stelle dich Quests und Dungeons und entwickle deinen Charakter mit neuen Fertigkeiten und legendärer Ausrüstung. Jeder Sieg bereitet dich auf noch größere Gefahren aus der Hölle vor.",
+      "product_id": "9N8117TM8JL3",
+      "editorial_provenance": {
+        "source_url": "https://diablo4.blizzard.com/en-us/",
+        "last_verified": "2026-12-25",
+        "style": "Original concise editorial copy, based on official developer or publisher synopsis"
+      }
     },
     "Battlefield™ 1 Revolution": {
-      "description": "Erlebe den Ersten Weltkrieg aus der Sicht verschiedener Soldaten an unterschiedlichen Fronten, von schlammigen Schützengräben bis zu Luft und Seeschlachten. Die Kampagne vereint mehrere eigenständige Geschichten, während große Mehrspielerschlachten Teamwork, den klugen Einsatz von Fahrzeugen und schnelle Anpassung verlangen."
+      "description": "Erlebe den Ersten Weltkrieg aus der Sicht verschiedener Soldaten an unterschiedlichen Fronten, von schlammigen Schützengräben bis zu Luft und Seeschlachten. Die Kampagne vereint mehrere eigenständige Geschichten, während große Mehrspielerschlachten Teamwork, den klugen Einsatz von Fahrzeugen und schnelle Anpassung verlangen.",
+      "product_id": "BPL68T0XK96W",
+      "editorial_provenance": {
+        "source_url": "https://www.ea.com/games/battlefield/battlefield-1",
+        "last_verified": "2026-12-25",
+        "style": "Original concise editorial copy, based on official developer or publisher synopsis"
+      }
     },
     "Battlefield 3 Premium Edition": {
-      "description": "Der moderne Krieg spielt sich in Städten, Wüsten und weitläufigen Kampfgebieten ab, in denen jede Begegnung den Verlauf eines Einsatzes verändern kann. Verbinde Infanterietaktik mit gepanzerten Fahrzeugen und Luftunterstützung. Im Mehrspielermodus passt du Rolle, Waffen und Ausrüstung an dein Team an. Die Premium Edition enthält außerdem alle fünf großen Erweiterungen."
+      "description": "Der moderne Krieg spielt sich in Städten, Wüsten und weitläufigen Kampfgebieten ab, in denen jede Begegnung den Verlauf eines Einsatzes verändern kann. Verbinde Infanterietaktik mit gepanzerten Fahrzeugen und Luftunterstützung. Im Mehrspielermodus passt du Rolle, Waffen und Ausrüstung an dein Team an. Die Premium Edition enthält außerdem alle fünf großen Erweiterungen.",
+      "product_id": "9N8D2CG0K9LL",
+      "editorial_provenance": {
+        "source_url": "https://www.ea.com/games/battlefield/battlefield-3",
+        "last_verified": "2026-12-25",
+        "style": "Original concise editorial copy, based on official developer or publisher synopsis"
+      }
     },
     "Assassin's Creed® III Remastered": {
-      "description": "Im Jahr 1775 steht in den amerikanischen Kolonien eine Revolution bevor. Connor kämpft für die Freiheit seines Volkes und seiner Heimat. Reise durch historische Städte, Wälder und Schlachtfelder, verfolge deine Ziele aus dem Verborgenen oder stelle dich ihnen offen. Die Remastered Edition verbessert die Grafik und enthält außerdem Assassin's Creed Liberation sowie die Einzelspieler-Erweiterungen des Hauptspiels."
+      "description": "Im Jahr 1775 steht in den amerikanischen Kolonien eine Revolution bevor. Connor kämpft für die Freiheit seines Volkes und seiner Heimat. Reise durch historische Städte, Wälder und Schlachtfelder, verfolge deine Ziele aus dem Verborgenen oder stelle dich ihnen offen. Die Remastered Edition verbessert die Grafik und enthält außerdem Assassin's Creed Liberation sowie die Einzelspieler-Erweiterungen des Hauptspiels.",
+      "product_id": "BPMJ413V6BB2",
+      "editorial_provenance": {
+        "source_url": "https://www.ubisoft.com/en-us/game/assassins-creed/assassins-creed-3-remastered",
+        "last_verified": "2026-12-25",
+        "style": "Original concise editorial copy, based on official developer or publisher synopsis"
+      }
     },
     "Dragon Age™: Inquisition - Game of the Year Edition": {
-      "description": "Thedas versinkt im Chaos, während sich Risse am Himmel öffnen und Dämonen in die Welt strömen. Reiche und Armeen geraten aneinander, und die Inquisition soll wieder Ordnung schaffen. Werde zum Inquisitor, führe eine Gruppe außergewöhnlicher Helden und erkunde eine weitläufige Fantasy-Welt, in der deine Entscheidungen Bündnisse, Beziehungen und den Ausgang des Konflikts beeinflussen. Die Game of the Year Edition enthält außerdem die großen Story-Erweiterungen."
+      "description": "Thedas versinkt im Chaos, während sich Risse am Himmel öffnen und Dämonen in die Welt strömen. Reiche und Armeen geraten aneinander, und die Inquisition soll wieder Ordnung schaffen. Werde zum Inquisitor, führe eine Gruppe außergewöhnlicher Helden und erkunde eine weitläufige Fantasy-Welt, in der deine Entscheidungen Bündnisse, Beziehungen und den Ausgang des Konflikts beeinflussen. Die Game of the Year Edition enthält außerdem die großen Story-Erweiterungen.",
+      "product_id": "9MWLS68W1P7Q",
+      "editorial_provenance": {
+        "source_url": "https://www.ea.com/games/dragon-age/dragon-age-inquisition",
+        "last_verified": "2026-12-25",
+        "style": "Original multilingual editorial paraphrase based on official developer or publisher materials"
+      }
     },
     "Dragon Age™ 2": {
-      "description": "Hawke und seine Familie fliehen aus dem von Dunkler Brut verwüsteten Ferelden und suchen in Kirkwall einen Neuanfang. Aus einem Kampf ums Überleben kann ein Aufstieg werden, der das Schicksal der ganzen Stadt verändert. Die Handlung erstreckt sich über zehn Jahre, und deine Entscheidungen haben langfristige Folgen, während Gefährten, politische Spannungen und ein wachsender Konflikt deinen Weg immer wieder verändern."
+      "description": "Hawke und seine Familie fliehen aus dem von Dunkler Brut verwüsteten Ferelden und suchen in Kirkwall einen Neuanfang. Aus einem Kampf ums Überleben kann ein Aufstieg werden, der das Schicksal der ganzen Stadt verändert. Die Handlung erstreckt sich über zehn Jahre, und deine Entscheidungen haben langfristige Folgen, während Gefährten, politische Spannungen und ein wachsender Konflikt deinen Weg immer wieder verändern.",
+      "product_id": "C4G76555T4QN",
+      "editorial_provenance": {
+        "source_url": "https://www.ea.com/games/dragon-age/dragon-age-2",
+        "last_verified": "2026-12-25",
+        "style": "Original multilingual editorial paraphrase based on official developer or publisher materials"
+      }
     },
     "Fallout: New Vegas Ultimate Edition": {
-      "description": "Ein Kurier soll ein geheimnisvolles Paket nach New Vegas bringen, wird jedoch in der Mojave-Wüste überfallen und dem Tod überlassen. Nachdem du überlebt hast, suchst du nach den Verantwortlichen und gerätst in einen Machtkampf um die Zukunft der Region. Es gibt keinen einzigen richtigen Weg: Unterstütze die Neue Kalifornische Republik, Caesars Legion oder Mr. House, oder bestimme selbst die Regeln im Ödland. Die Ultimate Edition enthält die wichtigen Erweiterungen."
+      "description": "Ein Kurier soll ein geheimnisvolles Paket nach New Vegas bringen, wird jedoch in der Mojave-Wüste überfallen und dem Tod überlassen. Nachdem du überlebt hast, suchst du nach den Verantwortlichen und gerätst in einen Machtkampf um die Zukunft der Region. Es gibt keinen einzigen richtigen Weg: Unterstütze die Neue Kalifornische Republik, Caesars Legion oder Mr. House, oder bestimme selbst die Regeln im Ödland. Die Ultimate Edition enthält die wichtigen Erweiterungen.",
+      "product_id": "9MZR11JRF7BX",
+      "editorial_provenance": {
+        "source_url": "https://fallout.bethesda.net/en-US/games/fallout-new-vegas",
+        "last_verified": "2026-12-25",
+        "style": "Original multilingual editorial paraphrase based on official developer or publisher materials"
+      }
     },
     "Battlefield 4™ Premium Edition": {
-      "description": "Ein Evakuierungseinsatz in Shanghai wird zu einer gefährlichen Heimreise, als das Tombstone-Team in eine internationale Krise gerät. Die Kampagne verbindet intensive Gefechte mit einer persönlichen Geschichte. Im Mehrspielermodus nutzt du zerstörbare Umgebungen, Fahrzeuge und die Stärken deines Teams, um den Kampf zu deinen Gunsten zu wenden. Die Premium Edition enthält fünf große Erweiterungspakete."
+      "description": "Ein Evakuierungseinsatz in Shanghai wird zu einer gefährlichen Heimreise, als das Tombstone-Team in eine internationale Krise gerät. Die Kampagne verbindet intensive Gefechte mit einer persönlichen Geschichte. Im Mehrspielermodus nutzt du zerstörbare Umgebungen, Fahrzeuge und die Stärken deines Teams, um den Kampf zu deinen Gunsten zu wenden. Die Premium Edition enthält fünf große Erweiterungspakete.",
+      "product_id": "9NPSWGMTPRVW",
+      "editorial_provenance": {
+        "source_url": "https://www.ea.com/games/battlefield/battlefield-4",
+        "last_verified": "2026-12-25",
+        "style": "Original multilingual editorial paraphrase based on official developer or publisher materials"
+      }
     },
     "Assassin’s Creed® Rogue Remastered": {
-      "description": "Shay Cormac wendet sich gegen die Bruderschaft der Assassinen, nachdem eine Mission seinen Glauben an ihre Methoden erschüttert. Als er sich den Templern anschließt, wird aus dem früheren Verbündeten ein Jäger, der das Machtgleichgewicht im Nordatlantik verändert. Segle durch eisige Gewässer, erkunde Flusstäler und Städte und erlebe dieses düstere Kapitel der Reihe mit verbesserter Remaster-Grafik."
+      "description": "Shay Cormac wendet sich gegen die Bruderschaft der Assassinen, nachdem eine Mission seinen Glauben an ihre Methoden erschüttert. Als er sich den Templern anschließt, wird aus dem früheren Verbündeten ein Jäger, der das Machtgleichgewicht im Nordatlantik verändert. Segle durch eisige Gewässer, erkunde Flusstäler und Städte und erlebe dieses düstere Kapitel der Reihe mit verbesserter Remaster-Grafik.",
+      "product_id": "BWT5L9P3L60X",
+      "editorial_provenance": {
+        "source_url": "https://www.ubisoft.com/en-us/game/assassins-creed/rogue-remastered",
+        "last_verified": "2026-12-25",
+        "style": "Original multilingual editorial paraphrase based on official developer or publisher materials"
+      }
     },
     "Diablo® III: Reaper of Souls™ – Ultimate Evil Edition PC": {
-      "description": "Sanctuary droht neues Unheil, als Malthael, der Engel des Todes, den Schwarzen Seelenstein an sich nimmt und seine Streitkräfte nach Westmark führt. Die Reaper of Souls Edition erweitert Diablo III um ein neues Handlungskapitel, gefährliche Gegner und die Klasse des Kreuzritters. Entwickle deinen Helden, sammle mächtige Ausrüstung und stelle dich in Akt V der drohenden Katastrophe."
+      "description": "Sanctuary droht neues Unheil, als Malthael, der Engel des Todes, den Schwarzen Seelenstein an sich nimmt und seine Streitkräfte nach Westmark führt. Die Reaper of Souls Edition erweitert Diablo III um ein neues Handlungskapitel, gefährliche Gegner und die Klasse des Kreuzritters. Entwickle deinen Helden, sammle mächtige Ausrüstung und stelle dich in Akt V der drohenden Katastrophe.",
+      "product_id": "9N9DKMNL85XZ",
+      "editorial_provenance": {
+        "source_url": "https://news.blizzard.com/en-us/article/13423482/death-awaits-reaper-of-soulstm-is-now-live",
+        "last_verified": "2026-12-25",
+        "style": "Original multilingual editorial paraphrase based on official developer or publisher materials"
+      }
     },
     "Diablo® II: Resurrected™": {
-      "description": "Die Großen Übel bedrohen Sanctuary erneut, und das Schicksal der sterblichen Welt liegt in den Händen neuer Helden. Wähle eine Klasse wie Amazone, Barbar oder Zauberin, durchstreife düstere Regionen, suche mächtige Ausrüstung und verbessere deinen Charakter. Resurrected bringt das klassische Action-Rollenspiel mit moderner Grafik zurück und lässt dich jederzeit zur ursprünglichen Darstellung wechseln."
+      "description": "Die Großen Übel bedrohen Sanctuary erneut, und das Schicksal der sterblichen Welt liegt in den Händen neuer Helden. Wähle eine Klasse wie Amazone, Barbar oder Zauberin, durchstreife düstere Regionen, suche mächtige Ausrüstung und verbessere deinen Charakter. Resurrected bringt das klassische Action-Rollenspiel mit moderner Grafik zurück und lässt dich jederzeit zur ursprünglichen Darstellung wechseln.",
+      "product_id": "9NT0PNTL6B79",
+      "editorial_provenance": {
+        "source_url": "https://diablo2.blizzard.com/en-us/",
+        "last_verified": "2026-12-25",
+        "style": "Original multilingual editorial paraphrase based on official developer or publisher materials"
+      }
     },
     "Assassin's Creed Freedom Cry - Standalone": {
-      "description": "Adewale wurde in die Sklaverei geboren, doch ein Piratenüberfall gab ihm die Möglichkeit, an Bord der Jackdaw zu fliehen. Später wird er ein erfahrener Seemann und Assassine und kehrt in die Karibik zurück, um sich dem grausamen Handel entgegenzustellen, der einst sein Leben bestimmte. Segle zwischen den Inseln, gewinne Verbündete und hilf versklavten Menschen, ihre Freiheit zurückzuerlangen."
+      "description": "Adewale wurde in die Sklaverei geboren, doch ein Piratenüberfall gab ihm die Möglichkeit, an Bord der Jackdaw zu fliehen. Später wird er ein erfahrener Seemann und Assassine und kehrt in die Karibik zurück, um sich dem grausamen Handel entgegenzustellen, der einst sein Leben bestimmte. Segle zwischen den Inseln, gewinne Verbündete und hilf versklavten Menschen, ihre Freiheit zurückzuerlangen.",
+      "product_id": "9MZ1GSWX2G53",
+      "editorial_provenance": {
+        "source_url": "https://store.ubisoft.com/eu/assassin-s-creed--freedom-cry---standalone-game/57062ebd88a7e316728b45c4.html",
+        "last_verified": "2026-12-25",
+        "style": "Original multilingual editorial paraphrase based on official developer or publisher materials"
+      }
     },
     "BALL x PIT": {
-      "description": "Nachdem eine gewaltige Grube Ballbylon verschlungen hat, strömen Schatzsucher herbei, um die verlorenen Reichtümer zu bergen. Dringe in immer gefährlichere Gebiete vor, kämpfe gegen ungewöhnliche Kreaturen und kombiniere magische Geschosse zu überraschenden Angriffen. Zwischen den Expeditionen baust du Neu-Ballbylon wieder auf, errichtest nützliche Gebäude und gewinnst neue Helden für den nächsten Abstieg."
+      "description": "Nachdem eine gewaltige Grube Ballbylon verschlungen hat, strömen Schatzsucher herbei, um die verlorenen Reichtümer zu bergen. Dringe in immer gefährlichere Gebiete vor, kämpfe gegen ungewöhnliche Kreaturen und kombiniere magische Geschosse zu überraschenden Angriffen. Zwischen den Expeditionen baust du Neu-Ballbylon wieder auf, errichtest nützliche Gebäude und gewinnst neue Helden für den nächsten Abstieg.",
+      "product_id": "9MWXF3SRD7QN",
+      "editorial_provenance": {
+        "source_url": "https://www.devolverdigital.com/games/ball-x-pit",
+        "last_verified": "2026-12-25",
+        "style": "Original multilingual editorial description based on the official developer or publisher overview"
+      }
     },
     "DiRT Rally 2.0": {
-      "description": "Steige in leistungsstarke Rallyeautos und meistere anspruchsvolle Wertungsprüfungen in Neuseeland, Argentinien, Spanien, Polen, Australien und den USA. Wähle die passenden Reifen, behalte den Verschleiß im Blick und vertraue den Ansagen deines Beifahrers, denn ein Fehler kann das ganze Rennen kosten. Entwickle dein Team und deine Fahrzeuge oder tritt online gegen andere Fahrer an."
+      "description": "Steige in leistungsstarke Rallyeautos und meistere anspruchsvolle Wertungsprüfungen in Neuseeland, Argentinien, Spanien, Polen, Australien und den USA. Wähle die passenden Reifen, behalte den Verschleiß im Blick und vertraue den Ansagen deines Beifahrers, denn ein Fehler kann das ganze Rennen kosten. Entwickle dein Team und deine Fahrzeuge oder tritt online gegen andere Fahrer an.",
+      "product_id": "BRPGP6H8P26F",
+      "editorial_provenance": {
+        "source_url": "https://help.ea.com/fi/articles/dirt/dirt-rally-2-0/get-help/",
+        "last_verified": "2026-12-25",
+        "style": "Original multilingual editorial description based on the official developer or publisher overview"
+      }
     },
     "EA SPORTS™ College Football 25": {
-      "description": "Schreibe deine eigene College-Football-Geschichte, in der Talent, Hochschultraditionen, die Stimmung der Fans und Entscheidungen über eine ganze Saison zählen. In Dynasty führst du ein Programm, wirbst Nachwuchsspieler an und stellst einen Trainerstab zusammen. Road to Glory begleitet einen studentischen Sportler, der Football, Studium und Ansehen unter einen Hut bringen und den Heisman Award gewinnen möchte."
+      "description": "Schreibe deine eigene College-Football-Geschichte, in der Talent, Hochschultraditionen, die Stimmung der Fans und Entscheidungen über eine ganze Saison zählen. In Dynasty führst du ein Programm, wirbst Nachwuchsspieler an und stellst einen Trainerstab zusammen. Road to Glory begleitet einen studentischen Sportler, der Football, Studium und Ansehen unter einen Hut bringen und den Heisman Award gewinnen möchte.",
+      "product_id": "9NSDM7MBGG8L",
+      "editorial_provenance": {
+        "source_url": "https://news.ea.com/press-releases/press-releases-details/2024/EA-SPORTS--Gives-First-Look-at-Gameplay-Modes--Fan-Favorite-Ways-to-Play-in-EA-SPORTS-College-Football-25/default.aspx",
+        "last_verified": "2026-12-25",
+        "style": "Original multilingual editorial description based on the official developer or publisher overview"
+      }
     },
     "F1® 24": {
-      "description": "Fahre die offizielle Formel-1-Saison 2024 und entscheide, ob du als aktueller Fahrer antrittst oder deinen eigenen Weg zur Meisterschaft gestaltest. Der überarbeitete Karrieremodus bietet längerfristige Ziele und mehr Entscheidungen rund um das Team. In der Zwei-Spieler-Karriere kannst du gemeinsam mit einem Freund um Titel kämpfen oder gegeneinander antreten. Verbessertes Handling und authentischere Strecken fordern in jeder Runde Präzision."
+      "description": "Fahre die offizielle Formel-1-Saison 2024 und entscheide, ob du als aktueller Fahrer antrittst oder deinen eigenen Weg zur Meisterschaft gestaltest. Der überarbeitete Karrieremodus bietet längerfristige Ziele und mehr Entscheidungen rund um das Team. In der Zwei-Spieler-Karriere kannst du gemeinsam mit einem Freund um Titel kämpfen oder gegeneinander antreten. Verbessertes Handling und authentischere Strecken fordern in jeder Runde Präzision.",
+      "product_id": "9PLVVTDHS1P0",
+      "editorial_provenance": {
+        "source_url": "https://news.ea.com/press-releases/press-releases-details/2024/Be-One-of-the-20-in-F1-24---Launches-Worldwide-Today/default.aspx",
+        "last_verified": "2026-12-25",
+        "style": "Original multilingual editorial description based on the official developer or publisher overview"
+      }
     },
     "F1® 25": {
-      "description": "Erlebe die Formel-1-Saison 2025 und gestalte deine eigene Rennsportgeschichte. Braking Point kehrt mit einem dramatischen Kapitel rund um den Titelkampf von Konnersport zurück. In My Team 2.0 übernimmst du die Rolle des Teambesitzers, verpflichtest Fahrer, führst Mitarbeiter und entwickelst das Auto. Alternativ startest du als echter Pilot oder mit einem selbst erstellten Fahrer in die Karriere."
+      "description": "Erlebe die Formel-1-Saison 2025 und gestalte deine eigene Rennsportgeschichte. Braking Point kehrt mit einem dramatischen Kapitel rund um den Titelkampf von Konnersport zurück. In My Team 2.0 übernimmst du die Rolle des Teambesitzers, verpflichtest Fahrer, führst Mitarbeiter und entwickelst das Auto. Alternativ startest du als echter Pilot oder mit einem selbst erstellten Fahrer in die Karriere.",
+      "product_id": "9NWPW7F19FS5",
+      "editorial_provenance": {
+        "source_url": "https://www.ea.com/games/f1/f1-25",
+        "last_verified": "2026-12-25",
+        "style": "Original multilingual editorial description based on the official developer or publisher overview"
+      }
     },
     "FAR CRY 3 BLOOD DRAGON": {
-      "description": "Das Jahr ist 2007, die Welt erholt sich noch immer von einem Atomkrieg und die USA schicken den Cyberkommandosoldaten Rex Colt auf eine geheimnisvolle Insel. Dort warten abtrünnige Wissenschaftler, Killer-Cyborgs und blutige Drachen mit Laseraugen. Dieser neonfarbene Shooter parodiert den übertriebenen Actionfilm der Achtziger mit offenen Gefechten, futuristischen Waffen und bewusst überdrehtem Humor."
+      "description": "Das Jahr ist 2007, die Welt erholt sich noch immer von einem Atomkrieg und die USA schicken den Cyberkommandosoldaten Rex Colt auf eine geheimnisvolle Insel. Dort warten abtrünnige Wissenschaftler, Killer-Cyborgs und blutige Drachen mit Laseraugen. Dieser neonfarbene Shooter parodiert den übertriebenen Actionfilm der Achtziger mit offenen Gefechten, futuristischen Waffen und bewusst überdrehtem Humor.",
+      "product_id": "9P5Z088TJQ5S",
+      "editorial_provenance": {
+        "source_url": "https://www.ubisoft.com/en-us/game/far-cry/far-cry-3-blood-dragon",
+        "last_verified": "2026-12-25",
+        "style": "Original multilingual editorial description based on the official developer or publisher overview"
+      }
     },
     "Far Cry 3 Blood Dragon Classic Edition": {
-      "description": "Kehre in eine durchgeknallte retrofuturistische Welt zurück, in der Sergeant Rex Colt ein geheimes Experiment auf einer abgelegenen Insel stoppen muss. Neonfarben, Synthesizerklänge, Killer-Cyborgs und riesige Blood Dragons sorgen für ein bewusst überdrehtes Actionabenteuer. Die Classic Edition bringt das eigenständige Far-Cry-3-Abenteuer zurück, das schnelle Gefechte mit augenzwinkernder Science-Fiction verbindet."
+      "description": "Kehre in eine durchgeknallte retrofuturistische Welt zurück, in der Sergeant Rex Colt ein geheimes Experiment auf einer abgelegenen Insel stoppen muss. Neonfarben, Synthesizerklänge, Killer-Cyborgs und riesige Blood Dragons sorgen für ein bewusst überdrehtes Actionabenteuer. Die Classic Edition bringt das eigenständige Far-Cry-3-Abenteuer zurück, das schnelle Gefechte mit augenzwinkernder Science-Fiction verbindet.",
+      "product_id": "9NVJ4L71DF5Q",
+      "editorial_provenance": {
+        "source_url": "https://www.ubisoft.com/en-us/game/far-cry/far-cry-3-blood-dragon",
+        "last_verified": "2026-12-25",
+        "style": "Original multilingual editorial description based on the official developer or publisher overview"
+      }
     },
     "MARVEL Cosmic Invasion": {
-      "description": "Annihilus entfesselt die Vernichtungswelle und bedroht damit alles Leben in der Galaxie. Fünfzehn Marvel-Helden stellen sich der Gefahr, darunter Spider-Man, Wolverine, Captain America und Black Panther. Wähle für jede Mission zwei Figuren, wechsle im Kampf zwischen ihnen und kombiniere ihre Kräfte zu gemeinsamen Spezialangriffen. Kämpfe dich von New York bis in die Negative Zone in einem farbenfrohen Beat'em-up im Retro-Stil."
+      "description": "Annihilus entfesselt die Vernichtungswelle und bedroht damit alles Leben in der Galaxie. Fünfzehn Marvel-Helden stellen sich der Gefahr, darunter Spider-Man, Wolverine, Captain America und Black Panther. Wähle für jede Mission zwei Figuren, wechsle im Kampf zwischen ihnen und kombiniere ihre Kräfte zu gemeinsamen Spezialangriffen. Kämpfe dich von New York bis in die Negative Zone in einem farbenfrohen Beat'em-up im Retro-Stil.",
+      "product_id": "9N79TQTZTQQ4",
+      "editorial_provenance": {
+        "source_url": "https://www.dotemu.com/games/marvel-cosmic-invasion/",
+        "last_verified": "2026-12-25",
+        "style": "Original multilingual editorial description based on the official developer or publisher overview"
+      }
     },
     "Riders Republic™": {
-      "description": "Betritt einen riesigen Outdoor-Sportspielplatz und wechsle jederzeit zwischen Mountainbike, Ski, Snowboard und Wingsuit. Erkunde eine lebendige offene Welt, die von berühmten US-Nationalparks inspiriert ist, nimm an Massenrennen teil und meistere Herausforderungen in vielen Disziplinen. Gestalte deinen Sportler, verbessere deine Ausrüstung und tritt gemeinsam mit Freunden in einer weitläufigen Bergwelt an."
+      "description": "Betritt einen riesigen Outdoor-Sportspielplatz und wechsle jederzeit zwischen Mountainbike, Ski, Snowboard und Wingsuit. Erkunde eine lebendige offene Welt, die von berühmten US-Nationalparks inspiriert ist, nimm an Massenrennen teil und meistere Herausforderungen in vielen Disziplinen. Gestalte deinen Sportler, verbessere deine Ausrüstung und tritt gemeinsam mit Freunden in einer weitläufigen Bergwelt an.",
+      "product_id": "9P1RPXHWZ1C7",
+      "editorial_provenance": {
+        "source_url": "https://www.ubisoft.com/en-us/games/riders-republic",
+        "last_verified": "2026-12-25",
+        "style": "Original multilingual editorial description based on the official developer or publisher overview"
+      }
     },
     "Super Mega Baseball™ 4": {
-      "description": "Die Serie kehrt mit ihrer Mischung aus zugänglichem Arcade-Baseball und anspruchsvoller Sportsimulation zurück. Stelle ein Team aus mehr als zweihundert legendären Spielern zusammen, wähle deine Stadien und führe deinen Verein durch eine Saison. Neue Ballparks, eine verbesserte Präsentation und erweitertes plattformübergreifendes Mehrspieler-Spiel bieten mehr Möglichkeiten mit Freunden, während gutes Timing und kluge Entscheidungen am Schlag entscheidend bleiben."
+      "description": "Die Serie kehrt mit ihrer Mischung aus zugänglichem Arcade-Baseball und anspruchsvoller Sportsimulation zurück. Stelle ein Team aus mehr als zweihundert legendären Spielern zusammen, wähle deine Stadien und führe deinen Verein durch eine Saison. Neue Ballparks, eine verbesserte Präsentation und erweitertes plattformübergreifendes Mehrspieler-Spiel bieten mehr Möglichkeiten mit Freunden, während gutes Timing und kluge Entscheidungen am Schlag entscheidend bleiben.",
+      "product_id": "9N93V5M3TG4N",
+      "editorial_provenance": {
+        "source_url": "https://www.ea.com/games/super-mega-baseball/super-mega-baseball-4",
+        "last_verified": "2026-12-25",
+        "style": "Original multilingual editorial description based on the official developer or publisher overview"
+      }
     },
     "SpongeBob SquarePants™: The Patrick Star Game": {
-      "description": "Bikini Bottom wird zu Patricks persönlichem Spielplatz, auf dem fast jede verrückte Idee zur Aktivität werden kann. Gleite mit einem Sonnenschirm durch die Luft, suche im Müllberg nach Schätzen, stifte Chaos in Mrs. Puffs Rage Room und nutze Alltagsgegenstände auf unerwartete Weise. Triff SpongeBob, Sandy, Mr. Krabs und weitere bekannte Figuren, meistere ihre Aufgaben oder erkunde die Stadt in deinem Tempo."
+      "description": "Bikini Bottom wird zu Patricks persönlichem Spielplatz, auf dem fast jede verrückte Idee zur Aktivität werden kann. Gleite mit einem Sonnenschirm durch die Luft, suche im Müllberg nach Schätzen, stifte Chaos in Mrs. Puffs Rage Room und nutze Alltagsgegenstände auf unerwartete Weise. Triff SpongeBob, Sandy, Mr. Krabs und weitere bekannte Figuren, meistere ihre Aufgaben oder erkunde die Stadt in deinem Tempo.",
+      "product_id": "9NMF3KXT4P4G",
+      "editorial_provenance": {
+        "source_url": "https://outrightgames.com/game/spongebob-squarepants-the-patrick-star-game/",
+        "last_verified": "2026-12-25",
+        "style": "Original multilingual editorial description based on the official developer or publisher overview"
+      }
     },
     "Tom Clancy's Ghost Recon® Breakpoint": {
-      "description": "Auf der Insel Auroa wird deine Spezialeinheit zur Zielscheibe, nachdem eine abtrünnige Gruppe die Kontrolle über fortschrittliche Militärtechnik übernommen hat. Überlebe in einer rauen offenen Welt, sammle Informationen und entscheide bei jedem Einsatz zwischen lautlosem Vorgehen und direktem Angriff. Spiele allein oder mit Freunden und passe Klasse, Waffen und Taktik an die Mission an."
+      "description": "Auf der Insel Auroa wird deine Spezialeinheit zur Zielscheibe, nachdem eine abtrünnige Gruppe die Kontrolle über fortschrittliche Militärtechnik übernommen hat. Überlebe in einer rauen offenen Welt, sammle Informationen und entscheide bei jedem Einsatz zwischen lautlosem Vorgehen und direktem Angriff. Spiele allein oder mit Freunden und passe Klasse, Waffen und Taktik an die Mission an.",
+      "product_id": "9PKJ0532DTCW",
+      "editorial_provenance": {
+        "source_url": "https://www.ubisoft.com/en-us/games/tom-clancys-ghost-recon-breakpoint",
+        "last_verified": "2026-12-25",
+        "style": "Original multilingual editorial description based on the official developer or publisher overview"
+      }
     },
     "Trackmania Turbo": {
-      "description": "In dieser Arcade-Rennwelt dreht sich alles um die perfekte Linie und die schnellste Zeit. Meistere mehr als zweihundert Strecken in vier unterschiedlichen Umgebungen, von tropischen Magnetbahnen bis zu Canyons und Stadionkursen. Schalte in der Kampagne neue Herausforderungen frei, entwirf mit Trackbuilder eigene Strecken oder tritt lokal und online gegen Freunde an."
+      "description": "In dieser Arcade-Rennwelt dreht sich alles um die perfekte Linie und die schnellste Zeit. Meistere mehr als zweihundert Strecken in vier unterschiedlichen Umgebungen, von tropischen Magnetbahnen bis zu Canyons und Stadionkursen. Schalte in der Kampagne neue Herausforderungen frei, entwirf mit Trackbuilder eigene Strecken oder tritt lokal und online gegen Freunde an.",
+      "product_id": "9N2SB04LKPFP",
+      "editorial_provenance": {
+        "source_url": "https://www.ubisoft.com/en-us/games/trackmania-turbo",
+        "last_verified": "2026-12-25",
+        "style": "Original multilingual editorial description based on the official developer or publisher overview"
+      }
     },
     "Tales of Kenzera™: ZAU": {
-      "description": "Nach dem Verlust seines Vaters begibt sich der junge Schamane Zau auf eine Reise, um mit dem Gott des Todes zu verhandeln und einen geliebten Menschen zurückzuholen. In einer von Bantu-Mythen inspirierten Welt nutzt er die Kräfte der Sonnen- und Mondmaske, stellt sich ruhelosen Geistern, meistert Plattformpassagen und löst Umgebungsrätsel. Das Abenteuer erzählt von Trauer, Widerstandskraft und neuer Hoffnung."
+      "description": "Nach dem Verlust seines Vaters begibt sich der junge Schamane Zau auf eine Reise, um mit dem Gott des Todes zu verhandeln und einen geliebten Menschen zurückzuholen. In einer von Bantu-Mythen inspirierten Welt nutzt er die Kräfte der Sonnen- und Mondmaske, stellt sich ruhelosen Geistern, meistert Plattformpassagen und löst Umgebungsrätsel. Das Abenteuer erzählt von Trauer, Widerstandskraft und neuer Hoffnung.",
+      "product_id": "9NNNMBXFFG4W",
+      "editorial_provenance": {
+        "source_url": "https://www.ea.com/games/tales-of-kenzera/zau",
+        "last_verified": "2026-12-25",
+        "style": "Original multilingual editorial description based on the official developer or publisher overview"
+      }
     },
     "Age of Empires Definitive Edition": {
-      "description": "Der Klassiker der Echtzeitstrategie kehrt in überarbeiteter Form mit einer umfangreichen Auswahl historischer Kampagnen zurück. Entwickle kleine Siedlungen zu mächtigen Zivilisationen, sammle Rohstoffe, erforsche Technologien und führe Armeen durch verschiedene Epochen. Anschließend kannst du deine Strategien in Mehrspielerpartien testen oder eigene Szenarien gestalten."
+      "description": "Der Klassiker der Echtzeitstrategie kehrt in überarbeiteter Form mit einer umfangreichen Auswahl historischer Kampagnen zurück. Entwickle kleine Siedlungen zu mächtigen Zivilisationen, sammle Rohstoffe, erforsche Technologien und führe Armeen durch verschiedene Epochen. Anschließend kannst du deine Strategien in Mehrspielerpartien testen oder eigene Szenarien gestalten.",
+      "product_id": "9NJWTJSVGVLJ",
+      "editorial_provenance": {
+        "source_url": "https://www.xbox.com/lt-lt/games/store/age-of-empires-definitive-edition/9njwtjsvgvlj",
+        "last_verified": "2026-12-25",
+        "style": "Original editorial copy based on official Xbox Game Studios description"
+      }
     },
     "ASTRONEER": {
-      "description": "Die Menschheit beginnt ein neues Zeitalter der Weltraumforschung. Als Astroneer reist du zu fernen Welten, um Ressourcen zu entdecken und Geheimnisse zu lüften. Verändere das Gelände, baue eigene Basen und Fahrzeuge und wage dich immer weiter in ein Sonnensystem voller unbekannter Herausforderungen. Erkunde allein oder mit Freunden und gestalte die Planeten mit deiner Kreativität."
+      "description": "Die Menschheit beginnt ein neues Zeitalter der Weltraumforschung. Als Astroneer reist du zu fernen Welten, um Ressourcen zu entdecken und Geheimnisse zu lüften. Verändere das Gelände, baue eigene Basen und Fahrzeuge und wage dich immer weiter in ein Sonnensystem voller unbekannter Herausforderungen. Erkunde allein oder mit Freunden und gestalte die Planeten mit deiner Kreativität.",
+      "product_id": "9NBLGGH43KZB",
+      "editorial_provenance": {
+        "source_url": "https://astroneer.space/presskit/sheet.php?p=astroneer",
+        "last_verified": "2026-12-25",
+        "style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
+      }
     },
     "DOOM": {
-      "description": "Eine Forschungseinrichtung auf dem Mars wird zum Tor zur Hölle, als ein Experiment der UAC Dämonenhorden freisetzt. Du bist der einzige Marine, der zwischen der Invasion und der Menschheit steht. Verstecken oder auf die Regeneration der Gesundheit warten ist keine Option. Bleib in Bewegung, wähle für jeden Gegner die passende Waffe und setze brutale Nahkampfangriffe ein, um zu überleben."
+      "description": "Eine Forschungseinrichtung auf dem Mars wird zum Tor zur Hölle, als ein Experiment der UAC Dämonenhorden freisetzt. Du bist der einzige Marine, der zwischen der Invasion und der Menschheit steht. Verstecken oder auf die Regeneration der Gesundheit warten ist keine Option. Bleib in Bewegung, wähle für jeden Gegner die passende Waffe und setze brutale Nahkampfangriffe ein, um zu überleben.",
+      "product_id": "C3QH42WRGM3R",
+      "editorial_provenance": {
+        "source_url": "https://www.gog.com/en/game/doom_2016",
+        "last_verified": "2026-12-25",
+        "style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
+      }
     },
     "Assassin's Creed® Chronicles: China": {
-      "description": "Im Jahr 1526 beginnt die Ming-Dynastie zu zerfallen. Shao Jun, die letzte überlebende Assassinin der chinesischen Bruderschaft, kehrt in ihre Heimat zurück, um Rache zu nehmen und den Orden wieder aufzubauen. Dieses 2,5D-Stealth-Abenteuer verlangt, Wachrouten zu beobachten, verschiedene Ebenen der Umgebung zu nutzen und den richtigen Moment für einen Angriff abzupassen. Shao Jun verbindet Kampfkunst mit Schwert und versteckter Klinge."
+      "description": "Im Jahr 1526 beginnt die Ming-Dynastie zu zerfallen. Shao Jun, die letzte überlebende Assassinin der chinesischen Bruderschaft, kehrt in ihre Heimat zurück, um Rache zu nehmen und den Orden wieder aufzubauen. Dieses 2,5D-Stealth-Abenteuer verlangt, Wachrouten zu beobachten, verschiedene Ebenen der Umgebung zu nutzen und den richtigen Moment für einen Angriff abzupassen. Shao Jun verbindet Kampfkunst mit Schwert und versteckter Klinge.",
+      "product_id": "BZQQ7HX8PZ05",
+      "editorial_provenance": {
+        "source_url": "https://www.ubisoft.com/en-us/game/assassins-creed/chronicles",
+        "last_verified": "2026-12-25",
+        "style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
+      }
     },
     "Assassin's Creed® Chronicles: India": {
-      "description": "Im Jahr 1841 wächst die Spannung zwischen dem Sikh-Reich und der Ostindien-Kompanie. Als ein Templermeister mit einem geheimnisvollen Artefakt des Assassinenordens eintrifft, muss Arbaaz Mir seine Absichten aufdecken, den Gegenstand zurückholen und seine Freunde schützen. Bewege dich durch das farbenprächtige Indien der Kolonialzeit und nutze Verkleidungen, Heimlichkeit und raffinierte Werkzeuge, um Wachen zu umgehen oder zu überraschen."
+      "description": "Im Jahr 1841 wächst die Spannung zwischen dem Sikh-Reich und der Ostindien-Kompanie. Als ein Templermeister mit einem geheimnisvollen Artefakt des Assassinenordens eintrifft, muss Arbaaz Mir seine Absichten aufdecken, den Gegenstand zurückholen und seine Freunde schützen. Bewege dich durch das farbenprächtige Indien der Kolonialzeit und nutze Verkleidungen, Heimlichkeit und raffinierte Werkzeuge, um Wachen zu umgehen oder zu überraschen.",
+      "product_id": "BTMS1PXLQ6P6",
+      "editorial_provenance": {
+        "source_url": "https://www.ubisoft.com/en-us/game/assassins-creed/chronicles",
+        "last_verified": "2026-12-25",
+        "style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
+      }
     },
     "Assassin's Creed® Chronicles: Russia": {
-      "description": "Im Jahr 1918 hat die Revolution Russland verändert. Der Assassine Nikolai Orelov erhält einen letzten Auftrag, bevor er den Orden verlassen und mit seiner Familie fliehen kann. Dabei begegnet er Anastasia, die vor den Templern geschützt werden muss. Wechsle zwischen zwei Figuren, verbinde heimliches Vorgehen mit Fernkampfwaffen und nutze mechanische Hilfsmittel, um dich durch ein Land im Umbruch zu bewegen."
+      "description": "Im Jahr 1918 hat die Revolution Russland verändert. Der Assassine Nikolai Orelov erhält einen letzten Auftrag, bevor er den Orden verlassen und mit seiner Familie fliehen kann. Dabei begegnet er Anastasia, die vor den Templern geschützt werden muss. Wechsle zwischen zwei Figuren, verbinde heimliches Vorgehen mit Fernkampfwaffen und nutze mechanische Hilfsmittel, um dich durch ein Land im Umbruch zu bewegen.",
+      "product_id": "BXQQQQ8HRBSF",
+      "editorial_provenance": {
+        "source_url": "https://www.ubisoft.com/en-us/game/assassins-creed/chronicles",
+        "last_verified": "2026-12-25",
+        "style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
+      }
     },
     "Batman™: Arkham Knight": {
-      "description": "Scarecrow kehrt nach Gotham zurück und vereint eine gefährliche Gruppe von Schurken zu einem letzten Angriff auf Batman. Die Stadt ist evakuiert und die Straßen werden von Verbrechern kontrolliert. Der Dunkle Ritter muss einen Plan aufdecken, der alles bedroht, was er zu schützen geschworen hat. Erkunde ein weitläufiges Gotham, bewege dich über die Dächer, setze das Batmobil ein und kombiniere Gadgets mit Kampffertigkeiten."
+      "description": "Scarecrow kehrt nach Gotham zurück und vereint eine gefährliche Gruppe von Schurken zu einem letzten Angriff auf Batman. Die Stadt ist evakuiert und die Straßen werden von Verbrechern kontrolliert. Der Dunkle Ritter muss einen Plan aufdecken, der alles bedroht, was er zu schützen geschworen hat. Erkunde ein weitläufiges Gotham, bewege dich über die Dächer, setze das Batmobil ein und kombiniere Gadgets mit Kampffertigkeiten.",
+      "product_id": "BSLX1RNXR6H7",
+      "editorial_provenance": {
+        "source_url": "https://www.dc.com/games/batman-arkham-knight-2015",
+        "last_verified": "2026-12-25",
+        "style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
+      }
     },
     "Battlefield 3™": {
-      "description": "Battlefield 3 versetzt dich mitten in moderne Gefechte an verschiedenen internationalen Schauplätzen. Die Kampagne begleitet mehrere Soldaten durch einen eskalierenden Konflikt. Im Mehrspielermodus stehen Teamwork, Fahrzeuge und große Karten im Mittelpunkt, deren Umgebung sich während der Kämpfe verändern kann. Wähle deine Ausrüstung, unterstütze deine Einheit und passe deine Taktik laufend an."
+      "description": "Battlefield 3 versetzt dich mitten in moderne Gefechte an verschiedenen internationalen Schauplätzen. Die Kampagne begleitet mehrere Soldaten durch einen eskalierenden Konflikt. Im Mehrspielermodus stehen Teamwork, Fahrzeuge und große Karten im Mittelpunkt, deren Umgebung sich während der Kämpfe verändern kann. Wähle deine Ausrüstung, unterstütze deine Einheit und passe deine Taktik laufend an.",
+      "product_id": "BRN6BHDHB58J",
+      "editorial_provenance": {
+        "source_url": "https://www.ea.com/games/battlefield/battlefield-3",
+        "last_verified": "2026-12-25",
+        "style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
+      }
     },
     "Albion Online": {
-      "description": "Albion ist eine lebendige mittelalterliche Welt, die von ihren Bewohnern geprägt wird. Spieler sammeln Rohstoffe, stellen einen großen Teil der Ausrüstung selbst her, handeln auf lokalen Märkten und kämpfen um wertvolle Gebiete. Feste Charakterklassen gibt es nicht, denn Waffen und Rüstung bestimmen deine Rolle. Baue als Händler ein Vermögen auf, spezialisiere dich auf Handwerk oder schließe dich gefährlichen Gefechten gegen rivalisierende Gruppen an."
+      "description": "Albion ist eine lebendige mittelalterliche Welt, die von ihren Bewohnern geprägt wird. Spieler sammeln Rohstoffe, stellen einen großen Teil der Ausrüstung selbst her, handeln auf lokalen Märkten und kämpfen um wertvolle Gebiete. Feste Charakterklassen gibt es nicht, denn Waffen und Rüstung bestimmen deine Rolle. Baue als Händler ein Vermögen auf, spezialisiere dich auf Handwerk oder schließe dich gefährlichen Gefechten gegen rivalisierende Gruppen an.",
+      "product_id": "9PDC9X7BKZR3",
+      "editorial_provenance": {
+        "source_url": "https://store.steampowered.com/app/761890/Albion_Online/",
+        "last_verified": "2026-12-25",
+        "style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
+      }
     },
     "Anno 1800™": {
-      "description": "Das 19. Jahrhundert bringt Industrie, Entdeckungen und große Veränderungen. Übernimm die Führung eines wachsenden Reiches, entwirf Produktionsketten, plane Handelsrouten und errichte Städte, die eine immer komplexere Wirtschaft tragen. Besiedle neue Gebiete, entsende Expeditionen rund um den Globus und entscheide, wie du mit rivalisierenden Mächten umgehst. Wohlstand erreichst du durch Diplomatie und Handel oder durch militärische Stärke."
+      "description": "Das 19. Jahrhundert bringt Industrie, Entdeckungen und große Veränderungen. Übernimm die Führung eines wachsenden Reiches, entwirf Produktionsketten, plane Handelsrouten und errichte Städte, die eine immer komplexere Wirtschaft tragen. Besiedle neue Gebiete, entsende Expeditionen rund um den Globus und entscheide, wie du mit rivalisierenden Mächten umgehst. Wohlstand erreichst du durch Diplomatie und Handel oder durch militärische Stärke.",
+      "product_id": "9P1VNX9Z03N5",
+      "editorial_provenance": {
+        "source_url": "https://www.ubisoft.com/en-us/game/anno/1800",
+        "last_verified": "2026-12-25",
+        "style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
+      }
     },
     "BATTLETECH": {
-      "description": "Im Jahr 3025 führen die großen Adelshäuser seit Generationen Krieg zwischen den Sternen. Ihre Schlachten werden von gewaltigen BattleMechs und den Piloten in ihren Cockpits ausgetragen. Führe eine Söldnerkompanie, rekrutiere MechWarriors, verhandle Aufträge und halte deine Maschinen einsatzbereit. In den rundenbasierten Gefechten zählen Positionierung, Waffenwahl und Schadensmanagement, während du zwischen den Missionen Finanzen, Ruf und Basis verwalten musst."
+      "description": "Im Jahr 3025 führen die großen Adelshäuser seit Generationen Krieg zwischen den Sternen. Ihre Schlachten werden von gewaltigen BattleMechs und den Piloten in ihren Cockpits ausgetragen. Führe eine Söldnerkompanie, rekrutiere MechWarriors, verhandle Aufträge und halte deine Maschinen einsatzbereit. In den rundenbasierten Gefechten zählen Positionierung, Waffenwahl und Schadensmanagement, während du zwischen den Missionen Finanzen, Ruf und Basis verwalten musst.",
+      "product_id": "9NQVDQS2BC10",
+      "editorial_provenance": {
+        "source_url": "https://www.paradoxinteractive.com/games/battletech/about",
+        "last_verified": "2026-12-25",
+        "style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
+      }
     },
     "Cities: Skylines II - PC Edition": {
-      "description": "Beginne auf einer leeren Karte und entwickle daraus eine lebendige Metropole, in der jede Entscheidung Wirtschaft, Verkehr und Alltag der Bewohner beeinflusst. Baue Straßen, plane Wasser- und Stromversorgung, gestalte Stadtviertel und verwalte öffentliche Dienste, während sich die Stadt durch wechselnde Jahreszeiten entwickelt. Jeder Einwohner hat einen eigenen Lebensweg, sodass deine Entscheidungen nicht nur Gebäude, sondern eine ganze Gemeinschaft prägen."
+      "description": "Beginne auf einer leeren Karte und entwickle daraus eine lebendige Metropole, in der jede Entscheidung Wirtschaft, Verkehr und Alltag der Bewohner beeinflusst. Baue Straßen, plane Wasser- und Stromversorgung, gestalte Stadtviertel und verwalte öffentliche Dienste, während sich die Stadt durch wechselnde Jahreszeiten entwickelt. Jeder Einwohner hat einen eigenen Lebensweg, sodass deine Entscheidungen nicht nur Gebäude, sondern eine ganze Gemeinschaft prägen.",
+      "product_id": "9PGZ346PSLN0",
+      "editorial_provenance": {
+        "source_url": "https://www.paradoxinteractive.com/games/cities-skylines-ii/about",
+        "last_verified": "2026-12-25",
+        "style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
+      }
     },
     "Blizzard® Arcade Collection": {
-      "description": "Erlebe drei Blizzard-Klassiker erneut, die für moderne Plattformen aufbereitet wurden. Führe drei einfallsreiche Wikinger durch knifflige Plattformrätsel, bestreite chaotische Rennen mit Waffen oder erkunde die düstere Welt von Blackthorne. Die Sammlung enthält Originalfassungen und überarbeitete Editionen mit modernen Funktionen wie Speichern und Zurückspulen sowie eine Bibliothek aus Kunstwerken, Interviews und historischen Materialien."
+      "description": "Erlebe drei Blizzard-Klassiker erneut, die für moderne Plattformen aufbereitet wurden. Führe drei einfallsreiche Wikinger durch knifflige Plattformrätsel, bestreite chaotische Rennen mit Waffen oder erkunde die düstere Welt von Blackthorne. Die Sammlung enthält Originalfassungen und überarbeitete Editionen mit modernen Funktionen wie Speichern und Zurückspulen sowie eine Bibliothek aus Kunstwerken, Interviews und historischen Materialien.",
+      "product_id": "9NZP7NKR2QWG",
+      "editorial_provenance": {
+        "source_url": "https://news.blizzard.com/en-gb/article/23617535/relive-the-legacy-announcing-the-blizzard-arcade-collection",
+        "last_verified": "2026-12-25",
+        "style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
+      }
     },
     "Burnout™ Paradise Remastered": {
-      "description": "Paradise City ist ein Spielplatz für Fahrer, die Geschwindigkeit, Stunts und spektakuläre Crashs lieben. Erkunde die offene Stadt, verwandle fast jede Straße in eine Rennstrecke und fordere andere Fahrer jederzeit heraus. Springe über Rampen, durchbrich Hindernisse, sammle neue Fahrzeuge und entdecke Abkürzungen, die ein Rennen entscheiden können. Die Remastered Edition enthält die Year-of-Paradise-Erweiterungen einschließlich Big Surf Island."
+      "description": "Paradise City ist ein Spielplatz für Fahrer, die Geschwindigkeit, Stunts und spektakuläre Crashs lieben. Erkunde die offene Stadt, verwandle fast jede Straße in eine Rennstrecke und fordere andere Fahrer jederzeit heraus. Springe über Rampen, durchbrich Hindernisse, sammle neue Fahrzeuge und entdecke Abkürzungen, die ein Rennen entscheiden können. Die Remastered Edition enthält die Year-of-Paradise-Erweiterungen einschließlich Big Surf Island.",
+      "product_id": "BQMQ3K1BLV1T",
+      "editorial_provenance": {
+        "source_url": "https://www.ea.com/games/burnout/burnout-paradise-remastered",
+        "last_verified": "2026-12-25",
+        "style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
+      }
     },
     "Call of Duty®: WWII": {
-      "description": "Die Geschichte beginnt an den Stränden der Normandie, wo ein junger Soldat der US-Ersten Infanteriedivision zum ersten Mal den Kampf erlebt. Die Kampagne begleitet seine Einheit durch Europa, von historischen Landungsoperationen bis zu Gefechten in Wäldern und auf dem Weg nach Deutschland. Neben der Einzelspielergeschichte bietet das Spiel klassische Mehrspielerschlachten und einen Koop-Modus mit Nazi-Zombies und eigener Horrorgeschichte."
+      "description": "Die Geschichte beginnt an den Stränden der Normandie, wo ein junger Soldat der US-Ersten Infanteriedivision zum ersten Mal den Kampf erlebt. Die Kampagne begleitet seine Einheit durch Europa, von historischen Landungsoperationen bis zu Gefechten in Wäldern und auf dem Weg nach Deutschland. Neben der Einzelspielergeschichte bietet das Spiel klassische Mehrspielerschlachten und einen Koop-Modus mit Nazi-Zombies und eigener Horrorgeschichte.",
+      "product_id": "BV0NSD4NN4V4",
+      "editorial_provenance": {
+        "source_url": "https://www.callofduty.com/wwii",
+        "last_verified": "2026-12-25",
+        "style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
+      }
     },
     "Army of Two™": {
-      "description": "Du spielst eine Hälfte eines zweiköpfigen Söldnerteams, dessen Erfolg von Zusammenarbeit abhängt. Begib dich mit deinem Partner auf gefährliche Einsätze, nutze Deckung, koordiniere das Feuer und setze taktische Manöver ein, um gut bewaffnete Gegner zu besiegen. Zwischen den Missionen kannst du Waffen und Kleidung anpassen und den Stil eures Teams gestalten."
+      "description": "Du spielst eine Hälfte eines zweiköpfigen Söldnerteams, dessen Erfolg von Zusammenarbeit abhängt. Begib dich mit deinem Partner auf gefährliche Einsätze, nutze Deckung, koordiniere das Feuer und setze taktische Manöver ein, um gut bewaffnete Gegner zu besiegen. Zwischen den Missionen kannst du Waffen und Kleidung anpassen und den Stil eures Teams gestalten.",
+      "product_id": "C1LM235H6FZ1",
+      "editorial_provenance": {
+        "source_url": "https://www.ea.com/games/army-of-two/army-of-two",
+        "last_verified": "2026-12-25",
+        "style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
+      }
     },
     "Crysis® 2 Maximum Edition": {
-      "description": "New York wird von einer außerirdischen Macht angegriffen und die Straßen verwandeln sich in ein Schlachtfeld. Der Marine Alcatraz erhält einen fortschrittlichen Nanosuit, der Stärke, Panzerung und Tarnung an die jeweilige Situation anpasst. Entscheide dich für den direkten Angriff oder bewege dich lautlos durch die zerstörte Stadt, nutze die Umgebung und decke die Hintergründe der Invasion auf."
+      "description": "New York wird von einer außerirdischen Macht angegriffen und die Straßen verwandeln sich in ein Schlachtfeld. Der Marine Alcatraz erhält einen fortschrittlichen Nanosuit, der Stärke, Panzerung und Tarnung an die jeweilige Situation anpasst. Entscheide dich für den direkten Angriff oder bewege dich lautlos durch die zerstörte Stadt, nutze die Umgebung und decke die Hintergründe der Invasion auf.",
+      "product_id": "9P1D3TD1KHLR",
+      "editorial_provenance": {
+        "source_url": "https://www.ea.com/games/crysis/crysis-2",
+        "last_verified": "2026-12-25",
+        "style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
+      }
     },
     "Anno 1800™ Console Edition": {
-      "description": "Die Industrielle Revolution verändert den Alltag und deine Aufgabe ist es, eine Stadt zu errichten, die mit dem rasanten Wandel Schritt hält. Entwickle eine kleine Siedlung zu einer großen Metropole, plane Fabriken und Logistik, organisiere Handel und erfülle die Bedürfnisse deiner Bewohner. Sende Expeditionen in ferne Regionen und erweitere deinen Einfluss durch Diplomatie oder militärische Stärke. Die Console Edition ist für die Steuerung mit dem Controller angepasst."
+      "description": "Die Industrielle Revolution verändert den Alltag und deine Aufgabe ist es, eine Stadt zu errichten, die mit dem rasanten Wandel Schritt hält. Entwickle eine kleine Siedlung zu einer großen Metropole, plane Fabriken und Logistik, organisiere Handel und erfülle die Bedürfnisse deiner Bewohner. Sende Expeditionen in ferne Regionen und erweitere deinen Einfluss durch Diplomatie oder militärische Stärke. Die Console Edition ist für die Steuerung mit dem Controller angepasst.",
+      "product_id": "9PHKWCSZ0SQJ",
+      "editorial_provenance": {
+        "source_url": "https://www.ubisoft.com/en-us/game/anno/1800",
+        "last_verified": "2026-12-25",
+        "style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
+      }
     },
     "Assassin’s Creed IV Black Flag - Gold Edition": {
-      "description": "Das Goldene Zeitalter der Piraterie in der Karibik bildet die Bühne für Edward Kenways Aufstieg vom Freibeuter zum gefürchteten Kapitän. Übernimm das Kommando über die Jackdaw, suche nach Schätzen, stelle dich den Templern und begegne legendären Piraten. Erkunde eine offene Meereswelt, überfalle Handelsschiffe, tauche zu Wracks und besuche geschäftige Häfen. Die Gold Edition enthält Freedom Cry und zusätzliche Inhalte."
+      "description": "Das Goldene Zeitalter der Piraterie in der Karibik bildet die Bühne für Edward Kenways Aufstieg vom Freibeuter zum gefürchteten Kapitän. Übernimm das Kommando über die Jackdaw, suche nach Schätzen, stelle dich den Templern und begegne legendären Piraten. Erkunde eine offene Meereswelt, überfalle Handelsschiffe, tauche zu Wracks und besuche geschäftige Häfen. Die Gold Edition enthält Freedom Cry und zusätzliche Inhalte.",
+      "product_id": "9NVZ03XT8S2P",
+      "editorial_provenance": {
+        "source_url": "https://store.ubisoft.com/us/assassins-creed--iv-black-flag-tm--uplay-gold-edition/575ffdb4a3be1633568b4e92.html?lang=en_US",
+        "last_verified": "2026-12-25",
+        "style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
+      }
     },
     "ANNO : Mutationem": {
-      "description": "Ann Flores lebt in einer neonbeleuchteten Cyberpunk-Metropole, in der mächtige Konzerne, Untergrundgruppen und seltsame Kreaturen Geheimnisse verbergen. Gemeinsam mit ihrer Hacker-Partnerin Ayane sucht sie nach ihrem verschwundenen Bruder und stößt auf ein weitaus größeres Rätsel. Das Spiel wechselt fließend zwischen 2D-Kämpfen und Plattformpassagen sowie 3D-Erkundung. Waffen, Ausrüstung und Fähigkeiten lassen sich sammeln, herstellen und verbessern."
+      "description": "Ann Flores lebt in einer neonbeleuchteten Cyberpunk-Metropole, in der mächtige Konzerne, Untergrundgruppen und seltsame Kreaturen Geheimnisse verbergen. Gemeinsam mit ihrer Hacker-Partnerin Ayane sucht sie nach ihrem verschwundenen Bruder und stößt auf ein weitaus größeres Rätsel. Das Spiel wechselt fließend zwischen 2D-Kämpfen und Plattformpassagen sowie 3D-Erkundung. Waffen, Ausrüstung und Fähigkeiten lassen sich sammeln, herstellen und verbessern.",
+      "product_id": "9PMHGHXLGLJM",
+      "editorial_provenance": {
+        "source_url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/ANNO-Mutationem-2256690.html",
+        "last_verified": "2026-12-25",
+        "style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
+      }
     },
     "Dante's Inferno™": {
-      "description": "Nach seiner Rückkehr aus den Kreuzzügen findet Dante sein Zuhause zerstört und seine geliebte Beatrice von Luzifer entführt. Um ihre Seele zurückzuholen, steigt er durch die neun Höllenkreise hinab, die jeweils von einer menschlichen Sünde geprägt sind. Kämpfe gegen Dämonen und monströse Wächter, stelle dich immer gefährlicheren Gegnern und wähle zwischen heiligen und unheiligen Kräften, während du entscheidest, welchen Preis du für die Rettung deiner Geliebten zahlen willst."
+      "description": "Nach seiner Rückkehr aus den Kreuzzügen findet Dante sein Zuhause zerstört und seine geliebte Beatrice von Luzifer entführt. Um ihre Seele zurückzuholen, steigt er durch die neun Höllenkreise hinab, die jeweils von einer menschlichen Sünde geprägt sind. Kämpfe gegen Dämonen und monströse Wächter, stelle dich immer gefährlicheren Gegnern und wähle zwischen heiligen und unheiligen Kräften, während du entscheidest, welchen Preis du für die Rettung deiner Geliebten zahlen willst.",
+      "product_id": "C0X6N5963CTW",
+      "editorial_provenance": {
+        "source_url": "https://news.ea.com/press-releases/press-releases-details/2010/EA-Welcomes-Players-to-Hell-with-the-Release-of-Dantes-Inferno/default.aspx",
+        "last_verified": "2026-12-25",
+        "style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
+      }
     },
     "Diablo III: Reaper of Souls – Ultimate Evil Edition": {
-      "description": "Ein gefallener Stern kündigt an, dass ein uraltes Übel in Sanctuary erneut erwacht. Eine neue Generation von Helden kehrt nach Tristram zurück, erkundet verdorbene Ruinen und kämpft gegen Dämonenhorden und mächtige Bosse. Wähle eine von mehreren Klassen, entwickle neue Fähigkeiten und sammle legendäre Ausrüstung, um deinen eigenen Spielstil zu formen. Jeder neue Durchlauf bringt andere Gegner und Schätze."
+      "description": "Ein gefallener Stern kündigt an, dass ein uraltes Übel in Sanctuary erneut erwacht. Eine neue Generation von Helden kehrt nach Tristram zurück, erkundet verdorbene Ruinen und kämpft gegen Dämonenhorden und mächtige Bosse. Wähle eine von mehreren Klassen, entwickle neue Fähigkeiten und sammle legendäre Ausrüstung, um deinen eigenen Spielstil zu formen. Jeder neue Durchlauf bringt andere Gegner und Schätze.",
+      "product_id": "C2R5R5P2DF3C",
+      "editorial_provenance": {
+        "source_url": "https://diablo3.blizzard.com/en-us/?locale=en_US",
+        "last_verified": "2026-12-25",
+        "style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
+      }
     },
     "DOOM 3": {
-      "description": "Ein Experiment der UAC in einer abgelegenen Mars-Forschungsstation öffnet den Weg für eine Dämoneninvasion und stürzt die Anlage ins Chaos. Als einer der wenigen überlebenden Marines kämpfst du dich durch dunkle Korridore, Labore und uralte Ruinen, in denen jedes Geräusch eine neue Gefahr ankündigen kann. Suche Waffen und Vorräte, nutze die Umgebung und finde einen Weg, das Tor zur Hölle zu schließen."
+      "description": "Ein Experiment der UAC in einer abgelegenen Mars-Forschungsstation öffnet den Weg für eine Dämoneninvasion und stürzt die Anlage ins Chaos. Als einer der wenigen überlebenden Marines kämpfst du dich durch dunkle Korridore, Labore und uralte Ruinen, in denen jedes Geräusch eine neue Gefahr ankündigen kann. Suche Waffen und Vorräte, nutze die Umgebung und finde einen Weg, das Tor zur Hölle zu schließen.",
+      "product_id": "9NSL68D814GC",
+      "editorial_provenance": {
+        "source_url": "https://store.steampowered.com/app/208200/DOOM/",
+        "last_verified": "2026-12-25",
+        "style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
+      }
     },
     "DOOM 64": {
-      "description": "Jahre nach dem Ende der Hölleninvasion gelten die verlassenen UAC-Anlagen auf dem Mars als ungefährlich. Ein beschädigtes Satellitensignal deutet jedoch darauf hin, dass ein Wesen die Dämonenarmeen wiederbeleben könnte. Der letzte Marine, der einst gegen die Höllenmächte kämpfte, wird ausgesandt, um die Mutter der Dämonen zu jagen und eine neue Invasion zu verhindern. Die überarbeitete Version bewahrt das klassische Spielgefühl und ergänzt moderne Anzeigeoptionen, Controller-Unterstützung und zusätzliche Level."
+      "description": "Jahre nach dem Ende der Hölleninvasion gelten die verlassenen UAC-Anlagen auf dem Mars als ungefährlich. Ein beschädigtes Satellitensignal deutet jedoch darauf hin, dass ein Wesen die Dämonenarmeen wiederbeleben könnte. Der letzte Marine, der einst gegen die Höllenmächte kämpfte, wird ausgesandt, um die Mutter der Dämonen zu jagen und eine neue Invasion zu verhindern. Die überarbeitete Version bewahrt das klassische Spielgefühl und ergänzt moderne Anzeigeoptionen, Controller-Unterstützung und zusätzliche Level.",
+      "product_id": "9MXND4PQLK3W",
+      "editorial_provenance": {
+        "source_url": "https://store.steampowered.com/app/1148590/DOOM_64/",
+        "last_verified": "2026-12-25",
+        "style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
+      }
     },
     "DREDGE": {
-      "description": "Du erbst einen kleinen Fischkutter und fährst in einen abgelegenen Archipel, dessen Bewohner beunruhigende Geheimnisse hüten. Tagsüber fängst du Fische, verkaufst deinen Fang, verbesserst dein Boot und erfährst mehr über die Inseln. Nach Einbruch der Dunkelheit wirken vertraute Gewässer plötzlich fremd und im Nebel tauchen seltsame Gestalten auf. Je tiefer du vordringst, desto mehr entdeckst du über die Geheimnisse unter den Wellen."
+      "description": "Du erbst einen kleinen Fischkutter und fährst in einen abgelegenen Archipel, dessen Bewohner beunruhigende Geheimnisse hüten. Tagsüber fängst du Fische, verkaufst deinen Fang, verbesserst dein Boot und erfährst mehr über die Inseln. Nach Einbruch der Dunkelheit wirken vertraute Gewässer plötzlich fremd und im Nebel tauchen seltsame Gestalten auf. Je tiefer du vordringst, desto mehr entdeckst du über die Geheimnisse unter den Wellen.",
+      "product_id": "9MSVVM5NS9L6",
+      "editorial_provenance": {
+        "source_url": "https://www.blacksaltgames.com/",
+        "last_verified": "2026-12-25",
+        "style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
+      }
     },
     "DEATHLOOP": {
-      "description": "Auf Blackreef beginnt jeder Morgen mit demselben Tag, und Colt ist der Einzige, der den Kreislauf durchbrechen will. Um zu entkommen, muss er acht wichtige Ziele ausschalten, bevor der Tag zurückgesetzt wird. Mit jedem Versuch lernt er neue Abläufe kennen und entdeckt weitere Wege. Die rivalisierende Assassinin Julianna jagt ihn, sodass selbst ein sorgfältig geplanter Durchlauf in ein Duell münden kann. Nutze jede Erfahrung, passe Waffen und Fähigkeiten an und finde einen Ausweg."
+      "description": "Auf Blackreef beginnt jeder Morgen mit demselben Tag, und Colt ist der Einzige, der den Kreislauf durchbrechen will. Um zu entkommen, muss er acht wichtige Ziele ausschalten, bevor der Tag zurückgesetzt wird. Mit jedem Versuch lernt er neue Abläufe kennen und entdeckt weitere Wege. Die rivalisierende Assassinin Julianna jagt ihn, sodass selbst ein sorgfältig geplanter Durchlauf in ein Duell münden kann. Nutze jede Erfahrung, passe Waffen und Fähigkeiten an und finde einen Ausweg.",
+      "product_id": "9P5Z4530318L",
+      "editorial_provenance": {
+        "source_url": "https://bethesda.net/en/game/deathloop",
+        "last_verified": "2026-12-25",
+        "style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
+      }
     },
     "Dead Island 2 (Windows)": {
-      "description": "Die Windows-Edition bringt den Ausbruch von HELL-A auf den PC. Los Angeles bleibt unter Quarantäne und wird von Untoten überrannt. Wähle einen von sechs Überlebenden mit eigenen Stärken und passe seine Fähigkeiten an deinen Kampfstil an. Erkunde offene Stadtgebiete, erledige Missionen, sammle Waffen und stelle dich gemeinsam mit Freunden immer gefährlicheren Varianten der Infizierten."
+      "description": "Die Windows-Edition bringt den Ausbruch von HELL-A auf den PC. Los Angeles bleibt unter Quarantäne und wird von Untoten überrannt. Wähle einen von sechs Überlebenden mit eigenen Stärken und passe seine Fähigkeiten an deinen Kampfstil an. Erkunde offene Stadtgebiete, erledige Missionen, sammle Waffen und stelle dich gemeinsam mit Freunden immer gefährlicheren Varianten der Infizierten.",
+      "product_id": "9N92LSHFZ935",
+      "editorial_provenance": {
+        "source_url": "https://www.deepsilver.com/games/dead-island-2",
+        "last_verified": "2026-12-25",
+        "style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
+      }
     },
     "DEATH STRANDING DIRECTOR'S CUT": {
-      "description": "Sam Bridges soll verstreute Gemeinschaften wieder miteinander verbinden und die Verbindungen in einem zerrissenen Amerika wiederherstellen. Reise durch eine raue, menschenleere Landschaft, liefere lebenswichtige Fracht aus und plane Routen über Berge, Flüsse und gefährliches Gelände. Die Director's Cut erweitert das ursprüngliche Abenteuer um neue Missionen, Werkzeuge, Fahrzeuge und Aktivitäten. Über das soziale Strang-System können Spieler hilfreiche Bauwerke und Vorräte für andere hinterlassen."
+      "description": "Sam Bridges soll verstreute Gemeinschaften wieder miteinander verbinden und die Verbindungen in einem zerrissenen Amerika wiederherstellen. Reise durch eine raue, menschenleere Landschaft, liefere lebenswichtige Fracht aus und plane Routen über Berge, Flüsse und gefährliches Gelände. Die Director's Cut erweitert das ursprüngliche Abenteuer um neue Missionen, Werkzeuge, Fahrzeuge und Aktivitäten. Über das soziale Strang-System können Spieler hilfreiche Bauwerke und Vorräte für andere hinterlassen.",
+      "product_id": "9NQGN8TGNT8P",
+      "editorial_provenance": {
+        "source_url": "https://www.kojimaproductions.jp/index.php/en/death-stranding-directors-cut-on-ps5",
+        "last_verified": "2026-12-25",
+        "style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
+      }
     },
     "Assassin's Creed® Odyssey": {
-      "description": "Das antike Griechenland wird zur Bühne deiner eigenen Geschichte, in der ein verstoßener spartanischer Söldner zur Legende aufsteigen kann. Spiele als Alexios oder Kassandra, segle durch die Ägäis, schließe Bündnisse, gewinne Feinde und entdecke die Wahrheit über deine Vergangenheit. Deine Entscheidungen beeinflussen Beziehungen, politische Konflikte und den Verlauf der Handlung. Große Landschlachten und Seeschlachten lassen den Peloponnesischen Krieg lebendig werden."
+      "description": "Das antike Griechenland wird zur Bühne deiner eigenen Geschichte, in der ein verstoßener spartanischer Söldner zur Legende aufsteigen kann. Spiele als Alexios oder Kassandra, segle durch die Ägäis, schließe Bündnisse, gewinne Feinde und entdecke die Wahrheit über deine Vergangenheit. Deine Entscheidungen beeinflussen Beziehungen, politische Konflikte und den Verlauf der Handlung. Große Landschlachten und Seeschlachten lassen den Peloponnesischen Krieg lebendig werden.",
+      "product_id": "9PDNF24PP2V2",
+      "editorial_provenance": {
+        "source_url": "https://www.ubisoft.com/en-us/game/assassins-creed/odyssey",
+        "last_verified": "2026-12-25",
+        "style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
+      }
     },
     "Assassin's Creed® The Ezio Collection": {
-      "description": "Erlebe Ezio Auditore über den gesamten Verlauf seines Lebens, vom jungen Florentiner, dessen Familie zerstört wird, bis zu einem der berühmtesten Anführer der Assassinen-Bruderschaft. Die Sammlung vereint drei Einzelspieler-Abenteuer im Italien der Renaissance, in Rom und im Konstantinopel des 16. Jahrhunderts sowie die dazugehörigen Einzelspieler-Erweiterungen. Erkunde historische Städte, bewege dich über Dächer, schließe Bündnisse und stelle dich den Templern."
+      "description": "Erlebe Ezio Auditore über den gesamten Verlauf seines Lebens, vom jungen Florentiner, dessen Familie zerstört wird, bis zu einem der berühmtesten Anführer der Assassinen-Bruderschaft. Die Sammlung vereint drei Einzelspieler-Abenteuer im Italien der Renaissance, in Rom und im Konstantinopel des 16. Jahrhunderts sowie die dazugehörigen Einzelspieler-Erweiterungen. Erkunde historische Städte, bewege dich über Dächer, schließe Bündnisse und stelle dich den Templern.",
+      "product_id": "BQ9S8ZKCT3Q7",
+      "editorial_provenance": {
+        "source_url": "https://www.ubisoft.com/en-us/game/assassins-creed/the-ezio-collection",
+        "last_verified": "2026-12-25",
+        "style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
+      }
     },
     "Assassin's Creed® Valhalla": {
-      "description": "Eivor, geprägt von Wikingergeschichten über Kampf und Ruhm, führt einen nordischen Clan von den rauen Küsten Norwegens nach England im 9. Jahrhundert. Überfalle Festungen, stelle dich sächsischen Armeen, errichte eine neue Siedlung und baue politischen Einfluss auf. Deine Entscheidungen formen Bündnisse und Rivalitäten. Im Kampf kannst du mit zwei Waffen, Bögen oder der versteckten Klinge deinen eigenen Stil wählen."
+      "description": "Eivor, geprägt von Wikingergeschichten über Kampf und Ruhm, führt einen nordischen Clan von den rauen Küsten Norwegens nach England im 9. Jahrhundert. Überfalle Festungen, stelle dich sächsischen Armeen, errichte eine neue Siedlung und baue politischen Einfluss auf. Deine Entscheidungen formen Bündnisse und Rivalitäten. Im Kampf kannst du mit zwei Waffen, Bögen oder der versteckten Klinge deinen eigenen Stil wählen.",
+      "product_id": "9NJ2SFHNCCRV",
+      "editorial_provenance": {
+        "source_url": "https://www.ubisoft.com/en-us/game/assassins-creed/valhalla",
+        "last_verified": "2026-12-25",
+        "style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
+      }
     },
     "Assassin’s Creed® Mirage": {
-      "description": "Basim ist ein gewitzter Straßendieb, der von albtraumhaften Visionen geplagt wird und im Bagdad des 9. Jahrhunderts nach Antworten sucht. Schließe dich den Verborgenen an, erlerne das Handwerk der Assassinen und entwickle dich zu einem Meister, dessen Schicksal mit einem uralten Geheimnis verbunden ist. Erkunde belebte Märkte und enge Gassen, verfolge deine Ziele und plane jede Infiltration mit Präzision."
+      "description": "Basim ist ein gewitzter Straßendieb, der von albtraumhaften Visionen geplagt wird und im Bagdad des 9. Jahrhunderts nach Antworten sucht. Schließe dich den Verborgenen an, erlerne das Handwerk der Assassinen und entwickle dich zu einem Meister, dessen Schicksal mit einem uralten Geheimnis verbunden ist. Erkunde belebte Märkte und enge Gassen, verfolge deine Ziele und plane jede Infiltration mit Präzision.",
+      "product_id": "9NZCJF5VF1NV",
+      "editorial_provenance": {
+        "source_url": "https://www.ubisoft.com/en-us/game/assassins-creed/mirage",
+        "last_verified": "2026-12-25",
+        "style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
+      }
     },
     "Battlefield™ 2042": {
-      "description": "In einer nahen Zukunft, die von Klimakatastrophen, zerfallenden Staaten und knappen Ressourcen geprägt ist, hat sich die Kriegsführung verändert. Wähle einen Spezialisten, passe deine Ausrüstung an und reagiere auf Schlachtfelder, die zwischen weiten offenen Flächen und intensiven Nahkämpfen wechseln. Battlefield Portal ermöglicht eigene Spielregeln, verbindet Inhalte verschiedener Serienteile und lässt bekannte Modi neu erleben."
+      "description": "In einer nahen Zukunft, die von Klimakatastrophen, zerfallenden Staaten und knappen Ressourcen geprägt ist, hat sich die Kriegsführung verändert. Wähle einen Spezialisten, passe deine Ausrüstung an und reagiere auf Schlachtfelder, die zwischen weiten offenen Flächen und intensiven Nahkämpfen wechseln. Battlefield Portal ermöglicht eigene Spielregeln, verbindet Inhalte verschiedener Serienteile und lässt bekannte Modi neu erleben.",
+      "product_id": "9N8C8L9MVQ89",
+      "editorial_provenance": {
+        "source_url": "https://www.ea.com/games/battlefield/battlefield-2042",
+        "last_verified": "2026-12-25",
+        "style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
+      }
     },
     "Battlefield™ V": {
-      "description": "Battlefield V erzählt den Zweiten Weltkrieg aus der Perspektive verschiedener Menschen an mehreren Fronten, darunter der norwegische Widerstand, Nordafrika und die Kämpfe in Frankreich. Die War Stories rücken persönliche Erlebnisse in den Mittelpunkt, die in bekannten Darstellungen des Krieges oft fehlen. Im Mehrspielermodus nimmst du an großen Operationen teil, verteidigst wichtige Positionen und kämpfst gemeinsam mit deiner Einheit."
+      "description": "Battlefield V erzählt den Zweiten Weltkrieg aus der Perspektive verschiedener Menschen an mehreren Fronten, darunter der norwegische Widerstand, Nordafrika und die Kämpfe in Frankreich. Die War Stories rücken persönliche Erlebnisse in den Mittelpunkt, die in bekannten Darstellungen des Krieges oft fehlen. Im Mehrspielermodus nimmst du an großen Operationen teil, verteidigst wichtige Positionen und kämpfst gemeinsam mit deiner Einheit.",
+      "product_id": "BZ2N7TQ0XCF2",
+      "editorial_provenance": {
+        "source_url": "https://www.ea.com/games/battlefield/battlefield-5",
+        "last_verified": "2026-12-25",
+        "style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
+      }
     },
     "Aniimo": {
-      "description": "Der weitläufige Kontinent Idyll ist die Heimat zahlreicher ungewöhnlicher Kreaturen, die Aniimo genannt werden. Erkunde die offene Welt, entdecke neue Arten, gehe eine Verbindung mit ihnen ein und nutze ihre Fähigkeiten, um bisher unerreichbare Orte zu erreichen. Deine Reise führt dich auch in eine schwebende Metropole, in der andere Pfadfinder zusammenkommen, Entdeckungen teilen und sich in Wettkämpfen messen."
+      "description": "Der weitläufige Kontinent Idyll ist die Heimat zahlreicher ungewöhnlicher Kreaturen, die Aniimo genannt werden. Erkunde die offene Welt, entdecke neue Arten, gehe eine Verbindung mit ihnen ein und nutze ihre Fähigkeiten, um bisher unerreichbare Orte zu erreichen. Deine Reise führt dich auch in eine schwebende Metropole, in der andere Pfadfinder zusammenkommen, Entdeckungen teilen und sich in Wettkämpfen messen.",
+      "product_id": "9PK8PHLCQDF6",
+      "editorial_provenance": {
+        "source_url": "https://www.xbox.com/lt-lt/games/store/aniimo/9pk8phlcqdf6",
+        "last_verified": "2026-12-25",
+        "style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
+      }
     },
     "Ara History Untold: Anniversary Edition": {
-      "description": "Ara lässt dich die Geschichte einer Nation gestalten, von den ersten Siedlungen bis zu großen Errungenschaften der Zivilisation. Erweitere dein Gebiet, erkunde unbekannte Länder, entwickle Kultur, Technologie und Wirtschaft und verhandle mit Nachbarn oder bereite dich auf Konflikte vor. Es gibt keinen festgelegten Weg zum Sieg. Deine Entscheidungen formen die Welt, während gleichzeitig ausgeführte Züge verlangen, die Pläne rivalisierender Nationen vorauszuahnen."
+      "description": "Ara lässt dich die Geschichte einer Nation gestalten, von den ersten Siedlungen bis zu großen Errungenschaften der Zivilisation. Erweitere dein Gebiet, erkunde unbekannte Länder, entwickle Kultur, Technologie und Wirtschaft und verhandle mit Nachbarn oder bereite dich auf Konflikte vor. Es gibt keinen festgelegten Weg zum Sieg. Deine Entscheidungen formen die Welt, während gleichzeitig ausgeführte Züge verlangen, die Pläne rivalisierender Nationen vorauszuahnen.",
+      "product_id": "9PDDRVKPF6KG",
+      "editorial_provenance": {
+        "source_url": "https://www.oxidegames.com/products/ara-history-untold/",
+        "last_verified": "2026-12-25",
+        "style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
+      }
     },
     "ARK: Survival Ascended": {
-      "description": "ARK kehrt mit einer vollständig neu aufgebauten Survival-Welt zurück. Du erwachst ohne Ausrüstung auf einer geheimnisvollen Insel und musst Rohstoffe sammeln, einen Unterschlupf errichten, urzeitliche Kreaturen zähmen und dich vor anderen Überlebenden in Acht nehmen. Die Neuauflage nutzt Unreal Engine 5 für mehr visuelle Details, Licht und Umgebungsdarstellung, doch die zentrale Aufgabe bleibt dieselbe: Passe dich einem gefährlichen Ökosystem an und erschaffe ein Zuhause für deinen Stamm."
+      "description": "ARK kehrt mit einer vollständig neu aufgebauten Survival-Welt zurück. Du erwachst ohne Ausrüstung auf einer geheimnisvollen Insel und musst Rohstoffe sammeln, einen Unterschlupf errichten, urzeitliche Kreaturen zähmen und dich vor anderen Überlebenden in Acht nehmen. Die Neuauflage nutzt Unreal Engine 5 für mehr visuelle Details, Licht und Umgebungsdarstellung, doch die zentrale Aufgabe bleibt dieselbe: Passe dich einem gefährlichen Ökosystem an und erschaffe ein Zuhause für deinen Stamm.",
+      "product_id": "9P33VJGVPHVP",
+      "editorial_provenance": {
+        "source_url": "https://survivetheark.com/index.php?/articles.html/ark-survival-ascended-is-live-on-steam-r2180/",
+        "last_verified": "2026-12-25",
+        "style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
+      }
     },
     "Battlefield™ Hardline": {
-      "description": "Der junge Detective Nick Mendoza verfolgt in Miami ein Drogennetzwerk von der Straße bis zu seinen Hintermännern. Dabei entdeckt er bald Korruption auf beiden Seiten des Gesetzes. Die Kampagne ist wie eine Krimiserie aufgebaut, in der jede Episode neue Wendungen und Figuren einführt. Im Mehrspielermodus entscheidest du dich für Polizei oder Verbrecher, lieferst dir Verfolgungsjagden, stürmst Tresore und planst Überfälle mit deinem Team."
+      "description": "Der junge Detective Nick Mendoza verfolgt in Miami ein Drogennetzwerk von der Straße bis zu seinen Hintermännern. Dabei entdeckt er bald Korruption auf beiden Seiten des Gesetzes. Die Kampagne ist wie eine Krimiserie aufgebaut, in der jede Episode neue Wendungen und Figuren einführt. Im Mehrspielermodus entscheidest du dich für Polizei oder Verbrecher, lieferst dir Verfolgungsjagden, stürmst Tresore und planst Überfälle mit deinem Team.",
+      "product_id": "BZKZFMQG2K2K",
+      "editorial_provenance": {
+        "source_url": "https://www.ea.com/games/battlefield/battlefield-hardline",
+        "last_verified": "2026-12-25",
+        "style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
+      }
     },
     "ARK: Ultimate Survivor Edition": {
-      "description": "Diese Sammlung vereint das große ARK-Survival-Abenteuer, von einer geheimnisvollen Insel bis zu fremden Welten. Beginne mit kaum mehr als deinem Instinkt, zähme Dinosaurier, sammle Rohstoffe und errichte eine sichere Basis, bevor du die Erweiterungen Scorched Earth, Aberration, Extinction und Genesis erkundest. Jede Umgebung bringt eigene Gefahren und Herausforderungen mit sich, sodass Vorbereitung und Zusammenarbeit mit deinem Stamm entscheidend sind."
+      "description": "Diese Sammlung vereint das große ARK-Survival-Abenteuer, von einer geheimnisvollen Insel bis zu fremden Welten. Beginne mit kaum mehr als deinem Instinkt, zähme Dinosaurier, sammle Rohstoffe und errichte eine sichere Basis, bevor du die Erweiterungen Scorched Earth, Aberration, Extinction und Genesis erkundest. Jede Umgebung bringt eigene Gefahren und Herausforderungen mit sich, sodass Vorbereitung und Zusammenarbeit mit deinem Stamm entscheidend sind.",
+      "product_id": "9N5JRWWGMS1R",
+      "editorial_provenance": {
+        "source_url": "https://www.xbox.com/en-IE/games/store/ark-ultimate-survivor-edition/9n5jrwwgms1r",
+        "last_verified": "2026-12-25",
+        "style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
+      }
     },
     "Asphalt Legends": {
-      "description": "Stelle dir eine Traumgarage voller Supersportwagen zusammen und fahre auf Strecken und Straßen rund um die Welt. Präzise Kurven und gut getimte Nitro-Schübe entscheiden über den Ausgang jedes Rennens, ob du deine Bestzeit verbessern oder dich mit anderen messen willst. Sammle neue Fahrzeuge, steigere ihre Leistung und tritt einem Club bei, um gemeinsame Herausforderungen und Team-Events zu bestreiten. Wähle zwischen manueller Steuerung und TouchDrive."
+      "description": "Stelle dir eine Traumgarage voller Supersportwagen zusammen und fahre auf Strecken und Straßen rund um die Welt. Präzise Kurven und gut getimte Nitro-Schübe entscheiden über den Ausgang jedes Rennens, ob du deine Bestzeit verbessern oder dich mit anderen messen willst. Sammle neue Fahrzeuge, steigere ihre Leistung und tritt einem Club bei, um gemeinsame Herausforderungen und Team-Events zu bestreiten. Wähle zwischen manueller Steuerung und TouchDrive.",
+      "product_id": "9NZQPT0MWTD0",
+      "editorial_provenance": {
+        "source_url": "https://asphaltlegends.com/",
+        "last_verified": "2026-12-25",
+        "style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
+      }
     },
     "Brawlhalla": {
-      "description": "Brawlhalla ist ein schneller Plattform-Kampf, bei dem du Gegner mit gutem Timing und geschickter Bewegung aus der Arena befördern musst. Wähle aus einer stetig wachsenden Auswahl an Legenden mit eigenen Waffen, Werten und Spezialangriffen. Spiele Duelle, Teamkämpfe oder chaotische Partien mit acht Spielern und tritt anschließend in Ranglistenmodi oder privaten Räumen an. Dank plattformübergreifendem Spiel kannst du Freunde auf unterstützten Geräten herausfordern."
+      "description": "Brawlhalla ist ein schneller Plattform-Kampf, bei dem du Gegner mit gutem Timing und geschickter Bewegung aus der Arena befördern musst. Wähle aus einer stetig wachsenden Auswahl an Legenden mit eigenen Waffen, Werten und Spezialangriffen. Spiele Duelle, Teamkämpfe oder chaotische Partien mit acht Spielern und tritt anschließend in Ranglistenmodi oder privaten Räumen an. Dank plattformübergreifendem Spiel kannst du Freunde auf unterstützten Geräten herausfordern.",
+      "product_id": "C3B1V55CDL0C",
+      "editorial_provenance": {
+        "source_url": "https://www.ubisoft.com/en-us/games/brawlhalla",
+        "last_verified": "2026-12-25",
+        "style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
+      }
     },
     "Call of Duty®: Black Ops Cold War - Cross-Gen Bundle": {
-      "description": "Im Jahr 1981 steht die Welt während des Kalten Krieges kurz vor einer Eskalation. Ein kleines CIA-Team soll eine geheime Verschwörung aufhalten, die das globale Machtgefüge verändern könnte. Die Kampagne führt durch Ost-Berlin, Vietnam, die Türkei und geheime sowjetische Einrichtungen, in denen widersprüchliche Hinweise die Wahrheit verschleiern. Neben der Einzelspielergeschichte bietet das Spiel Mehrspieler-Gefechte und einen kooperativen Zombies-Modus."
+      "description": "Im Jahr 1981 steht die Welt während des Kalten Krieges kurz vor einer Eskalation. Ein kleines CIA-Team soll eine geheime Verschwörung aufhalten, die das globale Machtgefüge verändern könnte. Die Kampagne führt durch Ost-Berlin, Vietnam, die Türkei und geheime sowjetische Einrichtungen, in denen widersprüchliche Hinweise die Wahrheit verschleiern. Neben der Einzelspielergeschichte bietet das Spiel Mehrspieler-Gefechte und einen kooperativen Zombies-Modus.",
+      "product_id": "9N863WLSHZGV",
+      "editorial_provenance": {
+        "source_url": "https://www.activision.com/games/call-of-duty/call-of-duty-black-ops-cold-war",
+        "last_verified": "2026-12-25",
+        "style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
+      }
     },
     "Assassin's Creed Chronicles – Trilogy": {
-      "description": "Diese Sammlung vereint drei eigenständige Geschichten aus unterschiedlichen historischen Epochen. In China kehrt Shao Jun zurück, um ihren Orden wieder aufzubauen. In Indien schützt Arbaaz Mir seine Angehörigen vor dem Einfluss der Templer, während Nikolai Orelov in Russland versucht, den Wirren der Revolution zu entkommen. Alle Kapitel nutzen eine 2,5D-Perspektive, in der Heimlichkeit, alternative Wege und der richtige Moment entscheidend sind."
+      "description": "Diese Sammlung vereint drei eigenständige Geschichten aus unterschiedlichen historischen Epochen. In China kehrt Shao Jun zurück, um ihren Orden wieder aufzubauen. In Indien schützt Arbaaz Mir seine Angehörigen vor dem Einfluss der Templer, während Nikolai Orelov in Russland versucht, den Wirren der Revolution zu entkommen. Alle Kapitel nutzen eine 2,5D-Perspektive, in der Heimlichkeit, alternative Wege und der richtige Moment entscheidend sind.",
+      "product_id": "C4HB1XWT02DK",
+      "editorial_provenance": {
+        "source_url": "https://www.ubisoft.com/en-us/game/assassins-creed/chronicles",
+        "last_verified": "2026-12-25",
+        "style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
+      }
     },
     "Battlefield™ 2042 Xbox One": {
-      "description": "Der Konflikt des Jahres 2042 erreicht auch die Konsolen der vorherigen Generation. Trupps müssen sich schnell an wechselnde Frontlinien und Missionsziele anpassen. Wähle einen Spezialisten, passe deine Ausrüstung an und arbeite mit deinem Team zusammen, um Gebiete einzunehmen, gegnerische Stellungen zu durchbrechen oder riskante Extraktionen zu sichern. Battlefield Portal lässt dich die Regeln verändern und bekannte Szenarien aus früheren Serienteilen erneut erleben."
+      "description": "Der Konflikt des Jahres 2042 erreicht auch die Konsolen der vorherigen Generation. Trupps müssen sich schnell an wechselnde Frontlinien und Missionsziele anpassen. Wähle einen Spezialisten, passe deine Ausrüstung an und arbeite mit deinem Team zusammen, um Gebiete einzunehmen, gegnerische Stellungen zu durchbrechen oder riskante Extraktionen zu sichern. Battlefield Portal lässt dich die Regeln verändern und bekannte Szenarien aus früheren Serienteilen erneut erleben.",
+      "product_id": "9PD5BFNZ4V7K",
+      "editorial_provenance": {
+        "source_url": "https://www.ea.com/games/battlefield/battlefield-2042/features",
+        "last_verified": "2026-12-25",
+        "style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
+      }
     }
   }
 }

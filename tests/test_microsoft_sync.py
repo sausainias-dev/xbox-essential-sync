@@ -19,7 +19,7 @@ class MicrosoftProductionPipelineTests(unittest.TestCase):
             "PassMetadataByPassProductId": {},
         }
         source_game = {
-            "product_id": "PID-1",
+            "product_id": "GAME000001",
             "name": "Example Game",
             "plans": ["ultimate"],
             "new_plans": [],
@@ -35,7 +35,7 @@ class MicrosoftProductionPipelineTests(unittest.TestCase):
             "service_counts": counts,
             "games": [source_game],
             "upcoming_games": [],
-            "products": {"PID-1": product},
+            "products": {"GAME000001": product},
         }
         previous = {
             "source": "Previous published catalogue",
@@ -65,6 +65,42 @@ class MicrosoftProductionPipelineTests(unittest.TestCase):
         self.assertEqual(catalog["games"][0]["description"], "Microsoft verified product description")
         self.assertEqual(catalog["games"][0]["plan_added_dates"], {})
         self.assertEqual(build_added_dates_index(catalog)["games"], {})
+
+    def test_pipeline_validates_related_game_ids_against_microsoft(self):
+        snapshot, previous, _, upcoming = self.fixture()
+        second_product = {
+            "ProductTitle": "Related Game",
+            "ProductDescriptionShort": "Second Microsoft product description",
+            "ProductType": "Game",
+            "AvailablePlatforms": ["XboxSeriesX"],
+            "LocalizedCategories": ["Adventure"],
+            "Image_Poster": {"URL": "https://images.example.test/related.jpg"},
+            "Screenshots": [{"URL": "https://images.example.test/related-shot.jpg"}],
+            "PassMetadataByPassProductId": {},
+        }
+        second_game = {
+            "product_id": "GAME000002",
+            "name": "Related Game",
+            "plans": ["ultimate"],
+            "new_plans": [],
+            "leaving_plans": [],
+            "new_plan_order": {},
+            "leaving_plan_order": {},
+        }
+        snapshot["games"].append(second_game)
+        snapshot["products"]["GAME000001"]["RelatedProducts"] = [{"ProductId": "GAME000002"}]
+        snapshot["products"]["GAME000002"] = second_product
+        snapshot["service_counts"]["ultimate"] = 2
+        catalog = build_catalog(snapshot, previous, upcoming)
+
+        result = validate_outputs(snapshot, catalog, upcoming)
+        self.assertEqual(result["game_count"], 2)
+        first = next(row for row in catalog["games"] if row["product_id"] == "GAME000001")
+        self.assertEqual(first["related_games"][0]["product_id"], "GAME000002")
+
+        first["related_games"][0]["product_id"] = "UNKNOWN"
+        with self.assertRaisesRegex(RuntimeError, "Related-game Product ID"):
+            validate_outputs(snapshot, catalog, upcoming)
 
     def test_pipeline_rejects_mismatched_plan_counts(self):
         snapshot, _, catalog, upcoming = self.fixture()
