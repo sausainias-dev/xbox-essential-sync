@@ -33,6 +33,8 @@ The Microsoft API owns:
 
 Local records must not set or restore any of these fields over a Microsoft response. When the API mapper emits an empty value for a Microsoft-owned field, it clears the stale cached value. No hard-coded external cover, gallery or video fallback is an authoritative source.
 
+**Current frontend gap:** the active SellAuth theme has not yet been converted to this contract. The inspected theme still has regional/manual cover overrides (including a hard-coded editorial cover map), has the screenshot gallery renderer disabled, and only renders the legacy `trailer_url`/`gameplay_url` fields. The backend source contract is not considered fully implemented in the live storefront until the later theme integration removes those overrides and consumes Microsoft's `images`, `screenshot_urls`, and `trailers` fields. This change is deliberately not deployed by the Stage 1 branch.
+
 ### Locally owned domains
 
 - **Playtime:** `xbox-catalogue-playtime.json` contains estimates, estimate types, sources, confidence and verification dates. It is not a product-facts source.
