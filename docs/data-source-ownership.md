@@ -11,6 +11,7 @@ This document defines which source is authoritative for each catalogue field. It
 | `data/editorial/xbox-catalogue-local-metadata.json` | Game modes and game style | Local gameplay-metadata maintenance |
 | `data/editorial/xbox-game-pass-ultimate-*-descriptions.json` | Per-language localized descriptions and provenance | Translation/editorial maintenance |
 | `data/editorial/xbox-catalogue-dlc-index.json` | Optional DLC metadata and base-game relation hints | DLC-domain maintenance |
+| `theme-assets/subli-game-detail-cinematic.css` | Canonical catalogue detail modal/gallery/video styles | Theme source; copied into SellAuth assets by the publisher |
 | `xbox-essential.json` | Generated active storefront catalogue | Sync pipeline only |
 | `upcoming-game-pass-games.json` and HTML | Generated Upcoming feed | Sync pipeline only |
 | `data/editorial/xbox-catalogue-gamepass-dlc.json` | Generated Microsoft-eligible Game Pass DLC feed | Sync pipeline only |
