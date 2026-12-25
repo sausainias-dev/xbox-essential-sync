@@ -4,31 +4,40 @@ from __future__ import annotations
 import re
 
 
-PLAYER = r'''  /* SUBLI_CINEMATIC_MEDIA_PLAYER_V2 */
+PLAYER = r'''  /* SUBLI_CINEMATIC_MEDIA_PLAYER_V3 */
   const MICROSOFT_HLS_JS = 'https://cdn.jsdelivr.net/npm/hls.js@1.7.5/dist/hls.min.js';
   const MICROSOFT_DASH_JS = 'https://cdn.dashjs.org/v5.3.0/modern/umd/dash.all.min.js';
   let microsoftHlsLibraryPromise = null;
   let microsoftDashLibraryPromise = null;
+
   function loadMicrosoftHlsLibrary() {
     if (window.Hls) return Promise.resolve(window.Hls);
     if (!microsoftHlsLibraryPromise) microsoftHlsLibraryPromise = new Promise(resolve => {
-      const script = document.createElement('script'); script.src = MICROSOFT_HLS_JS;
-      script.async = true; script.crossOrigin = 'anonymous';
-      script.onload = () => resolve(window.Hls || null); script.onerror = () => resolve(null);
+      const script = document.createElement('script');
+      script.src = MICROSOFT_HLS_JS;
+      script.async = true;
+      script.crossOrigin = 'anonymous';
+      script.onload = () => resolve(window.Hls || null);
+      script.onerror = () => resolve(null);
       document.head.appendChild(script);
     });
     return microsoftHlsLibraryPromise;
   }
+
   function loadMicrosoftDashLibrary() {
     if (window.dashjs && typeof window.dashjs.MediaPlayer === 'function') return Promise.resolve(window.dashjs);
     if (!microsoftDashLibraryPromise) microsoftDashLibraryPromise = new Promise(resolve => {
-      const script = document.createElement('script'); script.src = MICROSOFT_DASH_JS;
-      script.async = true; script.crossOrigin = 'anonymous';
+      const script = document.createElement('script');
+      script.src = MICROSOFT_DASH_JS;
+      script.async = true;
+      script.crossOrigin = 'anonymous';
       script.onload = () => resolve(window.dashjs && typeof window.dashjs.MediaPlayer === 'function' ? window.dashjs : null);
-      script.onerror = () => resolve(null); document.head.appendChild(script);
+      script.onerror = () => resolve(null);
+      document.head.appendChild(script);
     });
     return microsoftDashLibraryPromise;
   }
+
   const microsoftVideoMessages = {
     lt:{loading:'Ruošiamas vaizdo įrašas…',failed:'Šio anonso paleisti nepavyko šiame įrenginyje.'},
     en:{loading:'Preparing trailer…',failed:'This trailer could not be played on this device.'},
@@ -40,90 +49,164 @@ PLAYER = r'''  /* SUBLI_CINEMATIC_MEDIA_PLAYER_V2 */
     pl:{loading:'Przygotowywanie zwiastuna…',failed:'Nie można odtworzyć tego zwiastuna na tym urządzeniu.'},
     pt:{loading:'A preparar o trailer…',failed:'Não foi possível reproduzir este trailer neste dispositivo.'}
   };
+
   function microsoftVideoCopy(kind) {
     const locale = String(catalogPageLocale || facetLocale || 'en').toLowerCase();
     return (microsoftVideoMessages[locale] || microsoftVideoMessages.en)[kind] || microsoftVideoMessages.en.failed;
   }
-  function videoActive(video) { return !!(video && video.isConnected && modal && !modal.hidden); }
+
+  function videoActive(video) {
+    return !!(video && video.isConnected && modal && !modal.hidden);
+  }
+
   function videoStatus(video, message, show = true) {
     const node = video && video.closest('.sa-xbox-media-video')?.querySelector('[data-xbox-media-status]');
-    if (node) {
-      node.textContent = message || '';
-      node.hidden = !show;
-      node.dataset.state = show ? 'visible' : 'hidden';
+    if (!node) return;
+    node.textContent = message || '';
+    node.hidden = !show;
+    node.dataset.state = show ? 'visible' : 'hidden';
+  }
+
+  function destroyMicrosoftVideoEngine(video) {
+    if (video._subliHlsPlayer) {
+      try { video._subliHlsPlayer.destroy(); } catch (_) {}
+      video._subliHlsPlayer = null;
+    }
+    if (video._subliDashPlayer) {
+      try { video._subliDashPlayer.reset(); } catch (_) {}
+      video._subliDashPlayer = null;
     }
   }
-  function destroyMicrosoftVideoEngine(video) {
-    if (video._subliHlsPlayer) { try { video._subliHlsPlayer.destroy(); } catch (_) {} video._subliHlsPlayer = null; }
-    if (video._subliDashPlayer) { try { video._subliDashPlayer.reset(); } catch (_) {} video._subliDashPlayer = null; }
-  }
+
   function clearMicrosoftVideoSource(video) {
     try { video.pause(); } catch (_) {}
-    video.removeAttribute('src'); video.load();
+    video.removeAttribute('src');
+    if ('srcObject' in video) video.srcObject = null;
+    try { video.load(); } catch (_) {}
   }
-  async function startMicrosoftDash(video, source) {
+
+  function startMicrosoftNativeHls(video, hlsSource, dashSource) {
+    if (!hlsSource || !videoActive(video) || typeof video.canPlayType !== 'function') return false;
+    if (!video.canPlayType('application/vnd.apple.mpegurl')) return false;
+    video.dataset.xboxPlayerMode = 'native-hls';
+    video.addEventListener('error', () => {
+      void fallbackMicrosoftVideo(video, dashSource, hlsSource, 'native-hls');
+    }, {once:true});
+    video.addEventListener('canplay', () => videoStatus(video, '', false), {once:true});
+    video.src = hlsSource;
+    video.load();
+    return true;
+  }
+
+  async function startMicrosoftDash(video, source, hlsSource) {
     if (!source || !videoActive(video)) return false;
     const dashjs = await loadMicrosoftDashLibrary();
     if (!dashjs || !videoActive(video)) return false;
     try {
-      const player = dashjs.MediaPlayer().create(); video._subliDashPlayer = player;
+      const player = dashjs.MediaPlayer().create();
+      video._subliDashPlayer = player;
+      video.dataset.xboxPlayerMode = 'dash';
       const events = dashjs.MediaPlayer.events || {};
-      if (events.STREAM_INITIALIZED) player.on(events.STREAM_INITIALIZED, () => videoStatus(video, '', false));
-      if (events.ERROR) player.on(events.ERROR, () => videoStatus(video, microsoftVideoCopy('failed'), true));
-      player.initialize(video, source, false); return true;
-    } catch (_) { destroyMicrosoftVideoEngine(video); return false; }
+      if (events.STREAM_INITIALIZED) {
+        player.on(events.STREAM_INITIALIZED, () => videoStatus(video, '', false));
+      }
+      if (events.ERROR) {
+        player.on(events.ERROR, () => {
+          if (videoActive(video)) void fallbackMicrosoftVideo(video, source, hlsSource, 'dash');
+        });
+      }
+      player.initialize(video, source, false);
+      return true;
+    } catch (_) {
+      destroyMicrosoftVideoEngine(video);
+      return false;
+    }
   }
-  async function fallbackMicrosoftVideo(video, dashSource) {
-    if (!videoActive(video) || video.dataset.xboxDashFallbackAttempted === 'true') return;
-    video.dataset.xboxDashFallbackAttempted = 'true';
-    destroyMicrosoftVideoEngine(video); clearMicrosoftVideoSource(video);
-    if (dashSource && await startMicrosoftDash(video, dashSource)) return;
-    if (videoActive(video)) videoStatus(video, 'Trailer playback failed on this device.', true);
+
+  async function fallbackMicrosoftVideo(video, dashSource, hlsSource, failedMode) {
+    if (!videoActive(video) || video.dataset.xboxFallbackInProgress === 'true') return;
+    video.dataset.xboxFallbackInProgress = 'true';
+    destroyMicrosoftVideoEngine(video);
+    clearMicrosoftVideoSource(video);
+
+    if (failedMode !== 'dash' && dashSource) {
+      if (await startMicrosoftDash(video, dashSource, hlsSource)) {
+        video.dataset.xboxFallbackInProgress = 'false';
+        return;
+      }
+    }
+
+    if (failedMode !== 'native-hls' && startMicrosoftNativeHls(video, hlsSource, dashSource)) {
+      video.dataset.xboxFallbackInProgress = 'false';
+      return;
+    }
+
+    video.dataset.xboxFallbackInProgress = 'false';
+    if (videoActive(video)) videoStatus(video, microsoftVideoCopy('failed'), true);
   }
+
   async function initializeMicrosoftHlsPlayers(container) {
     if (!container) return;
-    for (const video of Array.from(container.querySelectorAll('video[data-xbox-hls-src],video[data-xbox-dash-src]'))) {
+    const videos = Array.from(container.querySelectorAll('video[data-xbox-hls-src], video[data-xbox-dash-src]'));
+    for (const video of videos) {
       if (video.dataset.xboxPlayerReady === 'true') continue;
       const hlsSource = safeGameMediaUrl(video.dataset.xboxHlsSrc);
       const dashSource = safeGameMediaUrl(video.dataset.xboxDashSrc);
       if (!hlsSource && !dashSource) continue;
-      video.dataset.xboxPlayerReady = 'true'; video.dataset.xboxDashFallbackAttempted = 'false';
+
+      video.dataset.xboxPlayerReady = 'true';
+      video.dataset.xboxFallbackInProgress = 'false';
       videoStatus(video, microsoftVideoCopy('loading'), true);
-      video.addEventListener('canplay', () => videoStatus(video, '', false), {once:true});
-      if (hlsSource && video.canPlayType('application/vnd.apple.mpegurl')) {
-        video.dataset.xboxPlayerMode = 'native-hls';
-        video.addEventListener('error', () => { void fallbackMicrosoftVideo(video, dashSource); }, {once:true});
-        video.src = hlsSource; video.load(); continue;
-      }
+
       if (hlsSource) {
         const HlsClient = await loadMicrosoftHlsLibrary();
         if (!videoActive(video)) continue;
         if (HlsClient && HlsClient.isSupported()) {
           try {
             const player = new HlsClient({enableWorker:true, lowLatencyMode:false});
-            video._subliHlsPlayer = player; video.dataset.xboxPlayerMode = 'hls.js';
-            if (HlsClient.Events && HlsClient.Events.MANIFEST_PARSED) player.on(HlsClient.Events.MANIFEST_PARSED, () => videoStatus(video, '', false));
-            if (HlsClient.Events && HlsClient.Events.ERROR) player.on(HlsClient.Events.ERROR, (_event, data) => {
-              if (!data || !data.fatal) return;
-              const mediaError = HlsClient.ErrorTypes && data.type === HlsClient.ErrorTypes.MEDIA_ERROR;
-              if (mediaError && !video._subliHlsRecovery && typeof player.recoverMediaError === 'function') {
-                video._subliHlsRecovery = true; player.recoverMediaError(); return;
-              }
-              void fallbackMicrosoftVideo(video, dashSource);
-            });
-            player.loadSource(hlsSource); player.attachMedia(video); continue;
-          } catch (_) { destroyMicrosoftVideoEngine(video); }
+            video._subliHlsPlayer = player;
+            video.dataset.xboxPlayerMode = 'hls.js';
+            if (HlsClient.Events && HlsClient.Events.MANIFEST_PARSED) {
+              player.on(HlsClient.Events.MANIFEST_PARSED, () => videoStatus(video, '', false));
+            }
+            if (HlsClient.Events && HlsClient.Events.ERROR) {
+              player.on(HlsClient.Events.ERROR, (_event, data) => {
+                if (!data || !data.fatal || !videoActive(video)) return;
+                const mediaError = HlsClient.ErrorTypes && data.type === HlsClient.ErrorTypes.MEDIA_ERROR;
+                if (mediaError && !video._subliHlsMediaRecoveryAttempted && typeof player.recoverMediaError === 'function') {
+                  video._subliHlsMediaRecoveryAttempted = true;
+                  player.recoverMediaError();
+                  return;
+                }
+                void fallbackMicrosoftVideo(video, dashSource, hlsSource, 'hls.js');
+              });
+            }
+            player.loadSource(hlsSource);
+            player.attachMedia(video);
+            continue;
+          } catch (_) {
+            destroyMicrosoftVideoEngine(video);
+          }
         }
+
+        // Safari/iOS can play HLS natively even when HLS.js is unavailable.
+        if (startMicrosoftNativeHls(video, hlsSource, dashSource)) continue;
       }
-      if (dashSource && await startMicrosoftDash(video, dashSource)) continue;
-      if (videoActive(video)) videoStatus(video, 'Trailer playback failed on this device.', true);
+
+      if (dashSource && await startMicrosoftDash(video, dashSource, hlsSource)) continue;
+      if (videoActive(video)) videoStatus(video, microsoftVideoCopy('failed'), true);
     }
   }
+
   function destroyMicrosoftVideoPlayers(container) {
     if (!container) return;
     container.querySelectorAll('video').forEach(video => {
-      destroyMicrosoftVideoEngine(video); clearMicrosoftVideoSource(video);
-      video.dataset.xboxPlayerReady = 'false'; video.dataset.xboxDashFallbackAttempted = 'false';
+      destroyMicrosoftVideoEngine(video);
+      clearMicrosoftVideoSource(video);
+      video.dataset.xboxPlayerReady = 'false';
+      video.dataset.xboxFallbackInProgress = 'false';
+      video.dataset.xboxPlayerMode = '';
+      video._subliHlsMediaRecoveryAttempted = false;
     });
   }
 
@@ -253,7 +336,7 @@ def clean_catalogue_runtime(source: str) -> str:
 
     # Keep an already improved localized HLS/DASH player. Replace only the
     # original HLS-only player from older theme revisions.
-    if "SUBLI_CINEMATIC_MEDIA_PLAYER_V2" not in source:
+    if "SUBLI_CINEMATIC_MEDIA_PLAYER_V3" not in source:
         player_start = source.find("  const MICROSOFT_HLS_JS =")
         if player_start >= 0:
             player_end = source.find("  function openGame(game, trigger = null)", player_start)
@@ -296,7 +379,7 @@ def clean_catalogue_runtime(source: str) -> str:
     )
     for value in forbidden:
         if value in source: raise RuntimeError("Obsolete Xbox catalogue runtime reference remains: " + value)
-    for value in ("SUBLI_CINEMATIC_MEDIA_PLAYER_V2", "data-xbox-hls-src", "data-xbox-dash-src", "loadMicrosoftDashLibrary", "fallbackMicrosoftVideo", "destroyMicrosoftVideoPlayers"):
+    for value in ("SUBLI_CINEMATIC_MEDIA_PLAYER_V3", "data-xbox-hls-src", "data-xbox-dash-src", "loadMicrosoftDashLibrary", "fallbackMicrosoftVideo", "startMicrosoftNativeHls", "destroyMicrosoftVideoPlayers"):
         if value not in source: raise RuntimeError("Required Xbox media runtime feature missing: " + value)
     return source
 
