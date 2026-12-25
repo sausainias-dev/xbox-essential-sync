@@ -6,6 +6,7 @@ import argparse
 import copy
 import hashlib
 import json
+import os
 import re
 import tempfile
 from datetime import datetime, timezone
@@ -54,7 +55,7 @@ def _write(path: Path, payload) -> None:
     text = json.dumps(payload, ensure_ascii=False, indent=2) + "\n"
     handle, temporary = tempfile.mkstemp(prefix=path.name + ".", suffix=".tmp", dir=str(path.parent))
     try:
-        with open(handle, "w", encoding="utf-8", newline="\n", closefd=True) as stream:
+        with os.fdopen(handle, "w", encoding="utf-8", newline="\n") as stream:
             stream.write(text)
             stream.flush()
         Path(temporary).replace(path)
