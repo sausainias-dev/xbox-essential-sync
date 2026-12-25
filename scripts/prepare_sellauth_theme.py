@@ -1068,7 +1068,7 @@ def main() -> None:
             f"{storage_estimate['theme_raw_bytes']:,} bytes "
             f"(binary_base64_overhead={storage_estimate['theme_binary_base64_overhead_bytes']:,} is informational; "
             "binary files use the official multipart upload path). "
-            f"Retired assets compacted: {retired_asset_cleanup['bytes_saved']:,} bytes. "
+            f"Audited legacy assets removed: {retired_asset_cleanup['bytes_saved']:,} bytes. "
             "See the theme_storage_preflight report above for the largest remaining files."
         )
 
@@ -1117,7 +1117,7 @@ def main() -> None:
         "shard_validation": shard_validation,
         "interface_locales_copied": copied_locales,
         "rollback_source": "GitHub main commit history for xbox-essential.json and upcoming-game-pass-games.json",
-        "retention_policy": "Existing SellAuth snapshots are never removed; new rollback versions are retained in Git history to avoid duplicate theme storage.",
+        "retention_policy": "No backup copies of retired assets are retained; only explicitly allowlisted, unreferenced legacy files are removed. Unknown remote-only files stop the publish. Catalogue rollback uses Git history.",
     }
     (assets / "xbox-catalogue-publish-manifest.json").write_text(
         json.dumps(manifest, ensure_ascii=False, indent=2) + "\n",
