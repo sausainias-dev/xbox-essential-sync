@@ -149,6 +149,19 @@ FIXTURE = r"""<!doctype html>
 <script>
 window.__xboxE2eOpenClicks = [];
 window.__xboxE2eAllClicks = [];
+window.__xboxE2ePointerEvents = [];
+["pointerdown","pointerup","mousedown","mouseup","click"].forEach(type => {
+  document.addEventListener(type, event => {
+    const target = event.target instanceof Element ? event.target : null;
+    const button = target ? target.closest("[data-xbox-open]") : null;
+    window.__xboxE2ePointerEvents.push({
+      type, target:target && target.tagName,
+      targetClass:target && String(target.className || "").slice(0,120),
+      cardKey:button && button.dataset.xboxOpen,
+      trusted:event.isTrusted, defaultPrevented:event.defaultPrevented
+    });
+  }, true);
+});
 document.addEventListener("click", event => {
   const target = event.target instanceof Element ? event.target : null;
   const button = target ? target.closest("[data-xbox-open]") : null;
@@ -344,6 +357,20 @@ def main() -> None:
                 }""")
                 card_title = matching_card.locator(".sa-xbox-game-title")
                 card_title.wait_for(state="visible", timeout=10000)
+                title_hit_target = card_title.evaluate("""element => {
+                  const rect = element.getBoundingClientRect();
+                  const x = rect.left + rect.width / 2;
+                  const y = rect.top + rect.height / 2;
+                  const hit = document.elementFromPoint(x, y);
+                  const describe = node => node && ({
+                    tag:node.tagName, className:String(node.className || "").slice(0,120),
+                    cardKey:node.closest && node.closest("[data-xbox-open]")?.dataset.xboxOpen || null,
+                    pointerEvents:getComputedStyle(node).pointerEvents
+                  });
+                  return {rect:{left:rect.left,top:rect.top,width:rect.width,height:rect.height},
+                          hit:describe(hit), own:describe(element),
+                          button:describe(element.closest("[data-xbox-open]"))};
+                }""")
                 card_title.click()
                 desktop.wait_for_timeout(250)
                 modal_state = desktop.locator("[data-xbox-modal]").evaluate(
@@ -351,7 +378,8 @@ def main() -> None:
                 )
                 click_events = desktop.evaluate("""() => ({
                   card:window.__xboxE2eOpenClicks || [],
-                  all:window.__xboxE2eAllClicks || []
+                  all:window.__xboxE2eAllClicks || [],
+                  pointer:window.__xboxE2ePointerEvents || []
                 })""")
                 feed_match = desktop.evaluate("""async key => {
                   const script = document.querySelector('script[src*="xbox-catalogue-core.js"]');
@@ -366,8 +394,8 @@ def main() -> None:
                         "Game modal did not open after clicking the matching card. "
                         + json.dumps({"game": candidate_name, "key": clicked_game_key,
                                       "modal": modal_state, "page_errors": desktop_errors,
-                                      "click_target": click_target, "click_events": click_events,
-                                      "feed_match": feed_match}, ensure_ascii=False))
+                                      "click_target": click_target, "title_hit_target": title_hit_target,
+                                      "click_events": click_events, "feed_match": feed_match}, ensure_ascii=False))
                 modal_title = desktop.locator("[data-xbox-modal-title]").inner_text()
                 require(candidate_name.lower() in modal_title.lower(), "Opened modal title does not match the selected game.")
                 gallery_items = desktop.locator("[data-xbox-gallery-open]")
