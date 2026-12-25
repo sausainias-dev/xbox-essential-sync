@@ -132,7 +132,7 @@ class LocalCatalogueTests(unittest.TestCase):
             "base_game_url": None,
             "base_game_link_status": "unresolved",
         }]
-        previous = self.make_catalogue([]) if False else {
+        previous = {
             "source": "Previous published catalogue",
             "games": [],
             "service_pages": {},
