@@ -215,6 +215,32 @@ def patch_core(source: str) -> str:
         "  root.addEventListener('click', event => {\n    const chip = event.target.closest('[data-xbox-facet-remove]');\n    if (!chip) return;\n    const group = chip.dataset.xboxFacetRemove, value = chip.dataset.xboxFacetValue;\n    if (!FACET_GROUPS.includes(group)) return;\n    facetState[group] = facetState[group].filter(item => item !== value);\n    visible = 24; renderFacetPanel(); render(); writeFacetUrl('push');\n  });\n\n  function renderGenres() {\n",
         "facet chip removal handler")
 
+    # Microsoft is the only artwork source, including regional landing shelves.
+    cover_start = s.find("  function gameCoverUrl(game) {")
+    cover_end = s.find("\n\n  function imageMarkup(game) {", cover_start)
+    if cover_start < 0 or cover_end < 0:
+        raise RuntimeError("Cannot locate the core cover URL renderer.")
+    api_cover = """  function gameCoverUrl(game) {
+    const candidates = [
+      game && game.cover_url,
+      game && game.image_hero_url,
+      game && game.image_titled_hero_url
+    ].map(value => String(value || '').trim());
+    return candidates.find(value => /^https:\\/\\//i.test(value)) || '';
+  }"""
+    s = s[:cover_start] + api_cover + s[cover_end:]
+
+    regional_start = s.find("  const regionalCleanCoverByName = new Map([")
+    regional_fn = s.find("  function regionalCoverUrl(game) {", regional_start)
+    regional_end = s.find("\n  function regionalPartnerLogo(name) {", regional_fn)
+    if regional_start < 0 or regional_fn < 0 or regional_end < 0:
+        raise RuntimeError("Cannot locate the legacy hand-curated regional cover map.")
+    regional_cover = """  function regionalCoverUrl(game) {
+    const cover = String(game && game.cover_url || '').trim();
+    return /^https:\\/\\//i.test(cover) ? cover : '';
+  }"""
+    s = s[:regional_start] + regional_cover + s[regional_end:]
+
     media_start = s.find("  function gameMediaMarkup(game) {")
     media_end = s.find("  function openGame(game, trigger = null) {", media_start)
     if media_start < 0 or media_end < 0:
