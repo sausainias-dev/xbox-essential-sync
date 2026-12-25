@@ -224,6 +224,55 @@ class LocalCatalogueTests(unittest.TestCase):
         self.assertEqual(storefront_first["game_modes"], ["Single-Player", "Co-Op"])
         self.assertEqual(summary["ambiguous_matches"], 0)
 
+    def test_specialized_source_reports_already_matching_local_metadata(self):
+        pid = "AAAA1111AAAA"
+        metadata = {
+            "product_id": pid,
+            "name": "Example Game",
+            "game_modes": ["Single-Player", "Co-Op"],
+            "game_style": ["Action", "Fantasy"],
+        }
+        db = {
+            "schema_version": 1,
+            "games": {
+                pid: {
+                    "product_id": pid,
+                    "data": {
+                        "product_id": pid,
+                        "name": "Example Game",
+                        "year": 2025,
+                        "game_modes": list(metadata["game_modes"]),
+                        "game_style": list(metadata["game_style"]),
+                    },
+                }
+            },
+            "dlc": {},
+            "non_game_products": {},
+        }
+        catalog = {
+            "games": [{
+                "product_id": pid,
+                "name": "Example Game",
+                "year": 2025,
+                "game_modes": list(metadata["game_modes"]),
+                "game_style": list(metadata["game_style"]),
+            }],
+            "gamepass_dlc": [],
+        }
+
+        with tempfile.TemporaryDirectory() as temp:
+            editorial = Path(temp)
+            (editorial / "xbox-catalogue-local-metadata.json").write_text(
+                json.dumps({"games": [metadata]}), encoding="utf-8"
+            )
+            summary = apply_specialized_editorial_data(catalog, db, editorial)
+
+        source = summary["sources"]["xbox-catalogue-local-metadata.json"]
+        self.assertEqual(source["rows"], 1)
+        self.assertEqual(source["matched_records"], 1)
+        self.assertEqual(source["applied_values"], 0)
+        self.assertEqual(source["unchanged_values"], 2)
+
     def test_specialized_sources_skip_ambiguous_legacy_title_matches(self):
         db = {
             "schema_version": 1,
