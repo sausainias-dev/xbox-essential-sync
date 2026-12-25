@@ -343,6 +343,7 @@ def _microsoft_item(source_game, product, old, language):
     item["images"] = _all_images(product)
     item["screenshot_urls"] = _screenshots(product)
     item["trailers"] = _trailers(product)
+    item["microsoft_trailers_raw"] = copy.deepcopy(product.get("Trailers") or [])
     item["trailer_url"] = None
     item["gameplay_url"] = None
     item["approximate_size_bytes"] = _size_bytes(product)
