@@ -503,6 +503,49 @@ def patch_random_pick_template(text: str, path: Path) -> str:
     return text
 
 
+def patch_localized_description_preload(theme_dir: Path) -> dict:
+    """Use canonical DE/FR/ES JSON maps instead of duplicated preloaded JS maps."""
+    marker = "SUBLI_LOCALIZED_JSON_MAPS_V1"
+    pattern = re.compile(
+        r"  const localizedMapUrls = \\{[\\s\\S]*?"
+        r"  document\\.head\\.appendChild\\(mapScript\\);\\n\\}\\)\\(\\);"
+    )
+    patched_files = []
+    for path in theme_dir.rglob("*.njk"):
+        text = path.read_text(encoding="utf-8")
+        if marker in text:
+            continue
+        match = pattern.search(text)
+        if not match:
+            continue
+        block = match.group(0)
+        core_match = re.search(r"  const coreUrl = ([^;]+);", block)
+        if not core_match:
+            raise RuntimeError(
+                f"Localized description loader in {path} has no catalogue core URL; refusing to remove JS maps."
+            )
+        replacement = (
+            "  /* SUBLI_LOCALIZED_JSON_MAPS_V1 */\\n"
+            "  // DE/FR/ES descriptions are fetched from the canonical JSON assets by the core.\\n"
+            "  // This removes older duplicate JS maps while retaining the richer localized text.\\n"
+            "  const coreUrl = " + core_match.group(1) + ";\\n"
+            "  const loadCore = () => {\\n"
+            "    if (window.__subliCatalogueCoreRequested) return;\\n"
+            "    window.__subliCatalogueCoreRequested = true;\\n"
+            "    const script = document.createElement('script');\\n"
+            "    script.src = coreUrl;\\n"
+            "    script.async = false;\\n"
+            "    document.head.appendChild(script);\\n"
+            "  };\\n"
+            "  loadCore();\\n"
+            "})();"
+        )
+        text = text[:match.start()] + replacement + text[match.end():]
+        path.write_text(text, encoding="utf-8")
+        patched_files.append(path.relative_to(theme_dir).as_posix())
+    return {"patched_templates": patched_files, "json_locale_maps": ["de", "fr", "es"]}
+
+
 def patch_theme_templates(theme_dir: Path) -> None:
     for path in theme_dir.rglob("*.njk"):
         text = path.read_text(encoding="utf-8")
@@ -866,6 +909,7 @@ def main() -> None:
     patch_upcoming(assets / "upcoming-game-pass-games-lt.js")
     patch_custom_js(assets / "custom.js")
     patch_theme_templates(theme_dir)
+    localized_json_migration = patch_localized_description_preload(theme_dir)
     patch_catalogue_theme(theme_dir)
     version_asset_references(theme_dir)
 
@@ -936,6 +980,7 @@ def main() -> None:
         },
         "editorial_assets_copied": copied_editorial,
         "retired_theme_assets": retired_asset_cleanup,
+        "localized_json_migration": localized_json_migration,
         "interface_locales_copied": copied_locales,
         "rollback_source": "GitHub main commit history for xbox-essential.json and upcoming-game-pass-games.json",
         "retention_policy": "Existing SellAuth snapshots are never removed; new rollback versions are retained in Git history to avoid duplicate theme storage.",
