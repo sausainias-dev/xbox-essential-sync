@@ -145,17 +145,60 @@ def _image(product, *keys):
                     return "https:" + url if url.startswith("//") else url
     return None
 
-def _screenshots(product):
+def _media_urls(product, field, limit=40):
+    """Extract unique HTTPS media URLs while tolerating known Microsoft key casing."""
     result = []
-    for shot in product.get("Screenshots") or []:
-        if not isinstance(shot, dict):
+    for media in product.get(field) or []:
+        if isinstance(media, str):
+            url = media
+        elif isinstance(media, dict):
+            url = next((
+                media.get(key) for key in ("URL", "URI", "Url", "Uri", "url", "uri")
+                if isinstance(media.get(key), str) and media.get(key).strip()
+            ), None)
+        else:
+            url = None
+        if not isinstance(url, str) or not url.strip():
             continue
-        url = shot.get("URL") or shot.get("URI")
-        if isinstance(url, str) and url:
-            url = "https:" + url if url.startswith("//") else url
-            if url.startswith("https://") and url not in result:
-                result.append(url)
-    return result[:40]
+        url = "https:" + url if url.startswith("//") else url
+        if url.startswith("https://") and url not in result:
+            result.append(url)
+    return result[:limit]
+
+
+def _screenshots(product):
+    return _media_urls(product, "Screenshots")
+
+
+def _trailers(product):
+    return _media_urls(product, "Trailers", limit=20)
+
+
+def _size_bytes(value):
+    """Normalize Microsoft's approximate size to a non-negative integer byte count."""
+    if isinstance(value, bool) or value is None:
+        return None
+    try:
+        parsed = int(value)
+    except (TypeError, ValueError, OverflowError):
+        return None
+    return parsed if parsed >= 0 else None
+
+
+def _content_rating_parts(value):
+    """Expose the supplied rating system/value without modifying the original payload."""
+    candidates = value if isinstance(value, list) else [value]
+    system_keys = ("ratingsystem", "ratingsystemname", "system", "systemname")
+    value_keys = ("ratingvalue", "rating", "ratingname", "value")
+    for candidate in candidates:
+        if not isinstance(candidate, dict):
+            continue
+        keyed = {str(key).casefold(): item for key, item in candidate.items()}
+        system = next((keyed[key] for key in system_keys if keyed.get(key) not in (None, "")), None)
+        rating = next((keyed[key] for key in value_keys if keyed.get(key) not in (None, "")), None)
+        if system is not None or rating is not None:
+            return copy.deepcopy(system), copy.deepcopy(rating)
+    return None, None
 
 def _store_url(name, product_id, language):
     slug = re.sub(r"[^a-z0-9]+", "-", name.casefold()).strip("-") or "game"
@@ -184,43 +227,45 @@ def _microsoft_item(source_game, product, old, language):
         "plan_added_dates": dict(item.get("plan_added_dates", {})),
         "leaving_dates": {},
     })
-    # Microsoft is authoritative for core product facts. The previous published
-    # snapshot is only a research-metadata cache and never overrides fresh API data.
+    # These fields belong to Microsoft. An absent value is emitted explicitly so
+    # the local DB can clear stale Microsoft-owned data instead of retaining it.
     release, year = _release_date(product.get("OriginalReleaseDate"))
-    if release:
-        item["release_date"] = release
-    if year:
-        item["year"] = year
+    item["release_date"] = release
+    item["year"] = year
 
     description = product.get("ProductDescriptionShort") or product.get("ProductDescription")
-    if isinstance(description, str) and description.strip():
-        item["description"] = helpers.short_description(description)
-    elif old and old.get("description"):
-        item["description"] = old["description"]
+    item["description"] = (
+        helpers.short_description(description)
+        if isinstance(description, str) and description.strip()
+        else None
+    )
 
     for field, source_field in (("developer", "DeveloperName"), ("publisher", "PublisherName")):
         current = product.get(source_field)
-        cached = old.get(field) if old else None
         value = current.strip() if isinstance(current, str) else ""
-        if not value and isinstance(cached, str):
-            value = cached.strip()
         value = re.sub(r"^\(\s*\d{4}\s*\)\s*", "", value).strip()
-        if value:
-            item[field] = value
+        item[field] = value or None
 
-    cover = _image(product, "Image_Poster", "Image_Tile")
-    if cover:
-        item["cover_url"] = cover
-    shots = _screenshots(product)
-    if shots:
-        item["screenshot_urls"] = shots
+    item["poster_url"] = _image(product, "Image_Poster")
+    item["tile_url"] = _image(product, "Image_Tile")
+    item["cover_url"] = item["poster_url"] or item["tile_url"]
+    item["hero_url"] = _image(product, "Image_Hero")
+    item["titled_hero_url"] = _image(product, "Image_TitledHero")
+    item["screenshot_urls"] = _screenshots(product)
+    item["trailer_urls"] = _trailers(product)
+    item["size_bytes"] = _size_bytes(product.get("ApproximateSizeInBytes"))
+    content_rating = copy.deepcopy(product.get("ContentRating"))
+    rating_system, rating_value = _content_rating_parts(content_rating)
+    item["content_rating"] = content_rating
+    item["content_rating_system"] = rating_system
+    item["content_rating_value"] = rating_value
 
     categories = product.get("LocalizedCategories") or product.get("Categories") or []
-    if isinstance(categories, list) and categories:
-        item["genres"] = list(dict.fromkeys(v.strip() for v in categories if isinstance(v, str) and v.strip()))
-    platforms = _platforms(product)
-    if platforms:
-        item["platforms"] = platforms
+    item["genres"] = (
+        list(dict.fromkeys(v.strip() for v in categories if isinstance(v, str) and v.strip()))
+        if isinstance(categories, list) else []
+    )
+    item["platforms"] = _platforms(product)
     sources = item.setdefault("plan_added_date_sources", {})
     precision = item.setdefault("plan_added_date_precision", {})
     date_platforms = item.setdefault("plan_added_date_platforms", {})
