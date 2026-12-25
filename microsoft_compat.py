@@ -161,6 +161,11 @@ def _media_urls(product, field, limit=40):
         if not isinstance(url, str) or not url.strip():
             continue
         url = "https:" + url if url.startswith("//") else url
+        # Microsoft trailer streams can be returned with an http scheme even
+        # though the Xbox video host is HTTPS-capable. Upgrade only that
+        # Microsoft-owned host to avoid mixed content in the storefront.
+        if url.startswith("http://xbox-mbr.xboxlive.com/"):
+            url = "https://" + url[len("http://"):]
         if url.startswith("https://") and url not in result:
             result.append(url)
     return result[:limit]
