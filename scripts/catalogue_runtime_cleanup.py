@@ -369,6 +369,50 @@ def clean_catalogue_runtime(source: str) -> str:
         gallery_error = r'''  root.addEventListener('error', event => {
     const image = event.target;
     if (!image || image.tagName !== 'IMG') return;
+
+    // A failed Microsoft artwork URL must never leave an empty card or modal.
+    // Replace the broken image with a deterministic, accessible title treatment.
+    const cover = image.closest('.sa-xbox-game-cover, .sa-xbox-modal-cover');
+    if (cover) {
+      if (cover.querySelector('[data-xbox-cover-fallback]')) {
+        image.remove();
+        return;
+      }
+      const owner = cover.closest('[data-xbox-open], .sa-xbox-modal-card, .sa-xbox-feature-card');
+      const titleNode = owner && owner.querySelector('.sa-xbox-game-title, [data-xbox-modal-title]');
+      const title = String(image.alt || (titleNode && titleNode.textContent) || '').trim();
+      const initials = title
+        .split(/\s+/)
+        .filter(Boolean)
+        .slice(0, 2)
+        .map(word => Array.from(word)[0] || '')
+        .join('')
+        .toLocaleUpperCase() || 'XB';
+
+      image.remove();
+      cover.classList.add('sa-xbox-game-cover--fallback');
+
+      const fallback = document.createElement('span');
+      fallback.className = 'sa-xbox-cover-fallback';
+      fallback.dataset.xboxCoverFallback = 'true';
+      fallback.setAttribute('role', 'img');
+      fallback.setAttribute('aria-label', title || 'Xbox game artwork unavailable');
+
+      const mark = document.createElement('span');
+      mark.className = 'sa-xbox-cover-fallback-mark';
+      mark.setAttribute('aria-hidden', 'true');
+      mark.textContent = initials;
+
+      const caption = document.createElement('span');
+      caption.className = 'sa-xbox-cover-fallback-title';
+      caption.setAttribute('aria-hidden', 'true');
+      caption.textContent = title || 'Xbox Game Pass';
+
+      fallback.append(mark, caption);
+      cover.appendChild(fallback);
+      return;
+    }
+
     const tile = image.closest('.sa-xbox-media-gallery-item');
     if (!tile) return;
     const gallery = tile.closest('.sa-xbox-media-gallery');
@@ -403,4 +447,74 @@ def clean_catalogue_styles(css: str) -> str:
         raise RuntimeError("Obsolete card media-strip CSS could not be fully removed.")
     if "SUBLI_CATALOGUE_CARD_MEDIA_REMOVED_V1" not in css:
         css = css.rstrip() + "\n\n/* SUBLI_CATALOGUE_CARD_MEDIA_REMOVED_V1 */\n"
+    if "SUBLI_CATALOGUE_COVER_FALLBACK_V1" not in css:
+        css = css.rstrip() + """
+
+/* SUBLI_CATALOGUE_COVER_FALLBACK_V1 — resilient cover art when an external image is unavailable. */
+.sa-xbox-essential-page .sa-xbox-game-cover--fallback,
+.sa-xbox-essential-page .sa-xbox-modal-cover.sa-xbox-game-cover--fallback {
+  position:relative;
+  display:grid;
+  place-items:center;
+  overflow:hidden;
+  isolation:isolate;
+  background:
+    radial-gradient(ellipse at 50% 26%,rgba(83,126,219,.28),transparent 52%),
+    radial-gradient(ellipse at 82% 82%,rgba(122,76,197,.20),transparent 48%),
+    linear-gradient(145deg,#17263e 0%,#10192c 58%,#0b1120 100%);
+}
+.sa-xbox-essential-page .sa-xbox-cover-fallback {
+  position:absolute;
+  inset:0;
+  display:grid;
+  align-content:center;
+  justify-items:center;
+  gap:clamp(7px,2vw,14px);
+  padding:clamp(9px,3vw,24px);
+  overflow:hidden;
+  text-align:center;
+}
+.sa-xbox-essential-page .sa-xbox-cover-fallback::before,
+.sa-xbox-essential-page .sa-xbox-cover-fallback::after {
+  position:absolute;
+  z-index:-1;
+  content:"";
+  width:72%;
+  aspect-ratio:1;
+  border:1px solid rgba(160,190,255,.14);
+  border-radius:50%;
+  box-shadow:0 0 0 18px rgba(160,190,255,.025),0 0 0 38px rgba(160,190,255,.02);
+}
+.sa-xbox-essential-page .sa-xbox-cover-fallback::after {
+  width:42%;
+  border-color:rgba(184,157,255,.16);
+  box-shadow:0 0 0 14px rgba(184,157,255,.025);
+}
+.sa-xbox-essential-page .sa-xbox-cover-fallback-mark {
+  display:grid;
+  place-items:center;
+  width:clamp(48px,24%,104px);
+  aspect-ratio:1;
+  border:1px solid rgba(191,211,255,.30);
+  border-radius:24%;
+  background:linear-gradient(145deg,rgba(86,132,221,.34),rgba(99,66,167,.22));
+  box-shadow:0 12px 38px rgba(0,0,0,.24),inset 0 1px rgba(255,255,255,.10);
+  color:#e7efff;
+  font-size:clamp(20px,7vw,42px);
+  font-weight:900;
+  letter-spacing:.04em;
+}
+.sa-xbox-essential-page .sa-xbox-cover-fallback-title {
+  display:-webkit-box;
+  width:min(100%,26ch);
+  overflow:hidden;
+  color:#dce7ff;
+  font-size:clamp(9px,2.4vw,14px);
+  font-weight:800;
+  line-height:1.35;
+  text-shadow:0 2px 12px rgba(0,0,0,.48);
+  -webkit-box-orient:vertical;
+  -webkit-line-clamp:2;
+}
+"""
     return css
