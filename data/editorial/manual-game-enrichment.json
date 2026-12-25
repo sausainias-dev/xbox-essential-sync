@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T01:15:00+00:00",
+  "updated_at": "2026-12-25T00:00:00+00:00",
   "policy": {
     "identity": "Uppercase Microsoft product ID",
     "ownership": "This file is the authoritative overlay for manually researched enrichment. Microsoft synchronization must never overwrite these fields.",
@@ -901,8 +901,18 @@
         "editorial": {
           "playtime_source_label": "Deku Deals / HowLongToBeat",
           "playtime_source_url": "https://www.dekudeals.com/items/ball-x-pit",
-          "playtime_last_verified": "2026-12-25"
+          "playtime_last_verified": "2026-12-25",
+          "description_source_url": "https://www.devolverdigital.com/games/ball-x-pit",
+          "description_last_verified": "2026-12-25",
+          "description_style": "Original multilingual editorial description based on the official developer or publisher overview"
         }
+      },
+      "descriptions": {
+        "lt": "Balbyloną prarijus milžiniškai duobei, į ją plūsta lobių medžiotojai, tikėdamiesi išgelbėti miesto turtus. Keliauk vis giliau, kovok su vis pavojingesniais padarais ir derink magiškus sviedinius į netikėtus derinius. Tarp ekspedicijų plėsk Naująjį Balbyloną, statyk pastatus, atrask naujus herojus ir pasiruošk kitam nusileidimui į požemio gelmes.",
+        "en": "After a vast pit swallows the city of Ballbylon, treasure hunters gather to recover its lost riches. Descend through increasingly dangerous regions, fight strange creatures and combine magical projectiles into surprising new attacks. Between expeditions, rebuild New Ballbylon with useful buildings, recruit new heroes and develop stronger tools for the next journey into the depths.",
+        "de": "Nachdem eine gewaltige Grube Ballbylon verschlungen hat, strömen Schatzsucher herbei, um die verlorenen Reichtümer zu bergen. Dringe in immer gefährlichere Gebiete vor, kämpfe gegen ungewöhnliche Kreaturen und kombiniere magische Geschosse zu überraschenden Angriffen. Zwischen den Expeditionen baust du Neu-Ballbylon wieder auf, errichtest nützliche Gebäude und gewinnst neue Helden für den nächsten Abstieg.",
+        "fr": "Après qu'un gouffre immense a englouti Ballbylon, les chasseurs de trésors affluent pour retrouver les richesses perdues de la cité. Descendez dans des régions toujours plus dangereuses, affrontez des créatures étranges et combinez des projectiles magiques pour créer des attaques inattendues. Entre deux expéditions, reconstruisez New Ballbylon, développez ses bâtiments et recrutez de nouveaux héros.",
+        "es": "Tras ser devorada Ballbylon por un enorme abismo, los buscadores de tesoros acuden para recuperar sus riquezas. Desciende por zonas cada vez más peligrosas, enfréntate a criaturas extrañas y combina proyectiles mágicos para crear ataques sorprendentes. Entre expediciones, reconstruye Nueva Ballbylon con edificios útiles, incorpora nuevos héroes y mejora tus recursos para volver a las profundidades."
       }
     },
     "BNCBCS5RJWH7": {
@@ -924,8 +934,14 @@
         "editorial": {
           "playtime_source_label": "Deku Deals / HowLongToBeat",
           "playtime_source_url": "https://www.dekudeals.com/items/bioshock-remastered",
-          "playtime_last_verified": "2026-12-25"
+          "playtime_last_verified": "2026-12-25",
+          "description_source_url": "https://store.2k.com/game/buy-bioshock-legacy-edition",
+          "description_last_verified": "2026-12-25",
+          "description_style": "Original English editorial description based on 2K official store materials"
         }
+      },
+      "descriptions": {
+        "en": "Rapture was built as an underwater refuge for the brightest minds, but unchecked ambition has turned the city into a nightmare beneath the sea. Explore its ruined art deco halls, face the dangerous Splicers and use scavenged weapons alongside genetic Plasmid abilities to survive. The Legacy Edition includes the remastered game and its additional challenge content."
       }
     },
     "BP8T903FZL2X": {
@@ -947,8 +963,14 @@
         "editorial": {
           "playtime_source_label": "Deku Deals / HowLongToBeat",
           "playtime_source_url": "https://www.dekudeals.com/items/bioshock-2-remastered",
-          "playtime_last_verified": "2026-12-25"
+          "playtime_last_verified": "2026-12-25",
+          "description_source_url": "https://store.2k.com/game/buy-bioshock-2-legacy-edition",
+          "description_last_verified": "2026-12-25",
+          "description_style": "Original English editorial description based on 2K official store materials"
         }
+      },
+      "descriptions": {
+        "en": "Return to Rapture as Subject Delta, a powerful Big Daddy searching for the Little Sister he is determined to protect. The city's society has changed under the influence of Dr. Sofia Lamb, and a new generation of Big Sisters now hunts its corridors. Combine weapons and Plasmid powers, explore the ocean floor and uncover the secrets behind the city's new order."
       }
     },
     "BTC8BR7V276X": {
@@ -970,8 +992,14 @@
         "editorial": {
           "playtime_source_label": "GOG / HowLongToBeat",
           "playtime_source_url": "https://www.gog.com/en/game/bioshock_infinite",
-          "playtime_last_verified": "2026-12-25"
+          "playtime_last_verified": "2026-12-25",
+          "description_source_url": "https://store.2k.com/game/buy-bioshock-legacy-collection",
+          "description_last_verified": "2026-12-25",
+          "description_style": "Original English editorial description based on 2K official store materials"
         }
+      },
+      "descriptions": {
+        "en": "Booker DeWitt is sent to the airborne city of Columbia to rescue Elizabeth, a young woman imprisoned since childhood. Their escape leads through a bright but dangerous metropolis filled with political zeal, armed factions and secrets that challenge the limits of reality. Fight with firearms and Vigor abilities, travel along the city's Sky-Lines and use mysterious Tears to change the battlefield."
       }
     },
     "9PD9SZGNCMDZ": {
@@ -1016,8 +1044,18 @@
         "editorial": {
           "playtime_source_label": "Deku Deals / HowLongToBeat",
           "playtime_source_url": "https://www.dekudeals.com/items/dirt-rally-20",
-          "playtime_last_verified": "2026-12-25"
+          "playtime_last_verified": "2026-12-25",
+          "description_source_url": "https://help.ea.com/fi/articles/dirt/dirt-rally-2-0/get-help/",
+          "description_last_verified": "2026-12-25",
+          "description_style": "Original multilingual editorial description based on the official developer or publisher overview"
         }
+      },
+      "descriptions": {
+        "lt": "Sėsk prie galingo ralio automobilio vairo ir įveik sudėtingus greičio ruožus Naujojoje Zelandijoje, Argentinoje, Ispanijoje, Lenkijoje, Australijoje bei Jungtinėse Valstijose. Keisk padangas pagal dangą, stebėk jų dėvėjimąsi ir pasitikėk šturmano nurodymais, nes viena klaida gali kainuoti visą etapą. Kurk komandą, tobulink techniką ir varžykis vieno žaidėjo čempionatuose arba internete.",
+        "en": "Take the wheel of a powerful rally car and tackle demanding stages across New Zealand, Argentina, Spain, Poland, Australia and the United States. Choose tyres for each surface, manage wear and trust your co-driver because one mistake can end a run. Build your team, develop your cars and progress through single-player championships or compete with other drivers online.",
+        "de": "Steige in leistungsstarke Rallyeautos und meistere anspruchsvolle Wertungsprüfungen in Neuseeland, Argentinien, Spanien, Polen, Australien und den USA. Wähle die passenden Reifen, behalte den Verschleiß im Blick und vertraue den Ansagen deines Beifahrers, denn ein Fehler kann das ganze Rennen kosten. Entwickle dein Team und deine Fahrzeuge oder tritt online gegen andere Fahrer an.",
+        "fr": "Prenez le volant de voitures de rallye puissantes et affrontez des spéciales exigeantes en Nouvelle-Zélande, en Argentine, en Espagne, en Pologne, en Australie et aux États-Unis. Choisissez les pneus adaptés à chaque surface, surveillez leur usure et écoutez votre copilote, car la moindre erreur peut mettre fin à votre étape. Développez votre équipe et vos véhicules en carrière ou en ligne.",
+        "es": "Ponte al volante de potentes coches de rally y afronta tramos exigentes en Nueva Zelanda, Argentina, España, Polonia, Australia y Estados Unidos. Elige neumáticos para cada superficie, controla su desgaste y sigue las indicaciones del copiloto, porque un error puede arruinar la etapa. Desarrolla tu equipo, mejora los vehículos y compite en campeonatos individuales o contra otros pilotos en línea."
       }
     },
     "9NSDM7MBGG8L": {
@@ -1039,8 +1077,18 @@
         "editorial": {
           "playtime_source_label": "Deku Deals / HowLongToBeat",
           "playtime_source_url": "https://www.dekudeals.com/items/ea-sports-college-football-25",
-          "playtime_last_verified": "2026-12-25"
+          "playtime_last_verified": "2026-12-25",
+          "description_source_url": "https://news.ea.com/press-releases/press-releases-details/2024/EA-SPORTS--Gives-First-Look-at-Gameplay-Modes--Fan-Favorite-Ways-to-Play-in-EA-SPORTS-College-Football-25/default.aspx",
+          "description_last_verified": "2026-12-25",
+          "description_style": "Original multilingual editorial description based on the official developer or publisher overview"
         }
+      },
+      "descriptions": {
+        "lt": "Kurk savo futbolo istoriją universitetų aikštėse, kur svarbus ne tik talentas, bet ir komandos tradicijos, sirgalių energija bei kiekvienas sprendimas sezono metu. Režime Dynasty vadovauk programai, ieškok perspektyvių žaidėjų ir kurk trenerių štabą. Road to Glory leidžia pradėti nuo studento sportininko kasdienybės ir siekti Heismano apdovanojimo, derinant sportą, mokslus bei reputaciją.",
+        "en": "Create your own college football story, where talent, school traditions, crowd energy and season-long decisions all matter. In Dynasty, run a program, recruit promising players and build a coaching staff capable of taking the team to the top. Road to Glory follows a student athlete balancing football, academics and personal reputation while chasing the Heisman Trophy.",
+        "de": "Schreibe deine eigene College-Football-Geschichte, in der Talent, Hochschultraditionen, die Stimmung der Fans und Entscheidungen über eine ganze Saison zählen. In Dynasty führst du ein Programm, wirbst Nachwuchsspieler an und stellst einen Trainerstab zusammen. Road to Glory begleitet einen studentischen Sportler, der Football, Studium und Ansehen unter einen Hut bringen und den Heisman Award gewinnen möchte.",
+        "fr": "Créez votre propre parcours dans le football universitaire, où le talent, les traditions des campus, l'ambiance des tribunes et les choix de saison comptent autant. Dans Dynasty, dirigez un programme, recrutez de jeunes joueurs et bâtissez un staff capable de mener l'équipe au sommet. Road to Glory suit un étudiant sportif qui doit concilier football, études et réputation pour viser le trophée Heisman.",
+        "es": "Construye tu propia historia en el fútbol universitario, donde importan el talento, las tradiciones de cada centro, la energía de las gradas y las decisiones a lo largo de la temporada. En Dynasty diriges un programa, reclutas jóvenes promesas y formas un cuerpo técnico. Road to Glory te pone en la piel de un estudiante deportista que debe equilibrar fútbol, estudios y reputación para aspirar al trofeo Heisman."
       }
     },
     "9PLVVTDHS1P0": {
@@ -1062,8 +1110,18 @@
         "editorial": {
           "playtime_source_label": "Deku Deals / HowLongToBeat",
           "playtime_source_url": "https://www.dekudeals.com/items/f1-24",
-          "playtime_last_verified": "2026-12-25"
+          "playtime_last_verified": "2026-12-25",
+          "description_source_url": "https://news.ea.com/press-releases/press-releases-details/2024/Be-One-of-the-20-in-F1-24---Launches-Worldwide-Today/default.aspx",
+          "description_last_verified": "2026-12-25",
+          "description_style": "Original multilingual editorial description based on the official developer or publisher overview"
         }
+      },
+      "descriptions": {
+        "lt": "Išbandyk save oficialiame 2024 metų Formulės 1 čempionate ir rinkis, ar lenktyniausi kaip tikras dabartinis pilotas, ar kursi savo kelią į viršūnę. Atnaujintas Career režimas suteikia daugiau ilgalaikių tikslų, o dviejų žaidėjų karjera leidžia siekti čempiono titulo kartu arba varžytis tarpusavyje. Tikslesnis bolidų valdymas ir autentiškesnės trasos paverčia kiekvieną ratą nauju iššūkiu.",
+        "en": "Race in the official 2024 Formula One season and choose whether to step into the role of a current driver or create your own route to the championship. The redesigned Career mode adds longer-term goals and deeper team decisions, while Two Player Career lets a friend join your journey as a rival or teammate. Updated handling and more authentic circuits make every lap a test of precision.",
+        "de": "Fahre die offizielle Formel-1-Saison 2024 und entscheide, ob du als aktueller Fahrer antrittst oder deinen eigenen Weg zur Meisterschaft gestaltest. Der überarbeitete Karrieremodus bietet längerfristige Ziele und mehr Entscheidungen rund um das Team. In der Zwei-Spieler-Karriere kannst du gemeinsam mit einem Freund um Titel kämpfen oder gegeneinander antreten. Verbessertes Handling und authentischere Strecken fordern in jeder Runde Präzision.",
+        "fr": "Prenez part à la saison officielle 2024 de Formule 1 et choisissez d'incarner un pilote actuel ou de tracer votre propre route vers le titre. Le mode Carrière repensé ajoute des objectifs à long terme et davantage de décisions d'équipe. La carrière à deux permet à un ami de vous rejoindre comme rival ou partenaire. Une conduite retravaillée et des circuits plus authentiques rendent chaque tour exigeant.",
+        "es": "Compite en la temporada oficial de Fórmula 1 de 2024 y decide si quieres conducir como uno de los pilotos actuales o abrirte tu propio camino hacia el campeonato. El modo Carrera renovado incorpora objetivos a largo plazo y más decisiones de gestión. La carrera para dos permite compartir la temporada con un amigo como rival o compañero. La conducción mejorada y los circuitos más fieles convierten cada vuelta en un desafío."
       }
     },
     "9NWPW7F19FS5": {
@@ -1085,8 +1143,18 @@
         "editorial": {
           "playtime_source_label": "Deku Deals / HowLongToBeat",
           "playtime_source_url": "https://www.dekudeals.com/items/f1-25",
-          "playtime_last_verified": "2026-12-25"
+          "playtime_last_verified": "2026-12-25",
+          "description_source_url": "https://www.ea.com/games/f1/f1-25",
+          "description_last_verified": "2026-12-25",
+          "description_style": "Original multilingual editorial description based on the official developer or publisher overview"
         }
+      },
+      "descriptions": {
+        "lt": "Leiskis į 2025 metų Formulės 1 sezoną ir pasirink savo lenktyninę istoriją. Braking Point sugrąžina dramatišką Konnersport komandos kovą dėl titulo, o My Team 2.0 leidžia tapti komandos savininku, rinktis pilotus, valdyti personalą ir tobulinti bolidą. Gali siekti čempionato kaip realus pilotas arba sukurti savo lenktynininką ir kovoti dėl vietos tinklelyje.",
+        "en": "Enter the 2025 Formula One season and shape your own racing story. Braking Point returns with a dramatic chapter in the struggle of Konnersport, while My Team 2.0 puts you in charge as the team owner, recruiting drivers, managing staff and developing the car. You can also follow Driver Career as a real-world racer or create your own driver and fight for a place on the grid.",
+        "de": "Erlebe die Formel-1-Saison 2025 und gestalte deine eigene Rennsportgeschichte. Braking Point kehrt mit einem dramatischen Kapitel rund um den Titelkampf von Konnersport zurück. In My Team 2.0 übernimmst du die Rolle des Teambesitzers, verpflichtest Fahrer, führst Mitarbeiter und entwickelst das Auto. Alternativ startest du als echter Pilot oder mit einem selbst erstellten Fahrer in die Karriere.",
+        "fr": "Entrez dans la saison 2025 de Formule 1 et écrivez votre propre histoire de course. Braking Point revient avec un nouveau chapitre dramatique autour de l'équipe Konnersport, tandis que My Team 2.0 vous place à la tête de votre écurie pour recruter les pilotes, gérer le personnel et développer la voiture. Vous pouvez aussi suivre la carrière d'un pilote réel ou créer votre propre concurrent.",
+        "es": "Entra en la temporada 2025 de Fórmula 1 y construye tu propia historia en la pista. Braking Point regresa con un nuevo capítulo dramático sobre la lucha de Konnersport, mientras que My Team 2.0 te convierte en propietario del equipo y te permite fichar pilotos, gestionar el personal y desarrollar el monoplaza. También puedes seguir la carrera de un piloto real o crear al tuyo."
       }
     },
     "9P5Z088TJQ5S": {
@@ -1108,8 +1176,18 @@
         "editorial": {
           "playtime_source_label": "Deku Deals / HowLongToBeat",
           "playtime_source_url": "https://www.dekudeals.com/items/far-cry-3-blood-dragon",
-          "playtime_last_verified": "2026-12-25"
+          "playtime_last_verified": "2026-12-25",
+          "description_source_url": "https://www.ubisoft.com/en-us/game/far-cry/far-cry-3-blood-dragon",
+          "description_last_verified": "2026-12-25",
+          "description_style": "Original multilingual editorial description based on the official developer or publisher overview"
         }
+      },
+      "descriptions": {
+        "lt": "Metai 2007-ieji, pasaulis vis dar neatsigavo po branduolinio karo, o JAV siunčia kibernetinį karį Reksą Koltą ištirti paslaptingą salą. Ten laukia pašėlę mokslininkai, žudikai kiborgai ir lazeriais šaudantys kraujo drakonai. Tai spalvinga aštuntojo dešimtmečio veiksmo filmų parodija, kurioje derinami šaulio veiksmas, atviri plotai, futuristiniai ginklai ir sąmoningai perdėtas humoras.",
+        "en": "It is 2007, the world is still recovering from nuclear war, and the US sends cyber commando Rex Colt to investigate a mysterious island. He finds rogue scientists, killer cyborgs and Blood Dragons with laser eyes. This neon-soaked shooter turns the excess of eighties action cinema into a playful adventure filled with open combat spaces, futuristic weapons and deliberately outrageous humour.",
+        "de": "Das Jahr ist 2007, die Welt erholt sich noch immer von einem Atomkrieg und die USA schicken den Cyberkommandosoldaten Rex Colt auf eine geheimnisvolle Insel. Dort warten abtrünnige Wissenschaftler, Killer-Cyborgs und blutige Drachen mit Laseraugen. Dieser neonfarbene Shooter parodiert den übertriebenen Actionfilm der Achtziger mit offenen Gefechten, futuristischen Waffen und bewusst überdrehtem Humor.",
+        "fr": "Nous sommes en 2007, le monde se remet encore d'une guerre nucléaire et les États-Unis envoient le commando cybernétique Rex Colt enquêter sur une île mystérieuse. Il y découvre des scientifiques rebelles, des cyborgs meurtriers et des dragons sanguinaires capables de tirer des lasers. Ce jeu de tir néon détourne les excès du cinéma d'action des années 80 avec des combats ouverts, des armes futuristes et un humour volontairement démesuré.",
+        "es": "Es 2007, el mundo todavía se recupera de una guerra nuclear y Estados Unidos envía al comando cibernético Rex Colt a investigar una isla misteriosa. Allí encuentra científicos rebeldes, ciborgs asesinos y dragones sangrientos que disparan láseres. Este juego de acción de estética neón parodia el cine ochentero con combates abiertos, armas futuristas y un humor deliberadamente exagerado."
       }
     },
     "9NVJ4L71DF5Q": {
@@ -1131,8 +1209,18 @@
         "editorial": {
           "playtime_source_label": "Deku Deals / HowLongToBeat",
           "playtime_source_url": "https://www.dekudeals.com/items/far-cry-3-blood-dragon",
-          "playtime_last_verified": "2026-12-25"
+          "playtime_last_verified": "2026-12-25",
+          "description_source_url": "https://www.ubisoft.com/en-us/game/far-cry/far-cry-3-blood-dragon",
+          "description_last_verified": "2026-12-25",
+          "description_style": "Original multilingual editorial description based on the official developer or publisher overview"
         }
+      },
+      "descriptions": {
+        "lt": "Sugrįžk į pašėlusį retro futuristinį pasaulį, kuriame seržantas Reksas Koltas turi sustabdyti slaptą eksperimentą atokioje saloje. Neoninės spalvos, analoginės sintezatorių melodijos, kiborgai ir milžiniški kraujo drakonai sukuria sąmoningai perdėtą veiksmo nuotykį. Classic Edition leidžia vėl patirti atskirą Far Cry 3 istoriją, kurioje svarbiausia greita kova ir šmaikšti mokslinės fantastikos parodija.",
+        "en": "Return to a wild retro-futuristic world where Sergeant Rex Colt must stop a secret experiment on a remote island. Neon colours, synth-driven music, killer cyborgs and enormous Blood Dragons create an intentionally over-the-top action adventure. This Classic Edition brings back the standalone Far Cry 3 spin-off, built around fast combat and a tongue-in-cheek science-fiction setting.",
+        "de": "Kehre in eine durchgeknallte retrofuturistische Welt zurück, in der Sergeant Rex Colt ein geheimes Experiment auf einer abgelegenen Insel stoppen muss. Neonfarben, Synthesizerklänge, Killer-Cyborgs und riesige Blood Dragons sorgen für ein bewusst überdrehtes Actionabenteuer. Die Classic Edition bringt das eigenständige Far-Cry-3-Abenteuer zurück, das schnelle Gefechte mit augenzwinkernder Science-Fiction verbindet.",
+        "fr": "Retrouvez un univers rétrofuturiste déjanté dans lequel le sergent Rex Colt doit arrêter une expérience secrète sur une île isolée. Couleurs néon, musique aux synthétiseurs, cyborgs meurtriers et immenses Blood Dragons composent une aventure d'action volontairement excessive. La Classic Edition permet de redécouvrir cette histoire indépendante liée à Far Cry 3, entre combats rapides et science-fiction irrévérencieuse.",
+        "es": "Regresa a un mundo retrofuturista desatado en el que el sargento Rex Colt debe detener un experimento secreto en una isla remota. Los colores neón, la música de sintetizador, los ciborgs asesinos y los enormes Blood Dragons dan forma a una aventura de acción deliberadamente exagerada. La Classic Edition recupera esta historia independiente de Far Cry 3, con combates rápidos y ciencia ficción llena de humor."
       }
     },
     "9N79TQTZTQQ4": {
@@ -1154,8 +1242,18 @@
         "editorial": {
           "playtime_source_label": "Deku Deals / HowLongToBeat",
           "playtime_source_url": "https://www.dekudeals.com/items/marvel-cosmic-invasion",
-          "playtime_last_verified": "2026-12-25"
+          "playtime_last_verified": "2026-12-25",
+          "description_source_url": "https://www.dotemu.com/games/marvel-cosmic-invasion/",
+          "description_last_verified": "2026-12-25",
+          "description_style": "Original multilingual editorial description based on the official developer or publisher overview"
         }
+      },
+      "descriptions": {
+        "lt": "Annihilus paleidžia Anihiliacijos bangą, kuri grasina sunaikinti visą gyvybę galaktikoje. Į kovą stoja penkiolika Marvel herojų, tarp jų Žmogus Voras, Wolverine, Kapitonas Amerika ir Juodoji Pantera. Pasirink du veikėjus komandai, keisk juos mūšio metu ir kurk galingus sinchronizuotus smūgius. Keliauk nuo Niujorko iki Negatyviosios zonos spalvingame retro stiliaus muštynių nuotykyje.",
+        "en": "Annihilus unleashes the Annihilation Wave, threatening every living world across the galaxy. Fifteen Marvel heroes answer the call, including Spider-Man, Wolverine, Captain America and Black Panther. Choose a pair for each stage, switch between them during combat and combine their powers into powerful team attacks. Fight from New York City to the Negative Zone in a colourful retro-inspired beat 'em up adventure.",
+        "de": "Annihilus entfesselt die Vernichtungswelle und bedroht damit alles Leben in der Galaxie. Fünfzehn Marvel-Helden stellen sich der Gefahr, darunter Spider-Man, Wolverine, Captain America und Black Panther. Wähle für jede Mission zwei Figuren, wechsle im Kampf zwischen ihnen und kombiniere ihre Kräfte zu gemeinsamen Spezialangriffen. Kämpfe dich von New York bis in die Negative Zone in einem farbenfrohen Beat'em-up im Retro-Stil.",
+        "fr": "Annihilus déclenche la Vague d'Annihilation, une menace qui met en péril toute vie dans la galaxie. Quinze héros Marvel répondent à l'appel, parmi lesquels Spider-Man, Wolverine, Captain America et Black Panther. Choisissez deux personnages pour chaque niveau, passez de l'un à l'autre pendant les combats et combinez leurs pouvoirs en attaques d'équipe. De New York à la Zone négative, l'aventure prend la forme d'un beat'em up coloré au style rétro.",
+        "es": "Annihilus desata la Ola de Aniquilación, una amenaza que pone en peligro toda la vida de la galaxia. Quince héroes de Marvel acuden a combatirla, entre ellos Spider-Man, Wolverine, el Capitán América y Black Panther. Elige dos personajes para cada fase, alterna entre ellos durante los combates y combina sus poderes en ataques conjuntos. Viaja de Nueva York a la Zona Negativa en una aventura de acción con estética retro."
       }
     },
     "9PM3J18QM4Q3": {
@@ -1246,8 +1344,18 @@
         "editorial": {
           "playtime_source_label": "Deku Deals / HowLongToBeat",
           "playtime_source_url": "https://www.dekudeals.com/items/riders-republic",
-          "playtime_last_verified": "2026-12-25"
+          "playtime_last_verified": "2026-12-25",
+          "description_source_url": "https://www.ubisoft.com/en-us/games/riders-republic",
+          "description_last_verified": "2026-12-25",
+          "description_style": "Original multilingual editorial description based on the official developer or publisher overview"
         }
+      },
+      "descriptions": {
+        "lt": "Atvirame sporto pasaulyje gali akimirksniu persėsti ant dviračio, slidžių, snieglentės arba perskristi kalnus su sparnų kostiumu. Tyrinėk didžiules žymių JAV nacionalinių parkų teritorijas, dalyvauk masinėse lenktynėse ir ieškok naujų iššūkių skirtingose disciplinose. Sukurk savo sportininko stilių, tobulink įrangą ir varžykis su draugais viename bendrame kalnų žaidimų lauke.",
+        "en": "Enter a huge outdoor sports playground where you can switch between biking, skiing, snowboarding and wingsuit flying. Explore a living open world inspired by famous US national parks, join mass-start races and discover challenges across a wide range of disciplines. Shape your rider, improve your equipment and compete with friends in a shared mountain playground full of activities.",
+        "de": "Betritt einen riesigen Outdoor-Sportspielplatz und wechsle jederzeit zwischen Mountainbike, Ski, Snowboard und Wingsuit. Erkunde eine lebendige offene Welt, die von berühmten US-Nationalparks inspiriert ist, nimm an Massenrennen teil und meistere Herausforderungen in vielen Disziplinen. Gestalte deinen Sportler, verbessere deine Ausrüstung und tritt gemeinsam mit Freunden in einer weitläufigen Bergwelt an.",
+        "fr": "Découvrez un immense terrain de jeu de sports de plein air où vous pouvez passer du vélo au ski, au snowboard ou au wingsuit. Explorez un monde ouvert inspiré de célèbres parcs nationaux américains, participez à des courses de masse et relevez des défis dans de nombreuses disciplines. Personnalisez votre athlète, améliorez votre équipement et retrouvez vos amis dans un vaste espace de compétition partagé.",
+        "es": "Adéntrate en un enorme espacio de deportes al aire libre donde puedes pasar de la bicicleta al esquí, al snowboard o al traje aéreo. Explora un mundo abierto inspirado en famosos parques nacionales de Estados Unidos, participa en carreras multitudinarias y supera retos de distintas disciplinas. Personaliza a tu deportista, mejora tu equipo y compite con amigos en un gran entorno compartido."
       }
     },
     "9NP6V9LFVJ87": {
@@ -1288,8 +1396,18 @@
         "editorial": {
           "playtime_source_label": "Deku Deals / HowLongToBeat",
           "playtime_source_url": "https://www.dekudeals.com/items/super-mega-baseball-4-standard-edition",
-          "playtime_last_verified": "2026-12-25"
+          "playtime_last_verified": "2026-12-25",
+          "description_source_url": "https://www.ea.com/games/super-mega-baseball/super-mega-baseball-4",
+          "description_last_verified": "2026-12-25",
+          "description_style": "Original multilingual editorial description based on the official developer or publisher overview"
         }
+      },
+      "descriptions": {
+        "lt": "Į aikštę sugrįžta spalvingas arkadinio beisbolo ir gilios sporto simuliacijos derinys. Kurk komandą iš daugiau nei dviejų šimtų legendinių žaidėjų, rinkis stadionus ir vadovauk klubui per sezoną. Nauji stadionai, patobulintas pristatymas ir išplėstas kelių platformų žaidimas suteikia daugiau būdų susitikti su draugais, o kiekviena ataka reikalauja tinkamo laiko ir tikslių sprendimų.",
+        "en": "The series returns with its blend of accessible arcade baseball and deeper sports simulation. Build a roster from more than two hundred legendary players, choose your stadiums and lead a club through a season. New ballparks, upgraded presentation and expanded cross-platform multiplayer create more ways to play with friends, while every at-bat rewards good timing and smart decisions.",
+        "de": "Die Serie kehrt mit ihrer Mischung aus zugänglichem Arcade-Baseball und anspruchsvoller Sportsimulation zurück. Stelle ein Team aus mehr als zweihundert legendären Spielern zusammen, wähle deine Stadien und führe deinen Verein durch eine Saison. Neue Ballparks, eine verbesserte Präsentation und erweitertes plattformübergreifendes Mehrspieler-Spiel bieten mehr Möglichkeiten mit Freunden, während gutes Timing und kluge Entscheidungen am Schlag entscheidend bleiben.",
+        "fr": "La série revient avec son mélange de baseball arcade accessible et de simulation sportive plus profonde. Composez un effectif de plus de deux cents légendes, choisissez vos stades et guidez votre équipe pendant une saison. De nouveaux terrains, une présentation améliorée et un multijoueur multiplateforme étendu offrent davantage de façons de jouer avec vos amis. Chaque passage à la batte récompense le bon timing et les décisions réfléchies.",
+        "es": "La serie vuelve con su combinación de béisbol arcade accesible y simulación deportiva más profunda. Forma una plantilla con más de doscientos jugadores legendarios, elige tus estadios y dirige un club durante la temporada. Los nuevos campos, una presentación mejorada y el multijugador ampliado entre plataformas ofrecen más formas de jugar con amigos, mientras que cada turno al bate exige buenos reflejos y decisiones acertadas."
       }
     },
     "9NMF3KXT4P4G": {
@@ -1311,8 +1429,18 @@
         "editorial": {
           "playtime_source_label": "Deku Deals / HowLongToBeat",
           "playtime_source_url": "https://www.dekudeals.com/items/spongebob-squarepants-the-patrick-star-game",
-          "playtime_last_verified": "2026-12-25"
+          "playtime_last_verified": "2026-12-25",
+          "description_source_url": "https://outrightgames.com/game/spongebob-squarepants-the-patrick-star-game/",
+          "description_last_verified": "2026-12-25",
+          "description_style": "Original multilingual editorial description based on the official developer or publisher overview"
         }
+      },
+      "descriptions": {
+        "lt": "Bikini Bottom tampa Patriko smėlio dėže, kurioje gali išbandyti beveik bet kokią pašėlusią idėją. Skraidyk su skėčiu, ieškok lobio šiukšlyne, kelk chaosą ponios Puff pykčio kambaryje ir naudok aplinkos daiktus netikėtiems pokštams. Sutik Kempiniuką, Sandy, poną Krabą bei kitus draugus, vykdyk jų iššūkius arba tiesiog tyrinėk miestą savaip.",
+        "en": "Bikini Bottom becomes Patrick's personal playground, where almost any silly idea can turn into an activity. Glide with a parasol, hunt for treasure in the Dump, cause chaos in Mrs. Puff's Rage Room and use everyday objects in unexpected ways. Meet SpongeBob, Sandy, Mr. Krabs and other familiar faces, take on their challenges or simply explore the city at your own pace.",
+        "de": "Bikini Bottom wird zu Patricks persönlichem Spielplatz, auf dem fast jede verrückte Idee zur Aktivität werden kann. Gleite mit einem Sonnenschirm durch die Luft, suche im Müllberg nach Schätzen, stifte Chaos in Mrs. Puffs Rage Room und nutze Alltagsgegenstände auf unerwartete Weise. Triff SpongeBob, Sandy, Mr. Krabs und weitere bekannte Figuren, meistere ihre Aufgaben oder erkunde die Stadt in deinem Tempo.",
+        "fr": "Bikini Bottom devient le terrain de jeu personnel de Patrick, où presque toutes les idées farfelues peuvent devenir une activité. Planez avec un parasol, cherchez des trésors dans la décharge, semez le chaos dans la salle de colère de Madame Puff et détournez les objets du quotidien. Retrouvez Bob l'éponge, Sandy, Mr. Krabs et d'autres personnages, relevez leurs défis ou explorez la ville à votre rythme.",
+        "es": "Fondo de Bikini se convierte en el patio de juegos de Patricio, donde casi cualquier ocurrencia puede transformarse en una actividad. Planea con una sombrilla, busca tesoros en el vertedero, provoca el caos en la sala de furia de la señora Puff y utiliza objetos cotidianos de formas inesperadas. Encuentra a Bob Esponja, Arenita, Don Cangrejo y otros amigos, acepta sus retos o explora la ciudad a tu manera."
       }
     },
     "BWK0Q0RQMH7V": {
@@ -1357,8 +1485,18 @@
         "editorial": {
           "playtime_source_label": "PlatPrices / HowLongToBeat",
           "playtime_source_url": "https://platprices.com/game/3675-tom-clancys-ghost-recon-breakpoint",
-          "playtime_last_verified": "2026-12-25"
+          "playtime_last_verified": "2026-12-25",
+          "description_source_url": "https://www.ubisoft.com/en-us/games/tom-clancys-ghost-recon-breakpoint",
+          "description_last_verified": "2026-12-25",
+          "description_style": "Original multilingual editorial description based on the official developer or publisher overview"
         }
+      },
+      "descriptions": {
+        "lt": "Auroa saloje tavo specialiųjų pajėgų būrys tampa taikiniu, kai priešiška grupuotė perima pažangių karinių technologijų kontrolę. Išlik atšiauriame atvirame pasaulyje, rink žvalgybos informaciją ir rinkis, ar veikti tyliai, ar pulti tiesiogiai. Gali keliauti vienas arba su draugais, pritaikyti klasę, ginklus ir taktiką pagal kiekvieną operaciją.",
+        "en": "Your special operations unit becomes the target on Auroa after a rogue faction seizes control of advanced military technology. Survive across a harsh open world, gather intelligence and decide whether to approach each mission with stealth or direct force. Play alone or with friends, then tailor your class, weapons and tactics to the operation ahead.",
+        "de": "Auf der Insel Auroa wird deine Spezialeinheit zur Zielscheibe, nachdem eine abtrünnige Gruppe die Kontrolle über fortschrittliche Militärtechnik übernommen hat. Überlebe in einer rauen offenen Welt, sammle Informationen und entscheide bei jedem Einsatz zwischen lautlosem Vorgehen und direktem Angriff. Spiele allein oder mit Freunden und passe Klasse, Waffen und Taktik an die Mission an.",
+        "fr": "Sur l'île d'Auroa, votre unité d'opérations spéciales devient la cible d'une faction rebelle qui a pris le contrôle de technologies militaires avancées. Survivez dans un vaste monde ouvert, recueillez des renseignements et choisissez entre infiltration discrète et assaut direct. Jouez en solo ou avec des amis, puis adaptez votre classe, vos armes et vos tactiques à chaque opération.",
+        "es": "En la isla de Auroa, tu unidad de operaciones especiales se convierte en objetivo de una facción rebelde que ha tomado el control de tecnología militar avanzada. Sobrevive en un mundo abierto hostil, reúne información y decide si afrontas cada misión con sigilo o mediante un ataque directo. Juega en solitario o con amigos y adapta tu clase, armas y tácticas a cada operación."
       }
     },
     "9N2SB04LKPFP": {
@@ -1380,8 +1518,18 @@
         "editorial": {
           "playtime_source_label": "Deku Deals / HowLongToBeat",
           "playtime_source_url": "https://www.dekudeals.com/items/trackmania-turbo",
-          "playtime_last_verified": "2026-12-25"
+          "playtime_last_verified": "2026-12-25",
+          "description_source_url": "https://www.ubisoft.com/en-us/games/trackmania-turbo",
+          "description_last_verified": "2026-12-25",
+          "description_style": "Original multilingual editorial description based on the official developer or publisher overview"
         }
+      },
+      "descriptions": {
+        "lt": "Šiame arkadiniame lenktynių pasaulyje svarbiausia rasti tobulą trajektoriją ir pasiekti geriausią laiką. Įveik daugiau nei du šimtus trasų keturiose skirtingose aplinkose, nuo tropinių magnetinių kalnelių iki kanjonų ir stadionų. Kampanijoje atrakink naujus iššūkius, kurk savus maršrutus su Trackbuilder įrankiu arba varžykis su draugais vietiniame ir internetiniame režimuose.",
+        "en": "This arcade racing playground is all about finding the perfect line and chasing the fastest time. Take on more than two hundred tracks across four distinct environments, from tropical magnetic coasters to canyons and stadium circuits. Progress through the campaign, build your own routes with Trackbuilder or challenge friends in local split-screen and online races.",
+        "de": "In dieser Arcade-Rennwelt dreht sich alles um die perfekte Linie und die schnellste Zeit. Meistere mehr als zweihundert Strecken in vier unterschiedlichen Umgebungen, von tropischen Magnetbahnen bis zu Canyons und Stadionkursen. Schalte in der Kampagne neue Herausforderungen frei, entwirf mit Trackbuilder eigene Strecken oder tritt lokal und online gegen Freunde an.",
+        "fr": "Dans cet univers de course arcade, tout repose sur la trajectoire parfaite et le meilleur chrono. Parcourez plus de deux cents circuits répartis dans quatre environnements, des montagnes russes magnétiques tropicales aux canyons et aux stades. Progressez dans la campagne, créez vos propres pistes avec Trackbuilder ou défiez vos amis en écran partagé et en ligne.",
+        "es": "Este universo de carreras arcade gira en torno a encontrar la trazada perfecta y conseguir el mejor tiempo. Supera más de doscientas pistas en cuatro entornos distintos, desde montañas rusas magnéticas tropicales hasta cañones y circuitos de estadio. Avanza en la campaña, diseña tus propios recorridos con Trackbuilder o reta a tus amigos en pantalla dividida y en línea."
       }
     },
     "BXZWT67JBZJH": {
@@ -1493,8 +1641,18 @@
         "editorial": {
           "playtime_source_label": "Deku Deals / HowLongToBeat",
           "playtime_source_url": "https://www.dekudeals.com/items/tales-of-kenzera-zau?platform=all",
-          "playtime_last_verified": "2026-12-25"
+          "playtime_last_verified": "2026-12-25",
+          "description_source_url": "https://www.ea.com/games/tales-of-kenzera/zau",
+          "description_last_verified": "2026-12-25",
+          "description_style": "Original multilingual editorial description based on the official developer or publisher overview"
         }
+      },
+      "descriptions": {
+        "lt": "Po tėvo netekties jaunas šamanas Zau leidžiasi į kelionę, kurioje mėgina sudaryti sandorį su Mirties dievu ir susigrąžinti artimą žmogų iš anapusybės. Kelyje per Bantu mitais įkvėptas žemes jis pasitelkia Saulės ir Mėnulio kaukių galias, kovoja su neramiomis dvasiomis, įveikia platforminius iššūkius ir sprendžia aplinkos galvosūkius. Tai jautri istorija apie gedulą, drąsą ir viltį.",
+        "en": "After losing his father, young shaman Zau begins a journey to bargain with the God of Death and bring his loved one back from the darkness. Across lands inspired by Bantu mythology, he wields the powers of the Sun and Moon masks, faces restless spirits, masters platforming challenges and solves environmental puzzles. The adventure explores grief, resilience and the hope that helps us move forward.",
+        "de": "Nach dem Verlust seines Vaters begibt sich der junge Schamane Zau auf eine Reise, um mit dem Gott des Todes zu verhandeln und einen geliebten Menschen zurückzuholen. In einer von Bantu-Mythen inspirierten Welt nutzt er die Kräfte der Sonnen- und Mondmaske, stellt sich ruhelosen Geistern, meistert Plattformpassagen und löst Umgebungsrätsel. Das Abenteuer erzählt von Trauer, Widerstandskraft und neuer Hoffnung.",
+        "fr": "Après la perte de son père, le jeune chaman Zau entreprend un voyage pour négocier avec le Dieu de la Mort et ramener un être cher des ténèbres. Dans des contrées inspirées des mythes bantous, il utilise les pouvoirs des masques du Soleil et de la Lune, affronte des esprits tourmentés, relève des défis de plateforme et résout des énigmes environnementales. L'aventure parle du deuil, du courage et de l'espoir.",
+        "es": "Tras perder a su padre, el joven chamán Zau emprende un viaje para negociar con el Dios de la Muerte y recuperar a alguien querido de la oscuridad. En tierras inspiradas en los mitos bantúes, utiliza los poderes de las máscaras del Sol y la Luna, se enfrenta a espíritus inquietos, supera desafíos de plataformas y resuelve puzles ambientales. La aventura explora el duelo, la fortaleza y la esperanza."
       }
     },
     "9PJRQHMCFQGS": {
