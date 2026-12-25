@@ -8,7 +8,7 @@
     "ea_play": "https://www.xbox.com/en-US/xbox-game-pass/games",
     "ubisoft_classics": "https://www.xbox.com/en-US/xbox-game-pass/games"
   },
-  "updated_at": "2026-12-25T00:45:42.665185+00:00",
+  "updated_at": "2026-12-25T00:47:10.340203+00:00",
   "service_counts": {
     "essential": 114,
     "pc": 572,
@@ -3729,9 +3729,9 @@
             "Role playing"
           ],
           "platforms": [
+            "PC (Microsoft Windows)",
             "Xbox One",
-            "Xbox Series X|S",
-            "PC (Microsoft Windows)"
+            "Xbox Series X|S"
           ],
           "plan_added_date_sources": {},
           "plan_added_date_precision": {},
@@ -14032,8 +14032,8 @@
         "Shooter"
       ],
       "platforms": [
-        "Xbox Series X|S",
         "PC (Microsoft Windows)",
+        "Xbox Series X|S",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {
@@ -27050,9 +27050,9 @@
         "Racing & flying"
       ],
       "platforms": [
-        "PC (Microsoft Windows)",
         "Xbox One",
         "Xbox Series X|S",
+        "PC (Microsoft Windows)",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {
@@ -27118,8 +27118,8 @@
         "Racing & flying"
       ],
       "platforms": [
-        "PC (Microsoft Windows)",
         "Xbox Series X|S",
+        "PC (Microsoft Windows)",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {
@@ -27340,8 +27340,8 @@
         "Sports"
       ],
       "platforms": [
-        "PC (Microsoft Windows)",
         "Xbox Series X|S",
+        "PC (Microsoft Windows)",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {
@@ -27668,9 +27668,9 @@
         "Shooter"
       ],
       "platforms": [
+        "PC (Microsoft Windows)",
         "Xbox One",
         "Xbox Series X|S",
-        "PC (Microsoft Windows)",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {
@@ -30012,9 +30012,9 @@
         "Shooter"
       ],
       "platforms": [
-        "PC (Microsoft Windows)",
         "Xbox One",
         "Xbox Series X|S",
+        "PC (Microsoft Windows)",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {
@@ -30247,8 +30247,8 @@
         "Shooter"
       ],
       "platforms": [
-        "Xbox Series X|S",
         "PC (Microsoft Windows)",
+        "Xbox Series X|S",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {
@@ -37205,8 +37205,8 @@
         "Simulation"
       ],
       "platforms": [
-        "PC (Microsoft Windows)",
         "Xbox Series X|S",
+        "PC (Microsoft Windows)",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {
@@ -41397,8 +41397,8 @@
         "Action & adventure"
       ],
       "platforms": [
-        "PC (Microsoft Windows)",
         "Xbox Series X|S",
+        "PC (Microsoft Windows)",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {
@@ -47305,9 +47305,9 @@
         "Action & adventure"
       ],
       "platforms": [
+        "PC (Microsoft Windows)",
         "Xbox One",
-        "Xbox Series X|S",
-        "PC (Microsoft Windows)"
+        "Xbox Series X|S"
       ],
       "plan_added_date_sources": {
         "pc": "Microsoft PassMetadataByPassProductId",
@@ -54110,9 +54110,9 @@
         "Action & adventure"
       ],
       "platforms": [
-        "PC (Microsoft Windows)",
         "Xbox One",
         "Xbox Series X|S",
+        "PC (Microsoft Windows)",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {
@@ -55556,9 +55556,9 @@
         "Role playing"
       ],
       "platforms": [
-        "PC (Microsoft Windows)",
         "Xbox One",
         "Xbox Series X|S",
+        "PC (Microsoft Windows)",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {
@@ -65980,7 +65980,7 @@
   },
   "local_catalogue": {
     "source": "Subli.one persistent local catalogue",
-    "generated_at": "2026-12-25T00:45:42+00:00",
+    "generated_at": "2026-12-25T00:47:10+00:00",
     "record_count": 771,
     "active_count": 771,
     "dlc_record_count": 3,
