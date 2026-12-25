@@ -85,7 +85,7 @@ def referenced_parent_product_ids(products: dict[str, dict[str, Any]]) -> list[s
     """Collect explicit relationship targets for optional verification hydration."""
     values = []
     for product in products.values():
-        if not isinstance(product, dict):
+        if not isinstance(product, dict) or str(product.get("ProductType") or "").strip().casefold() != "durable":
             continue
         direct, _ = _explicit_parent(product)
         if direct:
