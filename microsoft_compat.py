@@ -418,6 +418,19 @@ def build_catalog(snapshot, previous_catalog, upcoming_feed):
 
 
 
+def _explicit_base_game_reference(product):
+    """Read only a direct Microsoft parent/base-game product ID, never a title guess."""
+    fields = (
+        "ParentProductId", "ParentProductID", "parentProductId",
+        "BaseGameProductId", "BaseGameProductID", "baseGameProductId",
+    )
+    for field in fields:
+        value = product.get(field)
+        if isinstance(value, str) and value.strip():
+            return value.strip().upper(), field
+    return None, None
+
+
 def build_dlc_feed(snapshot):
     """Build the active DLC candidate feed from Microsoft-listed Durable products."""
     durable_rows = snapshot.get("durable_products", [])
@@ -451,14 +464,44 @@ def build_dlc_feed(snapshot):
 
         item = _microsoft_item(source_row, product, None, language)
         item["product_type"] = "Durable"
+
+        # Resolve only a directly supplied Microsoft parent/base-game ID and
+        # only when the referenced product is present as a Game in this snapshot.
+        parent_id, parent_field = _explicit_base_game_reference(product)
+        raw_by_id = {
+            str(raw_id).strip().upper(): raw
+            for raw_id, raw in raw_products.items()
+            if isinstance(raw, dict)
+        }
+        parent = raw_by_id.get(parent_id) if parent_id else None
+        parent_is_game = (
+            isinstance(parent, dict)
+            and str(parent.get("ProductType") or "").strip().casefold() == "game"
+        )
+        if parent_is_game and parent_id != product_id:
+            base_game_name = _product_title(parent)
+            base_game_url = _store_url(parent, language)
+            relation = {
+                "base_game_product_id": parent_id,
+                "base_game_name": base_game_name,
+                "base_game_url": base_game_url,
+                "base_game_link_status": "resolved",
+                "base_game_link_source": "microsoft:" + str(parent_field),
+            }
+        else:
+            relation = {
+                "base_game_product_id": None,
+                "base_game_name": None,
+                "base_game_url": None,
+                "base_game_link_status": "unresolved",
+                "base_game_link_source": None,
+            }
+
         item.update({
             "entity_type": "dlc",
             "is_game": False,
             "is_dlc": True,
-            "base_game_product_id": None,
-            "base_game_name": None,
-            "base_game_url": None,
-            "base_game_link_status": "unresolved",
+            **relation,
         })
         products.append(item)
         seen_ids.add(product_id)
