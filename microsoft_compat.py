@@ -450,6 +450,7 @@ def build_dlc_feed(snapshot):
             raise RuntimeError(f"Durable product {product_id} is not in an active Game Pass plan.")
 
         item = _microsoft_item(source_row, product, None, language)
+        item["product_type"] = "Durable"
         item.update({
             "entity_type": "dlc",
             "is_game": False,
