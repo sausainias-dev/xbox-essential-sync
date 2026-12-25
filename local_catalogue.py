@@ -452,8 +452,64 @@ def apply_specialized_editorial_data(catalog: dict, db: dict, editorial_dir: Pat
     return stats
 
 
+def _quarantine_unverified_legacy_dlc(db: dict) -> int:
+    """Deactivate legacy DLC rows that lack verified Microsoft Durable identity.
+
+    The legacy database could mark curated editorial rows as active based on old
+    title/plan data. Keep their metadata, IDs and former-game history intact, but
+    do not expose them as Game Pass DLC until a current Microsoft snapshot proves
+    an exact Product ID, Durable product type and active Game Pass membership.
+    """
+    collection = db.get("dlc")
+    if not isinstance(collection, dict):
+        raise RuntimeError("Local DB DLC collection is invalid.")
+
+    quarantined = 0
+    for key, record in collection.items():
+        if not isinstance(record, dict):
+            raise RuntimeError(f"Invalid DLC record: {key}")
+        availability = record.get("availability")
+        if not isinstance(availability, dict) or availability.get("is_current") is not True:
+            continue
+
+        product_id = str(record.get("product_id") or "").strip().upper()
+        product_type = str(record.get("microsoft_product_type") or "").strip().casefold()
+        plans = availability.get("plans")
+        microsoft = record.get("microsoft")
+        verified = (
+            bool(product_id)
+            and product_type == "durable"
+            and isinstance(plans, list)
+            and bool(plans)
+            and set(plans).issubset(PLAN_ORDER)
+            and isinstance(microsoft, dict)
+            and str(microsoft.get("product_id") or "").strip().upper() == product_id
+        )
+        if verified:
+            continue
+
+        # Copy the legacy status exactly once, so repeated loads remain idempotent.
+        if "legacy_unverified_availability" not in record:
+            record["legacy_unverified_availability"] = copy.deepcopy(availability)
+        record["availability"] = {
+            **availability,
+            "status": "unverified",
+            "is_current": False,
+            "plans": [],
+            "last_sync_source": "legacy-dlc-quarantine",
+        }
+        record["eligibility_status"] = "awaiting_microsoft_confirmation"
+        record["legacy_eligibility_reason"] = (
+            "Legacy active status did not include a verified Microsoft Product ID, "
+            "Durable product type and matching Microsoft product record."
+        )
+        quarantined += 1
+
+    return quarantined
+
+
 def load_local_database(db_path: Path | None = None) -> dict:
-    """Load the durable local database; never recover it from generated storefront JSON."""
+    """Load the durable DB and quarantine unverified legacy DLC without deleting it."""
     path = db_path or DEFAULT_DB_PATH
     db = _load_json(path)
     if db is None:
@@ -461,6 +517,7 @@ def load_local_database(db_path: Path | None = None) -> dict:
             f"Persistent local database is missing: {path}. "
             "Refusing to bootstrap from a generated storefront catalogue."
         )
+    _quarantine_unverified_legacy_dlc(db)
     validate_local_database(db)
     return db
 
