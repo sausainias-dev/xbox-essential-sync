@@ -32,7 +32,6 @@ EDITORIAL_ASSETS = (
     "xbox-catalogue-gamepass-dlc.json",
     "xbox-catalogue-data-contract.json",
     "xbox-catalogue-local-data-manifest.json",
-    "xbox-game-pass-ultimate-lt-catalog.json",
     "xbox-game-pass-ultimate-lt-descriptions.json",
     "xbox-game-pass-ultimate-en-descriptions.json",
     "xbox-game-pass-ultimate-de-descriptions.json",
