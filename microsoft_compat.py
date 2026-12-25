@@ -325,13 +325,9 @@ def _microsoft_item(source_game, product, old, language):
 
     for field, source_field in (("developer", "DeveloperName"), ("publisher", "PublisherName")):
         current = product.get(source_field)
-        cached = old.get(field) if old else None
         value = current.strip() if isinstance(current, str) else ""
-        if not value and isinstance(cached, str):
-            value = cached.strip()
         value = re.sub(r"^\(\s*\d{4}\s*\)\s*", "", value).strip()
-        if value:
-            item[field] = value
+        item[field] = value or None
 
     # These are Microsoft-owned fields. Explicit empty values clear stale
     # hand-entered artwork/media so the live Store response remains authoritative.
@@ -353,11 +349,11 @@ def _microsoft_item(source_game, product, old, language):
     item["microsoft_product_type"] = str(product.get("ProductType") or "Game")
 
     categories = product.get("LocalizedCategories") or product.get("Categories") or []
-    if isinstance(categories, list) and categories:
-        item["genres"] = list(dict.fromkeys(v.strip() for v in categories if isinstance(v, str) and v.strip()))
-    platforms = _platforms(product)
-    if platforms:
-        item["platforms"] = platforms
+    item["genres"] = (
+        list(dict.fromkeys(v.strip() for v in categories if isinstance(v, str) and v.strip()))
+        if isinstance(categories, list) else []
+    )
+    item["platforms"] = _platforms(product)
     sources = item.setdefault("plan_added_date_sources", {})
     precision = item.setdefault("plan_added_date_precision", {})
     date_platforms = item.setdefault("plan_added_date_platforms", {})
@@ -378,9 +374,9 @@ def _microsoft_item(source_game, product, old, language):
     item["plan_added_date_platforms"] = {k:v for k,v in date_platforms.items() if k in item["plan_added_dates"]}
     return helpers.normalise(item)
 
-def build_upcoming_feed(snapshot, previous_catalog):
+def build_upcoming_feed(snapshot, previous_catalog=None):
     """Build only Microsoft's official Coming Soon list; previous data is metadata cache only."""
-    catalog_index = _index_previous(previous_catalog.get("games", []))
+    catalog_index = _index_previous((previous_catalog or {}).get("games", []))
     used_catalog = set()
     products = snapshot["products"]
     games = []
@@ -417,8 +413,8 @@ def build_upcoming_feed(snapshot, previous_catalog):
 
 
 
-def build_catalog(snapshot, previous_catalog, upcoming_feed):
-    old_index = _index_previous(previous_catalog.get("games", []))
+def build_catalog(snapshot, previous_catalog=None, upcoming_feed=None):
+    old_index = _index_previous((previous_catalog or {}).get("games", []))
     used, converted_games = set(), []
     products = snapshot["products"]
     for source_game in snapshot.get("games", []):
