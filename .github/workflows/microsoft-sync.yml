@@ -70,8 +70,8 @@ jobs:
         shell: bash
         env:
           SELLAUTH_API_KEY: ${{ secrets.SELLAUTH_API_KEY }}
-          SELLAUTH_SHOP_ID: ${{ secrets.SELLAUTH_SHOP_ID }}
-          SELLAUTH_THEME_ID: ${{ secrets.SELLAUTH_THEME_ID }}
+          SELLAUTH_SHOP_ID: 197741
+          SELLAUTH_THEME_ID: 257033
         run: |
           if [ -n "$SELLAUTH_API_KEY" ] && [ -n "$SELLAUTH_SHOP_ID" ] && [ -n "$SELLAUTH_THEME_ID" ]; then
             echo "enabled=true" >> "$GITHUB_OUTPUT"
@@ -86,8 +86,8 @@ jobs:
         shell: bash
         env:
           SELLAUTH_API_KEY: ${{ secrets.SELLAUTH_API_KEY }}
-          SELLAUTH_SHOP_ID: ${{ secrets.SELLAUTH_SHOP_ID }}
-          SELLAUTH_THEME_ID: ${{ secrets.SELLAUTH_THEME_ID }}
+          SELLAUTH_SHOP_ID: 197741
+          SELLAUTH_THEME_ID: 257033
         run: |
           set -euo pipefail
           mkdir -p "$HOME/.sellauth"
@@ -117,7 +117,7 @@ jobs:
             --theme-dir "themes/$SELLAUTH_THEME_ID" \
             --output data/editorial
         env:
-          SELLAUTH_THEME_ID: ${{ secrets.SELLAUTH_THEME_ID }}
+          SELLAUTH_THEME_ID: 257033
 
       - name: Fetch Microsoft facts and merge into persistent local database
         run: python microsoft_sync.py
@@ -157,8 +157,8 @@ jobs:
         if: steps.sellauth.outputs.enabled == 'true' && github.event_name != 'pull_request'
         shell: bash
         env:
-          SELLAUTH_SHOP_ID: ${{ secrets.SELLAUTH_SHOP_ID }}
-          SELLAUTH_THEME_ID: ${{ secrets.SELLAUTH_THEME_ID }}
+          SELLAUTH_SHOP_ID: 197741
+          SELLAUTH_THEME_ID: 257033
         run: |
           set -euo pipefail
           python scripts/prepare_sellauth_theme.py --theme-dir "themes/$SELLAUTH_THEME_ID"
