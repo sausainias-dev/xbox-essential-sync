@@ -37,7 +37,7 @@ MICROSOFT_FIELDS = {
     "release_date", "year",
     "developer", "publisher", "genres", "platforms",
     "cover_url", "screenshot_urls", "image_hero_url", "image_titled_hero_url",
-    "images", "trailers", "approximate_size_bytes", "content_rating",
+    "images", "trailers", "microsoft_trailers_raw", "approximate_size_bytes", "content_rating",
     "content_rating_system", "content_rating_value", "content_rating_age",
     "microsoft_product_type", "trailer_url", "gameplay_url",
 }
