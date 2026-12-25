@@ -1,7 +1,7 @@
 {
   "locale": "lt-LT",
   "updated_at": "2026-12-25T00:00:00+00:00",
-  "description_count": 740,
+  "description_count": 755,
   "games": {
     "1000xResist": {
       "description": "1000xRESIST - tai kvapą gniaužiantis mokslinės fantastikos nuotykis, nukeliantis į nežinomus ateities metus. Žemę užklupo mirtina liga, kurią paskleidė pražūtinga ateivių invazija, privertusi žmonijos likučius slėptis giliuose požemiuose. Šiame tamsiame ir pavojingame pasaulyje jūs tampate Stebėtoju, kurio sprendimai lems išlikimą."
@@ -19,13 +19,13 @@
       "description": "A Plague Tale Requiem - tai sukrečiantis veiksmo ir nuotykių žaidimas, tiesiogiai tęsiantis savo apdovanojimus pelniusio pirmtako istoriją. Žaidėjas vėl perima Amicijos valdymą ir turi išgyventi žiauriame pasaulyje, kovodamas tiek su negailestingais Prancūzijos inkvizicijos kariais, tiek su kraują stingdančiomis, juodąjį marą platinančiomis žiurkių miniomis. Nors pagrindinė žaidimo mechanika išlieka ištikima pirmajai daliai, kovos ir išgyvenimo sistema čia yra žymiai išplėsta ir patobulinta."
     },
     "A Way Out": {
-      "description": "A Way Out - tai išskirtinis kooperacinis veiksmo ir nuotykių žaidimas, specialiai sukurtas žaisti tik dviese padalintame ekrane, nesvarbu, ar žaidžiate sėdėdami ant vienos sofos, ar internetu. Kiekvienas žaidėjas perima vieno iš dviejų charizmatiškų pagrindinių veikėjų - Leo arba Vincento - valdymą. Šie vyrai privalo nenoriai suvienyti jėgas ir suplanuoti tobulą pabėgimą iš griežto režimo kalėjimo. Žaidimo eiga stebina įvairove - nuo tylaus sėlinimo ir intensyvių kovų iki greito vairavimo ir išradingo aplinkos galvosūkių sprendimo, reikalaujančio nuolatinio abiejų žaidėjų bendradarbiavimo."
+      "description": "Leo ir Vincentas atsiduria už grotų dėl skirtingų priežasčių, tačiau laisvės siekis juos paverčia netikėta komanda. Ši istorija kuriama dviem žaidėjams: teks slapta tartis, spręsti užduotis, rizikuoti ir pasitikėti partneriu net tada, kai sprendimai išskiria jų kelius."
     },
     "Abiotic Factor": {
-      "description": "Abiotic Factor - tai įtemptas išgyvenimo ir daiktų kūrimo žaidimas, skirtas 1-6 žaidėjams, kurio veiksmas nukelia į tamsias požeminės, itin slaptos tyrimų laboratorijos gelmes. Kai viskas pakrypsta bloga linkme, jūs atsiduriate pačiame chaoso centre - įstrigę tarp ištrūkusių paranormalių reiškinių, negailestingos karinės operacijos ir sunkiai suvokiamų pavojų iš daugybės kitų dimensijų. Geriausi pasaulio protai privalo susivienyti ir išgyventi prieš didžiausias įsivaizduojamas visatos grėsmes."
+      "description": "GATE tyrimų komplekse mokslinis smalsumas virsta kova dėl išlikimo, kai sugenda paranormalūs objektai ir į požemines laboratorijas plūsta pavojingos būtybės. Rink išteklius, kurk įrangą, įsirenk saugią bazę ir kartu su kitais mokslininkais ieškok kelio į paviršių."
     },
     "Absolum": {
-      "description": "Absolum - tai meistriškai ir su aistra sukurtas žaidimas, gimęs iš svajonių komandos, kuri kadaise iš naujo apibrėžė klasikinį beat 'em up (muštynių) žanrą. Absolum meistriškai apjungia aukščiausios klasės, dinamišką kovos veiksmą su moderniais išgyvenimo (roguelite) elementais. Ši įtraukianti nuotykių istorija, besiskleidžianti originaliame ir paslaptingame Talamo fantazijų pasaulyje, atgaivina pačią geriausią klasikinių arkadinių žaidimų dvasią ir nostalgiją."
+      "description": "Talamh pasaulį sudaužė maginė katastrofa, o Saulės karalius Azra pasinaudojo chaosu, kad pavergtų burtininkus. Į pasipriešinimą stoja keturi skirtingi herojai, kurių kovos stiliai ir gebėjimai atsiskleidžia per greitas muštynes, magiją ir kaskart kitaip susiklostančius roguelite nuotykius."
     },
     "Abyssus": {
       "description": "Abyssus - tai žaidimas, kviečiantis suburti draugus ir pasinerti į neįtikėtinai greitą bei intensyvią kelių žaidėjų veiksmo šaudyklę. Skinkitės kelią per nuostabiai, rankomis sukurtus lygius šiame roguelite nuotykyje, kuris taps tikru išbandymu jūsų taktiniams įgūdžiams ir reakcijai. Naudokite galingus, sūrymu varomus ginklus ir nuolat juos tobulinkite, pritaikydami atrastas senovines, pamirštas technologijas, kad įgytumėte gyvybiškai svarbų pranašumą prieš nesibaigiančias priešų minias."
@@ -85,13 +85,13 @@
       "description": "Šis kritikų pripažintas pirmojo asmens vaidmenų žaidimas (RPG) įtraukia žaidėją į neįtikėtiną nuotykį fantastiniame Arkso pasaulyje. Žaidimas tobulai apjungia intelektualią, apgalvotą istoriją su itin įtraukiančia, realistiška viduramžių aplinka. Arx Fatalis suteikia žaidėjui unikalų jausmą, kad absoliučiai kiekvienas jo veiksmas ir sprendimas turi tiesioginių, apčiuopiamų pasekmių visiems aplinkiniams."
     },
     "As Dusk Falls": {
-      "description": "As Dusk Falls yra originali, giliai įtraukianti interaktyvi drama, kurią sukūrė studija INTERIOR NIGHT. Žaidimas tyrinėja dviejų šeimų susipynusius gyvenimus, apimančius net trisdešimties metų laikotarpį. Istorija prasideda 1998-aisiais nuo tragiškai pasibaigusio apiplėšimo mažame Arizonos miestelyje. Jūsų priimami sunkūs sprendimai turės milžinišką ir neatšaukiamą poveikį veikėjų likimams šioje bekompromisėje pasakoje apie išdavystę, pasiaukojimą ir ištvermę."
+      "description": "1998 metais mažame Arizonos miestelyje nepavykęs apiplėšimas susieja dviejų šeimų likimus keliems dešimtmečiams. Šioje interaktyvioje dramoje kiekvienas pasirinkimas gali pakeisti santykius, iškelti senas paslaptis ir nuvesti veikėjus visai kitu keliu, todėl istoriją įdomu patirti dar kartą."
     },
     "Ascend to Zero": {
       "description": "Ascend to ZERO yra veiksmo roguelike žaidimas, kurio pagrindinė mechanika leidžia sustabdyti laiką. Sustabdykite kovos eigą, susikurkite progą atsilaikyti prieš artėjančias grėsmes ir kovokite kelią aukštyn. Kiekviename susidūrime svarbu pasirinkti tinkamą akimirką šiai galiai panaudoti, todėl laiko valdymas ir priešo veiksmų kontrolė tampa svarbiausia žaidimo dalimi. Tai vieno žaidėjo patirtis, kurią sukūrė Flyway Games ir KRAFTON."
     },
     "Assassin's Creed Brotherhood": {
-      "description": "Assassin's Creed Brotherhood - tai epinis veiksmo ir nuotykių žaidimas, kurio veiksmas vyksta istoriniame Romos mieste. Čia asasinų meistras Ecijo Auditore stoja į žūtbūtinę kovą prieš galingąjį Tamplierių ordiną. Žaidėjai turi verbuoti ir vadovauti visai asasinų brolijai, siekdami sunaikinti mieste įsišaknijusias korumpuotas jėgas. Žaidimas meistriškai derina sėlinimą, brutalią kovą ir lyderystę, Ecijo telkiant sąjungininkus bendram tikslui."
+      "description": "Ezio atvyksta į Romą, kur Templierių įtaka persmelkia politiką, prekybą ir miesto valdžią. Norint išardyti jų tinklą, vien slaptojo žudiko įgūdžių nepakaks: teks suburti broliją, padėti sąjungininkams ir išlaisvinti miestą rajoną po rajono."
     },
     "Assassin's Creed Chronicles: China": {
       "description": "Chronicles China veiksmas klostosi iškart po trumpametražio filmo Assassin's Creed Embers įvykių. Žaidimas perkelia į 1526-uosius metus ir pristato kinų asasinę Šao Jun. Po intensyvių treniruočių, kurioms vadovavo legendinis italas Ecijo Auditore, Šao Jun grįžta į savo gimtąją šalį. Jos tikslas - negailestingai atkeršyti tamplierių grupuotei, žinomai kaip Aštuoni Tigrai, kuri negailestingai išžudė visą Kinijos asasinų broliją."
@@ -109,7 +109,7 @@
       "description": "Iš naujo išgyvenkite epinę Amerikos revoliuciją arba patirkite ją pirmą kartą žaisdami Assassin's Creed III Remastered. Ši atnaujinta versija džiugina ne tik gerokai pagerinta grafika, bet ir patobulinta žaidimo mechanika, užtikrinančia sklandesnę patirtį. Be to, į šį paketą įtraukti visi originalūs vieno žaidėjo papildymai, įskaitant intriguojantį Karaliaus Vašingtono tironijos epizodą."
     },
     "Assassin's Creed IV Black Flag": {
-      "description": "Assassin's Creed IV Black Flag istorija prasideda 1715 metais, kai Karibų jūroje negailestingi piratai įkūrė savo respubliką be jokių įstatymų ir ėmė valdyti tiek sausumą, tiek jūras. Šie nuožmūs nusikaltėliai paralyžiavo galingiausius laivynus, sustabdė tarptautinę prekybą ir grobė milžiniškus turtus. Jie kėlė rimtą grėsmę visos Europos galios struktūroms, įkvėpė milijonų vaizduotę ir paliko neišdildomą pėdsaką istorijoje."
+      "description": "1715 metų Karibai priklauso piratams, o jaunas kapitonas Edwardas Kenway'us trokšta turtų, šlovės ir laisvės. Vadovaudamas laivui Džekdovui jis medžioja lobius, puola priešo laivus ir susitinka su legendiniais piratais, kol jo nuotykiai įtraukia į seną konfliktą tarp žudikų ir templierių."
     },
     "Assassin's Creed Mirage": {
       "description": "Assassin's Creed Mirage - tai į sėlinimą orientuotas veiksmo ir nuotykių žaidimas, kurio veiksmas nukelia į egzotišką devintojo amžiaus Bagdadą. Žaidime didžiausias dėmesys skiriamas sklandžiam parkūrui, meistriškai infiltracijai į priešo teritorijas ir preciziškiems, tiksliniams nužudymams. Skirtingai nei pastarieji serijos žaidimai, ši dalis siūlo labiau koncentruotą, kompaktiškesnę ir klasikiniams serijos žaidimams artimesnę patirtį."
@@ -154,7 +154,7 @@
       "description": "Sveiki atvykę į Gyvąsias Žemes - paslaptingą, neatrastą salą, kurioje apstu tiek kvapą gniaužiančių nuotykių, tiek mirtinų pavojų. Žaidimo veiksmas vyksta išgalvotame pasaulyje, su kuriuo žaidėjai jau galėjo susipažinti Pillars of Eternity serijoje. Avowed - tai apdovanojimus pelniusios kūrėjų komandos sukurtas pirmojo asmens fantastinis veiksmo vaidmenų žaidimas, siūlantis gilią istoriją ir intensyvias kovas neatrastose žemėse."
     },
     "Balatro": {
-      "description": "Balatro - tai unikalus denio kūrimo išgyvenimo žaidimas, kuriame žaidėjai naudoja pokerio kombinacijas, siekdami surinkti kuo daugiau žetonų ir įveikti vis sunkėjančius priešų iššūkius. Žaidimas išsiskiria sudėtingomis kortų tobulinimo mechanikomis, galimybe įsigyti specialių Džokerių, iš esmės keičiančių rankos efektus, bei būtinybe atrasti galingas kortų sinergijas, kad galėtumėte žengti vis toliau."
+      "description": "Balatro paverčia pokerio kombinacijas gudriu kortų konstravimo galvosūkiu, kuriame svarbiausia ne sėkmė, o gebėjimas atrasti stiprias sąveikas. Juokdariai, taro ir planetų kortos keičia taisykles, todėl net nedidelis pasirinkimas gali sukurti netikėtai galingą kombinaciją ir nuvesti iki vis sudėtingesnių statymų."
     },
     "Baldur's Gate and Baldur's Gate II: Enhanced Editions": {
       "description": "Prievarta priversti palikti savo mylimus namus susiklosčius itin paslaptingoms aplinkybėms, jūs netikėtai atsiduriate pačiame galingo konflikto, gresiančio įtraukti visą Kardų Pakrantę į pražūtingą karą, sūkuryje. Netrukus pradedate suvokti, kad šiame chaose veikia ir kitos, kur kas tamsesnės bei grėsmingesnės jėgos, nei kada nors galėjote įsivaizduoti savo baisiausiuose košmaruose."
@@ -2222,6 +2222,51 @@
     },
     "Assassin's Creed Freedom Cry - Standalone": {
       "description": "Adewale kadaise buvo pavergtas, tačiau piratų išpuolis suteikė jam progą pabėgti ir pradėti naują gyvenimą laive Jackdaw. Tapęs patyrusiu jūrininku ir asasinų nariu, jis grįžta į Karibų jūrą, kur susiduria su vergų prekybos žiaurumu. Plauk per salas, burk įgulą, ieškok išlaisvinimo galimybių ir spręsk, kaip padėti žmonėms atgauti laisvę."
+    },
+    "BALL x PIT": {
+      "description": "Balbyloną prarijus milžiniškai duobei, į ją plūsta lobių medžiotojai, tikėdamiesi išgelbėti miesto turtus. Keliauk vis giliau, kovok su vis pavojingesniais padarais ir derink magiškus sviedinius į netikėtus derinius. Tarp ekspedicijų plėsk Naująjį Balbyloną, statyk pastatus, atrask naujus herojus ir pasiruošk kitam nusileidimui į požemio gelmes."
+    },
+    "DiRT Rally 2.0": {
+      "description": "Sėsk prie galingo ralio automobilio vairo ir įveik sudėtingus greičio ruožus Naujojoje Zelandijoje, Argentinoje, Ispanijoje, Lenkijoje, Australijoje bei Jungtinėse Valstijose. Keisk padangas pagal dangą, stebėk jų dėvėjimąsi ir pasitikėk šturmano nurodymais, nes viena klaida gali kainuoti visą etapą. Kurk komandą, tobulink techniką ir varžykis vieno žaidėjo čempionatuose arba internete."
+    },
+    "EA SPORTS™ College Football 25": {
+      "description": "Kurk savo futbolo istoriją universitetų aikštėse, kur svarbus ne tik talentas, bet ir komandos tradicijos, sirgalių energija bei kiekvienas sprendimas sezono metu. Režime Dynasty vadovauk programai, ieškok perspektyvių žaidėjų ir kurk trenerių štabą. Road to Glory leidžia pradėti nuo studento sportininko kasdienybės ir siekti Heismano apdovanojimo, derinant sportą, mokslus bei reputaciją."
+    },
+    "F1® 24": {
+      "description": "Išbandyk save oficialiame 2024 metų Formulės 1 čempionate ir rinkis, ar lenktyniausi kaip tikras dabartinis pilotas, ar kursi savo kelią į viršūnę. Atnaujintas Career režimas suteikia daugiau ilgalaikių tikslų, o dviejų žaidėjų karjera leidžia siekti čempiono titulo kartu arba varžytis tarpusavyje. Tikslesnis bolidų valdymas ir autentiškesnės trasos paverčia kiekvieną ratą nauju iššūkiu."
+    },
+    "F1® 25": {
+      "description": "Leiskis į 2025 metų Formulės 1 sezoną ir pasirink savo lenktyninę istoriją. Braking Point sugrąžina dramatišką Konnersport komandos kovą dėl titulo, o My Team 2.0 leidžia tapti komandos savininku, rinktis pilotus, valdyti personalą ir tobulinti bolidą. Gali siekti čempionato kaip realus pilotas arba sukurti savo lenktynininką ir kovoti dėl vietos tinklelyje."
+    },
+    "FAR CRY 3 BLOOD DRAGON": {
+      "description": "Metai 2007-ieji, pasaulis vis dar neatsigavo po branduolinio karo, o JAV siunčia kibernetinį karį Reksą Koltą ištirti paslaptingą salą. Ten laukia pašėlę mokslininkai, žudikai kiborgai ir lazeriais šaudantys kraujo drakonai. Tai spalvinga aštuntojo dešimtmečio veiksmo filmų parodija, kurioje derinami šaulio veiksmas, atviri plotai, futuristiniai ginklai ir sąmoningai perdėtas humoras."
+    },
+    "Far Cry 3 Blood Dragon Classic Edition": {
+      "description": "Sugrįžk į pašėlusį retro futuristinį pasaulį, kuriame seržantas Reksas Koltas turi sustabdyti slaptą eksperimentą atokioje saloje. Neoninės spalvos, analoginės sintezatorių melodijos, kiborgai ir milžiniški kraujo drakonai sukuria sąmoningai perdėtą veiksmo nuotykį. Classic Edition leidžia vėl patirti atskirą Far Cry 3 istoriją, kurioje svarbiausia greita kova ir šmaikšti mokslinės fantastikos parodija."
+    },
+    "MARVEL Cosmic Invasion": {
+      "description": "Annihilus paleidžia Anihiliacijos bangą, kuri grasina sunaikinti visą gyvybę galaktikoje. Į kovą stoja penkiolika Marvel herojų, tarp jų Žmogus Voras, Wolverine, Kapitonas Amerika ir Juodoji Pantera. Pasirink du veikėjus komandai, keisk juos mūšio metu ir kurk galingus sinchronizuotus smūgius. Keliauk nuo Niujorko iki Negatyviosios zonos spalvingame retro stiliaus muštynių nuotykyje."
+    },
+    "Riders Republic™": {
+      "description": "Atvirame sporto pasaulyje gali akimirksniu persėsti ant dviračio, slidžių, snieglentės arba perskristi kalnus su sparnų kostiumu. Tyrinėk didžiules žymių JAV nacionalinių parkų teritorijas, dalyvauk masinėse lenktynėse ir ieškok naujų iššūkių skirtingose disciplinose. Sukurk savo sportininko stilių, tobulink įrangą ir varžykis su draugais viename bendrame kalnų žaidimų lauke."
+    },
+    "Super Mega Baseball™ 4": {
+      "description": "Į aikštę sugrįžta spalvingas arkadinio beisbolo ir gilios sporto simuliacijos derinys. Kurk komandą iš daugiau nei dviejų šimtų legendinių žaidėjų, rinkis stadionus ir vadovauk klubui per sezoną. Nauji stadionai, patobulintas pristatymas ir išplėstas kelių platformų žaidimas suteikia daugiau būdų susitikti su draugais, o kiekviena ataka reikalauja tinkamo laiko ir tikslių sprendimų."
+    },
+    "SpongeBob SquarePants™: The Patrick Star Game": {
+      "description": "Bikini Bottom tampa Patriko smėlio dėže, kurioje gali išbandyti beveik bet kokią pašėlusią idėją. Skraidyk su skėčiu, ieškok lobio šiukšlyne, kelk chaosą ponios Puff pykčio kambaryje ir naudok aplinkos daiktus netikėtiems pokštams. Sutik Kempiniuką, Sandy, poną Krabą bei kitus draugus, vykdyk jų iššūkius arba tiesiog tyrinėk miestą savaip."
+    },
+    "Tom Clancy's Ghost Recon® Breakpoint": {
+      "description": "Auroa saloje tavo specialiųjų pajėgų būrys tampa taikiniu, kai priešiška grupuotė perima pažangių karinių technologijų kontrolę. Išlik atšiauriame atvirame pasaulyje, rink žvalgybos informaciją ir rinkis, ar veikti tyliai, ar pulti tiesiogiai. Gali keliauti vienas arba su draugais, pritaikyti klasę, ginklus ir taktiką pagal kiekvieną operaciją."
+    },
+    "Trackmania Turbo": {
+      "description": "Šiame arkadiniame lenktynių pasaulyje svarbiausia rasti tobulą trajektoriją ir pasiekti geriausią laiką. Įveik daugiau nei du šimtus trasų keturiose skirtingose aplinkose, nuo tropinių magnetinių kalnelių iki kanjonų ir stadionų. Kampanijoje atrakink naujus iššūkius, kurk savus maršrutus su Trackbuilder įrankiu arba varžykis su draugais vietiniame ir internetiniame režimuose."
+    },
+    "Tales of Kenzera™: ZAU": {
+      "description": "Po tėvo netekties jaunas šamanas Zau leidžiasi į kelionę, kurioje mėgina sudaryti sandorį su Mirties dievu ir susigrąžinti artimą žmogų iš anapusybės. Kelyje per Bantu mitais įkvėptas žemes jis pasitelkia Saulės ir Mėnulio kaukių galias, kovoja su neramiomis dvasiomis, įveikia platforminius iššūkius ir sprendžia aplinkos galvosūkius. Tai jautri istorija apie gedulą, drąsą ir viltį."
+    },
+    "Age of Empires Definitive Edition": {
+      "description": "Sugrįžta klasikinė realaus laiko strategija, kurioje nuo mažos gyvenvietės kuriama klestinti civilizacija. Rink išteklius, plėsk miestus, tyrinėk technologijas ir vadovauk kariuomenei istoriniuose žygiuose, o sukurtus scenarijus arba savo strateginius įgūdžius išbandyk daugelio žaidėjų kovose."
     }
   }
 }

@@ -22,8 +22,17 @@
     {
       "name": "Abiotic Factor",
       "year": 2025,
-      "main_story_hours": 55.0,
-      "main_story_hours_type": "community_average"
+      "main_story_hours": 54.5,
+      "main_story_hours_type": "community_average",
+      "main_plus_extras_hours": 75.5,
+      "completionist_hours": 93.5,
+      "main_story_hours_estimate_type": "hltb_indexed_average",
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average",
+      "playtime_estimate_type": "HowLongToBeat community estimates indexed by Lerna; completion range cross-checked with TrueAchievements",
+      "playtime_source_url": "https://lerna.gg/en/game/steam/427410",
+      "playtime_confidence": "medium",
+      "last_verified": "2026-12-25"
     },
     {
       "name": "Absolum",
@@ -112,11 +121,17 @@
     {
       "name": "ARC Raiders",
       "year": 2025,
-      "main_story_hours": 46.0,
+      "main_story_hours": 47,
       "main_story_hours_type": "community_average",
       "main_story_hours_estimate_type": "hltb_main_story_average",
-      "main_plus_extras_hours": 107.0,
-      "completionist_hours": 182.0
+      "main_plus_extras_hours": 106,
+      "completionist_hours": 182,
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average",
+      "playtime_estimate_type": "HowLongToBeat community average",
+      "playtime_source_url": "https://games.acclaimedmedia.org/game/arc-raiders/",
+      "playtime_confidence": "medium",
+      "last_verified": "2026-12-25"
     },
     {
       "name": "Ark: Survival Ascended",
@@ -139,8 +154,17 @@
     {
       "name": "As Dusk Falls",
       "year": 2022,
-      "main_story_hours": 6.7,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 6.5,
+      "main_story_hours_type": "community_average",
+      "main_plus_extras_hours": 8.5,
+      "completionist_hours": 13.5,
+      "main_story_hours_estimate_type": "howlongtobeat_average",
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average",
+      "playtime_estimate_type": "HowLongToBeat community averages",
+      "playtime_source_url": "https://www.gog.com/en/game/as_dusk_falls",
+      "playtime_confidence": "high",
+      "last_verified": "2026-12-25"
     },
     {
       "name": "Assassin's Creed Brotherhood",
@@ -172,8 +196,17 @@
     {
       "name": "Assassin's Creed IV Black Flag",
       "year": 2013,
-      "main_story_hours": 23.0,
-      "main_story_hours_type": "main_story"
+      "main_story_hours": 23.5,
+      "main_story_hours_type": "community_average",
+      "main_plus_extras_hours": 41,
+      "completionist_hours": 62,
+      "main_story_hours_estimate_type": "howlongtobeat_average",
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average",
+      "playtime_estimate_type": "HowLongToBeat community averages",
+      "playtime_source_url": "https://platprices.com/game/3613-assassins-creed-iv-black-flag?lang=en",
+      "playtime_confidence": "medium",
+      "last_verified": "2026-12-25"
     },
     {
       "name": "Assassin's Creed Mirage",
@@ -244,14 +277,32 @@
     {
       "name": "A Way Out",
       "year": 2018,
-      "main_story_hours": 6.0,
-      "main_story_hours_type": "community_average"
+      "main_story_hours": 6,
+      "main_story_hours_type": "community_average",
+      "main_plus_extras_hours": 6.5,
+      "completionist_hours": 7.5,
+      "main_story_hours_estimate_type": "howlongtobeat_average",
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average",
+      "playtime_estimate_type": "HowLongToBeat community averages",
+      "playtime_source_url": "https://www.dekudeals.com/items/a-way-out",
+      "playtime_confidence": "high",
+      "last_verified": "2026-12-25"
     },
     {
       "name": "Balatro",
       "year": 2024,
-      "main_story_hours": 8.0,
-      "main_story_hours_type": "community_average"
+      "main_story_hours": 7.5,
+      "main_story_hours_type": "community_average",
+      "main_plus_extras_hours": 46.5,
+      "completionist_hours": 250,
+      "main_story_hours_estimate_type": "howlongtobeat_average",
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average",
+      "playtime_estimate_type": "HowLongToBeat community averages",
+      "playtime_source_url": "https://www.dekudeals.com/items/balatro",
+      "playtime_confidence": "medium",
+      "last_verified": "2026-12-25"
     },
     {
       "name": "Baldur's Gate and Baldur's Gate II: Enhanced Editions",
@@ -768,11 +819,17 @@
     {
       "name": "Dirt Rally 2.0",
       "year": 2019,
-      "main_story_hours": 13.0,
+      "main_story_hours": 13,
       "main_story_hours_type": "community_average",
       "main_story_hours_estimate_type": "hltb_main_story_average",
-      "main_plus_extras_hours": 46.0,
-      "completionist_hours": 132.0
+      "main_plus_extras_hours": 46.5,
+      "completionist_hours": 132.5,
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average",
+      "playtime_estimate_type": "HowLongToBeat community average",
+      "playtime_source_url": "https://www.dekudeals.com/items/dirt-rally-20",
+      "playtime_confidence": "medium",
+      "last_verified": "2026-12-25"
     },
     {
       "name": "Disco Elysium: The Final Cut",
@@ -900,9 +957,17 @@
     {
       "name": "EA Sports College Football 25",
       "year": 2024,
-      "main_story_hours": 11.0,
+      "main_story_hours": 11,
       "main_story_hours_type": "community_average",
-      "main_story_hours_estimate_type": "hltb_main_story_average"
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours": 60.5,
+      "completionist_hours": 75.5,
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average",
+      "playtime_estimate_type": "HowLongToBeat community average",
+      "playtime_source_url": "https://www.dekudeals.com/items/ea-sports-college-football-25",
+      "playtime_confidence": "medium",
+      "last_verified": "2026-12-25"
     },
     {
       "name": "EA Sports PGA Tour",
@@ -944,16 +1009,32 @@
     {
       "name": "F1 24",
       "year": 2024,
-      "main_story_hours": 26.0,
+      "main_story_hours": 26,
       "main_story_hours_type": "community_average",
-      "main_story_hours_estimate_type": "hltb_main_story_average"
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours": 37.5,
+      "completionist_hours": 59,
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average",
+      "playtime_estimate_type": "HowLongToBeat community average",
+      "playtime_source_url": "https://www.dekudeals.com/items/f1-24",
+      "playtime_confidence": "medium",
+      "last_verified": "2026-12-25"
     },
     {
       "name": "F1 25",
       "year": 2025,
-      "main_story_hours": 9.1,
+      "main_story_hours": 9,
       "main_story_hours_type": "community_average",
-      "main_story_hours_estimate_type": "hltb_main_story_average"
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours": 36,
+      "completionist_hours": 131.5,
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average",
+      "playtime_estimate_type": "HowLongToBeat community average",
+      "playtime_source_url": "https://www.dekudeals.com/items/f1-25",
+      "playtime_confidence": "medium",
+      "last_verified": "2026-12-25"
     },
     {
       "name": "Fable Anniversary",
@@ -1635,11 +1716,17 @@
     {
       "name": "Monster Train 2",
       "year": 2025,
-      "main_story_hours": 5.7,
+      "main_story_hours": 5.5,
       "main_story_hours_type": "community_average",
       "main_story_hours_estimate_type": "hltb_main_story_average",
-      "main_plus_extras_hours": 37.0,
-      "completionist_hours": 134.0
+      "main_plus_extras_hours": 37.5,
+      "completionist_hours": 134,
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average",
+      "playtime_estimate_type": "HowLongToBeat community average",
+      "playtime_source_url": "https://www.dekudeals.com/items/monster-train-2",
+      "playtime_confidence": "medium",
+      "last_verified": "2026-12-25"
     },
     {
       "name": "Moonlighter",
@@ -1735,9 +1822,15 @@
     {
       "name": "PBA Pro Bowling 2026",
       "year": 2025,
-      "main_story_hours": 9.9,
+      "main_story_hours": 5,
       "main_story_hours_type": "community_average",
-      "main_story_hours_estimate_type": "hltb_main_story_average"
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours": 10,
+      "main_plus_extras_hours_type": "community_average",
+      "playtime_estimate_type": "HowLongToBeat community average",
+      "playtime_source_url": "https://www.dekudeals.com/items/pba-pro-bowling-2026",
+      "playtime_confidence": "medium",
+      "last_verified": "2026-12-25"
     },
     {
       "name": "Peggle",
@@ -1952,9 +2045,17 @@
     {
       "name": "Riders Republic",
       "year": 2021,
-      "main_story_hours": 15.0,
+      "main_story_hours": 15.5,
       "main_story_hours_type": "community_average",
-      "main_story_hours_estimate_type": "hltb_main_story_average"
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours": 29,
+      "completionist_hours": 97.5,
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average",
+      "playtime_estimate_type": "HowLongToBeat community average",
+      "playtime_source_url": "https://www.dekudeals.com/items/riders-republic",
+      "playtime_confidence": "medium",
+      "last_verified": "2026-12-25"
     },
     {
       "name": "Roboquest",
@@ -2058,9 +2159,17 @@
     {
       "name": "SSX",
       "year": 2012,
-      "main_story_hours": 8.0,
+      "main_story_hours": 8,
       "main_story_hours_type": "community_average",
-      "main_story_hours_estimate_type": "hltb_main_story_average"
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours": 14.5,
+      "completionist_hours": 35.5,
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average",
+      "playtime_estimate_type": "HowLongToBeat community average",
+      "playtime_source_url": "https://www.dekudeals.com/items/ssx",
+      "playtime_confidence": "medium",
+      "last_verified": "2026-12-25"
     },
     {
       "name": "Stacking",
@@ -2149,16 +2258,28 @@
     {
       "name": "Super Mega Baseball 3",
       "year": 2020,
-      "main_story_hours": 18.0,
+      "main_story_hours": 18,
       "main_story_hours_type": "community_average",
-      "main_story_hours_estimate_type": "hltb_main_story_average"
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours": 32,
+      "main_plus_extras_hours_type": "community_average",
+      "playtime_estimate_type": "HowLongToBeat community average",
+      "playtime_source_url": "https://www.dekudeals.com/items/super-mega-baseball-3",
+      "playtime_confidence": "medium",
+      "last_verified": "2026-12-25"
     },
     {
       "name": "Super Mega Baseball 4",
       "year": 2023,
-      "main_story_hours": 12.0,
+      "main_story_hours": 12,
       "main_story_hours_type": "community_average",
-      "main_story_hours_estimate_type": "hltb_main_story_average"
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours": 18.5,
+      "main_plus_extras_hours_type": "community_average",
+      "playtime_estimate_type": "HowLongToBeat community average",
+      "playtime_source_url": "https://www.dekudeals.com/items/super-mega-baseball-4-standard-edition",
+      "playtime_confidence": "medium",
+      "last_verified": "2026-12-25"
     },
     {
       "name": "Tell Me Why",
@@ -2513,11 +2634,17 @@
     {
       "name": "Warhammer: Vermintide 2",
       "year": 2018,
-      "main_story_hours": 11.0,
+      "main_story_hours": 10.8,
       "main_story_hours_type": "community_average",
       "main_story_hours_estimate_type": "hltb_main_story_average",
-      "main_plus_extras_hours": 28.0,
-      "completionist_hours": 123.0
+      "main_plus_extras_hours": 28.8,
+      "completionist_hours": 124.4,
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average",
+      "playtime_estimate_type": "HowLongToBeat community average",
+      "playtime_source_url": "https://gamingpickz.com/games/warhammer-vermintide-2/",
+      "playtime_confidence": "medium",
+      "last_verified": "2026-12-25"
     },
     {
       "name": "Wartales",
@@ -2663,10 +2790,14 @@
       "main_story_hours": 19.5,
       "main_plus_extras_hours": 25,
       "completionist_hours": 36.5,
-      "main_story_hours_type": "main_story",
+      "main_story_hours_type": "community_average",
       "main_story_hours_estimate_type": "hltb_main_story_average",
       "main_plus_extras_hours_type": "community_average",
-      "completionist_hours_type": "community_average"
+      "completionist_hours_type": "community_average",
+      "playtime_estimate_type": "HowLongToBeat community average",
+      "playtime_source_url": "https://www.dekudeals.com/items/ball-x-pit",
+      "playtime_confidence": "medium",
+      "last_verified": "2026-12-25"
     },
     {
       "name": "John Carpenter's Toxic Commando",
@@ -2708,29 +2839,47 @@
     {
       "name": "Peggle 2",
       "year": 2013,
-      "main_story_hours": 5.0,
-      "main_plus_extras_hours": 12.0,
-      "completionist_hours": 38.0,
+      "main_story_hours": 5,
+      "main_plus_extras_hours": 12,
+      "completionist_hours": 38,
       "main_story_hours_type": "community_average",
-      "main_story_hours_estimate_type": "hltb_main_story_average"
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average",
+      "playtime_estimate_type": "HowLongToBeat community average",
+      "playtime_source_url": "https://www.dekudeals.com/items/peggle-2",
+      "playtime_confidence": "medium",
+      "last_verified": "2026-12-25"
     },
     {
       "name": "Trackmania Turbo",
       "year": 2016,
-      "main_story_hours": 14.0,
-      "main_plus_extras_hours": 35.0,
-      "completionist_hours": 130.0,
+      "main_story_hours": 14,
+      "main_plus_extras_hours": 35,
+      "completionist_hours": 130,
       "main_story_hours_type": "community_average",
-      "main_story_hours_estimate_type": "hltb_main_story_average"
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average",
+      "playtime_estimate_type": "HowLongToBeat community average",
+      "playtime_source_url": "https://www.dekudeals.com/items/trackmania-turbo",
+      "playtime_confidence": "medium",
+      "last_verified": "2026-12-25"
     },
     {
       "name": "SpongeBob SquarePants: The Patrick Star Game",
       "year": 2024,
       "main_story_hours": 3.5,
-      "main_plus_extras_hours": 5.0,
-      "completionist_hours": 8.0,
+      "main_plus_extras_hours": 5,
+      "completionist_hours": 8,
       "main_story_hours_type": "community_average",
-      "main_story_hours_estimate_type": "hltb_main_story_average"
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average",
+      "playtime_estimate_type": "HowLongToBeat community average",
+      "playtime_source_url": "https://www.dekudeals.com/items/spongebob-squarepants-the-patrick-star-game",
+      "playtime_confidence": "medium",
+      "last_verified": "2026-12-25"
     },
     {
       "name": "Medieval Dynasty",
@@ -2769,24 +2918,32 @@
     {
       "name": "Minecraft Dungeons II",
       "year": 2026,
-      "main_story_hours": 9.0,
-      "main_story_hours_type": "main_story",
+      "main_story_hours": 9,
+      "main_story_hours_type": "community_average",
       "main_story_hours_estimate_type": "hltb_main_story_average",
-      "main_plus_extras_hours": 13.0,
+      "main_plus_extras_hours": 13,
       "main_plus_extras_hours_type": "community_average",
       "completionist_hours": 21.5,
-      "completionist_hours_type": "community_average"
+      "completionist_hours_type": "community_average",
+      "playtime_estimate_type": "HowLongToBeat community average",
+      "playtime_source_url": "https://www.dekudeals.com/items/minecraft-dungeons-ii",
+      "playtime_confidence": "medium",
+      "last_verified": "2026-12-25"
     },
     {
       "name": "Marvel Cosmic Invasion",
       "year": 2025,
       "main_story_hours": 3.5,
-      "main_story_hours_type": "main_story",
+      "main_story_hours_type": "community_average",
       "main_story_hours_estimate_type": "hltb_main_story_average",
       "main_plus_extras_hours": 5.5,
       "main_plus_extras_hours_type": "community_average",
       "completionist_hours": 11.5,
-      "completionist_hours_type": "community_average"
+      "completionist_hours_type": "community_average",
+      "playtime_estimate_type": "HowLongToBeat community average",
+      "playtime_source_url": "https://www.dekudeals.com/items/marvel-cosmic-invasion",
+      "playtime_confidence": "medium",
+      "last_verified": "2026-12-25"
     },
     {
       "name": "Planet of Lana II: Children of the Leaf",
@@ -2802,13 +2959,17 @@
     {
       "name": "Well Dweller",
       "year": 2026,
-      "main_story_hours": 9.0,
-      "main_story_hours_type": "main_story",
+      "main_story_hours": 9,
+      "main_story_hours_type": "community_average",
       "main_story_hours_estimate_type": "hltb_main_story_average",
       "main_plus_extras_hours": 10.5,
       "main_plus_extras_hours_type": "community_average",
-      "completionist_hours": 12.0,
-      "completionist_hours_type": "community_average"
+      "completionist_hours": 12,
+      "completionist_hours_type": "community_average",
+      "playtime_estimate_type": "HowLongToBeat community average",
+      "playtime_source_url": "https://www.gog.com/en/game/well_dweller",
+      "playtime_confidence": "medium",
+      "last_verified": "2026-12-25"
     },
     {
       "name": "Ascend to Zero",
@@ -2850,54 +3011,74 @@
       "name": "The Settlers: New Allies",
       "year": 2023,
       "main_story_hours": 37.5,
-      "main_story_hours_type": "main_story",
+      "main_story_hours_type": "community_average",
       "main_story_hours_estimate_type": "hltb_main_story_average",
-      "main_plus_extras_hours": 38.0,
-      "main_plus_extras_hours_type": "community_average"
+      "main_plus_extras_hours": 38,
+      "main_plus_extras_hours_type": "community_average",
+      "playtime_estimate_type": "HowLongToBeat community average",
+      "playtime_source_url": "https://www.dekudeals.com/items/the-settlers-new-allies",
+      "playtime_confidence": "medium",
+      "last_verified": "2026-12-25"
     },
     {
       "name": "Far Cry 3: Blood Dragon - Classic Edition",
       "year": 2021,
       "main_story_hours": 4.5,
-      "main_story_hours_type": "main_story",
+      "main_story_hours_type": "community_average",
       "main_story_hours_estimate_type": "hltb_main_story_average",
-      "main_plus_extras_hours": 7.0,
+      "main_plus_extras_hours": 7,
       "main_plus_extras_hours_type": "community_average",
       "completionist_hours": 8.5,
-      "completionist_hours_type": "community_average"
+      "completionist_hours_type": "community_average",
+      "playtime_estimate_type": "HowLongToBeat community average",
+      "playtime_source_url": "https://www.dekudeals.com/items/far-cry-3-blood-dragon",
+      "playtime_confidence": "medium",
+      "last_verified": "2026-12-25"
     },
     {
       "name": "Tom Clancy's Ghost Recon: Breakpoint",
       "year": 2019,
       "main_story_hours": 23.5,
-      "main_story_hours_type": "main_story",
+      "main_story_hours_type": "community_average",
       "main_story_hours_estimate_type": "hltb_main_story_average",
-      "main_plus_extras_hours": 55.0,
+      "main_plus_extras_hours": 55,
       "main_plus_extras_hours_type": "community_average",
-      "completionist_hours": 99.0,
-      "completionist_hours_type": "community_average"
+      "completionist_hours": 99.5,
+      "completionist_hours_type": "community_average",
+      "playtime_estimate_type": "HowLongToBeat community average",
+      "playtime_source_url": "https://platprices.com/game/3675-tom-clancys-ghost-recon-breakpoint",
+      "playtime_confidence": "medium",
+      "last_verified": "2026-12-25"
     },
     {
       "name": "Watch Dogs: Legion",
       "year": 2020,
-      "main_story_hours": 18.0,
-      "main_story_hours_type": "main_story",
+      "main_story_hours": 18,
+      "main_story_hours_type": "community_average",
       "main_story_hours_estimate_type": "hltb_main_story_average",
-      "main_plus_extras_hours": 33.0,
+      "main_plus_extras_hours": 33,
       "main_plus_extras_hours_type": "community_average",
       "completionist_hours": 50.5,
-      "completionist_hours_type": "community_average"
+      "completionist_hours_type": "community_average",
+      "playtime_estimate_type": "HowLongToBeat community average",
+      "playtime_source_url": "https://platprices.com/game/68159-watch-dogs-legion",
+      "playtime_confidence": "medium",
+      "last_verified": "2026-12-25"
     },
     {
       "name": "Tales of Kenzera: Zau",
       "year": 2024,
       "main_story_hours": 7.5,
-      "main_story_hours_type": "main_story",
+      "main_story_hours_type": "community_average",
       "main_story_hours_estimate_type": "hltb_main_story_average",
-      "main_plus_extras_hours": 10.0,
+      "main_plus_extras_hours": 10,
       "main_plus_extras_hours_type": "community_average",
       "completionist_hours": 10.5,
-      "completionist_hours_type": "community_average"
+      "completionist_hours_type": "community_average",
+      "playtime_estimate_type": "HowLongToBeat community average",
+      "playtime_source_url": "https://www.dekudeals.com/items/tales-of-kenzera-zau?platform=all",
+      "playtime_confidence": "medium",
+      "last_verified": "2026-12-25"
     },
     {
       "name": "Call of Duty: Black Ops 7",
@@ -2909,42 +3090,62 @@
     {
       "name": "Death Howl",
       "year": 2025,
-      "main_story_hours": 27.0,
-      "main_story_hours_type": "main_story",
-      "main_story_hours_estimate_type": "hltb_main_story_average"
+      "main_story_hours": 27,
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours": 32.5,
+      "completionist_hours": 36,
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average",
+      "playtime_estimate_type": "HowLongToBeat community average",
+      "playtime_source_url": "https://www.gog.com/en/game/death_howl",
+      "playtime_confidence": "medium",
+      "last_verified": "2026-12-25"
     },
     {
       "name": "BioShock: Legacy Edition",
       "year": 2016,
-      "main_story_hours": 12.0,
-      "main_story_hours_type": "main_story",
+      "main_story_hours": 12,
+      "main_story_hours_type": "community_average",
       "main_story_hours_estimate_type": "hltb_main_story_average",
       "main_plus_extras_hours": 15.5,
       "main_plus_extras_hours_type": "community_average",
       "completionist_hours": 23.5,
-      "completionist_hours_type": "community_average"
+      "completionist_hours_type": "community_average",
+      "playtime_estimate_type": "HowLongToBeat community average",
+      "playtime_source_url": "https://www.dekudeals.com/items/bioshock-remastered",
+      "playtime_confidence": "medium",
+      "last_verified": "2026-12-25"
     },
     {
       "name": "BioShock 2: Legacy Edition",
       "year": 2016,
       "main_story_hours": 10.5,
-      "main_story_hours_type": "main_story",
+      "main_story_hours_type": "community_average",
       "main_story_hours_estimate_type": "hltb_main_story_average",
-      "main_plus_extras_hours": 14.0,
+      "main_plus_extras_hours": 14.5,
       "main_plus_extras_hours_type": "community_average",
-      "completionist_hours": 23.5,
-      "completionist_hours_type": "community_average"
+      "completionist_hours": 24,
+      "completionist_hours_type": "community_average",
+      "playtime_estimate_type": "HowLongToBeat community average",
+      "playtime_source_url": "https://www.dekudeals.com/items/bioshock-2-remastered",
+      "playtime_confidence": "medium",
+      "last_verified": "2026-12-25"
     },
     {
       "name": "BioShock Infinite: Legacy Edition",
       "year": 2016,
       "main_story_hours": 11.5,
-      "main_story_hours_type": "main_story",
+      "main_story_hours_type": "community_average",
       "main_story_hours_estimate_type": "hltb_main_story_average",
-      "main_plus_extras_hours": 16.0,
+      "main_plus_extras_hours": 16,
       "main_plus_extras_hours_type": "community_average",
       "completionist_hours": 28.5,
-      "completionist_hours_type": "community_average"
+      "completionist_hours_type": "community_average",
+      "playtime_estimate_type": "HowLongToBeat community average",
+      "playtime_source_url": "https://www.gog.com/en/game/bioshock_infinite",
+      "playtime_confidence": "medium",
+      "last_verified": "2026-12-25"
     },
     {
       "name": "Doki Doki Literature Club Plus!",
@@ -3014,12 +3215,16 @@
     {
       "name": "Far Cry 3 Blood Dragon",
       "main_story_hours": 4.5,
-      "main_story_hours_type": "main_story",
+      "main_story_hours_type": "community_average",
       "main_story_hours_estimate_type": "hltb_main_story_average",
-      "main_plus_extras_hours": 7.0,
+      "main_plus_extras_hours": 7,
       "main_plus_extras_hours_type": "community_average",
       "completionist_hours": 8.5,
-      "completionist_hours_type": "community_average"
+      "completionist_hours_type": "community_average",
+      "playtime_estimate_type": "HowLongToBeat community average",
+      "playtime_source_url": "https://www.dekudeals.com/items/far-cry-3-blood-dragon",
+      "playtime_confidence": "medium",
+      "last_verified": "2026-12-25"
     },
     {
       "name": "DOOM Eternal: The Ancient Gods - Part One",
@@ -3411,6 +3616,51 @@
       "completionist_hours_type": "community_average",
       "playtime_estimate_type": "HowLongToBeat community average",
       "playtime_source_url": "https://www.dekudeals.com/items/assassins-creed-freedom-cry?platform=all",
+      "playtime_confidence": "medium",
+      "last_verified": "2026-12-25"
+    },
+    {
+      "name": "Absolum",
+      "year": 2026,
+      "main_story_hours": 9.5,
+      "main_plus_extras_hours": 15.5,
+      "completionist_hours": 27,
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "howlongtobeat_average",
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average",
+      "playtime_estimate_type": "HowLongToBeat community averages",
+      "playtime_source_url": "https://www.dekudeals.com/items/absolum",
+      "playtime_confidence": "medium",
+      "last_verified": "2026-12-25"
+    },
+    {
+      "name": "Assassin's Creed Brotherhood",
+      "year": 2011,
+      "main_story_hours": 15,
+      "main_plus_extras_hours": 26,
+      "completionist_hours": 42,
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "howlongtobeat_average",
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average",
+      "playtime_estimate_type": "HowLongToBeat community averages",
+      "playtime_source_url": "https://keys.gg/games/assassins-creed-brotherhood",
+      "playtime_confidence": "medium",
+      "last_verified": "2026-12-25"
+    },
+    {
+      "name": "Age of Empires Definitive Edition",
+      "year": 2019,
+      "main_story_hours": 32.5,
+      "main_plus_extras_hours": 54,
+      "completionist_hours": 76.5,
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "howlongtobeat_average",
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average",
+      "playtime_estimate_type": "HowLongToBeat community averages",
+      "playtime_source_url": "https://www.dekudeals.com/items/age-of-empires-definitive-edition",
       "playtime_confidence": "medium",
       "last_verified": "2026-12-25"
     }

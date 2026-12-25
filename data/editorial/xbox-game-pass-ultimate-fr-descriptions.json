@@ -1,7 +1,7 @@
 {
   "locale": "fr-FR",
   "updated_at": "2026-12-25T00:00:00+00:00",
-  "description_count": 744,
+  "description_count": 758,
   "games": {
     "1000xResist": {
       "description": "Dans cette aventure de science-fiction narrative, l’humanité a presque disparu après l’arrivée d’envahisseurs extraterrestres et d’une maladie dévastatrice. Mille ans plus tard, explorez les souvenirs de différentes personnes et découvrez les secrets qui entourent la MÈRE-DE-TOUTES. Une histoire ambitieuse sur la mémoire, l’identité et les traumatismes."
@@ -16,13 +16,13 @@
       "description": "Prenez une pelle et creusez dans votre jardin pour découvrir ce qui se cache sous la surface. Vendez vos trouvailles, améliorez votre équipement et descendez toujours plus profondément. Cette expérience indépendante mise sur une boucle de jeu simple, relaxante et étonnamment addictive."
     },
     "A Way Out": {
-      "description": "Incarnez Leo et Vincent, deux détenus qui doivent unir leurs forces pour s’évader de prison. Cette aventure exclusivement coopérative se joue à deux, en écran partagé ou en ligne, et alterne infiltration, action et moments narratifs. La confiance entre les deux fugitifs sera mise à rude épreuve."
+      "description": "Leo et Vincent n'ont presque rien en commun, sinon leur désir de retrouver la liberté. Cette aventure pensée exclusivement pour deux joueurs mêle évasion, énigmes et situations variées, où la coopération et la confiance deviennent aussi importantes que les réflexes."
     },
     "Abiotic Factor": {
-      "description": "Survivez dans un centre de recherche souterrain frappé par une catastrophe scientifique. Explorez des laboratoires gigantesques, fabriquez des outils, construisez un abri et affrontez des phénomènes paranormaux avec vos amis. Ce jeu de survie coopératif mêle artisanat, exploration et humour de science-fiction."
+      "description": "Dans le complexe scientifique de GATE, la curiosité devient une lutte pour survivre lorsque les systèmes de confinement cèdent et que des anomalies envahissent les laboratoires souterrains. Récupérez des ressources, fabriquez votre équipement, aménagez un refuge et unissez-vous aux autres chercheurs pour trouver une issue."
     },
     "Absolum": {
-      "description": "Plongez dans un univers de fantasy sombre avec ce jeu d’action roguelite inspiré des beat’em up classiques. Choisissez votre héros, maîtrisez des styles de combat distincts et affrontez les forces qui oppriment le royaume. Chaque tentative vous permet de découvrir de nouvelles possibilités et de renforcer votre combattant."
+      "description": "Une catastrophe magique a ravagé Talamh et permis au roi-soleil Azra d'asservir celles et ceux qui maîtrisent la magie. Quatre rebelles prennent les armes contre son régime. Leurs styles de combat complémentaires donnent du relief à un beat'em up nerveux, enrichi de pouvoirs, de chemins ramifiés et de parties toujours renouvelées."
     },
     "Abyssus": {
       "description": "Explorez les profondeurs d’un monde englouti dans ce jeu de tir coopératif au rythme intense. Équipez des armes alimentées par une mystérieuse technologie aquatique, adaptez vos améliorations et combattez des créatures hostiles. La coopération et la maîtrise de votre arsenal seront indispensables pour progresser."
@@ -82,13 +82,13 @@
       "description": "Explorez un vaste réseau de cavernes dans ce jeu de rôle fantastique à la première personne. Dans un monde privé de soleil, différentes communautés tentent de survivre tandis qu’une menace grandit dans les profondeurs. Résolvez des énigmes, fabriquez des objets et utilisez un système de magie fondé sur des gestes runiques."
     },
     "As Dusk Falls": {
-      "description": "Suivez le destin de deux familles sur plusieurs décennies dans ce drame interactif. Vos décisions influencent les relations, les conflits et le sort des personnages, avec des conséquences qui peuvent transformer toute l’histoire. Jouez seul ou partagez les choix avec vos proches pour découvrir différentes trajectoires narratives."
+      "description": "En 1998, un braquage qui tourne mal dans une petite ville d'Arizona fait basculer le destin de deux familles pour les trente années suivantes. Ce drame interactif donne du poids à chaque décision, transforme les relations et dévoile des trajectoires très différentes selon les choix du joueur."
     },
     "Ascend to Zero": {
       "description": "Ascend to ZERO est un roguelike d'action construit autour d'un pouvoir qui permet d'arrêter le temps. Figez le déroulement du combat, créez une ouverture face aux menaces et poursuivez votre ascension. Chaque affrontement demande de choisir le bon moment pour utiliser cette capacité et reprendre l'avantage sur le champ de bataille. Cette expérience solo de Flyway Games et KRAFTON place le contrôle du temps au cœur de son action."
     },
     "Assassin's Creed Brotherhood": {
-      "description": "Retrouvez Ezio Auditore à Rome, où il doit affaiblir l’ordre des Templiers et reconstruire la Confrérie des Assassins. Explorez une vaste ville, recrutez des alliés et lancez-les dans des missions à travers l’Italie. Infiltration, parkour et combats se mêlent dans cette aventure historique."
+      "description": "Ezio se rend à Rome, une ville où les Templiers ont infiltré les centres du pouvoir. Pour les déloger, les talents d'un maître assassin ne suffisent pas. Il doit reconstruire sa confrérie, rallier des alliés et libérer les quartiers de la capitale un à un."
     },
     "Assassin's Creed Chronicles: China": {
       "description": "Incarnez Shao Jun dans une aventure en défilement latéral située dans la Chine du XVIe siècle. Infiltrez des forteresses, évitez les patrouilles et utilisez votre entraînement d’assassin pour éliminer vos cibles. Le jeu privilégie la discrétion, la précision et l’observation des environnements."
@@ -106,7 +106,7 @@
       "description": "Plongez dans la Révolution américaine aux côtés de Connor, un Assassin engagé dans un conflit qui dépasse les frontières des colonies. Explorez villes et territoires sauvages, participez à des batailles historiques et traquez vos ennemis. Cette version remastérisée améliore la présentation et rassemble du contenu additionnel."
     },
     "Assassin's Creed IV Black Flag": {
-      "description": "Devenez Edward Kenway, un pirate pris dans le conflit entre Assassins et Templiers au XVIIIe siècle. Naviguez dans les Caraïbes, abordez des navires, explorez des îles et améliorez votre bâtiment. Entre batailles navales, chasse au trésor et aventures de piraterie, la liberté est au cœur du voyage."
+      "description": "Dans les Caraïbes de 1715, les pirates font la loi et le jeune capitaine Edward Kenway compte bien profiter de cette époque tumultueuse. À la barre du Jackdaw, il chasse les trésors, attaque les navires ennemis et croise des figures légendaires de la piraterie, avant de se retrouver mêlé à la lutte séculaire entre Assassins et Templiers."
     },
     "Assassin's Creed Mirage": {
       "description": "Incarnez Basim dans les rues animées de Bagdad au IXe siècle. Utilisez la discrétion, le parkour et des outils d’assassin pour déjouer une conspiration et traquer vos cibles. Mirage revient aux fondamentaux de la série avec une expérience centrée sur l’infiltration et l’observation."
@@ -151,7 +151,7 @@
       "description": "Explorez les Terres vivantes, une région mystérieuse où une étrange peste menace les habitants. En tant qu’émissaire, enquêtez sur cette menace, rencontrez des factions et choisissez votre manière de résoudre les conflits. Ce jeu de rôle à la première personne vous permet de combiner magie, armes et décisions qui influencent votre aventure."
     },
     "Balatro": {
-      "description": "Balatro revisite le poker avec les mécaniques d’un roguelike de construction de deck. Associez des mains, découvrez des jokers aux effets parfois surprenants et créez des combinaisons capables de faire exploser votre score. Chaque partie vous pousse à adapter votre stratégie, à gérer vos ressources et à tirer parti de synergies inattendues."
+      "description": "Balatro transforme les mains de poker en un jeu de construction de paquet où la victoire dépend surtout des synergies que vous savez créer. Jokers, cartes de Tarot et cartes Planète bouleversent votre stratégie, et un choix bien placé peut métamorphoser une partie ordinaire en une combinaison spectaculaire."
     },
     "Baldur's Gate and Baldur's Gate II: Enhanced Editions": {
       "description": "Plongez dans deux grands jeux de rôle inspirés de l’univers de Donjons et Dragons. Formez un groupe d’aventuriers, explorez les Royaumes oubliés, affrontez des créatures redoutables et prenez des décisions qui façonnent votre histoire. Ces éditions améliorées réunissent des aventures riches en quêtes et en personnages."
@@ -2152,7 +2152,7 @@
       "description": "Incarnez P et traversez les ruines monumentales d’un monde brutaliste postapocalyptique. Courez sur les murs, grimpez, glissez et enchaînez les acrobaties pour franchir des structures immenses et éviter leurs pièges. Une tronçonneuse vous sert autant à combattre qu’à ouvrir votre chemin, tandis que des machines gigantesques vous attendent au fil de l’exploration. MOTORSLICE associe parkour nerveux, combats fluides et décors démesurés."
     },
     "FAR CRY 3 BLOOD DRAGON": {
-      "description": "Bienvenue dans une vision déjantée de 2007 imaginée avec les codes de la science-fiction des années 1980. Vous incarnez le sergent Rex Power Colt, un cybercommando envoyé sur une île mystérieuse après une guerre nucléaire. Affrontez des soldats augmentés, des scientifiques mutants, des requins métalliques et de terrifiants Blood Dragons dans un monde ouvert saturé de néons. Armes futuristes, explosions et humour rétro composent cette aventure indépendante à l’univers volontairement excessif."
+      "description": "Nous sommes en 2007, le monde se remet encore d'une guerre nucléaire et les États-Unis envoient le commando cybernétique Rex Colt enquêter sur une île mystérieuse. Il y découvre des scientifiques rebelles, des cyborgs meurtriers et des dragons sanguinaires capables de tirer des lasers. Ce jeu de tir néon détourne les excès du cinéma d'action des années 80 avec des combats ouverts, des armes futuristes et un humour volontairement démesuré."
     },
     "Far Cry 3 Blood Dragon": {
       "description": "Bienvenue dans une vision déjantée de 2007 imaginée avec les codes de la science-fiction des années 1980. Vous incarnez le sergent Rex Power Colt, un cybercommando envoyé sur une île mystérieuse après une guerre nucléaire. Affrontez des soldats augmentés, des scientifiques mutants, des requins métalliques et de terrifiants Blood Dragons dans un monde ouvert saturé de néons. Armes futuristes, explosions et humour rétro composent cette aventure indépendante à l’univers volontairement excessif."
@@ -2234,6 +2234,48 @@
     },
     "Assassin's Creed Freedom Cry - Standalone": {
       "description": "Né en esclavage, Adewale profite d'un raid de pirates pour s'échapper à bord du Jackdaw. Il devient ensuite un marin aguerri et un Assassin, puis retourne dans les Caraïbes pour affronter le commerce brutal qui a marqué son passé. Naviguez entre les îles, rassemblez des alliés et cherchez comment aider les personnes réduites en esclavage à retrouver leur liberté."
+    },
+    "BALL x PIT": {
+      "description": "Après qu'un gouffre immense a englouti Ballbylon, les chasseurs de trésors affluent pour retrouver les richesses perdues de la cité. Descendez dans des régions toujours plus dangereuses, affrontez des créatures étranges et combinez des projectiles magiques pour créer des attaques inattendues. Entre deux expéditions, reconstruisez New Ballbylon, développez ses bâtiments et recrutez de nouveaux héros."
+    },
+    "DiRT Rally 2.0": {
+      "description": "Prenez le volant de voitures de rallye puissantes et affrontez des spéciales exigeantes en Nouvelle-Zélande, en Argentine, en Espagne, en Pologne, en Australie et aux États-Unis. Choisissez les pneus adaptés à chaque surface, surveillez leur usure et écoutez votre copilote, car la moindre erreur peut mettre fin à votre étape. Développez votre équipe et vos véhicules en carrière ou en ligne."
+    },
+    "EA SPORTS™ College Football 25": {
+      "description": "Créez votre propre parcours dans le football universitaire, où le talent, les traditions des campus, l'ambiance des tribunes et les choix de saison comptent autant. Dans Dynasty, dirigez un programme, recrutez de jeunes joueurs et bâtissez un staff capable de mener l'équipe au sommet. Road to Glory suit un étudiant sportif qui doit concilier football, études et réputation pour viser le trophée Heisman."
+    },
+    "F1® 24": {
+      "description": "Prenez part à la saison officielle 2024 de Formule 1 et choisissez d'incarner un pilote actuel ou de tracer votre propre route vers le titre. Le mode Carrière repensé ajoute des objectifs à long terme et davantage de décisions d'équipe. La carrière à deux permet à un ami de vous rejoindre comme rival ou partenaire. Une conduite retravaillée et des circuits plus authentiques rendent chaque tour exigeant."
+    },
+    "F1® 25": {
+      "description": "Entrez dans la saison 2025 de Formule 1 et écrivez votre propre histoire de course. Braking Point revient avec un nouveau chapitre dramatique autour de l'équipe Konnersport, tandis que My Team 2.0 vous place à la tête de votre écurie pour recruter les pilotes, gérer le personnel et développer la voiture. Vous pouvez aussi suivre la carrière d'un pilote réel ou créer votre propre concurrent."
+    },
+    "Far Cry 3 Blood Dragon Classic Edition": {
+      "description": "Retrouvez un univers rétrofuturiste déjanté dans lequel le sergent Rex Colt doit arrêter une expérience secrète sur une île isolée. Couleurs néon, musique aux synthétiseurs, cyborgs meurtriers et immenses Blood Dragons composent une aventure d'action volontairement excessive. La Classic Edition permet de redécouvrir cette histoire indépendante liée à Far Cry 3, entre combats rapides et science-fiction irrévérencieuse."
+    },
+    "MARVEL Cosmic Invasion": {
+      "description": "Annihilus déclenche la Vague d'Annihilation, une menace qui met en péril toute vie dans la galaxie. Quinze héros Marvel répondent à l'appel, parmi lesquels Spider-Man, Wolverine, Captain America et Black Panther. Choisissez deux personnages pour chaque niveau, passez de l'un à l'autre pendant les combats et combinez leurs pouvoirs en attaques d'équipe. De New York à la Zone négative, l'aventure prend la forme d'un beat'em up coloré au style rétro."
+    },
+    "Riders Republic™": {
+      "description": "Découvrez un immense terrain de jeu de sports de plein air où vous pouvez passer du vélo au ski, au snowboard ou au wingsuit. Explorez un monde ouvert inspiré de célèbres parcs nationaux américains, participez à des courses de masse et relevez des défis dans de nombreuses disciplines. Personnalisez votre athlète, améliorez votre équipement et retrouvez vos amis dans un vaste espace de compétition partagé."
+    },
+    "Super Mega Baseball™ 4": {
+      "description": "La série revient avec son mélange de baseball arcade accessible et de simulation sportive plus profonde. Composez un effectif de plus de deux cents légendes, choisissez vos stades et guidez votre équipe pendant une saison. De nouveaux terrains, une présentation améliorée et un multijoueur multiplateforme étendu offrent davantage de façons de jouer avec vos amis. Chaque passage à la batte récompense le bon timing et les décisions réfléchies."
+    },
+    "SpongeBob SquarePants™: The Patrick Star Game": {
+      "description": "Bikini Bottom devient le terrain de jeu personnel de Patrick, où presque toutes les idées farfelues peuvent devenir une activité. Planez avec un parasol, cherchez des trésors dans la décharge, semez le chaos dans la salle de colère de Madame Puff et détournez les objets du quotidien. Retrouvez Bob l'éponge, Sandy, Mr. Krabs et d'autres personnages, relevez leurs défis ou explorez la ville à votre rythme."
+    },
+    "Tom Clancy's Ghost Recon® Breakpoint": {
+      "description": "Sur l'île d'Auroa, votre unité d'opérations spéciales devient la cible d'une faction rebelle qui a pris le contrôle de technologies militaires avancées. Survivez dans un vaste monde ouvert, recueillez des renseignements et choisissez entre infiltration discrète et assaut direct. Jouez en solo ou avec des amis, puis adaptez votre classe, vos armes et vos tactiques à chaque opération."
+    },
+    "Trackmania Turbo": {
+      "description": "Dans cet univers de course arcade, tout repose sur la trajectoire parfaite et le meilleur chrono. Parcourez plus de deux cents circuits répartis dans quatre environnements, des montagnes russes magnétiques tropicales aux canyons et aux stades. Progressez dans la campagne, créez vos propres pistes avec Trackbuilder ou défiez vos amis en écran partagé et en ligne."
+    },
+    "Tales of Kenzera™: ZAU": {
+      "description": "Après la perte de son père, le jeune chaman Zau entreprend un voyage pour négocier avec le Dieu de la Mort et ramener un être cher des ténèbres. Dans des contrées inspirées des mythes bantous, il utilise les pouvoirs des masques du Soleil et de la Lune, affronte des esprits tourmentés, relève des défis de plateforme et résout des énigmes environnementales. L'aventure parle du deuil, du courage et de l'espoir."
+    },
+    "Age of Empires Definitive Edition": {
+      "description": "Ce classique de la stratégie en temps réel revient avec une présentation modernisée et un vaste ensemble de campagnes historiques. Faites grandir vos premières colonies, récoltez des ressources, découvrez de nouvelles technologies et commandez vos armées à travers les âges, avant de mesurer votre sens tactique en multijoueur ou de créer vos propres scénarios."
     }
   }
 }

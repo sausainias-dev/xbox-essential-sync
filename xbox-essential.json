@@ -8,7 +8,7 @@
     "ea_play": "https://www.xbox.com/en-US/xbox-game-pass/games",
     "ubisoft_classics": "https://www.xbox.com/en-US/xbox-game-pass/games"
   },
-  "updated_at": "2026-12-25T00:55:48.819488+00:00",
+  "updated_at": "2026-12-25T01:04:05.941977+00:00",
   "service_counts": {
     "essential": 114,
     "pc": 572,
@@ -4573,15 +4573,16 @@
     },
     {
       "game_modes": [
-        "Multiplayer",
         "Co-Op",
-        "Split-Screen"
+        "Local Co-Op",
+        "Online Co-Op"
       ],
       "game_style": [
-        "Action"
+        "Cinematic Adventure",
+        "Story Rich"
       ],
       "playtime_category": "Tight Campaign",
-      "playtime_hours": "6-9 Hours",
+      "playtime_hours": "6-7.5 Hours",
       "community_rating": 4.2,
       "community_sentiment": "Very Positive",
       "community_rating_count": 3,
@@ -4658,22 +4659,47 @@
       "source_product_ids": [
         "BWVBNCMF22ZK",
         "9P698GM5GR3W"
-      ]
+      ],
+      "main_story_hours": 6,
+      "main_plus_extras_hours": 6.5,
+      "completionist_hours": 7.5,
+      "playtime_estimate_type": "HowLongToBeat community averages",
+      "playtime_source_url": "https://www.dekudeals.com/items/a-way-out",
+      "playtime_confidence": "high",
+      "playtime_last_verified": "2026-12-25",
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "howlongtobeat_average",
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average",
+      "localized_descriptions": {
+        "lt": "Leo ir Vincentas atsiduria už grotų dėl skirtingų priežasčių, tačiau laisvės siekis juos paverčia netikėta komanda. Ši istorija kuriama dviem žaidėjams: teks slapta tartis, spręsti užduotis, rizikuoti ir pasitikėti partneriu net tada, kai sprendimai išskiria jų kelius.",
+        "en": "Leo and Vincent have very different reasons for ending up behind bars, but the desire for freedom brings them into an uneasy partnership. Designed for two players, the story asks you to plan escapes, solve problems together and decide how much to trust a companion when the path ahead becomes dangerous.",
+        "de": "Leo und Vincent sitzen aus ganz unterschiedlichen Gründen im Gefängnis, doch ihr Wunsch nach Freiheit führt sie in eine Zweckgemeinschaft. Das Abenteuer ist für zwei Personen gedacht und verbindet Fluchtplanung, Rätsel und wechselnde Spielsituationen, bei denen Vertrauen und Zusammenarbeit entscheidend sind.",
+        "fr": "Leo et Vincent n'ont presque rien en commun, sinon leur désir de retrouver la liberté. Cette aventure pensée exclusivement pour deux joueurs mêle évasion, énigmes et situations variées, où la coopération et la confiance deviennent aussi importantes que les réflexes.",
+        "es": "Leo y Vincent llegan a prisión por motivos muy distintos, pero ambos necesitan recuperar su libertad. Esta aventura creada para dos jugadores combina planes de fuga, rompecabezas y situaciones cambiantes en las que coordinarse y confiar en la otra persona resulta esencial."
+      },
+      "editorial": {
+        "playtime_source_label": "HowLongToBeat community data via Deku Deals",
+        "playtime_source_url": "https://www.dekudeals.com/items/a-way-out",
+        "description_source_url": "https://store.epicgames.com/p/a-way-out-635680",
+        "description_last_verified": "2026-12-25",
+        "description_style": "Original editorial copy based on official EA and Hazelight game materials"
+      },
+      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00"
     },
     {
       "game_modes": [
         "Single-Player",
-        "Multiplayer",
-        "Co-Op"
+        "Co-Op",
+        "Online Co-Op"
       ],
       "game_style": [
-        "Action",
-        "Sci-Fi",
-        "Survival",
-        "Sandbox"
+        "Survival Crafting",
+        "Base Building",
+        "Sci-Fi Horror"
       ],
       "playtime_category": "Grand Saga",
-      "playtime_hours": "60-89 Hours",
+      "playtime_hours": "54.5-93.5 Hours",
       "community_total": 8,
       "community_status_counts": {
         "interested": 4,
@@ -4749,7 +4775,34 @@
       "product_id": "9P4NV23Q6QC2",
       "source_product_ids": [
         "9P4NV23Q6QC2"
-      ]
+      ],
+      "main_story_hours": 54.5,
+      "main_plus_extras_hours": 75.5,
+      "completionist_hours": 93.5,
+      "playtime_estimate_type": "HowLongToBeat community estimates indexed by Lerna; completion range cross-checked with TrueAchievements",
+      "playtime_source_url": "https://lerna.gg/en/game/steam/427410",
+      "playtime_confidence": "medium",
+      "playtime_last_verified": "2026-12-25",
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_indexed_average",
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average",
+      "localized_descriptions": {
+        "lt": "GATE tyrimų komplekse mokslinis smalsumas virsta kova dėl išlikimo, kai sugenda paranormalūs objektai ir į požemines laboratorijas plūsta pavojingos būtybės. Rink išteklius, kurk įrangą, įsirenk saugią bazę ir kartu su kitais mokslininkais ieškok kelio į paviršių.",
+        "en": "Inside the GATE research complex, scientific curiosity turns into a fight for survival after containment systems fail and dangerous anomalies spread through the underground facility. Scavenge supplies, craft equipment, build a refuge and work with fellow scientists to find a way out of a place that was never meant to be explored by its own staff.",
+        "de": "Im Forschungskomplex von GATE wird wissenschaftliche Neugier zum Überlebenskampf, als die Sicherheitsanlagen versagen und gefährliche Anomalien durch die unterirdischen Labore streifen. Sammle Materialien, fertige Ausrüstung, baue einen sicheren Rückzugsort und arbeite mit anderen Forschenden an einem Weg zurück an die Oberfläche.",
+        "fr": "Dans le complexe scientifique de GATE, la curiosité devient une lutte pour survivre lorsque les systèmes de confinement cèdent et que des anomalies envahissent les laboratoires souterrains. Récupérez des ressources, fabriquez votre équipement, aménagez un refuge et unissez-vous aux autres chercheurs pour trouver une issue.",
+        "es": "En el complejo científico de GATE, la curiosidad se convierte en una lucha por sobrevivir cuando fallan los sistemas de contención y las anomalías invaden las instalaciones subterráneas. Reúne recursos, fabrica herramientas, construye un refugio y coopera con otros investigadores para encontrar una salida."
+      },
+      "editorial": {
+        "playtime_source_label": "HowLongToBeat data indexed by Lerna, cross-check with TrueAchievements",
+        "playtime_source_url": "https://lerna.gg/en/game/steam/427410",
+        "playtime_cross_check_url": "https://www.trueachievements.com/game/Abiotic-Factor/completiontime",
+        "description_source_url": "https://store.steampowered.com/app/427410/Abiotic_Factor/",
+        "description_last_verified": "2026-12-25",
+        "description_style": "Original editorial copy based on official Deep Field Games and Playstack materials"
+      },
+      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00"
     },
     {
       "name": "Absolum",
@@ -4807,8 +4860,16 @@
         "ultimate": "day"
       },
       "plan_added_date_platforms": {},
-      "game_modes": [],
-      "game_style": [],
+      "game_modes": [
+        "Single-Player",
+        "Co-Op",
+        "Online Co-Op"
+      ],
+      "game_style": [
+        "Beat 'em Up",
+        "Roguelite",
+        "Fantasy Action"
+      ],
       "essential": false,
       "pc_game_pass": true,
       "premium": true,
@@ -4820,7 +4881,34 @@
       "product_id": "9NR6NJ401NBS",
       "source_product_ids": [
         "9NR6NJ401NBS"
-      ]
+      ],
+      "main_story_hours": 9.5,
+      "main_plus_extras_hours": 15.5,
+      "completionist_hours": 27,
+      "playtime_estimate_type": "HowLongToBeat community averages",
+      "playtime_source_url": "https://www.dekudeals.com/items/absolum",
+      "playtime_confidence": "medium",
+      "playtime_last_verified": "2026-12-25",
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "howlongtobeat_average",
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average",
+      "playtime_hours": "9.5-27 Hours",
+      "localized_descriptions": {
+        "lt": "Talamh pasaulį sudaužė maginė katastrofa, o Saulės karalius Azra pasinaudojo chaosu, kad pavergtų burtininkus. Į pasipriešinimą stoja keturi skirtingi herojai, kurių kovos stiliai ir gebėjimai atsiskleidžia per greitas muštynes, magiją ir kaskart kitaip susiklostančius roguelite nuotykius.",
+        "en": "A magical catastrophe has broken Talamh, allowing Sun King Azra to tighten his rule and imprison those who wield magic. Four rebels answer the call, each bringing a different fighting style to a fast brawler built around spellcraft, branching routes and runs that reward fresh tactics.",
+        "de": "Eine magische Katastrophe hat Talamh verwüstet und Sonnenkönig Azra die Gelegenheit gegeben, Magiebegabte zu unterwerfen. Vier Rebellen stellen sich seiner Herrschaft entgegen. Ihre unterschiedlichen Kampfstile verbinden schnelle Prügeleien mit Zaubern, verzweigten Wegen und immer neuen Roguelite-Durchläufen.",
+        "fr": "Une catastrophe magique a ravagé Talamh et permis au roi-soleil Azra d'asservir celles et ceux qui maîtrisent la magie. Quatre rebelles prennent les armes contre son régime. Leurs styles de combat complémentaires donnent du relief à un beat'em up nerveux, enrichi de pouvoirs, de chemins ramifiés et de parties toujours renouvelées.",
+        "es": "Una catástrofe mágica ha destrozado Talamh y ha permitido que el rey solar Azra someta a quienes dominan la magia. Cuatro rebeldes se alzan contra su régimen con estilos de combate distintos. Sus golpes, hechizos y rutas alternativas convierten cada intento en una nueva oportunidad para cambiar de estrategia."
+      },
+      "editorial": {
+        "playtime_source_label": "HowLongToBeat community data via Deku Deals",
+        "playtime_source_url": "https://www.dekudeals.com/items/absolum",
+        "description_source_url": "https://www.dotemu.com/games/absolum/",
+        "description_last_verified": "2026-12-25",
+        "description_style": "Original editorial copy based on official Dotemu, Guard Crush Games and Supamonks materials"
+      },
+      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00"
     },
     {
       "name": "Abyssus",
@@ -5033,8 +5121,16 @@
         "ultimate": "day"
       },
       "plan_added_date_platforms": {},
-      "game_modes": [],
-      "game_style": [],
+      "game_modes": [
+        "Single-Player",
+        "Multiplayer",
+        "Online PvP"
+      ],
+      "game_style": [
+        "Real-Time Strategy",
+        "Historical Strategy",
+        "Base Building"
+      ],
       "essential": false,
       "pc_game_pass": true,
       "premium": true,
@@ -5046,7 +5142,34 @@
       "product_id": "9NJWTJSVGVLJ",
       "source_product_ids": [
         "9NJWTJSVGVLJ"
-      ]
+      ],
+      "main_story_hours": 32.5,
+      "main_plus_extras_hours": 54,
+      "completionist_hours": 76.5,
+      "playtime_estimate_type": "HowLongToBeat community averages",
+      "playtime_source_url": "https://www.dekudeals.com/items/age-of-empires-definitive-edition",
+      "playtime_confidence": "medium",
+      "playtime_last_verified": "2026-12-25",
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "howlongtobeat_average",
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average",
+      "playtime_hours": "32.5-76.5 Hours",
+      "localized_descriptions": {
+        "lt": "Sugrįžta klasikinė realaus laiko strategija, kurioje nuo mažos gyvenvietės kuriama klestinti civilizacija. Rink išteklius, plėsk miestus, tyrinėk technologijas ir vadovauk kariuomenei istoriniuose žygiuose, o sukurtus scenarijus arba savo strateginius įgūdžius išbandyk daugelio žaidėjų kovose.",
+        "en": "The classic real-time strategy returns with a refreshed presentation and a broad collection of historical campaigns. Build settlements into thriving civilizations, gather resources, research technologies and lead armies through changing eras, then test your plans in competitive battles or create scenarios of your own.",
+        "de": "Der Klassiker der Echtzeitstrategie kehrt in überarbeiteter Form mit einer umfangreichen Auswahl historischer Kampagnen zurück. Entwickle kleine Siedlungen zu mächtigen Zivilisationen, sammle Rohstoffe, erforsche Technologien und führe Armeen durch verschiedene Epochen. Anschließend kannst du deine Strategien in Mehrspielerpartien testen oder eigene Szenarien gestalten.",
+        "fr": "Ce classique de la stratégie en temps réel revient avec une présentation modernisée et un vaste ensemble de campagnes historiques. Faites grandir vos premières colonies, récoltez des ressources, découvrez de nouvelles technologies et commandez vos armées à travers les âges, avant de mesurer votre sens tactique en multijoueur ou de créer vos propres scénarios.",
+        "es": "Este clásico de la estrategia en tiempo real regresa con una presentación renovada y una amplia colección de campañas históricas. Convierte pequeños asentamientos en civilizaciones prósperas, reúne recursos, investiga tecnologías y dirige ejércitos a través de distintas épocas. Después podrás poner a prueba tus planes en batallas multijugador o crear tus propios escenarios."
+      },
+      "editorial": {
+        "playtime_source_label": "HowLongToBeat community data via Deku Deals",
+        "playtime_source_url": "https://www.dekudeals.com/items/age-of-empires-definitive-edition",
+        "description_source_url": "https://www.xbox.com/lt-lt/games/store/age-of-empires-definitive-edition/9njwtjsvgvlj",
+        "description_last_verified": "2026-12-25",
+        "description_style": "Original editorial copy based on official Xbox Game Studios description"
+      },
+      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00"
     },
     {
       "name": "Age of Empires II: Definitive Edition",
@@ -6248,7 +6371,25 @@
       "product_id": "9NDF1F263RZ4",
       "source_product_ids": [
         "9NDF1F263RZ4"
-      ]
+      ],
+      "main_story_hours": 47,
+      "main_plus_extras_hours": 106,
+      "completionist_hours": 182,
+      "playtime_estimate_type": "HowLongToBeat community average",
+      "playtime_source_url": "https://games.acclaimedmedia.org/game/arc-raiders/",
+      "playtime_confidence": "medium",
+      "playtime_last_verified": "2026-12-25",
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average",
+      "playtime_hours": "47-182 Hours",
+      "editorial": {
+        "playtime_source_label": "Acclaimed Media / HowLongToBeat",
+        "playtime_source_url": "https://games.acclaimedmedia.org/game/arc-raiders/",
+        "playtime_last_verified": "2026-12-25"
+      },
+      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00"
     },
     {
       "game_modes": [
@@ -6487,8 +6628,8 @@
         "Multi-Player Online Battle Arena"
       ],
       "platforms": [
-        "PC (Microsoft Windows)",
         "Xbox Series X|S",
+        "PC (Microsoft Windows)",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {
@@ -6668,16 +6809,15 @@
     {
       "game_modes": [
         "Single-Player",
-        "Multiplayer",
-        "Co-Op"
+        "Local Co-Op"
       ],
       "game_style": [
-        "Thriller",
-        "Drama",
-        "Mystery"
+        "Interactive Drama",
+        "Choice Driven",
+        "Narrative Adventure"
       ],
       "playtime_category": "Tight Campaign",
-      "playtime_hours": "6-9 Hours",
+      "playtime_hours": "6.5-13.5 Hours",
       "community_rating": 4.0,
       "community_sentiment": "Very Positive",
       "community_rating_count": 2,
@@ -6762,7 +6902,33 @@
       "product_id": "9NR7XDNVP5SW",
       "source_product_ids": [
         "9NR7XDNVP5SW"
-      ]
+      ],
+      "main_story_hours": 6.5,
+      "main_plus_extras_hours": 8.5,
+      "completionist_hours": 13.5,
+      "playtime_estimate_type": "HowLongToBeat community averages",
+      "playtime_source_url": "https://www.gog.com/en/game/as_dusk_falls",
+      "playtime_confidence": "high",
+      "playtime_last_verified": "2026-12-25",
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "howlongtobeat_average",
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average",
+      "localized_descriptions": {
+        "lt": "1998 metais mažame Arizonos miestelyje nepavykęs apiplėšimas susieja dviejų šeimų likimus keliems dešimtmečiams. Šioje interaktyvioje dramoje kiekvienas pasirinkimas gali pakeisti santykius, iškelti senas paslaptis ir nuvesti veikėjus visai kitu keliu, todėl istoriją įdomu patirti dar kartą.",
+        "en": "A robbery gone wrong in a small Arizona town in 1998 draws two families into a story that unfolds across three decades. This interactive drama turns difficult choices into lasting consequences, reshaping relationships and revealing how the same turning point can lead people toward very different futures.",
+        "de": "Ein missglückter Raubüberfall in einer Kleinstadt Arizonas bringt 1998 zwei Familien zusammen und prägt ihr Leben über drei Jahrzehnte. In diesem interaktiven Drama ziehen Entscheidungen weitreichende Folgen nach sich, verändern Beziehungen und enthüllen, wie unterschiedlich Menschen auf denselben Wendepunkt reagieren können.",
+        "fr": "En 1998, un braquage qui tourne mal dans une petite ville d'Arizona fait basculer le destin de deux familles pour les trente années suivantes. Ce drame interactif donne du poids à chaque décision, transforme les relations et dévoile des trajectoires très différentes selon les choix du joueur.",
+        "es": "En 1998, un atraco fallido en un pequeño pueblo de Arizona entrelaza las vidas de dos familias durante tres décadas. Este drama interactivo convierte cada decisión en una consecuencia duradera, altera las relaciones y muestra cómo un mismo momento puede cambiar el rumbo de muchas vidas."
+      },
+      "editorial": {
+        "playtime_source_label": "HowLongToBeat community data via GOG",
+        "playtime_source_url": "https://www.gog.com/en/game/as_dusk_falls",
+        "description_source_url": "https://www.gog.com/en/game/as_dusk_falls",
+        "description_last_verified": "2026-12-25",
+        "description_style": "Original editorial copy based on official INTERIOR/NIGHT synopsis"
+      },
+      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00"
     },
     {
       "game_modes": [
@@ -7067,8 +7233,14 @@
         "ultimate": "day"
       },
       "plan_added_date_platforms": {},
-      "game_modes": [],
-      "game_style": [],
+      "game_modes": [
+        "Single-Player"
+      ],
+      "game_style": [
+        "Stealth Action",
+        "Open World",
+        "Historical Adventure"
+      ],
       "essential": false,
       "pc_game_pass": false,
       "premium": false,
@@ -7080,7 +7252,34 @@
       "product_id": "9PGMNX4HG2C7",
       "source_product_ids": [
         "9PGMNX4HG2C7"
-      ]
+      ],
+      "main_story_hours": 15,
+      "main_plus_extras_hours": 26,
+      "completionist_hours": 42,
+      "playtime_estimate_type": "HowLongToBeat community averages",
+      "playtime_source_url": "https://keys.gg/games/assassins-creed-brotherhood",
+      "playtime_confidence": "medium",
+      "playtime_last_verified": "2026-12-25",
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "howlongtobeat_average",
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average",
+      "playtime_hours": "15-42 Hours",
+      "localized_descriptions": {
+        "lt": "Ezio atvyksta į Romą, kur Templierių įtaka persmelkia politiką, prekybą ir miesto valdžią. Norint išardyti jų tinklą, vien slaptojo žudiko įgūdžių nepakaks: teks suburti broliją, padėti sąjungininkams ir išlaisvinti miestą rajoną po rajono.",
+        "en": "Ezio travels to Rome, where the Templars have woven their influence into the city's power structures. Bringing them down takes more than the skills of a master assassin: he must rebuild his Brotherhood, rally allies and turn a city ruled by corrupt tyrants into the centre of a wider resistance.",
+        "de": "Ezio reist nach Rom, wo die Templer ihre Macht tief in den Strukturen der Stadt verankert haben. Um sie zu stürzen, reichen die Fähigkeiten eines Meisterassassinen allein nicht aus. Er muss seine Bruderschaft stärken, Verbündete gewinnen und die Stadt Schritt für Schritt aus der Herrschaft korrupter Tyrannen befreien.",
+        "fr": "Ezio se rend à Rome, une ville où les Templiers ont infiltré les centres du pouvoir. Pour les déloger, les talents d'un maître assassin ne suffisent pas. Il doit reconstruire sa confrérie, rallier des alliés et libérer les quartiers de la capitale un à un.",
+        "es": "Ezio llega a Roma, donde los templarios han extendido su influencia por los centros de poder. Para derrotarlos no bastan las habilidades de un maestro asesino: tendrá que fortalecer su hermandad, reunir aliados y recuperar una ciudad sometida por gobernantes corruptos."
+      },
+      "editorial": {
+        "playtime_source_label": "HowLongToBeat community data indexed by Keys.gg",
+        "playtime_source_url": "https://keys.gg/games/assassins-creed-brotherhood",
+        "description_source_url": "https://www.ubisoft.com/en-us/game/assassins-creed/brotherhood",
+        "description_last_verified": "2026-12-25",
+        "description_style": "Original editorial copy based on official Ubisoft game overview"
+      },
+      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00"
     },
     {
       "name": "Assassin's Creed Chronicles – Trilogy",
@@ -7230,20 +7429,15 @@
     {
       "game_modes": [
         "Single-Player",
-        "Multiplayer",
-        "Co-Op"
+        "Multiplayer"
       ],
       "game_style": [
-        "Action",
-        "Fantasy",
-        "Sci-Fi",
-        "Historical",
-        "Stealth",
-        "Sandbox",
-        "Open World"
+        "Open World",
+        "Naval Combat",
+        "Stealth Action"
       ],
       "playtime_category": "Hearty Journey",
-      "playtime_hours": "25-39 Hours",
+      "playtime_hours": "23.5-62 Hours",
       "community_rating": 4.1,
       "community_sentiment": "Very Positive",
       "community_rating_count": 5,
@@ -7311,7 +7505,33 @@
       "product_id": "BRKMHZX1RCF2",
       "source_product_ids": [
         "BRKMHZX1RCF2"
-      ]
+      ],
+      "main_story_hours": 23.5,
+      "main_plus_extras_hours": 41,
+      "completionist_hours": 62,
+      "playtime_estimate_type": "HowLongToBeat community averages",
+      "playtime_source_url": "https://platprices.com/game/3613-assassins-creed-iv-black-flag?lang=en",
+      "playtime_confidence": "medium",
+      "playtime_last_verified": "2026-12-25",
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "howlongtobeat_average",
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average",
+      "localized_descriptions": {
+        "lt": "1715 metų Karibai priklauso piratams, o jaunas kapitonas Edwardas Kenway'us trokšta turtų, šlovės ir laisvės. Vadovaudamas laivui Džekdovui jis medžioja lobius, puola priešo laivus ir susitinka su legendiniais piratais, kol jo nuotykiai įtraukia į seną konfliktą tarp žudikų ir templierių.",
+        "en": "The Caribbean of 1715 belongs to pirates, and young captain Edward Kenway is eager to claim his share of its riches and freedom. At the helm of the Jackdaw he hunts for treasure, raids enemy ships and crosses paths with notorious captains, until a life of adventure pulls him into the ancient struggle between Assassins and Templars.",
+        "de": "In der Karibik des Jahres 1715 bestimmen Piraten das Geschehen, und der junge Kapitän Edward Kenway will Reichtum und Unabhängigkeit gewinnen. Mit der Jackdaw jagt er Schätze, überfällt feindliche Schiffe und begegnet berüchtigten Piraten, bis ihn sein Abenteuer in den uralten Konflikt zwischen Assassinen und Templern hineinzieht.",
+        "fr": "Dans les Caraïbes de 1715, les pirates font la loi et le jeune capitaine Edward Kenway compte bien profiter de cette époque tumultueuse. À la barre du Jackdaw, il chasse les trésors, attaque les navires ennemis et croise des figures légendaires de la piraterie, avant de se retrouver mêlé à la lutte séculaire entre Assassins et Templiers.",
+        "es": "En el Caribe de 1715, los piratas dominan las rutas marítimas y el joven capitán Edward Kenway quiere abrirse camino entre ellos. Al mando del Jackdaw busca tesoros, asalta barcos rivales y conoce a figuras legendarias de la piratería, hasta verse envuelto en el antiguo enfrentamiento entre asesinos y templarios."
+      },
+      "editorial": {
+        "playtime_source_label": "HowLongToBeat community data via PlatPrices",
+        "playtime_source_url": "https://platprices.com/game/3613-assassins-creed-iv-black-flag?lang=en",
+        "description_source_url": "https://www.ubisoft.com/en-us/game/assassins-creed/iv-black-flag",
+        "description_last_verified": "2026-12-25",
+        "description_style": "Original editorial copy based on official Ubisoft game overview"
+      },
+      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00"
     },
     {
       "game_modes": [
@@ -8993,9 +9213,13 @@
       "game_modes": [
         "Single-Player"
       ],
-      "game_style": [],
+      "game_style": [
+        "Roguelike Deckbuilder",
+        "Strategy",
+        "Card Game"
+      ],
       "playtime_category": "Hearty Journey",
-      "playtime_hours": "25-39 Hours",
+      "playtime_hours": "7.5-250 Hours",
       "community_rating": 4.2,
       "community_sentiment": "Very Positive",
       "community_rating_count": 3,
@@ -9082,7 +9306,33 @@
       "product_id": "9PK087LNGJC5",
       "source_product_ids": [
         "9PK087LNGJC5"
-      ]
+      ],
+      "main_story_hours": 7.5,
+      "main_plus_extras_hours": 46.5,
+      "completionist_hours": 250,
+      "playtime_estimate_type": "HowLongToBeat community averages",
+      "playtime_source_url": "https://www.dekudeals.com/items/balatro",
+      "playtime_confidence": "medium",
+      "playtime_last_verified": "2026-12-25",
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "howlongtobeat_average",
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average",
+      "localized_descriptions": {
+        "lt": "Balatro paverčia pokerio kombinacijas gudriu kortų konstravimo galvosūkiu, kuriame svarbiausia ne sėkmė, o gebėjimas atrasti stiprias sąveikas. Juokdariai, taro ir planetų kortos keičia taisykles, todėl net nedidelis pasirinkimas gali sukurti netikėtai galingą kombinaciją ir nuvesti iki vis sudėtingesnių statymų.",
+        "en": "Balatro turns poker hands into a clever deckbuilding puzzle where success comes from finding powerful combinations rather than relying on a single lucky draw. Jokers, Tarot and Planet cards reshape your strategy, and one well-timed choice can turn an ordinary run into a spectacular chain of synergies.",
+        "de": "Balatro verwandelt Pokerhände in ein raffiniertes Deckbuilding-Rätsel, bei dem starke Kombinationen wichtiger sind als ein glücklicher Einzelzug. Joker, Tarot- und Planetenkarten verändern deine Strategie, sodass eine einzige kluge Entscheidung eine gewöhnliche Runde in eine überraschend mächtige Synergie verwandeln kann.",
+        "fr": "Balatro transforme les mains de poker en un jeu de construction de paquet où la victoire dépend surtout des synergies que vous savez créer. Jokers, cartes de Tarot et cartes Planète bouleversent votre stratégie, et un choix bien placé peut métamorphoser une partie ordinaire en une combinaison spectaculaire.",
+        "es": "Balatro convierte las manos de póquer en un rompecabezas de construcción de mazos donde lo decisivo es descubrir sinergias potentes. Los comodines y las cartas de Tarot y Planeta cambian tus posibilidades, y una elección acertada puede transformar una partida normal en una combinación extraordinaria."
+      },
+      "editorial": {
+        "playtime_source_label": "HowLongToBeat community data via Deku Deals",
+        "playtime_source_url": "https://www.dekudeals.com/items/balatro",
+        "description_source_url": "https://store.steampowered.com/app/2379780/Balatro/",
+        "description_last_verified": "2026-12-25",
+        "description_style": "Original editorial copy based on official LocalThunk and Playstack materials"
+      },
+      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00"
     },
     {
       "game_modes": [
@@ -9185,7 +9435,7 @@
         "Survival"
       ],
       "playtime_category": "Hearty Journey",
-      "playtime_hours": "25-39 Hours",
+      "playtime_hours": "19.5-36.5 Hours",
       "community_total": 6,
       "community_status_counts": {
         "queued": 3,
@@ -9260,7 +9510,34 @@
       "product_id": "9MWXF3SRD7QN",
       "source_product_ids": [
         "9MWXF3SRD7QN"
-      ]
+      ],
+      "main_story_hours": 19.5,
+      "main_plus_extras_hours": 25,
+      "completionist_hours": 36.5,
+      "playtime_estimate_type": "HowLongToBeat community average",
+      "playtime_source_url": "https://www.dekudeals.com/items/ball-x-pit",
+      "playtime_confidence": "medium",
+      "playtime_last_verified": "2026-12-25",
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average",
+      "localized_descriptions": {
+        "lt": "Balbyloną prarijus milžiniškai duobei, į ją plūsta lobių medžiotojai, tikėdamiesi išgelbėti miesto turtus. Keliauk vis giliau, kovok su vis pavojingesniais padarais ir derink magiškus sviedinius į netikėtus derinius. Tarp ekspedicijų plėsk Naująjį Balbyloną, statyk pastatus, atrask naujus herojus ir pasiruošk kitam nusileidimui į požemio gelmes.",
+        "en": "After a vast pit swallows the city of Ballbylon, treasure hunters gather to recover its lost riches. Descend through increasingly dangerous regions, fight strange creatures and combine magical projectiles into surprising new attacks. Between expeditions, rebuild New Ballbylon with useful buildings, recruit new heroes and develop stronger tools for the next journey into the depths.",
+        "de": "Nachdem eine gewaltige Grube Ballbylon verschlungen hat, strömen Schatzsucher herbei, um die verlorenen Reichtümer zu bergen. Dringe in immer gefährlichere Gebiete vor, kämpfe gegen ungewöhnliche Kreaturen und kombiniere magische Geschosse zu überraschenden Angriffen. Zwischen den Expeditionen baust du Neu-Ballbylon wieder auf, errichtest nützliche Gebäude und gewinnst neue Helden für den nächsten Abstieg.",
+        "fr": "Après qu'un gouffre immense a englouti Ballbylon, les chasseurs de trésors affluent pour retrouver les richesses perdues de la cité. Descendez dans des régions toujours plus dangereuses, affrontez des créatures étranges et combinez des projectiles magiques pour créer des attaques inattendues. Entre deux expéditions, reconstruisez New Ballbylon, développez ses bâtiments et recrutez de nouveaux héros.",
+        "es": "Tras ser devorada Ballbylon por un enorme abismo, los buscadores de tesoros acuden para recuperar sus riquezas. Desciende por zonas cada vez más peligrosas, enfréntate a criaturas extrañas y combina proyectiles mágicos para crear ataques sorprendentes. Entre expediciones, reconstruye Nueva Ballbylon con edificios útiles, incorpora nuevos héroes y mejora tus recursos para volver a las profundidades."
+      },
+      "editorial": {
+        "playtime_source_label": "Deku Deals / HowLongToBeat",
+        "playtime_source_url": "https://www.dekudeals.com/items/ball-x-pit",
+        "playtime_last_verified": "2026-12-25",
+        "description_source_url": "https://www.devolverdigital.com/games/ball-x-pit",
+        "description_last_verified": "2026-12-25",
+        "description_style": "Original multilingual editorial description based on the official developer or publisher overview"
+      },
+      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00"
     },
     {
       "name": "Banjo Kazooie: N n B",
@@ -11449,7 +11726,31 @@
       "product_id": "BP8T903FZL2X",
       "source_product_ids": [
         "BP8T903FZL2X"
-      ]
+      ],
+      "main_story_hours": 10.5,
+      "main_plus_extras_hours": 14.5,
+      "completionist_hours": 24,
+      "playtime_estimate_type": "HowLongToBeat community average",
+      "playtime_source_url": "https://www.dekudeals.com/items/bioshock-2-remastered",
+      "playtime_confidence": "medium",
+      "playtime_last_verified": "2026-12-25",
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average",
+      "playtime_hours": "10.5-24 Hours",
+      "localized_descriptions": {
+        "en": "Return to Rapture as Subject Delta, a powerful Big Daddy searching for the Little Sister he is determined to protect. The city's society has changed under the influence of Dr. Sofia Lamb, and a new generation of Big Sisters now hunts its corridors. Combine weapons and Plasmid powers, explore the ocean floor and uncover the secrets behind the city's new order."
+      },
+      "editorial": {
+        "playtime_source_label": "Deku Deals / HowLongToBeat",
+        "playtime_source_url": "https://www.dekudeals.com/items/bioshock-2-remastered",
+        "playtime_last_verified": "2026-12-25",
+        "description_source_url": "https://store.2k.com/game/buy-bioshock-2-legacy-edition",
+        "description_last_verified": "2026-12-25",
+        "description_style": "Original English editorial description based on 2K official store materials"
+      },
+      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00"
     },
     {
       "name": "BioShock Infinite: Legacy Edition",
@@ -11528,7 +11829,31 @@
       "product_id": "BTC8BR7V276X",
       "source_product_ids": [
         "BTC8BR7V276X"
-      ]
+      ],
+      "main_story_hours": 11.5,
+      "main_plus_extras_hours": 16,
+      "completionist_hours": 28.5,
+      "playtime_estimate_type": "HowLongToBeat community average",
+      "playtime_source_url": "https://www.gog.com/en/game/bioshock_infinite",
+      "playtime_confidence": "medium",
+      "playtime_last_verified": "2026-12-25",
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average",
+      "playtime_hours": "11.5-28.5 Hours",
+      "localized_descriptions": {
+        "en": "Booker DeWitt is sent to the airborne city of Columbia to rescue Elizabeth, a young woman imprisoned since childhood. Their escape leads through a bright but dangerous metropolis filled with political zeal, armed factions and secrets that challenge the limits of reality. Fight with firearms and Vigor abilities, travel along the city's Sky-Lines and use mysterious Tears to change the battlefield."
+      },
+      "editorial": {
+        "playtime_source_label": "GOG / HowLongToBeat",
+        "playtime_source_url": "https://www.gog.com/en/game/bioshock_infinite",
+        "playtime_last_verified": "2026-12-25",
+        "description_source_url": "https://store.2k.com/game/buy-bioshock-legacy-collection",
+        "description_last_verified": "2026-12-25",
+        "description_style": "Original English editorial description based on 2K official store materials"
+      },
+      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00"
     },
     {
       "name": "BioShock: Legacy Edition",
@@ -11607,7 +11932,31 @@
       "product_id": "BNCBCS5RJWH7",
       "source_product_ids": [
         "BNCBCS5RJWH7"
-      ]
+      ],
+      "main_story_hours": 12,
+      "main_plus_extras_hours": 15.5,
+      "completionist_hours": 23.5,
+      "playtime_estimate_type": "HowLongToBeat community average",
+      "playtime_source_url": "https://www.dekudeals.com/items/bioshock-remastered",
+      "playtime_confidence": "medium",
+      "playtime_last_verified": "2026-12-25",
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average",
+      "playtime_hours": "12-23.5 Hours",
+      "localized_descriptions": {
+        "en": "Rapture was built as an underwater refuge for the brightest minds, but unchecked ambition has turned the city into a nightmare beneath the sea. Explore its ruined art deco halls, face the dangerous Splicers and use scavenged weapons alongside genetic Plasmid abilities to survive. The Legacy Edition includes the remastered game and its additional challenge content."
+      },
+      "editorial": {
+        "playtime_source_label": "Deku Deals / HowLongToBeat",
+        "playtime_source_url": "https://www.dekudeals.com/items/bioshock-remastered",
+        "playtime_last_verified": "2026-12-25",
+        "description_source_url": "https://store.2k.com/game/buy-bioshock-legacy-edition",
+        "description_last_verified": "2026-12-25",
+        "description_style": "Original English editorial description based on 2K official store materials"
+      },
+      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00"
     },
     {
       "game_modes": [
@@ -16178,9 +16527,9 @@
         "Action & adventure"
       ],
       "platforms": [
+        "PC (Microsoft Windows)",
         "Xbox One",
-        "Xbox Series X|S",
-        "PC (Microsoft Windows)"
+        "Xbox Series X|S"
       ],
       "plan_added_date_sources": {
         "pc": "Microsoft PassMetadataByPassProductId",
@@ -18132,7 +18481,7 @@
         "Fantasy"
       ],
       "playtime_category": "Hearty Journey",
-      "playtime_hours": "25-39 Hours",
+      "playtime_hours": "27-36 Hours",
       "community_total": 2,
       "community_status_counts": {
         "queued": 1,
@@ -18205,7 +18554,24 @@
       "product_id": "9PD9SZGNCMDZ",
       "source_product_ids": [
         "9PD9SZGNCMDZ"
-      ]
+      ],
+      "main_story_hours": 27,
+      "main_plus_extras_hours": 32.5,
+      "completionist_hours": 36,
+      "playtime_estimate_type": "HowLongToBeat community average",
+      "playtime_source_url": "https://www.gog.com/en/game/death_howl",
+      "playtime_confidence": "medium",
+      "playtime_last_verified": "2026-12-25",
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average",
+      "editorial": {
+        "playtime_source_label": "GOG / HowLongToBeat",
+        "playtime_source_url": "https://www.gog.com/en/game/death_howl",
+        "playtime_last_verified": "2026-12-25"
+      },
+      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00"
     },
     {
       "name": "DEATH STRANDING DIRECTOR'S CUT",
@@ -19439,7 +19805,7 @@
         "Non-Fiction"
       ],
       "playtime_category": "Hearty Journey",
-      "playtime_hours": "25-39 Hours",
+      "playtime_hours": "13-132.5 Hours",
       "community_total": 4,
       "community_status_counts": {
         "queued": 1,
@@ -19503,7 +19869,34 @@
       "product_id": "BRPGP6H8P26F",
       "source_product_ids": [
         "BRPGP6H8P26F"
-      ]
+      ],
+      "main_story_hours": 13,
+      "main_plus_extras_hours": 46.5,
+      "completionist_hours": 132.5,
+      "playtime_estimate_type": "HowLongToBeat community average",
+      "playtime_source_url": "https://www.dekudeals.com/items/dirt-rally-20",
+      "playtime_confidence": "medium",
+      "playtime_last_verified": "2026-12-25",
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average",
+      "localized_descriptions": {
+        "lt": "Sėsk prie galingo ralio automobilio vairo ir įveik sudėtingus greičio ruožus Naujojoje Zelandijoje, Argentinoje, Ispanijoje, Lenkijoje, Australijoje bei Jungtinėse Valstijose. Keisk padangas pagal dangą, stebėk jų dėvėjimąsi ir pasitikėk šturmano nurodymais, nes viena klaida gali kainuoti visą etapą. Kurk komandą, tobulink techniką ir varžykis vieno žaidėjo čempionatuose arba internete.",
+        "en": "Take the wheel of a powerful rally car and tackle demanding stages across New Zealand, Argentina, Spain, Poland, Australia and the United States. Choose tyres for each surface, manage wear and trust your co-driver because one mistake can end a run. Build your team, develop your cars and progress through single-player championships or compete with other drivers online.",
+        "de": "Steige in leistungsstarke Rallyeautos und meistere anspruchsvolle Wertungsprüfungen in Neuseeland, Argentinien, Spanien, Polen, Australien und den USA. Wähle die passenden Reifen, behalte den Verschleiß im Blick und vertraue den Ansagen deines Beifahrers, denn ein Fehler kann das ganze Rennen kosten. Entwickle dein Team und deine Fahrzeuge oder tritt online gegen andere Fahrer an.",
+        "fr": "Prenez le volant de voitures de rallye puissantes et affrontez des spéciales exigeantes en Nouvelle-Zélande, en Argentine, en Espagne, en Pologne, en Australie et aux États-Unis. Choisissez les pneus adaptés à chaque surface, surveillez leur usure et écoutez votre copilote, car la moindre erreur peut mettre fin à votre étape. Développez votre équipe et vos véhicules en carrière ou en ligne.",
+        "es": "Ponte al volante de potentes coches de rally y afronta tramos exigentes en Nueva Zelanda, Argentina, España, Polonia, Australia y Estados Unidos. Elige neumáticos para cada superficie, controla su desgaste y sigue las indicaciones del copiloto, porque un error puede arruinar la etapa. Desarrolla tu equipo, mejora los vehículos y compite en campeonatos individuales o contra otros pilotos en línea."
+      },
+      "editorial": {
+        "playtime_source_label": "Deku Deals / HowLongToBeat",
+        "playtime_source_url": "https://www.dekudeals.com/items/dirt-rally-20",
+        "playtime_last_verified": "2026-12-25",
+        "description_source_url": "https://help.ea.com/fi/articles/dirt/dirt-rally-2-0/get-help/",
+        "description_last_verified": "2026-12-25",
+        "description_style": "Original multilingual editorial description based on the official developer or publisher overview"
+      },
+      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00"
     },
     {
       "game_modes": [
@@ -22340,7 +22733,7 @@
         "Non-Fiction"
       ],
       "playtime_category": "Hearty Journey",
-      "playtime_hours": "25-39 Hours",
+      "playtime_hours": "11-75.5 Hours",
       "community_total": 3,
       "community_status_counts": {
         "no_interest": 2,
@@ -22399,7 +22792,34 @@
       "product_id": "9NSDM7MBGG8L",
       "source_product_ids": [
         "9NSDM7MBGG8L"
-      ]
+      ],
+      "main_story_hours": 11,
+      "main_plus_extras_hours": 60.5,
+      "completionist_hours": 75.5,
+      "playtime_estimate_type": "HowLongToBeat community average",
+      "playtime_source_url": "https://www.dekudeals.com/items/ea-sports-college-football-25",
+      "playtime_confidence": "medium",
+      "playtime_last_verified": "2026-12-25",
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average",
+      "localized_descriptions": {
+        "lt": "Kurk savo futbolo istoriją universitetų aikštėse, kur svarbus ne tik talentas, bet ir komandos tradicijos, sirgalių energija bei kiekvienas sprendimas sezono metu. Režime Dynasty vadovauk programai, ieškok perspektyvių žaidėjų ir kurk trenerių štabą. Road to Glory leidžia pradėti nuo studento sportininko kasdienybės ir siekti Heismano apdovanojimo, derinant sportą, mokslus bei reputaciją.",
+        "en": "Create your own college football story, where talent, school traditions, crowd energy and season-long decisions all matter. In Dynasty, run a program, recruit promising players and build a coaching staff capable of taking the team to the top. Road to Glory follows a student athlete balancing football, academics and personal reputation while chasing the Heisman Trophy.",
+        "de": "Schreibe deine eigene College-Football-Geschichte, in der Talent, Hochschultraditionen, die Stimmung der Fans und Entscheidungen über eine ganze Saison zählen. In Dynasty führst du ein Programm, wirbst Nachwuchsspieler an und stellst einen Trainerstab zusammen. Road to Glory begleitet einen studentischen Sportler, der Football, Studium und Ansehen unter einen Hut bringen und den Heisman Award gewinnen möchte.",
+        "fr": "Créez votre propre parcours dans le football universitaire, où le talent, les traditions des campus, l'ambiance des tribunes et les choix de saison comptent autant. Dans Dynasty, dirigez un programme, recrutez de jeunes joueurs et bâtissez un staff capable de mener l'équipe au sommet. Road to Glory suit un étudiant sportif qui doit concilier football, études et réputation pour viser le trophée Heisman.",
+        "es": "Construye tu propia historia en el fútbol universitario, donde importan el talento, las tradiciones de cada centro, la energía de las gradas y las decisiones a lo largo de la temporada. En Dynasty diriges un programa, reclutas jóvenes promesas y formas un cuerpo técnico. Road to Glory te pone en la piel de un estudiante deportista que debe equilibrar fútbol, estudios y reputación para aspirar al trofeo Heisman."
+      },
+      "editorial": {
+        "playtime_source_label": "Deku Deals / HowLongToBeat",
+        "playtime_source_url": "https://www.dekudeals.com/items/ea-sports-college-football-25",
+        "playtime_last_verified": "2026-12-25",
+        "description_source_url": "https://news.ea.com/press-releases/press-releases-details/2024/EA-SPORTS--Gives-First-Look-at-Gameplay-Modes--Fan-Favorite-Ways-to-Play-in-EA-SPORTS-College-Football-25/default.aspx",
+        "description_last_verified": "2026-12-25",
+        "description_style": "Original multilingual editorial description based on the official developer or publisher overview"
+      },
+      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00"
     },
     {
       "game_modes": [
@@ -23556,7 +23976,7 @@
         "Non-Fiction"
       ],
       "playtime_category": "Hearty Journey",
-      "playtime_hours": "25-39 Hours",
+      "playtime_hours": "26-59 Hours",
       "community_total": 6,
       "community_status_counts": {
         "no_interest": 3,
@@ -23638,7 +24058,34 @@
       "source_product_ids": [
         "9PLVVTDHS1P0",
         "9N123ZCCL33B"
-      ]
+      ],
+      "main_story_hours": 26,
+      "main_plus_extras_hours": 37.5,
+      "completionist_hours": 59,
+      "playtime_estimate_type": "HowLongToBeat community average",
+      "playtime_source_url": "https://www.dekudeals.com/items/f1-24",
+      "playtime_confidence": "medium",
+      "playtime_last_verified": "2026-12-25",
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average",
+      "localized_descriptions": {
+        "lt": "Išbandyk save oficialiame 2024 metų Formulės 1 čempionate ir rinkis, ar lenktyniausi kaip tikras dabartinis pilotas, ar kursi savo kelią į viršūnę. Atnaujintas Career režimas suteikia daugiau ilgalaikių tikslų, o dviejų žaidėjų karjera leidžia siekti čempiono titulo kartu arba varžytis tarpusavyje. Tikslesnis bolidų valdymas ir autentiškesnės trasos paverčia kiekvieną ratą nauju iššūkiu.",
+        "en": "Race in the official 2024 Formula One season and choose whether to step into the role of a current driver or create your own route to the championship. The redesigned Career mode adds longer-term goals and deeper team decisions, while Two Player Career lets a friend join your journey as a rival or teammate. Updated handling and more authentic circuits make every lap a test of precision.",
+        "de": "Fahre die offizielle Formel-1-Saison 2024 und entscheide, ob du als aktueller Fahrer antrittst oder deinen eigenen Weg zur Meisterschaft gestaltest. Der überarbeitete Karrieremodus bietet längerfristige Ziele und mehr Entscheidungen rund um das Team. In der Zwei-Spieler-Karriere kannst du gemeinsam mit einem Freund um Titel kämpfen oder gegeneinander antreten. Verbessertes Handling und authentischere Strecken fordern in jeder Runde Präzision.",
+        "fr": "Prenez part à la saison officielle 2024 de Formule 1 et choisissez d'incarner un pilote actuel ou de tracer votre propre route vers le titre. Le mode Carrière repensé ajoute des objectifs à long terme et davantage de décisions d'équipe. La carrière à deux permet à un ami de vous rejoindre comme rival ou partenaire. Une conduite retravaillée et des circuits plus authentiques rendent chaque tour exigeant.",
+        "es": "Compite en la temporada oficial de Fórmula 1 de 2024 y decide si quieres conducir como uno de los pilotos actuales o abrirte tu propio camino hacia el campeonato. El modo Carrera renovado incorpora objetivos a largo plazo y más decisiones de gestión. La carrera para dos permite compartir la temporada con un amigo como rival o compañero. La conducción mejorada y los circuitos más fieles convierten cada vuelta en un desafío."
+      },
+      "editorial": {
+        "playtime_source_label": "Deku Deals / HowLongToBeat",
+        "playtime_source_url": "https://www.dekudeals.com/items/f1-24",
+        "playtime_last_verified": "2026-12-25",
+        "description_source_url": "https://news.ea.com/press-releases/press-releases-details/2024/Be-One-of-the-20-in-F1-24---Launches-Worldwide-Today/default.aspx",
+        "description_last_verified": "2026-12-25",
+        "description_style": "Original multilingual editorial description based on the official developer or publisher overview"
+      },
+      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00"
     },
     {
       "game_modes": [
@@ -23650,7 +24097,7 @@
         "Non-Fiction"
       ],
       "playtime_category": "Focused Adventure",
-      "playtime_hours": "10-14 Hours",
+      "playtime_hours": "9-131.5 Hours",
       "community_total": 3,
       "community_status_counts": {
         "no_interest": 2,
@@ -23734,7 +24181,34 @@
       "source_product_ids": [
         "9NWPW7F19FS5",
         "9P1Q06WQV414"
-      ]
+      ],
+      "main_story_hours": 9,
+      "main_plus_extras_hours": 36,
+      "completionist_hours": 131.5,
+      "playtime_estimate_type": "HowLongToBeat community average",
+      "playtime_source_url": "https://www.dekudeals.com/items/f1-25",
+      "playtime_confidence": "medium",
+      "playtime_last_verified": "2026-12-25",
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average",
+      "localized_descriptions": {
+        "lt": "Leiskis į 2025 metų Formulės 1 sezoną ir pasirink savo lenktyninę istoriją. Braking Point sugrąžina dramatišką Konnersport komandos kovą dėl titulo, o My Team 2.0 leidžia tapti komandos savininku, rinktis pilotus, valdyti personalą ir tobulinti bolidą. Gali siekti čempionato kaip realus pilotas arba sukurti savo lenktynininką ir kovoti dėl vietos tinklelyje.",
+        "en": "Enter the 2025 Formula One season and shape your own racing story. Braking Point returns with a dramatic chapter in the struggle of Konnersport, while My Team 2.0 puts you in charge as the team owner, recruiting drivers, managing staff and developing the car. You can also follow Driver Career as a real-world racer or create your own driver and fight for a place on the grid.",
+        "de": "Erlebe die Formel-1-Saison 2025 und gestalte deine eigene Rennsportgeschichte. Braking Point kehrt mit einem dramatischen Kapitel rund um den Titelkampf von Konnersport zurück. In My Team 2.0 übernimmst du die Rolle des Teambesitzers, verpflichtest Fahrer, führst Mitarbeiter und entwickelst das Auto. Alternativ startest du als echter Pilot oder mit einem selbst erstellten Fahrer in die Karriere.",
+        "fr": "Entrez dans la saison 2025 de Formule 1 et écrivez votre propre histoire de course. Braking Point revient avec un nouveau chapitre dramatique autour de l'équipe Konnersport, tandis que My Team 2.0 vous place à la tête de votre écurie pour recruter les pilotes, gérer le personnel et développer la voiture. Vous pouvez aussi suivre la carrière d'un pilote réel ou créer votre propre concurrent.",
+        "es": "Entra en la temporada 2025 de Fórmula 1 y construye tu propia historia en la pista. Braking Point regresa con un nuevo capítulo dramático sobre la lucha de Konnersport, mientras que My Team 2.0 te convierte en propietario del equipo y te permite fichar pilotos, gestionar el personal y desarrollar el monoplaza. También puedes seguir la carrera de un piloto real o crear al tuyo."
+      },
+      "editorial": {
+        "playtime_source_label": "Deku Deals / HowLongToBeat",
+        "playtime_source_url": "https://www.dekudeals.com/items/f1-25",
+        "playtime_last_verified": "2026-12-25",
+        "description_source_url": "https://www.ea.com/games/f1/f1-25",
+        "description_last_verified": "2026-12-25",
+        "description_style": "Original multilingual editorial description based on the official developer or publisher overview"
+      },
+      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00"
     },
     {
       "game_modes": [
@@ -24906,7 +25380,35 @@
       "product_id": "9P5Z088TJQ5S",
       "source_product_ids": [
         "9P5Z088TJQ5S"
-      ]
+      ],
+      "main_story_hours": 4.5,
+      "main_plus_extras_hours": 7,
+      "completionist_hours": 8.5,
+      "playtime_estimate_type": "HowLongToBeat community average",
+      "playtime_source_url": "https://www.dekudeals.com/items/far-cry-3-blood-dragon",
+      "playtime_confidence": "medium",
+      "playtime_last_verified": "2026-12-25",
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average",
+      "playtime_hours": "4.5-8.5 Hours",
+      "localized_descriptions": {
+        "lt": "Metai 2007-ieji, pasaulis vis dar neatsigavo po branduolinio karo, o JAV siunčia kibernetinį karį Reksą Koltą ištirti paslaptingą salą. Ten laukia pašėlę mokslininkai, žudikai kiborgai ir lazeriais šaudantys kraujo drakonai. Tai spalvinga aštuntojo dešimtmečio veiksmo filmų parodija, kurioje derinami šaulio veiksmas, atviri plotai, futuristiniai ginklai ir sąmoningai perdėtas humoras.",
+        "en": "It is 2007, the world is still recovering from nuclear war, and the US sends cyber commando Rex Colt to investigate a mysterious island. He finds rogue scientists, killer cyborgs and Blood Dragons with laser eyes. This neon-soaked shooter turns the excess of eighties action cinema into a playful adventure filled with open combat spaces, futuristic weapons and deliberately outrageous humour.",
+        "de": "Das Jahr ist 2007, die Welt erholt sich noch immer von einem Atomkrieg und die USA schicken den Cyberkommandosoldaten Rex Colt auf eine geheimnisvolle Insel. Dort warten abtrünnige Wissenschaftler, Killer-Cyborgs und blutige Drachen mit Laseraugen. Dieser neonfarbene Shooter parodiert den übertriebenen Actionfilm der Achtziger mit offenen Gefechten, futuristischen Waffen und bewusst überdrehtem Humor.",
+        "fr": "Nous sommes en 2007, le monde se remet encore d'une guerre nucléaire et les États-Unis envoient le commando cybernétique Rex Colt enquêter sur une île mystérieuse. Il y découvre des scientifiques rebelles, des cyborgs meurtriers et des dragons sanguinaires capables de tirer des lasers. Ce jeu de tir néon détourne les excès du cinéma d'action des années 80 avec des combats ouverts, des armes futuristes et un humour volontairement démesuré.",
+        "es": "Es 2007, el mundo todavía se recupera de una guerra nuclear y Estados Unidos envía al comando cibernético Rex Colt a investigar una isla misteriosa. Allí encuentra científicos rebeldes, ciborgs asesinos y dragones sangrientos que disparan láseres. Este juego de acción de estética neón parodia el cine ochentero con combates abiertos, armas futuristas y un humor deliberadamente exagerado."
+      },
+      "editorial": {
+        "playtime_source_label": "Deku Deals / HowLongToBeat",
+        "playtime_source_url": "https://www.dekudeals.com/items/far-cry-3-blood-dragon",
+        "playtime_last_verified": "2026-12-25",
+        "description_source_url": "https://www.ubisoft.com/en-us/game/far-cry/far-cry-3-blood-dragon",
+        "description_last_verified": "2026-12-25",
+        "description_style": "Original multilingual editorial description based on the official developer or publisher overview"
+      },
+      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00"
     },
     {
       "game_modes": [
@@ -24918,7 +25420,7 @@
         "Open World"
       ],
       "playtime_category": "Tight Campaign",
-      "playtime_hours": "6-9 Hours",
+      "playtime_hours": "4.5-8.5 Hours",
       "community_total": 6,
       "community_status_counts": {
         "completed": 2,
@@ -24980,7 +25482,34 @@
       "product_id": "9NVJ4L71DF5Q",
       "source_product_ids": [
         "9NVJ4L71DF5Q"
-      ]
+      ],
+      "main_story_hours": 4.5,
+      "main_plus_extras_hours": 7,
+      "completionist_hours": 8.5,
+      "playtime_estimate_type": "HowLongToBeat community average",
+      "playtime_source_url": "https://www.dekudeals.com/items/far-cry-3-blood-dragon",
+      "playtime_confidence": "medium",
+      "playtime_last_verified": "2026-12-25",
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average",
+      "localized_descriptions": {
+        "lt": "Sugrįžk į pašėlusį retro futuristinį pasaulį, kuriame seržantas Reksas Koltas turi sustabdyti slaptą eksperimentą atokioje saloje. Neoninės spalvos, analoginės sintezatorių melodijos, kiborgai ir milžiniški kraujo drakonai sukuria sąmoningai perdėtą veiksmo nuotykį. Classic Edition leidžia vėl patirti atskirą Far Cry 3 istoriją, kurioje svarbiausia greita kova ir šmaikšti mokslinės fantastikos parodija.",
+        "en": "Return to a wild retro-futuristic world where Sergeant Rex Colt must stop a secret experiment on a remote island. Neon colours, synth-driven music, killer cyborgs and enormous Blood Dragons create an intentionally over-the-top action adventure. This Classic Edition brings back the standalone Far Cry 3 spin-off, built around fast combat and a tongue-in-cheek science-fiction setting.",
+        "de": "Kehre in eine durchgeknallte retrofuturistische Welt zurück, in der Sergeant Rex Colt ein geheimes Experiment auf einer abgelegenen Insel stoppen muss. Neonfarben, Synthesizerklänge, Killer-Cyborgs und riesige Blood Dragons sorgen für ein bewusst überdrehtes Actionabenteuer. Die Classic Edition bringt das eigenständige Far-Cry-3-Abenteuer zurück, das schnelle Gefechte mit augenzwinkernder Science-Fiction verbindet.",
+        "fr": "Retrouvez un univers rétrofuturiste déjanté dans lequel le sergent Rex Colt doit arrêter une expérience secrète sur une île isolée. Couleurs néon, musique aux synthétiseurs, cyborgs meurtriers et immenses Blood Dragons composent une aventure d'action volontairement excessive. La Classic Edition permet de redécouvrir cette histoire indépendante liée à Far Cry 3, entre combats rapides et science-fiction irrévérencieuse.",
+        "es": "Regresa a un mundo retrofuturista desatado en el que el sargento Rex Colt debe detener un experimento secreto en una isla remota. Los colores neón, la música de sintetizador, los ciborgs asesinos y los enormes Blood Dragons dan forma a una aventura de acción deliberadamente exagerada. La Classic Edition recupera esta historia independiente de Far Cry 3, con combates rápidos y ciencia ficción llena de humor."
+      },
+      "editorial": {
+        "playtime_source_label": "Deku Deals / HowLongToBeat",
+        "playtime_source_url": "https://www.dekudeals.com/items/far-cry-3-blood-dragon",
+        "playtime_last_verified": "2026-12-25",
+        "description_source_url": "https://www.ubisoft.com/en-us/game/far-cry/far-cry-3-blood-dragon",
+        "description_last_verified": "2026-12-25",
+        "description_style": "Original multilingual editorial description based on the official developer or publisher overview"
+      },
+      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00"
     },
     {
       "game_modes": [
@@ -27400,9 +27929,9 @@
         "Racing & flying"
       ],
       "platforms": [
+        "PC (Microsoft Windows)",
         "Xbox One",
         "Xbox Series X|S",
-        "PC (Microsoft Windows)",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {
@@ -27468,8 +27997,8 @@
         "Racing & flying"
       ],
       "platforms": [
-        "PC (Microsoft Windows)",
         "Xbox Series X|S",
+        "PC (Microsoft Windows)",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {
@@ -28018,9 +28547,9 @@
         "Shooter"
       ],
       "platforms": [
+        "PC (Microsoft Windows)",
         "Xbox One",
         "Xbox Series X|S",
-        "PC (Microsoft Windows)",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {
@@ -30362,9 +30891,9 @@
         "Shooter"
       ],
       "platforms": [
-        "PC (Microsoft Windows)",
         "Xbox One",
         "Xbox Series X|S",
+        "PC (Microsoft Windows)",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {
@@ -36058,7 +36587,7 @@
         "Sci-Fi"
       ],
       "playtime_category": "Short & Sweet",
-      "playtime_hours": "3-5 Hours",
+      "playtime_hours": "3.5-11.5 Hours",
       "community_total": 6,
       "community_status_counts": {
         "playing": 2,
@@ -36133,7 +36662,34 @@
       "product_id": "9N79TQTZTQQ4",
       "source_product_ids": [
         "9N79TQTZTQQ4"
-      ]
+      ],
+      "main_story_hours": 3.5,
+      "main_plus_extras_hours": 5.5,
+      "completionist_hours": 11.5,
+      "playtime_estimate_type": "HowLongToBeat community average",
+      "playtime_source_url": "https://www.dekudeals.com/items/marvel-cosmic-invasion",
+      "playtime_confidence": "medium",
+      "playtime_last_verified": "2026-12-25",
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average",
+      "localized_descriptions": {
+        "lt": "Annihilus paleidžia Anihiliacijos bangą, kuri grasina sunaikinti visą gyvybę galaktikoje. Į kovą stoja penkiolika Marvel herojų, tarp jų Žmogus Voras, Wolverine, Kapitonas Amerika ir Juodoji Pantera. Pasirink du veikėjus komandai, keisk juos mūšio metu ir kurk galingus sinchronizuotus smūgius. Keliauk nuo Niujorko iki Negatyviosios zonos spalvingame retro stiliaus muštynių nuotykyje.",
+        "en": "Annihilus unleashes the Annihilation Wave, threatening every living world across the galaxy. Fifteen Marvel heroes answer the call, including Spider-Man, Wolverine, Captain America and Black Panther. Choose a pair for each stage, switch between them during combat and combine their powers into powerful team attacks. Fight from New York City to the Negative Zone in a colourful retro-inspired beat 'em up adventure.",
+        "de": "Annihilus entfesselt die Vernichtungswelle und bedroht damit alles Leben in der Galaxie. Fünfzehn Marvel-Helden stellen sich der Gefahr, darunter Spider-Man, Wolverine, Captain America und Black Panther. Wähle für jede Mission zwei Figuren, wechsle im Kampf zwischen ihnen und kombiniere ihre Kräfte zu gemeinsamen Spezialangriffen. Kämpfe dich von New York bis in die Negative Zone in einem farbenfrohen Beat'em-up im Retro-Stil.",
+        "fr": "Annihilus déclenche la Vague d'Annihilation, une menace qui met en péril toute vie dans la galaxie. Quinze héros Marvel répondent à l'appel, parmi lesquels Spider-Man, Wolverine, Captain America et Black Panther. Choisissez deux personnages pour chaque niveau, passez de l'un à l'autre pendant les combats et combinez leurs pouvoirs en attaques d'équipe. De New York à la Zone négative, l'aventure prend la forme d'un beat'em up coloré au style rétro.",
+        "es": "Annihilus desata la Ola de Aniquilación, una amenaza que pone en peligro toda la vida de la galaxia. Quince héroes de Marvel acuden a combatirla, entre ellos Spider-Man, Wolverine, el Capitán América y Black Panther. Elige dos personajes para cada fase, alterna entre ellos durante los combates y combina sus poderes en ataques conjuntos. Viaja de Nueva York a la Zona Negativa en una aventura de acción con estética retro."
+      },
+      "editorial": {
+        "playtime_source_label": "Deku Deals / HowLongToBeat",
+        "playtime_source_url": "https://www.dekudeals.com/items/marvel-cosmic-invasion",
+        "playtime_last_verified": "2026-12-25",
+        "description_source_url": "https://www.dotemu.com/games/marvel-cosmic-invasion/",
+        "description_last_verified": "2026-12-25",
+        "description_style": "Original multilingual editorial description based on the official developer or publisher overview"
+      },
+      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00"
     },
     {
       "game_modes": [
@@ -38207,7 +38763,7 @@
         "Fantasy"
       ],
       "playtime_category": "Tight Campaign",
-      "playtime_hours": "6-9 Hours",
+      "playtime_hours": "9-21.5 Hours",
       "community_rating": 4.0,
       "community_sentiment": "Very Positive",
       "community_rating_count": 1,
@@ -38274,7 +38830,24 @@
       "product_id": "9PM3J18QM4Q3",
       "source_product_ids": [
         "9PM3J18QM4Q3"
-      ]
+      ],
+      "main_story_hours": 9,
+      "main_plus_extras_hours": 13,
+      "completionist_hours": 21.5,
+      "playtime_estimate_type": "HowLongToBeat community average",
+      "playtime_source_url": "https://www.dekudeals.com/items/minecraft-dungeons-ii",
+      "playtime_confidence": "medium",
+      "playtime_last_verified": "2026-12-25",
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average",
+      "editorial": {
+        "playtime_source_label": "Deku Deals / HowLongToBeat",
+        "playtime_source_url": "https://www.dekudeals.com/items/minecraft-dungeons-ii",
+        "playtime_last_verified": "2026-12-25"
+      },
+      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00"
     },
     {
       "game_modes": [
@@ -39220,7 +39793,7 @@
         "Fantasy"
       ],
       "playtime_category": "Hearty Journey",
-      "playtime_hours": "25-39 Hours",
+      "playtime_hours": "5.5-134 Hours",
       "community_rating": 3.5,
       "community_sentiment": "Mostly Positive",
       "community_rating_count": 1,
@@ -39302,7 +39875,24 @@
       "product_id": "9NJC29JG70LM",
       "source_product_ids": [
         "9NJC29JG70LM"
-      ]
+      ],
+      "main_story_hours": 5.5,
+      "main_plus_extras_hours": 37.5,
+      "completionist_hours": 134,
+      "playtime_estimate_type": "HowLongToBeat community average",
+      "playtime_source_url": "https://www.dekudeals.com/items/monster-train-2",
+      "playtime_confidence": "medium",
+      "playtime_last_verified": "2026-12-25",
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average",
+      "editorial": {
+        "playtime_source_label": "Deku Deals / HowLongToBeat",
+        "playtime_source_url": "https://www.dekudeals.com/items/monster-train-2",
+        "playtime_last_verified": "2026-12-25"
+      },
+      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00"
     },
     {
       "game_modes": [
@@ -43024,7 +43614,7 @@
         "Non-Fiction"
       ],
       "playtime_category": "Short & Sweet",
-      "playtime_hours": "3-5 Hours",
+      "playtime_hours": "5 Hours",
       "community_total": 2,
       "community_status_counts": {
         "no_interest": 2
@@ -43100,7 +43690,22 @@
       "product_id": "9PJRQHMCFQGS",
       "source_product_ids": [
         "9PJRQHMCFQGS"
-      ]
+      ],
+      "main_story_hours": 5,
+      "main_plus_extras_hours": 10,
+      "playtime_estimate_type": "HowLongToBeat community average",
+      "playtime_source_url": "https://www.dekudeals.com/items/pba-pro-bowling-2026",
+      "playtime_confidence": "medium",
+      "playtime_last_verified": "2026-12-25",
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours_type": "community_average",
+      "editorial": {
+        "playtime_source_label": "Deku Deals / HowLongToBeat",
+        "playtime_source_url": "https://www.dekudeals.com/items/pba-pro-bowling-2026",
+        "playtime_last_verified": "2026-12-25"
+      },
+      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00"
     },
     {
       "game_modes": [
@@ -43196,7 +43801,7 @@
       ],
       "game_style": [],
       "playtime_category": "Focused Adventure",
-      "playtime_hours": "10-14 Hours",
+      "playtime_hours": "5-38 Hours",
       "community_total": 3,
       "community_status_counts": {
         "no_interest": 2,
@@ -43256,7 +43861,24 @@
       "product_id": "BNCZHKWRZ7BR",
       "source_product_ids": [
         "BNCZHKWRZ7BR"
-      ]
+      ],
+      "main_story_hours": 5,
+      "main_plus_extras_hours": 12,
+      "completionist_hours": 38,
+      "playtime_estimate_type": "HowLongToBeat community average",
+      "playtime_source_url": "https://www.dekudeals.com/items/peggle-2",
+      "playtime_confidence": "medium",
+      "playtime_last_verified": "2026-12-25",
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average",
+      "editorial": {
+        "playtime_source_label": "Deku Deals / HowLongToBeat",
+        "playtime_source_url": "https://www.dekudeals.com/items/peggle-2",
+        "playtime_last_verified": "2026-12-25"
+      },
+      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00"
     },
     {
       "name": "Peggle® Nights",
@@ -47992,7 +48614,7 @@
         "Open World"
       ],
       "playtime_category": "Hearty Journey",
-      "playtime_hours": "25-39 Hours",
+      "playtime_hours": "15.5-97.5 Hours",
       "community_rating": 4.0,
       "community_sentiment": "Very Positive",
       "community_rating_count": 1,
@@ -48066,7 +48688,34 @@
       "product_id": "9P1RPXHWZ1C7",
       "source_product_ids": [
         "9P1RPXHWZ1C7"
-      ]
+      ],
+      "main_story_hours": 15.5,
+      "main_plus_extras_hours": 29,
+      "completionist_hours": 97.5,
+      "playtime_estimate_type": "HowLongToBeat community average",
+      "playtime_source_url": "https://www.dekudeals.com/items/riders-republic",
+      "playtime_confidence": "medium",
+      "playtime_last_verified": "2026-12-25",
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average",
+      "localized_descriptions": {
+        "lt": "Atvirame sporto pasaulyje gali akimirksniu persėsti ant dviračio, slidžių, snieglentės arba perskristi kalnus su sparnų kostiumu. Tyrinėk didžiules žymių JAV nacionalinių parkų teritorijas, dalyvauk masinėse lenktynėse ir ieškok naujų iššūkių skirtingose disciplinose. Sukurk savo sportininko stilių, tobulink įrangą ir varžykis su draugais viename bendrame kalnų žaidimų lauke.",
+        "en": "Enter a huge outdoor sports playground where you can switch between biking, skiing, snowboarding and wingsuit flying. Explore a living open world inspired by famous US national parks, join mass-start races and discover challenges across a wide range of disciplines. Shape your rider, improve your equipment and compete with friends in a shared mountain playground full of activities.",
+        "de": "Betritt einen riesigen Outdoor-Sportspielplatz und wechsle jederzeit zwischen Mountainbike, Ski, Snowboard und Wingsuit. Erkunde eine lebendige offene Welt, die von berühmten US-Nationalparks inspiriert ist, nimm an Massenrennen teil und meistere Herausforderungen in vielen Disziplinen. Gestalte deinen Sportler, verbessere deine Ausrüstung und tritt gemeinsam mit Freunden in einer weitläufigen Bergwelt an.",
+        "fr": "Découvrez un immense terrain de jeu de sports de plein air où vous pouvez passer du vélo au ski, au snowboard ou au wingsuit. Explorez un monde ouvert inspiré de célèbres parcs nationaux américains, participez à des courses de masse et relevez des défis dans de nombreuses disciplines. Personnalisez votre athlète, améliorez votre équipement et retrouvez vos amis dans un vaste espace de compétition partagé.",
+        "es": "Adéntrate en un enorme espacio de deportes al aire libre donde puedes pasar de la bicicleta al esquí, al snowboard o al traje aéreo. Explora un mundo abierto inspirado en famosos parques nacionales de Estados Unidos, participa en carreras multitudinarias y supera retos de distintas disciplinas. Personaliza a tu deportista, mejora tu equipo y compite con amigos en un gran entorno compartido."
+      },
+      "editorial": {
+        "playtime_source_label": "Deku Deals / HowLongToBeat",
+        "playtime_source_url": "https://www.dekudeals.com/items/riders-republic",
+        "playtime_last_verified": "2026-12-25",
+        "description_source_url": "https://www.ubisoft.com/en-us/games/riders-republic",
+        "description_last_verified": "2026-12-25",
+        "description_style": "Original multilingual editorial description based on the official developer or publisher overview"
+      },
+      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00"
     },
     {
       "name": "Rise of Nations: Extended Edition",
@@ -51310,7 +51959,7 @@
         "Kids"
       ],
       "playtime_category": "Tight Campaign",
-      "playtime_hours": "6-9 Hours",
+      "playtime_hours": "3.5-8 Hours",
       "community_total": 4,
       "community_status_counts": {
         "no_interest": 2,
@@ -51386,7 +52035,34 @@
       "product_id": "9NMF3KXT4P4G",
       "source_product_ids": [
         "9NMF3KXT4P4G"
-      ]
+      ],
+      "main_story_hours": 3.5,
+      "main_plus_extras_hours": 5,
+      "completionist_hours": 8,
+      "playtime_estimate_type": "HowLongToBeat community average",
+      "playtime_source_url": "https://www.dekudeals.com/items/spongebob-squarepants-the-patrick-star-game",
+      "playtime_confidence": "medium",
+      "playtime_last_verified": "2026-12-25",
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average",
+      "localized_descriptions": {
+        "lt": "Bikini Bottom tampa Patriko smėlio dėže, kurioje gali išbandyti beveik bet kokią pašėlusią idėją. Skraidyk su skėčiu, ieškok lobio šiukšlyne, kelk chaosą ponios Puff pykčio kambaryje ir naudok aplinkos daiktus netikėtiems pokštams. Sutik Kempiniuką, Sandy, poną Krabą bei kitus draugus, vykdyk jų iššūkius arba tiesiog tyrinėk miestą savaip.",
+        "en": "Bikini Bottom becomes Patrick's personal playground, where almost any silly idea can turn into an activity. Glide with a parasol, hunt for treasure in the Dump, cause chaos in Mrs. Puff's Rage Room and use everyday objects in unexpected ways. Meet SpongeBob, Sandy, Mr. Krabs and other familiar faces, take on their challenges or simply explore the city at your own pace.",
+        "de": "Bikini Bottom wird zu Patricks persönlichem Spielplatz, auf dem fast jede verrückte Idee zur Aktivität werden kann. Gleite mit einem Sonnenschirm durch die Luft, suche im Müllberg nach Schätzen, stifte Chaos in Mrs. Puffs Rage Room und nutze Alltagsgegenstände auf unerwartete Weise. Triff SpongeBob, Sandy, Mr. Krabs und weitere bekannte Figuren, meistere ihre Aufgaben oder erkunde die Stadt in deinem Tempo.",
+        "fr": "Bikini Bottom devient le terrain de jeu personnel de Patrick, où presque toutes les idées farfelues peuvent devenir une activité. Planez avec un parasol, cherchez des trésors dans la décharge, semez le chaos dans la salle de colère de Madame Puff et détournez les objets du quotidien. Retrouvez Bob l'éponge, Sandy, Mr. Krabs et d'autres personnages, relevez leurs défis ou explorez la ville à votre rythme.",
+        "es": "Fondo de Bikini se convierte en el patio de juegos de Patricio, donde casi cualquier ocurrencia puede transformarse en una actividad. Planea con una sombrilla, busca tesoros en el vertedero, provoca el caos en la sala de furia de la señora Puff y utiliza objetos cotidianos de formas inesperadas. Encuentra a Bob Esponja, Arenita, Don Cangrejo y otros amigos, acepta sus retos o explora la ciudad a tu manera."
+      },
+      "editorial": {
+        "playtime_source_label": "Deku Deals / HowLongToBeat",
+        "playtime_source_url": "https://www.dekudeals.com/items/spongebob-squarepants-the-patrick-star-game",
+        "playtime_last_verified": "2026-12-25",
+        "description_source_url": "https://outrightgames.com/game/spongebob-squarepants-the-patrick-star-game/",
+        "description_last_verified": "2026-12-25",
+        "description_style": "Original multilingual editorial description based on the official developer or publisher overview"
+      },
+      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00"
     },
     {
       "game_modes": [
@@ -51568,7 +52244,7 @@
         "Action"
       ],
       "playtime_category": "Focused Adventure",
-      "playtime_hours": "10-14 Hours",
+      "playtime_hours": "8-35.5 Hours",
       "community_total": 3,
       "community_status_counts": {
         "queued": 1,
@@ -51639,7 +52315,24 @@
       "product_id": "BWK0Q0RQMH7V",
       "source_product_ids": [
         "BWK0Q0RQMH7V"
-      ]
+      ],
+      "main_story_hours": 8,
+      "main_plus_extras_hours": 14.5,
+      "completionist_hours": 35.5,
+      "playtime_estimate_type": "HowLongToBeat community average",
+      "playtime_source_url": "https://www.dekudeals.com/items/ssx",
+      "playtime_confidence": "medium",
+      "playtime_last_verified": "2026-12-25",
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average",
+      "editorial": {
+        "playtime_source_label": "Deku Deals / HowLongToBeat",
+        "playtime_source_url": "https://www.dekudeals.com/items/ssx",
+        "playtime_last_verified": "2026-12-25"
+      },
+      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00"
     },
     {
       "game_modes": [
@@ -53572,7 +54265,7 @@
         "Kids"
       ],
       "playtime_category": "Solid Campaign",
-      "playtime_hours": "15-24 Hours",
+      "playtime_hours": "18 Hours",
       "community_total": 3,
       "community_status_counts": {
         "no_interest": 3
@@ -53660,7 +54353,22 @@
       "source_product_ids": [
         "9NP6V9LFVJ87",
         "9P44PNW2MKHB"
-      ]
+      ],
+      "main_story_hours": 18,
+      "main_plus_extras_hours": 32,
+      "playtime_estimate_type": "HowLongToBeat community average",
+      "playtime_source_url": "https://www.dekudeals.com/items/super-mega-baseball-3",
+      "playtime_confidence": "medium",
+      "playtime_last_verified": "2026-12-25",
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours_type": "community_average",
+      "editorial": {
+        "playtime_source_label": "Deku Deals / HowLongToBeat",
+        "playtime_source_url": "https://www.dekudeals.com/items/super-mega-baseball-3",
+        "playtime_last_verified": "2026-12-25"
+      },
+      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00"
     },
     {
       "game_modes": [
@@ -53672,7 +54380,7 @@
         "Kids"
       ],
       "playtime_category": "Focused Adventure",
-      "playtime_hours": "10-14 Hours",
+      "playtime_hours": "12 Hours",
       "community_total": 5,
       "community_status_counts": {
         "no_interest": 5
@@ -53747,7 +54455,32 @@
       "source_product_ids": [
         "9N93V5M3TG4N",
         "9P96HK15H8W8"
-      ]
+      ],
+      "main_story_hours": 12,
+      "main_plus_extras_hours": 18.5,
+      "playtime_estimate_type": "HowLongToBeat community average",
+      "playtime_source_url": "https://www.dekudeals.com/items/super-mega-baseball-4-standard-edition",
+      "playtime_confidence": "medium",
+      "playtime_last_verified": "2026-12-25",
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours_type": "community_average",
+      "localized_descriptions": {
+        "lt": "Į aikštę sugrįžta spalvingas arkadinio beisbolo ir gilios sporto simuliacijos derinys. Kurk komandą iš daugiau nei dviejų šimtų legendinių žaidėjų, rinkis stadionus ir vadovauk klubui per sezoną. Nauji stadionai, patobulintas pristatymas ir išplėstas kelių platformų žaidimas suteikia daugiau būdų susitikti su draugais, o kiekviena ataka reikalauja tinkamo laiko ir tikslių sprendimų.",
+        "en": "The series returns with its blend of accessible arcade baseball and deeper sports simulation. Build a roster from more than two hundred legendary players, choose your stadiums and lead a club through a season. New ballparks, upgraded presentation and expanded cross-platform multiplayer create more ways to play with friends, while every at-bat rewards good timing and smart decisions.",
+        "de": "Die Serie kehrt mit ihrer Mischung aus zugänglichem Arcade-Baseball und anspruchsvoller Sportsimulation zurück. Stelle ein Team aus mehr als zweihundert legendären Spielern zusammen, wähle deine Stadien und führe deinen Verein durch eine Saison. Neue Ballparks, eine verbesserte Präsentation und erweitertes plattformübergreifendes Mehrspieler-Spiel bieten mehr Möglichkeiten mit Freunden, während gutes Timing und kluge Entscheidungen am Schlag entscheidend bleiben.",
+        "fr": "La série revient avec son mélange de baseball arcade accessible et de simulation sportive plus profonde. Composez un effectif de plus de deux cents légendes, choisissez vos stades et guidez votre équipe pendant une saison. De nouveaux terrains, une présentation améliorée et un multijoueur multiplateforme étendu offrent davantage de façons de jouer avec vos amis. Chaque passage à la batte récompense le bon timing et les décisions réfléchies.",
+        "es": "La serie vuelve con su combinación de béisbol arcade accesible y simulación deportiva más profunda. Forma una plantilla con más de doscientos jugadores legendarios, elige tus estadios y dirige un club durante la temporada. Los nuevos campos, una presentación mejorada y el multijugador ampliado entre plataformas ofrecen más formas de jugar con amigos, mientras que cada turno al bate exige buenos reflejos y decisiones acertadas."
+      },
+      "editorial": {
+        "playtime_source_label": "Deku Deals / HowLongToBeat",
+        "playtime_source_url": "https://www.dekudeals.com/items/super-mega-baseball-4-standard-edition",
+        "playtime_last_verified": "2026-12-25",
+        "description_source_url": "https://www.ea.com/games/super-mega-baseball/super-mega-baseball-4",
+        "description_last_verified": "2026-12-25",
+        "description_style": "Original multilingual editorial description based on the official developer or publisher overview"
+      },
+      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00"
     },
     {
       "game_modes": [
@@ -53940,7 +54673,7 @@
         "Fantasy"
       ],
       "playtime_category": "Focused Adventure",
-      "playtime_hours": "10-14 Hours",
+      "playtime_hours": "7.5-10.5 Hours",
       "community_rating": 4.0,
       "community_sentiment": "Very Positive",
       "community_rating_count": 1,
@@ -54030,7 +54763,34 @@
       "source_product_ids": [
         "9NNNMBXFFG4W",
         "9N6KPQ0XMT2B"
-      ]
+      ],
+      "main_story_hours": 7.5,
+      "main_plus_extras_hours": 10,
+      "completionist_hours": 10.5,
+      "playtime_estimate_type": "HowLongToBeat community average",
+      "playtime_source_url": "https://www.dekudeals.com/items/tales-of-kenzera-zau?platform=all",
+      "playtime_confidence": "medium",
+      "playtime_last_verified": "2026-12-25",
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average",
+      "localized_descriptions": {
+        "lt": "Po tėvo netekties jaunas šamanas Zau leidžiasi į kelionę, kurioje mėgina sudaryti sandorį su Mirties dievu ir susigrąžinti artimą žmogų iš anapusybės. Kelyje per Bantu mitais įkvėptas žemes jis pasitelkia Saulės ir Mėnulio kaukių galias, kovoja su neramiomis dvasiomis, įveikia platforminius iššūkius ir sprendžia aplinkos galvosūkius. Tai jautri istorija apie gedulą, drąsą ir viltį.",
+        "en": "After losing his father, young shaman Zau begins a journey to bargain with the God of Death and bring his loved one back from the darkness. Across lands inspired by Bantu mythology, he wields the powers of the Sun and Moon masks, faces restless spirits, masters platforming challenges and solves environmental puzzles. The adventure explores grief, resilience and the hope that helps us move forward.",
+        "de": "Nach dem Verlust seines Vaters begibt sich der junge Schamane Zau auf eine Reise, um mit dem Gott des Todes zu verhandeln und einen geliebten Menschen zurückzuholen. In einer von Bantu-Mythen inspirierten Welt nutzt er die Kräfte der Sonnen- und Mondmaske, stellt sich ruhelosen Geistern, meistert Plattformpassagen und löst Umgebungsrätsel. Das Abenteuer erzählt von Trauer, Widerstandskraft und neuer Hoffnung.",
+        "fr": "Après la perte de son père, le jeune chaman Zau entreprend un voyage pour négocier avec le Dieu de la Mort et ramener un être cher des ténèbres. Dans des contrées inspirées des mythes bantous, il utilise les pouvoirs des masques du Soleil et de la Lune, affronte des esprits tourmentés, relève des défis de plateforme et résout des énigmes environnementales. L'aventure parle du deuil, du courage et de l'espoir.",
+        "es": "Tras perder a su padre, el joven chamán Zau emprende un viaje para negociar con el Dios de la Muerte y recuperar a alguien querido de la oscuridad. En tierras inspiradas en los mitos bantúes, utiliza los poderes de las máscaras del Sol y la Luna, se enfrenta a espíritus inquietos, supera desafíos de plataformas y resuelve puzles ambientales. La aventura explora el duelo, la fortaleza y la esperanza."
+      },
+      "editorial": {
+        "playtime_source_label": "Deku Deals / HowLongToBeat",
+        "playtime_source_url": "https://www.dekudeals.com/items/tales-of-kenzera-zau?platform=all",
+        "playtime_last_verified": "2026-12-25",
+        "description_source_url": "https://www.ea.com/games/tales-of-kenzera/zau",
+        "description_last_verified": "2026-12-25",
+        "description_style": "Original multilingual editorial description based on the official developer or publisher overview"
+      },
+      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00"
     },
     {
       "game_modes": [
@@ -57621,7 +58381,7 @@
         "Historical"
       ],
       "playtime_category": "Hearty Journey",
-      "playtime_hours": "25-39 Hours",
+      "playtime_hours": "37.5 Hours",
       "community_total": 2,
       "community_status_counts": {
         "queued": 2
@@ -57693,7 +58453,22 @@
       "source_product_ids": [
         "9NPGPDCXWJQ7",
         "9N10HHMXFFC5"
-      ]
+      ],
+      "main_story_hours": 37.5,
+      "main_plus_extras_hours": 38,
+      "playtime_estimate_type": "HowLongToBeat community average",
+      "playtime_source_url": "https://www.dekudeals.com/items/the-settlers-new-allies",
+      "playtime_confidence": "medium",
+      "playtime_last_verified": "2026-12-25",
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours_type": "community_average",
+      "editorial": {
+        "playtime_source_label": "Deku Deals / HowLongToBeat",
+        "playtime_source_url": "https://www.dekudeals.com/items/the-settlers-new-allies",
+        "playtime_last_verified": "2026-12-25"
+      },
+      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00"
     },
     {
       "game_modes": [
@@ -59067,7 +59842,7 @@
         "Warfare"
       ],
       "playtime_category": "Lengthy Expedition",
-      "playtime_hours": "40-59 Hours",
+      "playtime_hours": "23.5-99.5 Hours",
       "community_rating": 4.5,
       "community_sentiment": "Very Positive",
       "community_rating_count": 1,
@@ -59155,7 +59930,34 @@
       "source_product_ids": [
         "C3VVNLQQ54F8",
         "9PKJ0532DTCW"
-      ]
+      ],
+      "main_story_hours": 23.5,
+      "main_plus_extras_hours": 55,
+      "completionist_hours": 99.5,
+      "playtime_estimate_type": "HowLongToBeat community average",
+      "playtime_source_url": "https://platprices.com/game/3675-tom-clancys-ghost-recon-breakpoint",
+      "playtime_confidence": "medium",
+      "playtime_last_verified": "2026-12-25",
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average",
+      "localized_descriptions": {
+        "lt": "Auroa saloje tavo specialiųjų pajėgų būrys tampa taikiniu, kai priešiška grupuotė perima pažangių karinių technologijų kontrolę. Išlik atšiauriame atvirame pasaulyje, rink žvalgybos informaciją ir rinkis, ar veikti tyliai, ar pulti tiesiogiai. Gali keliauti vienas arba su draugais, pritaikyti klasę, ginklus ir taktiką pagal kiekvieną operaciją.",
+        "en": "Your special operations unit becomes the target on Auroa after a rogue faction seizes control of advanced military technology. Survive across a harsh open world, gather intelligence and decide whether to approach each mission with stealth or direct force. Play alone or with friends, then tailor your class, weapons and tactics to the operation ahead.",
+        "de": "Auf der Insel Auroa wird deine Spezialeinheit zur Zielscheibe, nachdem eine abtrünnige Gruppe die Kontrolle über fortschrittliche Militärtechnik übernommen hat. Überlebe in einer rauen offenen Welt, sammle Informationen und entscheide bei jedem Einsatz zwischen lautlosem Vorgehen und direktem Angriff. Spiele allein oder mit Freunden und passe Klasse, Waffen und Taktik an die Mission an.",
+        "fr": "Sur l'île d'Auroa, votre unité d'opérations spéciales devient la cible d'une faction rebelle qui a pris le contrôle de technologies militaires avancées. Survivez dans un vaste monde ouvert, recueillez des renseignements et choisissez entre infiltration discrète et assaut direct. Jouez en solo ou avec des amis, puis adaptez votre classe, vos armes et vos tactiques à chaque opération.",
+        "es": "En la isla de Auroa, tu unidad de operaciones especiales se convierte en objetivo de una facción rebelde que ha tomado el control de tecnología militar avanzada. Sobrevive en un mundo abierto hostil, reúne información y decide si afrontas cada misión con sigilo o mediante un ataque directo. Juega en solitario o con amigos y adapta tu clase, armas y tácticas a cada operación."
+      },
+      "editorial": {
+        "playtime_source_label": "PlatPrices / HowLongToBeat",
+        "playtime_source_url": "https://platprices.com/game/3675-tom-clancys-ghost-recon-breakpoint",
+        "playtime_last_verified": "2026-12-25",
+        "description_source_url": "https://www.ubisoft.com/en-us/games/tom-clancys-ghost-recon-breakpoint",
+        "description_last_verified": "2026-12-25",
+        "description_style": "Original multilingual editorial description based on the official developer or publisher overview"
+      },
+      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00"
     },
     {
       "name": "Tom Clancy's Rainbow Six Siege - Elite Edition",
@@ -59967,7 +60769,7 @@
         "Open World"
       ],
       "playtime_category": "Lengthy Expedition",
-      "playtime_hours": "40-59 Hours",
+      "playtime_hours": "14-130 Hours",
       "community_rating": 4.5,
       "community_sentiment": "Very Positive",
       "community_rating_count": 1,
@@ -60041,7 +60843,34 @@
       "source_product_ids": [
         "C3SQQG5Q6Z64",
         "9N2SB04LKPFP"
-      ]
+      ],
+      "main_story_hours": 14,
+      "main_plus_extras_hours": 35,
+      "completionist_hours": 130,
+      "playtime_estimate_type": "HowLongToBeat community average",
+      "playtime_source_url": "https://www.dekudeals.com/items/trackmania-turbo",
+      "playtime_confidence": "medium",
+      "playtime_last_verified": "2026-12-25",
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average",
+      "localized_descriptions": {
+        "lt": "Šiame arkadiniame lenktynių pasaulyje svarbiausia rasti tobulą trajektoriją ir pasiekti geriausią laiką. Įveik daugiau nei du šimtus trasų keturiose skirtingose aplinkose, nuo tropinių magnetinių kalnelių iki kanjonų ir stadionų. Kampanijoje atrakink naujus iššūkius, kurk savus maršrutus su Trackbuilder įrankiu arba varžykis su draugais vietiniame ir internetiniame režimuose.",
+        "en": "This arcade racing playground is all about finding the perfect line and chasing the fastest time. Take on more than two hundred tracks across four distinct environments, from tropical magnetic coasters to canyons and stadium circuits. Progress through the campaign, build your own routes with Trackbuilder or challenge friends in local split-screen and online races.",
+        "de": "In dieser Arcade-Rennwelt dreht sich alles um die perfekte Linie und die schnellste Zeit. Meistere mehr als zweihundert Strecken in vier unterschiedlichen Umgebungen, von tropischen Magnetbahnen bis zu Canyons und Stadionkursen. Schalte in der Kampagne neue Herausforderungen frei, entwirf mit Trackbuilder eigene Strecken oder tritt lokal und online gegen Freunde an.",
+        "fr": "Dans cet univers de course arcade, tout repose sur la trajectoire parfaite et le meilleur chrono. Parcourez plus de deux cents circuits répartis dans quatre environnements, des montagnes russes magnétiques tropicales aux canyons et aux stades. Progressez dans la campagne, créez vos propres pistes avec Trackbuilder ou défiez vos amis en écran partagé et en ligne.",
+        "es": "Este universo de carreras arcade gira en torno a encontrar la trazada perfecta y conseguir el mejor tiempo. Supera más de doscientas pistas en cuatro entornos distintos, desde montañas rusas magnéticas tropicales hasta cañones y circuitos de estadio. Avanza en la campaña, diseña tus propios recorridos con Trackbuilder o reta a tus amigos en pantalla dividida y en línea."
+      },
+      "editorial": {
+        "playtime_source_label": "Deku Deals / HowLongToBeat",
+        "playtime_source_url": "https://www.dekudeals.com/items/trackmania-turbo",
+        "playtime_last_verified": "2026-12-25",
+        "description_source_url": "https://www.ubisoft.com/en-us/games/trackmania-turbo",
+        "description_last_verified": "2026-12-25",
+        "description_style": "Original multilingual editorial description based on the official developer or publisher overview"
+      },
+      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00"
     },
     {
       "game_modes": [
@@ -63074,7 +63903,25 @@
       "product_id": "BXZWT67JBZJH",
       "source_product_ids": [
         "BXZWT67JBZJH"
-      ]
+      ],
+      "main_story_hours": 10.8,
+      "main_plus_extras_hours": 28.8,
+      "completionist_hours": 124.4,
+      "playtime_estimate_type": "HowLongToBeat community average",
+      "playtime_source_url": "https://gamingpickz.com/games/warhammer-vermintide-2/",
+      "playtime_confidence": "medium",
+      "playtime_last_verified": "2026-12-25",
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average",
+      "playtime_hours": "10.8-124.4 Hours",
+      "editorial": {
+        "playtime_source_label": "GamingPickz / HowLongToBeat community submissions",
+        "playtime_source_url": "https://gamingpickz.com/games/warhammer-vermintide-2/",
+        "playtime_last_verified": "2026-12-25"
+      },
+      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00"
     },
     {
       "game_modes": [
@@ -63479,7 +64326,7 @@
         "Open World"
       ],
       "playtime_category": "Hearty Journey",
-      "playtime_hours": "25-39 Hours",
+      "playtime_hours": "18-50.5 Hours",
       "community_total": 12,
       "community_status_counts": {
         "interested": 5,
@@ -63569,7 +64416,24 @@
       "source_product_ids": [
         "C1WRX8ZD77M9",
         "9MXG725MBV3N"
-      ]
+      ],
+      "main_story_hours": 18,
+      "main_plus_extras_hours": 33,
+      "completionist_hours": 50.5,
+      "playtime_estimate_type": "HowLongToBeat community average",
+      "playtime_source_url": "https://platprices.com/game/68159-watch-dogs-legion",
+      "playtime_confidence": "medium",
+      "playtime_last_verified": "2026-12-25",
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average",
+      "editorial": {
+        "playtime_source_label": "PlatPrices / HowLongToBeat",
+        "playtime_source_url": "https://platprices.com/game/68159-watch-dogs-legion",
+        "playtime_last_verified": "2026-12-25"
+      },
+      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00"
     },
     {
       "game_modes": [
@@ -63779,7 +64643,7 @@
         "Horror"
       ],
       "playtime_category": "Tight Campaign",
-      "playtime_hours": "6-9 Hours",
+      "playtime_hours": "9-12 Hours",
       "community_rating": 5.0,
       "community_sentiment": "Overwhelmingly Positive",
       "community_rating_count": 1,
@@ -63848,7 +64712,24 @@
       "product_id": "9PLH7R84GJWP",
       "source_product_ids": [
         "9PLH7R84GJWP"
-      ]
+      ],
+      "main_story_hours": 9,
+      "main_plus_extras_hours": 10.5,
+      "completionist_hours": 12,
+      "playtime_estimate_type": "HowLongToBeat community average",
+      "playtime_source_url": "https://www.gog.com/en/game/well_dweller",
+      "playtime_confidence": "medium",
+      "playtime_last_verified": "2026-12-25",
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average",
+      "editorial": {
+        "playtime_source_label": "GOG / HowLongToBeat",
+        "playtime_source_url": "https://www.gog.com/en/game/well_dweller",
+        "playtime_last_verified": "2026-12-25"
+      },
+      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00"
     },
     {
       "game_modes": [
@@ -66330,7 +67211,7 @@
   },
   "local_catalogue": {
     "source": "Subli.one persistent local catalogue",
-    "generated_at": "2026-12-25T00:55:48+00:00",
+    "generated_at": "2026-12-25T01:04:06+00:00",
     "record_count": 771,
     "active_count": 771,
     "dlc_record_count": 3,

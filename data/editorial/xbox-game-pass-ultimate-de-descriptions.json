@@ -1,7 +1,7 @@
 {
   "locale": "de-DE",
   "updated_at": "2026-12-25T00:00:00+00:00",
-  "description_count": 740,
+  "description_count": 755,
   "games": {
     "1000xResist": {
       "description": "1000xRESIST ist ein atmosphärisches Science-Fiction-Abenteuer über Erinnerung, Identität und das Überleben der Menschheit. Eine außerirdische Spezies hat eine tödliche Krankheit auf die Erde gebracht; die wenigen Überlebenden leben tausend Jahre später unter der Führung der unsterblichen ALLMUTTER Iris in unterirdischen Anlagen. Du spielst eine Beobachterin, die Erinnerungen aus verschiedenen Perspektiven erlebt - bis eine verstörende Wahrheit das gesamte Weltbild ins Wanken bringt. Besonders spannend ist die Erzählweise, die Themen wie Trauma, Loyalität und Macht miteinander verknüpft."
@@ -16,13 +16,13 @@
       "description": "Der Name ist Programm: In A Game About Digging A Hole beginnst du im Garten eines neu gekauften Hauses und gräbst dich Schritt für Schritt in die Tiefe. Sammle Rohstoffe, verkaufe deine Funde und investiere den Erlös in bessere Werkzeuge, damit du immer tiefer vordringen kannst. Hinter dem minimalistischen Konzept steckt ein angenehm motivierender Kreislauf aus Graben, Aufrüsten und Entdecken. Was verbirgt sich wohl ganz unten?"
     },
     "A Way Out": {
-      "description": "A Way Out ist ein storygetriebenes Abenteuer, das ausschließlich für zwei Spieler entwickelt wurde - lokal im Splitscreen oder online. Du und dein Mitspieler übernehmt Leo und Vincent, zwei Gefangene, die gemeinsam aus dem Gefängnis ausbrechen und anschließend ganz unterschiedliche Herausforderungen meistern müssen. Beide Figuren erleben die Handlung oft gleichzeitig aus ihrer eigenen Perspektive, sodass Zusammenarbeit und Timing entscheidend sind. Entwickelt wurde das Spiel von Hazelight unter der Leitung von Josef Fares, dessen Fokus auf kooperativen Erlebnissen liegt."
+      "description": "Leo und Vincent sitzen aus ganz unterschiedlichen Gründen im Gefängnis, doch ihr Wunsch nach Freiheit führt sie in eine Zweckgemeinschaft. Das Abenteuer ist für zwei Personen gedacht und verbindet Fluchtplanung, Rätsel und wechselnde Spielsituationen, bei denen Vertrauen und Zusammenarbeit entscheidend sind."
     },
     "Abiotic Factor": {
-      "description": "Abiotic Factor versetzt dich in eine geheime Forschungseinrichtung, in der ein Experiment katastrophal schiefgeht und übernatürliche Gefahren durch die Gänge streifen. Als Wissenschaftler - allein oder mit bis zu fünf weiteren Spielern - musst du Ressourcen sammeln, Werkzeuge herstellen, Nahrung organisieren und einen sicheren Unterschlupf aufbauen. Statt klassischer Soldaten steuerst du ganz normale Forschende, die mit Einfallsreichtum und improvisierter Technik überleben. Die Mischung aus Science-Fiction, Crafting und kooperativem Survival sorgt für ungewöhnliche Situationen."
+      "description": "Im Forschungskomplex von GATE wird wissenschaftliche Neugier zum Überlebenskampf, als die Sicherheitsanlagen versagen und gefährliche Anomalien durch die unterirdischen Labore streifen. Sammle Materialien, fertige Ausrüstung, baue einen sicheren Rückzugsort und arbeite mit anderen Forschenden an einem Weg zurück an die Oberfläche."
     },
     "Absolum": {
-      "description": "Absolum ist ein handgezeichnetes Fantasy-Beat-'em-up mit modernen Roguelite-Elementen. Im zerrütteten Land Talamh erhebt sich eine Gruppe von Außenseitern gegen Sonnenkönig Azra, der Magie unterdrückt und Zauberer versklavt. Wähle eine Figur mit eigenem Kampfstil, kombiniere schnelle Schlagfolgen mit Zaubern und entdecke auf jedem Durchlauf neue Wege und Begegnungen. Der Soundtrack stammt unter anderem von Gareth Coker, bekannt für seine Musik zu Ori und Halo Infinite."
+      "description": "Eine magische Katastrophe hat Talamh verwüstet und Sonnenkönig Azra die Gelegenheit gegeben, Magiebegabte zu unterwerfen. Vier Rebellen stellen sich seiner Herrschaft entgegen. Ihre unterschiedlichen Kampfstile verbinden schnelle Prügeleien mit Zaubern, verzweigten Wegen und immer neuen Roguelite-Durchläufen."
     },
     "Abyssus": {
       "description": "Abyssus ist ein rasanter Koop-Shooter, der dich und dein Team in eine geheimnisvolle Unterwasserwelt führt. Mit ungewöhnlichen Waffen und Brine-getriebener Technologie kämpft ihr euch durch handgefertigte Areale voller gefährlicher Kreaturen. Roguelite-Elemente sorgen dafür, dass sich Ausrüstung und Fähigkeiten von Durchlauf zu Durchlauf anders kombinieren lassen. Wer vorankommen will, muss seine Waffen-Builds abstimmen und im Gefecht zusammenarbeiten."
@@ -82,13 +82,13 @@
       "description": "Arx Fatalis ist ein atmosphärisches First-Person-Rollenspiel, dessen Handlung tief unter der Oberfläche in einer Welt ohne Sonne spielt. Nachdem die Sonne erloschen ist, suchen verschiedene Völker Schutz in einem weit verzweigten Höhlensystem. Du erkundest Dungeons, löst Rätsel, kämpfst mit Waffen und Magie und beeinflusst deinen Weg durch Gespräche und Entscheidungen. Ein besonderes Merkmal ist das Zaubersystem: Magische Zeichen werden mit Mausbewegungen gezeichnet, statt einfach aus einer Liste ausgewählt zu werden."
     },
     "As Dusk Falls": {
-      "description": "As Dusk Falls ist ein interaktives Krimidrama, das die Schicksale zweier Familien über einen Zeitraum von drei Jahrzehnten verfolgt. Die Geschichte beginnt 1998 mit einem missglückten Raubüberfall in einer Kleinstadt in Arizona; deine Entscheidungen bestimmen, wie sich Beziehungen und Lebenswege entwickeln. Der markante Grafikstil erinnert an animierte Standbilder und verleiht dem Spiel eine eigene filmische Wirkung. Besonders ungewöhnlich: Bis zu acht Personen können lokal oder online gemeinsam Entscheidungen treffen."
+      "description": "Ein missglückter Raubüberfall in einer Kleinstadt Arizonas bringt 1998 zwei Familien zusammen und prägt ihr Leben über drei Jahrzehnte. In diesem interaktiven Drama ziehen Entscheidungen weitreichende Folgen nach sich, verändern Beziehungen und enthüllen, wie unterschiedlich Menschen auf denselben Wendepunkt reagieren können."
     },
     "Ascend to Zero": {
       "description": "Ascend to ZERO ist ein Action-Roguelike, dessen zentrale Fähigkeit darin besteht, die Zeit anzuhalten. Friere den Kampf ein, verschaffe dir einen Moment gegen herannahende Gefahren und kämpfe dich weiter nach oben. Entscheidend ist, wann du diese Kraft einsetzt und wie du die Kontrolle über das Schlachtfeld nutzt. Das Einzelspieler-Spiel von Flyway Games und KRAFTON stellt die Manipulation des Zeitflusses in den Mittelpunkt seiner Action."
     },
     "Assassin's Creed Brotherhood": {
-      "description": "Assassin's Creed Brotherhood setzt Ezio Auditore's Geschichte im Rom der Renaissance fort. Nachdem die Borgia die Stadt unter ihre Kontrolle gebracht haben, baust du eine Bruderschaft von Assassinen auf und führst den Widerstand gegen Cesare Borgia an. Erkunde die historische Stadt, erfülle Missionen, verbessere Verstecke und rufe deine Rekruten im richtigen Moment zur Unterstützung. Zum ersten Mal in der Reihe steht der Aufbau und die Führung einer eigenen Assassinen-Bruderschaft so stark im Mittelpunkt."
+      "description": "Ezio reist nach Rom, wo die Templer ihre Macht tief in den Strukturen der Stadt verankert haben. Um sie zu stürzen, reichen die Fähigkeiten eines Meisterassassinen allein nicht aus. Er muss seine Bruderschaft stärken, Verbündete gewinnen und die Stadt Schritt für Schritt aus der Herrschaft korrupter Tyrannen befreien."
     },
     "Assassin's Creed Chronicles: China": {
       "description": "Assassin's Creed Chronicles: China erzählt die Geschichte von Shao Jun, die 1526 in ihre Heimat zurückkehrt, um sich an den Templern zu rächen und den Assassinenorden wieder aufzubauen. Statt einer offenen 3D-Welt erwartet dich ein stilisiertes 2,5D-Abenteuer mit Schleichen, präzisem Timing und kreativer Nutzung der Umgebung. Verstecke dich in Schatten, lenke Wachen ab und finde alternative Wege durch die kunstvoll gestalteten Level. Der visuelle Stil ist von chinesischer Kunst und Malerei inspiriert."
@@ -106,7 +106,7 @@
       "description": "Assassin's Creed III Remastered versetzt dich in die Zeit der Amerikanischen Revolution. Als Connor, ein Assassine mit indigener und britischer Herkunft, kämpfst du für den Schutz seines Volkes und gerätst mitten in den Konflikt zwischen Kolonien und Krone. Erkunde Städte und weitläufige Wildnisgebiete, nutze Parkour, Jagd und ein vielseitiges Waffenarsenal. Die Remastered-Version bringt verbesserte Grafik und überarbeitete Spielmechaniken mit und enthält außerdem zusätzliche Einzelspieler-Inhalte."
     },
     "Assassin's Creed IV Black Flag": {
-      "description": "Assassin's Creed IV Black Flag macht dich zum Piraten Edward Kenway in der Karibik des frühen 18. Jahrhunderts. Segle mit deinem Schiff Jackdaw zwischen Inseln, kapere gegnerische Schiffe, suche nach Schätzen und mische dich in den Konflikt zwischen Assassinen und Templern ein. Auf See kommt es auf Crew, Kanonen und die richtige Taktik an; an Land erwarten dich Erkundung und lautlose Missionen. Die offene Karibik und die Seeschlachten machen diesen Serienteil besonders eigenständig."
+      "description": "In der Karibik des Jahres 1715 bestimmen Piraten das Geschehen, und der junge Kapitän Edward Kenway will Reichtum und Unabhängigkeit gewinnen. Mit der Jackdaw jagt er Schätze, überfällt feindliche Schiffe und begegnet berüchtigten Piraten, bis ihn sein Abenteuer in den uralten Konflikt zwischen Assassinen und Templern hineinzieht."
     },
     "Assassin's Creed Mirage": {
       "description": "Assassin's Creed Mirage konzentriert sich wieder stärker auf Schleichen, Parkour und gezielte Attentate. Du begleitest Basim im Bagdad des 9. Jahrhunderts, wo er sich vom Straßendieb zum Mitglied der Verborgenen entwickelt. Beobachte Wachen, nutze Dächer und Gassen und plane deine Wege durch dicht bevölkerte Stadtviertel. Die historische Kulisse des Goldenen Zeitalters von Bagdad und der fokussierte Aufbau greifen bewusst die Wurzeln der Reihe auf."
@@ -151,7 +151,7 @@
       "description": "Avowed ist ein Fantasy-Action-Rollenspiel von Obsidian Entertainment und spielt in den Lebenden Landen, einer geheimnisvollen Region aus dem Universum von Pillars of Eternity. Als Gesandter des Aedyrischen Reiches untersuchst du eine rätselhafte Seuche und gerätst in Konflikte, die das Schicksal der Region bestimmen können. Kombiniere Schwerter, Schilde, Schusswaffen und Magie, passe deinen Kampfstil an und triff Entscheidungen mit Folgen für deine Begleiter und die Welt. Die Erkundung und die unterschiedlichen Lösungswege stehen im Mittelpunkt."
     },
     "Balatro": {
-      "description": "Balatro verbindet Poker-Kombinationen mit Deckbuilding und Roguelike-Elementen. Stelle aus Spielkarten ein möglichst starkes Deck zusammen, löse mächtige Joker-Effekte aus und erreiche die geforderten Punktzahlen, bevor dir die Versuche ausgehen. Die Regeln sind schnell verstanden, doch die vielen Kartenmodifikatoren und Synergien eröffnen überraschend komplexe Strategien. Ein Durchlauf kann sich völlig anders entwickeln als der vorherige - genau das macht den Suchtfaktor aus."
+      "description": "Balatro verwandelt Pokerhände in ein raffiniertes Deckbuilding-Rätsel, bei dem starke Kombinationen wichtiger sind als ein glücklicher Einzelzug. Joker, Tarot- und Planetenkarten verändern deine Strategie, sodass eine einzige kluge Entscheidung eine gewöhnliche Runde in eine überraschend mächtige Synergie verwandeln kann."
     },
     "Baldur's Gate and Baldur's Gate II: Enhanced Editions": {
       "description": "Erlebe zwei wegweisende Rollenspielklassiker in einer Sammlung: In Baldur’s Gate beginnt deine Reise an der Schwertküste, wo ein geheimnisvolles Erbe und politische Intrigen das Land bedrohen. Baldur’s Gate II führt die Geschichte mit einer größeren Welt, komplexen Gefährten und taktischen Echtzeitkämpfen fort. Stelle deine Gruppe zusammen, triff folgenreiche Entscheidungen und forme deinen eigenen Helden."
@@ -2222,6 +2222,51 @@
     },
     "Assassin's Creed Freedom Cry - Standalone": {
       "description": "Adewale wurde in die Sklaverei geboren, doch ein Piratenüberfall gab ihm die Möglichkeit, an Bord der Jackdaw zu fliehen. Später wird er ein erfahrener Seemann und Assassine und kehrt in die Karibik zurück, um sich dem grausamen Handel entgegenzustellen, der einst sein Leben bestimmte. Segle zwischen den Inseln, gewinne Verbündete und hilf versklavten Menschen, ihre Freiheit zurückzuerlangen."
+    },
+    "BALL x PIT": {
+      "description": "Nachdem eine gewaltige Grube Ballbylon verschlungen hat, strömen Schatzsucher herbei, um die verlorenen Reichtümer zu bergen. Dringe in immer gefährlichere Gebiete vor, kämpfe gegen ungewöhnliche Kreaturen und kombiniere magische Geschosse zu überraschenden Angriffen. Zwischen den Expeditionen baust du Neu-Ballbylon wieder auf, errichtest nützliche Gebäude und gewinnst neue Helden für den nächsten Abstieg."
+    },
+    "DiRT Rally 2.0": {
+      "description": "Steige in leistungsstarke Rallyeautos und meistere anspruchsvolle Wertungsprüfungen in Neuseeland, Argentinien, Spanien, Polen, Australien und den USA. Wähle die passenden Reifen, behalte den Verschleiß im Blick und vertraue den Ansagen deines Beifahrers, denn ein Fehler kann das ganze Rennen kosten. Entwickle dein Team und deine Fahrzeuge oder tritt online gegen andere Fahrer an."
+    },
+    "EA SPORTS™ College Football 25": {
+      "description": "Schreibe deine eigene College-Football-Geschichte, in der Talent, Hochschultraditionen, die Stimmung der Fans und Entscheidungen über eine ganze Saison zählen. In Dynasty führst du ein Programm, wirbst Nachwuchsspieler an und stellst einen Trainerstab zusammen. Road to Glory begleitet einen studentischen Sportler, der Football, Studium und Ansehen unter einen Hut bringen und den Heisman Award gewinnen möchte."
+    },
+    "F1® 24": {
+      "description": "Fahre die offizielle Formel-1-Saison 2024 und entscheide, ob du als aktueller Fahrer antrittst oder deinen eigenen Weg zur Meisterschaft gestaltest. Der überarbeitete Karrieremodus bietet längerfristige Ziele und mehr Entscheidungen rund um das Team. In der Zwei-Spieler-Karriere kannst du gemeinsam mit einem Freund um Titel kämpfen oder gegeneinander antreten. Verbessertes Handling und authentischere Strecken fordern in jeder Runde Präzision."
+    },
+    "F1® 25": {
+      "description": "Erlebe die Formel-1-Saison 2025 und gestalte deine eigene Rennsportgeschichte. Braking Point kehrt mit einem dramatischen Kapitel rund um den Titelkampf von Konnersport zurück. In My Team 2.0 übernimmst du die Rolle des Teambesitzers, verpflichtest Fahrer, führst Mitarbeiter und entwickelst das Auto. Alternativ startest du als echter Pilot oder mit einem selbst erstellten Fahrer in die Karriere."
+    },
+    "FAR CRY 3 BLOOD DRAGON": {
+      "description": "Das Jahr ist 2007, die Welt erholt sich noch immer von einem Atomkrieg und die USA schicken den Cyberkommandosoldaten Rex Colt auf eine geheimnisvolle Insel. Dort warten abtrünnige Wissenschaftler, Killer-Cyborgs und blutige Drachen mit Laseraugen. Dieser neonfarbene Shooter parodiert den übertriebenen Actionfilm der Achtziger mit offenen Gefechten, futuristischen Waffen und bewusst überdrehtem Humor."
+    },
+    "Far Cry 3 Blood Dragon Classic Edition": {
+      "description": "Kehre in eine durchgeknallte retrofuturistische Welt zurück, in der Sergeant Rex Colt ein geheimes Experiment auf einer abgelegenen Insel stoppen muss. Neonfarben, Synthesizerklänge, Killer-Cyborgs und riesige Blood Dragons sorgen für ein bewusst überdrehtes Actionabenteuer. Die Classic Edition bringt das eigenständige Far-Cry-3-Abenteuer zurück, das schnelle Gefechte mit augenzwinkernder Science-Fiction verbindet."
+    },
+    "MARVEL Cosmic Invasion": {
+      "description": "Annihilus entfesselt die Vernichtungswelle und bedroht damit alles Leben in der Galaxie. Fünfzehn Marvel-Helden stellen sich der Gefahr, darunter Spider-Man, Wolverine, Captain America und Black Panther. Wähle für jede Mission zwei Figuren, wechsle im Kampf zwischen ihnen und kombiniere ihre Kräfte zu gemeinsamen Spezialangriffen. Kämpfe dich von New York bis in die Negative Zone in einem farbenfrohen Beat'em-up im Retro-Stil."
+    },
+    "Riders Republic™": {
+      "description": "Betritt einen riesigen Outdoor-Sportspielplatz und wechsle jederzeit zwischen Mountainbike, Ski, Snowboard und Wingsuit. Erkunde eine lebendige offene Welt, die von berühmten US-Nationalparks inspiriert ist, nimm an Massenrennen teil und meistere Herausforderungen in vielen Disziplinen. Gestalte deinen Sportler, verbessere deine Ausrüstung und tritt gemeinsam mit Freunden in einer weitläufigen Bergwelt an."
+    },
+    "Super Mega Baseball™ 4": {
+      "description": "Die Serie kehrt mit ihrer Mischung aus zugänglichem Arcade-Baseball und anspruchsvoller Sportsimulation zurück. Stelle ein Team aus mehr als zweihundert legendären Spielern zusammen, wähle deine Stadien und führe deinen Verein durch eine Saison. Neue Ballparks, eine verbesserte Präsentation und erweitertes plattformübergreifendes Mehrspieler-Spiel bieten mehr Möglichkeiten mit Freunden, während gutes Timing und kluge Entscheidungen am Schlag entscheidend bleiben."
+    },
+    "SpongeBob SquarePants™: The Patrick Star Game": {
+      "description": "Bikini Bottom wird zu Patricks persönlichem Spielplatz, auf dem fast jede verrückte Idee zur Aktivität werden kann. Gleite mit einem Sonnenschirm durch die Luft, suche im Müllberg nach Schätzen, stifte Chaos in Mrs. Puffs Rage Room und nutze Alltagsgegenstände auf unerwartete Weise. Triff SpongeBob, Sandy, Mr. Krabs und weitere bekannte Figuren, meistere ihre Aufgaben oder erkunde die Stadt in deinem Tempo."
+    },
+    "Tom Clancy's Ghost Recon® Breakpoint": {
+      "description": "Auf der Insel Auroa wird deine Spezialeinheit zur Zielscheibe, nachdem eine abtrünnige Gruppe die Kontrolle über fortschrittliche Militärtechnik übernommen hat. Überlebe in einer rauen offenen Welt, sammle Informationen und entscheide bei jedem Einsatz zwischen lautlosem Vorgehen und direktem Angriff. Spiele allein oder mit Freunden und passe Klasse, Waffen und Taktik an die Mission an."
+    },
+    "Trackmania Turbo": {
+      "description": "In dieser Arcade-Rennwelt dreht sich alles um die perfekte Linie und die schnellste Zeit. Meistere mehr als zweihundert Strecken in vier unterschiedlichen Umgebungen, von tropischen Magnetbahnen bis zu Canyons und Stadionkursen. Schalte in der Kampagne neue Herausforderungen frei, entwirf mit Trackbuilder eigene Strecken oder tritt lokal und online gegen Freunde an."
+    },
+    "Tales of Kenzera™: ZAU": {
+      "description": "Nach dem Verlust seines Vaters begibt sich der junge Schamane Zau auf eine Reise, um mit dem Gott des Todes zu verhandeln und einen geliebten Menschen zurückzuholen. In einer von Bantu-Mythen inspirierten Welt nutzt er die Kräfte der Sonnen- und Mondmaske, stellt sich ruhelosen Geistern, meistert Plattformpassagen und löst Umgebungsrätsel. Das Abenteuer erzählt von Trauer, Widerstandskraft und neuer Hoffnung."
+    },
+    "Age of Empires Definitive Edition": {
+      "description": "Der Klassiker der Echtzeitstrategie kehrt in überarbeiteter Form mit einer umfangreichen Auswahl historischer Kampagnen zurück. Entwickle kleine Siedlungen zu mächtigen Zivilisationen, sammle Rohstoffe, erforsche Technologien und führe Armeen durch verschiedene Epochen. Anschließend kannst du deine Strategien in Mehrspielerpartien testen oder eigene Szenarien gestalten."
     }
   }
 }
