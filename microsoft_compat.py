@@ -314,16 +314,14 @@ def _microsoft_item(source_game, product, old, language):
     # Microsoft is authoritative for core product facts. The previous published
     # snapshot is only a research-metadata cache and never overrides fresh API data.
     release, year = _release_date(product.get("OriginalReleaseDate"))
-    if release:
-        item["release_date"] = release
-    if year:
-        item["year"] = year
+    item["release_date"] = release
+    item["year"] = year
 
     description = product.get("ProductDescriptionShort") or product.get("ProductDescription")
-    if isinstance(description, str) and description.strip():
-        item["description"] = helpers.short_description(description)
-    elif old and old.get("description"):
-        item["description"] = old["description"]
+    item["description"] = (
+        helpers.short_description(description)
+        if isinstance(description, str) and description.strip() else None
+    )
 
     for field, source_field in (("developer", "DeveloperName"), ("publisher", "PublisherName")):
         current = product.get(source_field)
