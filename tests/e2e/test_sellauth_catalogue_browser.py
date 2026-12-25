@@ -342,7 +342,9 @@ def main() -> None:
                     filterPanelOpen:document.querySelector("[data-xbox-mobile-filter-controls]")?.classList.contains("is-open")
                   };
                 }""")
-                matching_card.click()
+                card_title = matching_card.locator(".sa-xbox-game-title")
+                card_title.wait_for(state="visible", timeout=10000)
+                card_title.click()
                 desktop.wait_for_timeout(250)
                 modal_state = desktop.locator("[data-xbox-modal]").evaluate(
                     "element => ({hidden:element.hidden, ariaHidden:element.getAttribute('aria-hidden')})"
