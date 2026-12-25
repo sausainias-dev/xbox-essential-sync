@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import argparse
+import copy
 import json
 import os
 import tempfile
@@ -178,7 +179,7 @@ def validate_microsoft_field_flow(snapshot: dict, catalogue: dict, local_db: dic
 
     fields = (
         "cover_url", "image_hero_url", "image_titled_hero_url", "images",
-        "screenshot_urls", "trailers", "approximate_size_bytes",
+        "screenshot_urls", "trailers", "microsoft_trailers_raw", "approximate_size_bytes",
         "content_rating", "content_rating_system", "content_rating_value",
         "content_rating_age", "microsoft_product_type",
     )
@@ -198,6 +199,7 @@ def validate_microsoft_field_flow(snapshot: dict, catalogue: dict, local_db: dic
             "images": _all_images(product),
             "screenshot_urls": _screenshots(product),
             "trailers": _trailers(product),
+            "microsoft_trailers_raw": copy.deepcopy(product.get("Trailers") or []),
             "approximate_size_bytes": _size_bytes(product),
             "content_rating": expected_rating[0],
             "content_rating_system": expected_rating[1],
