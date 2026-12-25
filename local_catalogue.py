@@ -971,19 +971,23 @@ def save_local_database(db: dict, db_path: Path | None = None) -> None:
 
 
 def filter_dlc_from_upcoming(upcoming: dict, db: dict) -> dict:
-    """Remove only manually classified DLC from the Upcoming games feed."""
-    aliases = set()
+    """Exclude upcoming entries only when the exact Microsoft Product ID is active Durable DLC."""
+    durable_ids = set()
     for record in (db.get("dlc") or {}).values():
         if not isinstance(record, dict):
             continue
-        values = [record.get("name"), *(record.get("aliases") or [])]
-        local_data = record.get("local_data")
-        if isinstance(local_data, dict):
-            values.append(local_data.get("name"))
-        for value in values:
-            key = _dlc_alias_key(value)
-            if key:
-                aliases.add(key)
+        availability = record.get("availability") or {}
+        if (
+            availability.get("is_current") is not True
+            or str(record.get("microsoft_product_type") or "").casefold() != "durable"
+        ):
+            continue
+        product_ids = record.get("microsoft_product_ids") or []
+        product_ids = [*product_ids, record.get("product_id")]
+        durable_ids.update(
+            str(pid).strip().upper()
+            for pid in product_ids if isinstance(pid, str) and pid.strip()
+        )
 
     result = copy.deepcopy(upcoming)
     games = result.get("games")
@@ -991,12 +995,12 @@ def filter_dlc_from_upcoming(upcoming: dict, db: dict) -> dict:
         raise RuntimeError("Upcoming feed games collection is invalid.")
     result["games"] = [
         game for game in games
-        if not isinstance(game, dict) or _dlc_alias_key(game.get("name")) not in aliases
+        if not isinstance(game, dict) or product_id_from_game(game) not in durable_ids
     ]
     result["count"] = len(result["games"])
     result["local_classification"] = {
         "excluded_dlc_count": len(games) - len(result["games"]),
-        "source": "Subli.one local DLC registry",
+        "source": "Microsoft active Durable product IDs",
     }
     return result
 
