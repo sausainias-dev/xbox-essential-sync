@@ -84,7 +84,7 @@ class SellAuthPublisherTests(unittest.TestCase):
                 PATCH_CLI.patch_cli(path)
 
     def test_catalogue_ui_patch_contains_plan_filter_parent_link_and_gallery_fallback(self):
-        source = (ROOT / "scripts" / "patch_catalogue_ui.py").read_text(encoding="utf-8")
+        source = Path(PATCH_UI.__file__).read_text(encoding="utf-8")
         self.assertIn("FACET_GROUPS = ['plans','years'", source)
         self.assertIn("plans:'xf-plan'", source)
         self.assertIn("values = (Array.isArray(game.plans) ? game.plans : []).map(facetToken)", source)
