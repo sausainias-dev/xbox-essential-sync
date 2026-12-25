@@ -174,7 +174,10 @@ class CatalogueRuntimePlaybackTests(unittest.TestCase):
     }
 
   }
-  function uniqueGameScreenshots(values) { return values || []; }
+  function uniqueGameScreenshots(values) {
+    return values || [];
+  }
+
 
   function gameMediaMarkup(game) { return ''; }
   function cardMediaPreviewMarkup(game) { return ''; }
