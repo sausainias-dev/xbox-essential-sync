@@ -698,7 +698,7 @@ def merge_local_catalogue(
 
     # Index aliases only from the manually reviewed DLC registry or explicit
     # local is_dlc metadata. No title-based guess is allowed to create a DLC.
-    dlc_alias_lookup: dict[str, str] = {}
+    dlc_alias_lookup: dict[str, list[str]] = {}
     for dlc_key, dlc_record in db["dlc"].items():
         if not isinstance(dlc_record, dict):
             continue
@@ -712,7 +712,7 @@ def merge_local_catalogue(
         for alias in aliases:
             alias_key = _dlc_alias_key(alias)
             if alias_key:
-                dlc_alias_lookup[alias_key] = dlc_key
+                dlc_alias_lookup.setdefault(alias_key, []).append(dlc_key)
 
     # A recovered record may have been counted as a game by an older feed.
     # Reclassify it into the DLC collection while preserving the complete old
@@ -726,7 +726,8 @@ def merge_local_catalogue(
         if old_data.get("is_dlc") is not True:
             continue
         alias_key = _dlc_alias_key(old_data.get("name"))
-        dlc_key = dlc_alias_lookup.get(alias_key)
+        alias_matches = list(dict.fromkeys(dlc_alias_lookup.get(alias_key, [])))
+        dlc_key = alias_matches[0] if len(alias_matches) == 1 else None
         if not dlc_key:
             # Explicit local is_dlc=true is sufficient to create a distinct DLC
             # identity, even when it has not yet been added to the curated index.
@@ -742,7 +743,7 @@ def merge_local_catalogue(
                 "aliases": [old_data.get("name")],
                 "sources": [{"kind": "local_catalogue_explicit_is_dlc"}],
             })
-            dlc_alias_lookup[alias_key] = dlc_key
+            dlc_alias_lookup.setdefault(alias_key, []).append(dlc_key)
 
         dlc_record = db["dlc"][dlc_key]
         former = dlc_record.setdefault("former_game_records", {})
@@ -816,6 +817,9 @@ def merge_local_catalogue(
         product_id_from_game(row) for row in fresh_games if isinstance(row, dict)
     }
     active_dlc_product_ids: set[str] = set()
+    for record in db["dlc"].values():
+        if isinstance(record, dict):
+            record["active_microsoft_product_ids"] = []
     for fresh in fresh_dlc:
         if not isinstance(fresh, dict) or not fresh.get("name"):
             raise RuntimeError("Microsoft DLC catalogue contains an invalid row.")
@@ -840,9 +844,9 @@ def merge_local_catalogue(
         dlc_key = matching_keys[0] if matching_keys else None
         if dlc_key is None:
             alias = _dlc_alias_key(fresh.get("name"))
-            alias_match = dlc_alias_lookup.get(alias)
-            if alias_match:
-                dlc_key = alias_match
+            alias_matches = list(dict.fromkeys(dlc_alias_lookup.get(alias, [])))
+            if len(alias_matches) == 1:
+                dlc_key = alias_matches[0]
         if dlc_key is None:
             dlc_key = "dlc:" + pid.casefold()
             if dlc_key in db["dlc"] and pid not in (db["dlc"][dlc_key].get("microsoft_product_ids") or []):
@@ -884,7 +888,7 @@ def merge_local_catalogue(
             previous_availability.get("plans", [])
             if isinstance(previous_availability, dict) else []
         )
-        merged_plans = sorted(set(previous_plans) | set(plans), key=lambda plan: ("essential", "pc", "premium", "ultimate").index(plan))
+        merged_plans = sorted(set(plans), key=lambda plan: ("essential", "pc", "premium", "ultimate").index(plan))
         dlc_record["availability"] = {
             "status": "active",
             "is_current": True,
@@ -1049,6 +1053,36 @@ def merge_local_catalogue(
 
     site_view = copy.deepcopy(fresh_catalog)
     site_view["games"] = active_rows
+    active_dlc_rows = []
+    for dlc_key in sorted(active_dlc_keys):
+        record = db["dlc"].get(dlc_key)
+        if not isinstance(record, dict):
+            raise RuntimeError(f"Active DLC record disappeared from the DB: {dlc_key}")
+        microsoft = record.get("microsoft")
+        if not isinstance(microsoft, dict):
+            raise RuntimeError(f"Active DLC record has no Microsoft snapshot: {dlc_key}")
+        row = copy.deepcopy(microsoft)
+        row.update({
+            "canonical_content_id": dlc_key,
+            "entity_type": "dlc",
+            "is_dlc": True,
+            "product_type": "Durable",
+            "product_ids": list(record.get("microsoft_product_ids") or []),
+            "availability": copy.deepcopy(record.get("availability") or {}),
+            "base_game_product_id": record.get("base_game_product_id"),
+            "base_game_id": record.get("base_game_id"),
+            "base_game_name": record.get("base_game_name"),
+            "relationship_source": record.get("relationship_source"),
+            "playtime": copy.deepcopy(record.get("playtime") or {}),
+        })
+        local_data = record.get("local_data")
+        if isinstance(local_data, dict):
+            for field in SPECIALIZED_DLC_LOCAL_FIELDS:
+                if field in local_data:
+                    row[field] = copy.deepcopy(local_data[field])
+        active_dlc_rows.append(row)
+    site_view["dlc"] = active_dlc_rows
+    site_view["dlc_count"] = len(active_dlc_rows)
 
     # Recalculate storefront counts after explicit DLC rows are excluded.
     site_counts = {
