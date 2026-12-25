@@ -125,7 +125,7 @@ class MicrosoftCompatTests(unittest.TestCase):
         self.assertEqual(game["related_games"], [{
             "product_id": "GAME000002",
             "name": "Related Game",
-            "url": "https://www.xbox.com/en-US/games/store/related-game/GAME2",
+            "url": "https://www.xbox.com/en-US/games/store/related-game/GAME000002",
         }])
 
     def test_dlc_modal_data_contains_store_link_to_verified_base_game(self):
