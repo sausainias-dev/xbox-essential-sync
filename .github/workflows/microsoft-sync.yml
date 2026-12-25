@@ -150,7 +150,25 @@ jobs:
             exit 0
           fi
           git commit -m "Update persistent local Xbox catalogue"
-          git push origin HEAD
+          # GitHub Pages may publish a deployment commit while this job is syncing.
+          # Rebase the already validated local changes onto the latest main and
+          # retry a normal fast-forward push. Never force-push over remote work.
+          for attempt in 1 2 3 4 5; do
+            git fetch origin main
+            if ! git rebase origin/main; then
+              git rebase --abort || true
+              echo "::error::Could not rebase the validated catalogue commit onto main. No remote files were overwritten."
+              exit 1
+            fi
+            if git push origin HEAD:main; then
+              echo "Local catalogue and editorial data committed to main."
+              exit 0
+            fi
+            echo "main changed during push attempt $attempt; retrying safely."
+            sleep "$((attempt * 2))"
+          done
+          echo "::error::Could not push after five safe fast-forward attempts."
+          exit 1
 
 
       - name: Prepare local-only feeds and publish the theme to SellAuth
