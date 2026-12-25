@@ -30,6 +30,7 @@ FIXTURE = r"""<!doctype html>
   <link rel="stylesheet" href="/themes/257033/assets/custom-02-xbox-catalogue.css">
   <link rel="stylesheet" href="/themes/257033/assets/custom-04-catalogue-design-system.css">
   <link rel="stylesheet" href="/themes/257033/assets/custom.css">
+  <link rel="stylesheet" href="/themes/257033/assets/subli-game-detail-cinematic.css">
   <link rel="stylesheet" href="/themes/257033/assets/custom-11-game-card-rhythm.css">
   <link rel="stylesheet" href="/themes/257033/assets/custom-12-catalogue-experience.css">
   <link rel="stylesheet" href="/themes/257033/assets/custom-13-xbox-genre-chip-overflow.css">
@@ -321,6 +322,10 @@ def main() -> None:
                 desktop.on("pageerror", lambda error: desktop_errors.append(str(error)))
                 response = desktop.goto(base_url, wait_until="domcontentloaded")
                 require(response is not None and response.status == 200, "Desktop fixture did not load.")
+                detail_stylesheet = desktop.locator('link[href*="subli-game-detail-cinematic.css"]')
+                require(detail_stylesheet.count() == 1, "Canonical cinematic detail stylesheet is not linked in the browser fixture.")
+                css_response = desktop.request.get(f"http://127.0.0.1:{server.server_port}/themes/257033/assets/subli-game-detail-cinematic.css")
+                require(css_response.status == 200, "Canonical cinematic detail stylesheet did not load from the prepared theme assets.")
                 desktop.wait_for_function(
                     "() => document.querySelectorAll('[data-xbox-grid] [data-xbox-open]').length > 0",
                     timeout=90000,
