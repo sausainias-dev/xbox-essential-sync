@@ -689,11 +689,10 @@ def optimize_photo_webp_assets(assets_dir: Path, quality: int = 75) -> dict:
 
 
 def compact_retired_theme_assets(assets_dir: Path) -> dict:
-    """Replace audited, unreferenced legacy JSON backups with tiny tombstones.
+    """Replace audited, unreferenced legacy JSON/JS duplicates with tiny tombstones.
 
-    The filenames remain present so the SellAuth Theme CLI reports updates, not
-    deletions. The original theme ZIP supplied by the store owner remains the
-    rollback archive for these one-time retired snapshots.
+    The filenames remain present so SellAuth updates them rather than deleting them.
+    Original content is preserved in the pre-deploy backup ZIP.
     """
     updated = []
     bytes_saved = 0
@@ -702,26 +701,38 @@ def compact_retired_theme_assets(assets_dir: Path) -> dict:
         if not path.is_file():
             continue
 
-        try:
-            existing = json.loads(path.read_text(encoding="utf-8"))
-        except (UnicodeDecodeError, json.JSONDecodeError) as exc:
-            raise RuntimeError(f"Refusing to compact non-JSON legacy asset: {filename}") from exc
-
-        if isinstance(existing, dict) and existing.get("retired") is True:
-            continue
-
         before = path.stat().st_size
-        tombstone = {
-            "schema_version": 1,
-            "retired": True,
-            "replacement_asset": metadata["replacement_asset"],
-            "reason": metadata["reason"],
-            "note": "Original file is retained in xbox-theme-retired-assets-backup.zip.",
-        }
-        path.write_text(
-            json.dumps(tombstone, ensure_ascii=False, separators=(",", ":")) + "\n",
-            encoding="utf-8",
-        )
+        if path.suffix.lower() == ".js":
+            existing_text = path.read_text(encoding="utf-8")
+            if "SUBLI_RETIRED_LOCALIZED_MAP_V1" in existing_text:
+                continue
+            tombstone_text = (
+                "/* SUBLI_RETIRED_LOCALIZED_MAP_V1\n"
+                " * " + metadata["reason"] + "\n"
+                " * Canonical replacement: " + metadata["replacement_asset"] + "\n"
+                " * Original content is retained in xbox-theme-retired-assets-backup.zip.\n"
+                " */\n"
+            )
+            path.write_text(tombstone_text, encoding="utf-8")
+        else:
+            try:
+                existing = json.loads(path.read_text(encoding="utf-8"))
+            except (UnicodeDecodeError, json.JSONDecodeError) as exc:
+                raise RuntimeError(f"Refusing to compact non-JSON legacy asset: {filename}") from exc
+            if isinstance(existing, dict) and existing.get("retired") is True:
+                continue
+            tombstone = {
+                "schema_version": 1,
+                "retired": True,
+                "replacement_asset": metadata["replacement_asset"],
+                "reason": metadata["reason"],
+                "note": "Original file is retained in xbox-theme-retired-assets-backup.zip.",
+            }
+            path.write_text(
+                json.dumps(tombstone, ensure_ascii=False, separators=(",", ":")) + "\n",
+                encoding="utf-8",
+            )
+
         after = path.stat().st_size
         updated.append({
             "file": filename,
@@ -739,9 +750,8 @@ def compact_retired_theme_assets(assets_dir: Path) -> dict:
         "deletions": 0,
     }
 
-
 def validate_retired_theme_assets_unreferenced(theme_dir: Path) -> None:
-    """Refuse to retire a legacy JSON file while active theme code references it."""
+    """Refuse to retire a legacy asset while active theme code references its filename."""
     retired_names = tuple(RETIRED_THEME_ASSETS)
     text_extensions = {".js", ".njk", ".css", ".html", ".json", ".liquid"}
     for source in theme_dir.rglob("*"):
