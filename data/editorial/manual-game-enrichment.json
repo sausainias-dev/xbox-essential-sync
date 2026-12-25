@@ -1,11 +1,444 @@
 {
   "schema_version": 1,
-  "updated_at": null,
+  "updated_at": "2026-12-25T00:00:00+00:00",
   "policy": {
     "identity": "Uppercase Microsoft product ID",
     "ownership": "This file is the authoritative overlay for manually researched enrichment. Microsoft synchronization must never overwrite these fields.",
     "empty_fields": "Blank or omitted form fields preserve existing manually entered values.",
     "assistant_editing": "The assistant may update this same file directly through the connected GitHub repository."
   },
-  "games": {}
+  "games": {
+    "9PHH1ZWRSZ41": {
+      "name": "Age of Empires IV: Anniversary Edition",
+      "playtime": {
+        "main_story_hours": 28,
+        "main_plus_extras_hours": 38,
+        "completionist_hours": 153,
+        "estimate_type": "HowLongToBeat community average",
+        "main_story_hours_type": "community_average",
+        "main_story_hours_estimate_type": "hltb_main_story_average",
+        "main_plus_extras_hours_type": "community_average",
+        "completionist_hours_type": "community_average",
+        "source_url": "https://www.dekudeals.com/items/age-of-empires-iv-anniversary-edition",
+        "confidence": "medium",
+        "last_verified": "2026-12-25"
+      },
+      "fields": {
+        "editorial": {
+          "playtime_source_label": "Deku Deals / HowLongToBeat",
+          "playtime_source_url": "https://www.dekudeals.com/items/age-of-empires-iv-anniversary-edition",
+          "playtime_last_verified": "2026-12-25",
+          "description_source_url": "https://www.dekudeals.com/items/age-of-empires-iv-anniversary-edition",
+          "description_last_verified": "2026-12-25",
+          "description_style": "Original concise editorial copy, based on official developer or publisher synopsis"
+        }
+      },
+      "descriptions": {
+        "lt": "Kurk imperiją nuo pirmųjų gyvenviečių iki galingos viduramžių valstybės. Rink išteklius, plėsk miestus, kurk kariuomenę ir rinkis, kada derėtis, o kada stoti į mūšį. Istorinės kampanijos leidžia pažvelgti į skirtingų tautų iškilimą, o kiekviena civilizacija siūlo savitą taktiką ir žaidimo ritmą.",
+        "en": "Build an empire from its first settlement to a powerful medieval state. Gather resources, grow your towns, shape an army and decide when to negotiate or go to war. Historical campaigns follow the rise of different peoples, while each civilization offers its own strengths and a distinct way to approach the battlefield.",
+        "de": "Führe dein Reich von der ersten Siedlung bis zu einer mächtigen mittelalterlichen Macht. Sammle Rohstoffe, entwickle deine Städte, stelle ein Heer auf und entscheide, wann Diplomatie genügt und wann du kämpfen musst. Historische Kampagnen erzählen vom Aufstieg verschiedener Völker, während jede Zivilisation eigene Stärken und Strategien mitbringt.",
+        "fr": "Faites grandir votre empire, du premier village à une grande puissance médiévale. Récoltez des ressources, développez vos villes, formez une armée et choisissez le bon moment pour négocier ou combattre. Les campagnes retracent l'ascension de plusieurs peuples et chaque civilisation possède ses propres forces et stratégies.",
+        "es": "Haz crecer tu imperio desde el primer asentamiento hasta convertirlo en una gran potencia medieval. Reúne recursos, desarrolla tus ciudades, organiza un ejército y decide cuándo negociar y cuándo luchar. Las campañas recorren el ascenso de distintos pueblos y cada civilización aporta fortalezas y estrategias propias."
+      }
+    },
+    "9NN1M88HL5M6": {
+      "name": "Assassin's Creed 2",
+      "playtime": {
+        "main_story_hours": 19,
+        "main_plus_extras_hours": 26,
+        "completionist_hours": 36,
+        "estimate_type": "HowLongToBeat community average",
+        "main_story_hours_type": "community_average",
+        "main_story_hours_estimate_type": "hltb_main_story_average",
+        "main_plus_extras_hours_type": "community_average",
+        "completionist_hours_type": "community_average",
+        "source_url": "https://games.acclaimedmedia.org/game/assassin-s-creed-ii/",
+        "confidence": "medium",
+        "last_verified": "2026-12-25"
+      },
+      "fields": {
+        "editorial": {
+          "playtime_source_label": "Acclaimed Media / HowLongToBeat",
+          "playtime_source_url": "https://games.acclaimedmedia.org/game/assassin-s-creed-ii/",
+          "playtime_last_verified": "2026-12-25",
+          "description_source_url": "https://www.ubisoft.com/en-us/games/assassins-creed-ii",
+          "description_last_verified": "2026-12-25",
+          "description_style": "Original concise editorial copy, based on official developer or publisher synopsis"
+        }
+      },
+      "descriptions": {
+        "lt": "Renesanso Italijoje Ezio Auditore iš jauno didiko tampa žmogumi, pasiryžusiu atskleisti sąmokslą, sukrėtusį jo šeimą. Keliauk po Florenciją ir Veneciją, tyrinėk miestų stogus bei aikštes, susitik su Leonardo da Vinci ir pasirink, kaip įveikti tuos, kurie valdo iš šešėlio.",
+        "en": "In Renaissance Italy, young nobleman Ezio Auditore is drawn into a conspiracy that changes his family and his future. Travel through Florence and Venice, move across rooftops and crowded squares, meet Leonardo da Vinci and decide how to confront the powerful figures working behind the scenes.",
+        "de": "Im Italien der Renaissance gerät der junge Adlige Ezio Auditore in eine Verschwörung, die seine Familie und seine Zukunft verändert. Erkunde Florenz und Venedig, bewege dich über Dächer und belebte Plätze, triff Leonardo da Vinci und stelle dich den Mächtigen, die im Verborgenen die Fäden ziehen.",
+        "fr": "Dans l'Italie de la Renaissance, le jeune noble Ezio Auditore se retrouve au cœur d'un complot qui bouleverse sa famille et son avenir. Parcourez Florence et Venise, passez des toits aux places animées, rencontrez Léonard de Vinci et affrontez ceux qui tirent les ficelles dans l'ombre.",
+        "es": "En la Italia del Renacimiento, el joven noble Ezio Auditore queda atrapado en una conspiración que cambia el destino de su familia. Recorre Florencia y Venecia, desplázate por tejados y plazas concurridas, conoce a Leonardo da Vinci y planta cara a quienes manejan el poder desde las sombras."
+      }
+    },
+    "9NV01PJJLXN2": {
+      "name": "Assassin's Creed Rogue",
+      "playtime": {
+        "main_story_hours": 11,
+        "main_plus_extras_hours": 22.5,
+        "completionist_hours": 40,
+        "estimate_type": "HowLongToBeat community average",
+        "main_story_hours_type": "community_average",
+        "main_story_hours_estimate_type": "hltb_main_story_average",
+        "main_plus_extras_hours_type": "community_average",
+        "completionist_hours_type": "community_average",
+        "source_url": "https://www.dekudeals.com/items/assassins-creed-rogue",
+        "confidence": "medium",
+        "last_verified": "2026-12-25"
+      },
+      "fields": {
+        "editorial": {
+          "playtime_source_label": "Deku Deals / HowLongToBeat",
+          "playtime_source_url": "https://www.dekudeals.com/items/assassins-creed-rogue",
+          "playtime_last_verified": "2026-12-25",
+          "description_source_url": "https://www.ubisoft.com/en-us/games/assassins-creed-rogue",
+          "description_last_verified": "2026-12-25",
+          "description_style": "Original concise editorial copy, based on official developer or publisher synopsis"
+        }
+      },
+      "descriptions": {
+        "lt": "Šėjus Kormakas pradeda istoriją kaip asasinas, tačiau viena pražūtinga misija pakeičia jo ištikimybę ir paverčia jį buvusių bendražygių medžiotoju. Plauk Šiaurės Atlanto ledynų apsuptyje, keliauk upių slėniais ir tyrinėk XVIII amžiaus Niujorką. Šį kartą konfliktą matai iš žmogaus, kuris pasirinko stoti prieš Broliją, perspektyvos.",
+        "en": "Shay Cormac begins as an Assassin, but a disastrous mission changes his loyalty and turns him against the people he once called brothers. Sail through the icy North Atlantic, travel along the river valley and explore eighteenth-century New York. This time the conflict unfolds through the eyes of a man who has chosen to hunt the Brotherhood.",
+        "de": "Shay Cormac beginnt seine Laufbahn als Assassine, doch eine verhängnisvolle Mission verändert seine Überzeugungen und stellt ihn gegen seine früheren Gefährten. Segle durch den eisigen Nordatlantik, erkunde das Flusstal und entdecke New York im 18. Jahrhundert. Diesmal erlebst du den Konflikt aus der Sicht eines Mannes, der die Bruderschaft jagt.",
+        "fr": "Shay Cormac commence son parcours comme assassin, mais une mission désastreuse bouleverse ses convictions et le pousse contre ses anciens compagnons. Naviguez dans l'Atlantique Nord glacé, parcourez la vallée fluviale et découvrez New York au XVIIIe siècle. Le conflit prend ici le point de vue d'un homme qui a décidé de traquer la Confrérie.",
+        "es": "Shay Cormac empieza como asesino, pero una misión desastrosa cambia sus lealtades y lo enfrenta a quienes antes eran sus compañeros. Navega por el gélido Atlántico Norte, recorre el valle del río y explora el Nueva York del siglo XVIII. Esta vez vivirás el conflicto desde la perspectiva de alguien que ha decidido perseguir a la Hermandad."
+      }
+    },
+    "9MSVPJCHHRPR": {
+      "name": "Avowed Standard Edition",
+      "playtime": {
+        "main_story_hours": 20.5,
+        "main_plus_extras_hours": 47.5,
+        "completionist_hours": 68.5,
+        "estimate_type": "HowLongToBeat community average",
+        "main_story_hours_type": "community_average",
+        "main_story_hours_estimate_type": "hltb_main_story_average",
+        "main_plus_extras_hours_type": "community_average",
+        "completionist_hours_type": "community_average",
+        "source_url": "https://www.dekudeals.com/items/avowed",
+        "confidence": "medium",
+        "last_verified": "2026-12-25"
+      },
+      "fields": {
+        "editorial": {
+          "playtime_source_label": "Deku Deals / HowLongToBeat",
+          "playtime_source_url": "https://www.dekudeals.com/items/avowed",
+          "playtime_last_verified": "2026-12-25",
+          "description_source_url": "https://www.obsidian.net/news/obsidian/avowed-is-available-now",
+          "description_last_verified": "2026-12-25",
+          "description_style": "Original concise editorial copy, based on official developer or publisher synopsis"
+        }
+      },
+      "descriptions": {
+        "lt": "Gyvųjų Žemių saloje plinta paslaptinga sielų liga, o tu atvyksti kaip Aediro pasiuntinys išsiaiškinti jos kilmės. Tyrinėk laukines vietoves, bendrauk su jų gyventojais ir rinkis, kieno interesams atstovauti. Kovoje derink kardus, magiją, skydus ir nuotolinius ginklus, o tavo sprendimai formuos žmonių bei visos salos likimą.",
+        "en": "A mysterious soul plague is spreading across the Living Lands, and you arrive as an envoy of Aedyr to discover its cause. Explore untamed regions, meet their inhabitants and decide whose interests deserve your support. Blend swords, spells, shields and ranged weapons in combat, while your choices shape the people and future of the island.",
+        "de": "In den Lebenden Landen breitet sich eine geheimnisvolle Seelenpest aus. Als Gesandter von Aedyr sollst du ihre Ursache aufdecken. Erkunde wilde Regionen, begegne ihren Bewohnern und entscheide, wessen Interessen du unterstützt. Kombiniere Schwerter, Zauber, Schilde und Fernkampfwaffen, während deine Entscheidungen das Schicksal der Insel prägen.",
+        "fr": "Un mystérieux fléau qui touche les âmes se répand dans les Terres Vivantes. Envoyé par Aedyr, vous devez en découvrir l'origine. Explorez des contrées sauvages, rencontrez leurs habitants et choisissez les intérêts que vous souhaitez défendre. Mélangez épées, sorts, boucliers et armes à distance, tandis que vos décisions façonnent l'avenir de l'île.",
+        "es": "Una misteriosa plaga que afecta al alma se extiende por las Tierras Vivientes. Como enviado de Aedyr, llegas para descubrir su origen. Explora territorios indómitos, conoce a sus habitantes y decide qué intereses apoyar. Combina espadas, magia, escudos y armas a distancia mientras tus decisiones marcan el futuro de la isla."
+      }
+    },
+    "BRT1K9FV4LRR": {
+      "name": "Broken Age",
+      "playtime": {
+        "main_story_hours": 10,
+        "main_plus_extras_hours": 11.5,
+        "completionist_hours": 13.5,
+        "estimate_type": "HowLongToBeat community average",
+        "main_story_hours_type": "community_average",
+        "main_story_hours_estimate_type": "hltb_main_story_average",
+        "main_plus_extras_hours_type": "community_average",
+        "completionist_hours_type": "community_average",
+        "source_url": "https://www.gog.com/en/game/broken_age",
+        "confidence": "medium",
+        "last_verified": "2026-12-25"
+      },
+      "fields": {
+        "editorial": {
+          "playtime_source_label": "GOG / HowLongToBeat",
+          "playtime_source_url": "https://www.gog.com/en/game/broken_age",
+          "playtime_last_verified": "2026-12-25"
+        }
+      }
+    },
+    "9P7LVXNVQ6K7": {
+      "name": "Control Ultimate Edition",
+      "playtime": {
+        "main_story_hours": 12.5,
+        "main_plus_extras_hours": 25,
+        "completionist_hours": 38.5,
+        "estimate_type": "HowLongToBeat community average",
+        "main_story_hours_type": "community_average",
+        "main_story_hours_estimate_type": "hltb_main_story_average",
+        "main_plus_extras_hours_type": "community_average",
+        "completionist_hours_type": "community_average",
+        "source_url": "https://www.gog.com/en/game/control_ultimate_edition",
+        "confidence": "medium",
+        "last_verified": "2026-12-25"
+      },
+      "fields": {
+        "editorial": {
+          "playtime_source_label": "GOG / HowLongToBeat",
+          "playtime_source_url": "https://www.gog.com/en/game/control_ultimate_edition",
+          "playtime_last_verified": "2026-12-25",
+          "description_source_url": "https://www.remedygames.com/games/control",
+          "description_last_verified": "2026-12-25",
+          "description_style": "Original concise editorial copy, based on official developer or publisher synopsis"
+        }
+      },
+      "descriptions": {
+        "lt": "Slaptą Federalinį kontrolės biurą užpuola nežemiška jėga, o naująja jo direktore tampa Džesė Feiden. Tyrinėk nuolat besikeičiantį pastatą, kuriame įprasti koridoriai slepia nepaaiškinamus reiškinius. Atrask antgamtines galias, keisk ginklo formas ir paversk aplinką savo sąjungininke kovoje dėl tiesos.",
+        "en": "An otherworldly force invades the secretive Federal Bureau of Control, leaving Jesse Faden as its new Director. Explore a shifting building where familiar offices conceal impossible events. Master supernatural abilities, modify your weapon and turn the environment into an advantage as you uncover the truth behind the agency.",
+        "de": "Eine übernatürliche Macht dringt in das geheime Federal Bureau of Control ein und Jesse Faden wird zur neuen Direktorin. Erkunde ein Gebäude, dessen vertraute Büros seltsame und unmögliche Ereignisse verbergen. Meistere paranormale Fähigkeiten, verändere deine Waffe und nutze die Umgebung, während du das Geheimnis der Behörde aufdeckst.",
+        "fr": "Une force venue d'ailleurs envahit le mystérieux Bureau fédéral de contrôle et Jesse Faden en devient la nouvelle directrice. Explorez un bâtiment changeant où des bureaux familiers dissimulent des phénomènes impossibles. Apprenez à maîtriser des pouvoirs surnaturels, adaptez votre arme et utilisez l'environnement pour découvrir la vérité sur l'agence.",
+        "es": "Una fuerza sobrenatural invade la misteriosa Agencia Federal de Control y Jesse Faden se convierte en su nueva directora. Explora un edificio cambiante donde las oficinas esconden sucesos imposibles. Domina poderes paranormales, modifica tu arma y aprovecha el entorno mientras descubres la verdad sobre la agencia."
+      }
+    },
+    "9P5S26314HWQ": {
+      "name": "DOOM Eternal Standard Edition",
+      "playtime": {
+        "main_story_hours": 14.5,
+        "main_plus_extras_hours": 20.5,
+        "completionist_hours": 29.5,
+        "estimate_type": "HowLongToBeat community average",
+        "main_story_hours_type": "community_average",
+        "main_story_hours_estimate_type": "hltb_main_story_average",
+        "main_plus_extras_hours_type": "community_average",
+        "completionist_hours_type": "community_average",
+        "source_url": "https://www.gog.com/en/game/doom_eternal",
+        "confidence": "medium",
+        "last_verified": "2026-12-25"
+      },
+      "fields": {
+        "editorial": {
+          "playtime_source_label": "GOG / HowLongToBeat",
+          "playtime_source_url": "https://www.gog.com/en/game/doom_eternal",
+          "playtime_last_verified": "2026-12-25",
+          "description_source_url": "https://www.gog.com/en/game/doom_eternal",
+          "description_last_verified": "2026-12-25",
+          "description_style": "Original concise editorial copy, based on official developer or publisher synopsis"
+        }
+      },
+      "descriptions": {
+        "lt": "Žemę užplūdus demonų legionams, paskutinis žmonijos pasipriešinimas atsiduria ant išnykimo ribos. Sugrįžęs Skerdikas leidžiasi į negailestingą medžioklę per sugriautus miestus, pragaro tvirtoves ir kitus priešiškus pasaulius. Greitos kovos, galingi ginklai ir rizikingi artimi susidūrimai verčia nuolat judėti ir tiksliai valdyti savo arsenalą.",
+        "en": "Demonic forces have overwhelmed Earth and pushed humanity to the edge of extinction. The Slayer returns to hunt through ruined cities, infernal strongholds and hostile worlds. Fast movement, devastating weapons and risky close encounters reward players who keep advancing and manage their arsenal with precision.",
+        "de": "Dämonische Legionen haben die Erde überrannt und die Menschheit an den Rand der Auslöschung gebracht. Der Slayer kehrt zurück und jagt durch zerstörte Städte, höllische Festungen und feindliche Welten. Schnelle Bewegungen, mächtige Waffen und riskante Nahkämpfe belohnen alle, die ständig in Bewegung bleiben und ihr Arsenal gezielt einsetzen.",
+        "fr": "Les forces démoniaques ont submergé la Terre et poussé l'humanité au bord de l'extinction. Le Slayer reprend la chasse à travers des villes dévastées, des forteresses infernales et des mondes hostiles. Les déplacements rapides, les armes dévastatrices et les affrontements rapprochés récompensent ceux qui avancent sans relâche et maîtrisent leur arsenal.",
+        "es": "Las fuerzas demoníacas han invadido la Tierra y han llevado a la humanidad al borde de la extinción. El Slayer vuelve a la caza entre ciudades devastadas, fortalezas infernales y mundos hostiles. El movimiento constante, las armas devastadoras y los enfrentamientos cercanos premian a quienes avanzan sin descanso y dominan su arsenal."
+      }
+    },
+    "9NXQKPGMHH9G": {
+      "name": "Arx Fatalis",
+      "playtime": {
+        "main_story_hours": 19.5,
+        "main_plus_extras_hours": 25.5,
+        "completionist_hours": 50.5,
+        "estimate_type": "HowLongToBeat community average",
+        "main_story_hours_type": "community_average",
+        "main_story_hours_estimate_type": "hltb_main_story_average",
+        "main_plus_extras_hours_type": "community_average",
+        "completionist_hours_type": "community_average",
+        "source_url": "https://www.gog.com/en/game/arx_fatalis",
+        "confidence": "medium",
+        "last_verified": "2026-12-25"
+      },
+      "fields": {
+        "editorial": {
+          "playtime_source_label": "GOG / HowLongToBeat",
+          "playtime_source_url": "https://www.gog.com/en/game/arx_fatalis",
+          "playtime_last_verified": "2026-12-25"
+        }
+      }
+    },
+    "9MWQ083Z7L4F": {
+      "name": "Dragon Age™: Origins - Ultimate Edition",
+      "playtime": {
+        "main_story_hours": 49,
+        "main_plus_extras_hours": 70.5,
+        "completionist_hours": 104.5,
+        "estimate_type": "HowLongToBeat community average",
+        "main_story_hours_type": "community_average",
+        "main_story_hours_estimate_type": "hltb_main_story_average",
+        "main_plus_extras_hours_type": "community_average",
+        "completionist_hours_type": "community_average",
+        "source_url": "https://www.gog.com/en/game/dragon_age_origins",
+        "confidence": "medium",
+        "last_verified": "2026-12-25"
+      },
+      "fields": {
+        "editorial": {
+          "playtime_source_label": "GOG / HowLongToBeat",
+          "playtime_source_url": "https://www.gog.com/en/game/dragon_age_origins",
+          "playtime_last_verified": "2026-12-25"
+        }
+      }
+    },
+    "9NBZ9JF6TFMD": {
+      "name": "Fallout 3: Game of the Year Edition",
+      "playtime": {
+        "main_story_hours": 26,
+        "main_plus_extras_hours": 57.5,
+        "completionist_hours": 106,
+        "estimate_type": "HowLongToBeat community average",
+        "main_story_hours_type": "community_average",
+        "main_story_hours_estimate_type": "hltb_main_story_average",
+        "main_plus_extras_hours_type": "community_average",
+        "completionist_hours_type": "community_average",
+        "source_url": "https://www.dekudeals.com/items/fallout-3-game-of-the-year-edition",
+        "confidence": "medium",
+        "last_verified": "2026-12-25"
+      },
+      "fields": {
+        "editorial": {
+          "playtime_source_label": "Deku Deals / HowLongToBeat",
+          "playtime_source_url": "https://www.dekudeals.com/items/fallout-3-game-of-the-year-edition",
+          "playtime_last_verified": "2026-12-25",
+          "description_source_url": "https://fallout.bethesda.net/en-US/games/fallout-3",
+          "description_last_verified": "2026-12-25",
+          "description_style": "Original concise editorial copy, based on official developer or publisher synopsis"
+        }
+      },
+      "descriptions": {
+        "lt": "Po daugelio metų saugiame Vault 101 prieglobstyje palieki požeminį namų pasaulį ir iškeliauji į nuniokotą Vašingtono apylinkių dykynę. Ieškodamas dingusio tėvo susiduri su gyvenvietėmis, pavojingomis grupuotėmis ir sunkiais moraliniais pasirinkimais. Tyrinėk laisvai, spręsk konfliktus savais būdais ir naudok V.A.T.S. sistemą, kad sulėtintum kovą bei pasirinktum taikinius.",
+        "en": "After growing up behind the protected walls of Vault 101, you step into the ruined Capital Wasteland to search for your missing father. The journey leads through struggling settlements, hostile factions and difficult moral choices. Explore at your own pace, handle encounters your way and use the V.A.T.S. system to slow combat and target your enemies.",
+        "de": "Nach Jahren in der Sicherheit von Vault 101 verlässt du den Bunker und betrittst das verwüstete Ödland rund um Washington. Auf der Suche nach deinem verschwundenen Vater triffst du auf fragile Siedlungen, feindliche Gruppen und schwierige moralische Entscheidungen. Erkunde die Welt in deinem Tempo, wähle deinen eigenen Umgang mit Konflikten und setze das V.A.T.S.-System zur gezielten Kampfsteuerung ein.",
+        "fr": "Après avoir grandi à l'abri de l'Abri 101, vous gagnez les terres dévastées de la région de Washington pour retrouver votre père disparu. Votre voyage vous mène auprès de communautés fragiles, de factions hostiles et de choix moraux difficiles. Explorez librement, gérez les rencontres à votre manière et utilisez le système V.A.T.S. pour ralentir les combats et viser vos adversaires.",
+        "es": "Tras crecer protegido en el Refugio 101, sales al Yermo de la Capital para buscar a tu padre desaparecido. El camino te lleva por asentamientos frágiles, grupos hostiles y decisiones morales complicadas. Explora a tu ritmo, afronta los conflictos como prefieras y utiliza el sistema V.A.T.S. para ralentizar el combate y elegir tus objetivos."
+      }
+    },
+    "9N8117TM8JL3": {
+      "name": "Diablo® IV - Standard Edition",
+      "playtime": {
+        "main_story_hours": 25.83,
+        "main_plus_extras_hours": 48.98,
+        "completionist_hours": 195.67,
+        "estimate_type": "HowLongToBeat community average",
+        "main_story_hours_type": "community_average",
+        "main_story_hours_estimate_type": "hltb_main_story_average",
+        "main_plus_extras_hours_type": "community_average",
+        "completionist_hours_type": "community_average",
+        "source_url": "https://psdeals.net/us-store/game/2604632/diablo-iv",
+        "confidence": "medium",
+        "last_verified": "2026-12-25"
+      },
+      "fields": {
+        "editorial": {
+          "playtime_source_label": "PS Deals / HowLongToBeat",
+          "playtime_source_url": "https://psdeals.net/us-store/game/2604632/diablo-iv",
+          "playtime_last_verified": "2026-12-25",
+          "description_source_url": "https://diablo4.blizzard.com/en-us/",
+          "description_last_verified": "2026-12-25",
+          "description_style": "Original concise editorial copy, based on official developer or publisher synopsis"
+        }
+      },
+      "descriptions": {
+        "lt": "Sanctuary pasa į demonų, kultų ir senovės blogio kovos lauką, kai Lilith sugrįžimas vėl sukrečia pasaulio pusiausvyrą. Susikurk herojų, tyrinėk niūrų atvirą pasaulį, vykdyk užduotis požemiuose ir stiprink veikėją naujais įgūdžiais bei legendine įranga. Kiekviena pergalė padeda pasiruošti vis stipresnėms pragaro jėgoms.",
+        "en": "Sanctuary becomes a battleground for demons, cults and ancient evil as Lilith's return threatens the world's fragile balance. Create a hero, explore a dark open world, take on quests and dungeons, and develop your character through new skills and legendary gear. Each victory prepares you for even greater threats rising from Hell.",
+        "de": "Sanctuary wird zum Schauplatz des Kampfes gegen Dämonen, Kulte und uralte Mächte, als Liliths Rückkehr das fragile Gleichgewicht bedroht. Erstelle deinen Helden, erkunde eine düstere offene Welt, stelle dich Quests und Dungeons und entwickle deinen Charakter mit neuen Fertigkeiten und legendärer Ausrüstung. Jeder Sieg bereitet dich auf noch größere Gefahren aus der Hölle vor.",
+        "fr": "Sanctuaire devient le théâtre d'un combat contre les démons, les cultes et un mal ancien lorsque le retour de Lilith menace l'équilibre du monde. Créez votre héros, explorez un monde ouvert et sombre, accomplissez des quêtes et des donjons, puis développez votre personnage grâce aux compétences et à l'équipement légendaire. Chaque victoire vous prépare à des menaces toujours plus puissantes venues des Enfers.",
+        "es": "Santuario se convierte en un campo de batalla contra demonios, cultos y un mal ancestral cuando el regreso de Lilith amenaza el frágil equilibrio del mundo. Crea a tu héroe, recorre un mundo abierto y oscuro, acepta misiones y explora mazmorras mientras mejoras tus habilidades y consigues equipo legendario. Cada victoria te prepara para amenazas aún mayores del Infierno."
+      }
+    },
+    "BPL68T0XK96W": {
+      "name": "Battlefield™ 1 Revolution",
+      "playtime": {
+        "main_story_hours": 6.5,
+        "main_plus_extras_hours": 10,
+        "completionist_hours": 28,
+        "estimate_type": "HowLongToBeat community average",
+        "main_story_hours_type": "community_average",
+        "main_story_hours_estimate_type": "hltb_main_story_average",
+        "main_plus_extras_hours_type": "community_average",
+        "completionist_hours_type": "community_average",
+        "source_url": "https://www.dekudeals.com/items/battlefield-1",
+        "confidence": "medium",
+        "last_verified": "2026-12-25"
+      },
+      "fields": {
+        "editorial": {
+          "playtime_source_label": "Deku Deals / HowLongToBeat",
+          "playtime_source_url": "https://www.dekudeals.com/items/battlefield-1",
+          "playtime_last_verified": "2026-12-25",
+          "description_source_url": "https://www.ea.com/games/battlefield/battlefield-1",
+          "description_last_verified": "2026-12-25",
+          "description_style": "Original concise editorial copy, based on official developer or publisher synopsis"
+        }
+      },
+      "descriptions": {
+        "lt": "Pirmojo pasaulinio karo frontai atsiveria per skirtingų karių patirtis, nuo purvinų apkasuose vykstančių susirėmimų iki kovų danguje ir jūroje. Kampanijoje laukia kelios savarankiškos istorijos, o dideliame daugelio žaidėjų mūšyje svarbus komandinis darbas, transporto priemonės ir gebėjimas prisitaikyti prie nuolat besikeičiančios situacijos.",
+        "en": "Experience the First World War through the stories of soldiers fighting across different fronts, from muddy trenches to the skies and the sea. The campaign brings together several standalone stories, while large multiplayer battles reward teamwork, smart use of vehicles and the ability to adapt as the battlefield changes.",
+        "de": "Erlebe den Ersten Weltkrieg aus der Sicht verschiedener Soldaten an unterschiedlichen Fronten, von schlammigen Schützengräben bis zu Luft und Seeschlachten. Die Kampagne vereint mehrere eigenständige Geschichten, während große Mehrspielerschlachten Teamwork, den klugen Einsatz von Fahrzeugen und schnelle Anpassung verlangen.",
+        "fr": "Découvrez la Première Guerre mondiale à travers les récits de soldats engagés sur plusieurs fronts, des tranchées boueuses aux combats dans les airs et en mer. La campagne rassemble plusieurs histoires indépendantes, tandis que les grandes batailles multijoueur récompensent la coopération, l'utilisation intelligente des véhicules et l'adaptation au terrain.",
+        "es": "Vive la Primera Guerra Mundial a través de las historias de soldados en distintos frentes, desde trincheras embarradas hasta combates en el aire y en el mar. La campaña reúne varias historias independientes, mientras que las grandes batallas multijugador premian la cooperación, el uso inteligente de vehículos y la adaptación al campo de batalla."
+      }
+    },
+    "9N8D2CG0K9LL": {
+      "name": "Battlefield 3 Premium Edition",
+      "playtime": {
+        "main_story_hours": 6,
+        "main_plus_extras_hours": 12,
+        "completionist_hours": 61,
+        "estimate_type": "HowLongToBeat community average",
+        "main_story_hours_type": "community_average",
+        "main_story_hours_estimate_type": "hltb_main_story_average",
+        "main_plus_extras_hours_type": "community_average",
+        "completionist_hours_type": "community_average",
+        "source_url": "https://games.acclaimedmedia.org/game/battlefield-3/",
+        "confidence": "medium",
+        "last_verified": "2026-12-25"
+      },
+      "fields": {
+        "editorial": {
+          "playtime_source_label": "Acclaimed Media / HowLongToBeat",
+          "playtime_source_url": "https://games.acclaimedmedia.org/game/battlefield-3/",
+          "playtime_last_verified": "2026-12-25",
+          "description_source_url": "https://www.ea.com/games/battlefield/battlefield-3",
+          "description_last_verified": "2026-12-25",
+          "description_style": "Original concise editorial copy, based on official developer or publisher synopsis"
+        }
+      },
+      "descriptions": {
+        "lt": "Šiuolaikinio karo chaosas persikelia į miestus, dykumas ir plačias kovos zonas, kur kiekvienas susidūrimas gali pakeisti operacijos eigą. Mūšiuose derink pėstininkų veiksmus, šarvuotą techniką ir oro paramą, o daugelio žaidėjų režimuose rinkis vaidmenį, ginklus ir įrangą pagal savo komandą. Premium leidimas prideda visus penkis didžiuosius išplėtimus.",
+        "en": "Modern warfare unfolds across cities, deserts and wide combat zones where every encounter can shift an operation. Combine infantry tactics with armored vehicles and air support, then choose your role, weapons and equipment to suit the team in multiplayer. The Premium edition also includes all five major expansion packs.",
+        "de": "Der moderne Krieg spielt sich in Städten, Wüsten und weitläufigen Kampfgebieten ab, in denen jede Begegnung den Verlauf eines Einsatzes verändern kann. Verbinde Infanterietaktik mit gepanzerten Fahrzeugen und Luftunterstützung. Im Mehrspielermodus passt du Rolle, Waffen und Ausrüstung an dein Team an. Die Premium Edition enthält außerdem alle fünf großen Erweiterungen.",
+        "fr": "La guerre moderne se déroule dans des villes, des déserts et de vastes zones de combat où chaque affrontement peut changer une opération. Combinez tactiques d'infanterie, véhicules blindés et soutien aérien, puis choisissez votre rôle et votre équipement pour aider votre équipe en multijoueur. L'édition Premium comprend également les cinq grandes extensions.",
+        "es": "La guerra moderna se desarrolla en ciudades, desiertos y extensas zonas de combate donde cada enfrentamiento puede cambiar una operación. Combina tácticas de infantería con vehículos blindados y apoyo aéreo, y adapta tu papel y tu equipo a las necesidades del grupo en el multijugador. La edición Premium también incluye las cinco expansiones principales."
+      }
+    },
+    "BPMJ413V6BB2": {
+      "name": "Assassin's Creed® III Remastered",
+      "playtime": {
+        "main_story_hours": 14.5,
+        "main_plus_extras_hours": 30.5,
+        "completionist_hours": 57,
+        "estimate_type": "HowLongToBeat community average",
+        "main_story_hours_type": "community_average",
+        "main_story_hours_estimate_type": "hltb_main_story_average",
+        "main_plus_extras_hours_type": "community_average",
+        "completionist_hours_type": "community_average",
+        "source_url": "https://www.dekudeals.com/items/assassins-creed-3-remastered",
+        "confidence": "medium",
+        "last_verified": "2026-12-25"
+      },
+      "fields": {
+        "editorial": {
+          "playtime_source_label": "Deku Deals / HowLongToBeat",
+          "playtime_source_url": "https://www.dekudeals.com/items/assassins-creed-3-remastered",
+          "playtime_last_verified": "2026-12-25",
+          "description_source_url": "https://www.ubisoft.com/en-us/game/assassins-creed/assassins-creed-3-remastered",
+          "description_last_verified": "2026-12-25",
+          "description_style": "Original concise editorial copy, based on official developer or publisher synopsis"
+        }
+      },
+      "descriptions": {
+        "lt": "1775 metais Šiaurės Amerikos kolonijose bręsta revoliucija, o Konoras stoja kovoti už savo tautos ir krašto laisvę. Keliauk po istorinius miestus, miškus ir mūšių laukus, slapta persekiok taikinius arba rinkis atvirą kovą. Atnaujintas leidimas suteikia ryškesnį vaizdą ir papildomai apima Assassin's Creed III Liberation bei pagrindinio žaidimo vieno žaidėjo išplėtimus.",
+        "en": "In 1775, revolution is gathering across the American colonies and Connor fights for the freedom of his people and his homeland. Travel through historic cities, forests and battlefields, track targets from the shadows or take them on directly. The remastered edition improves the visuals and also includes Assassin's Creed Liberation and the original single-player expansions.",
+        "de": "Im Jahr 1775 steht in den amerikanischen Kolonien eine Revolution bevor. Connor kämpft für die Freiheit seines Volkes und seiner Heimat. Reise durch historische Städte, Wälder und Schlachtfelder, verfolge deine Ziele aus dem Verborgenen oder stelle dich ihnen offen. Die Remastered Edition verbessert die Grafik und enthält außerdem Assassin's Creed Liberation sowie die Einzelspieler-Erweiterungen des Hauptspiels.",
+        "fr": "En 1775, la révolution gronde dans les colonies américaines et Connor se bat pour la liberté de son peuple et de sa terre. Parcourez des villes historiques, des forêts et des champs de bataille, traquez vos cibles dans l'ombre ou affrontez-les directement. La version remastérisée améliore les graphismes et inclut aussi Assassin's Creed Liberation ainsi que les extensions solo du jeu principal.",
+        "es": "En 1775, la revolución se prepara en las colonias americanas y Connor lucha por la libertad de su pueblo y de su tierra. Recorre ciudades históricas, bosques y campos de batalla, sigue a tus objetivos desde las sombras o enfréntate a ellos directamente. La edición remasterizada mejora los gráficos e incluye Assassin's Creed Liberation y las expansiones para un jugador."
+      }
+    }
+  }
 }
