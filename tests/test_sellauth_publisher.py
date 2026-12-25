@@ -172,7 +172,10 @@ class SellAuthPublisherTests(unittest.TestCase):
     const gallery = image.closest('.sa-xbox-media-gallery');
     gallery.remove();
   }, true);
-  root.addEventListener('click', event => {});
+  root.addEventListener('click', event => {
+    const open = event.target.closest('[data-xbox-gallery-open]');
+    if (open) openGallery(Number(open.dataset.xboxGalleryOpen));
+  });
 """
         cleaned = clean_catalogue_runtime(source)
         self.assertEqual(cleaned, clean_catalogue_runtime(cleaned))
@@ -262,14 +265,14 @@ class SellAuthPublisherTests(unittest.TestCase):
             "nl:{plans:'Game Pass-abonnement'",
             "pl:{plans:'Plan Game Pass'",
             "pt:{plans:'Plano Game Pass'",
-            "it:{photos:'Foto',video:'Video'}",
-            "nl:{photos:'Afbeeldingen',video:'Video'}",
-            "pl:{photos:'Zdjęcia',video:'Wideo'}",
-            "pt:{photos:'Fotografias',video:'Vídeo'}",
             "it:{size:'Dimensione',age:'Età'}",
             "nl:{size:'Grootte',age:'Leeftijd'}",
             "pl:{size:'Rozmiar',age:'Wiek'}",
             "pt:{size:'Tamanho',age:'Idade'}",
+            "it:{galleryOpen:'Apri immagine della galleria'}",
+            "nl:{galleryOpen:'Galerijafbeelding openen'}",
+            "pl:{galleryOpen:'Otwórz obraz z galerii'}",
+            "pt:{galleryOpen:'Abrir imagem da galeria'}",
         ):
             self.assertIn(token, source)
 
