@@ -362,6 +362,10 @@ def apply_manual_enrichment(catalog: dict, db: dict, overlay: dict | None = None
                 "source_url": "playtime_source_url",
                 "confidence": "playtime_confidence",
                 "last_verified": "playtime_last_verified",
+                "main_story_hours_type": "main_story_hours_type",
+                "main_story_hours_estimate_type": "main_story_hours_estimate_type",
+                "main_plus_extras_hours_type": "main_plus_extras_hours_type",
+                "completionist_hours_type": "completionist_hours_type",
             }
             for source_field, target_field in metadata_fields.items():
                 value = playtime.get(source_field)
@@ -537,6 +541,14 @@ def build_manual_editorial_outputs(db: dict, overlay: dict | None = None) -> dic
             for source_field, target_field in field_map.items():
                 if values.get(source_field) not in (None, ""):
                     row[target_field] = values[source_field]
+            for field in (
+                "main_story_hours_type",
+                "main_story_hours_estimate_type",
+                "main_plus_extras_hours_type",
+                "completionist_hours_type",
+            ):
+                if values.get(field) not in (None, ""):
+                    row[field] = values[field]
             if values.get("estimate_type"):
                 row["playtime_estimate_type"] = values["estimate_type"]
             if values.get("source_url"):
