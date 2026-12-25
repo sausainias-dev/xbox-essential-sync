@@ -138,9 +138,9 @@ def filter_game_products(
 def _related_product_ids(product: dict[str, Any]) -> list[str]:
     """Extract explicit parent/base-game product IDs without guessing by title."""
     fields = {
-        "ParentProductId", "ParentProductIds", "BaseGameProductId",
-        "GameProductId", "ParentProducts", "RelatedProducts",
-        "RelatedProductIds", "IncludedProductIds",
+        "ParentProductId", "ParentProductID", "ParentProductIds", "BaseGameProductId",
+        "BaseGameProductID", "GameProductId", "GameProductID", "ParentProducts",
+        "RelatedProduct", "RelatedProducts", "RelatedProductIds", "IncludedProductIds",
     }
     found: list[str] = []
 
@@ -149,8 +149,8 @@ def _related_product_ids(product: dict[str, Any]) -> list[str]:
             return
         if isinstance(value, str):
             candidate = value.strip()
-            if re.fullmatch(r"[A-Za-z0-9]{8,32}", candidate) and candidate not in found:
-                found.append(candidate)
+            if re.fullmatch(r"[A-Za-z0-9-]{8,40}", candidate) and candidate.upper() not in found:
+                found.append(candidate.upper())
             return
         if isinstance(value, list):
             for item in value:
