@@ -63,15 +63,17 @@ The no-delete guard is fail-closed. If SellAuth changes the CLI implementation a
 
 It does not apply or activate a different theme.
 
-### GitHub Actions secrets
+### GitHub Actions secret
 
-In GitHub → Settings → Secrets and variables → Actions, add:
+In GitHub → Settings → Secrets and variables → Actions, add only:
 
-- `SELLAUTH_API_KEY` — scoped SellAuth API key (keep it secret; never add it to source files).
-- `SELLAUTH_SHOP_ID` — numeric SellAuth Shop ID.
-- `SELLAUTH_THEME_ID` — ID of the theme currently used by subli.one.
+- `SELLAUTH_API_KEY` — a SellAuth API key with access to the Subli.one storefront theme. Keep it secret; never add it to source files or chat.
 
-If these three secrets are absent, the Microsoft-to-local-database sync still runs and commits the local catalogue, but publishing to SellAuth is skipped. When all three are present, the workflow pulls the theme, imports any missing editorial assets, syncs the local database and publishes the local copy.
+The confirmed non-secret identifiers are already configured in the workflow:
+- SellAuth shop ID: `197741`.
+- Active SellAuth theme ID: `257033`.
+
+Without `SELLAUTH_API_KEY`, the Microsoft-to-local-database sync still runs and commits the local catalogue, but publishing to SellAuth is skipped. Once the API key is present, the workflow pulls the current theme, imports any missing editorial assets, syncs the local database and publishes the local copy.
 
 The official CLI documents the Theme ID in Storefront → Themes → Edit theme, and its pull/push commands in [sellauth-theme-cli](https://github.com/sellauth-com/sellauth-theme-cli).
 
