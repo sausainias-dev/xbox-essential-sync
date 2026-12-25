@@ -441,8 +441,13 @@ def apply_specialized_editorial_data(catalog: dict, db: dict, editorial_dir: Pat
             base_data = record_by_pid[dlc["base_game_product_id"]].get("data", {})
             dlc["base_game_name"] = base_data.get("name") or base_name
             base_game = active_by_pid.get(dlc["base_game_product_id"])
-            if isinstance(base_game, dict) and base_game.get("url"):
-                dlc["base_game_url"] = base_game["url"]
+            base_game_url = (
+                base_game.get("url") if isinstance(base_game, dict)
+                else base_data.get("url") if isinstance(base_data, dict)
+                else None
+            )
+            if isinstance(base_game_url, str) and base_game_url.startswith("https://www.xbox.com/"):
+                dlc["base_game_url"] = base_game_url
         elif base_name:
             candidates = [
                 game for game in catalog.get("games", [])
