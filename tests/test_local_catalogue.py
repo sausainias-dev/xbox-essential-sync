@@ -3,7 +3,11 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from local_catalogue import merge_local_catalogue, validate_local_database
+from local_catalogue import (
+    apply_manual_enrichment,
+    merge_local_catalogue,
+    validate_local_database,
+)
 
 
 class LocalCatalogueTests(unittest.TestCase):
@@ -98,6 +102,93 @@ class LocalCatalogueTests(unittest.TestCase):
 
             saved = json.loads(path.read_text(encoding="utf-8"))
             self.assertEqual(saved["games"]["AAAA1111AAAA"]["data"]["playtime_hours"], "40-55 Hours")
+
+    def test_manual_overlay_applies_playtime_descriptions_fields_and_dlc(self):
+        pid = "AAAA1111AAAA"
+        db = {
+            "games": {
+                pid: {
+                    "product_id": pid,
+                    "data": {"name": "Example Game", "plans": ["ultimate"]},
+                }
+            },
+            "dlc": {},
+            "manual_records": {},
+        }
+        catalog = {
+            "games": [
+                {"product_id": pid, "name": "Example Game", "plans": ["ultimate"]}
+            ]
+        }
+        overlay = {
+            "updated_at": "2026-12-25T10:00:00+00:00",
+            "games": {
+                pid: {
+                    "playtime": {
+                        "main_story_hours": 20,
+                        "main_plus_extras_hours": 32,
+                        "completionist_hours": 55,
+                        "estimate_type": "HowLongToBeat average",
+                        "source_url": "https://howlongtobeat.com/game/123",
+                        "confidence": "High",
+                    },
+                    "descriptions": {
+                        "lt": "Lietuviškas redakcinis aprašymas.",
+                        "en": "English editorial description.",
+                    },
+                    "fields": {
+                        "game_modes": ["Single-Player", "Co-Op"],
+                        "game_style": ["Action RPG"],
+                        "seo": {"title": "Example Game – Game Pass"},
+                    },
+                    "dlc": [{
+                        "name": "Example Expansion",
+                        "slug": "example-expansion",
+                        "url": "https://example.com/dlc",
+                        "requires_base_game": True,
+                        "standalone_expansion": False,
+                    }],
+                }
+            },
+        }
+        summary = apply_manual_enrichment(catalog, db, overlay)
+        row = catalog["games"][0]
+        self.assertEqual(summary["manual_game_records"], 1)
+        self.assertEqual(row["main_story_hours"], 20)
+        self.assertEqual(row["completionist_hours"], 55)
+        self.assertEqual(row["playtime_hours"], "20-55 Hours")
+        self.assertEqual(row["localized_descriptions"]["lt"], "Lietuviškas redakcinis aprašymas.")
+        self.assertEqual(row["localized_descriptions"]["en"], "English editorial description.")
+        self.assertEqual(row["game_modes"], ["Single-Player", "Co-Op"])
+        self.assertEqual(row["seo"]["title"], "Example Game – Game Pass")
+        self.assertEqual(row["dlc"][0]["canonical_content_id"], "manual-dlc:example-expansion")
+        self.assertEqual(db["dlc"]["manual-dlc:example-expansion"]["base_game_id"], pid)
+        self.assertEqual(db["manual_records"][pid]["playtime"]["main_story_hours"], 20)
+
+    def test_manual_overlay_cannot_change_microsoft_owned_fields(self):
+        pid = "AAAA1111AAAA"
+        db = {
+            "games": {pid: {"product_id": pid, "data": {"name": "Example Game"}}},
+            "dlc": {},
+            "manual_records": {},
+        }
+        catalog = {"games": [{"product_id": pid, "name": "Example Game", "plans": ["ultimate"]}]}
+        with self.assertRaisesRegex(RuntimeError, "not editable"):
+            apply_manual_enrichment(
+                catalog,
+                db,
+                {"games": {pid: {"fields": {"plans": ["pc"]}}}},
+            )
+
+    def test_manual_overlay_rejects_unknown_game_product_id(self):
+        db = {"games": {}, "dlc": {}, "manual_records": {}}
+        catalog = {"games": []}
+        with self.assertRaisesRegex(RuntimeError, "unknown product ID"):
+            apply_manual_enrichment(
+                catalog,
+                db,
+                {"games": {"AAAA1111AAAA": {"playtime": {"main_story_hours": 12}}}},
+            )
 
     def test_candidate_can_be_validated_without_persisting_database(self):
         previous = self.make_catalogue([self.game("AAAA1111AAAA", "Example Game")])
