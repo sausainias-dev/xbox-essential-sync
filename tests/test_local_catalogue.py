@@ -10,6 +10,8 @@ from local_catalogue import (
     apply_manual_enrichment,
     build_manual_editorial_outputs,
     merge_local_catalogue,
+    build_active_dlc_catalogue,
+    validate_dlc_catalogue,
     validate_local_database,
 )
 
@@ -107,6 +109,66 @@ class LocalCatalogueTests(unittest.TestCase):
 
             saved = json.loads(path.read_text(encoding="utf-8"))
             self.assertEqual(saved["games"]["AAAA1111AAAA"]["data"]["playtime_hours"], "40-55 Hours")
+
+    def test_only_active_microsoft_durable_products_are_active_dlc(self):
+        title = "Dishonored: Death of the Outsider"
+        game = self.game("GAME-1", title, plans=["ultimate"], product_type="Game")
+        fresh = self.make_catalogue([game])
+        fresh["dlc_products"] = [{
+            "product_id": "DLC-1",
+            "source_product_ids": ["DLC-1"],
+            "product_type": "Durable",
+            "name": "Example Expansion",
+            "url": "https://www.xbox.com/en-US/games/store/example-expansion/DLC-1",
+            "plans": ["ultimate"],
+            "new_plans": [],
+            "leaving_plans": [],
+            "new_plan_order": {},
+            "leaving_plan_order": {},
+            "genres": ["Action"],
+            "platforms": ["Xbox Series X|S"],
+            "base_game_product_id": None,
+            "base_game_name": None,
+            "base_game_url": None,
+            "base_game_link_status": "unresolved",
+        }]
+        previous = self.make_catalogue([]) if False else {
+            "source": "Previous published catalogue",
+            "games": [],
+            "service_pages": {},
+            "addition_date_coverage": {},
+        }
+
+        with tempfile.TemporaryDirectory() as temp:
+            path = Path(temp) / "catalogue.local.json"
+            merged, db = merge_local_catalogue(
+                fresh, previous, path, "2026-12-25T02:00:00+00:00"
+            )
+
+            self.assertEqual(len(merged["games"]), 1)
+            self.assertEqual(merged["games"][0]["product_id"], "GAME-1")
+            self.assertEqual(merged["games"][0]["name"], title)
+            self.assertIn("microsoft-durable:DLC-1", db["dlc"])
+            self.assertEqual(db["dlc"]["microsoft-durable:DLC-1"]["availability"]["is_current"], True)
+
+            feed = build_active_dlc_catalogue(db)
+            self.assertEqual(feed["count"], 1)
+            self.assertEqual(feed["products"][0]["product_id"], "DLC-1")
+            self.assertEqual(validate_dlc_catalogue(feed, db)["active_dlc_count"], 1)
+            self.assertEqual(validate_local_database(db)["active_dlc_records"], 1)
+
+            # A later complete Microsoft snapshot without this Durable product
+            # retains the DB record for history, but removes it from the active feed.
+            fresh_again = self.make_catalogue([game])
+            fresh_again["dlc_products"] = []
+            _, db_again = merge_local_catalogue(
+                fresh_again, merged, path, "2026-12-26T02:00:00+00:00"
+            )
+            retained = db_again["dlc"]["microsoft-durable:DLC-1"]
+            self.assertFalse(retained["availability"]["is_current"])
+            inactive_feed = build_active_dlc_catalogue(db_again)
+            self.assertEqual(inactive_feed["count"], 0)
+            self.assertEqual(validate_local_database(db_again)["dlc_records"], 4)
 
     def test_manual_overlay_applies_playtime_descriptions_fields_and_dlc(self):
         pid = "AAAA1111AAAA"
