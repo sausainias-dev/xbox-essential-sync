@@ -1,6 +1,6 @@
 # Subli.one — Persistent local Xbox catalogue
 
-The Microsoft feed is **not** the website's database. It is an upstream change source used by the server-side synchronization job.
+The Microsoft feed is an upstream source for official Game Pass membership and Microsoft-owned product facts/media. It is consumed only by the server-side synchronization job; it is not the website's database.
 
 The durable source of truth is the Git-tracked local catalogue and its editorial assets in this repository. SellAuth receives a validated, versioned copy of those local files. Visitors' browsers read only the files published in the SellAuth theme; they do not call Microsoft catalogue APIs or GitHub raw feeds.
 
@@ -9,12 +9,14 @@ The durable source of truth is the Git-tracked local catalogue and its editorial
 | Data | Owner | Automatic sync behavior |
 | --- | --- | --- |
 | Stable local game identity and Microsoft product IDs | Local catalogue | Match by product ID first; title/year only as an unambiguous migration fallback |
-| Current Game Pass plans, new/leaving state and official membership dates | Microsoft sync | Refresh from a complete, validated Microsoft snapshot |
-| Local descriptions and all translations | Local editorial data | Never overwritten by Microsoft |
+| Game Pass plans, new/leaving state and official membership dates | Microsoft API | Refresh from a complete, validated Microsoft snapshot |
+| Product title, description, release date/year, developer, publisher, genres and platforms | Microsoft API | Fresh Microsoft values replace older values; missing values clear stale Microsoft-owned fields |
+| Cover/poster/tile, hero/titled hero, screenshots and trailer URLs | Microsoft API | Fresh Microsoft media replaces the previous Microsoft media set |
+| Approximate size and original content-rating payload/system/value | Microsoft API | Store the byte count and preserve the original rating structure and labels |
+| Localized descriptions and interface translations | Separate local language files | Never overwritten by Microsoft |
 | Playtime estimates (main story, main + extras, completionist, early access) | Local editorial data | Never overwritten |
 | DLC / expansion classification and base-game relationships | Local DLC registry | Never automatically deleted or inferred from a title |
-| Community ratings, status totals, game modes/style, trailers, notes and SEO copy | Local editorial data | Never overwritten |
-| Artwork and screenshots | Local editorial/theme data | Microsoft may fill an empty value; an existing curated value is retained |
+| Community ratings, status totals, game modes/style, locally curated trailer URL, notes and SEO copy | Local editorial data | Never overwritten |
 
 Unknown fields are preserved by default. To introduce a new locally owned field, add it to the relevant local record or editorial file; do not add it to the Microsoft-owned field set.
 
@@ -37,7 +39,7 @@ The first successful SellAuth-enabled run bootstraps the editorial files from th
 1. Fetch all plan and product facts server-side.
 2. Validate the snapshot and plan counts before changing local data.
 3. Match each product by its stable product ID.
-4. Update Microsoft-owned membership and official facts only.
+4. Update Microsoft-owned membership, product metadata and media only.
 5. Preserve every local-only field and every previously known record.
 6. Mark absent records unavailable; never hard-delete them.
 7. Save a complete local database and the backward-compatible site JSON.
