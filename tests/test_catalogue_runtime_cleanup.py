@@ -39,7 +39,7 @@ function makeRuntime(hlsSupported, initialNativeSupport) {
       this.handlers = {};
       this.destroyCount = 0;
       this.loadedSource = '';
-      globalThis.__fakeHls = this;
+      FakeHls.instance = this;
     }
     static isSupported() { return hlsSupported; }
     on(name, callback) { this.handlers[name] = callback; }
@@ -94,7 +94,7 @@ function makeRuntime(hlsSupported, initialNativeSupport) {
     source + '\nglobalThis.__api = {initializeMicrosoftHlsPlayers,destroyMicrosoftVideoPlayers};',
     context
   );
-  return {context,video,status,container,dashPlayer};
+  return {context,video,status,container,dashPlayer,FakeHls};
 }
 
 async function main() {
@@ -102,10 +102,10 @@ async function main() {
   const hlsRuntime = makeRuntime(true, '');
   await hlsRuntime.context.__api.initializeMicrosoftHlsPlayers(hlsRuntime.container);
   assert.equal(hlsRuntime.video.dataset.xboxPlayerMode, 'hls.js');
-  assert.equal(hlsRuntime.context.__fakeHls.loadedSource, 'https://media.example.test/trailer.m3u8');
-  hlsRuntime.context.__fakeHls.failNetwork();
+  assert.equal(hlsRuntime.FakeHls.instance.loadedSource, 'https://media.example.test/trailer.m3u8');
+  hlsRuntime.FakeHls.instance.failNetwork();
   await new Promise(resolve => setTimeout(resolve, 10));
-  assert.equal(hlsRuntime.context.__fakeHls.destroyCount, 1);
+  assert.equal(hlsRuntime.FakeHls.instance.destroyCount, 1);
   assert.equal(hlsRuntime.dashPlayer.source, 'https://media.example.test/trailer.mpd');
   assert.equal(hlsRuntime.video.dataset.xboxPlayerMode, 'dash');
   assert.equal(hlsRuntime.status.hidden, true, 'DASH STREAM_INITIALIZED should clear the loading status');
@@ -157,7 +157,9 @@ class CatalogueRuntimePlaybackTests(unittest.TestCase):
 
     def test_runtime_cleanup_upgrades_v2_player_and_is_idempotent(self):
         legacy = """/* Subli.one Xbox & partner game catalog
-  function catalogueFallbackTimestamp(game) { return game.updated_at || ''; }
+  function catalogueFallbackTimestamp(game) {
+    return game.updated_at || '';
+  }
 
   function getPlanSourceOrder() { return []; }
 
