@@ -22,7 +22,7 @@ The browser reads published SellAuth theme assets only; it does not call Microso
 
 The full ownership and identity contract is in [`data-source-ownership.md`](docs/data-source-ownership.md) and `data/editorial/xbox-catalogue-data-contract.json`.
 
-**SellAuth UI integration status:** this PR includes the advanced catalogue filters, Microsoft-backed media gallery and trailer playback, DLC/base-game links, and responsive game modal. CI applies the patch to a freshly pulled disposable copy of theme `257033`, then runs desktop and 390 × 844 mobile browser E2E. This validates the patch without changing the live theme. The PR must be merged before a separate, explicit publish-enabled workflow run.
+**SellAuth UI integration status:** this PR includes one multi-facet filter panel (Game Pass plan, year, platform, genre, game mode, playtime, install size and age rating), Microsoft screenshot thumbnails and video previews on game cards, plus install size and content-rating/age facts on cards. The game modal retains the full Microsoft screenshot gallery/lightbox and trailer playback, together with the detailed metadata and DLC/base-game links. CI applies the patch to a freshly pulled disposable copy of theme `257033`, then runs desktop and 390 × 844 mobile browser E2E. CI #238 passed, including card media/facts, eight facet groups, mobile touch and modal/gallery/video checks. The live theme is still unchanged; publication is a separate, explicit post-merge action.
 
 ## Durable database and generated feeds
 
