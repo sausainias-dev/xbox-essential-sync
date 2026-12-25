@@ -178,6 +178,10 @@ def patch_core(source: str) -> str:
         "    const sourceGames = filter === 'dlc' ? gamepassDlc : uniquePlanGames;\n    let output = sourceGames.filter(game => {\n      if (!facetMatches(game)) return false;",
         "facet filtering")
     s = one(s,
+        "    const scopedGames = platformScopedPlanGames();\n    const planTotal = uniquePlanGames.length;",
+        "    const scopedGames = filter === 'dlc' ? gamepassDlc : platformScopedPlanGames();\n    const planTotal = (filter === 'dlc' ? gamepassDlc : uniquePlanGames).length;",
+        "DLC status denominator")
+    s = one(s,
         "      uniquePlanGames = uniqueGamesByIdentity(planGames);\n",
         "      uniquePlanGames = uniqueGamesByIdentity(planGames);\n      gamepassDlc = (Array.isArray(data.gamepass_dlc) ? data.gamepass_dlc : []).filter(game => game && Array.isArray(game.plans) && game.plans.includes(plan)).map(game => ({...game,is_dlc:true,entity_type:'dlc'}));\n      renderFacetPanel();\n",
         "Game Pass DLC load")
