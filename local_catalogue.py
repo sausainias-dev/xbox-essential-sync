@@ -56,7 +56,7 @@ LOCAL_ENRICHMENT_FIELDS = {
     "localized_descriptions", "localized_description_sources", "locales",
     "playtime_category", "playtime_hours", "playtime",
     "playtime_source_label", "playtime_cross_check_url", "source_record_type",
-    "playtime_archive_note", "last_verified,
+    "playtime_archive_note", "last_verified",
     "main_story_hours", "main_story_with_extras_hours",
     "completionist_hours", "completion_100_hours",
     "game_modes", "game_style",
