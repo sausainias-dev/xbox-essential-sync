@@ -661,18 +661,17 @@ class MicrosoftCatalog:
                 ):
                     product[field] = value
 
-            # Merge media from both hydrations rather than losing screenshots or
-            # trailers when one response contains only a partial list.
+            # Merge media from both hydrations, preserving complementary URL entries.
             for field in ("Screenshots", "Trailers"):
-                values = []
+                combined = []
                 for source in (remote[product_id], mobile_product):
-                    candidate = source.get(field)
-                    if isinstance(candidate, list):
-                        for item in candidate:
-                            if isinstance(item, dict) and item not in values:
-                                values.append(item)
-                if values:
-                    product[field] = values
+                    entries = source.get(field)
+                    if isinstance(entries, list):
+                        for entry in entries:
+                            if isinstance(entry, (dict, str)) and entry not in combined:
+                                combined.append(entry)
+                if combined:
+                    product[field] = combined
 
             # Merge categories rather than allowing either hydration to erase the other.
             for field in ("Categories", "LocalizedCategories"):
@@ -685,20 +684,6 @@ class MicrosoftCatalog:
                                 values.append(item)
                 if values:
                     product[field] = values
-
-            # Media collections are complementary across hydrations: union them
-            # instead of allowing an empty remote list to suppress mobile details.
-            for field in ("Screenshots", "Trailers"):
-                combined = []
-                for source in (remote[product_id], mobile_product):
-                    entries = source.get(field)
-                    if not isinstance(entries, list):
-                        continue
-                    for entry in entries:
-                        if isinstance(entry, (dict, str)) and entry not in combined:
-                            combined.append(entry)
-                if combined:
-                    product[field] = combined
 
             # Preserve the raw mobile response for auditability and future schema additions.
             product["_MobileDetailsForConsole"] = mobile_product
