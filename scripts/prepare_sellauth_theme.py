@@ -187,6 +187,32 @@ def patch_core(core_path: Path) -> None:
         raise RuntimeError("External GitHub Pages data URL remains in catalogue core.")
     if "raw.githubusercontent.com/sausainias-dev/xbox-essential-sync/main/xbox-essential.json" in text:
         raise RuntimeError("External GitHub catalogue URL remains in catalogue core.")
+
+    # The active theme previously tried a jsDelivr copy of the GitHub feed if
+    # the SellAuth-local asset was unavailable. The catalogue must now have one
+    # delivery origin: the current SellAuth theme asset.
+    text = re.sub(
+        r"(?m)^\\s*// jsDelivr serves the exact same repository file\\.\\n"
+        r"\\s*// It is a delivery mirror,\\n"
+        r"\\s*// not a second source of catalogue data or a separate membership authority\\.\\n",
+        "",
+        text,
+    )
+    text = re.sub(
+        r"(?m)^\\s*const endpointMirror\\s*=\\s*['\"]https://cdn[.]jsdelivr[.]net/gh/sausainias-dev/xbox-essential-sync@main/xbox-essential[.]json[^'\"]*['\"]\\s*;\\s*\\n?",
+        "",
+        text,
+    )
+    text, delivery_count = re.subn(
+        r"const catalogueDeliveryEndpoints\\s*=\\s*\\[\\s*"
+        r"\\{\\s*url:\\s*endpoint,\\s*label:\\s*['\"][^'\"]+['\"]\\s*\\},\\s*"
+        r"\\{\\s*url:\\s*endpointMirror,\\s*label:\\s*['\"][^'\"]+['\"]\\s*\\}\\s*\\];",
+        "const catalogueDeliveryEndpoints = [\\n    { url: endpoint, label: 'sellauth-theme-asset' }\\n  ];",
+        text,
+        count=1,
+    )
+    if "endpointMirror" in text or "cdn.jsdelivr.net/gh/sausainias-dev/xbox-essential-sync" in text:
+        raise RuntimeError("External jsDelivr catalogue mirror remains in catalogue core.")
     core_path.write_text(text, encoding="utf-8")
 
 
@@ -222,6 +248,20 @@ def patch_custom_js(path: Path) -> None:
             raise RuntimeError("SellAuth custom.js has an unknown catalogue endpoint; refusing to publish.")
     if "raw.githubusercontent.com/sausainias-dev/xbox-essential-sync/main/xbox-essential.json" in text:
         raise RuntimeError("External GitHub catalogue refresh URL remains in custom.js.")
+
+    text = re.sub(
+        r"(?m)^\\s*const endpointMirror\\s*=\\s*['\"]https://cdn[.]jsdelivr[.]net/gh/sausainias-dev/xbox-essential-sync@main/xbox-essential[.]json[^'\"]*['\"]\\s*;\\s*\\n?",
+        "",
+        text,
+    )
+    text, delivery_count = re.subn(
+        r"for\\s*\\(const delivery of \\[endpoint,\\s*endpointMirror\\]\\)",
+        "for (const delivery of [endpoint])",
+        text,
+        count=1,
+    )
+    if "endpointMirror" in text or "cdn.jsdelivr.net/gh/sausainias-dev/xbox-essential-sync" in text:
+        raise RuntimeError("External jsDelivr catalogue mirror remains in custom.js.")
     path.write_text(text, encoding="utf-8")
 
 
@@ -252,6 +292,8 @@ def patch_theme_templates(theme_dir: Path) -> None:
         )
         if "raw.githubusercontent.com/sausainias-dev/xbox-essential-sync" in text:
             raise RuntimeError(f"External GitHub data URL remains in SellAuth template: {path}")
+        if "cdn.jsdelivr.net/gh/sausainias-dev/xbox-essential-sync" in text:
+            raise RuntimeError(f"External GitHub CDN data URL remains in SellAuth template: {path}")
         if text != original:
             path.write_text(text, encoding="utf-8")
 
@@ -376,6 +418,8 @@ def main() -> None:
             raise RuntimeError(f"External GitHub catalogue URL remains in SellAuth theme: {source}")
         if "sausainias-dev.github.io/xbox-essential-sync" in body:
             raise RuntimeError(f"External GitHub Pages catalogue URL remains in SellAuth theme: {source}")
+        if "cdn.jsdelivr.net/gh/sausainias-dev/xbox-essential-sync" in body:
+            raise RuntimeError(f"External GitHub CDN catalogue URL remains in SellAuth theme: {source}")
 
     manifest = {
         "schema_version": 1,
