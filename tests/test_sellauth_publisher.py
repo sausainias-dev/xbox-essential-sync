@@ -189,6 +189,47 @@ class SellAuthPublisherTests(unittest.TestCase):
         self.assertIn("data-xbox-hls-src", cleaned)
         self.assertIn("data-xbox-dash-src", cleaned)
 
+    def test_facet_index_is_cached_by_source_collection(self):
+        from catalogue_runtime_cleanup import optimize_facet_index
+        source = """  const facetSource = () => filter === 'dlc' ? gamepassDlc : uniquePlanGames;
+  function renderFacetPanel() {
+    if (!mobileFilterControls) return;
+    const maps = Object.fromEntries(FACET_GROUPS.map(key => [key, new Map()]));
+    const add = (group, value, label) => {
+      const token = facetToken(value);
+      if (!token) return;
+      const item = maps[group].get(token) || {label:String(label || value),count:0};
+      item.count += 1;
+      maps[group].set(token,item);
+    };
+    facetSource().forEach(game => {
+      const planLabels = {essential:'Essential'};
+      (Array.isArray(game.plans) ? game.plans : []).forEach(value => add('plans',value,planLabels[value] || value));
+      const year = catalogueReleaseYear(game) || releaseYear(game) || game.year;
+      if (year) add('years',year,String(year));
+      platformsOf(game).forEach(value => add('platforms',value,value));
+      genresOf(game).forEach(value => add('genres',value,displayGenre(value)));
+      modesOf(game).forEach(value => add('modes',value,localizeCatalogTag(value,'mode') || value));
+      const play = facetPlaytime(game);
+      const playLabels = {under3:'< 3 h'};
+      add('playtime',play,playLabels[play] || play);
+      const size = facetSize(game);
+      const sizeLabels = {under10:'< 10 GB'};
+      add('sizes',size,sizeLabels[size] || size);
+      add('ratings',facetRating(game),facetRatingLabel(game));
+    });
+    FACET_GROUPS.forEach(group => { facetOptions[group] = maps[group]; });
+    let panel = mobileFilterControls.querySelector('[data-xbox-facet-panel]');
+  }
+"""
+        optimized = optimize_facet_index(source)
+        self.assertIn("function buildFacetIndex()", optimized)
+        self.assertIn("facetIndexCache.get(cacheKey)", optimized)
+        self.assertIn("facetIndexSources.get(cacheKey) === games", optimized)
+        self.assertIn("const maps = buildFacetIndex();", optimized)
+        self.assertNotIn("facetSource().forEach(game =>", optimized)
+        self.assertIn("facetIndexCache.set(cacheKey,maps)", optimized)
+
     def test_catalogue_runtime_cleanup_is_idempotent_and_removes_retired_paths(self):
         from catalogue_runtime_cleanup import clean_catalogue_runtime
         source = (ROOT / "themes" / "257033" / "assets" / "xbox-catalogue-core.js")
