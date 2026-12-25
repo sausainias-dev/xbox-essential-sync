@@ -234,6 +234,77 @@ def migrate(root: Path = ROOT) -> dict:
         if isinstance(row, dict) and row.get("name")
     }
 
+    # Recover rows explicitly marked as DLC in the old local metadata file.
+    # This preserves local classification/playtime data, but these index rows
+    # never establish active Game Pass membership.
+    for source_row in metadata_rows:
+        if not isinstance(source_row, dict) or source_row.get("is_dlc") is not True:
+            continue
+        dlc_name = str(source_row.get("name") or "").strip()
+        if not dlc_name:
+            continue
+        dlc_year = str(source_row.get("year") or "")
+        normalized = _title(dlc_name)
+        candidates = [
+            record for record in dlc_index["records"]
+            if isinstance(record, dict)
+            and _title(record.get("name")) == normalized
+            and (
+                not dlc_year
+                or not record.get("year")
+                or str(record.get("year")) == dlc_year
+            )
+        ]
+        if len(candidates) > 1:
+            raise RuntimeError(f"Ambiguous explicit DLC row in local metadata: {dlc_name} ({dlc_year}).")
+        record = candidates[0] if candidates else None
+        if record is None:
+            slug = re.sub(r"[^a-z0-9]+", "-", normalized).strip("-") or "unknown"
+            canonical = "dlc:" + slug + ("-" + dlc_year if dlc_year else "")
+            collision = next(
+                (value for value in dlc_index["records"]
+                 if isinstance(value, dict) and value.get("canonical_content_id") == canonical),
+                None,
+            )
+            if collision:
+                if _title(collision.get("name")) != normalized:
+                    raise RuntimeError(f"Stable DLC metadata key collision: {canonical}")
+                record = collision
+            else:
+                record = {
+                    "canonical_content_id": canonical,
+                    "name": dlc_name,
+                    "year": int(dlc_year) if dlc_year.isdigit() else None,
+                    "entity_type": "dlc",
+                    "is_game": False,
+                    "is_dlc": True,
+                    "aliases": [dlc_name],
+                    "base_game_product_id": (
+                        str(source_row["base_game_product_id"]).strip().upper()
+                        if _nonempty(source_row.get("base_game_product_id")) else None
+                    ),
+                    "requires_base_game": source_row.get("requires_base_game"),
+                    "standalone_expansion": source_row.get("standalone_expansion"),
+                    "local_data": {},
+                    "sources": [{"kind": "explicit_is_dlc_local_metadata"}],
+                }
+                dlc_index["records"].append(record)
+                counts["dlc_rows_added"] += 1
+        aliases = record.setdefault("aliases", [])
+        if dlc_name not in aliases:
+            aliases.append(dlc_name)
+        record["entity_type"] = "dlc"
+        record["is_game"] = False
+        record["is_dlc"] = True
+        local_data = record.setdefault("local_data", {})
+        for field in ("requires_base_game", "standalone_expansion"):
+            if _nonempty(source_row.get(field)) and not _nonempty(local_data.get(field)):
+                local_data[field] = copy.deepcopy(source_row[field])
+        explicit_parent = str(source_row.get("base_game_product_id") or "").strip().upper()
+        if explicit_parent and not record.get("base_game_product_id"):
+            record["base_game_product_id"] = explicit_parent
+        dlc_by_key[normalized] = record
+
     for raw_pid, entry in entries.items():
         pid = str(raw_pid).strip().upper()
         if not isinstance(entry, dict):
