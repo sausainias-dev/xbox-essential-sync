@@ -909,6 +909,21 @@ def merge_local_catalogue(
         dlc_record["year"] = fresh.get("year")
         dlc_record["microsoft"] = copy.deepcopy(fresh)
 
+        # If this exact Microsoft product ID was previously stored as a normal
+        # game, reclassify it into the DLC collection without discarding history.
+        former_game_keys = [
+            key for key, game_record in records.items()
+            if isinstance(game_record, dict)
+            and str(game_record.get("product_id") or key).strip().upper() == pid
+        ]
+        if len(former_game_keys) > 1:
+            raise RuntimeError(f"Microsoft Durable product {pid} exists in multiple local game records.")
+        for former_key in former_game_keys:
+            dlc_record.setdefault("former_game_records", {}).setdefault(
+                str(former_key), copy.deepcopy(records[former_key])
+            )
+            records.pop(former_key, None)
+
         parent_pid = fresh.get("base_game_product_id")
         if parent_pid:
             parent_key = parent_pid if parent_pid in records else None
