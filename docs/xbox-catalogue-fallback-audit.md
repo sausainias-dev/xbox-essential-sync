@@ -2,7 +2,7 @@
 
 **Audito data:** 2026-12-25  
 **Failas:** `data/editorial/xbox-catalogue-fallback.json`  
-**Sprendimas:** išsaugoti nepakeistą kaip tik istorinį audito artefaktą; jo nenaudoti runtime, sinchronizavimui ar SellAuth publikavimui. Šio darbo metu failas netrinamas.
+**Sprendimas:** failas pašalintas iš aktyvios repozitorijos, nes nebeturi nei runtime, nei sinchronizavimo, nei publikavimo paskirties. Audito ataskaita paliekama; specializuoti vietiniai duomenys išsaugoti atskiruose šaltiniuose.
 
 ## 1. Failo būklė
 
@@ -73,19 +73,19 @@ Fallback turėjo 469 įrašus su planų įtraukimo datomis; 431 iš jų turi URL
 
 ## 4. Naudojimas sistemoje
 
-- `data/editorial/xbox-catalogue-local-data-manifest.json` nurodo fallback kaip `legacy audit artifact`, be sinchronizavimo ar temos publikavimo paskirties.
+- `data/editorial/xbox-catalogue-local-data-manifest.json` fallback failo nebenurodo tarp pending cleanup šaltinių.
 - `scripts/prepare_sellauth_theme.py` fallback failo į SellAuth kopijuojamų redakcinių assetų sąraše neturi.
 - Dabartinis Microsoft sync ir UI patch fallback failo nenaudoja kaip katalogo, API ar vietinių duomenų šaltinio.
-- E2E patikroje istorinis failas tik patikrinamas atsisiųstoje temos kopijoje, kad rollout metu jis nebūtų netyčia pašalintas.
+- E2E patikra fallback failo nereikalauja. Jei ankstesnė kopija dar yra nuotolinėje SellAuth temoje, ji lieka inertinė: publikavimo saugos taisyklė tyčia netrina nuotolinių failų.
 - Publikavimo politika reikalauja nulinio ištrintų teminių failų skaičiaus.
 
 Taigi failas lieka tik istorinis / audito artefaktas. Jis nedalyvauja aktyvaus katalogo generavime.
 
 ## 5. Galutinis sprendimas
 
-1. **Šiame etape failo netrinti ir nekeisti.**
+1. **Fallback failas pašalintas iš Git šakos.** Originali versija lieka pasiekiama Git istorijoje.
 2. Neatkurti iš jo Microsoft valdomų laukų, planų, narystės datų, aprašymų, medijos ar produkto URL.
 3. Neperrašyti dabartinių playtime / gameplay metadata / vertimų specializuotų šaltinių senomis reikšmėmis.
 4. Toliau laikyti fallback nepublikuojamu audito artefaktu; jo pašalinimas būtų atskiras, aiškiai patvirtintas valymo pakeitimas.
 
-**Auditas užbaigtas. Fallback paliktas nepakeistas.**
+**Auditas užbaigtas. Fallback pašalintas iš repozitorijos; audito santrauka ir specializuoti šaltiniai išsaugoti.**
