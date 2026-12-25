@@ -170,6 +170,11 @@ def patch_core(source: str) -> str:
 """
     s = one(s, "  function renderGenres() {\n", helper + "  function renderGenres() {\n", "facet builder")
     s = one(s,
+        "  const curatedSectionsVisible = () =>\n    filter === 'all' && genre === 'all' && !(search.value || '').trim() &&",
+        "  const curatedSectionsVisible = () =>\n    filter === 'all' && genre === 'all' && FACET_GROUPS.every(group => !facetState[group].length) && !(search.value || '').trim() &&",
+        "featured facet state")
+
+    s = one(s,
         "    let output = uniquePlanGames.filter(game => {",
         "    const sourceGames = filter === 'dlc' ? gamepassDlc : uniquePlanGames;\n    let output = sourceGames.filter(game => {\n      if (!facetMatches(game)) return false;",
         "facet filtering")
@@ -198,6 +203,14 @@ def patch_core(source: str) -> str:
         "    activeFiltersNode.replaceChildren();\n",
         "    FACET_GROUPS.forEach(group => facetState[group].forEach(value => active.push({label:facetCopy[group],value:value})));\n    activeFiltersNode.replaceChildren();\n",
         "facet active labels")
+    s = one(s,
+        "      const chip = document.createElement('span');\n      chip.className = 'sa-xbox-active-filter-chip';\n      chip.textContent = item.value ? `${item.label}: ${item.value}` : item.label;\n      activeFiltersNode.appendChild(chip);",
+        "      const chip = document.createElement(item.group ? 'button' : 'span');\n      chip.className = 'sa-xbox-active-filter-chip';\n      chip.textContent = item.value ? item.label + ': ' + item.value + (item.group ? ' ×' : '') : item.label;\n      if (item.group) { chip.type = 'button'; chip.dataset.xboxFacetRemove = item.group; chip.dataset.xboxFacetValue = item.value; }\n      activeFiltersNode.appendChild(chip);",
+        "facet active chip buttons")
+    s = one(s,
+        "  function renderGenres() {\n",
+        "  root.addEventListener('click', event => {\n    const chip = event.target.closest('[data-xbox-facet-remove]');\n    if (!chip) return;\n    const group = chip.dataset.xboxFacetRemove, value = chip.dataset.xboxFacetValue;\n    if (!FACET_GROUPS.includes(group)) return;\n    facetState[group] = facetState[group].filter(item => item !== value);\n    visible = 24; renderFacetPanel(); render(); writeFacetUrl('push');\n  });\n\n  function renderGenres() {\n",
+        "facet chip removal handler")
 
     media_start = s.find("  function gameMediaMarkup(game) {")
     media_end = s.find("  function openGame(game, trigger = null) {", media_start)
@@ -215,7 +228,8 @@ def patch_core(source: str) -> str:
     addImage(game.image_hero_url, game.name);
     addImage(game.image_titled_hero_url, game.name);
     (Array.isArray(game.images) ? game.images : []).forEach(item => {
-      if (item && !['poster','tile'].includes(String(item.kind || '').toLowerCase())) addImage(item.url, item.kind || game.name);
+      const kind = String(item && (item.kind || item.type || item.ImageType || item.image_type) || '').toLowerCase();
+      if (item && !['poster','tile','image_poster','image_tile'].includes(kind)) addImage(item.url || item.URL || item.URI, item.kind || item.type || game.name);
     });
     (Array.isArray(game.screenshot_urls) ? game.screenshot_urls : []).forEach(url => addImage(url, game.name));
     const galleryItems = images.slice(0,10);
@@ -294,7 +308,10 @@ def patch_core(source: str) -> str:
   document.addEventListener('keydown', event => {
     const dialog = root.querySelector('[data-xbox-gallery-lightbox]');
     if (!dialog || dialog.hidden) return;
-    if (event.key === 'Escape') { dialog.hidden = true; dialog.setAttribute('aria-hidden','true'); }
+    if (event.key === 'Escape') {
+      dialog.hidden = true; dialog.setAttribute('aria-hidden','true');
+      root.querySelector('[data-xbox-gallery-open="' + activeGalleryIndex + '"]')?.focus();
+    }
     if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
       const items = Array.from(dialog.parentElement.querySelectorAll('[data-xbox-gallery-open]'));
       if (!items.length) return;
