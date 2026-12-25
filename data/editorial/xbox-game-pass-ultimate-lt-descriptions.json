@@ -1,7 +1,7 @@
 {
   "locale": "lt-LT",
   "updated_at": "2026-12-25T00:00:00+00:00",
-  "description_count": 755,
+  "description_count": 757,
   "games": {
     "1000xResist": {
       "description": "1000xRESIST - tai kvapą gniaužiantis mokslinės fantastikos nuotykis, nukeliantis į nežinomus ateities metus. Žemę užklupo mirtina liga, kurią paskleidė pražūtinga ateivių invazija, privertusi žmonijos likučius slėptis giliuose požemiuose. Šiame tamsiame ir pavojingame pasaulyje jūs tampate Stebėtoju, kurio sprendimai lems išlikimą."
@@ -118,16 +118,16 @@
       "description": "Parašykite savo paties epinę odisėją ir tapkite legendiniu Spartos didvyriu žaidime Assassin's Creed Odyssey. Tai įkvepiantis, grandiozinis nuotykis, kuriame privalote patys kalti savo likimą ir ieškoti savojo kelio pasaulyje, balansuojančiame ant visiško susinaikinimo ribos. Darykite tiesioginę įtaką istoriniams įvykiams ir stebėkite, kaip jūsų sprendimai keičia šį turtingą, dinamišką ir nuolat evoliucionuojantį senovės Graikijos pasaulį."
     },
     "Assassin's Creed Origins": {
-      "description": "Assassin's Creed Origins - tai kvapą gniaužiantis veiksmo ir nuotykių žaidimas, nukeliantis į didingą senovės Egiptą pačioje Ptolemėjų eros pabaigoje. Istorija seka Bajeką, drąsų kovotoją, prisiekusį saugoti savo tautą. Asmeninė tragedija įtraukia jį į plataus masto konfliktą, kuris galiausiai atveda prie pačių Asasinų brolijos ištakų sukūrimo. Žaidimas stebina kruopščiai atkurtu, milžinišku atviru Egipto pasauliu, pilnu gyvybės ir paslapčių."
+      "description": "Senovės Egiptas išgyvena permainų laikotarpį, kai silpstant valdovų įtakai dėl šalies ateities kovoja galingos frakcijos. Esi Bayekas, medžiais ir dykumomis keliaujantis sargybinis, kurio asmeninė netektis nuveda prie sąmokslo, pakeitusio visą regioną. Plauk Nilu, tyrinėk piramides, kovok su pavojingais priešais ir atrask, kaip gimė Asasinų Brolija."
     },
     "Assassin's Creed Revelations": {
-      "description": "Assassin's Creed Revelations yra trečiojo asmens veiksmo, nuotykių ir sėlinimo žaidimas, kurio veiksmas daugiausia vyksta istoriniame Konstantinopolyje, Osmanų imperijos klestėjimo laikotarpiu. Žaidėjai valdo jau senstantį, bet itin patyrusį Ecijo Auditore, kuris ieško penkių paslaptingų raktų, galinčių atidaryti legendinio asasinų protėvio Altyro pastatytą biblioteką. Žaidime taip pat netrūksta trumpų praeities intarpų, leidžiančių pažaisti pačiu Altyru."
+      "description": "Ezio Auditore keliauja į Konstantinopolį, kur Templierių įtaka grasina sugriauti regiono pusiausvyrą. Sekdamas savo mentoriaus Altairo pėdsakais jis mėgina atskleisti Brolijos istorijos paslaptis ir suprasti savo paties kelią. Naudok kablio geležtę greitesniam judėjimui, kurk skirtingų savybių bombas ir rinkis, kaip įveikti priešus ankštose miesto gatvėse bei ant stogų."
     },
     "Assassin's Creed Syndicate": {
       "description": "Assassin's Creed Syndicate yra trečiojo asmens veiksmo, nuotykių ir sėlinimo žaidimas, nukeliantis į didingąjį Londoną 1868 metais, pačiame pramonės revoliucijos įkarštyje. Žaidėjai valdo dvynius asasinus - Džeikobą ir Ivę Frajus. Kiekvienas jų pasižymi visiškai skirtingais sugebėjimais Džeikobas specializuojasi brutalioje artimoje kovoje ir muštynėse, o Ivė yra tikra tylaus sėlinimo bei nepastebimos infiltracijos meistrė. Žaidimas leidžia laisvai tyrinėti atvirą Viktorijos epochos Londono pasaulį."
     },
     "Assassin's Creed Unity": {
-      "description": "Assassin's Creed Unity kviečia pasinerti į įspūdingą veiksmo ir nuotykių žaidimą, kurio veiksmas vyksta Paryžiuje kruvinosios Prancūzijos revoliucijos metu. Žaidėjas perima Arno Doriano - jauno ir ryžtingo asasino - valdymą, kuris pasišvenčia atskleisti tikrąsias jėgas ir tamsius sąmokslus, slypinčius už miesto politinės suirutės. Žaidime pristatoma galybė naujų ginklų, tarp kurių ir paslėpti Fantomo ašmenys, modifikuotas klasikinis asasinų ginklas, dabar turintis ir nuotolinio šaudymo galimybę."
+      "description": "Paryžius, 1789 metai. Prancūzijos revoliucija kadaise didingą miestą paverčia neramumų ir pavojų centru. Arno Dorianas įsitraukia į kovą, kurioje reikia atskleisti tikrąsias už sukilimo slypinčias jėgas. Laisvai tyrinėk detaliai atkurtas miesto gatves, derink ginklus, aprangą ir įgūdžius, o kai kurias misijas įveik kartu su draugais."
     },
     "Assassin's Creed Valhalla": {
       "description": "Assassin's Creed Valhalla žaidime jūs tampate Eivoru - legendiniu vikingų plėšiku, kuris leidžiasi į epinę kelionę ieškoti nesibaigiančios šlovės ir naujų namų savo klanui. Tyrinėkite dinamišką, gyvybingą ir be galo gražų atvirą pasaulį, sukurtą tamsiųjų ir žiaurių Anglijos viduramžių fone. Pulkite ir plėškite savo priešų tvirtoves, nuosekliai auginkite bei plėskite savo gyvenvietę ir stiprinkite asmeninę politinę galią, kad vieną dieną užsitarnautumėte garbingą vietą tarp pačių dievų Valhaloje."
@@ -148,7 +148,7 @@
       "description": "Tyrinėkite ir sąveikaukite su keistais, visiškai naujais pasauliais unikaliu būdu - formuokite pačią planetos aplinką taip, tarsi lipdytumėte ją iš minkšto molio savo rankomis. Statykite sudėtingas išgyvenimo bazes, meistriškai valdykite resursus, automatizuokite sudėtingas gamybos linijas ir darykite dar daugiau, bandydami atskleisti giliausias visatos paslaptis. Tai galite daryti visiškai vienas arba suvieniję jėgas su draugais."
     },
     "Avatar: Frontiers of Pandora": {
-      "description": "Avatar: Frontiers of Pandora nukelia į Vakarų Pandoros pasienį, dar nepažintą planetos regioną, kuriame žaidžiate už žmogaus RDA užaugintą na'vi. Sugrįžę į savo gimtąjį kraštą turėsite iš naujo atrasti savo paveldą ir apginti Pandorą nuo korporacijos, kuri kadaise jus valdė. Tyrinėkite gyvą pasaulį, naudokite tiek na'vi, tiek žmonių ginklus ir skriskite ant pritaikomo banshio. Dabar žaidime galima bet kada persijungti iš pirmojo į trečiojo asmens vaizdą, taip pat yra New Game+ režimas."
+      "description": "Po daugelio metų nelaisvės paslaptingoje RDA mokymo programoje pabundi Pandoroje, bet savo gimtojo pasaulio beveik nepažįsti. Sugrįžęs į Vakarų Pasienį turi atkurti ryšį su Na'vi paveldu ir prisidėti prie klanų kovos prieš sugrįžusią korporaciją. Tyrinėk gyvą atvirą pasaulį, skraidyk banshee, rinkis tradicinius Na'vi ginklus arba žmonių technologijas ir spręsk, kaip ginsi savo namus."
     },
     "Avowed": {
       "description": "Sveiki atvykę į Gyvąsias Žemes - paslaptingą, neatrastą salą, kurioje apstu tiek kvapą gniaužiančių nuotykių, tiek mirtinų pavojų. Žaidimo veiksmas vyksta išgalvotame pasaulyje, su kuriuo žaidėjai jau galėjo susipažinti Pillars of Eternity serijoje. Avowed - tai apdovanojimus pelniusios kūrėjų komandos sukurtas pirmojo asmens fantastinis veiksmo vaidmenų žaidimas, siūlantis gilią istoriją ir intensyvias kovas neatrastose žemėse."
@@ -568,7 +568,7 @@
       "description": "Fallout 3, sukurtas apdovanojimus pelniusio Oblivion kūrėjų, pristato vieną geriausiai realizuotų žaidimų pasaulių istorijoje. Sukurkite visiškai unikalų personažą ir tyrinėkite atviras, postapokaliptines Vašingtono dykvietes. Kiekviena minutė čia yra įtempta kova dėl išlikimo, nes nuolat susidursite su supermutantais, gulais, plėšikais ir kitais mirtinais negyvenamųjų žemių pavojais."
     },
     "Fallout 4": {
-      "description": "Bethesda Game Studios kviečia jus į Fallout 4 pasaulį - savo patį ambicingiausią žaidimą ir naujos kartos atviro pasaulio patirtį. Būdami vieninteliu išgyvenusiu iš 111-osios slėptuvės, jūs žengiate į pasaulį, kurį visiškai sunaikino branduolinis karas. Kiekviena sekundė yra žūtbūtinė kova dėl išlikimo, o kiekvienas sprendimas priklauso tik nuo jūsų - kurkite, kovokite ir atraskite savo kelią."
+      "description": "Po branduolinio karo pasaulis liko griuvėsiais, o tu palieki Vault 111 ir keliauji per pavojingą Sandraugą ieškoti dingusio sūnaus. Kiekvienas susitikimas gali tapti sąjungos pradžia arba nauju konfliktu. Tyrinėk apleistus miestus, rink išteklius, statyk gyvenvietes, tobulink ginklus ir šarvus, o sprendimais kurk savo ateities versiją šiame atvirame pasaulyje."
     },
     "Fallout 76": {
       "description": "Fallout 76 yra internetinis veiksmo vaidmenų žaidimas ir pirmoji daugelio žaidėjų patirtis Fallout serijoje. Veiksmas vyksta 2102 metais Apalačiuose, Vakarų Virdžinijoje. Žaidėjai valdo 76-osios slėptuvės gyventoją, kuris žengia į atvirą pasaulį praėjus 25 metams po branduolinio karo. Žaidimas siūlo gilų tyrinėjimą, misijų vykdymą, bazės statybą ir dinamiškas kovas prieš mutavusias būtybes."
@@ -2267,6 +2267,12 @@
     },
     "Age of Empires Definitive Edition": {
       "description": "Sugrįžta klasikinė realaus laiko strategija, kurioje nuo mažos gyvenvietės kuriama klestinti civilizacija. Rink išteklius, plėsk miestus, tyrinėk technologijas ir vadovauk kariuomenei istoriniuose žygiuose, o sukurtus scenarijus arba savo strateginius įgūdžius išbandyk daugelio žaidėjų kovose."
+    },
+    "ASTRONEER": {
+      "description": "Žmonija pradeda naują kosmoso tyrinėjimo amžių, o tu tampi astronautu, ieškančiu retų išteklių ir nežinomų pasaulių paslapčių. Keisk planetų paviršių, statyk bazes, kurk transporto priemones ir keliauk į vis atokesnes vietas. Gali tyrinėti vienas arba su draugais, o tavo kūrybiškumas nulems, kokius statinius ir įrenginius sukursi."
+    },
+    "DOOM": {
+      "description": "Mokslinių tyrimų bazė Marse tampa pragaro vartais, kai UAC eksperimentai išleidžia į pasaulį demonų ordas. Tu esi vienintelis jūrų pėstininkas, galintis sustabdyti invaziją. Nėra laiko slėptis ar laukti, kol atsistatys sveikata: judėk greitai, keisk ginklus pagal priešo silpnybes ir naudok artimos kovos žudymus, kad išliktum gyvas."
     }
   }
 }

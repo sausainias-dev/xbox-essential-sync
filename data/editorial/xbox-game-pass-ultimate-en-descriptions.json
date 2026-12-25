@@ -1,7 +1,7 @@
 {
   "locale": "en-US",
   "updated_at": "2026-12-25T00:00:00+00:00",
-  "description_count": 738,
+  "description_count": 740,
   "games": {
     "FreeStyle Football 2": {
       "description_en": "FreeStyle Football 2 brings online football to fast 5v5 matches built around distinct player roles. Choose a character, make use of their individual skills and work with teammates to create openings against the opposition. Official game materials highlight a colourful cast, iconic pitches from around the world and controller feedback that helps bring each match to life. Individual flair matters, but coordinated team play is at the centre of every match."
@@ -226,7 +226,7 @@
       "description_en": "Buckshot Roulette turns Russian roulette into a tense tabletop horror game set in an underground nightclub. Take a seat opposite the Dealer and face three rounds built around a 12-gauge shotgun, weighing the odds before each decision. The official store describes a typical session as lasting 15 to 20 minutes. You can play alone against the Dealer or join the four-player table online. Double or Nothing mode offers a separate way to push your luck."
     },
     "Avatar: Frontiers of Pandora": {
-      "description_en": "Avatar: Frontiers of Pandora takes you to the Western Frontier, an unexplored region of Pandora, where you play as a Na'vi raised by the human RDA. Separated from your heritage, you return to your birthplace and face the choice of how to reclaim your identity while protecting Pandora from the corporation that once controlled your life. Explore a living world, use both Na'vi and human weapons, and take to the skies on a customisable banshee. The game now lets you switch between first-person and third-person views, and includes a New Game+ mode."
+      "description_en": "After years in the RDA's human training programme, you awaken on Pandora but feel like a stranger in your own homeland. Returning to the Western Frontier, you must reconnect with your Na'vi heritage and join the clans resisting the corporation that has come back to exploit the moon. Explore a living open world, bond with a banshee, master traditional Na'vi weapons or human technology, and decide how to protect your home."
     },
     "Star Wars Outlaws": {
       "description_en": "Star Wars Outlaws is an open-world adventure set between The Empire Strikes Back and Return of the Jedi. Play as Kay Vess, a young scoundrel seeking freedom and a chance to start over, with her loyal companion Nix at her side. Travel between familiar and new locations across the galaxy, take on dangerous jobs and navigate the criminal syndicates that control the underworld. Choose when to fight, steal or outwit your way through each encounter as you build a new life on the edge of the law."
@@ -523,13 +523,13 @@
       "description_en": "The Caribbean of 1715 belongs to pirates, and young captain Edward Kenway is eager to claim his share of its riches and freedom. At the helm of the Jackdaw he hunts for treasure, raids enemy ships and crosses paths with notorious captains, until a life of adventure pulls him into the ancient struggle between Assassins and Templars."
     },
     "Assassin's Creed Revelations": {
-      "description_en": "Assassin's Creed Revelations is a third-person action-adventure stealth game set primarily in Constantinople during the rise of the Ottoman Empire. Players control an aging Ezio Auditore as he searches for five keys to unlock a library built by Altair, while also playing brief flashback sequences as Altair and first-person platforming sec..."
+      "description_en": "Ezio Auditore travels to Constantinople, where the growing influence of the Templars threatens the balance of the region. Following in the footsteps of his mentor Altaïr, he searches for forgotten secrets of the Brotherhood and a clearer understanding of his own purpose. Use the hookblade to move through the city, craft specialised bombs and decide how to approach enemies in crowded streets and across the rooftops."
     },
     "Assassin's Creed Syndicate": {
       "description_en": "Assassin's Creed Syndicate is a third-person action-adventure stealth game set in London during the Industrial Revolution of 1868. Players control twin Assassins Jacob and Evie Frye, each with distinct abilities: Jacob specializes in brawling and close combat while Evie excels at stealth. Gameplay features open-world exploration of Victor..."
     },
     "Assassin's Creed Unity": {
-      "description_en": "Assassin’s Creed Unity is an action-adventure game set in Paris during the French Revolution. The player controls Arno Dorian, an Assassin who seeks to uncover the forces behind the political unrest. The game introduces new weapons, including the Phantom Blade, a modified Hidden Blade with ranged capabilities."
+      "description_en": "Paris, 1789. The French Revolution transforms a once-grand city into a place of unrest and danger. Arno Dorian is drawn into a struggle to expose the forces shaping the upheaval from behind the scenes. Explore a detailed open-world recreation of Paris, tailor your weapons, outfits and abilities, and join friends for cooperative missions designed around teamwork and careful planning."
     },
     "Assassin's Creed: Freedom Cry": {
       "description_en": "Born a slave, Adewale found freedom as a pirate aboard Edward Kenway’s ship, the Jackdaw. 15 years later, Adewale has become a trained Assassin who finds himself shipwrecked in Saint-Domingue without weapons or crew. He now has to acquire a ship and gather his own crew to free the slaves and avenge them."
@@ -703,7 +703,7 @@
       "description_en": "Watch Dogs 2 nukelia į saulėtą San Fransiską, kur jaunas įsilaužėlis Markusas prisijungia prie grupės DedSec. Įsilaužkite į tinklus, valdykite dronus ir kitus įrenginius, rinkite informaciją bei vykdykite misijas prieš piktnaudžiaujančias technologijų bendroves. Atviras miestas suteikia daug būdų pasiekti tikslus slapta arba jėga."
     },
     "Assassin's Creed Origins": {
-      "description_en": "Assassin’s Creed Origins is an action-adventure game set in ancient Egypt at the end of the Ptolemaic era. The story follows Bayek, a Medjay tasked with protecting the people, as personal tragedy draws him into a wider conflict that leads to the origins of the Assassin Brotherhood. The game features a large open-world recreation of Egypt..."
+      "description_en": "Ancient Egypt is at a turning point as rival powers compete to control a kingdom weakened by inexperienced rulers. You are Bayek, a protector whose personal loss leads him into a conspiracy with consequences for the whole region. Sail along the Nile, explore the pyramids and hidden tombs, fight dangerous factions and discover the events that gave rise to the Assassin Brotherhood."
     },
     "Lost in Random": {
       "description_en": "Welcome to the world of Random, a dark kingdom where every citizen’s future is determined by the roll of a dice. Will you be defeated by your fate or embrace chaos and learn to make it work in your favor? Embark on a journey with Even and her sidekick Dicey to play the odds and break the curse of Random."
@@ -910,7 +910,7 @@
       "description_en": "Trapped forever in a realm of eldritch evil where even death is not an escape, four determined Survivors face a bloodthirsty Killer in a vicious game of nerve and wits. Pick a side and step into a world of tension and terror with horror gaming's best asymmetrical multiplayer. Survivors play in third-person and have the advantage of bette..."
     },
     "Fallout 4": {
-      "description_en": "Bethesda Game Studios welcome you to the world of Fallout 4, their most ambitious game ever, and the next generation of open-world gaming. As the sole survivor of Vault 111, you enter a world destroyed by nuclear war. Every second is a fight for survival, and every choice is yours."
+      "description_en": "A nuclear war has left the world in ruins, and you emerge from Vault 111 into the dangerous Commonwealth in search of your missing son. Every encounter can become the start of an alliance or another conflict. Explore abandoned cities, gather resources, build settlements, customise weapons and armour, and shape your own future in a vast open world."
     },
     "Crackdown 3": {
       "description_en": "Stop crime as a super-powered Agent of justice in Crackdown 3's hyper-powered sandbox of mayhem and destruction. Explore the heights of a futuristic city, race through the streets in a transforming vehicle, and use your powerful abilities to stop a ruthless criminal empire. Developed by original creator Dave Jones, Crackdown 3 delivers co..."
@@ -2216,6 +2216,12 @@
     },
     "Age of Empires Definitive Edition": {
       "description_en": "The classic real-time strategy returns with a refreshed presentation and a broad collection of historical campaigns. Build settlements into thriving civilizations, gather resources, research technologies and lead armies through changing eras, then test your plans in competitive battles or create scenarios of your own."
+    },
+    "ASTRONEER": {
+      "description_en": "Humanity has entered a new age of space exploration, and you are an Astroneer travelling to distant worlds in search of resources and discoveries. Reshape the terrain, build custom bases and vehicles, and push farther into a solar system filled with unfamiliar challenges. Explore on your own or with friends, using creativity and ingenuity to turn each planet into a place you can live and work."
+    },
+    "DOOM": {
+      "description_en": "A research facility on Mars becomes a gateway to Hell after a UAC experiment unleashes waves of demons. You are the lone Marine standing between the invasion and humanity. There is no time to hide or wait for health to recover. Keep moving, choose the right weapon for each threat and use brutal close-range attacks to survive the relentless assault."
     }
   }
 }

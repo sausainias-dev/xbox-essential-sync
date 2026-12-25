@@ -1,7 +1,7 @@
 {
   "locale": "fr-FR",
   "updated_at": "2026-12-25T00:00:00+00:00",
-  "description_count": 758,
+  "description_count": 760,
   "games": {
     "1000xResist": {
       "description": "Dans cette aventure de science-fiction narrative, l’humanité a presque disparu après l’arrivée d’envahisseurs extraterrestres et d’une maladie dévastatrice. Mille ans plus tard, explorez les souvenirs de différentes personnes et découvrez les secrets qui entourent la MÈRE-DE-TOUTES. Une histoire ambitieuse sur la mémoire, l’identité et les traumatismes."
@@ -115,16 +115,16 @@
       "description": "Partez à la découverte de la Grèce antique dans un vaste jeu de rôle en monde ouvert. Incarnez Kassandra ou Alexios, prenez part à la guerre du Péloponnèse et façonnez votre histoire grâce à vos choix. Explorez les îles, combattez sur terre et en mer et découvrez les mythes de cette époque."
     },
     "Assassin's Creed Origins": {
-      "description": "Remontez aux origines de la Confrérie des Assassins dans l’Égypte ancienne. Incarnez Bayek, protecteur de Siwa, explorez un monde ouvert qui s’étend des déserts aux grandes cités du Nil et découvrez les intrigues qui menacent le royaume. Le jeu mêle exploration, infiltration, combats et progression de personnage."
+      "description": "L'Égypte antique traverse une période de bouleversements alors que plusieurs factions se disputent le pouvoir d'un royaume fragilisé. Vous incarnez Bayek, un protecteur dont le deuil personnel le conduit au cœur d'un complot qui menace toute la région. Parcourez le Nil, explorez les pyramides et les tombeaux oubliés, affrontez des factions dangereuses et découvrez les origines de la Confrérie des Assassins."
     },
     "Assassin's Creed Revelations": {
-      "description": "Retrouvez Ezio dans une aventure qui le mène à Constantinople, au cœur de l’Empire ottoman. Suivez les traces d’Altaïr, découvrez les secrets de la Confrérie et affrontez les Templiers dans une ville riche en intrigues. L’exploration, l’infiltration et les combats prolongent le parcours du maître assassin."
+      "description": "Ezio Auditore se rend à Constantinople, où l'influence grandissante des Templiers menace l'équilibre de la région. En suivant les traces de son mentor Altaïr, il cherche à percer les secrets oubliés de la Confrérie et à mieux comprendre sa propre destinée. Utilisez la lame-crochet pour vous déplacer plus vite, fabriquez des bombes aux effets variés et choisissez comment affronter vos ennemis dans les rues ou sur les toits."
     },
     "Assassin's Creed Syndicate": {
       "description": "Explorez le Londres de l’époque victorienne avec les jumeaux Jacob et Evie Frye. Libérez les quartiers contrôlés par les gangs, recrutez des alliés et utilisez des approches différentes selon votre personnage. Le jeu mêle parkour, infiltration et combats dans une grande ville animée."
     },
     "Assassin's Creed Unity": {
-      "description": "Plongez dans Paris pendant la Révolution française et incarnez Arno Dorian, un Assassin en quête de vérité et de rédemption. Parcourez des rues détaillées, infiltrez des bâtiments et participez à des missions pouvant être abordées de plusieurs façons. La coopération permet aussi de mener certaines opérations avec d’autres joueurs."
+      "description": "Paris, 1789. La Révolution française transforme une ville autrefois magnifique en un lieu de chaos et de danger. Arno Dorian se retrouve au cœur d'un conflit et cherche à révéler les forces qui manipulent les événements. Explorez un Paris ouvert et richement reconstitué, adaptez vos armes, vos tenues et vos compétences, puis rejoignez des amis pour des missions coopératives."
     },
     "Assassin's Creed Valhalla": {
       "description": "Menez Eivor et son clan viking depuis la Norvège jusqu’aux royaumes d’Angleterre. Pillez des forteresses, développez votre colonie, nouez des alliances et affrontez les forces qui s’opposent à votre peuple. Cette aventure en monde ouvert mêle exploration, combats brutaux et choix narratifs."
@@ -145,7 +145,7 @@
       "description": "Explorez des planètes colorées et transformez leur terrain dans cette aventure spatiale axée sur la créativité. Collectez des ressources, fabriquez des véhicules et des bases, puis partez vers de nouveaux mondes. Jouable en coopération, Astroneer encourage l’expérimentation et la construction à votre rythme."
     },
     "Avatar: Frontiers of Pandora": {
-      "description": "Avatar: Frontiers of Pandora vous emmène sur la Frontière occidentale, une région encore inexplorée de Pandora. Vous incarnez un Na'vi élevé par l'organisation humaine RDA, puis séparé de son peuple pendant de nombreuses années. De retour sur sa terre natale, il doit renouer avec son héritage et protéger Pandora contre la corporation qui l'a autrefois contrôlé. Explorez un monde vivant, maniez des armes na'vi et humaines et prenez votre envol sur un banshee personnalisable. Le jeu propose désormais une vue à la troisième personne en plus de la perspective initiale, ainsi qu'un mode Nouvelle partie plus."
+      "description": "Après des années passées dans le programme d'entraînement humain de la RDA, vous vous réveillez sur Pandora et découvrez que votre terre natale vous est devenue étrangère. Dans la Frontière occidentale, vous devez renouer avec votre héritage Na'vi et rejoindre les clans qui résistent au retour de la RDA. Explorez un monde ouvert vivant, apprivoisez un banshee, utilisez les armes traditionnelles Na'vi ou la technologie humaine pour défendre votre foyer."
     },
     "Avowed": {
       "description": "Explorez les Terres vivantes, une région mystérieuse où une étrange peste menace les habitants. En tant qu’émissaire, enquêtez sur cette menace, rencontrez des factions et choisissez votre manière de résoudre les conflits. Ce jeu de rôle à la première personne vous permet de combiner magie, armes et décisions qui influencent votre aventure."
@@ -616,7 +616,7 @@
       "description": "Quittez l’Abri 101 et explorez les Terres désolées de la capitale dans un monde ravagé par la guerre nucléaire. Accomplissez des quêtes, découvrez des communautés isolées et choisissez comment réagir face aux factions qui se disputent les ruines. Le système V.A.T.S. permet de cibler les parties du corps ennemies pendant les combats."
     },
     "Fallout 4": {
-      "description": "Partez à la recherche de votre fils dans le Commonwealth, une région dévastée par la guerre nucléaire. Explorez des villes en ruine, rejoignez différentes factions et construisez des colonies pour aider les survivants. Le système de fabrication permet de modifier armes et armures, mais aussi de bâtir des communautés entières."
+      "description": "Une guerre nucléaire a réduit le monde en ruines. Vous sortez de l'Abri 111 pour parcourir le dangereux Commonwealth à la recherche de votre fils disparu. Chaque rencontre peut ouvrir la voie à une alliance ou déclencher un nouveau conflit. Explorez des villes abandonnées, récupérez des ressources, construisez des colonies, personnalisez armes et armures et façonnez votre avenir dans un vaste monde ouvert."
     },
     "Fallout 76": {
       "description": "Survivez dans les Appalaches après l’ouverture de l’Abri 76, dans un monde partagé avec d’autres joueurs. Explorez des régions variées, récupérez des ressources, construisez votre camp et accomplissez des événements publics. L’univers évolutif accueille des quêtes et des personnages qui enrichissent progressivement cette aventure en ligne."
@@ -2276,6 +2276,12 @@
     },
     "Age of Empires Definitive Edition": {
       "description": "Ce classique de la stratégie en temps réel revient avec une présentation modernisée et un vaste ensemble de campagnes historiques. Faites grandir vos premières colonies, récoltez des ressources, découvrez de nouvelles technologies et commandez vos armées à travers les âges, avant de mesurer votre sens tactique en multijoueur ou de créer vos propres scénarios."
+    },
+    "ASTRONEER": {
+      "description": "L'humanité entre dans une nouvelle ère d'exploration spatiale et vous devenez un Astroneer parti vers des mondes lointains à la recherche de ressources et de découvertes. Modelez le terrain, construisez des bases et des véhicules, puis aventurez-vous toujours plus loin dans un système solaire plein de défis. Explorez en solo ou avec des amis et façonnez chaque planète selon vos idées."
+    },
+    "DOOM": {
+      "description": "Un centre de recherche sur Mars devient une porte vers l'Enfer lorsqu'une expérience de l'UAC libère des hordes de démons. Vous êtes le dernier Marine capable de faire barrage à l'invasion. Il n'est pas question de se cacher ou d'attendre que la santé remonte. Restez en mouvement, choisissez la bonne arme pour chaque menace et utilisez des attaques rapprochées brutales pour survivre."
     }
   }
 }

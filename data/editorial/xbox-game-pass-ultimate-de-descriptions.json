@@ -1,7 +1,7 @@
 {
   "locale": "de-DE",
   "updated_at": "2026-12-25T00:00:00+00:00",
-  "description_count": 755,
+  "description_count": 757,
   "games": {
     "1000xResist": {
       "description": "1000xRESIST ist ein atmosphärisches Science-Fiction-Abenteuer über Erinnerung, Identität und das Überleben der Menschheit. Eine außerirdische Spezies hat eine tödliche Krankheit auf die Erde gebracht; die wenigen Überlebenden leben tausend Jahre später unter der Führung der unsterblichen ALLMUTTER Iris in unterirdischen Anlagen. Du spielst eine Beobachterin, die Erinnerungen aus verschiedenen Perspektiven erlebt - bis eine verstörende Wahrheit das gesamte Weltbild ins Wanken bringt. Besonders spannend ist die Erzählweise, die Themen wie Trauma, Loyalität und Macht miteinander verknüpft."
@@ -115,16 +115,16 @@
       "description": "Assassin's Creed Odyssey führt dich in das antike Griechenland während des Peloponnesischen Krieges. Wähle Kassandra oder Alexios und begib dich auf eine Reise, in der Dialogentscheidungen, Beziehungen und wichtige Entscheidungen den Verlauf der Geschichte beeinflussen. Erkunde Inseln und Städte, kämpfe zu Land und auf See und entwickle deinen Charakter mit unterschiedlichen Fähigkeiten weiter. Das weitläufige Abenteuer verbindet historische Schauplätze mit griechischen Mythen und einer persönlichen Familiengeschichte."
     },
     "Assassin's Creed Origins": {
-      "description": "Assassin's Creed Origins erzählt die Entstehungsgeschichte der Assassinen im alten Ägypten zur Zeit der Ptolemäer. Du spielst Bayek, einen Medjai, dessen persönliche Suche nach Gerechtigkeit ihn in einen größeren Machtkampf hineinzieht. Erkunde Wüsten, Oasen und Städte, nutze deinen Adler Senu zur Aufklärung und kombiniere Nahkampf, Fernkampf und Schleichaktionen. Das Spiel führte die Reihe stärker in Richtung Action-Rollenspiel mit Beute, Ausrüstung und Charakterentwicklung."
+      "description": "Das alte Ägypten befindet sich im Umbruch, während rivalisierende Mächte um die Kontrolle über ein geschwächtes Königreich kämpfen. Du spielst Bayek, einen Beschützer, dessen persönlicher Verlust ihn zu einer Verschwörung mit weitreichenden Folgen führt. Reise auf dem Nil, erkunde Pyramiden und verborgene Gräber, kämpfe gegen gefährliche Fraktionen und entdecke die Ursprünge der Assassinen-Bruderschaft."
     },
     "Assassin's Creed Revelations": {
-      "description": "Assassin's Creed Revelations bringt Ezios Geschichte zu einem Abschluss und führt ihn nach Konstantinopel, dem Zentrum des Osmanischen Reiches. Auf der Suche nach den Geheimnissen seines Vorgängers Altaïr erkundet er die Stadt, knüpft Kontakte und stellt sich einer neuen Verschwörung. Neben Parkour und Attentaten kannst du mit einer Hakenklinge schneller durch die Stadt gelangen und deine Assassinenrekruten einsetzen. Die Handlung verbindet die Geschichten von Ezio und Altaïr und schlägt eine Brücke zwischen mehreren Teilen der Reihe."
+      "description": "Ezio Auditore reist nach Konstantinopel, wo der wachsende Einfluss der Templer das Gleichgewicht der Region bedroht. Auf den Spuren seines Mentors Altaïr sucht er nach vergessenen Geheimnissen der Bruderschaft und nach Antworten auf seine eigene Bestimmung. Nutze die Hakenklinge, um dich schneller durch die Stadt zu bewegen, stelle spezielle Bomben her und entscheide, wie du Gegner in engen Gassen und auf den Dächern ausschaltest."
     },
     "Assassin's Creed Syndicate": {
       "description": "Assassin's Creed Syndicate spielt im London des Jahres 1868, mitten in der industriellen Revolution. Die Zwillingsgeschwister Jacob und Evie Frye kämpfen gegen die Kontrolle der Templer und versuchen, die Stadtviertel aus den Händen rivalisierender Banden zu befreien. Wechsle zwischen zwei spielbaren Figuren mit unterschiedlichen Stärken, nutze den Greifhaken für schnelle Wege über Dächer und steuere Kutschen durch die Straßen. Fabriken, Bahnhöfe und viktorianische Viertel bilden eine lebendige Kulisse für deine Missionen."
     },
     "Assassin's Creed Unity": {
-      "description": "Assassin's Creed Unity entführt dich in das Paris der Französischen Revolution. Als Arno Dorian suchst du nach Antworten auf ein persönliches Verbrechen und gerätst in den Machtkampf zwischen Assassinen und Templern. Erkunde detailreiche Straßen, Plätze und Innenräume, meistere überarbeitetes Parkour und plane Missionen mit verschiedenen Wegen zum Ziel. Ein besonderes Merkmal ist der Koop-Modus, in dem bis zu vier Spieler ausgewählte Aufträge gemeinsam angehen können."
+      "description": "Paris im Jahr 1789. Die Französische Revolution verwandelt eine einst prächtige Stadt in einen Ort voller Unruhe und Gefahr. Arno Dorian gerät in einen Konflikt, in dem er die Kräfte aufdecken muss, die im Hintergrund die Ereignisse lenken. Erkunde ein detailreiches Paris, passe Waffen, Kleidung und Fähigkeiten an und meistere ausgewählte Missionen gemeinsam mit Freunden."
     },
     "Assassin's Creed Valhalla": {
       "description": "Assassin's Creed Valhalla erzählt die Geschichte von Eivor, einem Wikinger, der im 9. Jahrhundert mit seinem Clan von Norwegen nach England zieht. Baue eine Siedlung auf, schmiede Bündnisse mit rivalisierenden Königreichen und entscheide, wie dein Clan in der neuen Heimat Fuß fasst. Erkunde Flüsse und Landschaften, überfalle Klöster und Festungen und passe deinen Kampfstil mit Waffen und Fähigkeiten an. Neben der historischen Handlung greift das Abenteuer auch nordische Mythologie und Eivors persönliche Visionen auf."
@@ -145,7 +145,7 @@
       "description": "Astroneer ist ein farbenfrohes Weltraum-Sandbox-Abenteuer, in dem du fremde Planeten erkundest und ihre Oberfläche nach deinen Vorstellungen formst. Mit deinem Terrain-Werkzeug gräbst du Tunnel, errichtest Rampen und sammelst Rohstoffe für Basen, Fahrzeuge und Maschinen. Jeder Planet bringt eigene Landschaften und Herausforderungen mit sich, während du Schritt für Schritt ein Netzwerk aus Außenposten aufbaust. Das Spiel lässt sich allein oder gemeinsam erleben und belohnt Neugier und kreatives Experimentieren."
     },
     "Avatar: Frontiers of Pandora": {
-      "description": "Avatar: Frontiers of Pandora führt dich an die Westgrenze Pandoras, eine bislang unerforschte Region des Planeten. Du spielst einen Na'vi, der von der menschlichen Organisation RDA aufgezogen wurde und nun in seine Heimat zurückkehrt, um das eigene Erbe wiederzuentdecken und Pandora zu schützen. Erkunde eine lebendige Welt, nutze Waffen der Na'vi und der Menschen und fliege auf einem individuell gestaltbaren Banshee durch die Lüfte. Neben der ursprünglichen Ego-Perspektive kannst du inzwischen auch in die Third-Person-Ansicht wechseln und New Game+ spielen."
+      "description": "Nach Jahren in einem Trainingsprogramm der RDA erwachst du auf Pandora und fühlst dich in deiner eigenen Heimat fremd. In der Westlichen Grenze musst du deine Na'vi-Wurzeln wiederentdecken und dich den Clans anschließen, die sich gegen die zurückgekehrte Menschenorganisation wehren. Erkunde eine lebendige offene Welt, verbinde dich mit einem Banshee, nutze traditionelle Na'vi-Waffen oder menschliche Technologie und verteidige deine Heimat."
     },
     "Avowed": {
       "description": "Avowed ist ein Fantasy-Action-Rollenspiel von Obsidian Entertainment und spielt in den Lebenden Landen, einer geheimnisvollen Region aus dem Universum von Pillars of Eternity. Als Gesandter des Aedyrischen Reiches untersuchst du eine rätselhafte Seuche und gerätst in Konflikte, die das Schicksal der Region bestimmen können. Kombiniere Schwerter, Schilde, Schusswaffen und Magie, passe deinen Kampfstil an und triff Entscheidungen mit Folgen für deine Begleiter und die Welt. Die Erkundung und die unterschiedlichen Lösungswege stehen im Mittelpunkt."
@@ -616,7 +616,7 @@
       "description": "Fallout 3 versetzt dich in das Ödland rund um Washington, D.C., Jahrzehnte nach dem Atomkrieg. Du verlässt Vault 101 und begibst dich auf die Suche nach deinem Vater, während du eine zerstörte Welt voller Fraktionen, Mutanten und Überlebender erkundest. Das V.A.T.S.-System erlaubt es dir, Kämpfe taktisch zu pausieren und gezielt Körperteile anzuvisieren. Deine Entscheidungen beeinflussen, wie Bewohner und Gruppen auf dich reagieren - und welches Schicksal die Region nimmt."
     },
     "Fallout 4": {
-      "description": "Fallout 4 beginnt im Jahr 2077, unmittelbar vor dem Atomkrieg. Nach langer Kryokammer-Ruhe erwachst du in einer verwüsteten Zukunft und suchst im Commonwealth nach deinem verschwundenen Kind. Erkunde die Ruinen von Boston, schließe dich Fraktionen an und entwickle deinen Charakter mit zahlreichen Fähigkeiten und Ausrüstungsoptionen. Ein besonderes Merkmal ist der Siedlungsbau: Du kannst Orte wiederaufbauen, Ressourcen sammeln und eigene Stützpunkte gestalten. So verbindet das Spiel Rollenspiel, Erkundung und kreatives Bauen."
+      "description": "Ein Atomkrieg hat die Welt verwüstet. Du verlässt Vault 111 und betrittst das gefährliche Commonwealth, um deinen verschwundenen Sohn zu finden. Jede Begegnung kann zu einem Bündnis oder zu einem neuen Konflikt führen. Erkunde verlassene Städte, sammle Ressourcen, errichte Siedlungen, verbessere Waffen und Rüstungen und gestalte deine eigene Zukunft in einer offenen Welt."
     },
     "Fallout 76": {
       "description": "Fallout 76 führt dich in die Appalachen von West Virginia, wo du als Bewohner von Vault 76 in eine gefährliche, aber faszinierende Wildnis aufbrichst. Erkunde verlassene Städte, sammle Materialien und baue mit deinem C.A.M.P. einen eigenen Stützpunkt. Gemeinsam mit anderen Spielern kannst du Ereignisse bestehen, Kreaturen bekämpfen und Geheimnisse der Region aufdecken. Die Welt entwickelt sich durch neue Inhalte und Aktivitäten weiter, während dein Charakter immer bessere Ausrüstung und Fähigkeiten erhält."
@@ -2267,6 +2267,12 @@
     },
     "Age of Empires Definitive Edition": {
       "description": "Der Klassiker der Echtzeitstrategie kehrt in überarbeiteter Form mit einer umfangreichen Auswahl historischer Kampagnen zurück. Entwickle kleine Siedlungen zu mächtigen Zivilisationen, sammle Rohstoffe, erforsche Technologien und führe Armeen durch verschiedene Epochen. Anschließend kannst du deine Strategien in Mehrspielerpartien testen oder eigene Szenarien gestalten."
+    },
+    "ASTRONEER": {
+      "description": "Die Menschheit beginnt ein neues Zeitalter der Weltraumforschung. Als Astroneer reist du zu fernen Welten, um Ressourcen zu entdecken und Geheimnisse zu lüften. Verändere das Gelände, baue eigene Basen und Fahrzeuge und wage dich immer weiter in ein Sonnensystem voller unbekannter Herausforderungen. Erkunde allein oder mit Freunden und gestalte die Planeten mit deiner Kreativität."
+    },
+    "DOOM": {
+      "description": "Eine Forschungseinrichtung auf dem Mars wird zum Tor zur Hölle, als ein Experiment der UAC Dämonenhorden freisetzt. Du bist der einzige Marine, der zwischen der Invasion und der Menschheit steht. Verstecken oder auf die Regeneration der Gesundheit warten ist keine Option. Bleib in Bewegung, wähle für jeden Gegner die passende Waffe und setze brutale Nahkampfangriffe ein, um zu überleben."
     }
   }
 }

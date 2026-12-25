@@ -8,7 +8,7 @@
     "ea_play": "https://www.xbox.com/en-US/xbox-game-pass/games",
     "ubisoft_classics": "https://www.xbox.com/en-US/xbox-game-pass/games"
   },
-  "updated_at": "2026-12-25T01:04:05.941977+00:00",
+  "updated_at": "2026-12-25T01:07:45.292096+00:00",
   "service_counts": {
     "essential": 114,
     "pc": 572,
@@ -3729,9 +3729,9 @@
             "Role playing"
           ],
           "platforms": [
+            "PC (Microsoft Windows)",
             "Xbox One",
-            "Xbox Series X|S",
-            "PC (Microsoft Windows)"
+            "Xbox Series X|S"
           ],
           "plan_added_date_sources": {},
           "plan_added_date_precision": {},
@@ -7544,7 +7544,7 @@
         "Open World"
       ],
       "playtime_category": "Lengthy Expedition",
-      "playtime_hours": "40-59 Hours",
+      "playtime_hours": "30-86 Hours",
       "community_rating": 4.5,
       "community_sentiment": "Very Positive",
       "community_rating_count": 5,
@@ -7623,7 +7623,34 @@
       "source_product_ids": [
         "BZGJRJC1FGF3",
         "9P2CHXX6D861"
-      ]
+      ],
+      "main_story_hours": 30,
+      "main_plus_extras_hours": 52.5,
+      "completionist_hours": 86,
+      "playtime_estimate_type": "HowLongToBeat community average",
+      "playtime_source_url": "https://xbxprices.com/game/2851-assassins-creed-origins",
+      "playtime_confidence": "medium",
+      "playtime_last_verified": "2026-12-25",
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average",
+      "localized_descriptions": {
+        "lt": "Senovės Egiptas išgyvena permainų laikotarpį, kai silpstant valdovų įtakai dėl šalies ateities kovoja galingos frakcijos. Esi Bayekas, medžiais ir dykumomis keliaujantis sargybinis, kurio asmeninė netektis nuveda prie sąmokslo, pakeitusio visą regioną. Plauk Nilu, tyrinėk piramides, kovok su pavojingais priešais ir atrask, kaip gimė Asasinų Brolija.",
+        "en": "Ancient Egypt is at a turning point as rival powers compete to control a kingdom weakened by inexperienced rulers. You are Bayek, a protector whose personal loss leads him into a conspiracy with consequences for the whole region. Sail along the Nile, explore the pyramids and hidden tombs, fight dangerous factions and discover the events that gave rise to the Assassin Brotherhood.",
+        "de": "Das alte Ägypten befindet sich im Umbruch, während rivalisierende Mächte um die Kontrolle über ein geschwächtes Königreich kämpfen. Du spielst Bayek, einen Beschützer, dessen persönlicher Verlust ihn zu einer Verschwörung mit weitreichenden Folgen führt. Reise auf dem Nil, erkunde Pyramiden und verborgene Gräber, kämpfe gegen gefährliche Fraktionen und entdecke die Ursprünge der Assassinen-Bruderschaft.",
+        "fr": "L'Égypte antique traverse une période de bouleversements alors que plusieurs factions se disputent le pouvoir d'un royaume fragilisé. Vous incarnez Bayek, un protecteur dont le deuil personnel le conduit au cœur d'un complot qui menace toute la région. Parcourez le Nil, explorez les pyramides et les tombeaux oubliés, affrontez des factions dangereuses et découvrez les origines de la Confrérie des Assassins.",
+        "es": "El antiguo Egipto atraviesa una etapa de cambios mientras distintas facciones luchan por el control de un reino debilitado. Eres Bayek, un protector cuya pérdida personal lo conduce hasta una conspiración que amenaza a toda la región. Navega por el Nilo, explora pirámides y tumbas ocultas, combate a facciones peligrosas y descubre los orígenes de la Hermandad de los Asesinos."
+      },
+      "editorial": {
+        "playtime_source_label": "XBX Prices / HowLongToBeat",
+        "playtime_source_url": "https://xbxprices.com/game/2851-assassins-creed-origins",
+        "playtime_last_verified": "2026-12-25",
+        "description_source_url": "https://www.ubisoft.com/en-us/game/assassins-creed/origins",
+        "description_last_verified": "2026-12-25",
+        "description_style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
+      },
+      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00"
     },
     {
       "game_modes": [
@@ -7639,7 +7666,7 @@
         "Open World"
       ],
       "playtime_category": "Solid Campaign",
-      "playtime_hours": "15-24 Hours",
+      "playtime_hours": "12.5-35 Hours",
       "community_rating": 3.7,
       "community_sentiment": "Mostly Positive",
       "community_rating_count": 3,
@@ -7700,7 +7727,34 @@
       "product_id": "9MZG3KH0PVZC",
       "source_product_ids": [
         "9MZG3KH0PVZC"
-      ]
+      ],
+      "main_story_hours": 12.5,
+      "main_plus_extras_hours": 20.5,
+      "completionist_hours": 35,
+      "playtime_estimate_type": "HowLongToBeat community average",
+      "playtime_source_url": "https://xbdeals.net/us-store/game/223895/assassins-creed-revelations",
+      "playtime_confidence": "medium",
+      "playtime_last_verified": "2026-12-25",
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average",
+      "localized_descriptions": {
+        "lt": "Ezio Auditore keliauja į Konstantinopolį, kur Templierių įtaka grasina sugriauti regiono pusiausvyrą. Sekdamas savo mentoriaus Altairo pėdsakais jis mėgina atskleisti Brolijos istorijos paslaptis ir suprasti savo paties kelią. Naudok kablio geležtę greitesniam judėjimui, kurk skirtingų savybių bombas ir rinkis, kaip įveikti priešus ankštose miesto gatvėse bei ant stogų.",
+        "en": "Ezio Auditore travels to Constantinople, where the growing influence of the Templars threatens the balance of the region. Following in the footsteps of his mentor Altaïr, he searches for forgotten secrets of the Brotherhood and a clearer understanding of his own purpose. Use the hookblade to move through the city, craft specialised bombs and decide how to approach enemies in crowded streets and across the rooftops.",
+        "de": "Ezio Auditore reist nach Konstantinopel, wo der wachsende Einfluss der Templer das Gleichgewicht der Region bedroht. Auf den Spuren seines Mentors Altaïr sucht er nach vergessenen Geheimnissen der Bruderschaft und nach Antworten auf seine eigene Bestimmung. Nutze die Hakenklinge, um dich schneller durch die Stadt zu bewegen, stelle spezielle Bomben her und entscheide, wie du Gegner in engen Gassen und auf den Dächern ausschaltest.",
+        "fr": "Ezio Auditore se rend à Constantinople, où l'influence grandissante des Templiers menace l'équilibre de la région. En suivant les traces de son mentor Altaïr, il cherche à percer les secrets oubliés de la Confrérie et à mieux comprendre sa propre destinée. Utilisez la lame-crochet pour vous déplacer plus vite, fabriquez des bombes aux effets variés et choisissez comment affronter vos ennemis dans les rues ou sur les toits.",
+        "es": "Ezio Auditore viaja a Constantinopla, donde la creciente influencia de los templarios amenaza el equilibrio de la región. Siguiendo los pasos de su mentor Altaïr, busca revelar secretos olvidados de la Hermandad y comprender mejor su propio destino. Utiliza la hoja gancho para desplazarte con rapidez, fabrica bombas con distintos efectos y decide cómo enfrentarte a tus enemigos en las calles y los tejados."
+      },
+      "editorial": {
+        "playtime_source_label": "XB Deals / HowLongToBeat",
+        "playtime_source_url": "https://xbdeals.net/us-store/game/223895/assassins-creed-revelations",
+        "playtime_last_verified": "2026-12-25",
+        "description_source_url": "https://www.ubisoft.com/en-us/games/assassins-creed-revelations",
+        "description_last_verified": "2026-12-25",
+        "description_style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
+      },
+      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00"
     },
     {
       "name": "Assassin's Creed Rogue",
@@ -7893,7 +7947,7 @@
         "Open World"
       ],
       "playtime_category": "Hearty Journey",
-      "playtime_hours": "25-39 Hours",
+      "playtime_hours": "17-80 Hours",
       "community_rating": 4.3,
       "community_sentiment": "Very Positive",
       "community_rating_count": 3,
@@ -7973,7 +8027,34 @@
       "source_product_ids": [
         "BRQH27C9RGXS",
         "9N74SVVP5FS4"
-      ]
+      ],
+      "main_story_hours": 17,
+      "main_plus_extras_hours": 35,
+      "completionist_hours": 80,
+      "playtime_estimate_type": "HowLongToBeat community average",
+      "playtime_source_url": "https://www.dekudeals.com/items/assassins-creed-unity?platform=all",
+      "playtime_confidence": "medium",
+      "playtime_last_verified": "2026-12-25",
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average",
+      "localized_descriptions": {
+        "lt": "Paryžius, 1789 metai. Prancūzijos revoliucija kadaise didingą miestą paverčia neramumų ir pavojų centru. Arno Dorianas įsitraukia į kovą, kurioje reikia atskleisti tikrąsias už sukilimo slypinčias jėgas. Laisvai tyrinėk detaliai atkurtas miesto gatves, derink ginklus, aprangą ir įgūdžius, o kai kurias misijas įveik kartu su draugais.",
+        "en": "Paris, 1789. The French Revolution transforms a once-grand city into a place of unrest and danger. Arno Dorian is drawn into a struggle to expose the forces shaping the upheaval from behind the scenes. Explore a detailed open-world recreation of Paris, tailor your weapons, outfits and abilities, and join friends for cooperative missions designed around teamwork and careful planning.",
+        "de": "Paris im Jahr 1789. Die Französische Revolution verwandelt eine einst prächtige Stadt in einen Ort voller Unruhe und Gefahr. Arno Dorian gerät in einen Konflikt, in dem er die Kräfte aufdecken muss, die im Hintergrund die Ereignisse lenken. Erkunde ein detailreiches Paris, passe Waffen, Kleidung und Fähigkeiten an und meistere ausgewählte Missionen gemeinsam mit Freunden.",
+        "fr": "Paris, 1789. La Révolution française transforme une ville autrefois magnifique en un lieu de chaos et de danger. Arno Dorian se retrouve au cœur d'un conflit et cherche à révéler les forces qui manipulent les événements. Explorez un Paris ouvert et richement reconstitué, adaptez vos armes, vos tenues et vos compétences, puis rejoignez des amis pour des missions coopératives.",
+        "es": "París, 1789. La Revolución francesa convierte una ciudad antes espléndida en un lugar de caos y peligro. Arno Dorian queda atrapado en una lucha para descubrir quién mueve los hilos detrás de los acontecimientos. Explora una recreación detallada de París, adapta tus armas, atuendos y habilidades, y comparte con tus amigos misiones cooperativas que requieren coordinación."
+      },
+      "editorial": {
+        "playtime_source_label": "Deku Deals / HowLongToBeat",
+        "playtime_source_url": "https://www.dekudeals.com/items/assassins-creed-unity?platform=all",
+        "playtime_last_verified": "2026-12-25",
+        "description_source_url": "https://www.ubisoft.com/en-us/game/assassins-creed/unity",
+        "description_last_verified": "2026-12-25",
+        "description_style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
+      },
+      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00"
     },
     {
       "game_modes": [
@@ -8920,7 +9001,7 @@
         "Open World"
       ],
       "playtime_category": "Lengthy Expedition",
-      "playtime_hours": "40-59 Hours",
+      "playtime_hours": "26.5-71.5 Hours",
       "community_total": 6,
       "community_status_counts": {
         "completed": 2,
@@ -9000,7 +9081,34 @@
       "product_id": "9NBLGGH43KZB",
       "source_product_ids": [
         "9NBLGGH43KZB"
-      ]
+      ],
+      "main_story_hours": 26.5,
+      "main_plus_extras_hours": 52,
+      "completionist_hours": 71.5,
+      "playtime_estimate_type": "HowLongToBeat community average",
+      "playtime_source_url": "https://www.dekudeals.com/items/astroneer",
+      "playtime_confidence": "medium",
+      "playtime_last_verified": "2026-12-25",
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average",
+      "localized_descriptions": {
+        "lt": "Žmonija pradeda naują kosmoso tyrinėjimo amžių, o tu tampi astronautu, ieškančiu retų išteklių ir nežinomų pasaulių paslapčių. Keisk planetų paviršių, statyk bazes, kurk transporto priemones ir keliauk į vis atokesnes vietas. Gali tyrinėti vienas arba su draugais, o tavo kūrybiškumas nulems, kokius statinius ir įrenginius sukursi.",
+        "en": "Humanity has entered a new age of space exploration, and you are an Astroneer travelling to distant worlds in search of resources and discoveries. Reshape the terrain, build custom bases and vehicles, and push farther into a solar system filled with unfamiliar challenges. Explore on your own or with friends, using creativity and ingenuity to turn each planet into a place you can live and work.",
+        "de": "Die Menschheit beginnt ein neues Zeitalter der Weltraumforschung. Als Astroneer reist du zu fernen Welten, um Ressourcen zu entdecken und Geheimnisse zu lüften. Verändere das Gelände, baue eigene Basen und Fahrzeuge und wage dich immer weiter in ein Sonnensystem voller unbekannter Herausforderungen. Erkunde allein oder mit Freunden und gestalte die Planeten mit deiner Kreativität.",
+        "fr": "L'humanité entre dans une nouvelle ère d'exploration spatiale et vous devenez un Astroneer parti vers des mondes lointains à la recherche de ressources et de découvertes. Modelez le terrain, construisez des bases et des véhicules, puis aventurez-vous toujours plus loin dans un système solaire plein de défis. Explorez en solo ou avec des amis et façonnez chaque planète selon vos idées.",
+        "es": "La humanidad inicia una nueva era de exploración espacial y tú te conviertes en un Astroneer que viaja a mundos lejanos en busca de recursos y descubrimientos. Modifica el terreno, construye bases y vehículos y adéntrate cada vez más en un sistema solar lleno de desafíos. Explora en solitario o con amigos y utiliza tu creatividad para transformar cada planeta."
+      },
+      "editorial": {
+        "playtime_source_label": "Deku Deals / HowLongToBeat",
+        "playtime_source_url": "https://www.dekudeals.com/items/astroneer",
+        "playtime_last_verified": "2026-12-25",
+        "description_source_url": "https://astroneer.space/presskit/sheet.php?p=astroneer",
+        "description_last_verified": "2026-12-25",
+        "description_style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
+      },
+      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00"
     },
     {
       "game_modes": [
@@ -9014,7 +9122,7 @@
         "Open World"
       ],
       "playtime_category": "Lengthy Expedition",
-      "playtime_hours": "40-59 Hours",
+      "playtime_hours": "23.5-86 Hours",
       "community_rating": 4.3,
       "community_sentiment": "Very Positive",
       "community_rating_count": 1,
@@ -9099,7 +9207,34 @@
       "source_product_ids": [
         "9N9QJG4S82B5",
         "9N21G14CVS5L"
-      ]
+      ],
+      "main_story_hours": 23.5,
+      "main_plus_extras_hours": 44,
+      "completionist_hours": 86,
+      "playtime_estimate_type": "HowLongToBeat community average",
+      "playtime_source_url": "https://platprices.com/game/109636-avatar-frontiers-of-pandora",
+      "playtime_confidence": "medium",
+      "playtime_last_verified": "2026-12-25",
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average",
+      "localized_descriptions": {
+        "lt": "Po daugelio metų nelaisvės paslaptingoje RDA mokymo programoje pabundi Pandoroje, bet savo gimtojo pasaulio beveik nepažįsti. Sugrįžęs į Vakarų Pasienį turi atkurti ryšį su Na'vi paveldu ir prisidėti prie klanų kovos prieš sugrįžusią korporaciją. Tyrinėk gyvą atvirą pasaulį, skraidyk banshee, rinkis tradicinius Na'vi ginklus arba žmonių technologijas ir spręsk, kaip ginsi savo namus.",
+        "en": "After years in the RDA's human training programme, you awaken on Pandora but feel like a stranger in your own homeland. Returning to the Western Frontier, you must reconnect with your Na'vi heritage and join the clans resisting the corporation that has come back to exploit the moon. Explore a living open world, bond with a banshee, master traditional Na'vi weapons or human technology, and decide how to protect your home.",
+        "de": "Nach Jahren in einem Trainingsprogramm der RDA erwachst du auf Pandora und fühlst dich in deiner eigenen Heimat fremd. In der Westlichen Grenze musst du deine Na'vi-Wurzeln wiederentdecken und dich den Clans anschließen, die sich gegen die zurückgekehrte Menschenorganisation wehren. Erkunde eine lebendige offene Welt, verbinde dich mit einem Banshee, nutze traditionelle Na'vi-Waffen oder menschliche Technologie und verteidige deine Heimat.",
+        "fr": "Après des années passées dans le programme d'entraînement humain de la RDA, vous vous réveillez sur Pandora et découvrez que votre terre natale vous est devenue étrangère. Dans la Frontière occidentale, vous devez renouer avec votre héritage Na'vi et rejoindre les clans qui résistent au retour de la RDA. Explorez un monde ouvert vivant, apprivoisez un banshee, utilisez les armes traditionnelles Na'vi ou la technologie humaine pour défendre votre foyer.",
+        "es": "Tras pasar años en el programa de entrenamiento humano de la RDA, despiertas en Pandora y descubres que tu lugar de origen ya no te resulta familiar. En la Frontera Occidental tendrás que reconectar con tu herencia Na'vi y unirte a los clanes que resisten el regreso de la corporación. Explora un mundo abierto lleno de vida, vuela sobre un banshee, domina armas Na'vi o tecnología humana y defiende tu hogar."
+      },
+      "editorial": {
+        "playtime_source_label": "PlatPrices / HowLongToBeat",
+        "playtime_source_url": "https://platprices.com/game/109636-avatar-frontiers-of-pandora",
+        "playtime_last_verified": "2026-12-25",
+        "description_source_url": "https://www.avatar.com/games/avatar-frontiers-of-pandora",
+        "description_last_verified": "2026-12-25",
+        "description_style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
+      },
+      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00"
     },
     {
       "name": "Avowed Standard Edition",
@@ -14491,8 +14626,8 @@
         "Shooter"
       ],
       "platforms": [
-        "Xbox Series X|S",
         "PC (Microsoft Windows)",
+        "Xbox Series X|S",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {
@@ -20645,7 +20780,7 @@
         "Horror"
       ],
       "playtime_category": "Tight Campaign",
-      "playtime_hours": "6-9 Hours",
+      "playtime_hours": "11.5-27 Hours",
       "community_rating": 5.0,
       "community_sentiment": "Overwhelmingly Positive",
       "community_rating_count": 3,
@@ -20711,7 +20846,34 @@
       "product_id": "C3QH42WRGM3R",
       "source_product_ids": [
         "C3QH42WRGM3R"
-      ]
+      ],
+      "main_story_hours": 11.5,
+      "main_plus_extras_hours": 16,
+      "completionist_hours": 27,
+      "playtime_estimate_type": "HowLongToBeat community average",
+      "playtime_source_url": "https://www.gog.com/en/game/doom_2016",
+      "playtime_confidence": "medium",
+      "playtime_last_verified": "2026-12-25",
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average",
+      "localized_descriptions": {
+        "lt": "Mokslinių tyrimų bazė Marse tampa pragaro vartais, kai UAC eksperimentai išleidžia į pasaulį demonų ordas. Tu esi vienintelis jūrų pėstininkas, galintis sustabdyti invaziją. Nėra laiko slėptis ar laukti, kol atsistatys sveikata: judėk greitai, keisk ginklus pagal priešo silpnybes ir naudok artimos kovos žudymus, kad išliktum gyvas.",
+        "en": "A research facility on Mars becomes a gateway to Hell after a UAC experiment unleashes waves of demons. You are the lone Marine standing between the invasion and humanity. There is no time to hide or wait for health to recover. Keep moving, choose the right weapon for each threat and use brutal close-range attacks to survive the relentless assault.",
+        "de": "Eine Forschungseinrichtung auf dem Mars wird zum Tor zur Hölle, als ein Experiment der UAC Dämonenhorden freisetzt. Du bist der einzige Marine, der zwischen der Invasion und der Menschheit steht. Verstecken oder auf die Regeneration der Gesundheit warten ist keine Option. Bleib in Bewegung, wähle für jeden Gegner die passende Waffe und setze brutale Nahkampfangriffe ein, um zu überleben.",
+        "fr": "Un centre de recherche sur Mars devient une porte vers l'Enfer lorsqu'une expérience de l'UAC libère des hordes de démons. Vous êtes le dernier Marine capable de faire barrage à l'invasion. Il n'est pas question de se cacher ou d'attendre que la santé remonte. Restez en mouvement, choisissez la bonne arme pour chaque menace et utilisez des attaques rapprochées brutales pour survivre.",
+        "es": "Una instalación científica en Marte se convierte en una puerta al Infierno cuando un experimento de la UAC libera hordas de demonios. Eres el único marine capaz de frenar la invasión. No hay tiempo para esconderse ni esperar a recuperar salud. Mantente en movimiento, elige el arma adecuada para cada enemigo y utiliza ataques cuerpo a cuerpo devastadores para sobrevivir."
+      },
+      "editorial": {
+        "playtime_source_label": "GOG / HowLongToBeat",
+        "playtime_source_url": "https://www.gog.com/en/game/doom_2016",
+        "playtime_last_verified": "2026-12-25",
+        "description_source_url": "https://www.gog.com/en/game/doom_2016",
+        "description_last_verified": "2026-12-25",
+        "description_style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
+      },
+      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00"
     },
     {
       "game_modes": [
@@ -24757,7 +24919,7 @@
         "Open World"
       ],
       "playtime_category": "Grand Saga",
-      "playtime_hours": "60-89 Hours",
+      "playtime_hours": "27.5-159.4 Hours",
       "community_rating": 3.7,
       "community_sentiment": "Mostly Positive",
       "community_rating_count": 3,
@@ -24846,7 +25008,34 @@
       "product_id": "C3KLDKZBHNCZ",
       "source_product_ids": [
         "C3KLDKZBHNCZ"
-      ]
+      ],
+      "main_story_hours": 27.5,
+      "main_plus_extras_hours": 82.5,
+      "completionist_hours": 159.4,
+      "playtime_estimate_type": "HowLongToBeat community average",
+      "playtime_source_url": "https://whichgamenext.games/game?id=9630&lang=en",
+      "playtime_confidence": "medium",
+      "playtime_last_verified": "2026-12-25",
+      "main_story_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours_type": "community_average",
+      "completionist_hours_type": "community_average",
+      "localized_descriptions": {
+        "lt": "Po branduolinio karo pasaulis liko griuvėsiais, o tu palieki Vault 111 ir keliauji per pavojingą Sandraugą ieškoti dingusio sūnaus. Kiekvienas susitikimas gali tapti sąjungos pradžia arba nauju konfliktu. Tyrinėk apleistus miestus, rink išteklius, statyk gyvenvietes, tobulink ginklus ir šarvus, o sprendimais kurk savo ateities versiją šiame atvirame pasaulyje.",
+        "en": "A nuclear war has left the world in ruins, and you emerge from Vault 111 into the dangerous Commonwealth in search of your missing son. Every encounter can become the start of an alliance or another conflict. Explore abandoned cities, gather resources, build settlements, customise weapons and armour, and shape your own future in a vast open world.",
+        "de": "Ein Atomkrieg hat die Welt verwüstet. Du verlässt Vault 111 und betrittst das gefährliche Commonwealth, um deinen verschwundenen Sohn zu finden. Jede Begegnung kann zu einem Bündnis oder zu einem neuen Konflikt führen. Erkunde verlassene Städte, sammle Ressourcen, errichte Siedlungen, verbessere Waffen und Rüstungen und gestalte deine eigene Zukunft in einer offenen Welt.",
+        "fr": "Une guerre nucléaire a réduit le monde en ruines. Vous sortez de l'Abri 111 pour parcourir le dangereux Commonwealth à la recherche de votre fils disparu. Chaque rencontre peut ouvrir la voie à une alliance ou déclencher un nouveau conflit. Explorez des villes abandonnées, récupérez des ressources, construisez des colonies, personnalisez armes et armures et façonnez votre avenir dans un vaste monde ouvert.",
+        "es": "Una guerra nuclear ha dejado el mundo en ruinas y sales del Refugio 111 para recorrer la peligrosa Commonwealth en busca de tu hijo desaparecido. Cada encuentro puede convertirse en una alianza o en un nuevo conflicto. Explora ciudades abandonadas, reúne recursos, construye asentamientos, personaliza armas y armaduras y decide qué futuro tendrá este mundo abierto."
+      },
+      "editorial": {
+        "playtime_source_label": "WhichGameNext / HowLongToBeat",
+        "playtime_source_url": "https://whichgamenext.games/game?id=9630&lang=en",
+        "playtime_last_verified": "2026-12-25",
+        "description_source_url": "https://fallout.bethesda.net/en-US/games/fallout-4",
+        "description_last_verified": "2026-12-25",
+        "description_style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
+      },
+      "manual_enrichment_updated_at": "2026-12-25T00:00:00+00:00"
     },
     {
       "game_modes": [
@@ -27997,8 +28186,8 @@
         "Racing & flying"
       ],
       "platforms": [
-        "Xbox Series X|S",
         "PC (Microsoft Windows)",
+        "Xbox Series X|S",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {
@@ -28063,8 +28252,8 @@
         "Racing & flying"
       ],
       "platforms": [
-        "Xbox Series X|S",
         "PC (Microsoft Windows)",
+        "Xbox Series X|S",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {
@@ -28219,8 +28408,8 @@
         "Sports"
       ],
       "platforms": [
-        "PC (Microsoft Windows)",
         "Xbox Series X|S",
+        "PC (Microsoft Windows)",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {
@@ -31126,8 +31315,8 @@
         "Shooter"
       ],
       "platforms": [
-        "Xbox Series X|S",
         "PC (Microsoft Windows)",
+        "Xbox Series X|S",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {
@@ -38806,8 +38995,8 @@
         "Action & adventure"
       ],
       "platforms": [
-        "Xbox Series X|S",
         "PC (Microsoft Windows)",
+        "Xbox Series X|S",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {
@@ -42337,8 +42526,8 @@
         "Action & adventure"
       ],
       "platforms": [
-        "PC (Microsoft Windows)",
         "Xbox Series X|S",
+        "PC (Microsoft Windows)",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {
@@ -48277,9 +48466,9 @@
         "Action & adventure"
       ],
       "platforms": [
+        "PC (Microsoft Windows)",
         "Xbox One",
-        "Xbox Series X|S",
-        "PC (Microsoft Windows)"
+        "Xbox Series X|S"
       ],
       "plan_added_date_sources": {
         "pc": "Microsoft PassMetadataByPassProductId",
@@ -66463,9 +66652,9 @@
         "Action & adventure"
       ],
       "platforms": [
-        "PC (Microsoft Windows)",
         "Xbox One",
         "Xbox Series X|S",
+        "PC (Microsoft Windows)",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {
@@ -67211,7 +67400,7 @@
   },
   "local_catalogue": {
     "source": "Subli.one persistent local catalogue",
-    "generated_at": "2026-12-25T01:04:06+00:00",
+    "generated_at": "2026-12-25T01:07:45+00:00",
     "record_count": 771,
     "active_count": 771,
     "dlc_record_count": 3,
