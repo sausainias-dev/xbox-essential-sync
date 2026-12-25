@@ -15,7 +15,9 @@ The durable source of truth is the Git-tracked local catalogue and its editorial
 | Approximate size and original content-rating payload/system/value | Microsoft API | Store the byte count and preserve the original rating structure and labels |
 | Localized descriptions and interface translations | Separate local language files | Never overwritten by Microsoft |
 | Playtime estimates (main story, main + extras, completionist, early access) | Local editorial data | Never overwritten |
-| DLC / expansion classification and base-game relationships | Local DLC registry | Never automatically deleted or inferred from a title |
+| Active Game Pass DLC membership and Microsoft product type | Microsoft API + local DB | Only `ProductType=Durable` products present in a current Essential, PC, Premium or Ultimate list enter `xbox-essential-dlc.json`; removed products stay in the DB but leave the active feed |
+| Editorial DLC notes and known base-game links | Local DLC registry | Retained for history and display metadata; never used by itself to qualify an item for active Game Pass DLC |
+| Base-game product relationship | Explicit Microsoft product relationship data | Link only when Microsoft provides an unambiguous product ID; otherwise leave the relationship unresolved |
 | Community ratings, status totals, game modes/style, locally curated trailer URL, notes and SEO copy | Local editorial data | Never overwritten |
 
 Unknown fields are preserved by default. To introduce a new locally owned field, add it to the relevant local record or editorial file; do not add it to the Microsoft-owned field set.
@@ -28,7 +30,8 @@ Unknown fields are preserved by default. To introduce a new locally owned field,
 - `data/editorial/` contains the existing separate local research files and localized description files: metadata, playtime, fallback, historical added dates, EA Play verification and language-specific game descriptions.
 - `data/editorial/locales/` contains SellAuth interface locale JSON files (currently LT, EN and DE). These are imported once and then Git-owned, just like the editorial data.
 - The recovered Game Pass description sets are retained for LT, EN, DE, FR and ES. PL, IT, NL and PT placeholder files are preserved as placeholders and are not represented as completed translations.
-- `data/editorial/xbox-catalogue-dlc-index.json` is a separate, manually owned DLC registry. During the first import, only rows explicitly marked `is_dlc=true` are recovered from the original metadata and playtime files. PC-name variants are grouped as aliases, and all playtime fields are kept. Unknown parent-game relationships remain blank rather than being guessed.
+- `data/editorial/xbox-catalogue-dlc-index.json` remains a separate, manually owned editorial/history registry. It preserves previously reviewed DLC names, playtime and any researched parent-game details, but it does not decide which products are currently in Game Pass.
+- Active DLC is generated separately as `xbox-essential-dlc.json`: only Microsoft `ProductType=Durable` products that are members of a current Essential, PC, Premium or Ultimate catalogue are included. Their exact Product IDs and plan membership are reconciled against the Microsoft list response. Removed DLC remains in `data/catalogue.local.json` with an inactive status and is no longer in the active feed.
 - `data/catalogue.local.json` retains Microsoft non-game product types in a separate audit collection; partial API samples are marked as partial and never assumed to be a complete DLC feed.
 - Git history retains previous versions. SellAuth also receives immutable, versioned catalogue snapshot files alongside the current stable aliases, with content-hash cache versions for changed assets.
 
