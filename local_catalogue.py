@@ -1406,6 +1406,19 @@ def apply_specialized_catalogue_sources(
             for field in LOCAL_ENRICHMENT_FIELDS:
                 if field in record["data"]:
                     row[field] = copy.deepcopy(record["data"][field])
+
+    for row in catalogue.get("dlc", []) if isinstance(catalogue.get("dlc"), list) else []:
+        if not isinstance(row, dict):
+            continue
+        canonical_id = row.get("canonical_content_id")
+        record = dlc_records.get(canonical_id) if canonical_id else None
+        if not isinstance(record, dict):
+            continue
+        row["playtime"] = copy.deepcopy(record.get("playtime") or {})
+        row["local_data"] = copy.deepcopy(record.get("local_data") or {})
+        for field in ("base_game_product_id", "base_game_id", "base_game_name", "requires_base_game", "standalone_expansion"):
+            if record.get(field) not in (None, ""):
+                row[field] = copy.deepcopy(record[field])
     return counts
 
 
@@ -1446,7 +1459,7 @@ def validate_storefront_catalogue(catalogue: dict) -> dict:
             raise RuntimeError(f"Storefront DLC is not a Microsoft Durable product: {row.get('name')!r}")
         pid = product_id_from_game(row)
         plans = row.get("plans")
-        if not pid or pid in seen_dlc_ids or pid in ids:
+        if not pid or pid in seen_dlc_ids or pid in seen_ids:
             raise RuntimeError(f"Storefront DLC has a missing or duplicate product ID: {pid!r}")
         if not isinstance(plans, list) or not plans or not set(plans).issubset({"essential", "pc", "premium", "ultimate"}):
             raise RuntimeError(f"Storefront DLC has invalid Game Pass membership: {row.get('name')!r}")
