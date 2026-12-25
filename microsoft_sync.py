@@ -12,7 +12,7 @@ from urllib.parse import urlparse
 
 from catalogue_helpers import PLAN_ORDER, render_upcoming_html
 from microsoft_catalog import MicrosoftCatalog
-from microsoft_compat import build_added_dates_index, build_catalog, build_upcoming_feed, title_key
+from microsoft_compat import build_added_dates_index, build_catalog, build_dlc_feed, build_upcoming_feed, title_key
 from local_catalogue import (
     apply_manual_enrichment,
     build_manual_editorial_outputs,
@@ -56,7 +56,7 @@ def _count_plan_rows(games: list[dict]) -> dict[str, int]:
     }
 
 
-def validate_outputs(snapshot: dict, catalog: dict, upcoming: dict) -> dict:
+def validate_outputs(snapshot: dict, catalog: dict, upcoming: dict, dlc_feed: dict | None = None) -> dict:
     """Fail closed on partial, inconsistent, duplicated or legacy-linked output."""
     if snapshot.get("source") != SOURCE_NAME or catalog.get("source") != SOURCE_NAME:
         raise RuntimeError("The Microsoft source identity is missing or inconsistent.")
@@ -134,8 +134,9 @@ def validate_outputs(snapshot: dict, catalog: dict, upcoming: dict) -> dict:
     if any(not key for key in normalized_titles):
         raise RuntimeError("Converted catalogue contains an empty normalized title.")
 
+    dlc_feed = dlc_feed if isinstance(dlc_feed, dict) else build_dlc_feed(snapshot)
     durable_source = snapshot.get("durable_products", [])
-    dlc_rows = catalog.get("dlc_products", [])
+    dlc_rows = dlc_feed.get("products", [])
     if not isinstance(durable_source, list) or not isinstance(dlc_rows, list):
         raise RuntimeError("Microsoft Durable DLC source/output must be arrays.")
     source_dlc_ids = [str(row.get("product_id") or "").strip().upper()
@@ -149,7 +150,10 @@ def validate_outputs(snapshot: dict, catalog: dict, upcoming: dict) -> dict:
         or set(source_dlc_ids) != set(output_dlc_ids)
     ):
         raise RuntimeError("Microsoft Durable product IDs do not reconcile with the DLC feed.")
-    raw_membership = snapshot.get("raw_membership") or {}
+    raw_membership = {
+        str(product_id).strip().upper(): plans
+        for product_id, plans in (snapshot.get("raw_membership") or {}).items()
+    }
     for item in dlc_rows:
         name = str(item.get("name") or item.get("product_id") or "unknown DLC")
         pid = str(item.get("product_id") or "").strip().upper()
@@ -249,10 +253,11 @@ def main() -> None:
     snapshot = MicrosoftCatalog(args.market, args.language).snapshot()
     upcoming = build_upcoming_feed(snapshot, previous_catalog)
     source_catalog = build_catalog(snapshot, previous_catalog, upcoming)
+    source_dlc_feed = build_dlc_feed(snapshot)
 
     # First validate the complete upstream snapshot before any local mutation.
     # This still checks the exact Microsoft plan counts and source consistency.
-    summary = validate_outputs(snapshot, source_catalog, upcoming)
+    summary = validate_outputs(snapshot, source_catalog, upcoming, source_dlc_feed)
 
     # The persistent local database is the source of truth for all data that
     # Microsoft does not own. Sync updates only explicit Microsoft fields;
@@ -263,6 +268,7 @@ def main() -> None:
         non_game_products=snapshot.get("product_type_excluded_sample"),
         excluded_count=snapshot.get("product_type_excluded_count"),
         persist=False,
+        fresh_dlc_products=source_dlc_feed.get("products", []),
     )
     manual_summary = apply_manual_enrichment(catalog, local_db)
     manual_editorial_outputs = build_manual_editorial_outputs(local_db)
