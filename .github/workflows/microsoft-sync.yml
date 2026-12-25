@@ -23,10 +23,6 @@ on:
       - ".github/workflows/microsoft-sync.yml"
   schedule:
     - cron: "0 */6 * * *"
-  push:
-    branches: [main]
-    paths:
-      - "scripts/sellauth-publish-once.trigger"
 
 permissions:
   contents: write
@@ -80,7 +76,7 @@ jobs:
           fi
 
       - name: Pull current SellAuth theme for read-only validation or explicitly approved publish
-        if: steps.sellauth.outputs.enabled == 'true' && (github.event_name == 'pull_request' || (github.event_name == 'workflow_dispatch' && inputs.publish_sellauth == true && github.ref == 'refs/heads/main') || (github.event_name == 'push' && github.ref == 'refs/heads/main' && hashFiles('scripts/sellauth-publish-once.trigger') != ''))
+        if: steps.sellauth.outputs.enabled == 'true' && (github.event_name == 'pull_request' || (github.event_name == 'workflow_dispatch' && inputs.publish_sellauth == true && github.ref == 'refs/heads/main'))
         shell: bash
         env:
           SELLAUTH_API_KEY: ${{ secrets.SELLAUTH_API_KEY }}
@@ -255,7 +251,7 @@ jobs:
 
 
       - name: Prepare local-only feeds and publish the theme to SellAuth
-        if: steps.sellauth.outputs.enabled == 'true' && github.ref == 'refs/heads/main' && ((github.event_name == 'workflow_dispatch' && inputs.publish_sellauth == true) || (github.event_name == 'push' && hashFiles('scripts/sellauth-publish-once.trigger') != ''))
+        if: steps.sellauth.outputs.enabled == 'true' && github.ref == 'refs/heads/main' && ((github.event_name == 'workflow_dispatch' && inputs.publish_sellauth == true))
         shell: bash
         env:
           SELLAUTH_SHOP_ID: 197741
