@@ -263,10 +263,9 @@ def main() -> None:
     ]
     missing = [str(path) for path in required if not path.is_file()]
     require(not missing, "Prepared SellAuth theme is missing browser assets: " + ", ".join(missing))
-    # The legacy fallback is intentionally retained in the downloaded theme;
-    # the prepare/publish process must not delete it during this rollout.
-    require((assets / "xbox-catalogue-fallback.json").exists(),
-            "Legacy fallback asset disappeared from the pulled theme copy.")
+    # The historical fallback feed is retired from the repository and is
+    # not required by the prepared storefront. An older copy may remain inert
+    # in the remote theme because the publisher intentionally never deletes files.
 
     feed_path = repo_root / "xbox-essential.json"
     if not feed_path.is_file():
