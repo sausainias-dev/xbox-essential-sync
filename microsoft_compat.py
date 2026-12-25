@@ -295,7 +295,7 @@ def _content_rating(product):
     candidates = raw if isinstance(raw, list) else [raw]
     for entry in candidates:
         if isinstance(entry, str):
-            match = re.match(r"^\\s*(ESRB|PEGI|IARC|USK|CERO|ACB)\\s*[:\\-]\\s*(.+?)\\s*$", entry, re.I)
+            match = re.match(r"^\s*(ESRB|PEGI|IARC|USK|CERO|ACB)\s*[:\-]\s*(.+?)\s*$", entry, re.I)
             if match:
                 system = system or match.group(1).upper()
                 value = value or match.group(2).strip()
@@ -327,15 +327,15 @@ def _content_rating(product):
                 continue
             if isinstance(candidate, (int, float)) and candidate >= 0:
                 age = age or int(candidate)
-            elif isinstance(candidate, str) and re.fullmatch(r"\\s*\\d{1,2}\\s*", candidate):
+            elif isinstance(candidate, str) and re.fullmatch(r"\s*\d{1,2}\s*", candidate):
                 age = age or int(candidate.strip())
 
     if value and not system:
-        match = re.match(r"^\\s*(ESRB|PEGI|IARC|USK|CERO|ACB)\\s*[:\\-]?\\s*(.+?)\\s*$", value, re.I)
+        match = re.match(r"^\s*(ESRB|PEGI|IARC|USK|CERO|ACB)\s*[:\-]?\s*(.+?)\s*$", value, re.I)
         if match:
             system, value = match.group(1).upper(), match.group(2).strip()
     elif value and system:
-        prefix = re.match(r"^\\s*" + re.escape(system) + r"\\s*[:\\-]?\\s*(.+?)\\s*$", value, re.I)
+        prefix = re.match(r"^\s*" + re.escape(system) + r"\s*[:\-]?\s*(.+?)\s*$", value, re.I)
         if prefix:
             value = prefix.group(1).strip()
 
