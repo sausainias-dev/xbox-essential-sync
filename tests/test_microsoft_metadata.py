@@ -56,7 +56,7 @@ class MicrosoftMetadataPipelineTests(unittest.TestCase):
                     "Height": 1080,
                 },
                 {
-                    "Uri": "https://video.example.test/trailer-2.mp4",
+                    "Uri": "http://xbox-mbr.xboxlive.com/video/trailer-2.mp4",
                     "VideoPurpose": "trailer",
                     "Caption": "Launch trailer",
                 },
@@ -85,7 +85,7 @@ class MicrosoftMetadataPipelineTests(unittest.TestCase):
         ])
         self.assertEqual(row["trailer_urls"], [
             "https://video.example.test/trailer-1.mp4",
-            "https://video.example.test/trailer-2.mp4",
+            "https://xbox-mbr.xboxlive.com/video/trailer-2.mp4",
         ])
         self.assertEqual(
             [item["Caption"] for item in row["trailer_metadata"]],
@@ -181,7 +181,7 @@ class MicrosoftMetadataPipelineTests(unittest.TestCase):
         product = client.get_products(["PID-1"])["PID-1"]
 
         self.assertEqual(len(product["Screenshots"]), 2)
-        self.assertEqual(len(product["Trailers"]), 2)
+        self.assertEqual(len(product["Videos"]), 2)
         self.assertEqual(product["ProductType"], "Game")
         self.assertEqual(
             product["Image_Hero"]["URL"],
