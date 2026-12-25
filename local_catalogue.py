@@ -1,9 +1,10 @@
 """Persistent local catalogue store.
 
-Microsoft is an input for subscription facts only. This module keeps a durable
-local record for every known game and never deletes a record when Microsoft
-stops listing it. Editorial, localization, playtime, DLC and community fields
-remain locally owned.
+Microsoft is authoritative for product facts, Game Pass membership and Microsoft
+store media. This module retains a durable record for every known game and never
+deletes a record merely because it disappears from a Microsoft snapshot.
+Independent editorial domains own translations, playtime, gameplay classification,
+DLC relationship hints and community data.
 """
 from __future__ import annotations
 
@@ -23,8 +24,8 @@ ROOT = Path(__file__).resolve().parent
 DEFAULT_DB_PATH = ROOT / "data" / "catalogue.local.json"
 
 # Only these fields may be refreshed from the Microsoft snapshot.
-# Unknown/new fields are preserved by default, which makes the merge
-# forward-compatible and protects later manual enrichment fields.
+# Unknown/new fields are preserved by default, keeping the merge forward-compatible
+# without allowing local domain files to override Microsoft-owned facts.
 MICROSOFT_FIELDS = {
     "product_id", "source_product_ids", "name", "url",
     "plans", "new_plans", "leaving_plans",
@@ -52,8 +53,10 @@ DATE_MAP_FIELDS = {
 }
 
 LOCAL_ENRICHMENT_FIELDS = {
-    "localized_descriptions", "locales",
+    "localized_descriptions", "localized_description_sources", "locales",
     "playtime_category", "playtime_hours", "playtime",
+    "playtime_source_label", "playtime_cross_check_url", "source_record_type",
+    "playtime_archive_note", "last_verified,
     "main_story_hours", "main_story_with_extras_hours",
     "completionist_hours", "completion_100_hours",
     "game_modes", "game_style",
@@ -186,7 +189,7 @@ def bootstrap_database(previous_catalog: dict, db_path: Path | None = None, pers
         "updated_at": now,
         "source_policy": {
             "microsoft": "product identity, Game Pass membership, official dates, descriptions, artwork, screenshots, trailers, approximate install size and content ratings",
-            "local": "specialized translations, playtime, community data, game modes/style and editorial notes; Microsoft-owned media and product facts cannot be overridden",
+            "local": "dedicated JSON domains own translations and their provenance, playtime and its provenance, game modes/style, community data and editorial notes; Microsoft-owned product facts and media cannot be overridden",
             "dlc": "only Microsoft Durable products currently listed in a Game Pass plan are active; base-game relations require an explicit or unambiguous Microsoft product identity",
             "deletion": "records are never deleted by automated synchronization",
         },
@@ -243,11 +246,11 @@ def _merge_game_data(old_data: dict, fresh: dict) -> dict:
 
 
 def apply_specialized_editorial_data(catalog: dict, db: dict, editorial_dir: Path | None = None) -> dict:
-    """Merge each established editorial JSON from its own domain-specific source.
+    """Merge the dedicated JSON source for each locally owned data domain.
 
-    This deliberately does not generate or promote manual-game-enrichment.json.
-    Stable Microsoft IDs are preferred; otherwise a unique exact title/year
-    match is required. Ambiguous legacy title matches are skipped, never guessed.
+    Stable Microsoft product IDs are preferred. A unique exact title/year match
+    is accepted only for legacy rows without an ID; ambiguous rows are skipped.
+    Microsoft-owned facts and media are never edited by these sources.
     """
     editorial = editorial_dir or (ROOT / "data" / "editorial")
     records = db.get("games")
@@ -365,6 +368,22 @@ def apply_specialized_editorial_data(catalog: dict, db: dict, editorial_dir: Pat
                     data[field] = copy.deepcopy(value)
                     row[field] = copy.deepcopy(value)
                     applied += 1
+        source_map = item.get("localized_description_sources")
+        if isinstance(source_map, dict):
+            current_sources = data.get("localized_description_sources")
+            merged_sources = copy.deepcopy(current_sources) if isinstance(current_sources, dict) else {}
+            for locale, provenance in source_map.items():
+                if (
+                    isinstance(locale, str)
+                    and re.fullmatch(r"[a-z]{2}", locale)
+                    and isinstance(provenance, dict)
+                    and provenance
+                ):
+                    merged_sources[locale] = copy.deepcopy(provenance)
+            if merged_sources != current_sources:
+                data["localized_description_sources"] = merged_sources
+                row["localized_description_sources"] = copy.deepcopy(merged_sources)
+                applied += 1
         if applied:
             stats["matched_records"] += 1
             stats["applied_values"] += applied
@@ -374,7 +393,9 @@ def apply_specialized_editorial_data(catalog: dict, db: dict, editorial_dir: Pat
         "playtime_category", "playtime_hours", "main_story_hours",
         "main_story_hours_display", "main_story_hours_type",
         "main_story_hours_estimate_type", "playtime_estimate_type",
-        "playtime_source_url", "playtime_confidence", "playtime_last_verified",
+        "playtime_source_url", "playtime_source_label", "playtime_confidence",
+        "playtime_last_verified", "last_verified", "source_record_type",
+        "playtime_cross_check_url", "playtime_archive_note",
         "estimated_playtime_min_hours", "estimated_playtime_max_hours",
         "estimated_average_playtime_hours", "main_plus_extras_hours",
         "main_plus_extras_hours_type", "main_plus_extras_hours_estimate_type",
@@ -412,8 +433,15 @@ def apply_specialized_editorial_data(catalog: dict, db: dict, editorial_dir: Pat
             text = value.get("description_en") if locale == "en" else value.get("description")
             if not isinstance(text, str) or not text.strip():
                 continue
-            apply_item(path.name, {"name": name, "localized_descriptions": {locale: text.strip()}},
-                       {"localized_descriptions"})
+            editorial_provenance = value.get("editorial_provenance")
+            item = {
+                "product_id": value.get("product_id"),
+                "name": name,
+                "localized_descriptions": {locale: text.strip()},
+            }
+            if isinstance(editorial_provenance, dict) and editorial_provenance:
+                item["localized_description_sources"] = {locale: editorial_provenance}
+            apply_item(path.name, item, {"localized_descriptions"})
         stats["sources"][path.name] = {
             "rows": len(rows),
             "applied_values": stats["applied_values"] - before,
@@ -498,7 +526,7 @@ def merge_local_catalogue(
         raise RuntimeError("Local DB games collection is invalid.")
     db["source_policy"] = {
         "microsoft": "product identity, Game Pass membership, official dates, descriptions, artwork, screenshots, trailers, approximate install size and content ratings",
-        "local": "specialized translations, playtime, community data, game modes/style and editorial notes; Microsoft-owned media and product facts cannot be overridden",
+        "local": "dedicated JSON domains own translations and their provenance, playtime and its provenance, game modes/style, community data and editorial notes; Microsoft-owned product facts and media cannot be overridden",
         "dlc": "only Microsoft Durable products currently listed in a Game Pass plan are active; base-game relations require an explicit or unambiguous Microsoft product identity",
         "deletion": "records are never deleted by automated synchronization",
     }
