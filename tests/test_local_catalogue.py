@@ -2,9 +2,13 @@ import json
 import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import patch
+
+import local_catalogue
 
 from local_catalogue import (
     apply_manual_enrichment,
+    build_manual_editorial_outputs,
     merge_local_catalogue,
     validate_local_database,
 )
@@ -189,6 +193,76 @@ class LocalCatalogueTests(unittest.TestCase):
                 db,
                 {"games": {"AAAA1111AAAA": {"playtime": {"main_story_hours": 12}}}},
             )
+
+    def test_manual_overlay_renders_existing_playtime_locales_and_dlc_assets(self):
+        pid = "AAAA1111AAAA"
+        db = {
+            "games": {
+                pid: {
+                    "product_id": pid,
+                    "data": {"name": "Example Game", "year": 2025},
+                }
+            },
+            "dlc": {},
+            "manual_records": {},
+        }
+        overlay = {
+            "updated_at": "2026-12-25T10:00:00+00:00",
+            "games": {
+                pid: {
+                    "name": "Example Game",
+                    "playtime": {"main_story_hours": 20, "completionist_hours": 55},
+                    "descriptions": {
+                        "lt": "Lietuviškai",
+                        "en": "English",
+                        "de": "Deutsch",
+                        "fr": "Français",
+                        "es": "Español",
+                    },
+                    "dlc": [{
+                        "name": "Example Expansion",
+                        "slug": "example-expansion",
+                        "url": "https://example.com/dlc",
+                        "requires_base_game": True,
+                        "standalone_expansion": False,
+                    }],
+                }
+            },
+        }
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            editorial = root / "data" / "editorial"
+            editorial.mkdir(parents=True)
+            (editorial / "xbox-catalogue-playtime.json").write_text(
+                json.dumps({"games": [{"name": "Existing Game", "main_story_hours": 10}]}),
+                encoding="utf-8",
+            )
+            (editorial / "xbox-catalogue-dlc-index.json").write_text(
+                json.dumps({"records": []}), encoding="utf-8"
+            )
+            files = {
+                "lt": "xbox-game-pass-ultimate-lt-descriptions.json",
+                "en": "xbox-game-pass-ultimate-en-descriptions.json",
+                "de": "xbox-game-pass-ultimate-de-descriptions.json",
+                "fr": "xbox-game-pass-ultimate-fr-descriptions.json",
+                "es": "xbox-game-pass-ultimate-es-descriptions.json",
+            }
+            for locale, filename in files.items():
+                (editorial / filename).write_text(
+                    json.dumps({"locale": locale, "games": {}}), encoding="utf-8"
+                )
+            with patch.object(local_catalogue, "ROOT", root):
+                outputs = build_manual_editorial_outputs(db, overlay)
+            self.assertEqual(len(outputs), 7)
+            playtime = json.loads(outputs[editorial / "xbox-catalogue-playtime.json"])
+            self.assertEqual(len(playtime["games"]), 2)
+            self.assertEqual(playtime["games"][-1]["main_story_hours"], 20)
+            for locale, filename in files.items():
+                payload = json.loads(outputs[editorial / filename])
+                desc_key = "description_en" if locale == "en" else "description"
+                self.assertEqual(payload["games"]["Example Game"][desc_key], overlay["games"][pid]["descriptions"][locale])
+            dlc_index = json.loads(outputs[editorial / "xbox-catalogue-dlc-index.json"])
+            self.assertEqual(dlc_index["records"][0]["base_game_id"], pid)
 
     def test_candidate_can_be_validated_without_persisting_database(self):
         previous = self.make_catalogue([self.game("AAAA1111AAAA", "Example Game")])
