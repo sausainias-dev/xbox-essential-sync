@@ -141,6 +141,35 @@ class MicrosoftCatalogTests(unittest.TestCase):
         self.assertEqual(set(combined["SourceProductIds"]), {"CONSOLE", "PC"})
 
 
+    def test_hydration_merges_media_arrays_without_dropping_either_source(self):
+        def answer(*args, **kwargs):
+            hydration = kwargs["params"]["hydration"]
+            if hydration == "RemoteHighSapphire0":
+                return FakeResponse({"Products": {
+                    "GAME00000001": {
+                        "ProductTitle": "Example Game",
+                        "Screenshots": [{"URL": "https://img.example/remote-1.jpg"}],
+                        "Trailers": [{"TrailerUrl": "https://video.example/remote.mp4"}],
+                        "Image_Hero": {"URL": "https://img.example/hero.jpg"},
+                    }
+                }})
+            return FakeResponse({"Products": {
+                "GAME00000001": {
+                    "ProductType": "Game",
+                    "Screenshots": [{"URL": "https://img.example/mobile-1.jpg"}],
+                    "Trailers": [{"TrailerUrl": "https://video.example/mobile.mp4"}],
+                    "ContentRating": {"RatingSystem": "PEGI", "RatingValue": "18"},
+                    "ApproximateSizeInBytes": 123456789,
+                }
+            }})
+        self.session.post.side_effect = answer
+        product = self.client.get_products(["GAME00000001"])["GAME00000001"]
+        self.assertEqual(len(product["Screenshots"]), 2)
+        self.assertEqual(len(product["Trailers"]), 2)
+        self.assertEqual(product["Image_Hero"]["URL"], "https://img.example/hero.jpg")
+        self.assertEqual(product["ContentRating"]["RatingSystem"], "PEGI")
+        self.assertEqual(product["ApproximateSizeInBytes"], 123456789)
+
     def test_mobile_hydration_adds_product_type_and_platform_fallback(self):
         ids = ["GAME", "DLC"]
         def answer(*args, **kwargs):
