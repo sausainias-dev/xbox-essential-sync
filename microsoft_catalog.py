@@ -606,6 +606,7 @@ class MicrosoftCatalog:
             "ProductType", "IsEAPlay", "ReviewScore", "ReviewCount",
             "ContentRating", "ApproximateSizeInBytes", "ConsoleComingSoonDate",
             "AllowedPlatforms", "XboxConsoleGenCompatible", "XboxTitleId",
+            "Image_Tile", "Image_Poster", "Image_Hero", "Image_TitledHero",
             "ImageTile", "ImagePoster", "ImageHero", "ImageTitledHero",
         )
         merged: dict[str, dict[str, Any]] = {}
