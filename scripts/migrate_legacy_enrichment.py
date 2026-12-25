@@ -187,7 +187,7 @@ def migrate(root: Path = ROOT) -> dict:
     # Move legacy playtime columns out of the broad metadata file into the
     # dedicated playtime store. Existing non-empty playtime values win.
     for source_row in metadata_rows:
-        if not isinstance(source_row, dict) or source_row.get("is_dlc") is True:
+        if not isinstance(source_row, dict):
             continue
         name = source_row.get("name")
         if not name or not any(field in source_row for field in LEGACY_META_PLAYTIME_FIELDS):
@@ -198,8 +198,11 @@ def migrate(root: Path = ROOT) -> dict:
                 "name": name,
                 **({"year": source_row["year"]} if source_row.get("year") else {}),
                 **({"product_id": source_row["product_id"]} if source_row.get("product_id") else {}),
+                **({"is_dlc": True} if source_row.get("is_dlc") is True else {}),
             }
             playtime_rows.append(target)
+        elif source_row.get("is_dlc") is True:
+            target["is_dlc"] = True
         moved = _add_missing(target, source_row, LEGACY_META_PLAYTIME_FIELDS)
         counts["legacy_metadata_playtime_fields_moved"] += moved
 
