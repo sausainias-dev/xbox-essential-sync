@@ -182,7 +182,9 @@ class CatalogueRuntimePlaybackTests(unittest.TestCase):
   function gameMediaMarkup(game) { return ''; }
   function cardMediaPreviewMarkup(game) { return ''; }
   function cardFactsMarkup(game) { return ''; }
-  function closeGame() { modal.hidden = true; }
+  function closeGame() {
+    modal.hidden = true;
+  }
   const MICROSOFT_HLS_JS = 'https://cdn.jsdelivr.net/npm/hls.js@1.7.5/dist/hls.min.js';
   function openGame(game, trigger = null) {}
 */"""
