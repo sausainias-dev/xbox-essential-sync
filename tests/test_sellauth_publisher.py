@@ -99,6 +99,13 @@ class SellAuthPublisherTests(unittest.TestCase):
         self.assertIn("return /^https:", source)
         self.assertIn("tile.remove();", source)
         self.assertIn("gallery.remove();", source)
+        self.assertIn("function cardMediaPreviewMarkup(game)", source)
+        self.assertIn("data-xbox-card-photo", source)
+        self.assertIn("data-xbox-card-video", source)
+        self.assertIn("function cardFactsMarkup(game)", source)
+        self.assertIn("data-xbox-card-fact-size", source)
+        self.assertIn("data-xbox-card-fact-rating", source)
+        self.assertIn("SUBLI_CARD_MICROSOFT_MEDIA_FACTS_V1", source)
 
     def test_legacy_fallback_is_not_published_as_a_theme_asset(self):
         assets = PREPARE.EDITORIAL_ASSETS
@@ -111,6 +118,8 @@ class SellAuthPublisherTests(unittest.TestCase):
         initial = "/* existing SellAuth styles */"
         patched = PATCH_UI.patch_styles(initial)
         self.assertIn("SUBLI_MOBILE_MODAL_DETAILS_V1", patched)
+        self.assertIn("SUBLI_CARD_MICROSOFT_MEDIA_FACTS_V1", patched)
+        self.assertIn("label:has([data-xbox-platform-filter])", patched)
         self.assertIn(".sa-xbox-details-heading>strong", patched)
         self.assertIn(".sa-xbox-clock-track{fill:none!important", patched)
         self.assertIn(".sa-xbox-clock-hands{fill:none!important", patched)
