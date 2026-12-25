@@ -623,7 +623,8 @@ class MicrosoftCatalog:
                 ):
                     product[field] = value
 
-            # Merge categories rather than allowing either hydration to erase the other.
+            # Merge categories and media rather than allowing either hydration
+            # to erase content supplied by the other response.
             for field in ("Categories", "LocalizedCategories"):
                 values = []
                 for source in (remote[product_id], mobile_product):
@@ -631,6 +632,17 @@ class MicrosoftCatalog:
                     if isinstance(candidate, list):
                         for item in candidate:
                             if isinstance(item, str) and item and item not in values:
+                                values.append(item)
+                if values:
+                    product[field] = values
+
+            for field in ("Screenshots", "Trailers"):
+                values = []
+                for source in (remote[product_id], mobile_product):
+                    candidate = source.get(field)
+                    if isinstance(candidate, list):
+                        for item in candidate:
+                            if isinstance(item, (dict, str)) and item not in values:
                                 values.append(item)
                 if values:
                     product[field] = values
