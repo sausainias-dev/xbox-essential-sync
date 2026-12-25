@@ -1,7 +1,7 @@
 {
   "locale": "en-US",
-  "updated_at": "2026-12-24",
-  "description_count": 701,
+  "updated_at": "2026-12-25T00:00:00+00:00",
+  "description_count": 712,
   "games": {
     "FreeStyle Football 2": {
       "description_en": "FreeStyle Football 2 brings online football to fast 5v5 matches built around distinct player roles. Choose a character, make use of their individual skills and work with teammates to create openings against the opposition. Official game materials highlight a colourful cast, iconic pitches from around the world and controller feedback that helps bring each match to life. Individual flair matters, but coordinated team play is at the centre of every match."
@@ -2105,6 +2105,39 @@
     },
     "Dead Space": {
       "description_en": "Dead Space is a ground-up remake of the science-fiction survival horror classic. Engineer Isaac Clarke arrives at the vast mining ship USG Ishimura to repair its systems, but discovers that the crew has been slaughtered and his partner Nicole is missing. Explore the ship, use engineering tools to fight the Necromorphs, and piece together the mystery behind the disaster. Rebuilt visuals, atmospheric audio and a more interconnected Ishimura make the journey more immersive while preserving the original's core story."
+    },
+    "Age of Empires IV: Anniversary Edition": {
+      "description_en": "Build an empire from its first settlement to a powerful medieval state. Gather resources, grow your towns, shape an army and decide when to negotiate or go to war. Historical campaigns follow the rise of different peoples, while each civilization offers its own strengths and a distinct way to approach the battlefield."
+    },
+    "Assassin's Creed 2": {
+      "description_en": "In Renaissance Italy, young nobleman Ezio Auditore is drawn into a conspiracy that changes his family and his future. Travel through Florence and Venice, move across rooftops and crowded squares, meet Leonardo da Vinci and decide how to confront the powerful figures working behind the scenes."
+    },
+    "Assassin's Creed Rogue": {
+      "description_en": "Shay Cormac begins as an Assassin, but a disastrous mission changes his loyalty and turns him against the people he once called brothers. Sail through the icy North Atlantic, travel along the river valley and explore eighteenth-century New York. This time the conflict unfolds through the eyes of a man who has chosen to hunt the Brotherhood."
+    },
+    "Avowed Standard Edition": {
+      "description_en": "A mysterious soul plague is spreading across the Living Lands, and you arrive as an envoy of Aedyr to discover its cause. Explore untamed regions, meet their inhabitants and decide whose interests deserve your support. Blend swords, spells, shields and ranged weapons in combat, while your choices shape the people and future of the island."
+    },
+    "Control Ultimate Edition": {
+      "description_en": "An otherworldly force invades the secretive Federal Bureau of Control, leaving Jesse Faden as its new Director. Explore a shifting building where familiar offices conceal impossible events. Master supernatural abilities, modify your weapon and turn the environment into an advantage as you uncover the truth behind the agency."
+    },
+    "DOOM Eternal Standard Edition": {
+      "description_en": "Demonic forces have overwhelmed Earth and pushed humanity to the edge of extinction. The Slayer returns to hunt through ruined cities, infernal strongholds and hostile worlds. Fast movement, devastating weapons and risky close encounters reward players who keep advancing and manage their arsenal with precision."
+    },
+    "Fallout 3: Game of the Year Edition": {
+      "description_en": "After growing up behind the protected walls of Vault 101, you step into the ruined Capital Wasteland to search for your missing father. The journey leads through struggling settlements, hostile factions and difficult moral choices. Explore at your own pace, handle encounters your way and use the V.A.T.S. system to slow combat and target your enemies."
+    },
+    "Diablo® IV - Standard Edition": {
+      "description_en": "Sanctuary becomes a battleground for demons, cults and ancient evil as Lilith's return threatens the world's fragile balance. Create a hero, explore a dark open world, take on quests and dungeons, and develop your character through new skills and legendary gear. Each victory prepares you for even greater threats rising from Hell."
+    },
+    "Battlefield™ 1 Revolution": {
+      "description_en": "Experience the First World War through the stories of soldiers fighting across different fronts, from muddy trenches to the skies and the sea. The campaign brings together several standalone stories, while large multiplayer battles reward teamwork, smart use of vehicles and the ability to adapt as the battlefield changes."
+    },
+    "Battlefield 3 Premium Edition": {
+      "description_en": "Modern warfare unfolds across cities, deserts and wide combat zones where every encounter can shift an operation. Combine infantry tactics with armored vehicles and air support, then choose your role, weapons and equipment to suit the team in multiplayer. The Premium edition also includes all five major expansion packs."
+    },
+    "Assassin's Creed® III Remastered": {
+      "description_en": "In 1775, revolution is gathering across the American colonies and Connor fights for the freedom of his people and his homeland. Travel through historic cities, forests and battlefields, track targets from the shadows or take them on directly. The remastered edition improves the visuals and also includes Assassin's Creed Liberation and the original single-player expansions."
     }
   }
 }

@@ -1,7 +1,7 @@
 {
   "locale": "lt-LT",
-  "updated_at": "2026-12-24",
-  "description_count": 721,
+  "updated_at": "2026-12-25T00:00:00+00:00",
+  "description_count": 732,
   "games": {
     "1000xResist": {
       "description": "1000xRESIST - tai kvapą gniaužiantis mokslinės fantastikos nuotykis, nukeliantis į nežinomus ateities metus. Žemę užklupo mirtina liga, kurią paskleidė pražūtinga ateivių invazija, privertusi žmonijos likučius slėptis giliuose požemiuose. Šiame tamsiame ir pavojingame pasaulyje jūs tampate Stebėtoju, kurio sprendimai lems išlikimą."
@@ -2165,6 +2165,39 @@
     },
     "DOOM Eternal: The Ancient Gods - Part Two (PC)": {
       "description": "Užbaik DOOM Slayerio sagą paskutiniame mūšyje, nuo kurio priklauso visatos likimas. Pažadinęs senovinį blogį, turi suburti išblaškytus Sentinelų karius, pulti paskutinę pragaro tvirtovę ir prasiskinti kelią iki Tamsos valdovo. Antroji kampanijos dalis pateikia naujas kovų arenas, galingus priešus ir lemiamą akistatą. Tai intensyvus istorijos finalas, kuriame kiekvienas šūvis ir judesys turi reikšmę."
+    },
+    "Age of Empires IV: Anniversary Edition": {
+      "description": "Kurk imperiją nuo pirmųjų gyvenviečių iki galingos viduramžių valstybės. Rink išteklius, plėsk miestus, kurk kariuomenę ir rinkis, kada derėtis, o kada stoti į mūšį. Istorinės kampanijos leidžia pažvelgti į skirtingų tautų iškilimą, o kiekviena civilizacija siūlo savitą taktiką ir žaidimo ritmą."
+    },
+    "Assassin's Creed 2": {
+      "description": "Renesanso Italijoje Ezio Auditore iš jauno didiko tampa žmogumi, pasiryžusiu atskleisti sąmokslą, sukrėtusį jo šeimą. Keliauk po Florenciją ir Veneciją, tyrinėk miestų stogus bei aikštes, susitik su Leonardo da Vinci ir pasirink, kaip įveikti tuos, kurie valdo iš šešėlio."
+    },
+    "Assassin's Creed Rogue": {
+      "description": "Šėjus Kormakas pradeda istoriją kaip asasinas, tačiau viena pražūtinga misija pakeičia jo ištikimybę ir paverčia jį buvusių bendražygių medžiotoju. Plauk Šiaurės Atlanto ledynų apsuptyje, keliauk upių slėniais ir tyrinėk XVIII amžiaus Niujorką. Šį kartą konfliktą matai iš žmogaus, kuris pasirinko stoti prieš Broliją, perspektyvos."
+    },
+    "Avowed Standard Edition": {
+      "description": "Gyvųjų Žemių saloje plinta paslaptinga sielų liga, o tu atvyksti kaip Aediro pasiuntinys išsiaiškinti jos kilmės. Tyrinėk laukines vietoves, bendrauk su jų gyventojais ir rinkis, kieno interesams atstovauti. Kovoje derink kardus, magiją, skydus ir nuotolinius ginklus, o tavo sprendimai formuos žmonių bei visos salos likimą."
+    },
+    "Control Ultimate Edition": {
+      "description": "Slaptą Federalinį kontrolės biurą užpuola nežemiška jėga, o naująja jo direktore tampa Džesė Feiden. Tyrinėk nuolat besikeičiantį pastatą, kuriame įprasti koridoriai slepia nepaaiškinamus reiškinius. Atrask antgamtines galias, keisk ginklo formas ir paversk aplinką savo sąjungininke kovoje dėl tiesos."
+    },
+    "DOOM Eternal Standard Edition": {
+      "description": "Žemę užplūdus demonų legionams, paskutinis žmonijos pasipriešinimas atsiduria ant išnykimo ribos. Sugrįžęs Skerdikas leidžiasi į negailestingą medžioklę per sugriautus miestus, pragaro tvirtoves ir kitus priešiškus pasaulius. Greitos kovos, galingi ginklai ir rizikingi artimi susidūrimai verčia nuolat judėti ir tiksliai valdyti savo arsenalą."
+    },
+    "Fallout 3: Game of the Year Edition": {
+      "description": "Po daugelio metų saugiame Vault 101 prieglobstyje palieki požeminį namų pasaulį ir iškeliauji į nuniokotą Vašingtono apylinkių dykynę. Ieškodamas dingusio tėvo susiduri su gyvenvietėmis, pavojingomis grupuotėmis ir sunkiais moraliniais pasirinkimais. Tyrinėk laisvai, spręsk konfliktus savais būdais ir naudok V.A.T.S. sistemą, kad sulėtintum kovą bei pasirinktum taikinius."
+    },
+    "Diablo® IV - Standard Edition": {
+      "description": "Sanctuary pasa į demonų, kultų ir senovės blogio kovos lauką, kai Lilith sugrįžimas vėl sukrečia pasaulio pusiausvyrą. Susikurk herojų, tyrinėk niūrų atvirą pasaulį, vykdyk užduotis požemiuose ir stiprink veikėją naujais įgūdžiais bei legendine įranga. Kiekviena pergalė padeda pasiruošti vis stipresnėms pragaro jėgoms."
+    },
+    "Battlefield™ 1 Revolution": {
+      "description": "Pirmojo pasaulinio karo frontai atsiveria per skirtingų karių patirtis, nuo purvinų apkasuose vykstančių susirėmimų iki kovų danguje ir jūroje. Kampanijoje laukia kelios savarankiškos istorijos, o dideliame daugelio žaidėjų mūšyje svarbus komandinis darbas, transporto priemonės ir gebėjimas prisitaikyti prie nuolat besikeičiančios situacijos."
+    },
+    "Battlefield 3 Premium Edition": {
+      "description": "Šiuolaikinio karo chaosas persikelia į miestus, dykumas ir plačias kovos zonas, kur kiekvienas susidūrimas gali pakeisti operacijos eigą. Mūšiuose derink pėstininkų veiksmus, šarvuotą techniką ir oro paramą, o daugelio žaidėjų režimuose rinkis vaidmenį, ginklus ir įrangą pagal savo komandą. Premium leidimas prideda visus penkis didžiuosius išplėtimus."
+    },
+    "Assassin's Creed® III Remastered": {
+      "description": "1775 metais Šiaurės Amerikos kolonijose bręsta revoliucija, o Konoras stoja kovoti už savo tautos ir krašto laisvę. Keliauk po istorinius miestus, miškus ir mūšių laukus, slapta persekiok taikinius arba rinkis atvirą kovą. Atnaujintas leidimas suteikia ryškesnį vaizdą ir papildomai apima Assassin's Creed III Liberation bei pagrindinio žaidimo vieno žaidėjo išplėtimus."
     }
   }
 }

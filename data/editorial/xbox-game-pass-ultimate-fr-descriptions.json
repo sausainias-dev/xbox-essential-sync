@@ -1,7 +1,7 @@
 {
   "locale": "fr-FR",
-  "updated_at": "2026-12-24",
-  "description_count": 725,
+  "updated_at": "2026-12-25T00:00:00+00:00",
+  "description_count": 736,
   "games": {
     "1000xResist": {
       "description": "Dans cette aventure de science-fiction narrative, l’humanité a presque disparu après l’arrivée d’envahisseurs extraterrestres et d’une maladie dévastatrice. Mille ans plus tard, explorez les souvenirs de différentes personnes et découvrez les secrets qui entourent la MÈRE-DE-TOUTES. Une histoire ambitieuse sur la mémoire, l’identité et les traumatismes."
@@ -2177,6 +2177,39 @@
     },
     "GRAVHOUNDS (Game Preview)": {
       "description": "Partez sur des planètes hostiles, seul ou avec des amis, et construisez une base capable de résister à des attaques toujours plus dangereuses. Récoltez des ressources, installez des défenses, améliorez votre équipement et coordonnez-vous lorsque des créatures hostiles envahissent les environs. Les combats et la construction reposent sur une physique qui encourage l’improvisation, mais chaque expédition demande aussi une bonne préparation. GRAVHOUNDS associe action coopérative et construction de base dans une version encore en Game Preview."
+    },
+    "Age of Empires IV: Anniversary Edition": {
+      "description": "Faites grandir votre empire, du premier village à une grande puissance médiévale. Récoltez des ressources, développez vos villes, formez une armée et choisissez le bon moment pour négocier ou combattre. Les campagnes retracent l'ascension de plusieurs peuples et chaque civilisation possède ses propres forces et stratégies."
+    },
+    "Assassin's Creed 2": {
+      "description": "Dans l'Italie de la Renaissance, le jeune noble Ezio Auditore se retrouve au cœur d'un complot qui bouleverse sa famille et son avenir. Parcourez Florence et Venise, passez des toits aux places animées, rencontrez Léonard de Vinci et affrontez ceux qui tirent les ficelles dans l'ombre."
+    },
+    "Assassin's Creed Rogue": {
+      "description": "Shay Cormac commence son parcours comme assassin, mais une mission désastreuse bouleverse ses convictions et le pousse contre ses anciens compagnons. Naviguez dans l'Atlantique Nord glacé, parcourez la vallée fluviale et découvrez New York au XVIIIe siècle. Le conflit prend ici le point de vue d'un homme qui a décidé de traquer la Confrérie."
+    },
+    "Avowed Standard Edition": {
+      "description": "Un mystérieux fléau qui touche les âmes se répand dans les Terres Vivantes. Envoyé par Aedyr, vous devez en découvrir l'origine. Explorez des contrées sauvages, rencontrez leurs habitants et choisissez les intérêts que vous souhaitez défendre. Mélangez épées, sorts, boucliers et armes à distance, tandis que vos décisions façonnent l'avenir de l'île."
+    },
+    "Control Ultimate Edition": {
+      "description": "Une force venue d'ailleurs envahit le mystérieux Bureau fédéral de contrôle et Jesse Faden en devient la nouvelle directrice. Explorez un bâtiment changeant où des bureaux familiers dissimulent des phénomènes impossibles. Apprenez à maîtriser des pouvoirs surnaturels, adaptez votre arme et utilisez l'environnement pour découvrir la vérité sur l'agence."
+    },
+    "DOOM Eternal Standard Edition": {
+      "description": "Les forces démoniaques ont submergé la Terre et poussé l'humanité au bord de l'extinction. Le Slayer reprend la chasse à travers des villes dévastées, des forteresses infernales et des mondes hostiles. Les déplacements rapides, les armes dévastatrices et les affrontements rapprochés récompensent ceux qui avancent sans relâche et maîtrisent leur arsenal."
+    },
+    "Fallout 3: Game of the Year Edition": {
+      "description": "Après avoir grandi à l'abri de l'Abri 101, vous gagnez les terres dévastées de la région de Washington pour retrouver votre père disparu. Votre voyage vous mène auprès de communautés fragiles, de factions hostiles et de choix moraux difficiles. Explorez librement, gérez les rencontres à votre manière et utilisez le système V.A.T.S. pour ralentir les combats et viser vos adversaires."
+    },
+    "Diablo® IV - Standard Edition": {
+      "description": "Sanctuaire devient le théâtre d'un combat contre les démons, les cultes et un mal ancien lorsque le retour de Lilith menace l'équilibre du monde. Créez votre héros, explorez un monde ouvert et sombre, accomplissez des quêtes et des donjons, puis développez votre personnage grâce aux compétences et à l'équipement légendaire. Chaque victoire vous prépare à des menaces toujours plus puissantes venues des Enfers."
+    },
+    "Battlefield™ 1 Revolution": {
+      "description": "Découvrez la Première Guerre mondiale à travers les récits de soldats engagés sur plusieurs fronts, des tranchées boueuses aux combats dans les airs et en mer. La campagne rassemble plusieurs histoires indépendantes, tandis que les grandes batailles multijoueur récompensent la coopération, l'utilisation intelligente des véhicules et l'adaptation au terrain."
+    },
+    "Battlefield 3 Premium Edition": {
+      "description": "La guerre moderne se déroule dans des villes, des déserts et de vastes zones de combat où chaque affrontement peut changer une opération. Combinez tactiques d'infanterie, véhicules blindés et soutien aérien, puis choisissez votre rôle et votre équipement pour aider votre équipe en multijoueur. L'édition Premium comprend également les cinq grandes extensions."
+    },
+    "Assassin's Creed® III Remastered": {
+      "description": "En 1775, la révolution gronde dans les colonies américaines et Connor se bat pour la liberté de son peuple et de sa terre. Parcourez des villes historiques, des forêts et des champs de bataille, traquez vos cibles dans l'ombre ou affrontez-les directement. La version remastérisée améliore les graphismes et inclut aussi Assassin's Creed Liberation ainsi que les extensions solo du jeu principal."
     }
   }
 }

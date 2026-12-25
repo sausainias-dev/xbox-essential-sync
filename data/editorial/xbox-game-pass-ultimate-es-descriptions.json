@@ -1,7 +1,7 @@
 {
   "locale": "es-ES",
-  "updated_at": "2026-12-24",
-  "description_count": 726,
+  "updated_at": "2026-12-25T00:00:00+00:00",
+  "description_count": 737,
   "games": {
     "1000xResist": {
       "description": "1000xRESIST es una aventura narrativa de ciencia ficción ambientada mil años después de que una ocupación alienígena devastara a la humanidad. Una enfermedad mortal obligó a los supervivientes a refugiarse bajo tierra; la única persona inmune, Iris, acabó creando una sociedad de clones que la venera como la ALLMOTHER. Te pones en la piel de WATCHER, encargada de revivir e interpretar sus recuerdos mediante las llamadas Comuniones. Explora momentos clave de distintas épocas, cambia de un instante a otro dentro de los recuerdos para resolver puzles y descubre qué se oculta tras la historia oficial. El juego combina aventura en tercera persona, novela visual y exploración en primera persona. Su relato supera las 10 horas e incluye más de 15.000 líneas de diálogo con voz, una propuesta especialmente atractiva para quienes buscan juegos narrativos, misterios de ciencia ficción e historias sobre memoria e identidad."
@@ -2180,6 +2180,39 @@
     },
     "GRAVHOUNDS (Game Preview)": {
       "description": "Explora planetas hostiles en solitario o con amigos y construye una base capaz de resistir ataques cada vez más peligrosos. Reúne recursos, instala defensas, mejora tu equipo y coordina al grupo cuando aparezcan criaturas enemigas. Los combates y la construcción basados en la física permiten improvisar soluciones, aunque cada expedición exige preparación y cooperación. GRAVHOUNDS combina acción cooperativa y construcción de bases en una versión que todavía se encuentra en Game Preview."
+    },
+    "Age of Empires IV: Anniversary Edition": {
+      "description": "Haz crecer tu imperio desde el primer asentamiento hasta convertirlo en una gran potencia medieval. Reúne recursos, desarrolla tus ciudades, organiza un ejército y decide cuándo negociar y cuándo luchar. Las campañas recorren el ascenso de distintos pueblos y cada civilización aporta fortalezas y estrategias propias."
+    },
+    "Assassin's Creed 2": {
+      "description": "En la Italia del Renacimiento, el joven noble Ezio Auditore queda atrapado en una conspiración que cambia el destino de su familia. Recorre Florencia y Venecia, desplázate por tejados y plazas concurridas, conoce a Leonardo da Vinci y planta cara a quienes manejan el poder desde las sombras."
+    },
+    "Assassin's Creed Rogue": {
+      "description": "Shay Cormac empieza como asesino, pero una misión desastrosa cambia sus lealtades y lo enfrenta a quienes antes eran sus compañeros. Navega por el gélido Atlántico Norte, recorre el valle del río y explora el Nueva York del siglo XVIII. Esta vez vivirás el conflicto desde la perspectiva de alguien que ha decidido perseguir a la Hermandad."
+    },
+    "Avowed Standard Edition": {
+      "description": "Una misteriosa plaga que afecta al alma se extiende por las Tierras Vivientes. Como enviado de Aedyr, llegas para descubrir su origen. Explora territorios indómitos, conoce a sus habitantes y decide qué intereses apoyar. Combina espadas, magia, escudos y armas a distancia mientras tus decisiones marcan el futuro de la isla."
+    },
+    "Control Ultimate Edition": {
+      "description": "Una fuerza sobrenatural invade la misteriosa Agencia Federal de Control y Jesse Faden se convierte en su nueva directora. Explora un edificio cambiante donde las oficinas esconden sucesos imposibles. Domina poderes paranormales, modifica tu arma y aprovecha el entorno mientras descubres la verdad sobre la agencia."
+    },
+    "DOOM Eternal Standard Edition": {
+      "description": "Las fuerzas demoníacas han invadido la Tierra y han llevado a la humanidad al borde de la extinción. El Slayer vuelve a la caza entre ciudades devastadas, fortalezas infernales y mundos hostiles. El movimiento constante, las armas devastadoras y los enfrentamientos cercanos premian a quienes avanzan sin descanso y dominan su arsenal."
+    },
+    "Fallout 3: Game of the Year Edition": {
+      "description": "Tras crecer protegido en el Refugio 101, sales al Yermo de la Capital para buscar a tu padre desaparecido. El camino te lleva por asentamientos frágiles, grupos hostiles y decisiones morales complicadas. Explora a tu ritmo, afronta los conflictos como prefieras y utiliza el sistema V.A.T.S. para ralentizar el combate y elegir tus objetivos."
+    },
+    "Diablo® IV - Standard Edition": {
+      "description": "Santuario se convierte en un campo de batalla contra demonios, cultos y un mal ancestral cuando el regreso de Lilith amenaza el frágil equilibrio del mundo. Crea a tu héroe, recorre un mundo abierto y oscuro, acepta misiones y explora mazmorras mientras mejoras tus habilidades y consigues equipo legendario. Cada victoria te prepara para amenazas aún mayores del Infierno."
+    },
+    "Battlefield™ 1 Revolution": {
+      "description": "Vive la Primera Guerra Mundial a través de las historias de soldados en distintos frentes, desde trincheras embarradas hasta combates en el aire y en el mar. La campaña reúne varias historias independientes, mientras que las grandes batallas multijugador premian la cooperación, el uso inteligente de vehículos y la adaptación al campo de batalla."
+    },
+    "Battlefield 3 Premium Edition": {
+      "description": "La guerra moderna se desarrolla en ciudades, desiertos y extensas zonas de combate donde cada enfrentamiento puede cambiar una operación. Combina tácticas de infantería con vehículos blindados y apoyo aéreo, y adapta tu papel y tu equipo a las necesidades del grupo en el multijugador. La edición Premium también incluye las cinco expansiones principales."
+    },
+    "Assassin's Creed® III Remastered": {
+      "description": "En 1775, la revolución se prepara en las colonias americanas y Connor lucha por la libertad de su pueblo y de su tierra. Recorre ciudades históricas, bosques y campos de batalla, sigue a tus objetivos desde las sombras o enfréntate a ellos directamente. La edición remasterizada mejora los gráficos e incluye Assassin's Creed Liberation y las expansiones para un jugador."
     }
   }
 }

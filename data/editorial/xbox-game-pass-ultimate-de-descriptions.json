@@ -1,7 +1,7 @@
 {
   "locale": "de-DE",
-  "updated_at": "2026-12-24",
-  "description_count": 721,
+  "updated_at": "2026-12-25T00:00:00+00:00",
+  "description_count": 732,
   "games": {
     "1000xResist": {
       "description": "1000xRESIST ist ein atmosphärisches Science-Fiction-Abenteuer über Erinnerung, Identität und das Überleben der Menschheit. Eine außerirdische Spezies hat eine tödliche Krankheit auf die Erde gebracht; die wenigen Überlebenden leben tausend Jahre später unter der Führung der unsterblichen ALLMUTTER Iris in unterirdischen Anlagen. Du spielst eine Beobachterin, die Erinnerungen aus verschiedenen Perspektiven erlebt - bis eine verstörende Wahrheit das gesamte Weltbild ins Wanken bringt. Besonders spannend ist die Erzählweise, die Themen wie Trauma, Loyalität und Macht miteinander verknüpft."
@@ -2165,6 +2165,39 @@
     },
     "DOOM Eternal: The Ancient Gods - Part Two (PC)": {
       "description": "Führe die Saga des DOOM Slayers in einem letzten Kampf zu ihrem Höhepunkt. Nachdem du ein uraltes Übel geweckt hast, musst du die verstreuten Sentinel-Krieger vereinen, die letzte Festung der Hölle belagern und dich bis zum Dunklen Lord vorkämpfen. Der zweite Teil der Kampagnenerweiterung bringt neue Schlachtfelder, mächtige Gegner und die entscheidende Konfrontation. Ein kompromissloses Finale, in dem jeder Treffer und jede Bewegung zählt."
+    },
+    "Age of Empires IV: Anniversary Edition": {
+      "description": "Führe dein Reich von der ersten Siedlung bis zu einer mächtigen mittelalterlichen Macht. Sammle Rohstoffe, entwickle deine Städte, stelle ein Heer auf und entscheide, wann Diplomatie genügt und wann du kämpfen musst. Historische Kampagnen erzählen vom Aufstieg verschiedener Völker, während jede Zivilisation eigene Stärken und Strategien mitbringt."
+    },
+    "Assassin's Creed 2": {
+      "description": "Im Italien der Renaissance gerät der junge Adlige Ezio Auditore in eine Verschwörung, die seine Familie und seine Zukunft verändert. Erkunde Florenz und Venedig, bewege dich über Dächer und belebte Plätze, triff Leonardo da Vinci und stelle dich den Mächtigen, die im Verborgenen die Fäden ziehen."
+    },
+    "Assassin's Creed Rogue": {
+      "description": "Shay Cormac beginnt seine Laufbahn als Assassine, doch eine verhängnisvolle Mission verändert seine Überzeugungen und stellt ihn gegen seine früheren Gefährten. Segle durch den eisigen Nordatlantik, erkunde das Flusstal und entdecke New York im 18. Jahrhundert. Diesmal erlebst du den Konflikt aus der Sicht eines Mannes, der die Bruderschaft jagt."
+    },
+    "Avowed Standard Edition": {
+      "description": "In den Lebenden Landen breitet sich eine geheimnisvolle Seelenpest aus. Als Gesandter von Aedyr sollst du ihre Ursache aufdecken. Erkunde wilde Regionen, begegne ihren Bewohnern und entscheide, wessen Interessen du unterstützt. Kombiniere Schwerter, Zauber, Schilde und Fernkampfwaffen, während deine Entscheidungen das Schicksal der Insel prägen."
+    },
+    "Control Ultimate Edition": {
+      "description": "Eine übernatürliche Macht dringt in das geheime Federal Bureau of Control ein und Jesse Faden wird zur neuen Direktorin. Erkunde ein Gebäude, dessen vertraute Büros seltsame und unmögliche Ereignisse verbergen. Meistere paranormale Fähigkeiten, verändere deine Waffe und nutze die Umgebung, während du das Geheimnis der Behörde aufdeckst."
+    },
+    "DOOM Eternal Standard Edition": {
+      "description": "Dämonische Legionen haben die Erde überrannt und die Menschheit an den Rand der Auslöschung gebracht. Der Slayer kehrt zurück und jagt durch zerstörte Städte, höllische Festungen und feindliche Welten. Schnelle Bewegungen, mächtige Waffen und riskante Nahkämpfe belohnen alle, die ständig in Bewegung bleiben und ihr Arsenal gezielt einsetzen."
+    },
+    "Fallout 3: Game of the Year Edition": {
+      "description": "Nach Jahren in der Sicherheit von Vault 101 verlässt du den Bunker und betrittst das verwüstete Ödland rund um Washington. Auf der Suche nach deinem verschwundenen Vater triffst du auf fragile Siedlungen, feindliche Gruppen und schwierige moralische Entscheidungen. Erkunde die Welt in deinem Tempo, wähle deinen eigenen Umgang mit Konflikten und setze das V.A.T.S.-System zur gezielten Kampfsteuerung ein."
+    },
+    "Diablo® IV - Standard Edition": {
+      "description": "Sanctuary wird zum Schauplatz des Kampfes gegen Dämonen, Kulte und uralte Mächte, als Liliths Rückkehr das fragile Gleichgewicht bedroht. Erstelle deinen Helden, erkunde eine düstere offene Welt, stelle dich Quests und Dungeons und entwickle deinen Charakter mit neuen Fertigkeiten und legendärer Ausrüstung. Jeder Sieg bereitet dich auf noch größere Gefahren aus der Hölle vor."
+    },
+    "Battlefield™ 1 Revolution": {
+      "description": "Erlebe den Ersten Weltkrieg aus der Sicht verschiedener Soldaten an unterschiedlichen Fronten, von schlammigen Schützengräben bis zu Luft und Seeschlachten. Die Kampagne vereint mehrere eigenständige Geschichten, während große Mehrspielerschlachten Teamwork, den klugen Einsatz von Fahrzeugen und schnelle Anpassung verlangen."
+    },
+    "Battlefield 3 Premium Edition": {
+      "description": "Der moderne Krieg spielt sich in Städten, Wüsten und weitläufigen Kampfgebieten ab, in denen jede Begegnung den Verlauf eines Einsatzes verändern kann. Verbinde Infanterietaktik mit gepanzerten Fahrzeugen und Luftunterstützung. Im Mehrspielermodus passt du Rolle, Waffen und Ausrüstung an dein Team an. Die Premium Edition enthält außerdem alle fünf großen Erweiterungen."
+    },
+    "Assassin's Creed® III Remastered": {
+      "description": "Im Jahr 1775 steht in den amerikanischen Kolonien eine Revolution bevor. Connor kämpft für die Freiheit seines Volkes und seiner Heimat. Reise durch historische Städte, Wälder und Schlachtfelder, verfolge deine Ziele aus dem Verborgenen oder stelle dich ihnen offen. Die Remastered Edition verbessert die Grafik und enthält außerdem Assassin's Creed Liberation sowie die Einzelspieler-Erweiterungen des Hauptspiels."
     }
   }
 }
