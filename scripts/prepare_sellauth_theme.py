@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Prepare a pulled SellAuth theme with validated local catalogue assets.
 
-The script adds/updates local assets and feed URLs, never removes theme files,
-minifies JSON copies without changing data, and relies on Git history for
-immutable rollback versions rather than duplicating multi-megabyte snapshots.
+The script updates canonical feeds, validates every generated shard and locale
+map, and removes only explicitly audited legacy files after proving no active
+theme source references them. Unknown remote-only files remain a hard failure.
 """
 from __future__ import annotations
 
@@ -674,6 +674,7 @@ def patch_localized_description_preload(theme_dir: Path) -> dict:
     for path in theme_dir.rglob("*.njk"):
         text = path.read_text(encoding="utf-8")
         if marker in text:
+            patched_files.append(path.relative_to(theme_dir).as_posix())
             continue
         match = pattern.search(text)
         if not match:
