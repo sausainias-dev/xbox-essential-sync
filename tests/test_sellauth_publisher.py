@@ -278,6 +278,15 @@ class SellAuthPublisherTests(unittest.TestCase):
             validation = PREPARE.validate_localized_description_migration(theme, assets, migration)
             self.assertTrue(validation["valid"])
             self.assertEqual(validation["legacy_js_references"], 0)
+            PREPARE.version_asset_references(theme)
+            core_after_versioning = (assets / "xbox-catalogue-core.js").read_text(encoding="utf-8")
+            locale_hashes = [
+                hashlib.sha256((assets / f"xbox-game-pass-ultimate-{lang}-descriptions.json").read_bytes()).hexdigest()[:16]
+                for lang in ("de", "fr", "es")
+            ]
+            expected_locale_version = hashlib.sha256("".join(locale_hashes).encode("ascii")).hexdigest()[:16]
+            self.assertIn(expected_locale_version, core_after_versioning)
+            self.assertNotIn("20261224-phase1-localized-maps-v1", core_after_versioning)
             PREPARE.validate_retired_theme_assets_unreferenced(theme)
             removed = PREPARE.remove_retired_theme_assets(assets)
             self.assertEqual(removed["removed_files"], 3)
