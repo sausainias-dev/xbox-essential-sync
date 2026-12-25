@@ -35,14 +35,10 @@ MICROSOFT_FIELDS = {
     "essential", "pc_game_pass", "premium", "ultimate",
     "ea_play", "ubisoft_classics", "new", "leaving",
     "release_date", "year",
-    "developer", "publisher", "genres", "platforms",
-}
-
-# Empty API fields must not erase a researched value. Plan membership and
-# flags are intentionally excluded: those are authoritative source facts.
-KEEP_EXISTING_WHEN_EMPTY = {
-    "developer", "publisher", "genres", "platforms", "release_date", "year",
-    "cover_url", "screenshot_urls", "description",
+    "developer", "publisher", "description", "genres", "platforms",
+    "cover_url", "poster_url", "tile_url", "hero_url", "titled_hero_url",
+    "screenshot_urls", "trailer_urls", "size_bytes",
+    "content_rating", "content_rating_system", "content_rating_value",
 }
 
 DATE_MAP_FIELDS = {
@@ -233,18 +229,9 @@ def _merge_game_data(old_data: dict, fresh: dict) -> dict:
         if field not in fresh:
             continue
         value = fresh[field]
-        if field in KEEP_EXISTING_WHEN_EMPTY and (value is None or value == "" or value == []):
-            if merged.get(field) not in (None, "", []):
-                continue
         if field in DATE_MAP_FIELDS:
             merged[field] = _merge_date_map(merged.get(field), value)
         else:
-            merged[field] = copy.deepcopy(value)
-
-    # Keep manual descriptions and media if the current API has no value.
-    for field in ("description", "cover_url", "screenshot_urls", "developer", "publisher", "genres", "platforms"):
-        value = fresh.get(field)
-        if (merged.get(field) in (None, "", []) or field not in merged) and value not in (None, "", []):
             merged[field] = copy.deepcopy(value)
 
     # Preserve the full legacy/local object while ensuring identity is explicit.
