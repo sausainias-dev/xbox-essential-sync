@@ -507,8 +507,8 @@ def patch_localized_description_preload(theme_dir: Path) -> dict:
     """Use canonical DE/FR/ES JSON maps instead of duplicated preloaded JS maps."""
     marker = "SUBLI_LOCALIZED_JSON_MAPS_V1"
     pattern = re.compile(
-        r"  const localizedMapUrls = \{[\\s\S]*?"
-        r"  document\.head\.appendChild\(mapScript\);\n\\}\)\(\);"
+        r"  const localizedMapUrls = \{[\s\S]*?"
+        r"  document\.head\.appendChild\(mapScript\);\n\}\)\(\);"
     )
     patched_files = []
     for path in theme_dir.rglob("*.njk"):
