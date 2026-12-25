@@ -34,15 +34,11 @@ MICROSOFT_FIELDS = {
     "plan_added_date_platforms",
     "essential", "pc_game_pass", "premium", "ultimate",
     "ea_play", "ubisoft_classics", "new", "leaving",
-    "release_date", "year",
+    "release_date", "year", "description",
     "developer", "publisher", "genres", "platforms",
-}
-
-# Empty API fields must not erase a researched value. Plan membership and
-# flags are intentionally excluded: those are authoritative source facts.
-KEEP_EXISTING_WHEN_EMPTY = {
-    "developer", "publisher", "genres", "platforms", "release_date", "year",
-    "cover_url", "screenshot_urls", "description",
+    "cover_url", "hero_url", "titled_hero_url", "screenshot_urls",
+    "trailers", "trailer_urls", "approximate_size_in_bytes",
+    "content_rating", "content_rating_system", "content_rating_value",
 }
 
 DATE_MAP_FIELDS = {
@@ -218,10 +214,8 @@ def _find_legacy_match(game: dict, records: dict, used: set[str]) -> str | None:
 
 
 def _merge_date_map(old: object, fresh: object) -> dict:
-    result = copy.deepcopy(old) if isinstance(old, dict) else {}
-    if isinstance(fresh, dict):
-        result.update(copy.deepcopy(fresh))
-    return result
+    # Microsoft owns these maps. An empty fresh map clears stale plan dates.
+    return copy.deepcopy(fresh) if isinstance(fresh, dict) else {}
 
 
 def _merge_game_data(old_data: dict, fresh: dict) -> dict:
@@ -231,20 +225,14 @@ def _merge_game_data(old_data: dict, fresh: dict) -> dict:
     # every unlisted field is preservation, not replacement.
     for field in MICROSOFT_FIELDS:
         if field not in fresh:
+            # The caller only invokes this merge for a complete, validated
+            # Microsoft snapshot. Missing source fields must not leave stale facts.
+            merged.pop(field, None)
             continue
         value = fresh[field]
-        if field in KEEP_EXISTING_WHEN_EMPTY and (value is None or value == "" or value == []):
-            if merged.get(field) not in (None, "", []):
-                continue
         if field in DATE_MAP_FIELDS:
             merged[field] = _merge_date_map(merged.get(field), value)
         else:
-            merged[field] = copy.deepcopy(value)
-
-    # Keep manual descriptions and media if the current API has no value.
-    for field in ("description", "cover_url", "screenshot_urls", "developer", "publisher", "genres", "platforms"):
-        value = fresh.get(field)
-        if (merged.get(field) in (None, "", []) or field not in merged) and value not in (None, "", []):
             merged[field] = copy.deepcopy(value)
 
     # Preserve the full legacy/local object while ensuring identity is explicit.
@@ -658,6 +646,7 @@ def merge_local_catalogue(
     non_game_products: dict | None = None,
     excluded_count: int | None = None,
     persist: bool = True,
+    fresh_dlc: list[dict] | None = None,
 ) -> tuple[dict, dict]:
     """Upsert current Microsoft games into the durable local DB and return site view.
 
@@ -719,9 +708,11 @@ def merge_local_catalogue(
         if not isinstance(old_record, dict) or not isinstance(old_record.get("data"), dict):
             continue
         old_data = old_record["data"]
-        alias_key = _dlc_alias_key(old_data.get("name"))
-        if old_data.get("is_dlc") is not True and alias_key not in dlc_alias_lookup:
+        # One-time recovery only: reclassify explicit historical DLC flags.
+        # A title/alias match alone is never sufficient to classify a game as DLC.
+        if old_data.get("is_dlc") is not True:
             continue
+        alias_key = _dlc_alias_key(old_data.get("name"))
         dlc_key = dlc_alias_lookup.get(alias_key)
         if not dlc_key:
             # Explicit local is_dlc=true is sufficient to create a distinct DLC
@@ -804,48 +795,151 @@ def merge_local_catalogue(
     active_dlc_keys: set[str] = set()
     new_count = 0
 
+    # Microsoft's plan SIGLs are the inclusion gate for DLC. The local DLC
+    # index only contributes curated metadata and aliases; it never creates
+    # active catalogue entries by itself.
+    fresh_dlc = fresh_dlc or []
+    fresh_game_ids = {
+        product_id_from_game(row) for row in fresh_games if isinstance(row, dict)
+    }
+    active_dlc_product_ids: set[str] = set()
+    for fresh in fresh_dlc:
+        if not isinstance(fresh, dict) or not fresh.get("name"):
+            raise RuntimeError("Microsoft DLC catalogue contains an invalid row.")
+        if str(fresh.get("product_type") or "").casefold() != "durable":
+            raise RuntimeError(f"Non-Durable product entered the DLC feed: {fresh.get('product_id')!r}")
+        pid = product_id_from_game(fresh)
+        plans = fresh.get("plans")
+        if not pid or not isinstance(plans, list) or not plans or not set(plans).issubset({"essential", "pc", "premium", "ultimate"}):
+            raise RuntimeError(f"Microsoft DLC {fresh.get('name')!r} has no valid Game Pass product identity or plan membership.")
+        if pid in fresh_game_ids:
+            raise RuntimeError(f"Microsoft product {pid} appears as both a game and DLC.")
+        if pid in active_dlc_product_ids:
+            raise RuntimeError(f"Duplicate Microsoft DLC product ID: {pid}")
+        active_dlc_product_ids.add(pid)
+
+        matching_keys = [
+            key for key, row in db["dlc"].items()
+            if isinstance(row, dict) and pid in (row.get("microsoft_product_ids") or [])
+        ]
+        if len(matching_keys) > 1:
+            raise RuntimeError(f"DLC product ID {pid} is linked to multiple local DLC records.")
+        dlc_key = matching_keys[0] if matching_keys else None
+        if dlc_key is None:
+            alias = _dlc_alias_key(fresh.get("name"))
+            alias_match = dlc_alias_lookup.get(alias)
+            if alias_match:
+                dlc_key = alias_match
+        if dlc_key is None:
+            dlc_key = "dlc:" + pid.casefold()
+            if dlc_key in db["dlc"] and pid not in (db["dlc"][dlc_key].get("microsoft_product_ids") or []):
+                raise RuntimeError(f"Stable DLC key collision for Microsoft product {pid}.")
+            db["dlc"].setdefault(dlc_key, {
+                "canonical_content_id": dlc_key,
+                "name": fresh["name"],
+                "year": fresh.get("year"),
+                "entity_type": "dlc",
+                "is_game": False,
+                "is_dlc": True,
+                "aliases": [fresh["name"]],
+                "sources": [{"kind": "Microsoft Game Pass Durable product"}],
+                "local_data": {},
+            })
+
+        dlc_record = db["dlc"][dlc_key]
+        dlc_record["entity_type"] = "dlc"
+        dlc_record["is_game"] = False
+        dlc_record["is_dlc"] = True
+        aliases = dlc_record.setdefault("aliases", [])
+        if fresh["name"] not in aliases:
+            aliases.append(fresh["name"])
+        product_ids = dlc_record.setdefault("microsoft_product_ids", [])
+        if pid not in product_ids:
+            product_ids.append(pid)
+        active_ids = dlc_record.setdefault("active_microsoft_product_ids", [])
+        if pid not in active_ids:
+            active_ids.append(pid)
+        microsoft_products = dlc_record.setdefault("microsoft_products", {})
+        microsoft_products[pid] = copy.deepcopy(fresh)
+
+        previous_availability = dlc_record.get("availability")
+        first_seen = (
+            previous_availability.get("first_imported_at")
+            if isinstance(previous_availability, dict) else None
+        ) or timestamp
+        previous_plans = (
+            previous_availability.get("plans", [])
+            if isinstance(previous_availability, dict) else []
+        )
+        merged_plans = sorted(set(previous_plans) | set(plans), key=lambda plan: ("essential", "pc", "premium", "ultimate").index(plan))
+        dlc_record["availability"] = {
+            "status": "active",
+            "is_current": True,
+            "plans": merged_plans,
+            "first_imported_at": first_seen,
+            "last_seen_at": timestamp,
+            "last_sync_source": "Microsoft Xbox Game Pass public catalog Durable products",
+        }
+        dlc_record["product_id"] = pid
+        dlc_record["name"] = fresh["name"]
+        dlc_record["year"] = fresh.get("year")
+        dlc_record["microsoft"] = copy.deepcopy(fresh)
+
+        parent_pid = fresh.get("base_game_product_id")
+        if parent_pid:
+            parent_key = parent_pid if parent_pid in records else None
+            if parent_key is None:
+                for candidate_key, candidate in records.items():
+                    candidate_data = candidate.get("data", {}) if isinstance(candidate, dict) else {}
+                    source_ids = candidate_data.get("source_product_ids", []) if isinstance(candidate_data, dict) else []
+                    if parent_pid == product_id_from_game(candidate_data) or parent_pid in source_ids:
+                        parent_key = candidate_key
+                        break
+            dlc_record["base_game_product_id"] = parent_pid
+            dlc_record["base_game_id"] = parent_key
+            parent_record = records.get(parent_key) if parent_key else None
+            parent_data = parent_record.get("data", {}) if isinstance(parent_record, dict) else {}
+            dlc_record["base_game_name"] = parent_data.get("name") if isinstance(parent_data, dict) else None
+            dlc_record["relationship_source"] = fresh.get("relationship_source")
+        else:
+            # Preserve only a previously explicit/curated relationship. Do not
+            # manufacture a parent from a similar title or shared XCloudTitleId.
+            dlc_record.setdefault("base_game_product_id", None)
+            dlc_record.setdefault("base_game_id", None)
+            dlc_record.setdefault("base_game_name", None)
+
+        # Older versions kept Durable IDs in the generic non-game audit set.
+        legacy_audit = db["non_game_products"].pop(pid, None)
+        if legacy_audit:
+            dlc_record.setdefault("previous_non_game_audit", {})[pid] = legacy_audit
+        active_dlc_keys.add(dlc_key)
+
+    # Any old generic Durable records have now moved into the dedicated DLC
+    # collection. Keep only genuinely non-Durable product types in this audit.
+    for pid, row in list(db["non_game_products"].items()):
+        if isinstance(row, dict) and str(row.get("microsoft_product_type") or "").casefold() == "durable":
+            if pid not in active_dlc_product_ids:
+                dlc_key = "dlc:" + str(pid).casefold()
+                record = db["dlc"].setdefault(dlc_key, {
+                    "canonical_content_id": dlc_key,
+                    "product_id": pid,
+                    "microsoft_product_ids": [pid],
+                    "name": row.get("name") or pid,
+                    "entity_type": "dlc",
+                    "is_game": False,
+                    "is_dlc": True,
+                    "availability": {"status": "not_currently_in_game_pass", "is_current": False},
+                    "previous_non_game_audit": {},
+                })
+                record.setdefault("previous_non_game_audit", {})[pid] = row
+                db["non_game_products"].pop(pid, None)
+
     for fresh in fresh_games:
         if not isinstance(fresh, dict) or not fresh.get("name"):
             raise RuntimeError("Microsoft catalogue contains an invalid game row.")
         pid = product_id_from_game(fresh)
         if not pid:
             raise RuntimeError(f"Microsoft game has no stable product ID: {fresh.get('name')!r}")
-
-        dlc_key = dlc_alias_lookup.get(_dlc_alias_key(fresh.get("name")))
-        if dlc_key:
-            dlc_record = db["dlc"][dlc_key]
-            product_ids = dlc_record.setdefault("microsoft_product_ids", [])
-            if pid not in product_ids:
-                product_ids.append(pid)
-            old_dlc_availability = dlc_record.get("availability")
-            first_dlc_seen = (
-                old_dlc_availability.get("first_imported_at")
-                if isinstance(old_dlc_availability, dict) else None
-            ) or timestamp
-            dlc_record["availability"] = {
-                "status": "active",
-                "is_current": True,
-                "plans": list(fresh.get("plans") or []),
-                "first_imported_at": first_dlc_seen,
-                "last_seen_at": timestamp,
-                "last_sync_source": "Microsoft Xbox Game Pass public catalog",
-            }
-            dlc_record["microsoft"] = {
-                field: copy.deepcopy(fresh[field])
-                for field in (
-                    "product_id", "source_product_ids", "name", "url",
-                    "plans", "new_plans", "leaving_plans",
-                    "plan_added_dates", "leaving_dates",
-                    "release_date", "year", "developer", "publisher",
-                    "genres", "platforms",
-                )
-                if field in fresh
-            }
-            dlc_record["entity_type"] = "dlc"
-            dlc_record["is_game"] = False
-            dlc_record["is_dlc"] = True
-            active_dlc_keys.add(dlc_key)
-            continue
 
         key = pid
         old_key = key if key in records else None
