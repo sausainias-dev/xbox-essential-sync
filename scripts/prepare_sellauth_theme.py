@@ -144,14 +144,12 @@ def patch_core(core_path: Path) -> None:
         "Xbox catalogue endpoint",
     )
 
-    # Replace the complete added-dates initializer, regardless of its original
-    # fallback/catch formatting. JavaScript nesting is scanned, so inner
-    # semicolons cannot truncate the expression.
+    # Some SellAuth theme revisions do not contain the historical dates loader.
+    # If it exists, replace the whole initializer. If a standalone obsolete URL
+    # exists, redirect that expression to the local theme asset. Absence of both
+    # is valid; the final external-feed hard gate still checks the entire theme.
     declaration = re.search(r"(?m)^(\s*)(?:const|let|var)\s+addedDatesPromise\s*=", text)
-    if not declaration:
-        if "xbox-catalogue-added-dates.json" not in text:
-            raise RuntimeError("Could not locate the added-dates initializer in the catalogue core.")
-    else:
+    if declaration:
         indent = declaration.group(1)
         statement_start = declaration.start()
         expression_start = declaration.end()
@@ -163,6 +161,14 @@ def patch_core(core_path: Path) -> None:
             + indent + "  : Promise.resolve({ games: {} });"
         )
         text = text[:statement_start] + replacement + text[statement_end:]
+    else:
+        external_dates = re.compile(
+            r"(['\"])https://sausainias-dev[.]github[.]io/xbox-essential-sync/xbox-essential-added-dates[.]json(?:\?[^'\"]*)?\1"
+        )
+        text = external_dates.sub(
+            "new URL('xbox-catalogue-added-dates.json', catalogueAssetBase || window.location.href).href",
+            text,
+        )
 
     if "sausainias-dev.github.io/xbox-essential-sync/xbox-essential-added-dates.json" in text:
         raise RuntimeError("External GitHub Pages data URL remains in catalogue core.")
