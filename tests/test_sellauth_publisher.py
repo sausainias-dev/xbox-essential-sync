@@ -100,6 +100,13 @@ class SellAuthPublisherTests(unittest.TestCase):
         self.assertIn("tile.remove();", source)
         self.assertIn("gallery.remove();", source)
 
+    def test_legacy_fallback_is_not_published_as_a_theme_asset(self):
+        assets = PREPARE.EDITORIAL_ASSETS
+        self.assertNotIn("xbox-catalogue-fallback.json", assets)
+        audit = (ROOT / "docs" / "xbox-catalogue-fallback-audit.md").read_text(encoding="utf-8")
+        self.assertIn("failas pašalintas", audit)
+        self.assertFalse((ROOT / "data" / "editorial" / "xbox-catalogue-fallback.json").exists())
+
     def test_mobile_modal_detail_styles_are_readable_and_patch_is_idempotent(self):
         initial = "/* existing SellAuth styles */"
         patched = PATCH_UI.patch_styles(initial)
