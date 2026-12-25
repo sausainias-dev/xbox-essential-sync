@@ -2,7 +2,7 @@
   "schema_version": 3,
   "updated_at": "2026-12-25",
   "source": "Current durable local catalogue records, migrated to a product-ID-keyed domain source.",
-  "ownership": "game_modes and game_style only; product_id is preferred. Four unmatched historical title/year records are retained and never guessed.",
+  "ownership": "game_modes and game_style only; product_id is preferred. Six unmatched or ambiguous historical rows are retained and never guessed.",
   "record_count": 430,
   "games": [
     {
