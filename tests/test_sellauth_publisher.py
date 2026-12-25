@@ -206,6 +206,10 @@ class SellAuthPublisherTests(unittest.TestCase):
             (root / "data").mkdir()
             editorial_dir = root / "data" / "editorial"
             editorial_dir.mkdir()
+            (editorial_dir / "xbox-catalogue-gamepass-dlc.json").write_text(
+                json.dumps({"source":"Microsoft Xbox Game Pass public catalog","count":0,"games":[]}),
+                encoding="utf-8",
+            )
             playtime_payload = {
                 "games": [
                     {"name": "Example Game", "main_story_hours": 20, "completionist_hours": 55}
