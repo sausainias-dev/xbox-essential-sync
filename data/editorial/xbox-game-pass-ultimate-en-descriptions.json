@@ -1,7 +1,7 @@
 {
   "locale": "en-US",
   "updated_at": "2026-12-25T00:00:00+00:00",
-  "description_count": 773,
+  "description_count": 781,
   "games": {
     "FreeStyle Football 2": {
       "description_en": "FreeStyle Football 2 brings online football to fast 5v5 matches built around distinct player roles. Choose a character, make use of their individual skills and work with teammates to create openings against the opposition. Official game materials highlight a colourful cast, iconic pitches from around the world and controller feedback that helps bring each match to life. Individual flair matters, but coordinated team play is at the centre of every match."
@@ -2321,6 +2321,30 @@
     },
     "Ara History Untold: Anniversary Edition": {
       "description_en": "Ara lets you shape the history of a nation from its earliest settlements to remarkable achievements of civilisation. Expand your territory, explore unknown lands, develop culture, technology and industry, then negotiate with neighbours or prepare for conflict. There is no single prescribed route to victory. Your decisions define the world you create, while simultaneous turns require you to anticipate the plans of rival nations."
+    },
+    "ARK: Survival Ascended": {
+      "description_en": "ARK returns with a ground-up recreation of its survival world. You awaken on a mysterious island with no equipment and must gather resources, build shelter, tame prehistoric creatures and watch out for other survivors. Rebuilt with Unreal Engine 5, the island gains new visual detail, lighting and environmental effects, while the central challenge remains unchanged: adapt to a dangerous ecosystem and create a home for your tribe."
+    },
+    "Battlefield™ Hardline": {
+      "description_en": "Miami detective Nick Mendoza begins by tracing a drug operation from the streets to its source, but the investigation soon reveals corruption on both sides of the law. The campaign unfolds like a crime drama, with each episode adding new twists to the case and the people involved. In multiplayer, choose to play as law enforcement or criminals, take part in high-speed pursuits, raid vaults and coordinate heists with your team."
+    },
+    "ARK: Ultimate Survivor Edition": {
+      "description_en": "This collection brings together the larger ARK survival journey, from a mysterious island to strange worlds beyond it. Start with little more than your instincts, tame dinosaurs, gather resources and build a safe base before travelling to the Scorched Earth, Aberration, Extinction and Genesis expansions. Each environment presents its own threats and challenges, making preparation and cooperation with your tribe essential to survival."
+    },
+    "Asphalt Legends": {
+      "description_en": "Build a dream garage of supercars and take them to tracks and city streets around the world. Each race rewards precise cornering and well-timed Nitro boosts, whether you are chasing a personal record or competing against other drivers. Collect new cars, improve their performance and join a Club to take on shared challenges and team events. Choose between manual controls and TouchDrive to match the way you like to race."
+    },
+    "Brawlhalla": {
+      "description_en": "Brawlhalla is a fast platform fighter where the aim is to knock opponents out of the arena using precise timing and smart movement. Choose from a growing roster of Legends, each with distinctive weapons, stats and signature attacks. Play one-on-one, team battles or chaotic eight-player free-for-alls, then jump into ranked matches or custom rooms. Cross-platform play lets you challenge friends across supported devices."
+    },
+    "Call of Duty®: Black Ops Cold War - Cross-Gen Bundle": {
+      "description_en": "In 1981, tensions of the Cold War are close to boiling over. A small team of CIA operatives is sent to stop a secret plot that could shift the global balance of power. The campaign moves through East Berlin, Vietnam, Turkey and hidden Soviet facilities, where unreliable clues and conflicting motives keep the truth just out of reach. Alongside the single-player story, the game offers competitive multiplayer and a cooperative Zombies experience."
+    },
+    "Assassin's Creed Chronicles – Trilogy": {
+      "description_en": "This collection brings together three distinct Assassin stories set in different historical periods. In China, Shao Jun returns to rebuild her order; in India, Arbaaz Mir protects those close to him from Templar influence; and in Russia, Nikolai Orelov tries to survive the turmoil of revolution. Each chapter uses a 2.5D perspective focused on stealth, environmental routes and choosing the right moment to reach a target."
+    },
+    "Battlefield™ 2042 Xbox One": {
+      "description_en": "The conflict of 2042 arrives on previous-generation consoles, where squads must adapt quickly to shifting front lines and changing objectives. Choose a Specialist, tailor your equipment and work with your team to capture territory, break through enemy positions or secure dangerous extraction missions. Battlefield Portal lets players reshape the rules and revisit familiar scenarios from earlier games in the series."
     }
   }
 }

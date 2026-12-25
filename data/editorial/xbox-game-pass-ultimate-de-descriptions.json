@@ -1,7 +1,7 @@
 {
   "locale": "de-DE",
   "updated_at": "2026-12-25T00:00:00+00:00",
-  "description_count": 790,
+  "description_count": 798,
   "games": {
     "1000xResist": {
       "description": "1000xRESIST ist ein atmosphärisches Science-Fiction-Abenteuer über Erinnerung, Identität und das Überleben der Menschheit. Eine außerirdische Spezies hat eine tödliche Krankheit auf die Erde gebracht; die wenigen Überlebenden leben tausend Jahre später unter der Führung der unsterblichen ALLMUTTER Iris in unterirdischen Anlagen. Du spielst eine Beobachterin, die Erinnerungen aus verschiedenen Perspektiven erlebt - bis eine verstörende Wahrheit das gesamte Weltbild ins Wanken bringt. Besonders spannend ist die Erzählweise, die Themen wie Trauma, Loyalität und Macht miteinander verknüpft."
@@ -2372,6 +2372,30 @@
     },
     "Ara History Untold: Anniversary Edition": {
       "description": "Ara lässt dich die Geschichte einer Nation gestalten, von den ersten Siedlungen bis zu großen Errungenschaften der Zivilisation. Erweitere dein Gebiet, erkunde unbekannte Länder, entwickle Kultur, Technologie und Wirtschaft und verhandle mit Nachbarn oder bereite dich auf Konflikte vor. Es gibt keinen festgelegten Weg zum Sieg. Deine Entscheidungen formen die Welt, während gleichzeitig ausgeführte Züge verlangen, die Pläne rivalisierender Nationen vorauszuahnen."
+    },
+    "ARK: Survival Ascended": {
+      "description": "ARK kehrt mit einer vollständig neu aufgebauten Survival-Welt zurück. Du erwachst ohne Ausrüstung auf einer geheimnisvollen Insel und musst Rohstoffe sammeln, einen Unterschlupf errichten, urzeitliche Kreaturen zähmen und dich vor anderen Überlebenden in Acht nehmen. Die Neuauflage nutzt Unreal Engine 5 für mehr visuelle Details, Licht und Umgebungsdarstellung, doch die zentrale Aufgabe bleibt dieselbe: Passe dich einem gefährlichen Ökosystem an und erschaffe ein Zuhause für deinen Stamm."
+    },
+    "Battlefield™ Hardline": {
+      "description": "Der junge Detective Nick Mendoza verfolgt in Miami ein Drogennetzwerk von der Straße bis zu seinen Hintermännern. Dabei entdeckt er bald Korruption auf beiden Seiten des Gesetzes. Die Kampagne ist wie eine Krimiserie aufgebaut, in der jede Episode neue Wendungen und Figuren einführt. Im Mehrspielermodus entscheidest du dich für Polizei oder Verbrecher, lieferst dir Verfolgungsjagden, stürmst Tresore und planst Überfälle mit deinem Team."
+    },
+    "ARK: Ultimate Survivor Edition": {
+      "description": "Diese Sammlung vereint das große ARK-Survival-Abenteuer, von einer geheimnisvollen Insel bis zu fremden Welten. Beginne mit kaum mehr als deinem Instinkt, zähme Dinosaurier, sammle Rohstoffe und errichte eine sichere Basis, bevor du die Erweiterungen Scorched Earth, Aberration, Extinction und Genesis erkundest. Jede Umgebung bringt eigene Gefahren und Herausforderungen mit sich, sodass Vorbereitung und Zusammenarbeit mit deinem Stamm entscheidend sind."
+    },
+    "Asphalt Legends": {
+      "description": "Stelle dir eine Traumgarage voller Supersportwagen zusammen und fahre auf Strecken und Straßen rund um die Welt. Präzise Kurven und gut getimte Nitro-Schübe entscheiden über den Ausgang jedes Rennens, ob du deine Bestzeit verbessern oder dich mit anderen messen willst. Sammle neue Fahrzeuge, steigere ihre Leistung und tritt einem Club bei, um gemeinsame Herausforderungen und Team-Events zu bestreiten. Wähle zwischen manueller Steuerung und TouchDrive."
+    },
+    "Brawlhalla": {
+      "description": "Brawlhalla ist ein schneller Plattform-Kampf, bei dem du Gegner mit gutem Timing und geschickter Bewegung aus der Arena befördern musst. Wähle aus einer stetig wachsenden Auswahl an Legenden mit eigenen Waffen, Werten und Spezialangriffen. Spiele Duelle, Teamkämpfe oder chaotische Partien mit acht Spielern und tritt anschließend in Ranglistenmodi oder privaten Räumen an. Dank plattformübergreifendem Spiel kannst du Freunde auf unterstützten Geräten herausfordern."
+    },
+    "Call of Duty®: Black Ops Cold War - Cross-Gen Bundle": {
+      "description": "Im Jahr 1981 steht die Welt während des Kalten Krieges kurz vor einer Eskalation. Ein kleines CIA-Team soll eine geheime Verschwörung aufhalten, die das globale Machtgefüge verändern könnte. Die Kampagne führt durch Ost-Berlin, Vietnam, die Türkei und geheime sowjetische Einrichtungen, in denen widersprüchliche Hinweise die Wahrheit verschleiern. Neben der Einzelspielergeschichte bietet das Spiel Mehrspieler-Gefechte und einen kooperativen Zombies-Modus."
+    },
+    "Assassin's Creed Chronicles – Trilogy": {
+      "description": "Diese Sammlung vereint drei eigenständige Geschichten aus unterschiedlichen historischen Epochen. In China kehrt Shao Jun zurück, um ihren Orden wieder aufzubauen. In Indien schützt Arbaaz Mir seine Angehörigen vor dem Einfluss der Templer, während Nikolai Orelov in Russland versucht, den Wirren der Revolution zu entkommen. Alle Kapitel nutzen eine 2,5D-Perspektive, in der Heimlichkeit, alternative Wege und der richtige Moment entscheidend sind."
+    },
+    "Battlefield™ 2042 Xbox One": {
+      "description": "Der Konflikt des Jahres 2042 erreicht auch die Konsolen der vorherigen Generation. Trupps müssen sich schnell an wechselnde Frontlinien und Missionsziele anpassen. Wähle einen Spezialisten, passe deine Ausrüstung an und arbeite mit deinem Team zusammen, um Gebiete einzunehmen, gegnerische Stellungen zu durchbrechen oder riskante Extraktionen zu sichern. Battlefield Portal lässt dich die Regeln verändern und bekannte Szenarien aus früheren Serienteilen erneut erleben."
     }
   }
 }

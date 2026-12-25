@@ -1,7 +1,7 @@
 {
   "locale": "lt-LT",
   "updated_at": "2026-12-25T00:00:00+00:00",
-  "description_count": 790,
+  "description_count": 798,
   "games": {
     "1000xResist": {
       "description": "1000xRESIST - tai kvapą gniaužiantis mokslinės fantastikos nuotykis, nukeliantis į nežinomus ateities metus. Žemę užklupo mirtina liga, kurią paskleidė pražūtinga ateivių invazija, privertusi žmonijos likučius slėptis giliuose požemiuose. Šiame tamsiame ir pavojingame pasaulyje jūs tampate Stebėtoju, kurio sprendimai lems išlikimą."
@@ -2372,6 +2372,30 @@
     },
     "Ara History Untold: Anniversary Edition": {
       "description": "Ara leidžia kurti savo valstybės istoriją nuo pirmųjų gyvenviečių iki didžiųjų civilizacijos pasiekimų. Plėsk teritoriją, tyrinėk nežinomas žemes, rūpinkis kultūra, technologijomis ir ekonomika, o diplomatijoje derėkis su kaimynais arba pasiruošk karui. Čia nėra vieno nustatyto kelio į pergalę. Kiekvienas sprendimas kuria savitą pasaulį, o vienu metu vykstantys ėjimai verčia numatyti varžovų planus."
+    },
+    "ARK: Survival Ascended": {
+      "description": "Iš naujo sukurtas ARK pasaulis kviečia sugrįžti į salą, kurioje gamta yra tokia pat graži, kaip ir negailestinga. Pabudęs be įrangos turėsi rinkti išteklius, statyti pastogę, prisijaukinti priešistorinius gyvūnus ir saugotis kitų išgyvenusiųjų. Nauja Unreal Engine 5 technologija atnaujina pasaulio vaizdą, fiziką ir aplinkos detales, tačiau pagrindinis iššūkis išlieka tas pats: išgyventi, prisitaikyti ir sukurti savo genties namus."
+    },
+    "Battlefield™ Hardline": {
+      "description": "Majamyje prasideda detektyvo Nicko Mendozos istorija, kurioje kova su narkotikų tinklu greitai atskleidžia korupciją abiejose įstatymo pusėse. Kampanija pateikta tarsi kriminalinio serialo sezonas, todėl kiekviena byla atskleidžia naują veikėjų ir sąmokslo sluoksnį. Daugelio žaidėjų režimuose gali rinktis policininko arba nusikaltėlio pusę, dalyvauti gaudynėse, šturmuoti saugyklas ir planuoti apiplėšimus."
+    },
+    "ARK: Ultimate Survivor Edition": {
+      "description": "Šis rinkinys apima visą didžiąją ARK išgyvenimo istoriją nuo paslaptingos salos iki svetimų pasaulių. Pradėk be įrangos, prisijaukink dinozaurus, rink išteklius ir statyk saugią bazę, o vėliau keliauk į Scorched Earth, Aberration, Extinction ir Genesis regionus. Kiekviena aplinka pateikia savų pavojų ir iššūkių, todėl tavo genties pasiruošimas ir bendradarbiavimas tampa svarbiausia išlikimo dalimi."
+    },
+    "Asphalt Legends": {
+      "description": "Sukurk svajonių superautomobilių garažą ir išbandyk jį įvairiuose pasaulio kampeliuose. Nuo trumpų techninių trasų iki plačių miesto kelių kiekvienos lenktynės reikalauja tinkamo nitro momento ir tikslaus posūkio. Rink automobilius, tobulink jų dalis, varžykis vienas prieš vieną arba prisijunk prie klubo, kuriame komandinės lenktynės ir bendri iššūkiai leidžia siekti aukštesnių rezultatų."
+    },
+    "Brawlhalla": {
+      "description": "Brawlhalla kviečia į greitas kovas, kuriose svarbiausia išstumti varžovą iš arenos ir tiksliai pasirinkti atakos momentą. Rinkis iš didelės legendų grupės, kurių kiekviena turi savitus ginklus, statistikas ir specialius smūgius. Žaisk vienas prieš vieną, komandinėse kovose ar aštuonių žaidėjų chaotiškuose susirėmimuose. Vietinis ir internetinis kelių platformų režimai leidžia kovoti su draugais nepriklausomai nuo jų įrenginio."
+    },
+    "Call of Duty®: Black Ops Cold War - Cross-Gen Bundle": {
+      "description": "1981 metais Šaltojo karo įtampa pasiekia pavojingą ribą, o nedidelė CŽV operatyvininkų grupė gauna užduotį sustabdyti slaptą sąmokslą, galintį pakeisti pasaulio galių pusiausvyrą. Kampanija keliauja per Rytų Berlyną, Vietnamą, Turkiją ir sovietų slaptąsias patalpas, kur tiesa nuolat slepiasi už klaidinančių pėdsakų. Prie vieno žaidėjo istorijos prisijungia klasikiniai daugelio žaidėjų mūšiai ir kooperacinis Zombies režimas."
+    },
+    "Assassin's Creed Chronicles – Trilogy": {
+      "description": "Ši kolekcija sujungia tris trumpesnes, bet savito stiliaus Asasinų istorijas, nukeliančias į skirtingus istorijos laikotarpius. Kinijoje Shao Jun grįžta atkeršyti po žlugusio ordino, Indijoje Arbaaz Mir gina savo artimuosius nuo Tamplierių, o Rusijoje Nikolajus Orelovas mėgina pabėgti nuo revoliucijos chaoso. Visos trys kampanijos žaidžiamos 2.5D perspektyvoje, kur svarbu slėptis, išnaudoti aplinką ir pasirinkti tinkamą kelią iki taikinio."
+    },
+    "Battlefield™ 2042 Xbox One": {
+      "description": "2042 metų konfliktas persikelia į ankstesnės kartos konsoles, kur svarbiausia greitai reaguoti į didelio masto mūšius ir keisti taktiką pagal situaciją. Pasirink specialistą, jo klasę ir įrangą, tada susiburk su komanda į užduotis, kuriose svarbu valdyti teritoriją, prasiveržti pro priešo linijas arba vykdyti pavojingas ištraukimo operacijas. Battlefield Portal leidžia keisti kovų taisykles ir susitikti su klasikiniais serijos scenarijais."
     }
   }
 }
