@@ -19,7 +19,7 @@ class MicrosoftProductionPipelineTests(unittest.TestCase):
             "PassMetadataByPassProductId": {},
         }
         source_game = {
-            "product_id": "PID-1",
+            "product_id": "GAME000001",
             "name": "Example Game",
             "plans": ["ultimate"],
             "new_plans": [],
@@ -35,7 +35,7 @@ class MicrosoftProductionPipelineTests(unittest.TestCase):
             "service_counts": counts,
             "games": [source_game],
             "upcoming_games": [],
-            "products": {"PID-1": product},
+            "products": {"GAME000001": product},
         }
         previous = {
             "source": "Previous published catalogue",
@@ -75,11 +75,11 @@ class MicrosoftProductionPipelineTests(unittest.TestCase):
             "AvailablePlatforms": ["XboxSeriesX"],
             "LocalizedCategories": ["Adventure"],
             "Image_Poster": {"URL": "https://images.example.test/related.jpg"},
-            "Screenshots": [],
+            "Screenshots": [{"URL": "https://images.example.test/related-shot.jpg"}],
             "PassMetadataByPassProductId": {},
         }
         second_game = {
-            "product_id": "PID-2",
+            "product_id": "GAME000002",
             "name": "Related Game",
             "plans": ["ultimate"],
             "new_plans": [],
@@ -88,15 +88,15 @@ class MicrosoftProductionPipelineTests(unittest.TestCase):
             "leaving_plan_order": {},
         }
         snapshot["games"].append(second_game)
-        snapshot["products"]["PID-1"]["RelatedProducts"] = [{"ProductId": "PID-2"}]
-        snapshot["products"]["PID-2"] = second_product
+        snapshot["products"]["GAME000001"]["RelatedProducts"] = [{"ProductId": "GAME000002"}]
+        snapshot["products"]["GAME000002"] = second_product
         snapshot["service_counts"]["ultimate"] = 2
         catalog = build_catalog(snapshot, previous, upcoming)
 
         result = validate_outputs(snapshot, catalog, upcoming)
         self.assertEqual(result["game_count"], 2)
-        first = next(row for row in catalog["games"] if row["product_id"] == "PID-1")
-        self.assertEqual(first["related_games"][0]["product_id"], "PID-2")
+        first = next(row for row in catalog["games"] if row["product_id"] == "GAME000001")
+        self.assertEqual(first["related_games"][0]["product_id"], "GAME000002")
 
         first["related_games"][0]["product_id"] = "UNKNOWN"
         with self.assertRaisesRegex(RuntimeError, "Related-game Product ID"):
