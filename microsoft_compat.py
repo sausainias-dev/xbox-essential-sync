@@ -34,47 +34,59 @@ def _index_previous(items):
     return result
 
 def _match_previous(item, index, used, product=None):
-    """Reuse research metadata only for an unambiguous same-title/year match."""
-    candidates = [x for x in index.get(title_key(str(item.get("name", ""))), []) if id(x) not in used]
+    """Reuse legacy data only by product ID or one exact title/year match."""
+    all_candidates = [
+        candidate
+        for group in index.values()
+        for candidate in group
+        if id(candidate) not in used
+    ]
+    product_id = str(item.get("product_id") or "").strip().upper()
+    if product_id:
+        by_id = [
+            candidate for candidate in all_candidates
+            if str(candidate.get("product_id") or "").strip().upper() == product_id
+        ]
+        if len(by_id) == 1:
+            selected = by_id[0]
+            used.add(id(selected))
+            return selected
+
+    title = title_key(str(item.get("name", "")))
+    candidates = [
+        candidate for candidate in index.get(title, [])
+        if id(candidate) not in used
+    ]
     if not candidates:
         return None
 
-    source_year = item.get("year") if isinstance(item.get("year"), int) else None
+    source_year = item.get("year")
+    try:
+        source_year = int(source_year) if source_year not in (None, "") else None
+    except (TypeError, ValueError):
+        source_year = None
     if source_year is None and isinstance(product, dict):
         raw_date = product.get("OriginalReleaseDate")
         if isinstance(raw_date, str):
             match = re.match(r"^(\d{4})-", raw_date.strip())
             if match and int(match.group(1)) < 9990:
                 source_year = int(match.group(1))
-    if source_year is not None:
-        same_year = [x for x in candidates if int(x.get("year") or x.get("release_year") or 0) == source_year]
-        if len(same_year) == 1:
-            selected = same_year[0]
-            used.add(id(selected))
-            return selected
-        if same_year:
-            candidates = same_year
-        else:
-            # Do not let an old edition's researched data leak onto another year.
-            return None
-
-    if len(candidates) == 1:
-        selected = candidates[0]
-        used.add(id(selected))
-        return selected
-
-    scored = []
-    source_plans = set(item.get("plans", []))
-    source_platforms = {str(x).casefold() for x in item.get("platforms", [])}
-    for candidate in candidates:
-        overlap = len(source_plans & set(candidate.get("plans", [])))
-        candidate_platforms = {str(x).casefold() for x in candidate.get("platforms", [])}
-        platform_overlap = len(source_platforms & candidate_platforms)
-        scored.append(((overlap, platform_overlap), candidate))
-    scored.sort(key=lambda pair: pair[0], reverse=True)
-    if len(scored) > 1 and scored[0][0] == scored[1][0]:
+    if source_year is None:
         return None
-    selected = scored[0][1]
+
+    same_year = []
+    for candidate in candidates:
+        candidate_year = candidate.get("year") or candidate.get("release_year")
+        try:
+            candidate_year = int(candidate_year) if candidate_year not in (None, "") else None
+        except (TypeError, ValueError):
+            candidate_year = None
+        if candidate_year == source_year:
+            same_year.append(candidate)
+    if len(same_year) != 1:
+        return None
+
+    selected = same_year[0]
     used.add(id(selected))
     return selected
 
