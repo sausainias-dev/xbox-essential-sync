@@ -21,7 +21,7 @@ SCRIPTS_DIR = Path(__file__).resolve().parent
 if str(SCRIPTS_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPTS_DIR))
 
-from PIL import Image
+from PIL import Image, UnidentifiedImageError
 
 from patch_catalogue_ui import patch_catalogue_theme
 
@@ -598,6 +598,7 @@ def optimize_photo_webp_assets(assets_dir: Path, quality: int = 75) -> dict:
         raise ValueError("Photo WebP quality must be between 50 and 90.")
 
     optimized = []
+    skipped = []
     bytes_saved = 0
     scanned = 0
     for path in sorted(assets_dir.rglob("*.webp")):
@@ -611,8 +612,23 @@ def optimize_photo_webp_assets(assets_dir: Path, quality: int = 75) -> dict:
 
         scanned += 1
         original = path.read_bytes()
-        with Image.open(io.BytesIO(original)) as image:
-            if image.format != "WEBP" or image.mode not in ("RGB", "L"):
+        try:
+            image_context = Image.open(io.BytesIO(original))
+        except (UnidentifiedImageError, OSError) as exc:
+            skipped.append({
+                "file": path.relative_to(assets_dir).as_posix(),
+                "reason": f"unreadable image payload ({type(exc).__name__}); original retained",
+                "bytes": len(original),
+            })
+            continue
+
+        with image_context as image:
+            if image.format != "WEBP" or image.mode not in ("RGB", "L") or getattr(image, "n_frames", 1) != 1:
+                skipped.append({
+                    "file": path.relative_to(assets_dir).as_posix(),
+                    "reason": f"unsupported image format/mode/frames ({image.format}/{image.mode}/{getattr(image, 'n_frames', 1)}); original retained",
+                    "bytes": len(original),
+                })
                 continue
             original_size = image.size
             options = {"format": "WEBP", "quality": quality, "method": 6}
@@ -625,11 +641,19 @@ def optimize_photo_webp_assets(assets_dir: Path, quality: int = 75) -> dict:
 
         compressed = buffer.getvalue()
         if len(compressed) >= len(original):
+            skipped.append({
+                "file": path.relative_to(assets_dir).as_posix(),
+                "reason": "re-encoding did not reduce size; original retained",
+                "bytes": len(original),
+            })
             continue
-        with Image.open(io.BytesIO(compressed)) as check:
-            if check.format != "WEBP" or check.size != original_size:
-                raise RuntimeError(f"Optimized WebP failed format/dimension validation: {path}")
-            check.verify()
+        try:
+            with Image.open(io.BytesIO(compressed)) as check:
+                if check.format != "WEBP" or check.size != original_size:
+                    raise RuntimeError(f"Optimized WebP failed format/dimension validation: {path}")
+                check.verify()
+        except (UnidentifiedImageError, OSError) as exc:
+            raise RuntimeError(f"Optimized WebP failed integrity validation: {path}") from exc
 
         path.write_bytes(compressed)
         saved = len(original) - len(compressed)
@@ -647,6 +671,7 @@ def optimize_photo_webp_assets(assets_dir: Path, quality: int = 75) -> dict:
         "optimized_photo_assets": len(optimized),
         "bytes_saved": bytes_saved,
         "quality": quality,
+        "skipped_assets": skipped,
         "files": optimized,
     }
 
