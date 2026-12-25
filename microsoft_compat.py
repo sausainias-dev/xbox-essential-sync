@@ -6,7 +6,7 @@ from collections import Counter, defaultdict
 from datetime import datetime, timezone
 from urllib.parse import quote
 import catalogue_helpers as helpers
-from microsoft_catalog import PLAN_ORDER, PASS_IDS, PASS_CONSOLE, PASS_UBISOFT_PC
+from microsoft_catalog import PLAN_ORDER, PASS_IDS, PASS_CONSOLE, PASS_UBISOFT_PC, _related_product_ids
 
 DATE_PASSES = {
     "essential": (PASS_IDS["essential"],), "pc": (PASS_IDS["pc"],),
@@ -492,6 +492,34 @@ def build_catalog(snapshot, previous_catalog=None, upcoming_feed=None):
             source_game, products[source_game["product_id"]], old, snapshot["language"]
         ))
     converted_games.sort(key=lambda g:g["name"].casefold())
+
+    # Attach only Microsoft-explicit related Game product IDs which also resolve
+    # to another current, hydrated Game record in this catalogue.
+    converted_by_id = {
+        str(game.get("product_id") or "").strip().upper(): game
+        for game in converted_games
+    }
+    product_to_canonical = snapshot.get("product_to_canonical") or {}
+    for game in converted_games:
+        product_id = str(game.get("product_id") or "").strip().upper()
+        source_product = products.get(game.get("product_id"))
+        related_rows = []
+        seen_related = set()
+        if isinstance(source_product, dict):
+            for related_source_id in _related_product_ids(source_product):
+                canonical_id = product_to_canonical.get(related_source_id, related_source_id)
+                canonical_id = str(canonical_id or "").strip().upper()
+                related_game = converted_by_id.get(canonical_id)
+                if not canonical_id or canonical_id == product_id or not related_game or canonical_id in seen_related:
+                    continue
+                seen_related.add(canonical_id)
+                related_rows.append({
+                    "product_id": canonical_id,
+                    "name": related_game.get("name"),
+                    "url": related_game.get("url"),
+                })
+        game["related_games"] = related_rows
+
     converted_dlc = []
     for source_dlc in snapshot.get("gamepass_dlc", []):
         product_id = str(source_dlc.get("product_id") or "")
