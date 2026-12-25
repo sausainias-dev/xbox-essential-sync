@@ -183,12 +183,14 @@ jobs:
         if: steps.sellauth.outputs.enabled == 'true' && github.event_name == 'pull_request'
         run: python scripts/prepare_sellauth_theme.py --theme-dir "themes/257033"
 
-      - name: Archive patched catalogue JavaScript for E2E diagnostics
+      - name: Archive patched catalogue runtime assets for E2E diagnostics
         if: steps.sellauth.outputs.enabled == 'true' && github.event_name == 'pull_request'
         uses: actions/upload-artifact@v4
         with:
-          name: sellauth-catalogue-core-js
-          path: themes/257033/assets/xbox-catalogue-core.js
+          name: sellauth-catalogue-runtime-assets
+          path: |
+            themes/257033/assets/xbox-catalogue-core.js
+            themes/257033/assets/custom*.css
           if-no-files-found: error
 
       - name: Install Chromium for desktop and mobile browser E2E
