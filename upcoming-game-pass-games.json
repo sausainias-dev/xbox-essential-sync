@@ -1,6 +1,6 @@
 {
   "source": "Microsoft Xbox Game Pass public catalog",
-  "updated_at": "2026-12-29T23:17:37.857158+00:00",
+  "updated_at": "2026-12-30T05:39:38.786966+00:00",
   "count": 13,
   "games": [
     {
@@ -1339,9 +1339,9 @@
         "Role playing"
       ],
       "platforms": [
-        "PC (Microsoft Windows)",
         "Xbox One",
-        "Xbox Series X|S"
+        "Xbox Series X|S",
+        "PC (Microsoft Windows)"
       ],
       "plan_added_date_sources": {},
       "plan_added_date_precision": {},
