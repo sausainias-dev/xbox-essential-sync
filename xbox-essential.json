@@ -8,12 +8,12 @@
     "ea_play": "https://www.xbox.com/en-US/xbox-game-pass/games",
     "ubisoft_classics": "https://www.xbox.com/en-US/xbox-game-pass/games"
   },
-  "updated_at": "2027-01-01T05:59:52.466381+00:00",
+  "updated_at": "2027-01-01T14:52:43.472927+00:00",
   "service_counts": {
     "essential": 118,
-    "pc": 575,
-    "premium": 514,
-    "ultimate": 777,
+    "pc": 567,
+    "premium": 507,
+    "ultimate": 769,
     "ea_play": 98,
     "ubisoft_classics": 63
   },
@@ -36,60 +36,60 @@
       "Card & board": 2
     },
     "pc": {
-      "Action & adventure": 310,
-      "Role playing": 127,
+      "Action & adventure": 307,
+      "Role playing": 123,
       "Shooter": 120,
-      "Simulation": 95,
+      "Simulation": 94,
       "Strategy": 74,
-      "Platformer": 55,
+      "Platformer": 54,
       "Family & kids": 49,
       "Other": 40,
       "Racing & flying": 36,
       "Sports": 29,
       "Puzzle & trivia": 26,
-      "Fighting": 22,
+      "Fighting": 21,
       "Card & board": 18,
-      "Classics": 18,
-      "Multi-Player Online Battle Arena": 15,
+      "Classics": 17,
+      "Multi-Player Online Battle Arena": 13,
       "Music": 3,
       "Tools": 1,
       "Word": 1
     },
     "premium": {
-      "Action & adventure": 282,
+      "Action & adventure": 279,
       "Shooter": 129,
-      "Role playing": 123,
-      "Simulation": 77,
+      "Role playing": 119,
+      "Simulation": 76,
       "Strategy": 62,
-      "Platformer": 46,
+      "Platformer": 45,
       "Family & kids": 38,
       "Other": 29,
-      "Fighting": 21,
       "Racing & flying": 21,
+      "Fighting": 20,
       "Puzzle & trivia": 20,
-      "Classics": 18,
+      "Classics": 17,
       "Card & board": 15,
       "Sports": 14,
-      "Multi-Player Online Battle Arena": 11,
+      "Multi-Player Online Battle Arena": 10,
       "Music": 1,
       "Word": 1
     },
     "ultimate": {
-      "Action & adventure": 406,
+      "Action & adventure": 403,
       "Shooter": 176,
-      "Role playing": 158,
-      "Simulation": 116,
+      "Role playing": 154,
+      "Simulation": 115,
       "Strategy": 87,
-      "Platformer": 66,
       "Family & kids": 65,
+      "Platformer": 65,
       "Sports": 51,
       "Racing & flying": 50,
       "Other": 47,
       "Puzzle & trivia": 38,
-      "Classics": 30,
-      "Fighting": 27,
+      "Classics": 29,
+      "Fighting": 26,
       "Card & board": 21,
-      "Multi-Player Online Battle Arena": 15,
+      "Multi-Player Online Battle Arena": 13,
       "Music": 4,
       "Tools": 2,
       "Word": 1
@@ -133,23 +133,23 @@
       "name": "Game Pass Ultimate",
       "url": "https://www.xbox.com/en-US/xbox-game-pass/games",
       "description": "Official Xbox Game Pass Ultimate game catalogue from Microsoft.",
-      "available_count": 777,
+      "available_count": 769,
       "genre_counts": {
-        "Action & adventure": 406,
+        "Action & adventure": 403,
         "Shooter": 176,
-        "Role playing": 158,
-        "Simulation": 116,
+        "Role playing": 154,
+        "Simulation": 115,
         "Strategy": 87,
-        "Platformer": 66,
         "Family & kids": 65,
+        "Platformer": 65,
         "Sports": 51,
         "Racing & flying": 50,
         "Other": 47,
         "Puzzle & trivia": 38,
-        "Classics": 30,
-        "Fighting": 27,
+        "Classics": 29,
+        "Fighting": 26,
         "Card & board": 21,
-        "Multi-Player Online Battle Arena": 15,
+        "Multi-Player Online Battle Arena": 13,
         "Music": 4,
         "Tools": 2,
         "Word": 1
@@ -258,10 +258,6 @@
         {
           "name": "ARK: Ultimate Survivor Edition",
           "year": 2021
-        },
-        {
-          "name": "Arkheron (Game Preview)",
-          "year": 2026
         },
         {
           "name": "Army of Two™",
@@ -556,10 +552,6 @@
         {
           "name": "Brawlhalla",
           "year": 2018
-        },
-        {
-          "name": "Brews & Bastards",
-          "year": 2025
         },
         {
           "name": "Broken Age",
@@ -1244,10 +1236,6 @@
           "year": 2010
         },
         {
-          "name": "FINAL FANTASY",
-          "year": 2024
-        },
-        {
           "name": "FINAL FANTASY II",
           "year": 2024
         },
@@ -1559,10 +1547,6 @@
           "year": 2026
         },
         {
-          "name": "House Flipper",
-          "year": 2020
-        },
-        {
           "name": "Human Fall Flat",
           "year": 2017
         },
@@ -1681,10 +1665,6 @@
         {
           "name": "League of Legends",
           "year": 2022
-        },
-        {
-          "name": "Legend of Mana",
-          "year": 2024
         },
         {
           "name": "Legends of Runeterra",
@@ -2004,10 +1984,6 @@
         },
         {
           "name": "Ni no Kuni™ II: Revenant Kingdom - The Prince's Edition",
-          "year": 2023
-        },
-        {
-          "name": "Nickelodeon All-Star Brawl 2",
           "year": 2023
         },
         {
@@ -2935,10 +2911,6 @@
           "year": 2014
         },
         {
-          "name": "TRIALS of MANA",
-          "year": 2024
-        },
-        {
           "name": "Trials of the Blood Dragon",
           "year": 2016
         },
@@ -3008,10 +2980,6 @@
         {
           "name": "Virtua Fighter 5 R.E.V.O. World Stage",
           "year": 2025
-        },
-        {
-          "name": "Visions of Mana",
-          "year": 2024
         },
         {
           "name": "Viva Piñata",
@@ -4896,9 +4864,9 @@
             "Simulation"
           ],
           "platforms": [
-            "PC (Microsoft Windows)",
             "Xbox One",
             "Xbox Series X|S",
+            "PC (Microsoft Windows)",
             "Handheld"
           ],
           "plan_added_date_sources": {
@@ -5163,12 +5131,6 @@
           "date_type": "added"
         },
         {
-          "name": "Arkheron (Game Preview)",
-          "year": 2026,
-          "date_label": "Nov 27, 2026",
-          "date_type": "added"
-        },
-        {
           "name": "BioShock 2: Legacy Edition",
           "year": 2016,
           "date_label": "Dec 10, 2026",
@@ -5373,59 +5335,10 @@
           "date_type": "added"
         }
       ],
-      "leaving_soon": [
-        {
-          "name": "Arkheron (Game Preview)",
-          "year": 2026,
-          "date_label": "Jan 1, 2027",
-          "date_type": "leaves"
-        },
-        {
-          "name": "Brews & Bastards",
-          "year": 2025,
-          "date_label": "Jan 1, 2027",
-          "date_type": "leaves"
-        },
-        {
-          "name": "FINAL FANTASY",
-          "year": 2024,
-          "date_label": "Jan 1, 2027",
-          "date_type": "leaves"
-        },
-        {
-          "name": "House Flipper",
-          "year": 2020,
-          "date_label": "Jan 1, 2027",
-          "date_type": "leaves"
-        },
-        {
-          "name": "Legend of Mana",
-          "year": 2024,
-          "date_label": "Jan 1, 2027",
-          "date_type": "leaves"
-        },
-        {
-          "name": "Nickelodeon All-Star Brawl 2",
-          "year": 2023,
-          "date_label": "Jan 1, 2027",
-          "date_type": "leaves"
-        },
-        {
-          "name": "TRIALS of MANA",
-          "year": 2024,
-          "date_label": "Jan 1, 2027",
-          "date_type": "leaves"
-        },
-        {
-          "name": "Visions of Mana",
-          "year": 2024,
-          "date_label": "Jan 1, 2027",
-          "date_type": "leaves"
-        }
-      ]
+      "leaving_soon": []
     }
   },
-  "game_count_unique": 777,
+  "game_count_unique": 769,
   "games": [
     {
       "game_modes": [
@@ -5689,9 +5602,9 @@
       ],
       "leaving_plans": [],
       "new_plan_order": {
-        "pc": 38,
+        "pc": 37,
         "premium": 36,
-        "ultimate": 37
+        "ultimate": 36
       },
       "leaving_plan_order": {},
       "plan_added_dates": {
@@ -10354,139 +10267,6 @@
           "last_verified": "2026-12-25",
           "style": "Original multilingual editorial paraphrase based on official developer or publisher overview"
         }
-      }
-    },
-    {
-      "name": "Arkheron (Game Preview)",
-      "url": "https://www.xbox.com/en-US/games/store/arkheron-game-preview/9NFZHXPSB473",
-      "plans": [
-        "pc",
-        "ultimate"
-      ],
-      "new_plans": [
-        "pc",
-        "ultimate"
-      ],
-      "leaving_plans": [
-        "pc",
-        "ultimate"
-      ],
-      "new_plan_order": {
-        "pc": 20,
-        "ultimate": 20
-      },
-      "leaving_plan_order": {
-        "pc": 1,
-        "ultimate": 1
-      },
-      "plan_added_dates": {
-        "pc": "Nov 27, 2026",
-        "ultimate": "Nov 27, 2026"
-      },
-      "leaving_dates": {
-        "pc": "Jan 1, 2027",
-        "ultimate": "Jan 1, 2027"
-      },
-      "release_date": "November 27th, 2026",
-      "year": 2026,
-      "description": "Arkheron is a fast-paced, team-based PvP game where items grant powerful abilities to master. Combine them to outplay rival teams with skill and creativity as you fight your way up the Tower. Every run challenges you to adapt, survive, and master new combinations.",
-      "developer": "Bonfire Studios",
-      "publisher": "Bonfire Studios",
-      "cover_url": "https://store-images.s-microsoft.com/image/apps.26633.13589912066336146.960b6af0-616b-4327-891e-43879004fc77.2fde4c71-985a-4bc8-abf0-feb15e7535f6",
-      "screenshot_urls": [
-        "https://store-images.s-microsoft.com/image/apps.14933.14207820980714950.09843979-7901-425c-a666-45000998b11c.6c4bb5df-5e77-44de-a5f9-918c946a5777",
-        "https://store-images.s-microsoft.com/image/apps.25481.14207820980714950.09843979-7901-425c-a666-45000998b11c.ba06ad0b-5ed9-4af5-ab04-a09d942b5659",
-        "https://store-images.s-microsoft.com/image/apps.64320.14207820980714950.09843979-7901-425c-a666-45000998b11c.2327cffa-bbe7-4cf4-b2db-e8229ee0ab54",
-        "https://store-images.s-microsoft.com/image/apps.55739.14207820980714950.09843979-7901-425c-a666-45000998b11c.51ff231c-7fee-499f-8581-885dae40ab7f",
-        "https://store-images.s-microsoft.com/image/apps.47084.14207820980714950.09843979-7901-425c-a666-45000998b11c.fd4a0b10-9b34-4122-8a56-a1fc4f700dc0"
-      ],
-      "genres": [
-        "Multi-Player Online Battle Arena"
-      ],
-      "platforms": [
-        "PC (Microsoft Windows)",
-        "Xbox Series X|S",
-        "Cloud Gaming"
-      ],
-      "plan_added_date_sources": {
-        "pc": "Microsoft PassMetadataByPassProductId",
-        "ultimate": "Microsoft PassMetadataByPassProductId"
-      },
-      "plan_added_date_precision": {
-        "pc": "day",
-        "ultimate": "day"
-      },
-      "plan_added_date_platforms": {},
-      "game_modes": [],
-      "game_style": [],
-      "essential": false,
-      "pc_game_pass": true,
-      "premium": false,
-      "ultimate": true,
-      "ea_play": false,
-      "ubisoft_classics": false,
-      "new": true,
-      "leaving": true,
-      "product_id": "9NFZHXPSB473",
-      "source_product_ids": [
-        "9NFZHXPSB473"
-      ],
-      "gameplay_url": null,
-      "microsoft_trailers_raw": [],
-      "approximate_size_bytes": 24834441216,
-      "content_rating_value": "TEEN",
-      "content_rating": {
-        "LongName": "TEEN",
-        "Description": "For ages 13 and up",
-        "Age": 13,
-        "LogoUrl": "https://store-images.microsoft.com/image/global.17268.image.4cc004ee-a56d-4f11-ae99-67a89379b743.13d51d69-d3ba-4760-8fdf-f996abafa50a",
-        "RatingSystemUrl": "https://www.esrb.org/ratings-guide/",
-        "RatingSystem": "ESRB",
-        "LocalizedDescriptors": [
-          "Violence",
-          "Mild Blood"
-        ],
-        "LocalizedDisclaimers": [],
-        "LocalizedInteractiveElements": [
-          "In-Game Purchases",
-          "Users Interact"
-        ]
-      },
-      "trailer_url": null,
-      "content_rating_system": "ESRB",
-      "images": [
-        {
-          "kind": "poster",
-          "url": "https://store-images.s-microsoft.com/image/apps.26633.13589912066336146.960b6af0-616b-4327-891e-43879004fc77.2fde4c71-985a-4bc8-abf0-feb15e7535f6",
-          "source": "Microsoft"
-        },
-        {
-          "kind": "tile",
-          "url": "https://store-images.s-microsoft.com/image/apps.46726.13589912066336146.960b6af0-616b-4327-891e-43879004fc77.f58c144e-e5d9-448d-a22b-ed6d8d2788b1",
-          "source": "Microsoft"
-        },
-        {
-          "kind": "hero",
-          "url": "https://store-images.s-microsoft.com/image/apps.21168.13589912066336146.960b6af0-616b-4327-891e-43879004fc77.167be877-9fc9-4eb7-abcc-67321ee8731c",
-          "source": "Microsoft"
-        },
-        {
-          "kind": "titled_hero",
-          "url": "https://store-images.s-microsoft.com/image/apps.48283.13589912066336146.960b6af0-616b-4327-891e-43879004fc77.34f27689-fc50-42ea-aa8e-15bf39bbf04c",
-          "source": "Microsoft"
-        }
-      ],
-      "related_games": [],
-      "image_hero_url": "https://store-images.s-microsoft.com/image/apps.21168.13589912066336146.960b6af0-616b-4327-891e-43879004fc77.167be877-9fc9-4eb7-abcc-67321ee8731c",
-      "content_rating_age": 13,
-      "trailers": [],
-      "microsoft_product_type": "Game",
-      "image_titled_hero_url": "https://store-images.s-microsoft.com/image/apps.48283.13589912066336146.960b6af0-616b-4327-891e-43879004fc77.34f27689-fc50-42ea-aa8e-15bf39bbf04c",
-      "localized_descriptions": {
-        "de": "Kämpfe im Team und arbeite dich durch einen Turm nach oben, in dem gefundene Gegenstände deine Fähigkeiten verändern. Sammle Relikte, kombiniere ihre Kräfte und passe deinen Build an die jeweilige Begegnung an. Es gibt keine starren Klassen: Jeder Durchlauf fordert dich dazu auf, neue Kombinationen auszuprobieren, auf Gegner zu reagieren und mit deinem Team zusammenzuarbeiten. Das schnelle PvP-Spiel befindet sich in der Game Preview und wird während der Weiterentwicklung um Balance-Anpassungen und Modi ergänzt.",
-        "es": "La batalla se libra en equipo mientras asciendes por una torre en la que cada objeto puede cambiar tu forma de jugar. Consigue reliquias, combina sus poderes y adapta tu equipo a cada situación para imponerte a los grupos rivales. Cada partida invita a probar nuevas combinaciones, colaborar con tus compañeros y reaccionar con rapidez. Esta experiencia PvP sigue en fase de vista previa y evoluciona con las aportaciones de su comunidad.",
-        "fr": "Le combat se joue en équipe au fil d’une ascension dans une tour où chaque objet trouvé peut transformer votre façon de jouer. Récupérez des reliques, associez leurs pouvoirs et adaptez votre équipement à la situation pour prendre l’avantage sur les équipes rivales. Chaque partie vous pousse à expérimenter de nouvelles combinaisons, à coopérer et à réagir rapidement. Cette expérience JcJ est encore en aperçu et se construit avec les retours de sa communauté.",
-        "lt": "Kovokis komandose ir kopk vis aukščiau bokštu, kuriame rasti daiktai keičia tavo kovos galimybes. Rink relikvijas, derink jų suteikiamas galias ir kurk situacijai pritaikytą veikėjo komplektaciją. Nėra vienos privalomos klasės, todėl kiekvienas mačas skatina eksperimentuoti, prisitaikyti prie varžovų ir veikti išvien su komanda. Tai greito tempo PvP žaidimas, kurio ankstyvosios prieigos laikotarpiu kūrėjai toliau tobulina balansą ir režimus."
       }
     },
     {
@@ -15550,8 +15330,8 @@
         "Role playing"
       ],
       "platforms": [
-        "Xbox Series X|S",
         "PC (Microsoft Windows)",
+        "Xbox Series X|S",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {
@@ -23543,184 +23323,6 @@
       }
     },
     {
-      "game_modes": [
-        "Single-Player",
-        "Multiplayer",
-        "Co-Op",
-        "Split-Screen"
-      ],
-      "game_style": [
-        "Action",
-        "Fantasy"
-      ],
-      "playtime_category": "Short & Sweet",
-      "playtime_hours": "3-5 Hours",
-      "community_total": 2,
-      "community_status_counts": {
-        "no_interest": 2
-      },
-      "name": "Brews & Bastards",
-      "url": "https://www.xbox.com/en-US/games/store/brews-bastards/9PPR10S4JNLV",
-      "plans": [
-        "pc",
-        "premium",
-        "ultimate"
-      ],
-      "new_plans": [],
-      "leaving_plans": [
-        "pc",
-        "premium",
-        "ultimate"
-      ],
-      "new_plan_order": {},
-      "leaving_plan_order": {
-        "pc": 7,
-        "premium": 7,
-        "ultimate": 7
-      },
-      "plan_added_dates": {
-        "pc": "Jan 6, 2026",
-        "premium": "Jan 6, 2026",
-        "ultimate": "Jan 6, 2026"
-      },
-      "leaving_dates": {
-        "pc": "Jan 1, 2027",
-        "premium": "Jan 1, 2027",
-        "ultimate": "Jan 1, 2027"
-      },
-      "release_date": "September 22nd, 2025",
-      "year": 2025,
-      "description": "Brews & Bastards is a local co-op, twin-stick shooter for 1 to 4 players, overflowing with action-packed combat, magical brews and outlandish bosses. Select from a group of distinct heroes and blast your way through hordes of drunken demons in search of the stolen Brew Stone.",
-      "developer": "Mune Studio Limited",
-      "publisher": "Mune Studio Limited",
-      "cover_url": "https://store-images.s-microsoft.com/image/apps.14613.13750000950618232.f7680de1-e9ce-4bb1-b9b4-0e82f4cb7d56.26399773-5c9d-4d31-8da9-d108685b8918",
-      "screenshot_urls": [
-        "https://store-images.s-microsoft.com/image/apps.37657.14323689942358177.144c1934-2a56-47eb-9968-ede6fa4c4027.a7296404-ce44-4587-a32e-5cfe30a01f9f",
-        "https://store-images.s-microsoft.com/image/apps.45607.14323689942358177.144c1934-2a56-47eb-9968-ede6fa4c4027.e4c7f2c7-e3c0-425b-b46e-bddb058ee604",
-        "https://store-images.s-microsoft.com/image/apps.133.14323689942358177.cbb8dd36-a3e7-44de-9db6-82c19082e855.ea84e80a-8c44-4d0c-aa1a-a5d98ee249ad",
-        "https://store-images.s-microsoft.com/image/apps.31238.14323689942358177.144c1934-2a56-47eb-9968-ede6fa4c4027.c0202d9b-c276-43e8-a22e-ffa469a1011d",
-        "https://store-images.s-microsoft.com/image/apps.51050.14323689942358177.144c1934-2a56-47eb-9968-ede6fa4c4027.ba043ff3-4b7b-4a48-a1b4-9cc78d8ceda1",
-        "https://store-images.s-microsoft.com/image/apps.33368.14323689942358177.144c1934-2a56-47eb-9968-ede6fa4c4027.b9238016-75e9-4e6d-b654-306a39e425d1",
-        "https://store-images.s-microsoft.com/image/apps.7998.14323689942358177.144c1934-2a56-47eb-9968-ede6fa4c4027.9c79f354-3fbc-44fc-89fd-5e9b0689c49f",
-        "https://store-images.s-microsoft.com/image/apps.23926.14323689942358177.144c1934-2a56-47eb-9968-ede6fa4c4027.ebc68d50-3344-4b2d-9f38-77d23e50b55b",
-        "https://store-images.s-microsoft.com/image/apps.48383.14323689942358177.144c1934-2a56-47eb-9968-ede6fa4c4027.09c1c9d5-3d2c-4091-ae87-6be020713a26",
-        "https://store-images.s-microsoft.com/image/apps.56014.14323689942358177.144c1934-2a56-47eb-9968-ede6fa4c4027.f0bddd23-3b84-4fb6-af58-a1eb26e74bd3",
-        "https://store-images.s-microsoft.com/image/apps.36217.14323689942358177.144c1934-2a56-47eb-9968-ede6fa4c4027.d19fe465-c033-46e0-8812-a388c5ea0d7c",
-        "https://store-images.s-microsoft.com/image/apps.53035.14323689942358177.144c1934-2a56-47eb-9968-ede6fa4c4027.f18b6763-76af-439d-a710-c30f99e296e2",
-        "https://store-images.s-microsoft.com/image/apps.62009.14323689942358177.144c1934-2a56-47eb-9968-ede6fa4c4027.2645f3fd-6723-413c-8861-ecca2a91728f"
-      ],
-      "genres": [
-        "Action & adventure",
-        "Platformer"
-      ],
-      "platforms": [
-        "PC (Microsoft Windows)",
-        "Xbox Series X|S",
-        "Cloud Gaming",
-        "Handheld"
-      ],
-      "plan_added_date_sources": {
-        "pc": "Microsoft PassMetadataByPassProductId",
-        "premium": "Microsoft PassMetadataByPassProductId",
-        "ultimate": "Microsoft PassMetadataByPassProductId"
-      },
-      "plan_added_date_precision": {
-        "pc": "day",
-        "premium": "day",
-        "ultimate": "day"
-      },
-      "plan_added_date_platforms": {},
-      "essential": false,
-      "pc_game_pass": true,
-      "premium": true,
-      "ultimate": true,
-      "ea_play": false,
-      "ubisoft_classics": false,
-      "new": false,
-      "leaving": true,
-      "product_id": "9PPR10S4JNLV",
-      "source_product_ids": [
-        "9PPR10S4JNLV"
-      ],
-      "gameplay_url": null,
-      "microsoft_trailers_raw": [
-        {
-          "ClosedCaptionsURL": null,
-          "FormatURL": {
-            "Smooth": null,
-            "Dash": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/9bb03ecc-9456-4757-bb45-cd1c32df5a13-AVS.mpd",
-            "Hls": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/9bb03ecc-9456-4757-bb45-cd1c32df5a13-AVS.m3u8?packagedStreaming=true"
-          },
-          "PreviewImageURL": "https://store-images.s-microsoft.com/image/apps.55180.14323689942358177.144c1934-2a56-47eb-9968-ede6fa4c4027.2b793095-0a3a-4a04-818a-7658f7a11243",
-          "Caption": "Brews & Bastards Launch Trailer"
-        }
-      ],
-      "approximate_size_bytes": 6057648128,
-      "content_rating_value": "TEEN",
-      "content_rating": {
-        "LongName": "TEEN",
-        "Description": "For ages 13 and up",
-        "Age": 13,
-        "LogoUrl": "https://store-images.microsoft.com/image/global.17268.image.4cc004ee-a56d-4f11-ae99-67a89379b743.13d51d69-d3ba-4760-8fdf-f996abafa50a",
-        "RatingSystemUrl": "https://www.esrb.org/ratings-guide/",
-        "RatingSystem": "ESRB",
-        "LocalizedDescriptors": [
-          "Violence",
-          "Blood",
-          "Use of Alcohol",
-          "Language"
-        ],
-        "LocalizedDisclaimers": [],
-        "LocalizedInteractiveElements": []
-      },
-      "trailer_url": null,
-      "content_rating_system": "ESRB",
-      "images": [
-        {
-          "kind": "poster",
-          "url": "https://store-images.s-microsoft.com/image/apps.14613.13750000950618232.f7680de1-e9ce-4bb1-b9b4-0e82f4cb7d56.26399773-5c9d-4d31-8da9-d108685b8918",
-          "source": "Microsoft"
-        },
-        {
-          "kind": "tile",
-          "url": "https://store-images.s-microsoft.com/image/apps.46399.14323689942358177.144c1934-2a56-47eb-9968-ede6fa4c4027.3fe1f34a-830d-4716-9069-b56b234af99e",
-          "source": "Microsoft"
-        },
-        {
-          "kind": "hero",
-          "url": "https://store-images.s-microsoft.com/image/apps.47194.13750000950618232.f7680de1-e9ce-4bb1-b9b4-0e82f4cb7d56.dbc9d068-64da-4cd7-9b8d-9c8148387380",
-          "source": "Microsoft"
-        },
-        {
-          "kind": "titled_hero",
-          "url": "https://store-images.s-microsoft.com/image/apps.19333.13750000950618232.f7680de1-e9ce-4bb1-b9b4-0e82f4cb7d56.6622e486-d900-4e1c-a9b8-2f5148d3b555",
-          "source": "Microsoft"
-        }
-      ],
-      "related_games": [],
-      "image_hero_url": "https://store-images.s-microsoft.com/image/apps.47194.13750000950618232.f7680de1-e9ce-4bb1-b9b4-0e82f4cb7d56.dbc9d068-64da-4cd7-9b8d-9c8148387380",
-      "content_rating_age": 13,
-      "trailers": [
-        {
-          "title": "Brews & Bastards Launch Trailer",
-          "url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/9bb03ecc-9456-4757-bb45-cd1c32df5a13-AVS.m3u8?packagedStreaming=true",
-          "type": "hls",
-          "source": "Microsoft",
-          "dash_url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/9bb03ecc-9456-4757-bb45-cd1c32df5a13-AVS.mpd",
-          "thumbnail_url": "https://store-images.s-microsoft.com/image/apps.55180.14323689942358177.144c1934-2a56-47eb-9968-ede6fa4c4027.2b793095-0a3a-4a04-818a-7658f7a11243"
-        }
-      ],
-      "microsoft_product_type": "Game",
-      "image_titled_hero_url": "https://store-images.s-microsoft.com/image/apps.19333.13750000950618232.f7680de1-e9ce-4bb1-b9b4-0e82f4cb7d56.6622e486-d900-4e1c-a9b8-2f5148d3b555",
-      "localized_descriptions": {
-        "de": "Stürze dich allein oder mit bis zu drei Freunden in einen chaotischen Dungeon voller Monster, magischer Getränke und schräger Herausforderungen. Wähle deinen Charakter, sammle Ausrüstung und kombiniere Fähigkeiten, um immer gefährlichere Gegner zu bezwingen. Der kooperative Roguelite-Ansatz sorgt dafür, dass jeder Durchlauf anders verlaufen kann.",
-        "en": "Brews & Bastards is a chaotic co-op dungeon crawler for 1-4 players, overflowing with action-packed combat, magical brews and outlandish tavern games. Select from a group of distinct heroes and blast your way through hordes of drunken demons in search of the stolen Brew Stone.",
-        "es": "Desciende a las profundidades de la taberna Muneshine para recuperar la Brew Stone en Brews & Bastards, un dungeon crawler de acción twin-stick con humor disparatado. Elige entre cuatro héroes borrachines, cada uno con su propio estilo de combate, y ábrete paso por sótanos corruptos, destilerías y mazmorras llenas de trampas y enemigos grotescos. Cada incursión genera combinaciones distintas de adversarios, objetos y tiendas, así que tendrás que adaptar tu estrategia sobre la marcha. Las bebidas mágicas y los artefactos otorgan poderes y bonificaciones que cambian el comportamiento de tu personaje, y puedes mejorarlos para crear configuraciones más potentes. Juega en solitario o en cooperativo local para entre dos y cuatro personas. Una mezcla de acción arcade, progresión roguelite y combate caótico para jugar con amigos.",
-        "fr": "Plongez dans un jeu d’action roguelike déjanté où des héros improbables affrontent des hordes de créatures. Choisissez votre personnage, utilisez des attaques originales et progressez dans des niveaux remplis de dangers. Le ton humoristique et les combats rapides donnent à chaque partie une énergie particulière.",
-        "lt": "Brews Bastards yra visiškai chaotiškas kooperacinis požemių naršymo žaidimas, skirtas 1-4 žaidėjams, tiesiog perpildytas veiksmo, stebuklingų viralų ir beprotiškų smuklės žaidimų. Pasirinkite savo herojų iš unikalios, spalvingos kompanijos ir jėga skinkitės kelią per girtų demonų minias, ieškodami paslaptingai dingusio legendinio Viralo Akmens."
-      }
-    },
-    {
       "name": "Broken Age",
       "url": "https://www.xbox.com/en-US/games/store/broken-age/BRT1K9FV4LRR",
       "plans": [
@@ -24816,9 +24418,9 @@
         "Shooter"
       ],
       "platforms": [
-        "PC (Microsoft Windows)",
         "Xbox One",
         "Xbox Series X|S",
+        "PC (Microsoft Windows)",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {
@@ -26515,8 +26117,8 @@
         "Shooter"
       ],
       "platforms": [
-        "PC (Microsoft Windows)",
         "Xbox Series X|S",
+        "PC (Microsoft Windows)",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {
@@ -38178,29 +37780,83 @@
       "image_titled_hero_url": null
     },
     {
-      "new_plans": [],
+      "approximate_size_bytes": 32571682816,
+      "ubisoft_classics": false,
+      "leaving_dates": {},
+      "leaving_plan_order": {},
+      "trailer_url": null,
       "source_product_ids": [
         "C5F2XDQPPJKZ"
       ],
-      "leaving_plan_order": {},
-      "new": false,
-      "content_rating_age": 17,
-      "trailer_url": null,
-      "leaving_plans": [],
-      "description": "From the award-winning developers at Arkane® Studios comes Dishonored®: Death of the Outsider, the first standalone adventure in the critically-acclaimed Dishonored® series. Be a badass supernatural assassin and take on the role of notorious Billie Lurk as she reunites with her mentor Daud in order to pull off the greatest assassination ever conceived.",
-      "ubisoft_classics": false,
-      "content_rating_system": "ESRB",
-      "release_date": "September 15th, 2017",
-      "content_rating_value": "MATURE 17+",
       "new_plan_order": {},
-      "premium": true,
-      "microsoft_product_type": "Game",
+      "image_hero_url": "https://store-images.s-microsoft.com/image/apps.32468.67180938922431908.a2c2d9ea-42a1-4ddc-bf74-8b91562769cf.3188aa6f-4a83-4577-8fcd-7dc2e6fbdc58",
       "plan_added_date_sources": {
         "premium": "Microsoft PassMetadataByPassProductId",
         "ultimate": "Microsoft PassMetadataByPassProductId"
       },
+      "premium": true,
+      "image_titled_hero_url": "https://store-images.s-microsoft.com/image/apps.57741.67180938922431908.a2c2d9ea-42a1-4ddc-bf74-8b91562769cf.d658d08e-6610-4028-9771-34404bb998ff",
+      "description": "From the award-winning developers at Arkane® Studios comes Dishonored®: Death of the Outsider, the first standalone adventure in the critically-acclaimed Dishonored® series. Be a badass supernatural assassin and take on the role of notorious Billie Lurk as she reunites with her mentor Daud in order to pull off the greatest assassination ever conceived.",
+      "microsoft_product_type": "Game",
+      "name": "Dishonored®: Death of the Outsider™",
+      "leaving_plans": [],
+      "new_plans": [],
+      "content_rating_age": 17,
+      "trailers": [],
+      "platforms": [
+        "Xbox One",
+        "Xbox Series X|S",
+        "Cloud Gaming"
+      ],
+      "ea_play": false,
+      "genres": [
+        "Action & adventure"
+      ],
+      "content_rating": {
+        "LongName": "MATURE 17+",
+        "Description": "For ages 17 and up",
+        "Age": 17,
+        "LogoUrl": "https://store-images.microsoft.com/image/global.53975.image.32437939-2f27-4e79-8431-5f5866f32908.3dc74b18-4153-423c-b367-bdcfd34ac658",
+        "RatingSystemUrl": "https://www.esrb.org/ratings-guide/",
+        "RatingSystem": "ESRB",
+        "LocalizedDescriptors": [
+          "Blood and Gore",
+          "Strong Language",
+          "Intense Violence"
+        ],
+        "LocalizedDisclaimers": [],
+        "LocalizedInteractiveElements": []
+      },
+      "plan_added_date_precision": {
+        "premium": "day",
+        "ultimate": "day"
+      },
+      "ultimate": true,
+      "product_id": "C5F2XDQPPJKZ",
       "url": "https://www.xbox.com/en-US/games/store/dishonored-death-of-the-outsider/C5F2XDQPPJKZ",
+      "release_date": "September 15th, 2017",
+      "developer": "Arkane Studios",
+      "content_rating_system": "ESRB",
+      "essential": false,
+      "screenshot_urls": [
+        "https://store-images.s-microsoft.com/image/apps.33747.67180938922431908.a2c2d9ea-42a1-4ddc-bf74-8b91562769cf.3cb2b222-b03b-4cf3-97cd-85ed190e6fd0",
+        "https://store-images.s-microsoft.com/image/apps.62162.67180938922431908.a2c2d9ea-42a1-4ddc-bf74-8b91562769cf.66ee28a8-48d8-4204-a054-be65329ac433",
+        "https://store-images.s-microsoft.com/image/apps.53237.67180938922431908.a2c2d9ea-42a1-4ddc-bf74-8b91562769cf.c7f8c1c9-89d6-4e28-8c8f-94bf90fda26b",
+        "https://store-images.s-microsoft.com/image/apps.1733.67180938922431908.a2c2d9ea-42a1-4ddc-bf74-8b91562769cf.a1d54ec7-0997-4916-87c4-2a44efce1c89",
+        "https://store-images.s-microsoft.com/image/apps.44865.67180938922431908.a2c2d9ea-42a1-4ddc-bf74-8b91562769cf.884f76eb-76b3-4728-91ac-d1b480cadf2e",
+        "https://store-images.s-microsoft.com/image/apps.24574.67180938922431908.a2c2d9ea-42a1-4ddc-bf74-8b91562769cf.acbde681-8dfa-4337-bf0d-23bd2ba2d25e",
+        "https://store-images.s-microsoft.com/image/apps.2003.67180938922431908.a2c2d9ea-42a1-4ddc-bf74-8b91562769cf.1a3f4247-b90a-4025-9399-29d5e69eee10"
+      ],
+      "pc_game_pass": false,
+      "plan_added_dates": {
+        "premium": "Aug 12, 2024",
+        "ultimate": "Jun 13, 2021"
+      },
+      "microsoft_trailers_raw": [],
+      "leaving": false,
+      "gameplay_url": null,
       "related_games": [],
+      "content_rating_value": "MATURE 17+",
       "images": [
         {
           "kind": "poster",
@@ -38223,53 +37879,72 @@
           "source": "Microsoft"
         }
       ],
-      "genres": [
-        "Action & adventure"
-      ],
+      "new": false,
       "cover_url": "https://store-images.s-microsoft.com/image/apps.44722.67180938922431908.a2c2d9ea-42a1-4ddc-bf74-8b91562769cf.b7901469-1496-48f1-8128-e353a812e51a",
-      "image_hero_url": "https://store-images.s-microsoft.com/image/apps.32468.67180938922431908.a2c2d9ea-42a1-4ddc-bf74-8b91562769cf.3188aa6f-4a83-4577-8fcd-7dc2e6fbdc58",
-      "trailers": [],
-      "leaving_dates": {},
-      "product_id": "C5F2XDQPPJKZ",
-      "leaving": false,
-      "essential": false,
-      "developer": "Arkane Studios",
-      "image_titled_hero_url": "https://store-images.s-microsoft.com/image/apps.57741.67180938922431908.a2c2d9ea-42a1-4ddc-bf74-8b91562769cf.d658d08e-6610-4028-9771-34404bb998ff",
-      "platforms": [
-        "Xbox One",
-        "Xbox Series X|S",
-        "Cloud Gaming"
-      ],
-      "name": "Dishonored®: Death of the Outsider™",
-      "microsoft_trailers_raw": [],
-      "screenshot_urls": [
-        "https://store-images.s-microsoft.com/image/apps.33747.67180938922431908.a2c2d9ea-42a1-4ddc-bf74-8b91562769cf.3cb2b222-b03b-4cf3-97cd-85ed190e6fd0",
-        "https://store-images.s-microsoft.com/image/apps.62162.67180938922431908.a2c2d9ea-42a1-4ddc-bf74-8b91562769cf.66ee28a8-48d8-4204-a054-be65329ac433",
-        "https://store-images.s-microsoft.com/image/apps.53237.67180938922431908.a2c2d9ea-42a1-4ddc-bf74-8b91562769cf.c7f8c1c9-89d6-4e28-8c8f-94bf90fda26b",
-        "https://store-images.s-microsoft.com/image/apps.1733.67180938922431908.a2c2d9ea-42a1-4ddc-bf74-8b91562769cf.a1d54ec7-0997-4916-87c4-2a44efce1c89",
-        "https://store-images.s-microsoft.com/image/apps.44865.67180938922431908.a2c2d9ea-42a1-4ddc-bf74-8b91562769cf.884f76eb-76b3-4728-91ac-d1b480cadf2e",
-        "https://store-images.s-microsoft.com/image/apps.24574.67180938922431908.a2c2d9ea-42a1-4ddc-bf74-8b91562769cf.acbde681-8dfa-4337-bf0d-23bd2ba2d25e",
-        "https://store-images.s-microsoft.com/image/apps.2003.67180938922431908.a2c2d9ea-42a1-4ddc-bf74-8b91562769cf.1a3f4247-b90a-4025-9399-29d5e69eee10"
-      ],
-      "year": 2017,
-      "plan_added_date_platforms": {},
-      "ea_play": false,
       "plans": [
         "premium",
         "ultimate"
       ],
-      "pc_game_pass": false,
-      "ultimate": true,
-      "plan_added_date_precision": {
-        "premium": "day",
-        "ultimate": "day"
-      },
-      "plan_added_dates": {
-        "premium": "Aug 12, 2024",
-        "ultimate": "Jun 13, 2021"
-      },
+      "plan_added_date_platforms": {},
+      "year": 2017,
       "publisher": "Bethesda Softworks",
-      "gameplay_url": null,
+      "main_plus_extras_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours": 11.5,
+      "completionist_hours": 18,
+      "main_story_hours_type": "main_story",
+      "main_story_hours": 6.5,
+      "completionist_hours_type": "community_average",
+      "localized_descriptions": {
+        "de": "In Dishonored: Death of the Outsider schlüpfst du in die Rolle der Auftragskillerin Billie Lurk und begibst dich auf eine gefährliche Mission: den Outsider aufzuspüren und zu Fall zu bringen. Mit besonderen Fähigkeiten, ungewöhnlichen Werkzeugen und viel Bewegungsfreiheit planst du deine Einsätze selbst. Beobachte Patrouillen, entdecke alternative Zugänge und entscheide, ob du unbemerkt bleibst oder deine Gegner direkt konfrontierst. Das eigenständige Abenteuer erweitert das Dishonored-Universum um eine düstere Geschichte über Macht und Konsequenzen.",
+        "en": "Dishonored: Death of the Outsider is a stand-alone expansion pack and a sequel to Dishonored 2. The game features all the series' hallmarks, including brutal combat systems, unique level design and immersive story-telling that responds to your every choice. With compelling characters and exhilarating action, Death of the Outsider is the p...",
+        "es": "Conviértete en una asesina experta y busca al misterioso Forastero en Dishonored: Death of the Outsider, una aventura independiente ambientada en el universo de Dishonored. Billie Lurk se reúne con su antiguo mentor Daud para llevar a cabo una misión que la conduce a los rincones más oscuros de Karnaca y a los secretos del Vacío. Utiliza habilidades sobrenaturales, herramientas de infiltración y disfraces para entrar en bancos, clubes y lugares protegidos. El diseño de niveles permite elegir rutas, observar patrones de guardias y resolver objetivos mediante fuerza o sigilo. La historia explora el origen de una figura central de la saga y ofrece una nueva perspectiva sobre sus poderes y su influencia. Una experiencia compacta para quienes disfrutan de la acción sigilosa y los mundos de Arkane.",
+        "fr": "Retrouvez Billie Lurk dans une mission visant à éliminer l’Outsider, figure mystérieuse au cœur de l’univers Dishonored. Infiltrez des lieux dangereux, utilisez des pouvoirs spécifiques et choisissez comment accomplir vos objectifs. Cette aventure indépendante propose une conclusion aux intrigues surnaturelles de la série.",
+        "lt": "Dishonored Death of the Outsider yra visiškai savarankiškas žaidimo papildymas ir kartu Dishonored 2 tęsinys. Šiame žaidime rasite visus serijos skiriamuosius bruožus - nuo žiaurios ir dinamiškos kovos sistemos, unikalaus lygių dizaino iki įtraukiančios, gilios istorijos, kuri tiesiogiai reaguoja į kiekvieną jūsų priimtą sprendimą."
+      }
+    },
+    {
+      "approximate_size_bytes": null,
+      "ubisoft_classics": false,
+      "leaving_dates": {},
+      "leaving_plan_order": {},
+      "trailer_url": null,
+      "source_product_ids": [
+        "9MVF0PGV94F7"
+      ],
+      "new_plan_order": {},
+      "image_hero_url": "https://store-images.s-microsoft.com/image/apps.32468.67180938922431908.a2c2d9ea-42a1-4ddc-bf74-8b91562769cf.3188aa6f-4a83-4577-8fcd-7dc2e6fbdc58",
+      "plan_added_date_sources": {
+        "pc": "Microsoft PassMetadataByPassProductId",
+        "premium": "Microsoft PassMetadataByPassProductId",
+        "ultimate": "Microsoft PassMetadataByPassProductId"
+      },
+      "premium": true,
+      "image_titled_hero_url": null,
+      "description": "From the award-winning developers at Arkane® Studios comes Dishonored®: Death of the Outsider, the first standalone adventure in the critically-acclaimed Dishonored® series. Be a badass supernatural assassin and take on the role of notorious Billie Lurk as she reunites with her mentor Daud in order to pull off the greatest assassination ever conceived.",
+      "microsoft_product_type": "Game",
+      "name": "Dishonored®: Death of the Outsider™ (PC)",
+      "leaving_plans": [],
+      "new_plans": [],
+      "content_rating_age": 17,
+      "trailers": [
+        {
+          "title": "Dishonored: Death of the Outsider",
+          "url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/2f36d6cd-be2d-482c-bfab-2bf597de7208-AVS.m3u8?packagedStreaming=true",
+          "type": "hls",
+          "source": "Microsoft",
+          "dash_url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/2f36d6cd-be2d-482c-bfab-2bf597de7208-AVS.mpd",
+          "thumbnail_url": "https://store-images.s-microsoft.com/image/apps.32468.13794616599414674.e1ba7b61-a45a-4f41-9984-0e10f7dedce5.0b5b4bbd-1a6b-4086-8012-5b10f1ae9c5b"
+        }
+      ],
+      "platforms": [
+        "PC (Microsoft Windows)",
+        "Handheld"
+      ],
+      "ea_play": false,
+      "genres": [
+        "Action & adventure"
+      ],
       "content_rating": {
         "LongName": "MATURE 17+",
         "Description": "For ages 17 and up",
@@ -38285,47 +37960,49 @@
         "LocalizedDisclaimers": [],
         "LocalizedInteractiveElements": []
       },
-      "approximate_size_bytes": 32571682816,
-      "main_story_hours": 6.5,
-      "completionist_hours_type": "community_average",
-      "main_story_hours_estimate_type": "hltb_main_story_average",
-      "main_plus_extras_hours": 11.5,
-      "main_plus_extras_hours_type": "community_average",
-      "main_story_hours_type": "main_story",
-      "completionist_hours": 18,
-      "localized_descriptions": {
-        "de": "In Dishonored: Death of the Outsider schlüpfst du in die Rolle der Auftragskillerin Billie Lurk und begibst dich auf eine gefährliche Mission: den Outsider aufzuspüren und zu Fall zu bringen. Mit besonderen Fähigkeiten, ungewöhnlichen Werkzeugen und viel Bewegungsfreiheit planst du deine Einsätze selbst. Beobachte Patrouillen, entdecke alternative Zugänge und entscheide, ob du unbemerkt bleibst oder deine Gegner direkt konfrontierst. Das eigenständige Abenteuer erweitert das Dishonored-Universum um eine düstere Geschichte über Macht und Konsequenzen.",
-        "en": "Dishonored: Death of the Outsider is a stand-alone expansion pack and a sequel to Dishonored 2. The game features all the series' hallmarks, including brutal combat systems, unique level design and immersive story-telling that responds to your every choice. With compelling characters and exhilarating action, Death of the Outsider is the p...",
-        "es": "Conviértete en una asesina experta y busca al misterioso Forastero en Dishonored: Death of the Outsider, una aventura independiente ambientada en el universo de Dishonored. Billie Lurk se reúne con su antiguo mentor Daud para llevar a cabo una misión que la conduce a los rincones más oscuros de Karnaca y a los secretos del Vacío. Utiliza habilidades sobrenaturales, herramientas de infiltración y disfraces para entrar en bancos, clubes y lugares protegidos. El diseño de niveles permite elegir rutas, observar patrones de guardias y resolver objetivos mediante fuerza o sigilo. La historia explora el origen de una figura central de la saga y ofrece una nueva perspectiva sobre sus poderes y su influencia. Una experiencia compacta para quienes disfrutan de la acción sigilosa y los mundos de Arkane.",
-        "fr": "Retrouvez Billie Lurk dans une mission visant à éliminer l’Outsider, figure mystérieuse au cœur de l’univers Dishonored. Infiltrez des lieux dangereux, utilisez des pouvoirs spécifiques et choisissez comment accomplir vos objectifs. Cette aventure indépendante propose une conclusion aux intrigues surnaturelles de la série.",
-        "lt": "Dishonored Death of the Outsider yra visiškai savarankiškas žaidimo papildymas ir kartu Dishonored 2 tęsinys. Šiame žaidime rasite visus serijos skiriamuosius bruožus - nuo žiaurios ir dinamiškos kovos sistemos, unikalaus lygių dizaino iki įtraukiančios, gilios istorijos, kuri tiesiogiai reaguoja į kiekvieną jūsų priimtą sprendimą."
-      }
-    },
-    {
-      "new_plans": [],
-      "source_product_ids": [
-        "9MVF0PGV94F7"
-      ],
-      "leaving_plan_order": {},
-      "new": false,
-      "content_rating_age": 17,
-      "trailer_url": null,
-      "leaving_plans": [],
-      "description": "From the award-winning developers at Arkane® Studios comes Dishonored®: Death of the Outsider, the first standalone adventure in the critically-acclaimed Dishonored® series. Be a badass supernatural assassin and take on the role of notorious Billie Lurk as she reunites with her mentor Daud in order to pull off the greatest assassination ever conceived.",
-      "ubisoft_classics": false,
-      "content_rating_system": "ESRB",
-      "release_date": "June 13th, 2021",
-      "content_rating_value": "MATURE 17+",
-      "new_plan_order": {},
-      "premium": true,
-      "microsoft_product_type": "Game",
-      "plan_added_date_sources": {
-        "pc": "Microsoft PassMetadataByPassProductId",
-        "premium": "Microsoft PassMetadataByPassProductId",
-        "ultimate": "Microsoft PassMetadataByPassProductId"
+      "plan_added_date_precision": {
+        "pc": "day",
+        "premium": "day",
+        "ultimate": "day"
       },
+      "ultimate": true,
+      "product_id": "9MVF0PGV94F7",
       "url": "https://www.xbox.com/en-US/games/store/dishonored-death-of-the-outsider-pc/9MVF0PGV94F7",
+      "release_date": "June 13th, 2021",
+      "developer": "Arkane Studios",
+      "content_rating_system": "ESRB",
+      "essential": false,
+      "screenshot_urls": [
+        "https://store-images.s-microsoft.com/image/apps.31355.13794616599414674.e1ba7b61-a45a-4f41-9984-0e10f7dedce5.19e9bfca-9e60-470b-b7c3-fb382837c6dd",
+        "https://store-images.s-microsoft.com/image/apps.20584.13794616599414674.e1ba7b61-a45a-4f41-9984-0e10f7dedce5.fd9f7465-9854-40bc-b3e8-ef617952b7f3",
+        "https://store-images.s-microsoft.com/image/apps.20170.13794616599414674.e1ba7b61-a45a-4f41-9984-0e10f7dedce5.7f4b75d5-34ba-4dc5-8556-7b183cc0f555",
+        "https://store-images.s-microsoft.com/image/apps.22140.13794616599414674.e1ba7b61-a45a-4f41-9984-0e10f7dedce5.cb980e03-f783-453d-8f19-cdd42f6434b0",
+        "https://store-images.s-microsoft.com/image/apps.56716.13794616599414674.e1ba7b61-a45a-4f41-9984-0e10f7dedce5.e215791a-a137-4b8f-9031-d8796385aabf",
+        "https://store-images.s-microsoft.com/image/apps.27682.13794616599414674.e1ba7b61-a45a-4f41-9984-0e10f7dedce5.a55de029-0f77-463b-9025-c559f3c14795",
+        "https://store-images.s-microsoft.com/image/apps.36722.13794616599414674.e1ba7b61-a45a-4f41-9984-0e10f7dedce5.bc368571-3cae-44ad-93bf-78830a1a98e8"
+      ],
+      "pc_game_pass": true,
+      "plan_added_dates": {
+        "pc": "Jun 13, 2021",
+        "premium": "Oct 1, 2025",
+        "ultimate": "Jun 13, 2021"
+      },
+      "microsoft_trailers_raw": [
+        {
+          "ClosedCaptionsURL": null,
+          "FormatURL": {
+            "Smooth": null,
+            "Dash": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/2f36d6cd-be2d-482c-bfab-2bf597de7208-AVS.mpd",
+            "Hls": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/2f36d6cd-be2d-482c-bfab-2bf597de7208-AVS.m3u8?packagedStreaming=true"
+          },
+          "PreviewImageURL": "https://store-images.s-microsoft.com/image/apps.32468.13794616599414674.e1ba7b61-a45a-4f41-9984-0e10f7dedce5.0b5b4bbd-1a6b-4086-8012-5b10f1ae9c5b",
+          "Caption": "Dishonored: Death of the Outsider"
+        }
+      ],
+      "leaving": false,
+      "gameplay_url": null,
       "related_games": [],
+      "content_rating_value": "MATURE 17+",
       "images": [
         {
           "kind": "poster",
@@ -38343,91 +38020,16 @@
           "source": "Microsoft"
         }
       ],
-      "genres": [
-        "Action & adventure"
-      ],
+      "new": false,
       "cover_url": "https://store-images.s-microsoft.com/image/apps.44722.67180938922431908.a2c2d9ea-42a1-4ddc-bf74-8b91562769cf.b7901469-1496-48f1-8128-e353a812e51a",
-      "image_hero_url": "https://store-images.s-microsoft.com/image/apps.32468.67180938922431908.a2c2d9ea-42a1-4ddc-bf74-8b91562769cf.3188aa6f-4a83-4577-8fcd-7dc2e6fbdc58",
-      "trailers": [
-        {
-          "title": "Dishonored: Death of the Outsider",
-          "url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/2f36d6cd-be2d-482c-bfab-2bf597de7208-AVS.m3u8?packagedStreaming=true",
-          "type": "hls",
-          "source": "Microsoft",
-          "dash_url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/2f36d6cd-be2d-482c-bfab-2bf597de7208-AVS.mpd",
-          "thumbnail_url": "https://store-images.s-microsoft.com/image/apps.32468.13794616599414674.e1ba7b61-a45a-4f41-9984-0e10f7dedce5.0b5b4bbd-1a6b-4086-8012-5b10f1ae9c5b"
-        }
-      ],
-      "leaving_dates": {},
-      "product_id": "9MVF0PGV94F7",
-      "leaving": false,
-      "essential": false,
-      "developer": "Arkane Studios",
-      "image_titled_hero_url": null,
-      "platforms": [
-        "PC (Microsoft Windows)",
-        "Handheld"
-      ],
-      "name": "Dishonored®: Death of the Outsider™ (PC)",
-      "microsoft_trailers_raw": [
-        {
-          "ClosedCaptionsURL": null,
-          "FormatURL": {
-            "Smooth": null,
-            "Dash": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/2f36d6cd-be2d-482c-bfab-2bf597de7208-AVS.mpd",
-            "Hls": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/2f36d6cd-be2d-482c-bfab-2bf597de7208-AVS.m3u8?packagedStreaming=true"
-          },
-          "PreviewImageURL": "https://store-images.s-microsoft.com/image/apps.32468.13794616599414674.e1ba7b61-a45a-4f41-9984-0e10f7dedce5.0b5b4bbd-1a6b-4086-8012-5b10f1ae9c5b",
-          "Caption": "Dishonored: Death of the Outsider"
-        }
-      ],
-      "screenshot_urls": [
-        "https://store-images.s-microsoft.com/image/apps.31355.13794616599414674.e1ba7b61-a45a-4f41-9984-0e10f7dedce5.19e9bfca-9e60-470b-b7c3-fb382837c6dd",
-        "https://store-images.s-microsoft.com/image/apps.20584.13794616599414674.e1ba7b61-a45a-4f41-9984-0e10f7dedce5.fd9f7465-9854-40bc-b3e8-ef617952b7f3",
-        "https://store-images.s-microsoft.com/image/apps.20170.13794616599414674.e1ba7b61-a45a-4f41-9984-0e10f7dedce5.7f4b75d5-34ba-4dc5-8556-7b183cc0f555",
-        "https://store-images.s-microsoft.com/image/apps.22140.13794616599414674.e1ba7b61-a45a-4f41-9984-0e10f7dedce5.cb980e03-f783-453d-8f19-cdd42f6434b0",
-        "https://store-images.s-microsoft.com/image/apps.56716.13794616599414674.e1ba7b61-a45a-4f41-9984-0e10f7dedce5.e215791a-a137-4b8f-9031-d8796385aabf",
-        "https://store-images.s-microsoft.com/image/apps.27682.13794616599414674.e1ba7b61-a45a-4f41-9984-0e10f7dedce5.a55de029-0f77-463b-9025-c559f3c14795",
-        "https://store-images.s-microsoft.com/image/apps.36722.13794616599414674.e1ba7b61-a45a-4f41-9984-0e10f7dedce5.bc368571-3cae-44ad-93bf-78830a1a98e8"
-      ],
-      "year": 2021,
-      "plan_added_date_platforms": {},
-      "ea_play": false,
       "plans": [
         "pc",
         "premium",
         "ultimate"
       ],
-      "pc_game_pass": true,
-      "ultimate": true,
-      "plan_added_date_precision": {
-        "pc": "day",
-        "premium": "day",
-        "ultimate": "day"
-      },
-      "plan_added_dates": {
-        "pc": "Jun 13, 2021",
-        "premium": "Oct 1, 2025",
-        "ultimate": "Jun 13, 2021"
-      },
-      "publisher": "Bethesda Softworks",
-      "gameplay_url": null,
-      "content_rating": {
-        "LongName": "MATURE 17+",
-        "Description": "For ages 17 and up",
-        "Age": 17,
-        "LogoUrl": "https://store-images.microsoft.com/image/global.53975.image.32437939-2f27-4e79-8431-5f5866f32908.3dc74b18-4153-423c-b367-bdcfd34ac658",
-        "RatingSystemUrl": "https://www.esrb.org/ratings-guide/",
-        "RatingSystem": "ESRB",
-        "LocalizedDescriptors": [
-          "Blood and Gore",
-          "Strong Language",
-          "Intense Violence"
-        ],
-        "LocalizedDisclaimers": [],
-        "LocalizedInteractiveElements": []
-      },
-      "approximate_size_bytes": null
+      "plan_added_date_platforms": {},
+      "year": 2021,
+      "publisher": "Bethesda Softworks"
     },
     {
       "name": "Disney Dreamlight Valley",
@@ -40431,65 +40033,37 @@
       "playtime_source_label": "Original archived local metadata / HowLongToBeat-tagged estimate"
     },
     {
-      "new_plans": [
-        "essential",
-        "premium",
-        "ultimate"
-      ],
+      "approximate_size_bytes": 96825860096,
+      "ubisoft_classics": false,
+      "leaving_dates": {},
+      "leaving_plan_order": {},
+      "trailer_url": null,
       "source_product_ids": [
         "9P66MC9GR6F0"
       ],
-      "leaving_plan_order": {},
-      "new": true,
-      "content_rating_age": 17,
-      "trailer_url": null,
-      "leaving_plans": [],
-      "description": "The Ancient Gods – Part One is the first campaign expansion for the critically acclaimed DOOM Eternal. Your war is not over… slaying the Khan Maykr left an imbalance of power that threatens all of creation. The legions of Hell have razed the heavens, threatening to expand their control across dimensions.",
-      "ubisoft_classics": false,
-      "content_rating_system": "ESRB",
-      "release_date": "October 20th, 2020",
-      "content_rating_value": "MATURE 17+",
       "new_plan_order": {
         "essential": 1,
         "premium": 16,
         "ultimate": 14
       },
-      "premium": true,
-      "microsoft_product_type": "Game",
+      "image_hero_url": "https://store-images.s-microsoft.com/image/apps.18642.14450105286512512.cab7ef72-07af-4401-aca5-e8636b61cce0.b3f4b247-a1e6-41c6-a339-db0c07c4fe15",
       "plan_added_date_sources": {
         "essential": "Microsoft PassMetadataByPassProductId",
         "premium": "Microsoft PassMetadataByPassProductId",
         "ultimate": "Microsoft PassMetadataByPassProductId"
       },
-      "url": "https://www.xbox.com/en-US/games/store/doom-eternal-the-ancient-gods-part-one/9P66MC9GR6F0",
-      "related_games": [],
-      "images": [
-        {
-          "kind": "poster",
-          "url": "https://store-images.s-microsoft.com/image/apps.50300.14450105286512512.cab7ef72-07af-4401-aca5-e8636b61cce0.6ab14504-e8a8-4e08-8d06-4d3acd6adbcf",
-          "source": "Microsoft"
-        },
-        {
-          "kind": "tile",
-          "url": "https://store-images.s-microsoft.com/image/apps.56964.14450105286512512.cab7ef72-07af-4401-aca5-e8636b61cce0.d060b799-2ad7-4825-a6df-c64cfd02783a",
-          "source": "Microsoft"
-        },
-        {
-          "kind": "hero",
-          "url": "https://store-images.s-microsoft.com/image/apps.18642.14450105286512512.cab7ef72-07af-4401-aca5-e8636b61cce0.b3f4b247-a1e6-41c6-a339-db0c07c4fe15",
-          "source": "Microsoft"
-        },
-        {
-          "kind": "titled_hero",
-          "url": "https://store-images.s-microsoft.com/image/apps.37840.14450105286512512.cab7ef72-07af-4401-aca5-e8636b61cce0.d3c0b949-c398-481f-a136-583da9007104",
-          "source": "Microsoft"
-        }
+      "premium": true,
+      "image_titled_hero_url": "https://store-images.s-microsoft.com/image/apps.37840.14450105286512512.cab7ef72-07af-4401-aca5-e8636b61cce0.d3c0b949-c398-481f-a136-583da9007104",
+      "description": "The Ancient Gods – Part One is the first campaign expansion for the critically acclaimed DOOM Eternal. Your war is not over… slaying the Khan Maykr left an imbalance of power that threatens all of creation. The legions of Hell have razed the heavens, threatening to expand their control across dimensions.",
+      "microsoft_product_type": "Game",
+      "name": "DOOM Eternal: The Ancient Gods - Part One",
+      "leaving_plans": [],
+      "new_plans": [
+        "essential",
+        "premium",
+        "ultimate"
       ],
-      "genres": [
-        "Shooter"
-      ],
-      "cover_url": "https://store-images.s-microsoft.com/image/apps.50300.14450105286512512.cab7ef72-07af-4401-aca5-e8636b61cce0.6ab14504-e8a8-4e08-8d06-4d3acd6adbcf",
-      "image_hero_url": "https://store-images.s-microsoft.com/image/apps.18642.14450105286512512.cab7ef72-07af-4401-aca5-e8636b61cce0.b3f4b247-a1e6-41c6-a339-db0c07c4fe15",
+      "content_rating_age": 17,
       "trailers": [
         {
           "title": "The Ancient Gods, Part One Official Teaser Trailer",
@@ -40508,18 +40082,53 @@
           "thumbnail_url": "https://store-images.s-microsoft.com/image/apps.59680.14625597407380481.57e4ba84-a23d-4752-bb9e-62246ec5a25a.00c9002c-f0e6-4ed6-97aa-a15c0ad39752"
         }
       ],
-      "leaving_dates": {},
-      "product_id": "9P66MC9GR6F0",
-      "leaving": false,
-      "essential": true,
-      "developer": "id Software",
-      "image_titled_hero_url": "https://store-images.s-microsoft.com/image/apps.37840.14450105286512512.cab7ef72-07af-4401-aca5-e8636b61cce0.d3c0b949-c398-481f-a136-583da9007104",
       "platforms": [
         "Xbox One",
         "Xbox Series X|S",
         "Cloud Gaming"
       ],
-      "name": "DOOM Eternal: The Ancient Gods - Part One",
+      "ea_play": false,
+      "genres": [
+        "Shooter"
+      ],
+      "content_rating": {
+        "LongName": "MATURE 17+",
+        "Description": "For ages 17 and up",
+        "Age": 17,
+        "LogoUrl": "https://store-images.microsoft.com/image/global.53975.image.32437939-2f27-4e79-8431-5f5866f32908.3dc74b18-4153-423c-b367-bdcfd34ac658",
+        "RatingSystemUrl": "https://www.esrb.org/ratings-guide/",
+        "RatingSystem": "ESRB",
+        "LocalizedDescriptors": [
+          "Blood and Gore",
+          "Intense Violence"
+        ],
+        "LocalizedDisclaimers": [],
+        "LocalizedInteractiveElements": [
+          "Users Interact"
+        ]
+      },
+      "plan_added_date_precision": {
+        "essential": "day",
+        "premium": "day",
+        "ultimate": "day"
+      },
+      "ultimate": true,
+      "product_id": "9P66MC9GR6F0",
+      "url": "https://www.xbox.com/en-US/games/store/doom-eternal-the-ancient-gods-part-one/9P66MC9GR6F0",
+      "release_date": "October 20th, 2020",
+      "developer": "id Software",
+      "content_rating_system": "ESRB",
+      "essential": true,
+      "screenshot_urls": [
+        "https://store-images.s-microsoft.com/image/apps.36116.14266010477230945.41706b70-0581-4267-877a-18445daa3983.b99cd9cf-a8f5-4abb-8b22-bfb41d8ee922",
+        "https://store-images.s-microsoft.com/image/apps.26446.14266010477230945.41706b70-0581-4267-877a-18445daa3983.948b229d-bb11-4d6b-b2c3-b922559c91ea"
+      ],
+      "pc_game_pass": false,
+      "plan_added_dates": {
+        "essential": "Dec 1, 2026",
+        "premium": "Dec 1, 2026",
+        "ultimate": "Dec 1, 2026"
+      },
       "microsoft_trailers_raw": [
         {
           "ClosedCaptionsURL": null,
@@ -40542,32 +40151,108 @@
           "Caption": "The Ancient Gods, Part One Official Launch Trailer"
         }
       ],
-      "screenshot_urls": [
-        "https://store-images.s-microsoft.com/image/apps.36116.14266010477230945.41706b70-0581-4267-877a-18445daa3983.b99cd9cf-a8f5-4abb-8b22-bfb41d8ee922",
-        "https://store-images.s-microsoft.com/image/apps.26446.14266010477230945.41706b70-0581-4267-877a-18445daa3983.948b229d-bb11-4d6b-b2c3-b922559c91ea"
+      "leaving": false,
+      "gameplay_url": null,
+      "related_games": [],
+      "content_rating_value": "MATURE 17+",
+      "images": [
+        {
+          "kind": "poster",
+          "url": "https://store-images.s-microsoft.com/image/apps.50300.14450105286512512.cab7ef72-07af-4401-aca5-e8636b61cce0.6ab14504-e8a8-4e08-8d06-4d3acd6adbcf",
+          "source": "Microsoft"
+        },
+        {
+          "kind": "tile",
+          "url": "https://store-images.s-microsoft.com/image/apps.56964.14450105286512512.cab7ef72-07af-4401-aca5-e8636b61cce0.d060b799-2ad7-4825-a6df-c64cfd02783a",
+          "source": "Microsoft"
+        },
+        {
+          "kind": "hero",
+          "url": "https://store-images.s-microsoft.com/image/apps.18642.14450105286512512.cab7ef72-07af-4401-aca5-e8636b61cce0.b3f4b247-a1e6-41c6-a339-db0c07c4fe15",
+          "source": "Microsoft"
+        },
+        {
+          "kind": "titled_hero",
+          "url": "https://store-images.s-microsoft.com/image/apps.37840.14450105286512512.cab7ef72-07af-4401-aca5-e8636b61cce0.d3c0b949-c398-481f-a136-583da9007104",
+          "source": "Microsoft"
+        }
       ],
-      "year": 2020,
-      "plan_added_date_platforms": {},
-      "ea_play": false,
+      "new": true,
+      "cover_url": "https://store-images.s-microsoft.com/image/apps.50300.14450105286512512.cab7ef72-07af-4401-aca5-e8636b61cce0.6ab14504-e8a8-4e08-8d06-4d3acd6adbcf",
       "plans": [
         "essential",
         "premium",
         "ultimate"
       ],
-      "pc_game_pass": false,
-      "ultimate": true,
-      "plan_added_date_precision": {
-        "essential": "day",
-        "premium": "day",
-        "ultimate": "day"
-      },
-      "plan_added_dates": {
-        "essential": "Dec 1, 2026",
-        "premium": "Dec 1, 2026",
-        "ultimate": "Dec 1, 2026"
-      },
+      "plan_added_date_platforms": {},
+      "year": 2020,
       "publisher": "Bethesda Softworks",
-      "gameplay_url": null,
+      "main_plus_extras_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours": 6.5,
+      "completionist_hours": 7.5,
+      "main_story_hours_type": "main_story",
+      "main_story_hours": 5,
+      "completionist_hours_type": "community_average",
+      "localized_descriptions": {
+        "de": "Der Krieg gegen die Horden der Hölle ist noch nicht vorbei. Nach dem Fall der Khan Maykr ist die himmlische Ordnung zerbrochen, und Dämonen drohen, immer weitere Dimensionen zu erobern. Kämpfe dich nach Urdak vor, stelle dich neuen Gegnern und bringe das Gleichgewicht zurück, von dem die gesamte Schöpfung abhängt. Diese Kampagnenerweiterung setzt die Geschichte von DOOM Eternal fort und verlangt mit härteren Begegnungen, präziser Bewegung und klugem Waffeneinsatz alles von dir.",
+        "es": "La guerra del DOOM Slayer todavía no ha terminado. Tras la caída de la Khan Maykr, las legiones del Infierno amenazan con extenderse por distintas dimensiones. Esta primera expansión de la campaña te lleva hasta Urdak con la ayuda de un antiguo aliado. Afronta nuevas amenazas, domina combates tan exigentes como espectaculares y decide el destino del cosmos en una aventura que amplía la historia de DOOM Eternal.",
+        "fr": "La guerre du DOOM Slayer est loin d’être terminée. Après la chute de la Khan Maykr, les légions de l’Enfer menacent désormais plusieurs dimensions. Cette première extension de campagne vous entraîne vers Urdak avec l’aide d’un ancien allié. Affrontez de nouveaux dangers, maîtrisez un rythme de combat toujours exigeant et décidez du sort du cosmos dans une aventure conçue pour prolonger les affrontements intenses de DOOM Eternal.",
+        "lt": "Kova su pragaro legionais dar nesibaigė. Po Khan Maykr žlugimo dangiškoji tvarka sugriuvo, o demonų armijos grasina užvaldyti vis naujas dimensijas. Keliauk į Urdaką, įveik naujus priešus ir atkurk pusiausvyrą, nuo kurios priklauso visa kūrinija. Šis kampanijos papildymas pratęsia DOOM Eternal istoriją, iškelia dar sunkesnius išbandymus ir reikalauja meistriškai derinti judėjimą, ginklus bei kovinius gebėjimus."
+      }
+    },
+    {
+      "approximate_size_bytes": null,
+      "ubisoft_classics": false,
+      "leaving_dates": {},
+      "leaving_plan_order": {},
+      "trailer_url": null,
+      "source_product_ids": [
+        "9PLHDCMXH1TL"
+      ],
+      "new_plan_order": {
+        "essential": 2,
+        "pc": 19,
+        "premium": 19,
+        "ultimate": 19
+      },
+      "image_hero_url": "https://store-images.s-microsoft.com/image/apps.18642.14450105286512512.cab7ef72-07af-4401-aca5-e8636b61cce0.b3f4b247-a1e6-41c6-a339-db0c07c4fe15",
+      "plan_added_date_sources": {
+        "essential": "Microsoft PassMetadataByPassProductId",
+        "pc": "Microsoft PassMetadataByPassProductId",
+        "premium": "Microsoft PassMetadataByPassProductId",
+        "ultimate": "Microsoft PassMetadataByPassProductId"
+      },
+      "premium": true,
+      "image_titled_hero_url": null,
+      "description": "The Ancient Gods – Part One is the first campaign expansion for the critically acclaimed DOOM Eternal. Your war is not over… slaying the Khan Maykr left an imbalance of power that threatens all of creation. The legions of Hell have razed the heavens, threatening to expand their control across dimensions.",
+      "microsoft_product_type": "Game",
+      "name": "DOOM Eternal: The Ancient Gods - Part One (PC)",
+      "leaving_plans": [],
+      "new_plans": [
+        "essential",
+        "pc",
+        "premium",
+        "ultimate"
+      ],
+      "content_rating_age": 17,
+      "trailers": [
+        {
+          "title": "The Ancient Gods, Part One Official Teaser",
+          "url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/8706a77a-8971-496e-8a2d-2a3fd5365374-AVS.m3u8?packagedStreaming=true",
+          "type": "hls",
+          "source": "Microsoft",
+          "dash_url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/8706a77a-8971-496e-8a2d-2a3fd5365374-AVS.mpd",
+          "thumbnail_url": "https://store-images.s-microsoft.com/image/apps.6113.14554954354519264.c6817b77-e6fd-4685-b75f-0dfcb6f6174d.cc14b716-5ced-4c23-9df2-2d651105619f"
+        }
+      ],
+      "platforms": [
+        "PC (Microsoft Windows)"
+      ],
+      "ea_play": false,
+      "genres": [
+        "Shooter"
+      ],
       "content_rating": {
         "LongName": "MATURE 17+",
         "Description": "For ages 17 and up",
@@ -40584,57 +40269,46 @@
           "Users Interact"
         ]
       },
-      "approximate_size_bytes": 96825860096,
-      "main_story_hours": 5,
-      "completionist_hours_type": "community_average",
-      "main_story_hours_estimate_type": "hltb_main_story_average",
-      "main_plus_extras_hours": 6.5,
-      "main_plus_extras_hours_type": "community_average",
-      "main_story_hours_type": "main_story",
-      "completionist_hours": 7.5,
-      "localized_descriptions": {
-        "de": "Der Krieg gegen die Horden der Hölle ist noch nicht vorbei. Nach dem Fall der Khan Maykr ist die himmlische Ordnung zerbrochen, und Dämonen drohen, immer weitere Dimensionen zu erobern. Kämpfe dich nach Urdak vor, stelle dich neuen Gegnern und bringe das Gleichgewicht zurück, von dem die gesamte Schöpfung abhängt. Diese Kampagnenerweiterung setzt die Geschichte von DOOM Eternal fort und verlangt mit härteren Begegnungen, präziser Bewegung und klugem Waffeneinsatz alles von dir.",
-        "es": "La guerra del DOOM Slayer todavía no ha terminado. Tras la caída de la Khan Maykr, las legiones del Infierno amenazan con extenderse por distintas dimensiones. Esta primera expansión de la campaña te lleva hasta Urdak con la ayuda de un antiguo aliado. Afronta nuevas amenazas, domina combates tan exigentes como espectaculares y decide el destino del cosmos en una aventura que amplía la historia de DOOM Eternal.",
-        "fr": "La guerre du DOOM Slayer est loin d’être terminée. Après la chute de la Khan Maykr, les légions de l’Enfer menacent désormais plusieurs dimensions. Cette première extension de campagne vous entraîne vers Urdak avec l’aide d’un ancien allié. Affrontez de nouveaux dangers, maîtrisez un rythme de combat toujours exigeant et décidez du sort du cosmos dans une aventure conçue pour prolonger les affrontements intenses de DOOM Eternal.",
-        "lt": "Kova su pragaro legionais dar nesibaigė. Po Khan Maykr žlugimo dangiškoji tvarka sugriuvo, o demonų armijos grasina užvaldyti vis naujas dimensijas. Keliauk į Urdaką, įveik naujus priešus ir atkurk pusiausvyrą, nuo kurios priklauso visa kūrinija. Šis kampanijos papildymas pratęsia DOOM Eternal istoriją, iškelia dar sunkesnius išbandymus ir reikalauja meistriškai derinti judėjimą, ginklus bei kovinius gebėjimus."
-      }
-    },
-    {
-      "new_plans": [
-        "essential",
-        "pc",
-        "premium",
-        "ultimate"
-      ],
-      "source_product_ids": [
-        "9PLHDCMXH1TL"
-      ],
-      "leaving_plan_order": {},
-      "new": true,
-      "content_rating_age": 17,
-      "trailer_url": null,
-      "leaving_plans": [],
-      "description": "The Ancient Gods – Part One is the first campaign expansion for the critically acclaimed DOOM Eternal. Your war is not over… slaying the Khan Maykr left an imbalance of power that threatens all of creation. The legions of Hell have razed the heavens, threatening to expand their control across dimensions.",
-      "ubisoft_classics": false,
-      "content_rating_system": "ESRB",
-      "release_date": "December 1st, 2020",
-      "content_rating_value": "MATURE 17+",
-      "new_plan_order": {
-        "essential": 2,
-        "pc": 19,
-        "premium": 19,
-        "ultimate": 19
+      "plan_added_date_precision": {
+        "essential": "day",
+        "pc": "day",
+        "premium": "day",
+        "ultimate": "day"
       },
-      "premium": true,
-      "microsoft_product_type": "Game",
-      "plan_added_date_sources": {
-        "essential": "Microsoft PassMetadataByPassProductId",
-        "pc": "Microsoft PassMetadataByPassProductId",
-        "premium": "Microsoft PassMetadataByPassProductId",
-        "ultimate": "Microsoft PassMetadataByPassProductId"
-      },
+      "ultimate": true,
+      "product_id": "9PLHDCMXH1TL",
       "url": "https://www.xbox.com/en-US/games/store/doom-eternal-the-ancient-gods-part-one-pc/9PLHDCMXH1TL",
+      "release_date": "December 1st, 2020",
+      "developer": "id Software",
+      "content_rating_system": "ESRB",
+      "essential": true,
+      "screenshot_urls": [
+        "https://store-images.s-microsoft.com/image/apps.36116.14266010477230945.41706b70-0581-4267-877a-18445daa3983.b99cd9cf-a8f5-4abb-8b22-bfb41d8ee922",
+        "https://store-images.s-microsoft.com/image/apps.26446.14266010477230945.41706b70-0581-4267-877a-18445daa3983.948b229d-bb11-4d6b-b2c3-b922559c91ea"
+      ],
+      "pc_game_pass": true,
+      "plan_added_dates": {
+        "essential": "Dec 1, 2026",
+        "pc": "Dec 1, 2026",
+        "premium": "Dec 1, 2026",
+        "ultimate": "Dec 1, 2026"
+      },
+      "microsoft_trailers_raw": [
+        {
+          "ClosedCaptionsURL": null,
+          "FormatURL": {
+            "Smooth": null,
+            "Dash": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/8706a77a-8971-496e-8a2d-2a3fd5365374-AVS.mpd",
+            "Hls": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/8706a77a-8971-496e-8a2d-2a3fd5365374-AVS.m3u8?packagedStreaming=true"
+          },
+          "PreviewImageURL": "https://store-images.s-microsoft.com/image/apps.6113.14554954354519264.c6817b77-e6fd-4685-b75f-0dfcb6f6174d.cc14b716-5ced-4c23-9df2-2d651105619f",
+          "Caption": "The Ancient Gods, Part One Official Teaser"
+        }
+      ],
+      "leaving": false,
+      "gameplay_url": null,
       "related_games": [],
+      "content_rating_value": "MATURE 17+",
       "images": [
         {
           "kind": "poster",
@@ -40652,72 +40326,82 @@
           "source": "Microsoft"
         }
       ],
-      "genres": [
-        "Shooter"
-      ],
+      "new": true,
       "cover_url": "https://store-images.s-microsoft.com/image/apps.50300.14450105286512512.cab7ef72-07af-4401-aca5-e8636b61cce0.6ab14504-e8a8-4e08-8d06-4d3acd6adbcf",
-      "image_hero_url": "https://store-images.s-microsoft.com/image/apps.18642.14450105286512512.cab7ef72-07af-4401-aca5-e8636b61cce0.b3f4b247-a1e6-41c6-a339-db0c07c4fe15",
-      "trailers": [
-        {
-          "title": "The Ancient Gods, Part One Official Teaser",
-          "url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/8706a77a-8971-496e-8a2d-2a3fd5365374-AVS.m3u8?packagedStreaming=true",
-          "type": "hls",
-          "source": "Microsoft",
-          "dash_url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/8706a77a-8971-496e-8a2d-2a3fd5365374-AVS.mpd",
-          "thumbnail_url": "https://store-images.s-microsoft.com/image/apps.6113.14554954354519264.c6817b77-e6fd-4685-b75f-0dfcb6f6174d.cc14b716-5ced-4c23-9df2-2d651105619f"
-        }
-      ],
-      "leaving_dates": {},
-      "product_id": "9PLHDCMXH1TL",
-      "leaving": false,
-      "essential": true,
-      "developer": "id Software",
-      "image_titled_hero_url": null,
-      "platforms": [
-        "PC (Microsoft Windows)"
-      ],
-      "name": "DOOM Eternal: The Ancient Gods - Part One (PC)",
-      "microsoft_trailers_raw": [
-        {
-          "ClosedCaptionsURL": null,
-          "FormatURL": {
-            "Smooth": null,
-            "Dash": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/8706a77a-8971-496e-8a2d-2a3fd5365374-AVS.mpd",
-            "Hls": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/8706a77a-8971-496e-8a2d-2a3fd5365374-AVS.m3u8?packagedStreaming=true"
-          },
-          "PreviewImageURL": "https://store-images.s-microsoft.com/image/apps.6113.14554954354519264.c6817b77-e6fd-4685-b75f-0dfcb6f6174d.cc14b716-5ced-4c23-9df2-2d651105619f",
-          "Caption": "The Ancient Gods, Part One Official Teaser"
-        }
-      ],
-      "screenshot_urls": [
-        "https://store-images.s-microsoft.com/image/apps.36116.14266010477230945.41706b70-0581-4267-877a-18445daa3983.b99cd9cf-a8f5-4abb-8b22-bfb41d8ee922",
-        "https://store-images.s-microsoft.com/image/apps.26446.14266010477230945.41706b70-0581-4267-877a-18445daa3983.948b229d-bb11-4d6b-b2c3-b922559c91ea"
-      ],
-      "year": 2020,
-      "plan_added_date_platforms": {},
-      "ea_play": false,
       "plans": [
         "essential",
         "pc",
         "premium",
         "ultimate"
       ],
-      "pc_game_pass": true,
-      "ultimate": true,
-      "plan_added_date_precision": {
-        "essential": "day",
-        "pc": "day",
-        "premium": "day",
-        "ultimate": "day"
-      },
-      "plan_added_dates": {
-        "essential": "Dec 1, 2026",
-        "pc": "Dec 1, 2026",
-        "premium": "Dec 1, 2026",
-        "ultimate": "Dec 1, 2026"
-      },
+      "plan_added_date_platforms": {},
+      "year": 2020,
       "publisher": "Bethesda Softworks",
-      "gameplay_url": null,
+      "main_plus_extras_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours": 6.5,
+      "completionist_hours": 7.5,
+      "main_story_hours_type": "main_story",
+      "main_story_hours": 5,
+      "completionist_hours_type": "community_average",
+      "localized_descriptions": {
+        "de": "Der Krieg gegen die Horden der Hölle ist noch nicht vorbei. Nach dem Fall der Khan Maykr ist die himmlische Ordnung zerbrochen, und Dämonen drohen, immer weitere Dimensionen zu erobern. Kämpfe dich nach Urdak vor, stelle dich neuen Gegnern und bringe das Gleichgewicht zurück, von dem die gesamte Schöpfung abhängt. Diese Kampagnenerweiterung setzt die Geschichte von DOOM Eternal fort und verlangt mit härteren Begegnungen, präziser Bewegung und klugem Waffeneinsatz alles von dir.",
+        "es": "La guerra del DOOM Slayer todavía no ha terminado. Tras la caída de la Khan Maykr, las legiones del Infierno amenazan con extenderse por distintas dimensiones. Esta primera expansión de la campaña te lleva hasta Urdak con la ayuda de un antiguo aliado. Afronta nuevas amenazas, domina combates tan exigentes como espectaculares y decide el destino del cosmos en una aventura que amplía la historia de DOOM Eternal.",
+        "fr": "La guerre du DOOM Slayer est loin d’être terminée. Après la chute de la Khan Maykr, les légions de l’Enfer menacent désormais plusieurs dimensions. Cette première extension de campagne vous entraîne vers Urdak avec l’aide d’un ancien allié. Affrontez de nouveaux dangers, maîtrisez un rythme de combat toujours exigeant et décidez du sort du cosmos dans une aventure conçue pour prolonger les affrontements intenses de DOOM Eternal.",
+        "lt": "Kova su pragaro legionais dar nesibaigė. Po Khan Maykr žlugimo dangiškoji tvarka sugriuvo, o demonų armijos grasina užvaldyti vis naujas dimensijas. Keliauk į Urdaką, įveik naujus priešus ir atkurk pusiausvyrą, nuo kurios priklauso visa kūrinija. Šis kampanijos papildymas pratęsia DOOM Eternal istoriją, iškelia dar sunkesnius išbandymus ir reikalauja meistriškai derinti judėjimą, ginklus bei kovinius gebėjimus."
+      }
+    },
+    {
+      "approximate_size_bytes": 96825860096,
+      "ubisoft_classics": false,
+      "leaving_dates": {},
+      "leaving_plan_order": {},
+      "trailer_url": null,
+      "source_product_ids": [
+        "9NJL0P4CT2NZ"
+      ],
+      "new_plan_order": {
+        "essential": 0,
+        "premium": 14,
+        "ultimate": 12
+      },
+      "image_hero_url": "https://store-images.s-microsoft.com/image/apps.37270.14243883824176739.cbcfff65-214f-42eb-bf4d-f8e2d55d6f9e.cf597e85-bf9e-45f8-955c-b053cd9a810d",
+      "plan_added_date_sources": {
+        "essential": "Microsoft PassMetadataByPassProductId",
+        "premium": "Microsoft PassMetadataByPassProductId",
+        "ultimate": "Microsoft PassMetadataByPassProductId"
+      },
+      "premium": true,
+      "image_titled_hero_url": "https://store-images.s-microsoft.com/image/apps.16756.14243883824176739.cbcfff65-214f-42eb-bf4d-f8e2d55d6f9e.1c858be8-c27a-4e03-b89c-2b300c84aa9b",
+      "description": "The Ancient Gods – Part Two is the epic conclusion to the DOOM Slayer’s Saga and the second campaign expansion to the critically acclaimed DOOM Eternal.",
+      "microsoft_product_type": "Game",
+      "name": "DOOM Eternal: The Ancient Gods - Part Two",
+      "leaving_plans": [],
+      "new_plans": [
+        "essential",
+        "premium",
+        "ultimate"
+      ],
+      "content_rating_age": 17,
+      "trailers": [
+        {
+          "title": "The Ancient Gods, Part Two Official Launch Trailer",
+          "url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/30406844-c467-4683-ad84-ae103439a0db-AVS.m3u8?packagedStreaming=true",
+          "type": "hls",
+          "source": "Microsoft",
+          "dash_url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/30406844-c467-4683-ad84-ae103439a0db-AVS.mpd",
+          "thumbnail_url": "https://store-images.s-microsoft.com/image/apps.16756.14042627103975188.9e5c3c03-16b3-4a74-a9cd-c41b8e8632d5.a5970a45-494b-4fad-a7fd-3a19008925e1"
+        }
+      ],
+      "platforms": [
+        "Xbox One",
+        "Xbox Series X|S",
+        "Cloud Gaming"
+      ],
+      "ea_play": false,
+      "genres": [
+        "Shooter"
+      ],
       "content_rating": {
         "LongName": "MATURE 17+",
         "Description": "For ages 17 and up",
@@ -40734,54 +40418,48 @@
           "Users Interact"
         ]
       },
-      "approximate_size_bytes": null,
-      "main_story_hours": 5,
-      "completionist_hours_type": "community_average",
-      "main_story_hours_estimate_type": "hltb_main_story_average",
-      "main_plus_extras_hours": 6.5,
-      "main_plus_extras_hours_type": "community_average",
-      "main_story_hours_type": "main_story",
-      "completionist_hours": 7.5,
-      "localized_descriptions": {
-        "de": "Der Krieg gegen die Horden der Hölle ist noch nicht vorbei. Nach dem Fall der Khan Maykr ist die himmlische Ordnung zerbrochen, und Dämonen drohen, immer weitere Dimensionen zu erobern. Kämpfe dich nach Urdak vor, stelle dich neuen Gegnern und bringe das Gleichgewicht zurück, von dem die gesamte Schöpfung abhängt. Diese Kampagnenerweiterung setzt die Geschichte von DOOM Eternal fort und verlangt mit härteren Begegnungen, präziser Bewegung und klugem Waffeneinsatz alles von dir.",
-        "es": "La guerra del DOOM Slayer todavía no ha terminado. Tras la caída de la Khan Maykr, las legiones del Infierno amenazan con extenderse por distintas dimensiones. Esta primera expansión de la campaña te lleva hasta Urdak con la ayuda de un antiguo aliado. Afronta nuevas amenazas, domina combates tan exigentes como espectaculares y decide el destino del cosmos en una aventura que amplía la historia de DOOM Eternal.",
-        "fr": "La guerre du DOOM Slayer est loin d’être terminée. Après la chute de la Khan Maykr, les légions de l’Enfer menacent désormais plusieurs dimensions. Cette première extension de campagne vous entraîne vers Urdak avec l’aide d’un ancien allié. Affrontez de nouveaux dangers, maîtrisez un rythme de combat toujours exigeant et décidez du sort du cosmos dans une aventure conçue pour prolonger les affrontements intenses de DOOM Eternal.",
-        "lt": "Kova su pragaro legionais dar nesibaigė. Po Khan Maykr žlugimo dangiškoji tvarka sugriuvo, o demonų armijos grasina užvaldyti vis naujas dimensijas. Keliauk į Urdaką, įveik naujus priešus ir atkurk pusiausvyrą, nuo kurios priklauso visa kūrinija. Šis kampanijos papildymas pratęsia DOOM Eternal istoriją, iškelia dar sunkesnius išbandymus ir reikalauja meistriškai derinti judėjimą, ginklus bei kovinius gebėjimus."
-      }
-    },
-    {
-      "new_plans": [
-        "essential",
-        "premium",
-        "ultimate"
-      ],
-      "source_product_ids": [
-        "9NJL0P4CT2NZ"
-      ],
-      "leaving_plan_order": {},
-      "new": true,
-      "content_rating_age": 17,
-      "trailer_url": null,
-      "leaving_plans": [],
-      "description": "The Ancient Gods – Part Two is the epic conclusion to the DOOM Slayer’s Saga and the second campaign expansion to the critically acclaimed DOOM Eternal.",
-      "ubisoft_classics": false,
-      "content_rating_system": "ESRB",
-      "release_date": "March 18th, 2021",
-      "content_rating_value": "MATURE 17+",
-      "new_plan_order": {
-        "essential": 0,
-        "premium": 14,
-        "ultimate": 12
+      "plan_added_date_precision": {
+        "essential": "day",
+        "premium": "day",
+        "ultimate": "day"
       },
-      "premium": true,
-      "microsoft_product_type": "Game",
-      "plan_added_date_sources": {
-        "essential": "Microsoft PassMetadataByPassProductId",
-        "premium": "Microsoft PassMetadataByPassProductId",
-        "ultimate": "Microsoft PassMetadataByPassProductId"
-      },
+      "ultimate": true,
+      "product_id": "9NJL0P4CT2NZ",
       "url": "https://www.xbox.com/en-US/games/store/doom-eternal-the-ancient-gods-part-two/9NJL0P4CT2NZ",
+      "release_date": "March 18th, 2021",
+      "developer": "id Software",
+      "content_rating_system": "ESRB",
+      "essential": true,
+      "screenshot_urls": [
+        "https://store-images.s-microsoft.com/image/apps.12657.14243883824176739.cbcfff65-214f-42eb-bf4d-f8e2d55d6f9e.56b5b3b1-a225-4fc2-94f6-8caeddab0193",
+        "https://store-images.s-microsoft.com/image/apps.28460.14243883824176739.cbcfff65-214f-42eb-bf4d-f8e2d55d6f9e.36b1f997-87e9-4345-b1c4-703260f041a3",
+        "https://store-images.s-microsoft.com/image/apps.59341.14243883824176739.cbcfff65-214f-42eb-bf4d-f8e2d55d6f9e.b323e6ba-8bff-4efe-91cb-cfe2e6fb2a2a",
+        "https://store-images.s-microsoft.com/image/apps.10878.14243883824176739.cbcfff65-214f-42eb-bf4d-f8e2d55d6f9e.ce73a17a-316e-4090-9a55-0c97888a6448",
+        "https://store-images.s-microsoft.com/image/apps.28786.14243883824176739.cbcfff65-214f-42eb-bf4d-f8e2d55d6f9e.a20130a8-c259-4035-96fb-37865434d068",
+        "https://store-images.s-microsoft.com/image/apps.7253.14243883824176739.cbcfff65-214f-42eb-bf4d-f8e2d55d6f9e.008132fd-e620-4b3b-a61b-c296ae743d45"
+      ],
+      "pc_game_pass": false,
+      "plan_added_dates": {
+        "essential": "Dec 1, 2026",
+        "premium": "Dec 1, 2026",
+        "ultimate": "Dec 1, 2026"
+      },
+      "microsoft_trailers_raw": [
+        {
+          "ClosedCaptionsURL": null,
+          "FormatURL": {
+            "Smooth": null,
+            "Dash": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/30406844-c467-4683-ad84-ae103439a0db-AVS.mpd",
+            "Hls": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/30406844-c467-4683-ad84-ae103439a0db-AVS.m3u8?packagedStreaming=true"
+          },
+          "PreviewImageURL": "https://store-images.s-microsoft.com/image/apps.16756.14042627103975188.9e5c3c03-16b3-4a74-a9cd-c41b8e8632d5.a5970a45-494b-4fad-a7fd-3a19008925e1",
+          "Caption": "The Ancient Gods, Part Two Official Launch Trailer"
+        }
+      ],
+      "leaving": false,
+      "gameplay_url": null,
       "related_games": [],
+      "content_rating_value": "MATURE 17+",
       "images": [
         {
           "kind": "poster",
@@ -40804,75 +40482,82 @@
           "source": "Microsoft"
         }
       ],
-      "genres": [
-        "Shooter"
-      ],
+      "new": true,
       "cover_url": "https://store-images.s-microsoft.com/image/apps.55245.14243883824176739.cbcfff65-214f-42eb-bf4d-f8e2d55d6f9e.c02ab960-3643-4f3d-86ba-0721993535c2",
-      "image_hero_url": "https://store-images.s-microsoft.com/image/apps.37270.14243883824176739.cbcfff65-214f-42eb-bf4d-f8e2d55d6f9e.cf597e85-bf9e-45f8-955c-b053cd9a810d",
-      "trailers": [
-        {
-          "title": "The Ancient Gods, Part Two Official Launch Trailer",
-          "url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/30406844-c467-4683-ad84-ae103439a0db-AVS.m3u8?packagedStreaming=true",
-          "type": "hls",
-          "source": "Microsoft",
-          "dash_url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/30406844-c467-4683-ad84-ae103439a0db-AVS.mpd",
-          "thumbnail_url": "https://store-images.s-microsoft.com/image/apps.16756.14042627103975188.9e5c3c03-16b3-4a74-a9cd-c41b8e8632d5.a5970a45-494b-4fad-a7fd-3a19008925e1"
-        }
-      ],
-      "leaving_dates": {},
-      "product_id": "9NJL0P4CT2NZ",
-      "leaving": false,
-      "essential": true,
-      "developer": "id Software",
-      "image_titled_hero_url": "https://store-images.s-microsoft.com/image/apps.16756.14243883824176739.cbcfff65-214f-42eb-bf4d-f8e2d55d6f9e.1c858be8-c27a-4e03-b89c-2b300c84aa9b",
-      "platforms": [
-        "Xbox One",
-        "Xbox Series X|S",
-        "Cloud Gaming"
-      ],
-      "name": "DOOM Eternal: The Ancient Gods - Part Two",
-      "microsoft_trailers_raw": [
-        {
-          "ClosedCaptionsURL": null,
-          "FormatURL": {
-            "Smooth": null,
-            "Dash": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/30406844-c467-4683-ad84-ae103439a0db-AVS.mpd",
-            "Hls": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/30406844-c467-4683-ad84-ae103439a0db-AVS.m3u8?packagedStreaming=true"
-          },
-          "PreviewImageURL": "https://store-images.s-microsoft.com/image/apps.16756.14042627103975188.9e5c3c03-16b3-4a74-a9cd-c41b8e8632d5.a5970a45-494b-4fad-a7fd-3a19008925e1",
-          "Caption": "The Ancient Gods, Part Two Official Launch Trailer"
-        }
-      ],
-      "screenshot_urls": [
-        "https://store-images.s-microsoft.com/image/apps.12657.14243883824176739.cbcfff65-214f-42eb-bf4d-f8e2d55d6f9e.56b5b3b1-a225-4fc2-94f6-8caeddab0193",
-        "https://store-images.s-microsoft.com/image/apps.28460.14243883824176739.cbcfff65-214f-42eb-bf4d-f8e2d55d6f9e.36b1f997-87e9-4345-b1c4-703260f041a3",
-        "https://store-images.s-microsoft.com/image/apps.59341.14243883824176739.cbcfff65-214f-42eb-bf4d-f8e2d55d6f9e.b323e6ba-8bff-4efe-91cb-cfe2e6fb2a2a",
-        "https://store-images.s-microsoft.com/image/apps.10878.14243883824176739.cbcfff65-214f-42eb-bf4d-f8e2d55d6f9e.ce73a17a-316e-4090-9a55-0c97888a6448",
-        "https://store-images.s-microsoft.com/image/apps.28786.14243883824176739.cbcfff65-214f-42eb-bf4d-f8e2d55d6f9e.a20130a8-c259-4035-96fb-37865434d068",
-        "https://store-images.s-microsoft.com/image/apps.7253.14243883824176739.cbcfff65-214f-42eb-bf4d-f8e2d55d6f9e.008132fd-e620-4b3b-a61b-c296ae743d45"
-      ],
-      "year": 2021,
-      "plan_added_date_platforms": {},
-      "ea_play": false,
       "plans": [
         "essential",
         "premium",
         "ultimate"
       ],
-      "pc_game_pass": false,
-      "ultimate": true,
-      "plan_added_date_precision": {
-        "essential": "day",
-        "premium": "day",
-        "ultimate": "day"
-      },
-      "plan_added_dates": {
-        "essential": "Dec 1, 2026",
-        "premium": "Dec 1, 2026",
-        "ultimate": "Dec 1, 2026"
-      },
+      "plan_added_date_platforms": {},
+      "year": 2021,
       "publisher": "Bethesda Softworks",
-      "gameplay_url": null,
+      "main_plus_extras_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "main_plus_extras_hours": 4,
+      "completionist_hours": 5,
+      "main_story_hours_type": "main_story",
+      "main_story_hours": 4,
+      "completionist_hours_type": "community_average",
+      "localized_descriptions": {
+        "de": "Führe die Saga des DOOM Slayers in einem letzten Kampf zu ihrem Höhepunkt. Nachdem du ein uraltes Übel geweckt hast, musst du die verstreuten Sentinel-Krieger vereinen, die letzte Festung der Hölle belagern und dich bis zum Dunklen Lord vorkämpfen. Der zweite Teil der Kampagnenerweiterung bringt neue Schlachtfelder, mächtige Gegner und die entscheidende Konfrontation. Ein kompromissloses Finale, in dem jeder Treffer und jede Bewegung zählt.",
+        "es": "La segunda expansión de DOOM Eternal pone el broche final a la saga del DOOM Slayer. Al desafiar a los dioses has despertado un mal ancestral. Reúne a las fuerzas dispersas de los Centinelas, asedia la última fortaleza del Infierno y enfréntate a su señor en una campaña que lleva la acción de la serie a una escala todavía mayor.",
+        "fr": "Voici la conclusion de la saga du DOOM Slayer et la seconde extension de campagne de DOOM Eternal. En défiant les dieux, vous avez réveillé une puissance ancestrale. Rassemblez les forces des Sentinelles, assiégez le dernier bastion de l’Enfer et affrontez son maître au terme d’une campagne qui pousse encore plus loin les combats spectaculaires de la série.",
+        "lt": "Užbaik DOOM Slayerio sagą paskutiniame mūšyje, nuo kurio priklauso visatos likimas. Pažadinęs senovinį blogį, turi suburti išblaškytus Sentinelų karius, pulti paskutinę pragaro tvirtovę ir prasiskinti kelią iki Tamsos valdovo. Antroji kampanijos dalis pateikia naujas kovų arenas, galingus priešus ir lemiamą akistatą. Tai intensyvus istorijos finalas, kuriame kiekvienas šūvis ir judesys turi reikšmę."
+      }
+    },
+    {
+      "approximate_size_bytes": null,
+      "ubisoft_classics": false,
+      "leaving_dates": {},
+      "leaving_plan_order": {},
+      "trailer_url": null,
+      "source_product_ids": [
+        "9N9LXX68LKWF"
+      ],
+      "new_plan_order": {
+        "essential": 1,
+        "pc": 16,
+        "premium": 16,
+        "ultimate": 16
+      },
+      "image_hero_url": "https://store-images.s-microsoft.com/image/apps.37270.14243883824176739.cbcfff65-214f-42eb-bf4d-f8e2d55d6f9e.cf597e85-bf9e-45f8-955c-b053cd9a810d",
+      "plan_added_date_sources": {
+        "essential": "Microsoft PassMetadataByPassProductId",
+        "pc": "Microsoft PassMetadataByPassProductId",
+        "premium": "Microsoft PassMetadataByPassProductId",
+        "ultimate": "Microsoft PassMetadataByPassProductId"
+      },
+      "premium": true,
+      "image_titled_hero_url": null,
+      "description": "The Ancient Gods – Part Two is the epic conclusion to the DOOM Slayer’s Saga and the second campaign expansion to the critically acclaimed DOOM Eternal.",
+      "microsoft_product_type": "Game",
+      "name": "DOOM Eternal: The Ancient Gods - Part Two (PC)",
+      "leaving_plans": [],
+      "new_plans": [
+        "essential",
+        "pc",
+        "premium",
+        "ultimate"
+      ],
+      "content_rating_age": 17,
+      "trailers": [
+        {
+          "title": "The Ancient Gods, Part Two Official Launch Trailer",
+          "url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/878d2ba9-7648-454f-b614-9c27e2734f48-AVS.m3u8?packagedStreaming=true",
+          "type": "hls",
+          "source": "Microsoft",
+          "dash_url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/878d2ba9-7648-454f-b614-9c27e2734f48-AVS.mpd",
+          "thumbnail_url": "https://store-images.s-microsoft.com/image/apps.16756.14042627103975188.9e5c3c03-16b3-4a74-a9cd-c41b8e8632d5.a5970a45-494b-4fad-a7fd-3a19008925e1"
+        }
+      ],
+      "platforms": [
+        "PC (Microsoft Windows)"
+      ],
+      "ea_play": false,
+      "genres": [
+        "Shooter"
+      ],
       "content_rating": {
         "LongName": "MATURE 17+",
         "Description": "For ages 17 and up",
@@ -40889,57 +40574,50 @@
           "Users Interact"
         ]
       },
-      "approximate_size_bytes": 96825860096,
-      "main_story_hours": 4,
-      "completionist_hours_type": "community_average",
-      "main_story_hours_estimate_type": "hltb_main_story_average",
-      "main_plus_extras_hours": 4,
-      "main_plus_extras_hours_type": "community_average",
-      "main_story_hours_type": "main_story",
-      "completionist_hours": 5,
-      "localized_descriptions": {
-        "de": "Führe die Saga des DOOM Slayers in einem letzten Kampf zu ihrem Höhepunkt. Nachdem du ein uraltes Übel geweckt hast, musst du die verstreuten Sentinel-Krieger vereinen, die letzte Festung der Hölle belagern und dich bis zum Dunklen Lord vorkämpfen. Der zweite Teil der Kampagnenerweiterung bringt neue Schlachtfelder, mächtige Gegner und die entscheidende Konfrontation. Ein kompromissloses Finale, in dem jeder Treffer und jede Bewegung zählt.",
-        "es": "La segunda expansión de DOOM Eternal pone el broche final a la saga del DOOM Slayer. Al desafiar a los dioses has despertado un mal ancestral. Reúne a las fuerzas dispersas de los Centinelas, asedia la última fortaleza del Infierno y enfréntate a su señor en una campaña que lleva la acción de la serie a una escala todavía mayor.",
-        "fr": "Voici la conclusion de la saga du DOOM Slayer et la seconde extension de campagne de DOOM Eternal. En défiant les dieux, vous avez réveillé une puissance ancestrale. Rassemblez les forces des Sentinelles, assiégez le dernier bastion de l’Enfer et affrontez son maître au terme d’une campagne qui pousse encore plus loin les combats spectaculaires de la série.",
-        "lt": "Užbaik DOOM Slayerio sagą paskutiniame mūšyje, nuo kurio priklauso visatos likimas. Pažadinęs senovinį blogį, turi suburti išblaškytus Sentinelų karius, pulti paskutinę pragaro tvirtovę ir prasiskinti kelią iki Tamsos valdovo. Antroji kampanijos dalis pateikia naujas kovų arenas, galingus priešus ir lemiamą akistatą. Tai intensyvus istorijos finalas, kuriame kiekvienas šūvis ir judesys turi reikšmę."
-      }
-    },
-    {
-      "new_plans": [
-        "essential",
-        "pc",
-        "premium",
-        "ultimate"
-      ],
-      "source_product_ids": [
-        "9N9LXX68LKWF"
-      ],
-      "leaving_plan_order": {},
-      "new": true,
-      "content_rating_age": 17,
-      "trailer_url": null,
-      "leaving_plans": [],
-      "description": "The Ancient Gods – Part Two is the epic conclusion to the DOOM Slayer’s Saga and the second campaign expansion to the critically acclaimed DOOM Eternal.",
-      "ubisoft_classics": false,
-      "content_rating_system": "ESRB",
-      "release_date": "March 18th, 2021",
-      "content_rating_value": "MATURE 17+",
-      "new_plan_order": {
-        "essential": 1,
-        "pc": 16,
-        "premium": 16,
-        "ultimate": 16
+      "plan_added_date_precision": {
+        "essential": "day",
+        "pc": "day",
+        "premium": "day",
+        "ultimate": "day"
       },
-      "premium": true,
-      "microsoft_product_type": "Game",
-      "plan_added_date_sources": {
-        "essential": "Microsoft PassMetadataByPassProductId",
-        "pc": "Microsoft PassMetadataByPassProductId",
-        "premium": "Microsoft PassMetadataByPassProductId",
-        "ultimate": "Microsoft PassMetadataByPassProductId"
-      },
+      "ultimate": true,
+      "product_id": "9N9LXX68LKWF",
       "url": "https://www.xbox.com/en-US/games/store/doom-eternal-the-ancient-gods-part-two-pc/9N9LXX68LKWF",
+      "release_date": "March 18th, 2021",
+      "developer": "id Software",
+      "content_rating_system": "ESRB",
+      "essential": true,
+      "screenshot_urls": [
+        "https://store-images.s-microsoft.com/image/apps.12657.14243883824176739.cbcfff65-214f-42eb-bf4d-f8e2d55d6f9e.56b5b3b1-a225-4fc2-94f6-8caeddab0193",
+        "https://store-images.s-microsoft.com/image/apps.28460.14243883824176739.cbcfff65-214f-42eb-bf4d-f8e2d55d6f9e.36b1f997-87e9-4345-b1c4-703260f041a3",
+        "https://store-images.s-microsoft.com/image/apps.59341.14243883824176739.cbcfff65-214f-42eb-bf4d-f8e2d55d6f9e.b323e6ba-8bff-4efe-91cb-cfe2e6fb2a2a",
+        "https://store-images.s-microsoft.com/image/apps.10878.14243883824176739.cbcfff65-214f-42eb-bf4d-f8e2d55d6f9e.ce73a17a-316e-4090-9a55-0c97888a6448",
+        "https://store-images.s-microsoft.com/image/apps.28786.14243883824176739.cbcfff65-214f-42eb-bf4d-f8e2d55d6f9e.a20130a8-c259-4035-96fb-37865434d068",
+        "https://store-images.s-microsoft.com/image/apps.7253.14243883824176739.cbcfff65-214f-42eb-bf4d-f8e2d55d6f9e.008132fd-e620-4b3b-a61b-c296ae743d45"
+      ],
+      "pc_game_pass": true,
+      "plan_added_dates": {
+        "essential": "Dec 1, 2026",
+        "pc": "Dec 1, 2026",
+        "premium": "Dec 1, 2026",
+        "ultimate": "Dec 1, 2026"
+      },
+      "microsoft_trailers_raw": [
+        {
+          "ClosedCaptionsURL": null,
+          "FormatURL": {
+            "Smooth": null,
+            "Dash": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/878d2ba9-7648-454f-b614-9c27e2734f48-AVS.mpd",
+            "Hls": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/878d2ba9-7648-454f-b614-9c27e2734f48-AVS.m3u8?packagedStreaming=true"
+          },
+          "PreviewImageURL": "https://store-images.s-microsoft.com/image/apps.16756.14042627103975188.9e5c3c03-16b3-4a74-a9cd-c41b8e8632d5.a5970a45-494b-4fad-a7fd-3a19008925e1",
+          "Caption": "The Ancient Gods, Part Two Official Launch Trailer"
+        }
+      ],
+      "leaving": false,
+      "gameplay_url": null,
       "related_games": [],
+      "content_rating_value": "MATURE 17+",
       "images": [
         {
           "kind": "poster",
@@ -40957,100 +40635,24 @@
           "source": "Microsoft"
         }
       ],
-      "genres": [
-        "Shooter"
-      ],
+      "new": true,
       "cover_url": "https://store-images.s-microsoft.com/image/apps.55245.14243883824176739.cbcfff65-214f-42eb-bf4d-f8e2d55d6f9e.c02ab960-3643-4f3d-86ba-0721993535c2",
-      "image_hero_url": "https://store-images.s-microsoft.com/image/apps.37270.14243883824176739.cbcfff65-214f-42eb-bf4d-f8e2d55d6f9e.cf597e85-bf9e-45f8-955c-b053cd9a810d",
-      "trailers": [
-        {
-          "title": "The Ancient Gods, Part Two Official Launch Trailer",
-          "url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/878d2ba9-7648-454f-b614-9c27e2734f48-AVS.m3u8?packagedStreaming=true",
-          "type": "hls",
-          "source": "Microsoft",
-          "dash_url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/878d2ba9-7648-454f-b614-9c27e2734f48-AVS.mpd",
-          "thumbnail_url": "https://store-images.s-microsoft.com/image/apps.16756.14042627103975188.9e5c3c03-16b3-4a74-a9cd-c41b8e8632d5.a5970a45-494b-4fad-a7fd-3a19008925e1"
-        }
-      ],
-      "leaving_dates": {},
-      "product_id": "9N9LXX68LKWF",
-      "leaving": false,
-      "essential": true,
-      "developer": "id Software",
-      "image_titled_hero_url": null,
-      "platforms": [
-        "PC (Microsoft Windows)"
-      ],
-      "name": "DOOM Eternal: The Ancient Gods - Part Two (PC)",
-      "microsoft_trailers_raw": [
-        {
-          "ClosedCaptionsURL": null,
-          "FormatURL": {
-            "Smooth": null,
-            "Dash": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/878d2ba9-7648-454f-b614-9c27e2734f48-AVS.mpd",
-            "Hls": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/878d2ba9-7648-454f-b614-9c27e2734f48-AVS.m3u8?packagedStreaming=true"
-          },
-          "PreviewImageURL": "https://store-images.s-microsoft.com/image/apps.16756.14042627103975188.9e5c3c03-16b3-4a74-a9cd-c41b8e8632d5.a5970a45-494b-4fad-a7fd-3a19008925e1",
-          "Caption": "The Ancient Gods, Part Two Official Launch Trailer"
-        }
-      ],
-      "screenshot_urls": [
-        "https://store-images.s-microsoft.com/image/apps.12657.14243883824176739.cbcfff65-214f-42eb-bf4d-f8e2d55d6f9e.56b5b3b1-a225-4fc2-94f6-8caeddab0193",
-        "https://store-images.s-microsoft.com/image/apps.28460.14243883824176739.cbcfff65-214f-42eb-bf4d-f8e2d55d6f9e.36b1f997-87e9-4345-b1c4-703260f041a3",
-        "https://store-images.s-microsoft.com/image/apps.59341.14243883824176739.cbcfff65-214f-42eb-bf4d-f8e2d55d6f9e.b323e6ba-8bff-4efe-91cb-cfe2e6fb2a2a",
-        "https://store-images.s-microsoft.com/image/apps.10878.14243883824176739.cbcfff65-214f-42eb-bf4d-f8e2d55d6f9e.ce73a17a-316e-4090-9a55-0c97888a6448",
-        "https://store-images.s-microsoft.com/image/apps.28786.14243883824176739.cbcfff65-214f-42eb-bf4d-f8e2d55d6f9e.a20130a8-c259-4035-96fb-37865434d068",
-        "https://store-images.s-microsoft.com/image/apps.7253.14243883824176739.cbcfff65-214f-42eb-bf4d-f8e2d55d6f9e.008132fd-e620-4b3b-a61b-c296ae743d45"
-      ],
-      "year": 2021,
-      "plan_added_date_platforms": {},
-      "ea_play": false,
       "plans": [
         "essential",
         "pc",
         "premium",
         "ultimate"
       ],
-      "pc_game_pass": true,
-      "ultimate": true,
-      "plan_added_date_precision": {
-        "essential": "day",
-        "pc": "day",
-        "premium": "day",
-        "ultimate": "day"
-      },
-      "plan_added_dates": {
-        "essential": "Dec 1, 2026",
-        "pc": "Dec 1, 2026",
-        "premium": "Dec 1, 2026",
-        "ultimate": "Dec 1, 2026"
-      },
+      "plan_added_date_platforms": {},
+      "year": 2021,
       "publisher": "Bethesda Softworks",
-      "gameplay_url": null,
-      "content_rating": {
-        "LongName": "MATURE 17+",
-        "Description": "For ages 17 and up",
-        "Age": 17,
-        "LogoUrl": "https://store-images.microsoft.com/image/global.53975.image.32437939-2f27-4e79-8431-5f5866f32908.3dc74b18-4153-423c-b367-bdcfd34ac658",
-        "RatingSystemUrl": "https://www.esrb.org/ratings-guide/",
-        "RatingSystem": "ESRB",
-        "LocalizedDescriptors": [
-          "Blood and Gore",
-          "Intense Violence"
-        ],
-        "LocalizedDisclaimers": [],
-        "LocalizedInteractiveElements": [
-          "Users Interact"
-        ]
-      },
-      "approximate_size_bytes": null,
-      "main_story_hours": 4,
-      "completionist_hours_type": "community_average",
+      "main_plus_extras_hours_type": "community_average",
       "main_story_hours_estimate_type": "hltb_main_story_average",
       "main_plus_extras_hours": 4,
-      "main_plus_extras_hours_type": "community_average",
-      "main_story_hours_type": "main_story",
       "completionist_hours": 5,
+      "main_story_hours_type": "main_story",
+      "main_story_hours": 4,
+      "completionist_hours_type": "community_average",
       "localized_descriptions": {
         "de": "Führe die Saga des DOOM Slayers in einem letzten Kampf zu ihrem Höhepunkt. Nachdem du ein uraltes Übel geweckt hast, musst du die verstreuten Sentinel-Krieger vereinen, die letzte Festung der Hölle belagern und dich bis zum Dunklen Lord vorkämpfen. Der zweite Teil der Kampagnenerweiterung bringt neue Schlachtfelder, mächtige Gegner und die entscheidende Konfrontation. Ein kompromissloses Finale, in dem jeder Treffer und jede Bewegung zählt.",
         "es": "La segunda expansión de DOOM Eternal pone el broche final a la saga del DOOM Slayer. Al desafiar a los dioses has despertado un mal ancestral. Reúne a las fuerzas dispersas de los Centinelas, asedia la última fortaleza del Infierno y enfréntate a su señor en una campaña que lleva la acción de la serie a una escala todavía mayor.",
@@ -46743,8 +46345,8 @@
       ],
       "leaving_plans": [],
       "new_plan_order": {
-        "pc": 32,
-        "ultimate": 30
+        "pc": 31,
+        "ultimate": 29
       },
       "leaving_plan_order": {},
       "plan_added_dates": {
@@ -53014,164 +52616,6 @@
       }
     },
     {
-      "name": "FINAL FANTASY",
-      "url": "https://www.xbox.com/en-US/games/store/final-fantasy/9P20JCF7BV93",
-      "plans": [
-        "pc",
-        "premium",
-        "ultimate"
-      ],
-      "new_plans": [],
-      "leaving_plans": [
-        "pc",
-        "premium",
-        "ultimate"
-      ],
-      "new_plan_order": {},
-      "leaving_plan_order": {
-        "pc": 4,
-        "premium": 4,
-        "ultimate": 4
-      },
-      "plan_added_dates": {
-        "pc": "Jan 8, 2026",
-        "premium": "Jan 8, 2026",
-        "ultimate": "Jan 8, 2026"
-      },
-      "leaving_dates": {
-        "pc": "Jan 1, 2027",
-        "premium": "Jan 1, 2027",
-        "ultimate": "Jan 1, 2027"
-      },
-      "release_date": "September 26th, 2024",
-      "year": 2024,
-      "description": "The original FINAL FANTASY comes to life with completely new graphics and audio as a 2D pixel remaster!",
-      "publisher": "SQUARE ENIX",
-      "cover_url": "https://store-images.s-microsoft.com/image/apps.23611.14497225432838110.c9bc6313-59b0-4390-ab1e-e37d38dd231a.cbf04c64-743e-4e15-b8da-11792dce36b6",
-      "screenshot_urls": [
-        "https://store-images.s-microsoft.com/image/apps.21642.14497225432838110.c9bc6313-59b0-4390-ab1e-e37d38dd231a.2ae64f06-f9d3-4720-b44d-0bbb851435e9",
-        "https://store-images.s-microsoft.com/image/apps.17413.14497225432838110.c9bc6313-59b0-4390-ab1e-e37d38dd231a.da7650ed-e683-4064-99d1-a2017de0f64e",
-        "https://store-images.s-microsoft.com/image/apps.28454.14497225432838110.c9bc6313-59b0-4390-ab1e-e37d38dd231a.7cf3c10e-a29f-442a-9da9-eeb7036f90ea",
-        "https://store-images.s-microsoft.com/image/apps.63711.14497225432838110.c9bc6313-59b0-4390-ab1e-e37d38dd231a.37c44131-1463-47a4-b2a9-59e76e696738",
-        "https://store-images.s-microsoft.com/image/apps.5365.14497225432838110.c9bc6313-59b0-4390-ab1e-e37d38dd231a.9835750b-8a1a-499b-b02e-e168ceb8c1b7",
-        "https://store-images.s-microsoft.com/image/apps.32314.14497225432838110.c9bc6313-59b0-4390-ab1e-e37d38dd231a.69ef31dc-945c-4dfa-bde8-1ed360936cb3",
-        "https://store-images.s-microsoft.com/image/apps.60428.14497225432838110.c9bc6313-59b0-4390-ab1e-e37d38dd231a.ef56052c-7016-46d4-a791-e2ffc097fe29",
-        "https://store-images.s-microsoft.com/image/apps.7237.14497225432838110.c9bc6313-59b0-4390-ab1e-e37d38dd231a.140d3484-e93d-45f0-827a-623198e24127",
-        "https://store-images.s-microsoft.com/image/apps.17344.14497225432838110.c9bc6313-59b0-4390-ab1e-e37d38dd231a.748669eb-2f3c-4653-ba6d-106add7b43b1",
-        "https://store-images.s-microsoft.com/image/apps.63454.14497225432838110.c9bc6313-59b0-4390-ab1e-e37d38dd231a.b749234a-012f-491c-96a0-8ad95a518759"
-      ],
-      "genres": [
-        "Role playing"
-      ],
-      "platforms": [
-        "Xbox Series X|S",
-        "PC (Microsoft Windows)",
-        "Cloud Gaming",
-        "Handheld"
-      ],
-      "plan_added_date_sources": {
-        "pc": "Microsoft PassMetadataByPassProductId",
-        "premium": "Microsoft PassMetadataByPassProductId",
-        "ultimate": "Microsoft PassMetadataByPassProductId"
-      },
-      "plan_added_date_precision": {
-        "pc": "day",
-        "premium": "day",
-        "ultimate": "day"
-      },
-      "plan_added_date_platforms": {},
-      "game_modes": [],
-      "game_style": [],
-      "essential": false,
-      "pc_game_pass": true,
-      "premium": true,
-      "ultimate": true,
-      "ea_play": false,
-      "ubisoft_classics": false,
-      "new": false,
-      "leaving": true,
-      "product_id": "9P20JCF7BV93",
-      "source_product_ids": [
-        "9P20JCF7BV93"
-      ],
-      "gameplay_url": null,
-      "microsoft_trailers_raw": [
-        {
-          "ClosedCaptionsURL": null,
-          "FormatURL": {
-            "Smooth": null,
-            "Dash": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/9ce43b7c-89ad-4432-9a87-bf75a3f3e447-AVS.mpd",
-            "Hls": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/9ce43b7c-89ad-4432-9a87-bf75a3f3e447-AVS.m3u8?packagedStreaming=true"
-          },
-          "PreviewImageURL": "https://store-images.s-microsoft.com/image/apps.45150.14497225432838110.c9bc6313-59b0-4390-ab1e-e37d38dd231a.ea4a30e5-3603-4d91-bbb8-d3e6f8f36593",
-          "Caption": "FINAL FANTASY"
-        }
-      ],
-      "approximate_size_bytes": 720748544,
-      "content_rating_value": "EVERYONE",
-      "content_rating": {
-        "LongName": "EVERYONE",
-        "Description": "For all ages",
-        "Age": 1,
-        "LogoUrl": "https://store-images.microsoft.com/image/global.23456.image.87f616db-3cfc-4611-b3b8-c57bbb87de71.7e7baf95-3edb-4b7c-a960-75e7537b07c9",
-        "RatingSystemUrl": "https://www.esrb.org/ratings-guide/",
-        "RatingSystem": "ESRB",
-        "LocalizedDescriptors": [
-          "Mild Fantasy Violence",
-          "Mild Suggestive Themes"
-        ],
-        "LocalizedDisclaimers": [],
-        "LocalizedInteractiveElements": []
-      },
-      "trailer_url": null,
-      "developer": null,
-      "content_rating_system": "ESRB",
-      "images": [
-        {
-          "kind": "poster",
-          "url": "https://store-images.s-microsoft.com/image/apps.23611.14497225432838110.c9bc6313-59b0-4390-ab1e-e37d38dd231a.cbf04c64-743e-4e15-b8da-11792dce36b6",
-          "source": "Microsoft"
-        },
-        {
-          "kind": "tile",
-          "url": "https://store-images.s-microsoft.com/image/apps.1297.14497225432838110.c9bc6313-59b0-4390-ab1e-e37d38dd231a.a3629331-43b4-4e38-8b8e-4edb20d76f93",
-          "source": "Microsoft"
-        },
-        {
-          "kind": "hero",
-          "url": "https://store-images.s-microsoft.com/image/apps.8396.14497225432838110.c9bc6313-59b0-4390-ab1e-e37d38dd231a.76a01602-8b6e-4e1d-8cee-b0e4e6e1a90f",
-          "source": "Microsoft"
-        },
-        {
-          "kind": "titled_hero",
-          "url": "https://store-images.s-microsoft.com/image/apps.21266.14497225432838110.c9bc6313-59b0-4390-ab1e-e37d38dd231a.b88d31d0-6499-4e19-b92e-c605c2ccef5c",
-          "source": "Microsoft"
-        }
-      ],
-      "related_games": [],
-      "image_hero_url": "https://store-images.s-microsoft.com/image/apps.8396.14497225432838110.c9bc6313-59b0-4390-ab1e-e37d38dd231a.76a01602-8b6e-4e1d-8cee-b0e4e6e1a90f",
-      "content_rating_age": 1,
-      "trailers": [
-        {
-          "title": "FINAL FANTASY",
-          "url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/9ce43b7c-89ad-4432-9a87-bf75a3f3e447-AVS.m3u8?packagedStreaming=true",
-          "type": "hls",
-          "source": "Microsoft",
-          "dash_url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/9ce43b7c-89ad-4432-9a87-bf75a3f3e447-AVS.mpd",
-          "thumbnail_url": "https://store-images.s-microsoft.com/image/apps.45150.14497225432838110.c9bc6313-59b0-4390-ab1e-e37d38dd231a.ea4a30e5-3603-4d91-bbb8-d3e6f8f36593"
-        }
-      ],
-      "microsoft_product_type": "Game",
-      "image_titled_hero_url": "https://store-images.s-microsoft.com/image/apps.21266.14497225432838110.c9bc6313-59b0-4390-ab1e-e37d38dd231a.b88d31d0-6499-4e19-b92e-c605c2ccef5c",
-      "localized_descriptions": {
-        "de": "Final Fantasy Pixel Remaster lässt dich das Abenteuer erleben, mit dem eine der bekanntesten Rollenspielreihen begann. Vier Krieger des Lichts brechen auf, um die Macht der Elementarkristalle wiederherzustellen und das Gleichgewicht der Welt zu retten. Stelle deine Gruppe aus verschiedenen Berufen zusammen, erkunde Städte und Dungeons und kämpfe in rundenbasierten Gefechten. Die überarbeitete Präsentation bewahrt den Charme des Originals und macht den Klassiker zugänglicher für eine neue Generation.",
-        "en": "Final Fantasy yra legendinės vaidmenų žaidimų serijos pradžia, čia pateikiama atnaujinta 2D pikselių versija su nauja grafika ir garsu. Suburkite herojų komandą, keliaukite per fantastinį pasaulį ir kovokite su priešais, siekdami atkurti pusiausvyrą. Klasikinė istorija, veikėjų tobulinimas ir retro stilius išlaiko originalaus nuotykio dvasią.",
-        "es": "Comienza una aventura que dio forma a una de las grandes sagas del RPG japonés con FINAL FANTASY, el primer capítulo de la serie. Elige un grupo de cuatro Guerreros de la Luz entre distintas clases, como guerrero, monje, ladrón, mago blanco, mago negro y mago rojo, y emprende un viaje para restaurar el equilibrio de los cuatro cristales. Explora pueblos, mazmorras y continentes, compra equipo y aprende hechizos mientras te enfrentas a monstruos mediante combates por turnos. La versión Pixel Remaster conserva la historia original y actualiza la presentación con gráficos pixel art renovados, música reorganizada y mejoras de interfaz. Una oportunidad para descubrir el origen de FINAL FANTASY y disfrutar de un RPG clásico.",
-        "fr": "Avec Final Fantasy, prenez part à une expérience de jeu de rôle où chaque défi vous donne l’occasion d’affiner votre manière de jouer. Le jeu est paru en 2021. La progression repose sur l’expérimentation : testez plusieurs stratégies, perfectionnez vos réflexes et exploitez les options à votre disposition. Préparez-vous à expérimenter, à progresser et à relever les défis à votre manière.",
-        "lt": "Final Fantasy yra legendinės vaidmenų žaidimų serijos pradžia, čia pateikiama atnaujinta 2D pikselių versija su nauja grafika ir garsu. Suburkite herojų komandą, keliaukite per fantastinį pasaulį ir kovokite su priešais, siekdami atkurti pusiausvyrą. Klasikinė istorija, veikėjų tobulinimas ir retro stilius išlaiko originalaus nuotykio dvasią."
-      }
-    },
-    {
       "name": "FINAL FANTASY II",
       "url": "https://www.xbox.com/en-US/games/store/final-fantasy-ii/9P8S1MN4066K",
       "plans": [
@@ -54106,9 +53550,9 @@
       ],
       "leaving_plans": [],
       "new_plan_order": {
-        "pc": 33,
+        "pc": 32,
         "premium": 32,
-        "ultimate": 32
+        "ultimate": 31
       },
       "leaving_plan_order": {},
       "plan_added_dates": {
@@ -54612,8 +54056,8 @@
       ],
       "leaving_plans": [],
       "new_plan_order": {
-        "pc": 34,
-        "ultimate": 33
+        "pc": 33,
+        "ultimate": 32
       },
       "leaving_plan_order": {},
       "plan_added_dates": {
@@ -54786,8 +54230,8 @@
       ],
       "leaving_plans": [],
       "new_plan_order": {
-        "pc": 28,
-        "ultimate": 27
+        "pc": 27,
+        "ultimate": 26
       },
       "leaving_plan_order": {},
       "plan_added_dates": {
@@ -56081,8 +55525,8 @@
         "Racing & flying"
       ],
       "platforms": [
-        "PC (Microsoft Windows)",
         "Xbox Series X|S",
+        "PC (Microsoft Windows)",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {
@@ -57039,9 +56483,9 @@
         "Shooter"
       ],
       "platforms": [
+        "PC (Microsoft Windows)",
         "Xbox One",
         "Xbox Series X|S",
-        "PC (Microsoft Windows)",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {
@@ -60351,9 +59795,9 @@
       "leaving_plans": [],
       "new_plan_order": {
         "essential": 4,
-        "pc": 23,
+        "pc": 22,
         "premium": 28,
-        "ultimate": 23
+        "ultimate": 22
       },
       "leaving_plan_order": {},
       "plan_added_dates": {
@@ -60483,8 +59927,8 @@
       ],
       "leaving_plans": [],
       "new_plan_order": {
-        "pc": 36,
-        "ultimate": 35
+        "pc": 35,
+        "ultimate": 34
       },
       "leaving_plan_order": {},
       "plan_added_dates": {
@@ -62647,8 +62091,8 @@
         "Shooter"
       ],
       "platforms": [
-        "PC (Microsoft Windows)",
         "Xbox Series X|S",
+        "PC (Microsoft Windows)",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {
@@ -66300,8 +65744,8 @@
       ],
       "leaving_plans": [],
       "new_plan_order": {
-        "pc": 26,
-        "ultimate": 25
+        "pc": 25,
+        "ultimate": 24
       },
       "leaving_plan_order": {},
       "plan_added_dates": {
@@ -66454,162 +65898,6 @@
         "es": "Hope Song, de diecisiete años, creía que los exámenes nacionales eran su mayor preocupación. Al volver a casa encuentra el apartamento saqueado y a sus dos padres desaparecidos. Investiga el misterio desde la mirada de una joven artista, convierte sus dibujos en pruebas y sigue pistas que hacen cada vez más inquietante la desaparición de su familia.",
         "fr": "Hope Song, dix-sept ans, pensait que ses examens étaient son plus grand souci. En rentrant chez elle, elle découvre pourtant un appartement saccagé et ses deux parents disparus. Menez l'enquête à travers le regard d'une jeune artiste, transformez ses croquis en preuves et suivez des indices qui rendent peu à peu cette disparition familiale de plus en plus inquiétante.",
         "lt": "Septyniolikmetė Hope Song manė, kad didžiausias jos rūpestis yra valstybiniai egzaminai. Tačiau grįžusi namo ji randa nusiaubtą butą ir dingusius abu tėvus. Tyrinėk paslaptį jaunos menininkės akimis, paversk eskizus įkalčiais, sek pėdsakais ir po kiekvieno atsakymo atrask vis keistesnes šeimos dingimo aplinkybes."
-      }
-    },
-    {
-      "name": "House Flipper",
-      "url": "https://www.xbox.com/en-US/games/store/house-flipper/9NBFGKQLMV33",
-      "plans": [
-        "pc",
-        "premium",
-        "ultimate"
-      ],
-      "new_plans": [],
-      "leaving_plans": [
-        "pc",
-        "premium",
-        "ultimate"
-      ],
-      "new_plan_order": {},
-      "leaving_plan_order": {
-        "pc": 0,
-        "premium": 0,
-        "ultimate": 0
-      },
-      "plan_added_dates": {
-        "pc": "Jun 30, 2022",
-        "premium": "Aug 12, 2024",
-        "ultimate": "Jun 30, 2022"
-      },
-      "leaving_dates": {
-        "pc": "Jan 1, 2027",
-        "premium": "Jan 1, 2027",
-        "ultimate": "Jan 1, 2027"
-      },
-      "release_date": "February 26th, 2020",
-      "year": 2020,
-      "description": "House Flipper is a unique chance to become a one-man renovation crew. Buy, repair and remodel devastated houses. Give them a second life and sell them at a profit!",
-      "developer": "Frozen District",
-      "publisher": "Frozen District",
-      "cover_url": "https://store-images.s-microsoft.com/image/apps.37810.13518543789452586.33e180bb-4f0b-4a39-b1c8-cde6206c1eb3.10ce0025-264d-4dfc-bf77-75601b68ec7e",
-      "screenshot_urls": [
-        "https://store-images.s-microsoft.com/image/apps.40120.13518543789452586.d00503fa-1953-4be5-a205-5e65a56ab2f0.ce5ec2b0-5da5-4bf5-aa44-a89de53cdf01",
-        "https://store-images.s-microsoft.com/image/apps.528.13518543789452586.d00503fa-1953-4be5-a205-5e65a56ab2f0.a42990fc-1d67-4873-89ff-89f86114e9ab",
-        "https://store-images.s-microsoft.com/image/apps.64701.13518543789452586.d00503fa-1953-4be5-a205-5e65a56ab2f0.52ed793c-90b0-4076-ac8c-059924066e65",
-        "https://store-images.s-microsoft.com/image/apps.24094.13518543789452586.d00503fa-1953-4be5-a205-5e65a56ab2f0.68c80f66-b872-4626-adcb-a1278000798f",
-        "https://store-images.s-microsoft.com/image/apps.48298.13518543789452586.d00503fa-1953-4be5-a205-5e65a56ab2f0.fe238e61-c3be-46d8-8e13-df9bacadcfad",
-        "https://store-images.s-microsoft.com/image/apps.47589.13518543789452586.d00503fa-1953-4be5-a205-5e65a56ab2f0.9ad5c465-0764-4925-9cdb-2620a4a61d14",
-        "https://store-images.s-microsoft.com/image/apps.14225.13518543789452586.d00503fa-1953-4be5-a205-5e65a56ab2f0.70db5a79-613b-44a8-8a8d-09f05ecc3807",
-        "https://store-images.s-microsoft.com/image/apps.30025.13518543789452586.d00503fa-1953-4be5-a205-5e65a56ab2f0.2adbaf0c-a6c3-4f06-a7a4-efb25f4402d3",
-        "https://store-images.s-microsoft.com/image/apps.49925.13518543789452586.d00503fa-1953-4be5-a205-5e65a56ab2f0.3e509c7c-337c-4716-ab4a-1d521c4c3061",
-        "https://store-images.s-microsoft.com/image/apps.24565.13518543789452586.d00503fa-1953-4be5-a205-5e65a56ab2f0.c80c3298-32af-448d-8984-90d7549c0908"
-      ],
-      "genres": [
-        "Simulation"
-      ],
-      "platforms": [
-        "PC (Microsoft Windows)",
-        "Xbox One",
-        "Xbox Series X|S",
-        "Cloud Gaming",
-        "Handheld"
-      ],
-      "plan_added_date_sources": {
-        "pc": "Microsoft PassMetadataByPassProductId",
-        "premium": "Microsoft PassMetadataByPassProductId",
-        "ultimate": "Microsoft PassMetadataByPassProductId"
-      },
-      "plan_added_date_precision": {
-        "pc": "day",
-        "premium": "day",
-        "ultimate": "day"
-      },
-      "plan_added_date_platforms": {},
-      "game_modes": [],
-      "game_style": [],
-      "essential": false,
-      "pc_game_pass": true,
-      "premium": true,
-      "ultimate": true,
-      "ea_play": false,
-      "ubisoft_classics": false,
-      "new": false,
-      "leaving": true,
-      "product_id": "9NBFGKQLMV33",
-      "source_product_ids": [
-        "9NBFGKQLMV33"
-      ],
-      "gameplay_url": null,
-      "microsoft_trailers_raw": [
-        {
-          "ClosedCaptionsURL": null,
-          "FormatURL": {
-            "Smooth": null,
-            "Dash": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/3c97693d-0aee-40c9-8d86-b75b5f4bf7d5-AVS.mpd",
-            "Hls": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/3c97693d-0aee-40c9-8d86-b75b5f4bf7d5-AVS.m3u8?packagedStreaming=true"
-          },
-          "PreviewImageURL": "https://store-images.s-microsoft.com/image/apps.23409.13518543789452586.d00503fa-1953-4be5-a205-5e65a56ab2f0.ad70144e-f5f4-42f9-b8b0-03abd79ad26f",
-          "Caption": "House Flipper Official Trailer"
-        }
-      ],
-      "approximate_size_bytes": 10679533568,
-      "content_rating_value": "EVERYONE",
-      "content_rating": {
-        "LongName": "EVERYONE",
-        "Description": "For all ages",
-        "Age": 1,
-        "LogoUrl": "https://store-images.microsoft.com/image/global.23456.image.87f616db-3cfc-4611-b3b8-c57bbb87de71.7e7baf95-3edb-4b7c-a960-75e7537b07c9",
-        "RatingSystemUrl": "https://www.esrb.org/ratings-guide/",
-        "RatingSystem": "ESRB",
-        "LocalizedDescriptors": [],
-        "LocalizedDisclaimers": [],
-        "LocalizedInteractiveElements": []
-      },
-      "trailer_url": null,
-      "content_rating_system": "ESRB",
-      "images": [
-        {
-          "kind": "poster",
-          "url": "https://store-images.s-microsoft.com/image/apps.37810.13518543789452586.33e180bb-4f0b-4a39-b1c8-cde6206c1eb3.10ce0025-264d-4dfc-bf77-75601b68ec7e",
-          "source": "Microsoft"
-        },
-        {
-          "kind": "tile",
-          "url": "https://store-images.s-microsoft.com/image/apps.46741.13518543789452586.33e180bb-4f0b-4a39-b1c8-cde6206c1eb3.63c679bb-4c3c-42c4-81bf-e3b3666a61b6",
-          "source": "Microsoft"
-        },
-        {
-          "kind": "hero",
-          "url": "https://store-images.s-microsoft.com/image/apps.24765.13518543789452586.d00503fa-1953-4be5-a205-5e65a56ab2f0.794e8686-f38a-4418-9fa5-d9047bf4d77b",
-          "source": "Microsoft"
-        },
-        {
-          "kind": "titled_hero",
-          "url": "https://store-images.s-microsoft.com/image/apps.58037.13518543789452586.33e180bb-4f0b-4a39-b1c8-cde6206c1eb3.47a56d55-fa94-44dd-b77d-46d94e589cdd",
-          "source": "Microsoft"
-        }
-      ],
-      "related_games": [],
-      "image_hero_url": "https://store-images.s-microsoft.com/image/apps.24765.13518543789452586.d00503fa-1953-4be5-a205-5e65a56ab2f0.794e8686-f38a-4418-9fa5-d9047bf4d77b",
-      "content_rating_age": 1,
-      "trailers": [
-        {
-          "title": "House Flipper Official Trailer",
-          "url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/3c97693d-0aee-40c9-8d86-b75b5f4bf7d5-AVS.m3u8?packagedStreaming=true",
-          "type": "hls",
-          "source": "Microsoft",
-          "dash_url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/3c97693d-0aee-40c9-8d86-b75b5f4bf7d5-AVS.mpd",
-          "thumbnail_url": "https://store-images.s-microsoft.com/image/apps.23409.13518543789452586.d00503fa-1953-4be5-a205-5e65a56ab2f0.ad70144e-f5f4-42f9-b8b0-03abd79ad26f"
-        }
-      ],
-      "microsoft_product_type": "Game",
-      "image_titled_hero_url": "https://store-images.s-microsoft.com/image/apps.58037.13518543789452586.33e180bb-4f0b-4a39-b1c8-cde6206c1eb3.47a56d55-fa94-44dd-b77d-46d94e589cdd",
-      "localized_descriptions": {
-        "de": "Werde zum Ein-Personen-Renovierungsteam und verwandle heruntergekommene Häuser in begehrte Immobilien. Räume Schutt weg, repariere beschädigte Räume, streiche Wände und gestalte die Einrichtung nach deinen Vorstellungen. Mit verdientem Geld kannst du größere Objekte kaufen, umfassend renovieren und anschließend mit Gewinn verkaufen.",
-        "en": "House Flipper is a unique chance to become the one-man renovating crew. You've got to earn it around here before you purchase your first property. No worries though!",
-        "es": "Compra, limpia y transforma viviendas en House Flipper, una simulación de reformas en la que empiezas con trabajos sencillos y puedes acabar gestionando tus propios proyectos inmobiliarios. Recoge basura, limpia habitaciones, pinta paredes, instala muebles y repara elementos deteriorados para devolver vida a casas de todo tipo. A medida que completas encargos, ganas dinero y mejoras tus herramientas, lo que permite abordar reformas más complejas y diseñar interiores a tu gusto. También puedes comprar propiedades, remodelarlas y venderlas para obtener beneficios. Una experiencia relajante para amantes del diseño de interiores, la decoración y los juegos de simulación con progreso tangible.",
-        "fr": "Achetez des maisons délabrées, rénovez-les et transformez-les en propriétés attrayantes. Nettoyez, peignez, réparez les installations et choisissez le mobilier pour répondre aux attentes des clients ou créer votre intérieur idéal. La progression vous permet d’acquérir de meilleurs outils et de prendre en charge des projets plus ambitieux.",
-        "lt": "House Flipper suteikia unikalią galimybę tapti vieno žmogaus namų renovacijos komanda. Jums teks sunkiai padirbėti, valant šiukšles ir atliekant smulkius remonto darbus, kol sukaupsite pakankamai pinigų savo pirmajam nekilnojamam turtui įsigyti. Atnaujinkite senus namus, išgriaukite sienas ir parduokite juos su dideliu pelnu."
       }
     },
     {
@@ -69110,9 +68398,9 @@
       ],
       "leaving_plans": [],
       "new_plan_order": {
-        "pc": 25,
+        "pc": 24,
         "premium": 29,
-        "ultimate": 24
+        "ultimate": 23
       },
       "leaving_plan_order": {},
       "plan_added_dates": {
@@ -71879,170 +71167,6 @@
         "es": "Forma equipo y compite en la Grieta del Invocador en League of Legends, el MOBA gratuito de Riot Games. Dos equipos de cinco jugadores eligen campeones con habilidades y funciones distintas y trabajan para destruir el nexo rival. Durante cada partida consigues oro y experiencia derrotando súbditos, campeones y objetivos neutrales, y utilizas esos recursos para comprar objetos que potencian tu personaje. La estrategia combina control de carriles, visión del mapa, coordinación en equipo y decisiones sobre cuándo luchar por objetivos como dragones o el Barón Nashor. Con una amplia selección de campeones y actualizaciones periódicas, cada partida plantea nuevas combinaciones y desafíos competitivos.",
         "fr": "Entrez dans l’arène de League of Legends, le jeu de stratégie compétitif en équipe de Riot Games. Choisissez un champion doté de compétences uniques, collaborez avec vos coéquipiers et cherchez à détruire le Nexus adverse. La coordination, la connaissance de la carte et la maîtrise de votre personnage font la différence.",
         "lt": "League of Legends yra greito tempo, itin konkurencingas internetinis žaidimas, kuris tobulai sujungia realaus laiko strategijos intensyvumą su RPG elementais. Dvi komandos, sudarytos iš galingų čempionų, kovoja viena prieš kitą įvairiuose mūšio laukuose. Turėdami milžinišką ir nuolat augantį čempionų pasirinkimą, raskite savo tobulą žaidimo stilių."
-      }
-    },
-    {
-      "name": "Legend of Mana",
-      "url": "https://www.xbox.com/en-US/games/store/legend-of-mana/9P2S2QVRB97N",
-      "plans": [
-        "pc",
-        "premium",
-        "ultimate"
-      ],
-      "new_plans": [],
-      "leaving_plans": [
-        "pc",
-        "premium",
-        "ultimate"
-      ],
-      "new_plan_order": {},
-      "leaving_plan_order": {
-        "pc": 5,
-        "premium": 5,
-        "ultimate": 5
-      },
-      "plan_added_dates": {
-        "pc": "Sep 26, 2024",
-        "premium": "Jul 2, 2025",
-        "ultimate": "Sep 26, 2024"
-      },
-      "leaving_dates": {
-        "pc": "Jan 1, 2027",
-        "premium": "Jan 1, 2027",
-        "ultimate": "Jan 1, 2027"
-      },
-      "release_date": "September 26th, 2024",
-      "year": 2024,
-      "description": "Loved by Mana fans since its original release in 1999, Legend of Mana comes to Xbox as an HD Remaster, 25 years after its original release.",
-      "developer": "SQUARE ENIX",
-      "publisher": "SQUARE ENIX",
-      "cover_url": "https://store-images.s-microsoft.com/image/apps.48887.14556235508309133.ebb6dc1c-004f-4bb2-8ce7-f545c53b97d2.a687bfc3-c900-4f53-8b7f-d6db8207d4e3",
-      "screenshot_urls": [
-        "https://store-images.s-microsoft.com/image/apps.35302.14556235508309133.ebb6dc1c-004f-4bb2-8ce7-f545c53b97d2.e13b7e9b-7d1b-414a-9910-e040838eeee9",
-        "https://store-images.s-microsoft.com/image/apps.65260.14556235508309133.ebb6dc1c-004f-4bb2-8ce7-f545c53b97d2.ec1ae0d8-a916-4a9a-8c48-e8eec9b68ae6",
-        "https://store-images.s-microsoft.com/image/apps.43208.14556235508309133.ebb6dc1c-004f-4bb2-8ce7-f545c53b97d2.f5f8aeea-c1a4-4744-9702-9b52788ebbfd",
-        "https://store-images.s-microsoft.com/image/apps.34334.14556235508309133.ebb6dc1c-004f-4bb2-8ce7-f545c53b97d2.d631f27a-92c0-4960-a66b-ce6cf80d5e1a",
-        "https://store-images.s-microsoft.com/image/apps.23935.14556235508309133.ebb6dc1c-004f-4bb2-8ce7-f545c53b97d2.35431592-fd0f-43e9-a058-5ca837f2e3eb",
-        "https://store-images.s-microsoft.com/image/apps.64627.14556235508309133.ebb6dc1c-004f-4bb2-8ce7-f545c53b97d2.0cc00587-9a0b-4c9d-8b92-d80c5cf2ba7e",
-        "https://store-images.s-microsoft.com/image/apps.50767.14556235508309133.ebb6dc1c-004f-4bb2-8ce7-f545c53b97d2.be3b8e63-7773-4af7-9a51-5f149ea41b7b",
-        "https://store-images.s-microsoft.com/image/apps.65030.14556235508309133.ebb6dc1c-004f-4bb2-8ce7-f545c53b97d2.5f3dbc83-9160-4bcf-90a8-220586bb1435",
-        "https://store-images.s-microsoft.com/image/apps.49881.14556235508309133.ebb6dc1c-004f-4bb2-8ce7-f545c53b97d2.0d0566dc-02ba-4683-8190-47b348e28d2c",
-        "https://store-images.s-microsoft.com/image/apps.63072.14556235508309133.ebb6dc1c-004f-4bb2-8ce7-f545c53b97d2.da346083-da34-46fb-8611-6f3c24654efb",
-        "https://store-images.s-microsoft.com/image/apps.6759.14556235508309133.ebb6dc1c-004f-4bb2-8ce7-f545c53b97d2.4ed89569-aaad-4526-8b1e-2f5445202ba8"
-      ],
-      "genres": [
-        "Role playing",
-        "Action & adventure",
-        "Classics"
-      ],
-      "platforms": [
-        "Xbox Series X|S",
-        "PC (Microsoft Windows)",
-        "Cloud Gaming",
-        "Handheld"
-      ],
-      "plan_added_date_sources": {
-        "pc": "Microsoft PassMetadataByPassProductId",
-        "premium": "Microsoft PassMetadataByPassProductId",
-        "ultimate": "Microsoft PassMetadataByPassProductId"
-      },
-      "plan_added_date_precision": {
-        "pc": "day",
-        "premium": "day",
-        "ultimate": "day"
-      },
-      "plan_added_date_platforms": {},
-      "game_modes": [],
-      "game_style": [],
-      "essential": false,
-      "pc_game_pass": true,
-      "premium": true,
-      "ultimate": true,
-      "ea_play": false,
-      "ubisoft_classics": false,
-      "new": false,
-      "leaving": true,
-      "product_id": "9P2S2QVRB97N",
-      "source_product_ids": [
-        "9P2S2QVRB97N"
-      ],
-      "gameplay_url": null,
-      "microsoft_trailers_raw": [
-        {
-          "ClosedCaptionsURL": null,
-          "FormatURL": {
-            "Smooth": null,
-            "Dash": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/50358d71-19f6-46ed-a7e0-e6fc3d99aab2-AVS.mpd",
-            "Hls": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/50358d71-19f6-46ed-a7e0-e6fc3d99aab2-AVS.m3u8?packagedStreaming=true"
-          },
-          "PreviewImageURL": "https://store-images.s-microsoft.com/image/apps.14750.14556235508309133.ebb6dc1c-004f-4bb2-8ce7-f545c53b97d2.c0f91b0e-f7f8-4228-a5a9-cc84231e2ee2",
-          "Caption": "Legend of Mana"
-        }
-      ],
-      "approximate_size_bytes": 10284937216,
-      "content_rating_value": "TEEN",
-      "content_rating": {
-        "LongName": "TEEN",
-        "Description": "For ages 13 and up",
-        "Age": 13,
-        "LogoUrl": "https://store-images.microsoft.com/image/global.17268.image.4cc004ee-a56d-4f11-ae99-67a89379b743.13d51d69-d3ba-4760-8fdf-f996abafa50a",
-        "RatingSystemUrl": "https://www.esrb.org/ratings-guide/",
-        "RatingSystem": "ESRB",
-        "LocalizedDescriptors": [
-          "Blood",
-          "Fantasy Violence",
-          "Mild Language",
-          "Suggestive Themes",
-          "Use of Tobacco"
-        ],
-        "LocalizedDisclaimers": [],
-        "LocalizedInteractiveElements": []
-      },
-      "trailer_url": null,
-      "content_rating_system": "ESRB",
-      "images": [
-        {
-          "kind": "poster",
-          "url": "https://store-images.s-microsoft.com/image/apps.48887.14556235508309133.ebb6dc1c-004f-4bb2-8ce7-f545c53b97d2.a687bfc3-c900-4f53-8b7f-d6db8207d4e3",
-          "source": "Microsoft"
-        },
-        {
-          "kind": "tile",
-          "url": "https://store-images.s-microsoft.com/image/apps.16688.14556235508309133.ebb6dc1c-004f-4bb2-8ce7-f545c53b97d2.bab2a1d5-8514-4e62-bcc7-043af5211f78",
-          "source": "Microsoft"
-        },
-        {
-          "kind": "hero",
-          "url": "https://store-images.s-microsoft.com/image/apps.7653.14556235508309133.ebb6dc1c-004f-4bb2-8ce7-f545c53b97d2.3e0cd699-9bc4-45d1-a038-7341b45f13d4",
-          "source": "Microsoft"
-        },
-        {
-          "kind": "titled_hero",
-          "url": "https://store-images.s-microsoft.com/image/apps.14750.14556235508309133.ebb6dc1c-004f-4bb2-8ce7-f545c53b97d2.c0f91b0e-f7f8-4228-a5a9-cc84231e2ee2",
-          "source": "Microsoft"
-        }
-      ],
-      "related_games": [],
-      "image_hero_url": "https://store-images.s-microsoft.com/image/apps.7653.14556235508309133.ebb6dc1c-004f-4bb2-8ce7-f545c53b97d2.3e0cd699-9bc4-45d1-a038-7341b45f13d4",
-      "content_rating_age": 13,
-      "trailers": [
-        {
-          "title": "Legend of Mana",
-          "url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/50358d71-19f6-46ed-a7e0-e6fc3d99aab2-AVS.m3u8?packagedStreaming=true",
-          "type": "hls",
-          "source": "Microsoft",
-          "dash_url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/50358d71-19f6-46ed-a7e0-e6fc3d99aab2-AVS.mpd",
-          "thumbnail_url": "https://store-images.s-microsoft.com/image/apps.14750.14556235508309133.ebb6dc1c-004f-4bb2-8ce7-f545c53b97d2.c0f91b0e-f7f8-4228-a5a9-cc84231e2ee2"
-        }
-      ],
-      "microsoft_product_type": "Game",
-      "image_titled_hero_url": "https://store-images.s-microsoft.com/image/apps.14750.14556235508309133.ebb6dc1c-004f-4bb2-8ce7-f545c53b97d2.c0f91b0e-f7f8-4228-a5a9-cc84231e2ee2",
-      "localized_descriptions": {
-        "de": "Begib dich auf die Suche nach dem sagenumwobenen Mana-Baum und erschaffe die Welt von Fa'Diel auf deine eigene Weise. Platziere besondere Artefakte auf einer zunächst leeren Karte, um Städte, Dungeons und neue Geschichten entstehen zu lassen. Erkunde die Gebiete, triff ungewöhnliche Figuren und kämpfe gegen fantastische Kreaturen.",
-        "en": "Set off on a journey to find the mystical Mana Tree seen in a dream, before discovering... the world map is empty! During your travels, you’ll acquire special artifacts; place these wherever you’d like on the map to bring towns and dungeons to life and advance the story.",
-        "es": "Explora un mundo que tú mismo ayudas a reconstruir en Legend of Mana, un RPG de acción de Square Enix con un sistema de creación del mapa poco habitual. Al encontrar artefactos, puedes colocarlos en distintas zonas para hacer aparecer ciudades, mazmorras y regiones, dando forma al mundo y al orden en que descubres sus historias. Viaja con compañeros, combate criaturas en tiempo real y reúne materiales para fabricar armas, armaduras e instrumentos. Sus múltiples líneas argumentales y personajes ofrecen aventuras que pueden descubrirse en distinto orden, mientras que el estilo artístico dibujado a mano y la música crean una atmósfera de cuento. Una experiencia para fans del rol japonés clásico y la exploración libre.",
-        "fr": "Partez reconstruire le monde de Fa’Diel dans ce jeu de rôle d’action au style artistique dessiné à la main. Placez des artefacts sur la carte pour faire apparaître villes et donjons, rencontrez des personnages et suivez des histoires qui s’entrecroisent. Le système de création du monde donne une place importante à l’exploration et à vos choix.",
-        "lt": "Legend of Mana yra veiksmo vaidmenų žaidimas, kuriame leidžiatės ieškoti sapne regėto Mana medžio ir atrandate tuščią pasaulio žemėlapį. Rinkite ypatingus artefaktus ir patys dėliokite juos žemėlapyje, kad atsirastų miestai, požemiai bei naujos istorijos. Keliaukite po Fa'Diel pasaulį, sutikite įsimintinų veikėjų, kovokite su pabaisomis ir atlikite užduotis. Atnaujintoje versijoje galima rinktis naują arba originalų garso takelį."
       }
     },
     {
@@ -77725,9 +76849,9 @@
       "leaving_plans": [],
       "new_plan_order": {
         "essential": 5,
-        "pc": 29,
+        "pc": 28,
         "premium": 31,
-        "ultimate": 28
+        "ultimate": 27
       },
       "leaving_plan_order": {},
       "plan_added_dates": {
@@ -81685,7 +80809,7 @@
       ],
       "leaving_plans": [],
       "new_plan_order": {
-        "ultimate": 31
+        "ultimate": 30
       },
       "leaving_plan_order": {},
       "plan_added_dates": {
@@ -81841,7 +80965,7 @@
       ],
       "leaving_plans": [],
       "new_plan_order": {
-        "ultimate": 32
+        "ultimate": 31
       },
       "leaving_plan_order": {},
       "plan_added_dates": {
@@ -84952,188 +84076,6 @@
     },
     {
       "game_modes": [
-        "Single-Player",
-        "Multiplayer"
-      ],
-      "game_style": [
-        "Action",
-        "Comedy",
-        "Kids",
-        "Party"
-      ],
-      "playtime_category": "Tight Campaign",
-      "playtime_hours": "6-9 Hours",
-      "community_total": 3,
-      "community_status_counts": {
-        "queued": 1,
-        "completed": 1,
-        "no_interest": 1
-      },
-      "name": "Nickelodeon All-Star Brawl 2",
-      "url": "https://www.xbox.com/en-US/games/store/nickelodeon-all-star-brawl-2/9PN0LC4CNLPT",
-      "plans": [
-        "pc",
-        "premium",
-        "ultimate"
-      ],
-      "new_plans": [],
-      "leaving_plans": [
-        "pc",
-        "premium",
-        "ultimate"
-      ],
-      "new_plan_order": {},
-      "leaving_plan_order": {
-        "pc": 6,
-        "premium": 6,
-        "ultimate": 6
-      },
-      "plan_added_dates": {
-        "pc": "Jul 3, 2024",
-        "premium": "Aug 12, 2024",
-        "ultimate": "Jul 3, 2024"
-      },
-      "leaving_dates": {
-        "pc": "Jan 1, 2027",
-        "premium": "Jan 1, 2027",
-        "ultimate": "Jan 1, 2027"
-      },
-      "release_date": "November 14th, 2023",
-      "year": 2023,
-      "description": "Nickelodeon All-Star Brawl 2 lets you duke it out with the biggest and best fighting character roster yet! Choose your favorite brawlers, master their unique move sets, and use all-new powerful Supers to land the finishing blow with friends or across a unique, roguelike player campaign!",
-      "developer": "Fair Play Labs",
-      "publisher": "GameMill Entertainment",
-      "cover_url": "https://store-images.s-microsoft.com/image/apps.31475.14288058754217024.34c1b6b9-953f-418c-9ab0-c1ebd8ce9cbc.7e8f6172-8fe3-4dca-9c2e-ccd81356e743",
-      "screenshot_urls": [
-        "https://store-images.s-microsoft.com/image/apps.44156.14288058754217024.34c1b6b9-953f-418c-9ab0-c1ebd8ce9cbc.b25736ae-774f-4e70-928a-efb09856457d",
-        "https://store-images.s-microsoft.com/image/apps.57777.14288058754217024.34c1b6b9-953f-418c-9ab0-c1ebd8ce9cbc.bdf39b4e-edd8-44f3-beee-315a8b713be0",
-        "https://store-images.s-microsoft.com/image/apps.2267.14288058754217024.34c1b6b9-953f-418c-9ab0-c1ebd8ce9cbc.36b870ee-d171-4557-85c8-ea9142dcab6a",
-        "https://store-images.s-microsoft.com/image/apps.39.14288058754217024.34c1b6b9-953f-418c-9ab0-c1ebd8ce9cbc.3c50356b-6e6e-42ec-ab8c-a63e9c2ab943",
-        "https://store-images.s-microsoft.com/image/apps.15405.14288058754217024.34c1b6b9-953f-418c-9ab0-c1ebd8ce9cbc.48efc1f8-8bee-4ab4-978f-992462d16184",
-        "https://store-images.s-microsoft.com/image/apps.30806.14288058754217024.34c1b6b9-953f-418c-9ab0-c1ebd8ce9cbc.876f76e6-d290-4472-86b3-f5dde79770b7",
-        "https://store-images.s-microsoft.com/image/apps.49146.14288058754217024.34c1b6b9-953f-418c-9ab0-c1ebd8ce9cbc.ae4c9d69-b468-498e-bc23-4638420339ec",
-        "https://store-images.s-microsoft.com/image/apps.58387.14288058754217024.34c1b6b9-953f-418c-9ab0-c1ebd8ce9cbc.fbafecc5-e014-480b-ab7f-7592f85b4bc0",
-        "https://store-images.s-microsoft.com/image/apps.36837.14288058754217024.34c1b6b9-953f-418c-9ab0-c1ebd8ce9cbc.20c1f5c3-e16d-43b5-a917-80fedb33ebba",
-        "https://store-images.s-microsoft.com/image/apps.27118.14288058754217024.34c1b6b9-953f-418c-9ab0-c1ebd8ce9cbc.c450e894-734f-41ce-94c9-3fc9f7f4ab04",
-        "https://store-images.s-microsoft.com/image/apps.28695.14288058754217024.34c1b6b9-953f-418c-9ab0-c1ebd8ce9cbc.863d19a1-1afc-42e8-b11c-ff669cc49240",
-        "https://store-images.s-microsoft.com/image/apps.2323.14288058754217024.34c1b6b9-953f-418c-9ab0-c1ebd8ce9cbc.e490fdfe-c576-420e-bb94-764282993d9d",
-        "https://store-images.s-microsoft.com/image/apps.61282.14288058754217024.34c1b6b9-953f-418c-9ab0-c1ebd8ce9cbc.1c7ed5bb-4542-4836-b136-53be5b91d3b1",
-        "https://store-images.s-microsoft.com/image/apps.51807.14288058754217024.34c1b6b9-953f-418c-9ab0-c1ebd8ce9cbc.3edd0c0e-9bc6-4509-a3a1-9c265fbf5722"
-      ],
-      "genres": [
-        "Fighting",
-        "Multi-Player Online Battle Arena"
-      ],
-      "platforms": [
-        "Xbox One",
-        "Xbox Series X|S",
-        "PC (Microsoft Windows)",
-        "Cloud Gaming",
-        "Handheld"
-      ],
-      "plan_added_date_sources": {
-        "pc": "Microsoft PassMetadataByPassProductId",
-        "premium": "Microsoft PassMetadataByPassProductId",
-        "ultimate": "Microsoft PassMetadataByPassProductId"
-      },
-      "plan_added_date_precision": {
-        "pc": "day",
-        "premium": "day",
-        "ultimate": "day"
-      },
-      "plan_added_date_platforms": {},
-      "essential": false,
-      "pc_game_pass": true,
-      "premium": true,
-      "ultimate": true,
-      "ea_play": false,
-      "ubisoft_classics": false,
-      "new": false,
-      "leaving": true,
-      "product_id": "9PN0LC4CNLPT",
-      "source_product_ids": [
-        "9PN0LC4CNLPT"
-      ],
-      "gameplay_url": null,
-      "microsoft_trailers_raw": [
-        {
-          "ClosedCaptionsURL": null,
-          "FormatURL": {
-            "Smooth": null,
-            "Dash": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/b149f75e-7ff1-4110-acce-0ba8d1ae5373-AVS.mpd",
-            "Hls": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/b149f75e-7ff1-4110-acce-0ba8d1ae5373-AVS.m3u8?packagedStreaming=true"
-          },
-          "PreviewImageURL": "https://store-images.s-microsoft.com/image/apps.19319.14288058754217024.b3c9dfeb-a71f-45e4-8b32-3a28a75266e2.30a18e70-31a1-4841-b273-625a291beba2",
-          "Caption": "Launch Trailer"
-        }
-      ],
-      "approximate_size_bytes": 8610422784,
-      "content_rating_value": "EVERYONE 10+",
-      "content_rating": {
-        "LongName": "EVERYONE 10+",
-        "Description": "For ages 10 and up",
-        "Age": 10,
-        "LogoUrl": "https://store-images.microsoft.com/image/global.56093.image.e3da543f-ed61-47ce-bc12-683dab90c502.5e57d206-3b82-4a7b-9b98-d1548cd450a8",
-        "RatingSystemUrl": "https://www.esrb.org/ratings-guide/",
-        "RatingSystem": "ESRB",
-        "LocalizedDescriptors": [
-          "Comic Mischief",
-          "Fantasy Violence"
-        ],
-        "LocalizedDisclaimers": [],
-        "LocalizedInteractiveElements": [
-          "In-Game Purchases"
-        ]
-      },
-      "trailer_url": null,
-      "content_rating_system": "ESRB",
-      "images": [
-        {
-          "kind": "poster",
-          "url": "https://store-images.s-microsoft.com/image/apps.31475.14288058754217024.34c1b6b9-953f-418c-9ab0-c1ebd8ce9cbc.7e8f6172-8fe3-4dca-9c2e-ccd81356e743",
-          "source": "Microsoft"
-        },
-        {
-          "kind": "tile",
-          "url": "https://store-images.s-microsoft.com/image/apps.29212.14288058754217024.34c1b6b9-953f-418c-9ab0-c1ebd8ce9cbc.bc41e6ef-5fee-4474-8404-54acf0fa5a42",
-          "source": "Microsoft"
-        },
-        {
-          "kind": "hero",
-          "url": "https://store-images.s-microsoft.com/image/apps.52456.14288058754217024.34c1b6b9-953f-418c-9ab0-c1ebd8ce9cbc.f7f30f7f-97c6-439e-a18c-723b752b8966",
-          "source": "Microsoft"
-        },
-        {
-          "kind": "titled_hero",
-          "url": "https://store-images.s-microsoft.com/image/apps.18410.14288058754217024.34c1b6b9-953f-418c-9ab0-c1ebd8ce9cbc.79960f24-a0aa-4083-9767-79ac0011450c",
-          "source": "Microsoft"
-        }
-      ],
-      "related_games": [],
-      "image_hero_url": "https://store-images.s-microsoft.com/image/apps.52456.14288058754217024.34c1b6b9-953f-418c-9ab0-c1ebd8ce9cbc.f7f30f7f-97c6-439e-a18c-723b752b8966",
-      "content_rating_age": 10,
-      "trailers": [
-        {
-          "title": "Launch Trailer",
-          "url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/b149f75e-7ff1-4110-acce-0ba8d1ae5373-AVS.m3u8?packagedStreaming=true",
-          "type": "hls",
-          "source": "Microsoft",
-          "dash_url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/b149f75e-7ff1-4110-acce-0ba8d1ae5373-AVS.mpd",
-          "thumbnail_url": "https://store-images.s-microsoft.com/image/apps.19319.14288058754217024.b3c9dfeb-a71f-45e4-8b32-3a28a75266e2.30a18e70-31a1-4841-b273-625a291beba2"
-        }
-      ],
-      "microsoft_product_type": "Game",
-      "image_titled_hero_url": "https://store-images.s-microsoft.com/image/apps.18410.14288058754217024.34c1b6b9-953f-418c-9ab0-c1ebd8ce9cbc.79960f24-a0aa-4083-9767-79ac0011450c",
-      "localized_descriptions": {
-        "de": "Lass Figuren aus dem Nickelodeon-Universum in einem schnellen Plattformkampf gegeneinander antreten. Wähle einen Kämpfer, lerne seine Angriffe und nutze neue Spezialfähigkeiten, um Gegner aus der Arena zu befördern. Teil zwei bietet eine eigene Kampagne mit Roguelike-Elementen, Minispiele, einen Arcade-Modus und Bosskämpfe. Neue und wiederkehrende Figuren bringen unterschiedliche Kampfstile mit. Auf unterstützten Plattformen gehören Crossplay und überarbeitete Online-Lobbys ebenfalls zum Spiel.",
-        "en": "Bring characters from across the Nickelodeon universe into a fast platform fighting game. Choose a fighter, learn their moves and use new super abilities and refined combat mechanics to knock opponents out of the arena. The game adds an original campaign with roguelike elements, along with minigames, an arcade mode and boss rush challenges. New and returning characters have distinct play styles, while online features include crossplay and updated lobbies on supported platforms.",
-        "es": "Reúne a personajes del universo Nickelodeon en un juego de lucha de plataformas lleno de ritmo. Elige a un luchador, domina sus movimientos y utiliza nuevas habilidades especiales para sacar a tus rivales de la arena. Esta secuela incorpora una campaña original con elementos roguelike, minijuegos, un modo arcade y desafíos contra jefes. Los personajes nuevos y los que regresan tienen estilos de combate diferentes. En las plataformas compatibles también hay juego cruzado y salas en línea renovadas.",
-        "fr": "Faites s’affronter des personnages de l’univers Nickelodeon dans un jeu de combat de plateforme rythmé. Choisissez un combattant, maîtrisez ses mouvements et utilisez de nouvelles capacités spéciales pour éjecter vos adversaires de l’arène. Cette suite ajoute une campagne originale avec des éléments roguelike, des mini-jeux, un mode arcade et des défis de combat contre des boss. Les personnages nouveaux et de retour possèdent des styles distincts. Le jeu propose aussi le cross-play et des salons en ligne améliorés sur les plateformes compatibles.",
-        "lt": "Suvesk Nickelodeon visatos veikėjus į greitą kovų platformose žaidimą. Pasirink kovotoją, perprask jo judesius ir pasitelk naujus galingus gebėjimus, kad išmestum varžovus iš arenos. Antroje dalyje yra originali kampanija su roguelike elementais, mini žaidimai, arkadinis režimas ir kovos su bosais. Sugrįžę bei nauji personažai pasižymi skirtingais kovos stiliais, o palaikomose platformose galima žaisti internetu su įjungtu kryžminiu žaidimu."
-      }
-    },
-    {
-      "game_modes": [
         "Single-Player"
       ],
       "game_style": [
@@ -88013,9 +86955,9 @@
       ],
       "leaving_plans": [],
       "new_plan_order": {
-        "pc": 22,
+        "pc": 21,
         "premium": 26,
-        "ultimate": 22
+        "ultimate": 21
       },
       "leaving_plan_order": {},
       "plan_added_dates": {
@@ -90348,9 +89290,9 @@
       ],
       "leaving_plans": [],
       "new_plan_order": {
-        "pc": 35,
+        "pc": 34,
         "premium": 35,
-        "ultimate": 34
+        "ultimate": 33
       },
       "leaving_plan_order": {},
       "plan_added_dates": {
@@ -103542,9 +102484,9 @@
       ],
       "leaving_plans": [],
       "new_plan_order": {
-        "pc": 21,
+        "pc": 20,
         "premium": 20,
-        "ultimate": 21
+        "ultimate": 20
       },
       "leaving_plan_order": {},
       "plan_added_dates": {
@@ -110961,8 +109903,8 @@
       ],
       "leaving_plans": [],
       "new_plan_order": {
-        "pc": 31,
-        "ultimate": 29
+        "pc": 30,
+        "ultimate": 28
       },
       "leaving_plan_order": {},
       "plan_added_dates": {
@@ -111581,9 +110523,9 @@
         "Action & adventure"
       ],
       "platforms": [
+        "PC (Microsoft Windows)",
         "Xbox One",
         "Xbox Series X|S",
-        "PC (Microsoft Windows)",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {
@@ -113788,7 +112730,7 @@
       ],
       "leaving_plans": [],
       "new_plan_order": {
-        "pc": 24
+        "pc": 23
       },
       "leaving_plan_order": {},
       "plan_added_dates": {
@@ -120063,9 +119005,9 @@
       ],
       "leaving_plans": [],
       "new_plan_order": {
-        "pc": 27,
+        "pc": 26,
         "premium": 30,
-        "ultimate": 26
+        "ultimate": 25
       },
       "leaving_plan_order": {},
       "plan_added_dates": {
@@ -123604,165 +122546,6 @@
       }
     },
     {
-      "name": "TRIALS of MANA",
-      "url": "https://www.xbox.com/en-US/games/store/trials-of-mana/9NHMR19TS1M0",
-      "plans": [
-        "pc",
-        "premium",
-        "ultimate"
-      ],
-      "new_plans": [],
-      "leaving_plans": [
-        "pc",
-        "premium",
-        "ultimate"
-      ],
-      "new_plan_order": {},
-      "leaving_plan_order": {
-        "pc": 2,
-        "premium": 2,
-        "ultimate": 2
-      },
-      "plan_added_dates": {
-        "pc": "Sep 26, 2024",
-        "premium": "Jul 2, 2025",
-        "ultimate": "Sep 26, 2024"
-      },
-      "leaving_dates": {
-        "pc": "Jan 1, 2027",
-        "premium": "Jan 1, 2027",
-        "ultimate": "Jan 1, 2027"
-      },
-      "release_date": "September 26th, 2024",
-      "year": 2024,
-      "description": "Different destinies, different choices. The tale of three interwoven stories begins again. A full remake of Trials of Mana, originally released in 1995 and loved to this day by many Mana fans, finally makes its appearance on Xbox!",
-      "developer": "SQUARE ENIX",
-      "publisher": "SQUARE ENIX",
-      "cover_url": "https://store-images.s-microsoft.com/image/apps.21389.13622716626834505.51a4c546-2c71-4cf1-810d-52c49148a319.07dde7e0-8844-465f-97dc-aae2a3c5e235",
-      "screenshot_urls": [
-        "https://store-images.s-microsoft.com/image/apps.33224.13622716626834505.ab757391-28a2-430c-9eef-0acea7eb4158.b82f3c45-3308-47f2-a18f-ffd9328dd73e",
-        "https://store-images.s-microsoft.com/image/apps.18482.13622716626834505.ab757391-28a2-430c-9eef-0acea7eb4158.9173bd3f-cf9b-490a-b2c3-4ee65fa69aec",
-        "https://store-images.s-microsoft.com/image/apps.29401.13622716626834505.ab757391-28a2-430c-9eef-0acea7eb4158.b9864d75-74f8-406e-a397-cde45c884364",
-        "https://store-images.s-microsoft.com/image/apps.62139.13622716626834505.ab757391-28a2-430c-9eef-0acea7eb4158.c71bb1c8-cb4d-4557-b0e6-c303c7b92a39",
-        "https://store-images.s-microsoft.com/image/apps.42072.13622716626834505.ab757391-28a2-430c-9eef-0acea7eb4158.8fe80381-b297-4759-af40-f2195b066a39",
-        "https://store-images.s-microsoft.com/image/apps.41822.13622716626834505.ab757391-28a2-430c-9eef-0acea7eb4158.bea54329-3e6c-40c1-9913-17b3c43727e0",
-        "https://store-images.s-microsoft.com/image/apps.36067.13622716626834505.ab757391-28a2-430c-9eef-0acea7eb4158.928a26a9-8250-467d-9088-b057f3607d39",
-        "https://store-images.s-microsoft.com/image/apps.62948.13622716626834505.ab757391-28a2-430c-9eef-0acea7eb4158.46af6ddf-b718-4dc7-ae11-2fdbd7216e7f",
-        "https://store-images.s-microsoft.com/image/apps.64509.13622716626834505.ab757391-28a2-430c-9eef-0acea7eb4158.2f6503cc-3a47-4a6d-aaad-82eada23b392",
-        "https://store-images.s-microsoft.com/image/apps.32235.13622716626834505.ab757391-28a2-430c-9eef-0acea7eb4158.b6dc4cc8-fd8f-4673-9068-22368100a44b"
-      ],
-      "genres": [
-        "Action & adventure",
-        "Role playing"
-      ],
-      "platforms": [
-        "Xbox Series X|S",
-        "PC (Microsoft Windows)",
-        "Cloud Gaming",
-        "Handheld"
-      ],
-      "plan_added_date_sources": {
-        "pc": "Microsoft PassMetadataByPassProductId",
-        "premium": "Microsoft PassMetadataByPassProductId",
-        "ultimate": "Microsoft PassMetadataByPassProductId"
-      },
-      "plan_added_date_precision": {
-        "pc": "day",
-        "premium": "day",
-        "ultimate": "day"
-      },
-      "plan_added_date_platforms": {},
-      "game_modes": [],
-      "game_style": [],
-      "essential": false,
-      "pc_game_pass": true,
-      "premium": true,
-      "ultimate": true,
-      "ea_play": false,
-      "ubisoft_classics": false,
-      "new": false,
-      "leaving": true,
-      "product_id": "9NHMR19TS1M0",
-      "source_product_ids": [
-        "9NHMR19TS1M0"
-      ],
-      "gameplay_url": null,
-      "microsoft_trailers_raw": [
-        {
-          "ClosedCaptionsURL": null,
-          "FormatURL": {
-            "Smooth": null,
-            "Dash": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/b2e051ed-0c7e-435a-bf95-1400f06f1427-AVS.mpd",
-            "Hls": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/b2e051ed-0c7e-435a-bf95-1400f06f1427-AVS.m3u8?packagedStreaming=true"
-          },
-          "PreviewImageURL": "https://store-images.s-microsoft.com/image/apps.21184.13622716626834505.ab757391-28a2-430c-9eef-0acea7eb4158.62b3b632-db53-45fe-aaab-7c10c35930e9",
-          "Caption": "TRIALS of MANA"
-        }
-      ],
-      "approximate_size_bytes": 14959599616,
-      "content_rating_value": "TEEN",
-      "content_rating": {
-        "LongName": "TEEN",
-        "Description": "For ages 13 and up",
-        "Age": 13,
-        "LogoUrl": "https://store-images.microsoft.com/image/global.17268.image.4cc004ee-a56d-4f11-ae99-67a89379b743.13d51d69-d3ba-4760-8fdf-f996abafa50a",
-        "RatingSystemUrl": "https://www.esrb.org/ratings-guide/",
-        "RatingSystem": "ESRB",
-        "LocalizedDescriptors": [
-          "Fantasy Violence",
-          "Suggestive Themes"
-        ],
-        "LocalizedDisclaimers": [],
-        "LocalizedInteractiveElements": []
-      },
-      "trailer_url": null,
-      "content_rating_system": "ESRB",
-      "images": [
-        {
-          "kind": "poster",
-          "url": "https://store-images.s-microsoft.com/image/apps.21389.13622716626834505.51a4c546-2c71-4cf1-810d-52c49148a319.07dde7e0-8844-465f-97dc-aae2a3c5e235",
-          "source": "Microsoft"
-        },
-        {
-          "kind": "tile",
-          "url": "https://store-images.s-microsoft.com/image/apps.34753.13622716626834505.51a4c546-2c71-4cf1-810d-52c49148a319.12cbfb9b-74d9-424e-88ad-52e9eaa29e24",
-          "source": "Microsoft"
-        },
-        {
-          "kind": "hero",
-          "url": "https://store-images.s-microsoft.com/image/apps.52805.13622716626834505.ab757391-28a2-430c-9eef-0acea7eb4158.4548be89-3b23-4c46-a777-43a8baa7006a",
-          "source": "Microsoft"
-        },
-        {
-          "kind": "titled_hero",
-          "url": "https://store-images.s-microsoft.com/image/apps.21184.13622716626834505.ab757391-28a2-430c-9eef-0acea7eb4158.62b3b632-db53-45fe-aaab-7c10c35930e9",
-          "source": "Microsoft"
-        }
-      ],
-      "related_games": [],
-      "image_hero_url": "https://store-images.s-microsoft.com/image/apps.52805.13622716626834505.ab757391-28a2-430c-9eef-0acea7eb4158.4548be89-3b23-4c46-a777-43a8baa7006a",
-      "content_rating_age": 13,
-      "trailers": [
-        {
-          "title": "TRIALS of MANA",
-          "url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/b2e051ed-0c7e-435a-bf95-1400f06f1427-AVS.m3u8?packagedStreaming=true",
-          "type": "hls",
-          "source": "Microsoft",
-          "dash_url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/b2e051ed-0c7e-435a-bf95-1400f06f1427-AVS.mpd",
-          "thumbnail_url": "https://store-images.s-microsoft.com/image/apps.21184.13622716626834505.ab757391-28a2-430c-9eef-0acea7eb4158.62b3b632-db53-45fe-aaab-7c10c35930e9"
-        }
-      ],
-      "microsoft_product_type": "Game",
-      "image_titled_hero_url": "https://store-images.s-microsoft.com/image/apps.21184.13622716626834505.ab757391-28a2-430c-9eef-0acea7eb4158.62b3b632-db53-45fe-aaab-7c10c35930e9",
-      "localized_descriptions": {
-        "de": "Sechs Helden kämpfen gegen eine Bedrohung, die die Welt von Mana ins Chaos stürzen könnte. Wähle drei Figuren für deine Gruppe, entwickle ihre Klassen und Fähigkeiten und erkunde farbenfrohe Fantasygebiete. Das Action-Rollenspiel verbindet Echtzeitkämpfe mit einer Geschichte, die sich je nach Heldenauswahl verändert.",
-        "en": "Trials of Mana yra spalvingas veiksmo vaidmenų žaidimas apie šešis herojus, kurių likimai susipina kovojant su grėsmėmis Mana pasauliui. Pasirinkite tris veikėjus, tobulinkite jų klases ir gebėjimus, tyrinėkite fantastines vietoves bei kovokite realiuoju laiku. Pasirinkta komanda keičia nuotykio eigą ir kovos galimybes.",
-        "es": "Reúne a un grupo de héroes y decide el destino del Árbol de Mana en Trials of Mana, un RPG de acción que reconstruye en 3D el clásico de Super Nintendo. Elige a tres protagonistas de un elenco de seis personajes, cada uno con su propio origen, motivaciones y campaña inicial. La selección determina qué antagonista ocupará el centro de la historia y qué compañeros se unirán al viaje. Explora regiones coloridas, combate en tiempo real y desarrolla a tus héroes mediante cambios de clase que desbloquean nuevas habilidades, hechizos y estilos de lucha. Puedes combinar personajes para crear un equipo equilibrado y adaptar sus roles a los jefes y enemigos que encuentres. Una aventura de fantasía sobre la recuperación del poder de Mana y la unión de destinos distintos.",
-        "fr": "Plongez dans Trials of Mana, un titre mêlant action et jeu de rôle et conçu pour mettre votre sens de l’observation et votre capacité d’adaptation à l’épreuve. Le jeu est paru en 2020. Observez votre environnement, tirez parti de vos ressources et ajustez votre stratégie pour venir à bout des défis. Laissez-vous guider par votre curiosité et construisez votre propre parcours.",
-        "lt": "Trials of Mana yra spalvingas veiksmo vaidmenų žaidimas apie šešis herojus, kurių likimai susipina kovojant su grėsmėmis Mana pasauliui. Pasirinkite tris veikėjus, tobulinkite jų klases ir gebėjimus, tyrinėkite fantastines vietoves bei kovokite realiuoju laiku. Pasirinkta komanda keičia nuotykio eigą ir kovos galimybes."
-      }
-    },
-    {
       "game_modes": [
         "Single-Player"
       ],
@@ -126764,206 +125547,6 @@
       }
     },
     {
-      "game_modes": [
-        "Single-Player"
-      ],
-      "game_style": [
-        "Action",
-        "Fantasy"
-      ],
-      "playtime_category": "Lengthy Expedition",
-      "playtime_hours": "30 Hours",
-      "community_total": 3,
-      "community_status_counts": {
-        "queued": 1,
-        "interested": 1,
-        "no_interest": 1
-      },
-      "name": "Visions of Mana",
-      "url": "https://www.xbox.com/en-US/games/store/visions-of-mana/9NJ5WV40PD08",
-      "plans": [
-        "pc",
-        "premium",
-        "ultimate"
-      ],
-      "new_plans": [],
-      "leaving_plans": [
-        "pc",
-        "premium",
-        "ultimate"
-      ],
-      "new_plan_order": {},
-      "leaving_plan_order": {
-        "pc": 3,
-        "premium": 3,
-        "ultimate": 3
-      },
-      "plan_added_dates": {
-        "pc": "Sep 25, 2025",
-        "premium": "Sep 25, 2025",
-        "ultimate": "Sep 25, 2025"
-      },
-      "leaving_dates": {
-        "pc": "Jan 1, 2027",
-        "premium": "Jan 1, 2027",
-        "ultimate": "Jan 1, 2027"
-      },
-      "release_date": "September 30th, 2024",
-      "year": 2024,
-      "description": "Explore a world of elemental spirits and adventure in the latest Mana action-RPG.",
-      "developer": "SQUARE ENIX",
-      "publisher": "SQUARE ENIX",
-      "cover_url": "https://store-images.s-microsoft.com/image/apps.38758.13682791436862455.fd616451-bc9e-4d12-b724-a0f613e579be.f2f0d7e2-8d7d-4aeb-8582-e16db8121630",
-      "screenshot_urls": [
-        "https://store-images.s-microsoft.com/image/apps.56645.13682791436862455.fd616451-bc9e-4d12-b724-a0f613e579be.32e5ce97-9f78-4770-93b7-3148bd2853bd",
-        "https://store-images.s-microsoft.com/image/apps.10117.13682791436862455.9bbcc566-468d-4082-85b7-5782290072a4.1e949b6d-fcba-46b2-9d50-b940442d4dad",
-        "https://store-images.s-microsoft.com/image/apps.4560.13682791436862455.fd616451-bc9e-4d12-b724-a0f613e579be.ca2e18cd-3069-4ff5-9f69-e5fdaea747bc",
-        "https://store-images.s-microsoft.com/image/apps.8681.13682791436862455.fd616451-bc9e-4d12-b724-a0f613e579be.992007d3-1271-41bd-999a-c5be03f95494",
-        "https://store-images.s-microsoft.com/image/apps.29201.13682791436862455.fd616451-bc9e-4d12-b724-a0f613e579be.156e07a8-cef1-434f-a46f-3af7e10a4db5",
-        "https://store-images.s-microsoft.com/image/apps.7470.13682791436862455.fd616451-bc9e-4d12-b724-a0f613e579be.10748fa6-e935-4348-ad02-9eee50ce808b",
-        "https://store-images.s-microsoft.com/image/apps.49482.13682791436862455.fd616451-bc9e-4d12-b724-a0f613e579be.ed469f2c-ba60-4d72-acb7-6b5882e34368",
-        "https://store-images.s-microsoft.com/image/apps.16064.13682791436862455.fd616451-bc9e-4d12-b724-a0f613e579be.07719e31-c5e4-45d8-8c28-7fc251540d04",
-        "https://store-images.s-microsoft.com/image/apps.24917.13682791436862455.fd616451-bc9e-4d12-b724-a0f613e579be.6fc776c5-1016-43d7-a264-849d2b7ce766",
-        "https://store-images.s-microsoft.com/image/apps.49985.13682791436862455.fd616451-bc9e-4d12-b724-a0f613e579be.6ac3f699-6520-48d1-8b41-928183cdcc18"
-      ],
-      "genres": [
-        "Role playing"
-      ],
-      "platforms": [
-        "Xbox Series X|S",
-        "PC (Microsoft Windows)",
-        "Cloud Gaming",
-        "Handheld"
-      ],
-      "plan_added_date_sources": {
-        "pc": "Microsoft PassMetadataByPassProductId",
-        "premium": "Microsoft PassMetadataByPassProductId",
-        "ultimate": "Microsoft PassMetadataByPassProductId"
-      },
-      "plan_added_date_precision": {
-        "pc": "day",
-        "premium": "day",
-        "ultimate": "day"
-      },
-      "plan_added_date_platforms": {},
-      "essential": false,
-      "pc_game_pass": true,
-      "premium": true,
-      "ultimate": true,
-      "ea_play": false,
-      "ubisoft_classics": false,
-      "new": false,
-      "leaving": true,
-      "product_id": "9NJ5WV40PD08",
-      "source_product_ids": [
-        "9NJ5WV40PD08"
-      ],
-      "main_story_hours": 30,
-      "playtime_estimate_type": "Archived HowLongToBeat community average",
-      "playtime_source_url": "https://gamescriptions.com/game/279636",
-      "playtime_confidence": "medium",
-      "main_story_hours_type": "main_story",
-      "main_story_hours_estimate_type": "hltb_main_story_average",
-      "gameplay_url": null,
-      "microsoft_trailers_raw": [
-        {
-          "ClosedCaptionsURL": null,
-          "FormatURL": {
-            "Smooth": null,
-            "Dash": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/291d4386-ae9d-4c9e-9b6b-a6af54dcbf02-AVS.mpd",
-            "Hls": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/291d4386-ae9d-4c9e-9b6b-a6af54dcbf02-AVS.m3u8?packagedStreaming=true"
-          },
-          "PreviewImageURL": "https://store-images.s-microsoft.com/image/apps.57072.13682791436862455.9bbcc566-468d-4082-85b7-5782290072a4.d1a8ee7d-e74a-43a9-8af2-a8f02be08a0e",
-          "Caption": "Announce Trailer"
-        },
-        {
-          "ClosedCaptionsURL": null,
-          "FormatURL": {
-            "Smooth": null,
-            "Dash": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/607de1a7-1dc6-4cce-b013-706d8dca64bb-AVS.mpd",
-            "Hls": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/607de1a7-1dc6-4cce-b013-706d8dca64bb-AVS.m3u8?packagedStreaming=true"
-          },
-          "PreviewImageURL": "https://store-images.s-microsoft.com/image/apps.7323.13682791436862455.fd616451-bc9e-4d12-b724-a0f613e579be.4f6d4992-c3d7-46d3-94d7-c7c97a17a4a3",
-          "Caption": "PreOrder_Trailer"
-        }
-      ],
-      "approximate_size_bytes": 35563474944,
-      "content_rating_value": "TEEN",
-      "content_rating": {
-        "LongName": "TEEN",
-        "Description": "For ages 13 and up",
-        "Age": 13,
-        "LogoUrl": "https://store-images.microsoft.com/image/global.17268.image.4cc004ee-a56d-4f11-ae99-67a89379b743.13d51d69-d3ba-4760-8fdf-f996abafa50a",
-        "RatingSystemUrl": "https://www.esrb.org/ratings-guide/",
-        "RatingSystem": "ESRB",
-        "LocalizedDescriptors": [
-          "Fantasy Violence",
-          "Mild Suggestive Themes"
-        ],
-        "LocalizedDisclaimers": [],
-        "LocalizedInteractiveElements": [
-          "In-Game Purchases"
-        ]
-      },
-      "trailer_url": null,
-      "content_rating_system": "ESRB",
-      "images": [
-        {
-          "kind": "poster",
-          "url": "https://store-images.s-microsoft.com/image/apps.38758.13682791436862455.fd616451-bc9e-4d12-b724-a0f613e579be.f2f0d7e2-8d7d-4aeb-8582-e16db8121630",
-          "source": "Microsoft"
-        },
-        {
-          "kind": "tile",
-          "url": "https://store-images.s-microsoft.com/image/apps.38896.13682791436862455.fd616451-bc9e-4d12-b724-a0f613e579be.fe3a70bd-8551-4fcf-8593-232ee1006745",
-          "source": "Microsoft"
-        },
-        {
-          "kind": "hero",
-          "url": "https://store-images.s-microsoft.com/image/apps.24377.13682791436862455.fd616451-bc9e-4d12-b724-a0f613e579be.05e76e41-4927-4fe6-9f35-36390deb1d38",
-          "source": "Microsoft"
-        },
-        {
-          "kind": "titled_hero",
-          "url": "https://store-images.s-microsoft.com/image/apps.53381.13682791436862455.fd616451-bc9e-4d12-b724-a0f613e579be.05d86bb1-7bde-4b94-9977-6a67438c76e0",
-          "source": "Microsoft"
-        }
-      ],
-      "related_games": [],
-      "image_hero_url": "https://store-images.s-microsoft.com/image/apps.24377.13682791436862455.fd616451-bc9e-4d12-b724-a0f613e579be.05e76e41-4927-4fe6-9f35-36390deb1d38",
-      "content_rating_age": 13,
-      "trailers": [
-        {
-          "title": "Announce Trailer",
-          "url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/291d4386-ae9d-4c9e-9b6b-a6af54dcbf02-AVS.m3u8?packagedStreaming=true",
-          "type": "hls",
-          "source": "Microsoft",
-          "dash_url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/291d4386-ae9d-4c9e-9b6b-a6af54dcbf02-AVS.mpd",
-          "thumbnail_url": "https://store-images.s-microsoft.com/image/apps.57072.13682791436862455.9bbcc566-468d-4082-85b7-5782290072a4.d1a8ee7d-e74a-43a9-8af2-a8f02be08a0e"
-        },
-        {
-          "title": "PreOrder_Trailer",
-          "url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/607de1a7-1dc6-4cce-b013-706d8dca64bb-AVS.m3u8?packagedStreaming=true",
-          "type": "hls",
-          "source": "Microsoft",
-          "dash_url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/607de1a7-1dc6-4cce-b013-706d8dca64bb-AVS.mpd",
-          "thumbnail_url": "https://store-images.s-microsoft.com/image/apps.7323.13682791436862455.fd616451-bc9e-4d12-b724-a0f613e579be.4f6d4992-c3d7-46d3-94d7-c7c97a17a4a3"
-        }
-      ],
-      "microsoft_product_type": "Game",
-      "image_titled_hero_url": "https://store-images.s-microsoft.com/image/apps.53381.13682791436862455.fd616451-bc9e-4d12-b724-a0f613e579be.05d86bb1-7bde-4b94-9977-6a67438c76e0",
-      "source_record_type": "hltb_main_story_average",
-      "playtime_archive_note": "Restored from the original local editorial metadata, which explicitly tagged this value as a HowLongToBeat/community average. This is an archived estimate, not a fresh live-source verification.",
-      "playtime_source_label": "Original archived local metadata / HowLongToBeat-tagged estimate",
-      "localized_descriptions": {
-        "de": "Begleite Val und seine Gefährten auf einer farbenfrohen Reise durch eine fantastische Welt. Erkunde abwechslungsreiche Landschaften, triff magische Kreaturen und kämpfe in dynamischen Echtzeitgefechten. Entwickle deine Figuren und Fähigkeiten weiter und entdecke ein neues Kapitel in der traditionsreichen Mana-Reihe.",
-        "en": "Visions of Mana yra spalvingas japonų vaidmenų žaidimas ir naujas nuotykis legendinėje Mana serijoje. Sekite Valo ir jo bendražygių kelionę per fantastines vietoves, susidurkite su magiškomis būtybėmis ir kovokite dinamiškose realaus laiko kovose. Tyrinėdami pasaulį atskleisite senas paslaptis ir sužinosite, kokia našta tenka išrinktajam.",
-        "es": "Acompaña a Val y Hinna en Visions of Mana, una aventura de rol y acción que devuelve la serie a su universo de fantasía y al poder del Árbol de Mana. Cada cuatro años, personas elegidas como alms emprenden un peregrinaje para renovar el flujo de maná, protegidas por un guardián del alma. Cuando Hinna es elegida como la Alm del Fuego, Val parte a su lado y descubre que el viaje es mucho más complejo de lo que parecía. Explora campos semiabiertos con transiciones fluidas, visita regiones llenas de criaturas y secretos y combate en tiempo real utilizando las fuerzas de los Elementales. Reúne a un grupo de seis personajes, combina sus habilidades y cambia de clase y equipo para adaptar tu estrategia a cada enemigo.",
-        "fr": "Avec Visions of Mana, prenez part à une expérience de action et jeu de rôle où chaque défi vous donne l’occasion d’affiner votre manière de jouer. Le jeu est paru en 2024. Chaque session est l’occasion de découvrir de nouvelles interactions, de relever des objectifs et de mieux maîtriser les mécaniques. Laissez-vous guider par votre curiosité et construisez votre propre parcours.",
-        "lt": "Visions of Mana yra spalvingas japonų vaidmenų žaidimas ir naujas nuotykis legendinėje Mana serijoje. Sekite Valo ir jo bendražygių kelionę per fantastines vietoves, susidurkite su magiškomis būtybėmis ir kovokite dinamiškose realaus laiko kovose. Tyrinėdami pasaulį atskleisite senas paslaptis ir sužinosite, kokia našta tenka išrinktajam."
-      }
-    },
-    {
       "name": "Viva Piñata",
       "url": "https://www.xbox.com/en-US/games/store/viva-pi-ata/BSXSL6WBJ0V7",
       "plans": [
@@ -127238,9 +125821,9 @@
       ],
       "leaving_plans": [],
       "new_plan_order": {
-        "pc": 37,
+        "pc": 36,
         "premium": 33,
-        "ultimate": 36
+        "ultimate": 35
       },
       "leaving_plan_order": {},
       "plan_added_dates": {
@@ -128972,8 +127555,8 @@
       ],
       "leaving_plans": [],
       "new_plan_order": {
-        "pc": 30,
-        "ultimate": 28
+        "pc": 29,
+        "ultimate": 27
       },
       "leaving_plan_order": {},
       "plan_added_dates": {
@@ -134515,9 +133098,9 @@
         "Action & adventure"
       ],
       "platforms": [
+        "PC (Microsoft Windows)",
         "Xbox One",
         "Xbox Series X|S",
-        "PC (Microsoft Windows)",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {
@@ -137094,17 +135677,17 @@
   ],
   "gamepass_dlc_count": 8,
   "addition_date_coverage": {
-    "microsoft_pass_date_games": 777,
-    "catalogue_games": 777
+    "microsoft_pass_date_games": 769,
+    "catalogue_games": 769
   },
   "local_catalogue": {
     "source": "Subli.one persistent local catalogue",
-    "generated_at": "2027-01-01T05:59:52+00:00",
+    "generated_at": "2027-01-01T14:52:43+00:00",
     "record_count": 777,
-    "active_count": 777,
+    "active_count": 769,
     "dlc_record_count": 11,
     "active_dlc_count": 8,
     "non_game_product_count": 8,
-    "retained_unavailable_count": 0
+    "retained_unavailable_count": 8
   }
 }

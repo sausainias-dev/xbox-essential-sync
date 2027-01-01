@@ -1,6 +1,6 @@
 {
   "source": "Microsoft PassMetadataByPassProductId",
-  "updated_at": "2027-01-01T05:59:52.466381+00:00",
+  "updated_at": "2027-01-01T14:52:43.472927+00:00",
   "games": {
     "https://www.xbox.com/en-US/games/store/33-immortals/9P8LR42PTRGJ": {
       "plan_added_dates": {
@@ -472,21 +472,6 @@
       "plan_added_date_precision": {
         "pc": "day",
         "premium": "day",
-        "ultimate": "day"
-      },
-      "plan_added_date_platforms": {}
-    },
-    "https://www.xbox.com/en-US/games/store/arkheron-game-preview/9NFZHXPSB473": {
-      "plan_added_dates": {
-        "pc": "Nov 27, 2026",
-        "ultimate": "Nov 27, 2026"
-      },
-      "plan_added_date_sources": {
-        "pc": "Microsoft PassMetadataByPassProductId",
-        "ultimate": "Microsoft PassMetadataByPassProductId"
-      },
-      "plan_added_date_precision": {
-        "pc": "day",
         "ultimate": "day"
       },
       "plan_added_date_platforms": {}
@@ -1682,24 +1667,6 @@
       },
       "plan_added_date_precision": {
         "essential": "day",
-        "pc": "day",
-        "premium": "day",
-        "ultimate": "day"
-      },
-      "plan_added_date_platforms": {}
-    },
-    "https://www.xbox.com/en-US/games/store/brews-bastards/9PPR10S4JNLV": {
-      "plan_added_dates": {
-        "pc": "Jan 6, 2026",
-        "premium": "Jan 6, 2026",
-        "ultimate": "Jan 6, 2026"
-      },
-      "plan_added_date_sources": {
-        "pc": "Microsoft PassMetadataByPassProductId",
-        "premium": "Microsoft PassMetadataByPassProductId",
-        "ultimate": "Microsoft PassMetadataByPassProductId"
-      },
-      "plan_added_date_precision": {
         "pc": "day",
         "premium": "day",
         "ultimate": "day"
@@ -4625,24 +4592,6 @@
       },
       "plan_added_date_platforms": {}
     },
-    "https://www.xbox.com/en-US/games/store/final-fantasy/9P20JCF7BV93": {
-      "plan_added_dates": {
-        "pc": "Jan 8, 2026",
-        "premium": "Jan 8, 2026",
-        "ultimate": "Jan 8, 2026"
-      },
-      "plan_added_date_sources": {
-        "pc": "Microsoft PassMetadataByPassProductId",
-        "premium": "Microsoft PassMetadataByPassProductId",
-        "ultimate": "Microsoft PassMetadataByPassProductId"
-      },
-      "plan_added_date_precision": {
-        "pc": "day",
-        "premium": "day",
-        "ultimate": "day"
-      },
-      "plan_added_date_platforms": {}
-    },
     "https://www.xbox.com/en-US/games/store/final-fantasy-ii/9P8S1MN4066K": {
       "plan_added_dates": {
         "pc": "Feb 3, 2026",
@@ -6002,24 +5951,6 @@
       },
       "plan_added_date_platforms": {}
     },
-    "https://www.xbox.com/en-US/games/store/house-flipper/9NBFGKQLMV33": {
-      "plan_added_dates": {
-        "pc": "Jun 30, 2022",
-        "premium": "Aug 12, 2024",
-        "ultimate": "Jun 30, 2022"
-      },
-      "plan_added_date_sources": {
-        "pc": "Microsoft PassMetadataByPassProductId",
-        "premium": "Microsoft PassMetadataByPassProductId",
-        "ultimate": "Microsoft PassMetadataByPassProductId"
-      },
-      "plan_added_date_precision": {
-        "pc": "day",
-        "premium": "day",
-        "ultimate": "day"
-      },
-      "plan_added_date_platforms": {}
-    },
     "https://www.xbox.com/en-US/games/store/human-fall-flat/BSMZH25V6V46": {
       "plan_added_dates": {
         "essential": "Sep 14, 2023",
@@ -6533,24 +6464,6 @@
       },
       "plan_added_date_precision": {
         "essential": "day",
-        "pc": "day",
-        "premium": "day",
-        "ultimate": "day"
-      },
-      "plan_added_date_platforms": {}
-    },
-    "https://www.xbox.com/en-US/games/store/legend-of-mana/9P2S2QVRB97N": {
-      "plan_added_dates": {
-        "pc": "Sep 26, 2024",
-        "premium": "Jul 2, 2025",
-        "ultimate": "Sep 26, 2024"
-      },
-      "plan_added_date_sources": {
-        "pc": "Microsoft PassMetadataByPassProductId",
-        "premium": "Microsoft PassMetadataByPassProductId",
-        "ultimate": "Microsoft PassMetadataByPassProductId"
-      },
-      "plan_added_date_precision": {
         "pc": "day",
         "premium": "day",
         "ultimate": "day"
@@ -7924,24 +7837,6 @@
         "pc": "Mar 21, 2023",
         "premium": "Aug 12, 2024",
         "ultimate": "Mar 21, 2023"
-      },
-      "plan_added_date_sources": {
-        "pc": "Microsoft PassMetadataByPassProductId",
-        "premium": "Microsoft PassMetadataByPassProductId",
-        "ultimate": "Microsoft PassMetadataByPassProductId"
-      },
-      "plan_added_date_precision": {
-        "pc": "day",
-        "premium": "day",
-        "ultimate": "day"
-      },
-      "plan_added_date_platforms": {}
-    },
-    "https://www.xbox.com/en-US/games/store/nickelodeon-all-star-brawl-2/9PN0LC4CNLPT": {
-      "plan_added_dates": {
-        "pc": "Jul 3, 2024",
-        "premium": "Aug 12, 2024",
-        "ultimate": "Jul 3, 2024"
       },
       "plan_added_date_sources": {
         "pc": "Microsoft PassMetadataByPassProductId",
@@ -11957,24 +11852,6 @@
       },
       "plan_added_date_platforms": {}
     },
-    "https://www.xbox.com/en-US/games/store/trials-of-mana/9NHMR19TS1M0": {
-      "plan_added_dates": {
-        "pc": "Sep 26, 2024",
-        "premium": "Jul 2, 2025",
-        "ultimate": "Sep 26, 2024"
-      },
-      "plan_added_date_sources": {
-        "pc": "Microsoft PassMetadataByPassProductId",
-        "premium": "Microsoft PassMetadataByPassProductId",
-        "ultimate": "Microsoft PassMetadataByPassProductId"
-      },
-      "plan_added_date_precision": {
-        "pc": "day",
-        "premium": "day",
-        "ultimate": "day"
-      },
-      "plan_added_date_platforms": {}
-    },
     "https://www.xbox.com/en-US/games/store/trials-of-the-blood-dragon/BPPR6D5C2GLF": {
       "plan_added_dates": {
         "ultimate": "Oct 1, 2025",
@@ -12265,24 +12142,6 @@
         "pc": "Sep 10, 2026",
         "premium": "Sep 10, 2026",
         "ultimate": "Sep 10, 2026"
-      },
-      "plan_added_date_sources": {
-        "pc": "Microsoft PassMetadataByPassProductId",
-        "premium": "Microsoft PassMetadataByPassProductId",
-        "ultimate": "Microsoft PassMetadataByPassProductId"
-      },
-      "plan_added_date_precision": {
-        "pc": "day",
-        "premium": "day",
-        "ultimate": "day"
-      },
-      "plan_added_date_platforms": {}
-    },
-    "https://www.xbox.com/en-US/games/store/visions-of-mana/9NJ5WV40PD08": {
-      "plan_added_dates": {
-        "pc": "Sep 25, 2025",
-        "premium": "Sep 25, 2025",
-        "ultimate": "Sep 25, 2025"
       },
       "plan_added_date_sources": {
         "pc": "Microsoft PassMetadataByPassProductId",
