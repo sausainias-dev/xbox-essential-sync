@@ -8,7 +8,7 @@
     "ea_play": "https://www.xbox.com/en-US/xbox-game-pass/games",
     "ubisoft_classics": "https://www.xbox.com/en-US/xbox-game-pass/games"
   },
-  "updated_at": "2027-01-01T23:25:12.372867+00:00",
+  "updated_at": "2027-01-02T05:30:17.578697+00:00",
   "service_counts": {
     "essential": 118,
     "pc": 567,
@@ -4531,9 +4531,9 @@
             "Role playing"
           ],
           "platforms": [
-            "PC (Microsoft Windows)",
             "Xbox One",
-            "Xbox Series X|S"
+            "Xbox Series X|S",
+            "PC (Microsoft Windows)"
           ],
           "plan_added_date_sources": {},
           "plan_added_date_precision": {},
@@ -15325,8 +15325,8 @@
         "Role playing"
       ],
       "platforms": [
-        "Xbox Series X|S",
         "PC (Microsoft Windows)",
+        "Xbox Series X|S",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {
@@ -30117,9 +30117,9 @@
         "Action & adventure"
       ],
       "platforms": [
-        "PC (Microsoft Windows)",
         "Xbox One",
-        "Xbox Series X|S"
+        "Xbox Series X|S",
+        "PC (Microsoft Windows)"
       ],
       "plan_added_date_sources": {
         "pc": "Microsoft PassMetadataByPassProductId",
@@ -37775,68 +37775,33 @@
       "image_titled_hero_url": null
     },
     {
-      "genres": [
-        "Action & adventure"
-      ],
-      "plan_added_date_platforms": {},
-      "approximate_size_bytes": 32571682816,
-      "image_hero_url": "https://store-images.s-microsoft.com/image/apps.32468.67180938922431908.a2c2d9ea-42a1-4ddc-bf74-8b91562769cf.3188aa6f-4a83-4577-8fcd-7dc2e6fbdc58",
-      "product_id": "C5F2XDQPPJKZ",
       "description": "From the award-winning developers at Arkane® Studios comes Dishonored®: Death of the Outsider, the first standalone adventure in the critically-acclaimed Dishonored® series. Be a badass supernatural assassin and take on the role of notorious Billie Lurk as she reunites with her mentor Daud in order to pull off the greatest assassination ever conceived.",
-      "new_plan_order": {},
-      "pc_game_pass": false,
-      "ultimate": true,
-      "related_games": [],
-      "plan_added_dates": {
-        "premium": "Aug 12, 2024",
-        "ultimate": "Jun 13, 2021"
-      },
-      "url": "https://www.xbox.com/en-US/games/store/dishonored-death-of-the-outsider/C5F2XDQPPJKZ",
-      "publisher": "Bethesda Softworks",
-      "plan_added_date_precision": {
-        "premium": "day",
-        "ultimate": "day"
-      },
+      "image_hero_url": "https://store-images.s-microsoft.com/image/apps.32468.67180938922431908.a2c2d9ea-42a1-4ddc-bf74-8b91562769cf.3188aa6f-4a83-4577-8fcd-7dc2e6fbdc58",
+      "source_product_ids": [
+        "C5F2XDQPPJKZ"
+      ],
+      "cover_url": "https://store-images.s-microsoft.com/image/apps.44722.67180938922431908.a2c2d9ea-42a1-4ddc-bf74-8b91562769cf.b7901469-1496-48f1-8128-e353a812e51a",
+      "image_titled_hero_url": "https://store-images.s-microsoft.com/image/apps.57741.67180938922431908.a2c2d9ea-42a1-4ddc-bf74-8b91562769cf.d658d08e-6610-4028-9771-34404bb998ff",
+      "name": "Dishonored®: Death of the Outsider™",
       "content_rating_age": 17,
+      "microsoft_product_type": "Game",
+      "new": false,
       "plans": [
         "premium",
         "ultimate"
       ],
-      "microsoft_product_type": "Game",
-      "gameplay_url": null,
-      "year": 2017,
-      "release_date": "September 15th, 2017",
-      "microsoft_trailers_raw": [],
-      "name": "Dishonored®: Death of the Outsider™",
-      "image_titled_hero_url": "https://store-images.s-microsoft.com/image/apps.57741.67180938922431908.a2c2d9ea-42a1-4ddc-bf74-8b91562769cf.d658d08e-6610-4028-9771-34404bb998ff",
-      "content_rating_value": "MATURE 17+",
-      "leaving_dates": {},
-      "plan_added_date_sources": {
-        "premium": "Microsoft PassMetadataByPassProductId",
-        "ultimate": "Microsoft PassMetadataByPassProductId"
-      },
-      "new_plans": [],
-      "source_product_ids": [
-        "C5F2XDQPPJKZ"
+      "approximate_size_bytes": 32571682816,
+      "genres": [
+        "Action & adventure"
       ],
-      "leaving_plans": [],
-      "screenshot_urls": [
-        "https://store-images.s-microsoft.com/image/apps.33747.67180938922431908.a2c2d9ea-42a1-4ddc-bf74-8b91562769cf.3cb2b222-b03b-4cf3-97cd-85ed190e6fd0",
-        "https://store-images.s-microsoft.com/image/apps.62162.67180938922431908.a2c2d9ea-42a1-4ddc-bf74-8b91562769cf.66ee28a8-48d8-4204-a054-be65329ac433",
-        "https://store-images.s-microsoft.com/image/apps.53237.67180938922431908.a2c2d9ea-42a1-4ddc-bf74-8b91562769cf.c7f8c1c9-89d6-4e28-8c8f-94bf90fda26b",
-        "https://store-images.s-microsoft.com/image/apps.1733.67180938922431908.a2c2d9ea-42a1-4ddc-bf74-8b91562769cf.a1d54ec7-0997-4916-87c4-2a44efce1c89",
-        "https://store-images.s-microsoft.com/image/apps.44865.67180938922431908.a2c2d9ea-42a1-4ddc-bf74-8b91562769cf.884f76eb-76b3-4728-91ac-d1b480cadf2e",
-        "https://store-images.s-microsoft.com/image/apps.24574.67180938922431908.a2c2d9ea-42a1-4ddc-bf74-8b91562769cf.acbde681-8dfa-4337-bf0d-23bd2ba2d25e",
-        "https://store-images.s-microsoft.com/image/apps.2003.67180938922431908.a2c2d9ea-42a1-4ddc-bf74-8b91562769cf.1a3f4247-b90a-4025-9399-29d5e69eee10"
-      ],
-      "ea_play": false,
       "premium": true,
+      "url": "https://www.xbox.com/en-US/games/store/dishonored-death-of-the-outsider/C5F2XDQPPJKZ",
+      "leaving_plans": [],
+      "plan_added_dates": {
+        "premium": "Aug 12, 2024",
+        "ultimate": "Jun 13, 2021"
+      },
       "essential": false,
-      "new": false,
-      "leaving_plan_order": {},
-      "leaving": false,
-      "content_rating_system": "ESRB",
-      "ubisoft_classics": false,
       "content_rating": {
         "LongName": "MATURE 17+",
         "Description": "For ages 17 and up",
@@ -37852,14 +37817,8 @@
         "LocalizedDisclaimers": [],
         "LocalizedInteractiveElements": []
       },
-      "platforms": [
-        "Xbox One",
-        "Xbox Series X|S",
-        "Cloud Gaming"
-      ],
+      "new_plans": [],
       "developer": "Arkane Studios",
-      "trailers": [],
-      "cover_url": "https://store-images.s-microsoft.com/image/apps.44722.67180938922431908.a2c2d9ea-42a1-4ddc-bf74-8b91562769cf.b7901469-1496-48f1-8128-e353a812e51a",
       "images": [
         {
           "kind": "poster",
@@ -37882,14 +37841,55 @@
           "source": "Microsoft"
         }
       ],
+      "plan_added_date_sources": {
+        "premium": "Microsoft PassMetadataByPassProductId",
+        "ultimate": "Microsoft PassMetadataByPassProductId"
+      },
+      "publisher": "Bethesda Softworks",
+      "leaving": false,
+      "plan_added_date_precision": {
+        "premium": "day",
+        "ultimate": "day"
+      },
+      "leaving_plan_order": {},
+      "content_rating_value": "MATURE 17+",
       "trailer_url": null,
+      "trailers": [],
+      "microsoft_trailers_raw": [],
+      "screenshot_urls": [
+        "https://store-images.s-microsoft.com/image/apps.33747.67180938922431908.a2c2d9ea-42a1-4ddc-bf74-8b91562769cf.3cb2b222-b03b-4cf3-97cd-85ed190e6fd0",
+        "https://store-images.s-microsoft.com/image/apps.62162.67180938922431908.a2c2d9ea-42a1-4ddc-bf74-8b91562769cf.66ee28a8-48d8-4204-a054-be65329ac433",
+        "https://store-images.s-microsoft.com/image/apps.53237.67180938922431908.a2c2d9ea-42a1-4ddc-bf74-8b91562769cf.c7f8c1c9-89d6-4e28-8c8f-94bf90fda26b",
+        "https://store-images.s-microsoft.com/image/apps.1733.67180938922431908.a2c2d9ea-42a1-4ddc-bf74-8b91562769cf.a1d54ec7-0997-4916-87c4-2a44efce1c89",
+        "https://store-images.s-microsoft.com/image/apps.44865.67180938922431908.a2c2d9ea-42a1-4ddc-bf74-8b91562769cf.884f76eb-76b3-4728-91ac-d1b480cadf2e",
+        "https://store-images.s-microsoft.com/image/apps.24574.67180938922431908.a2c2d9ea-42a1-4ddc-bf74-8b91562769cf.acbde681-8dfa-4337-bf0d-23bd2ba2d25e",
+        "https://store-images.s-microsoft.com/image/apps.2003.67180938922431908.a2c2d9ea-42a1-4ddc-bf74-8b91562769cf.1a3f4247-b90a-4025-9399-29d5e69eee10"
+      ],
+      "related_games": [],
+      "content_rating_system": "ESRB",
+      "year": 2017,
+      "gameplay_url": null,
+      "release_date": "September 15th, 2017",
+      "leaving_dates": {},
+      "plan_added_date_platforms": {},
+      "ea_play": false,
+      "platforms": [
+        "Xbox One",
+        "Xbox Series X|S",
+        "Cloud Gaming"
+      ],
+      "product_id": "C5F2XDQPPJKZ",
+      "pc_game_pass": false,
+      "ultimate": true,
+      "ubisoft_classics": false,
+      "new_plan_order": {},
       "completionist_hours": 18,
-      "main_plus_extras_hours_type": "community_average",
-      "completionist_hours_type": "community_average",
-      "main_story_hours_type": "main_story",
-      "main_story_hours_estimate_type": "hltb_main_story_average",
       "main_plus_extras_hours": 11.5,
+      "main_plus_extras_hours_type": "community_average",
+      "main_story_hours_type": "main_story",
       "main_story_hours": 6.5,
+      "completionist_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
       "localized_descriptions": {
         "de": "In Dishonored: Death of the Outsider schlüpfst du in die Rolle der Auftragskillerin Billie Lurk und begibst dich auf eine gefährliche Mission: den Outsider aufzuspüren und zu Fall zu bringen. Mit besonderen Fähigkeiten, ungewöhnlichen Werkzeugen und viel Bewegungsfreiheit planst du deine Einsätze selbst. Beobachte Patrouillen, entdecke alternative Zugänge und entscheide, ob du unbemerkt bleibst oder deine Gegner direkt konfrontierst. Das eigenständige Abenteuer erweitert das Dishonored-Universum um eine düstere Geschichte über Macht und Konsequenzen.",
         "en": "Dishonored: Death of the Outsider is a stand-alone expansion pack and a sequel to Dishonored 2. The game features all the series' hallmarks, including brutal combat systems, unique level design and immersive story-telling that responds to your every choice. With compelling characters and exhilarating action, Death of the Outsider is the p...",
@@ -37899,83 +37899,35 @@
       }
     },
     {
-      "genres": [
-        "Action & adventure"
-      ],
-      "plan_added_date_platforms": {},
-      "approximate_size_bytes": null,
-      "image_hero_url": "https://store-images.s-microsoft.com/image/apps.32468.67180938922431908.a2c2d9ea-42a1-4ddc-bf74-8b91562769cf.3188aa6f-4a83-4577-8fcd-7dc2e6fbdc58",
-      "product_id": "9MVF0PGV94F7",
       "description": "From the award-winning developers at Arkane® Studios comes Dishonored®: Death of the Outsider, the first standalone adventure in the critically-acclaimed Dishonored® series. Be a badass supernatural assassin and take on the role of notorious Billie Lurk as she reunites with her mentor Daud in order to pull off the greatest assassination ever conceived.",
-      "new_plan_order": {},
-      "pc_game_pass": true,
-      "ultimate": true,
-      "related_games": [],
-      "plan_added_dates": {
-        "pc": "Jun 13, 2021",
-        "premium": "Oct 1, 2025",
-        "ultimate": "Jun 13, 2021"
-      },
-      "url": "https://www.xbox.com/en-US/games/store/dishonored-death-of-the-outsider-pc/9MVF0PGV94F7",
-      "publisher": "Bethesda Softworks",
-      "plan_added_date_precision": {
-        "pc": "day",
-        "premium": "day",
-        "ultimate": "day"
-      },
+      "image_hero_url": "https://store-images.s-microsoft.com/image/apps.32468.67180938922431908.a2c2d9ea-42a1-4ddc-bf74-8b91562769cf.3188aa6f-4a83-4577-8fcd-7dc2e6fbdc58",
+      "source_product_ids": [
+        "9MVF0PGV94F7"
+      ],
+      "cover_url": "https://store-images.s-microsoft.com/image/apps.44722.67180938922431908.a2c2d9ea-42a1-4ddc-bf74-8b91562769cf.b7901469-1496-48f1-8128-e353a812e51a",
+      "image_titled_hero_url": null,
+      "name": "Dishonored®: Death of the Outsider™ (PC)",
       "content_rating_age": 17,
+      "microsoft_product_type": "Game",
+      "new": false,
       "plans": [
         "pc",
         "premium",
         "ultimate"
       ],
-      "microsoft_product_type": "Game",
-      "gameplay_url": null,
-      "year": 2021,
-      "release_date": "June 13th, 2021",
-      "microsoft_trailers_raw": [
-        {
-          "ClosedCaptionsURL": null,
-          "FormatURL": {
-            "Smooth": null,
-            "Dash": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/2f36d6cd-be2d-482c-bfab-2bf597de7208-AVS.mpd",
-            "Hls": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/2f36d6cd-be2d-482c-bfab-2bf597de7208-AVS.m3u8?packagedStreaming=true"
-          },
-          "PreviewImageURL": "https://store-images.s-microsoft.com/image/apps.32468.13794616599414674.e1ba7b61-a45a-4f41-9984-0e10f7dedce5.0b5b4bbd-1a6b-4086-8012-5b10f1ae9c5b",
-          "Caption": "Dishonored: Death of the Outsider"
-        }
+      "approximate_size_bytes": null,
+      "genres": [
+        "Action & adventure"
       ],
-      "name": "Dishonored®: Death of the Outsider™ (PC)",
-      "image_titled_hero_url": null,
-      "content_rating_value": "MATURE 17+",
-      "leaving_dates": {},
-      "plan_added_date_sources": {
-        "pc": "Microsoft PassMetadataByPassProductId",
-        "premium": "Microsoft PassMetadataByPassProductId",
-        "ultimate": "Microsoft PassMetadataByPassProductId"
-      },
-      "new_plans": [],
-      "source_product_ids": [
-        "9MVF0PGV94F7"
-      ],
-      "leaving_plans": [],
-      "screenshot_urls": [
-        "https://store-images.s-microsoft.com/image/apps.31355.13794616599414674.e1ba7b61-a45a-4f41-9984-0e10f7dedce5.19e9bfca-9e60-470b-b7c3-fb382837c6dd",
-        "https://store-images.s-microsoft.com/image/apps.20584.13794616599414674.e1ba7b61-a45a-4f41-9984-0e10f7dedce5.fd9f7465-9854-40bc-b3e8-ef617952b7f3",
-        "https://store-images.s-microsoft.com/image/apps.20170.13794616599414674.e1ba7b61-a45a-4f41-9984-0e10f7dedce5.7f4b75d5-34ba-4dc5-8556-7b183cc0f555",
-        "https://store-images.s-microsoft.com/image/apps.22140.13794616599414674.e1ba7b61-a45a-4f41-9984-0e10f7dedce5.cb980e03-f783-453d-8f19-cdd42f6434b0",
-        "https://store-images.s-microsoft.com/image/apps.56716.13794616599414674.e1ba7b61-a45a-4f41-9984-0e10f7dedce5.e215791a-a137-4b8f-9031-d8796385aabf",
-        "https://store-images.s-microsoft.com/image/apps.27682.13794616599414674.e1ba7b61-a45a-4f41-9984-0e10f7dedce5.a55de029-0f77-463b-9025-c559f3c14795",
-        "https://store-images.s-microsoft.com/image/apps.36722.13794616599414674.e1ba7b61-a45a-4f41-9984-0e10f7dedce5.bc368571-3cae-44ad-93bf-78830a1a98e8"
-      ],
-      "ea_play": false,
       "premium": true,
+      "url": "https://www.xbox.com/en-US/games/store/dishonored-death-of-the-outsider-pc/9MVF0PGV94F7",
+      "leaving_plans": [],
+      "plan_added_dates": {
+        "pc": "Jun 13, 2021",
+        "premium": "Oct 1, 2025",
+        "ultimate": "Jun 13, 2021"
+      },
       "essential": false,
-      "new": false,
-      "leaving_plan_order": {},
-      "leaving": false,
-      "content_rating_system": "ESRB",
-      "ubisoft_classics": false,
       "content_rating": {
         "LongName": "MATURE 17+",
         "Description": "For ages 17 and up",
@@ -37991,22 +37943,8 @@
         "LocalizedDisclaimers": [],
         "LocalizedInteractiveElements": []
       },
-      "platforms": [
-        "PC (Microsoft Windows)",
-        "Handheld"
-      ],
+      "new_plans": [],
       "developer": "Arkane Studios",
-      "trailers": [
-        {
-          "title": "Dishonored: Death of the Outsider",
-          "url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/2f36d6cd-be2d-482c-bfab-2bf597de7208-AVS.m3u8?packagedStreaming=true",
-          "type": "hls",
-          "source": "Microsoft",
-          "dash_url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/2f36d6cd-be2d-482c-bfab-2bf597de7208-AVS.mpd",
-          "thumbnail_url": "https://store-images.s-microsoft.com/image/apps.32468.13794616599414674.e1ba7b61-a45a-4f41-9984-0e10f7dedce5.0b5b4bbd-1a6b-4086-8012-5b10f1ae9c5b"
-        }
-      ],
-      "cover_url": "https://store-images.s-microsoft.com/image/apps.44722.67180938922431908.a2c2d9ea-42a1-4ddc-bf74-8b91562769cf.b7901469-1496-48f1-8128-e353a812e51a",
       "images": [
         {
           "kind": "poster",
@@ -38024,7 +37962,69 @@
           "source": "Microsoft"
         }
       ],
-      "trailer_url": null
+      "plan_added_date_sources": {
+        "pc": "Microsoft PassMetadataByPassProductId",
+        "premium": "Microsoft PassMetadataByPassProductId",
+        "ultimate": "Microsoft PassMetadataByPassProductId"
+      },
+      "publisher": "Bethesda Softworks",
+      "leaving": false,
+      "plan_added_date_precision": {
+        "pc": "day",
+        "premium": "day",
+        "ultimate": "day"
+      },
+      "leaving_plan_order": {},
+      "content_rating_value": "MATURE 17+",
+      "trailer_url": null,
+      "trailers": [
+        {
+          "title": "Dishonored: Death of the Outsider",
+          "url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/2f36d6cd-be2d-482c-bfab-2bf597de7208-AVS.m3u8?packagedStreaming=true",
+          "type": "hls",
+          "source": "Microsoft",
+          "dash_url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/2f36d6cd-be2d-482c-bfab-2bf597de7208-AVS.mpd",
+          "thumbnail_url": "https://store-images.s-microsoft.com/image/apps.32468.13794616599414674.e1ba7b61-a45a-4f41-9984-0e10f7dedce5.0b5b4bbd-1a6b-4086-8012-5b10f1ae9c5b"
+        }
+      ],
+      "microsoft_trailers_raw": [
+        {
+          "ClosedCaptionsURL": null,
+          "FormatURL": {
+            "Smooth": null,
+            "Dash": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/2f36d6cd-be2d-482c-bfab-2bf597de7208-AVS.mpd",
+            "Hls": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/2f36d6cd-be2d-482c-bfab-2bf597de7208-AVS.m3u8?packagedStreaming=true"
+          },
+          "PreviewImageURL": "https://store-images.s-microsoft.com/image/apps.32468.13794616599414674.e1ba7b61-a45a-4f41-9984-0e10f7dedce5.0b5b4bbd-1a6b-4086-8012-5b10f1ae9c5b",
+          "Caption": "Dishonored: Death of the Outsider"
+        }
+      ],
+      "screenshot_urls": [
+        "https://store-images.s-microsoft.com/image/apps.31355.13794616599414674.e1ba7b61-a45a-4f41-9984-0e10f7dedce5.19e9bfca-9e60-470b-b7c3-fb382837c6dd",
+        "https://store-images.s-microsoft.com/image/apps.20584.13794616599414674.e1ba7b61-a45a-4f41-9984-0e10f7dedce5.fd9f7465-9854-40bc-b3e8-ef617952b7f3",
+        "https://store-images.s-microsoft.com/image/apps.20170.13794616599414674.e1ba7b61-a45a-4f41-9984-0e10f7dedce5.7f4b75d5-34ba-4dc5-8556-7b183cc0f555",
+        "https://store-images.s-microsoft.com/image/apps.22140.13794616599414674.e1ba7b61-a45a-4f41-9984-0e10f7dedce5.cb980e03-f783-453d-8f19-cdd42f6434b0",
+        "https://store-images.s-microsoft.com/image/apps.56716.13794616599414674.e1ba7b61-a45a-4f41-9984-0e10f7dedce5.e215791a-a137-4b8f-9031-d8796385aabf",
+        "https://store-images.s-microsoft.com/image/apps.27682.13794616599414674.e1ba7b61-a45a-4f41-9984-0e10f7dedce5.a55de029-0f77-463b-9025-c559f3c14795",
+        "https://store-images.s-microsoft.com/image/apps.36722.13794616599414674.e1ba7b61-a45a-4f41-9984-0e10f7dedce5.bc368571-3cae-44ad-93bf-78830a1a98e8"
+      ],
+      "related_games": [],
+      "content_rating_system": "ESRB",
+      "year": 2021,
+      "gameplay_url": null,
+      "release_date": "June 13th, 2021",
+      "leaving_dates": {},
+      "plan_added_date_platforms": {},
+      "ea_play": false,
+      "platforms": [
+        "PC (Microsoft Windows)",
+        "Handheld"
+      ],
+      "product_id": "9MVF0PGV94F7",
+      "pc_game_pass": true,
+      "ultimate": true,
+      "ubisoft_classics": false,
+      "new_plan_order": {}
     },
     {
       "name": "Disney Dreamlight Valley",
@@ -40028,96 +40028,35 @@
       "playtime_source_label": "Original archived local metadata / HowLongToBeat-tagged estimate"
     },
     {
-      "genres": [
-        "Shooter"
-      ],
-      "plan_added_date_platforms": {},
-      "approximate_size_bytes": 96825860096,
-      "image_hero_url": "https://store-images.s-microsoft.com/image/apps.18642.14450105286512512.cab7ef72-07af-4401-aca5-e8636b61cce0.b3f4b247-a1e6-41c6-a339-db0c07c4fe15",
-      "product_id": "9P66MC9GR6F0",
       "description": "The Ancient Gods – Part One is the first campaign expansion for the critically acclaimed DOOM Eternal. Your war is not over… slaying the Khan Maykr left an imbalance of power that threatens all of creation. The legions of Hell have razed the heavens, threatening to expand their control across dimensions.",
-      "new_plan_order": {
-        "essential": 1,
-        "premium": 16,
-        "ultimate": 14
-      },
-      "pc_game_pass": false,
-      "ultimate": true,
-      "related_games": [],
-      "plan_added_dates": {
-        "essential": "Dec 1, 2026",
-        "premium": "Dec 1, 2026",
-        "ultimate": "Dec 1, 2026"
-      },
-      "url": "https://www.xbox.com/en-US/games/store/doom-eternal-the-ancient-gods-part-one/9P66MC9GR6F0",
-      "publisher": "Bethesda Softworks",
-      "plan_added_date_precision": {
-        "essential": "day",
-        "premium": "day",
-        "ultimate": "day"
-      },
+      "image_hero_url": "https://store-images.s-microsoft.com/image/apps.18642.14450105286512512.cab7ef72-07af-4401-aca5-e8636b61cce0.b3f4b247-a1e6-41c6-a339-db0c07c4fe15",
+      "source_product_ids": [
+        "9P66MC9GR6F0"
+      ],
+      "cover_url": "https://store-images.s-microsoft.com/image/apps.50300.14450105286512512.cab7ef72-07af-4401-aca5-e8636b61cce0.6ab14504-e8a8-4e08-8d06-4d3acd6adbcf",
+      "image_titled_hero_url": "https://store-images.s-microsoft.com/image/apps.37840.14450105286512512.cab7ef72-07af-4401-aca5-e8636b61cce0.d3c0b949-c398-481f-a136-583da9007104",
+      "name": "DOOM Eternal: The Ancient Gods - Part One",
       "content_rating_age": 17,
+      "microsoft_product_type": "Game",
+      "new": true,
       "plans": [
         "essential",
         "premium",
         "ultimate"
       ],
-      "microsoft_product_type": "Game",
-      "gameplay_url": null,
-      "year": 2020,
-      "release_date": "October 20th, 2020",
-      "microsoft_trailers_raw": [
-        {
-          "ClosedCaptionsURL": null,
-          "FormatURL": {
-            "Smooth": null,
-            "Dash": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/b449ad9c-de75-4410-9109-12b54a6d1da9-AVS.mpd",
-            "Hls": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/b449ad9c-de75-4410-9109-12b54a6d1da9-AVS.m3u8?packagedStreaming=true"
-          },
-          "PreviewImageURL": "https://store-images.s-microsoft.com/image/apps.8025.14450105286512512.c06a74d4-a858-4195-83d1-707a21469a25.2d92beeb-1ac2-4171-bf86-e20a8597afad",
-          "Caption": "The Ancient Gods, Part One Official Teaser Trailer"
-        },
-        {
-          "ClosedCaptionsURL": null,
-          "FormatURL": {
-            "Smooth": null,
-            "Dash": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/cc0d1476-03d2-40d3-bda0-4b69755a5669-AVS.mpd",
-            "Hls": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/cc0d1476-03d2-40d3-bda0-4b69755a5669-AVS.m3u8?packagedStreaming=true"
-          },
-          "PreviewImageURL": "https://store-images.s-microsoft.com/image/apps.59680.14625597407380481.57e4ba84-a23d-4752-bb9e-62246ec5a25a.00c9002c-f0e6-4ed6-97aa-a15c0ad39752",
-          "Caption": "The Ancient Gods, Part One Official Launch Trailer"
-        }
+      "approximate_size_bytes": 96825860096,
+      "genres": [
+        "Shooter"
       ],
-      "name": "DOOM Eternal: The Ancient Gods - Part One",
-      "image_titled_hero_url": "https://store-images.s-microsoft.com/image/apps.37840.14450105286512512.cab7ef72-07af-4401-aca5-e8636b61cce0.d3c0b949-c398-481f-a136-583da9007104",
-      "content_rating_value": "MATURE 17+",
-      "leaving_dates": {},
-      "plan_added_date_sources": {
-        "essential": "Microsoft PassMetadataByPassProductId",
-        "premium": "Microsoft PassMetadataByPassProductId",
-        "ultimate": "Microsoft PassMetadataByPassProductId"
-      },
-      "new_plans": [
-        "essential",
-        "premium",
-        "ultimate"
-      ],
-      "source_product_ids": [
-        "9P66MC9GR6F0"
-      ],
-      "leaving_plans": [],
-      "screenshot_urls": [
-        "https://store-images.s-microsoft.com/image/apps.36116.14266010477230945.41706b70-0581-4267-877a-18445daa3983.b99cd9cf-a8f5-4abb-8b22-bfb41d8ee922",
-        "https://store-images.s-microsoft.com/image/apps.26446.14266010477230945.41706b70-0581-4267-877a-18445daa3983.948b229d-bb11-4d6b-b2c3-b922559c91ea"
-      ],
-      "ea_play": false,
       "premium": true,
+      "url": "https://www.xbox.com/en-US/games/store/doom-eternal-the-ancient-gods-part-one/9P66MC9GR6F0",
+      "leaving_plans": [],
+      "plan_added_dates": {
+        "essential": "Dec 1, 2026",
+        "premium": "Dec 1, 2026",
+        "ultimate": "Dec 1, 2026"
+      },
       "essential": true,
-      "new": true,
-      "leaving_plan_order": {},
-      "leaving": false,
-      "content_rating_system": "ESRB",
-      "ubisoft_classics": false,
       "content_rating": {
         "LongName": "MATURE 17+",
         "Description": "For ages 17 and up",
@@ -40134,31 +40073,12 @@
           "Users Interact"
         ]
       },
-      "platforms": [
-        "Xbox One",
-        "Xbox Series X|S",
-        "Cloud Gaming"
+      "new_plans": [
+        "essential",
+        "premium",
+        "ultimate"
       ],
       "developer": "id Software",
-      "trailers": [
-        {
-          "title": "The Ancient Gods, Part One Official Teaser Trailer",
-          "url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/b449ad9c-de75-4410-9109-12b54a6d1da9-AVS.m3u8?packagedStreaming=true",
-          "type": "hls",
-          "source": "Microsoft",
-          "dash_url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/b449ad9c-de75-4410-9109-12b54a6d1da9-AVS.mpd",
-          "thumbnail_url": "https://store-images.s-microsoft.com/image/apps.8025.14450105286512512.c06a74d4-a858-4195-83d1-707a21469a25.2d92beeb-1ac2-4171-bf86-e20a8597afad"
-        },
-        {
-          "title": "The Ancient Gods, Part One Official Launch Trailer",
-          "url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/cc0d1476-03d2-40d3-bda0-4b69755a5669-AVS.m3u8?packagedStreaming=true",
-          "type": "hls",
-          "source": "Microsoft",
-          "dash_url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/cc0d1476-03d2-40d3-bda0-4b69755a5669-AVS.mpd",
-          "thumbnail_url": "https://store-images.s-microsoft.com/image/apps.59680.14625597407380481.57e4ba84-a23d-4752-bb9e-62246ec5a25a.00c9002c-f0e6-4ed6-97aa-a15c0ad39752"
-        }
-      ],
-      "cover_url": "https://store-images.s-microsoft.com/image/apps.50300.14450105286512512.cab7ef72-07af-4401-aca5-e8636b61cce0.6ab14504-e8a8-4e08-8d06-4d3acd6adbcf",
       "images": [
         {
           "kind": "poster",
@@ -40181,14 +40101,94 @@
           "source": "Microsoft"
         }
       ],
+      "plan_added_date_sources": {
+        "essential": "Microsoft PassMetadataByPassProductId",
+        "premium": "Microsoft PassMetadataByPassProductId",
+        "ultimate": "Microsoft PassMetadataByPassProductId"
+      },
+      "publisher": "Bethesda Softworks",
+      "leaving": false,
+      "plan_added_date_precision": {
+        "essential": "day",
+        "premium": "day",
+        "ultimate": "day"
+      },
+      "leaving_plan_order": {},
+      "content_rating_value": "MATURE 17+",
       "trailer_url": null,
+      "trailers": [
+        {
+          "title": "The Ancient Gods, Part One Official Teaser Trailer",
+          "url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/b449ad9c-de75-4410-9109-12b54a6d1da9-AVS.m3u8?packagedStreaming=true",
+          "type": "hls",
+          "source": "Microsoft",
+          "dash_url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/b449ad9c-de75-4410-9109-12b54a6d1da9-AVS.mpd",
+          "thumbnail_url": "https://store-images.s-microsoft.com/image/apps.8025.14450105286512512.c06a74d4-a858-4195-83d1-707a21469a25.2d92beeb-1ac2-4171-bf86-e20a8597afad"
+        },
+        {
+          "title": "The Ancient Gods, Part One Official Launch Trailer",
+          "url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/cc0d1476-03d2-40d3-bda0-4b69755a5669-AVS.m3u8?packagedStreaming=true",
+          "type": "hls",
+          "source": "Microsoft",
+          "dash_url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/cc0d1476-03d2-40d3-bda0-4b69755a5669-AVS.mpd",
+          "thumbnail_url": "https://store-images.s-microsoft.com/image/apps.59680.14625597407380481.57e4ba84-a23d-4752-bb9e-62246ec5a25a.00c9002c-f0e6-4ed6-97aa-a15c0ad39752"
+        }
+      ],
+      "microsoft_trailers_raw": [
+        {
+          "ClosedCaptionsURL": null,
+          "FormatURL": {
+            "Smooth": null,
+            "Dash": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/b449ad9c-de75-4410-9109-12b54a6d1da9-AVS.mpd",
+            "Hls": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/b449ad9c-de75-4410-9109-12b54a6d1da9-AVS.m3u8?packagedStreaming=true"
+          },
+          "PreviewImageURL": "https://store-images.s-microsoft.com/image/apps.8025.14450105286512512.c06a74d4-a858-4195-83d1-707a21469a25.2d92beeb-1ac2-4171-bf86-e20a8597afad",
+          "Caption": "The Ancient Gods, Part One Official Teaser Trailer"
+        },
+        {
+          "ClosedCaptionsURL": null,
+          "FormatURL": {
+            "Smooth": null,
+            "Dash": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/cc0d1476-03d2-40d3-bda0-4b69755a5669-AVS.mpd",
+            "Hls": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/cc0d1476-03d2-40d3-bda0-4b69755a5669-AVS.m3u8?packagedStreaming=true"
+          },
+          "PreviewImageURL": "https://store-images.s-microsoft.com/image/apps.59680.14625597407380481.57e4ba84-a23d-4752-bb9e-62246ec5a25a.00c9002c-f0e6-4ed6-97aa-a15c0ad39752",
+          "Caption": "The Ancient Gods, Part One Official Launch Trailer"
+        }
+      ],
+      "screenshot_urls": [
+        "https://store-images.s-microsoft.com/image/apps.36116.14266010477230945.41706b70-0581-4267-877a-18445daa3983.b99cd9cf-a8f5-4abb-8b22-bfb41d8ee922",
+        "https://store-images.s-microsoft.com/image/apps.26446.14266010477230945.41706b70-0581-4267-877a-18445daa3983.948b229d-bb11-4d6b-b2c3-b922559c91ea"
+      ],
+      "related_games": [],
+      "content_rating_system": "ESRB",
+      "year": 2020,
+      "gameplay_url": null,
+      "release_date": "October 20th, 2020",
+      "leaving_dates": {},
+      "plan_added_date_platforms": {},
+      "ea_play": false,
+      "platforms": [
+        "Xbox One",
+        "Xbox Series X|S",
+        "Cloud Gaming"
+      ],
+      "product_id": "9P66MC9GR6F0",
+      "pc_game_pass": false,
+      "ultimate": true,
+      "ubisoft_classics": false,
+      "new_plan_order": {
+        "essential": 1,
+        "premium": 16,
+        "ultimate": 14
+      },
       "completionist_hours": 7.5,
-      "main_plus_extras_hours_type": "community_average",
-      "completionist_hours_type": "community_average",
-      "main_story_hours_type": "main_story",
-      "main_story_hours_estimate_type": "hltb_main_story_average",
       "main_plus_extras_hours": 6.5,
+      "main_plus_extras_hours_type": "community_average",
+      "main_story_hours_type": "main_story",
       "main_story_hours": 5,
+      "completionist_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
       "localized_descriptions": {
         "de": "Der Krieg gegen die Horden der Hölle ist noch nicht vorbei. Nach dem Fall der Khan Maykr ist die himmlische Ordnung zerbrochen, und Dämonen drohen, immer weitere Dimensionen zu erobern. Kämpfe dich nach Urdak vor, stelle dich neuen Gegnern und bringe das Gleichgewicht zurück, von dem die gesamte Schöpfung abhängt. Diese Kampagnenerweiterung setzt die Geschichte von DOOM Eternal fort und verlangt mit härteren Begegnungen, präziser Bewegung und klugem Waffeneinsatz alles von dir.",
         "es": "La guerra del DOOM Slayer todavía no ha terminado. Tras la caída de la Khan Maykr, las legiones del Infierno amenazan con extenderse por distintas dimensiones. Esta primera expansión de la campaña te lleva hasta Urdak con la ayuda de un antiguo aliado. Afronta nuevas amenazas, domina combates tan exigentes como espectaculares y decide el destino del cosmos en una aventura que amplía la historia de DOOM Eternal.",
@@ -40197,92 +40197,37 @@
       }
     },
     {
-      "genres": [
-        "Shooter"
-      ],
-      "plan_added_date_platforms": {},
-      "approximate_size_bytes": null,
-      "image_hero_url": "https://store-images.s-microsoft.com/image/apps.18642.14450105286512512.cab7ef72-07af-4401-aca5-e8636b61cce0.b3f4b247-a1e6-41c6-a339-db0c07c4fe15",
-      "product_id": "9PLHDCMXH1TL",
       "description": "The Ancient Gods – Part One is the first campaign expansion for the critically acclaimed DOOM Eternal. Your war is not over… slaying the Khan Maykr left an imbalance of power that threatens all of creation. The legions of Hell have razed the heavens, threatening to expand their control across dimensions.",
-      "new_plan_order": {
-        "essential": 2,
-        "pc": 19,
-        "premium": 19,
-        "ultimate": 19
-      },
-      "pc_game_pass": true,
-      "ultimate": true,
-      "related_games": [],
-      "plan_added_dates": {
-        "essential": "Dec 1, 2026",
-        "pc": "Dec 1, 2026",
-        "premium": "Dec 1, 2026",
-        "ultimate": "Dec 1, 2026"
-      },
-      "url": "https://www.xbox.com/en-US/games/store/doom-eternal-the-ancient-gods-part-one-pc/9PLHDCMXH1TL",
-      "publisher": "Bethesda Softworks",
-      "plan_added_date_precision": {
-        "essential": "day",
-        "pc": "day",
-        "premium": "day",
-        "ultimate": "day"
-      },
+      "image_hero_url": "https://store-images.s-microsoft.com/image/apps.18642.14450105286512512.cab7ef72-07af-4401-aca5-e8636b61cce0.b3f4b247-a1e6-41c6-a339-db0c07c4fe15",
+      "source_product_ids": [
+        "9PLHDCMXH1TL"
+      ],
+      "cover_url": "https://store-images.s-microsoft.com/image/apps.50300.14450105286512512.cab7ef72-07af-4401-aca5-e8636b61cce0.6ab14504-e8a8-4e08-8d06-4d3acd6adbcf",
+      "image_titled_hero_url": null,
+      "name": "DOOM Eternal: The Ancient Gods - Part One (PC)",
       "content_rating_age": 17,
+      "microsoft_product_type": "Game",
+      "new": true,
       "plans": [
         "essential",
         "pc",
         "premium",
         "ultimate"
       ],
-      "microsoft_product_type": "Game",
-      "gameplay_url": null,
-      "year": 2020,
-      "release_date": "December 1st, 2020",
-      "microsoft_trailers_raw": [
-        {
-          "ClosedCaptionsURL": null,
-          "FormatURL": {
-            "Smooth": null,
-            "Dash": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/8706a77a-8971-496e-8a2d-2a3fd5365374-AVS.mpd",
-            "Hls": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/8706a77a-8971-496e-8a2d-2a3fd5365374-AVS.m3u8?packagedStreaming=true"
-          },
-          "PreviewImageURL": "https://store-images.s-microsoft.com/image/apps.6113.14554954354519264.c6817b77-e6fd-4685-b75f-0dfcb6f6174d.cc14b716-5ced-4c23-9df2-2d651105619f",
-          "Caption": "The Ancient Gods, Part One Official Teaser"
-        }
+      "approximate_size_bytes": null,
+      "genres": [
+        "Shooter"
       ],
-      "name": "DOOM Eternal: The Ancient Gods - Part One (PC)",
-      "image_titled_hero_url": null,
-      "content_rating_value": "MATURE 17+",
-      "leaving_dates": {},
-      "plan_added_date_sources": {
-        "essential": "Microsoft PassMetadataByPassProductId",
-        "pc": "Microsoft PassMetadataByPassProductId",
-        "premium": "Microsoft PassMetadataByPassProductId",
-        "ultimate": "Microsoft PassMetadataByPassProductId"
-      },
-      "new_plans": [
-        "essential",
-        "pc",
-        "premium",
-        "ultimate"
-      ],
-      "source_product_ids": [
-        "9PLHDCMXH1TL"
-      ],
-      "leaving_plans": [],
-      "screenshot_urls": [
-        "https://store-images.s-microsoft.com/image/apps.36116.14266010477230945.41706b70-0581-4267-877a-18445daa3983.b99cd9cf-a8f5-4abb-8b22-bfb41d8ee922",
-        "https://store-images.s-microsoft.com/image/apps.26446.14266010477230945.41706b70-0581-4267-877a-18445daa3983.948b229d-bb11-4d6b-b2c3-b922559c91ea"
-      ],
-      "ea_play": false,
       "premium": true,
+      "url": "https://www.xbox.com/en-US/games/store/doom-eternal-the-ancient-gods-part-one-pc/9PLHDCMXH1TL",
+      "leaving_plans": [],
+      "plan_added_dates": {
+        "essential": "Dec 1, 2026",
+        "pc": "Dec 1, 2026",
+        "premium": "Dec 1, 2026",
+        "ultimate": "Dec 1, 2026"
+      },
       "essential": true,
-      "new": true,
-      "leaving_plan_order": {},
-      "leaving": false,
-      "content_rating_system": "ESRB",
-      "ubisoft_classics": false,
       "content_rating": {
         "LongName": "MATURE 17+",
         "Description": "For ages 17 and up",
@@ -40299,21 +40244,13 @@
           "Users Interact"
         ]
       },
-      "platforms": [
-        "PC (Microsoft Windows)"
+      "new_plans": [
+        "essential",
+        "pc",
+        "premium",
+        "ultimate"
       ],
       "developer": "id Software",
-      "trailers": [
-        {
-          "title": "The Ancient Gods, Part One Official Teaser",
-          "url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/8706a77a-8971-496e-8a2d-2a3fd5365374-AVS.m3u8?packagedStreaming=true",
-          "type": "hls",
-          "source": "Microsoft",
-          "dash_url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/8706a77a-8971-496e-8a2d-2a3fd5365374-AVS.mpd",
-          "thumbnail_url": "https://store-images.s-microsoft.com/image/apps.6113.14554954354519264.c6817b77-e6fd-4685-b75f-0dfcb6f6174d.cc14b716-5ced-4c23-9df2-2d651105619f"
-        }
-      ],
-      "cover_url": "https://store-images.s-microsoft.com/image/apps.50300.14450105286512512.cab7ef72-07af-4401-aca5-e8636b61cce0.6ab14504-e8a8-4e08-8d06-4d3acd6adbcf",
       "images": [
         {
           "kind": "poster",
@@ -40331,14 +40268,77 @@
           "source": "Microsoft"
         }
       ],
+      "plan_added_date_sources": {
+        "essential": "Microsoft PassMetadataByPassProductId",
+        "pc": "Microsoft PassMetadataByPassProductId",
+        "premium": "Microsoft PassMetadataByPassProductId",
+        "ultimate": "Microsoft PassMetadataByPassProductId"
+      },
+      "publisher": "Bethesda Softworks",
+      "leaving": false,
+      "plan_added_date_precision": {
+        "essential": "day",
+        "pc": "day",
+        "premium": "day",
+        "ultimate": "day"
+      },
+      "leaving_plan_order": {},
+      "content_rating_value": "MATURE 17+",
       "trailer_url": null,
+      "trailers": [
+        {
+          "title": "The Ancient Gods, Part One Official Teaser",
+          "url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/8706a77a-8971-496e-8a2d-2a3fd5365374-AVS.m3u8?packagedStreaming=true",
+          "type": "hls",
+          "source": "Microsoft",
+          "dash_url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/8706a77a-8971-496e-8a2d-2a3fd5365374-AVS.mpd",
+          "thumbnail_url": "https://store-images.s-microsoft.com/image/apps.6113.14554954354519264.c6817b77-e6fd-4685-b75f-0dfcb6f6174d.cc14b716-5ced-4c23-9df2-2d651105619f"
+        }
+      ],
+      "microsoft_trailers_raw": [
+        {
+          "ClosedCaptionsURL": null,
+          "FormatURL": {
+            "Smooth": null,
+            "Dash": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/8706a77a-8971-496e-8a2d-2a3fd5365374-AVS.mpd",
+            "Hls": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/8706a77a-8971-496e-8a2d-2a3fd5365374-AVS.m3u8?packagedStreaming=true"
+          },
+          "PreviewImageURL": "https://store-images.s-microsoft.com/image/apps.6113.14554954354519264.c6817b77-e6fd-4685-b75f-0dfcb6f6174d.cc14b716-5ced-4c23-9df2-2d651105619f",
+          "Caption": "The Ancient Gods, Part One Official Teaser"
+        }
+      ],
+      "screenshot_urls": [
+        "https://store-images.s-microsoft.com/image/apps.36116.14266010477230945.41706b70-0581-4267-877a-18445daa3983.b99cd9cf-a8f5-4abb-8b22-bfb41d8ee922",
+        "https://store-images.s-microsoft.com/image/apps.26446.14266010477230945.41706b70-0581-4267-877a-18445daa3983.948b229d-bb11-4d6b-b2c3-b922559c91ea"
+      ],
+      "related_games": [],
+      "content_rating_system": "ESRB",
+      "year": 2020,
+      "gameplay_url": null,
+      "release_date": "December 1st, 2020",
+      "leaving_dates": {},
+      "plan_added_date_platforms": {},
+      "ea_play": false,
+      "platforms": [
+        "PC (Microsoft Windows)"
+      ],
+      "product_id": "9PLHDCMXH1TL",
+      "pc_game_pass": true,
+      "ultimate": true,
+      "ubisoft_classics": false,
+      "new_plan_order": {
+        "essential": 2,
+        "pc": 19,
+        "premium": 19,
+        "ultimate": 19
+      },
       "completionist_hours": 7.5,
-      "main_plus_extras_hours_type": "community_average",
-      "completionist_hours_type": "community_average",
-      "main_story_hours_type": "main_story",
-      "main_story_hours_estimate_type": "hltb_main_story_average",
       "main_plus_extras_hours": 6.5,
+      "main_plus_extras_hours_type": "community_average",
+      "main_story_hours_type": "main_story",
       "main_story_hours": 5,
+      "completionist_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
       "localized_descriptions": {
         "de": "Der Krieg gegen die Horden der Hölle ist noch nicht vorbei. Nach dem Fall der Khan Maykr ist die himmlische Ordnung zerbrochen, und Dämonen drohen, immer weitere Dimensionen zu erobern. Kämpfe dich nach Urdak vor, stelle dich neuen Gegnern und bringe das Gleichgewicht zurück, von dem die gesamte Schöpfung abhängt. Diese Kampagnenerweiterung setzt die Geschichte von DOOM Eternal fort und verlangt mit härteren Begegnungen, präziser Bewegung und klugem Waffeneinsatz alles von dir.",
         "es": "La guerra del DOOM Slayer todavía no ha terminado. Tras la caída de la Khan Maykr, las legiones del Infierno amenazan con extenderse por distintas dimensiones. Esta primera expansión de la campaña te lleva hasta Urdak con la ayuda de un antiguo aliado. Afronta nuevas amenazas, domina combates tan exigentes como espectaculares y decide el destino del cosmos en una aventura que amplía la historia de DOOM Eternal.",
@@ -40347,90 +40347,35 @@
       }
     },
     {
-      "genres": [
-        "Shooter"
-      ],
-      "plan_added_date_platforms": {},
-      "approximate_size_bytes": 96825860096,
-      "image_hero_url": "https://store-images.s-microsoft.com/image/apps.37270.14243883824176739.cbcfff65-214f-42eb-bf4d-f8e2d55d6f9e.cf597e85-bf9e-45f8-955c-b053cd9a810d",
-      "product_id": "9NJL0P4CT2NZ",
       "description": "The Ancient Gods – Part Two is the epic conclusion to the DOOM Slayer’s Saga and the second campaign expansion to the critically acclaimed DOOM Eternal.",
-      "new_plan_order": {
-        "essential": 0,
-        "premium": 14,
-        "ultimate": 12
-      },
-      "pc_game_pass": false,
-      "ultimate": true,
-      "related_games": [],
-      "plan_added_dates": {
-        "essential": "Dec 1, 2026",
-        "premium": "Dec 1, 2026",
-        "ultimate": "Dec 1, 2026"
-      },
-      "url": "https://www.xbox.com/en-US/games/store/doom-eternal-the-ancient-gods-part-two/9NJL0P4CT2NZ",
-      "publisher": "Bethesda Softworks",
-      "plan_added_date_precision": {
-        "essential": "day",
-        "premium": "day",
-        "ultimate": "day"
-      },
+      "image_hero_url": "https://store-images.s-microsoft.com/image/apps.37270.14243883824176739.cbcfff65-214f-42eb-bf4d-f8e2d55d6f9e.cf597e85-bf9e-45f8-955c-b053cd9a810d",
+      "source_product_ids": [
+        "9NJL0P4CT2NZ"
+      ],
+      "cover_url": "https://store-images.s-microsoft.com/image/apps.55245.14243883824176739.cbcfff65-214f-42eb-bf4d-f8e2d55d6f9e.c02ab960-3643-4f3d-86ba-0721993535c2",
+      "image_titled_hero_url": "https://store-images.s-microsoft.com/image/apps.16756.14243883824176739.cbcfff65-214f-42eb-bf4d-f8e2d55d6f9e.1c858be8-c27a-4e03-b89c-2b300c84aa9b",
+      "name": "DOOM Eternal: The Ancient Gods - Part Two",
       "content_rating_age": 17,
+      "microsoft_product_type": "Game",
+      "new": true,
       "plans": [
         "essential",
         "premium",
         "ultimate"
       ],
-      "microsoft_product_type": "Game",
-      "gameplay_url": null,
-      "year": 2021,
-      "release_date": "March 18th, 2021",
-      "microsoft_trailers_raw": [
-        {
-          "ClosedCaptionsURL": null,
-          "FormatURL": {
-            "Smooth": null,
-            "Dash": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/30406844-c467-4683-ad84-ae103439a0db-AVS.mpd",
-            "Hls": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/30406844-c467-4683-ad84-ae103439a0db-AVS.m3u8?packagedStreaming=true"
-          },
-          "PreviewImageURL": "https://store-images.s-microsoft.com/image/apps.16756.14042627103975188.9e5c3c03-16b3-4a74-a9cd-c41b8e8632d5.a5970a45-494b-4fad-a7fd-3a19008925e1",
-          "Caption": "The Ancient Gods, Part Two Official Launch Trailer"
-        }
+      "approximate_size_bytes": 96825860096,
+      "genres": [
+        "Shooter"
       ],
-      "name": "DOOM Eternal: The Ancient Gods - Part Two",
-      "image_titled_hero_url": "https://store-images.s-microsoft.com/image/apps.16756.14243883824176739.cbcfff65-214f-42eb-bf4d-f8e2d55d6f9e.1c858be8-c27a-4e03-b89c-2b300c84aa9b",
-      "content_rating_value": "MATURE 17+",
-      "leaving_dates": {},
-      "plan_added_date_sources": {
-        "essential": "Microsoft PassMetadataByPassProductId",
-        "premium": "Microsoft PassMetadataByPassProductId",
-        "ultimate": "Microsoft PassMetadataByPassProductId"
-      },
-      "new_plans": [
-        "essential",
-        "premium",
-        "ultimate"
-      ],
-      "source_product_ids": [
-        "9NJL0P4CT2NZ"
-      ],
-      "leaving_plans": [],
-      "screenshot_urls": [
-        "https://store-images.s-microsoft.com/image/apps.12657.14243883824176739.cbcfff65-214f-42eb-bf4d-f8e2d55d6f9e.56b5b3b1-a225-4fc2-94f6-8caeddab0193",
-        "https://store-images.s-microsoft.com/image/apps.28460.14243883824176739.cbcfff65-214f-42eb-bf4d-f8e2d55d6f9e.36b1f997-87e9-4345-b1c4-703260f041a3",
-        "https://store-images.s-microsoft.com/image/apps.59341.14243883824176739.cbcfff65-214f-42eb-bf4d-f8e2d55d6f9e.b323e6ba-8bff-4efe-91cb-cfe2e6fb2a2a",
-        "https://store-images.s-microsoft.com/image/apps.10878.14243883824176739.cbcfff65-214f-42eb-bf4d-f8e2d55d6f9e.ce73a17a-316e-4090-9a55-0c97888a6448",
-        "https://store-images.s-microsoft.com/image/apps.28786.14243883824176739.cbcfff65-214f-42eb-bf4d-f8e2d55d6f9e.a20130a8-c259-4035-96fb-37865434d068",
-        "https://store-images.s-microsoft.com/image/apps.7253.14243883824176739.cbcfff65-214f-42eb-bf4d-f8e2d55d6f9e.008132fd-e620-4b3b-a61b-c296ae743d45"
-      ],
-      "ea_play": false,
       "premium": true,
+      "url": "https://www.xbox.com/en-US/games/store/doom-eternal-the-ancient-gods-part-two/9NJL0P4CT2NZ",
+      "leaving_plans": [],
+      "plan_added_dates": {
+        "essential": "Dec 1, 2026",
+        "premium": "Dec 1, 2026",
+        "ultimate": "Dec 1, 2026"
+      },
       "essential": true,
-      "new": true,
-      "leaving_plan_order": {},
-      "leaving": false,
-      "content_rating_system": "ESRB",
-      "ubisoft_classics": false,
       "content_rating": {
         "LongName": "MATURE 17+",
         "Description": "For ages 17 and up",
@@ -40447,23 +40392,12 @@
           "Users Interact"
         ]
       },
-      "platforms": [
-        "Xbox One",
-        "Xbox Series X|S",
-        "Cloud Gaming"
+      "new_plans": [
+        "essential",
+        "premium",
+        "ultimate"
       ],
       "developer": "id Software",
-      "trailers": [
-        {
-          "title": "The Ancient Gods, Part Two Official Launch Trailer",
-          "url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/30406844-c467-4683-ad84-ae103439a0db-AVS.m3u8?packagedStreaming=true",
-          "type": "hls",
-          "source": "Microsoft",
-          "dash_url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/30406844-c467-4683-ad84-ae103439a0db-AVS.mpd",
-          "thumbnail_url": "https://store-images.s-microsoft.com/image/apps.16756.14042627103975188.9e5c3c03-16b3-4a74-a9cd-c41b8e8632d5.a5970a45-494b-4fad-a7fd-3a19008925e1"
-        }
-      ],
-      "cover_url": "https://store-images.s-microsoft.com/image/apps.55245.14243883824176739.cbcfff65-214f-42eb-bf4d-f8e2d55d6f9e.c02ab960-3643-4f3d-86ba-0721993535c2",
       "images": [
         {
           "kind": "poster",
@@ -40486,96 +40420,43 @@
           "source": "Microsoft"
         }
       ],
-      "trailer_url": null,
-      "completionist_hours": 5,
-      "main_plus_extras_hours_type": "community_average",
-      "completionist_hours_type": "community_average",
-      "main_story_hours_type": "main_story",
-      "main_story_hours_estimate_type": "hltb_main_story_average",
-      "main_plus_extras_hours": 4,
-      "main_story_hours": 4,
-      "localized_descriptions": {
-        "de": "Führe die Saga des DOOM Slayers in einem letzten Kampf zu ihrem Höhepunkt. Nachdem du ein uraltes Übel geweckt hast, musst du die verstreuten Sentinel-Krieger vereinen, die letzte Festung der Hölle belagern und dich bis zum Dunklen Lord vorkämpfen. Der zweite Teil der Kampagnenerweiterung bringt neue Schlachtfelder, mächtige Gegner und die entscheidende Konfrontation. Ein kompromissloses Finale, in dem jeder Treffer und jede Bewegung zählt.",
-        "es": "La segunda expansión de DOOM Eternal pone el broche final a la saga del DOOM Slayer. Al desafiar a los dioses has despertado un mal ancestral. Reúne a las fuerzas dispersas de los Centinelas, asedia la última fortaleza del Infierno y enfréntate a su señor en una campaña que lleva la acción de la serie a una escala todavía mayor.",
-        "fr": "Voici la conclusion de la saga du DOOM Slayer et la seconde extension de campagne de DOOM Eternal. En défiant les dieux, vous avez réveillé une puissance ancestrale. Rassemblez les forces des Sentinelles, assiégez le dernier bastion de l’Enfer et affrontez son maître au terme d’une campagne qui pousse encore plus loin les combats spectaculaires de la série.",
-        "lt": "Užbaik DOOM Slayerio sagą paskutiniame mūšyje, nuo kurio priklauso visatos likimas. Pažadinęs senovinį blogį, turi suburti išblaškytus Sentinelų karius, pulti paskutinę pragaro tvirtovę ir prasiskinti kelią iki Tamsos valdovo. Antroji kampanijos dalis pateikia naujas kovų arenas, galingus priešus ir lemiamą akistatą. Tai intensyvus istorijos finalas, kuriame kiekvienas šūvis ir judesys turi reikšmę."
-      }
-    },
-    {
-      "genres": [
-        "Shooter"
-      ],
-      "plan_added_date_platforms": {},
-      "approximate_size_bytes": null,
-      "image_hero_url": "https://store-images.s-microsoft.com/image/apps.37270.14243883824176739.cbcfff65-214f-42eb-bf4d-f8e2d55d6f9e.cf597e85-bf9e-45f8-955c-b053cd9a810d",
-      "product_id": "9N9LXX68LKWF",
-      "description": "The Ancient Gods – Part Two is the epic conclusion to the DOOM Slayer’s Saga and the second campaign expansion to the critically acclaimed DOOM Eternal.",
-      "new_plan_order": {
-        "essential": 1,
-        "pc": 16,
-        "premium": 16,
-        "ultimate": 16
+      "plan_added_date_sources": {
+        "essential": "Microsoft PassMetadataByPassProductId",
+        "premium": "Microsoft PassMetadataByPassProductId",
+        "ultimate": "Microsoft PassMetadataByPassProductId"
       },
-      "pc_game_pass": true,
-      "ultimate": true,
-      "related_games": [],
-      "plan_added_dates": {
-        "essential": "Dec 1, 2026",
-        "pc": "Dec 1, 2026",
-        "premium": "Dec 1, 2026",
-        "ultimate": "Dec 1, 2026"
-      },
-      "url": "https://www.xbox.com/en-US/games/store/doom-eternal-the-ancient-gods-part-two-pc/9N9LXX68LKWF",
       "publisher": "Bethesda Softworks",
+      "leaving": false,
       "plan_added_date_precision": {
         "essential": "day",
-        "pc": "day",
         "premium": "day",
         "ultimate": "day"
       },
-      "content_rating_age": 17,
-      "plans": [
-        "essential",
-        "pc",
-        "premium",
-        "ultimate"
+      "leaving_plan_order": {},
+      "content_rating_value": "MATURE 17+",
+      "trailer_url": null,
+      "trailers": [
+        {
+          "title": "The Ancient Gods, Part Two Official Launch Trailer",
+          "url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/30406844-c467-4683-ad84-ae103439a0db-AVS.m3u8?packagedStreaming=true",
+          "type": "hls",
+          "source": "Microsoft",
+          "dash_url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/30406844-c467-4683-ad84-ae103439a0db-AVS.mpd",
+          "thumbnail_url": "https://store-images.s-microsoft.com/image/apps.16756.14042627103975188.9e5c3c03-16b3-4a74-a9cd-c41b8e8632d5.a5970a45-494b-4fad-a7fd-3a19008925e1"
+        }
       ],
-      "microsoft_product_type": "Game",
-      "gameplay_url": null,
-      "year": 2021,
-      "release_date": "March 18th, 2021",
       "microsoft_trailers_raw": [
         {
           "ClosedCaptionsURL": null,
           "FormatURL": {
             "Smooth": null,
-            "Dash": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/878d2ba9-7648-454f-b614-9c27e2734f48-AVS.mpd",
-            "Hls": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/878d2ba9-7648-454f-b614-9c27e2734f48-AVS.m3u8?packagedStreaming=true"
+            "Dash": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/30406844-c467-4683-ad84-ae103439a0db-AVS.mpd",
+            "Hls": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/30406844-c467-4683-ad84-ae103439a0db-AVS.m3u8?packagedStreaming=true"
           },
           "PreviewImageURL": "https://store-images.s-microsoft.com/image/apps.16756.14042627103975188.9e5c3c03-16b3-4a74-a9cd-c41b8e8632d5.a5970a45-494b-4fad-a7fd-3a19008925e1",
           "Caption": "The Ancient Gods, Part Two Official Launch Trailer"
         }
       ],
-      "name": "DOOM Eternal: The Ancient Gods - Part Two (PC)",
-      "image_titled_hero_url": null,
-      "content_rating_value": "MATURE 17+",
-      "leaving_dates": {},
-      "plan_added_date_sources": {
-        "essential": "Microsoft PassMetadataByPassProductId",
-        "pc": "Microsoft PassMetadataByPassProductId",
-        "premium": "Microsoft PassMetadataByPassProductId",
-        "ultimate": "Microsoft PassMetadataByPassProductId"
-      },
-      "new_plans": [
-        "essential",
-        "pc",
-        "premium",
-        "ultimate"
-      ],
-      "source_product_ids": [
-        "9N9LXX68LKWF"
-      ],
-      "leaving_plans": [],
       "screenshot_urls": [
         "https://store-images.s-microsoft.com/image/apps.12657.14243883824176739.cbcfff65-214f-42eb-bf4d-f8e2d55d6f9e.56b5b3b1-a225-4fc2-94f6-8caeddab0193",
         "https://store-images.s-microsoft.com/image/apps.28460.14243883824176739.cbcfff65-214f-42eb-bf4d-f8e2d55d6f9e.36b1f997-87e9-4345-b1c4-703260f041a3",
@@ -40584,14 +40465,74 @@
         "https://store-images.s-microsoft.com/image/apps.28786.14243883824176739.cbcfff65-214f-42eb-bf4d-f8e2d55d6f9e.a20130a8-c259-4035-96fb-37865434d068",
         "https://store-images.s-microsoft.com/image/apps.7253.14243883824176739.cbcfff65-214f-42eb-bf4d-f8e2d55d6f9e.008132fd-e620-4b3b-a61b-c296ae743d45"
       ],
-      "ea_play": false,
-      "premium": true,
-      "essential": true,
-      "new": true,
-      "leaving_plan_order": {},
-      "leaving": false,
+      "related_games": [],
       "content_rating_system": "ESRB",
+      "year": 2021,
+      "gameplay_url": null,
+      "release_date": "March 18th, 2021",
+      "leaving_dates": {},
+      "plan_added_date_platforms": {},
+      "ea_play": false,
+      "platforms": [
+        "Xbox One",
+        "Xbox Series X|S",
+        "Cloud Gaming"
+      ],
+      "product_id": "9NJL0P4CT2NZ",
+      "pc_game_pass": false,
+      "ultimate": true,
       "ubisoft_classics": false,
+      "new_plan_order": {
+        "essential": 0,
+        "premium": 14,
+        "ultimate": 12
+      },
+      "completionist_hours": 5,
+      "main_plus_extras_hours": 4,
+      "main_plus_extras_hours_type": "community_average",
+      "main_story_hours_type": "main_story",
+      "main_story_hours": 4,
+      "completionist_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
+      "localized_descriptions": {
+        "de": "Führe die Saga des DOOM Slayers in einem letzten Kampf zu ihrem Höhepunkt. Nachdem du ein uraltes Übel geweckt hast, musst du die verstreuten Sentinel-Krieger vereinen, die letzte Festung der Hölle belagern und dich bis zum Dunklen Lord vorkämpfen. Der zweite Teil der Kampagnenerweiterung bringt neue Schlachtfelder, mächtige Gegner und die entscheidende Konfrontation. Ein kompromissloses Finale, in dem jeder Treffer und jede Bewegung zählt.",
+        "es": "La segunda expansión de DOOM Eternal pone el broche final a la saga del DOOM Slayer. Al desafiar a los dioses has despertado un mal ancestral. Reúne a las fuerzas dispersas de los Centinelas, asedia la última fortaleza del Infierno y enfréntate a su señor en una campaña que lleva la acción de la serie a una escala todavía mayor.",
+        "fr": "Voici la conclusion de la saga du DOOM Slayer et la seconde extension de campagne de DOOM Eternal. En défiant les dieux, vous avez réveillé une puissance ancestrale. Rassemblez les forces des Sentinelles, assiégez le dernier bastion de l’Enfer et affrontez son maître au terme d’une campagne qui pousse encore plus loin les combats spectaculaires de la série.",
+        "lt": "Užbaik DOOM Slayerio sagą paskutiniame mūšyje, nuo kurio priklauso visatos likimas. Pažadinęs senovinį blogį, turi suburti išblaškytus Sentinelų karius, pulti paskutinę pragaro tvirtovę ir prasiskinti kelią iki Tamsos valdovo. Antroji kampanijos dalis pateikia naujas kovų arenas, galingus priešus ir lemiamą akistatą. Tai intensyvus istorijos finalas, kuriame kiekvienas šūvis ir judesys turi reikšmę."
+      }
+    },
+    {
+      "description": "The Ancient Gods – Part Two is the epic conclusion to the DOOM Slayer’s Saga and the second campaign expansion to the critically acclaimed DOOM Eternal.",
+      "image_hero_url": "https://store-images.s-microsoft.com/image/apps.37270.14243883824176739.cbcfff65-214f-42eb-bf4d-f8e2d55d6f9e.cf597e85-bf9e-45f8-955c-b053cd9a810d",
+      "source_product_ids": [
+        "9N9LXX68LKWF"
+      ],
+      "cover_url": "https://store-images.s-microsoft.com/image/apps.55245.14243883824176739.cbcfff65-214f-42eb-bf4d-f8e2d55d6f9e.c02ab960-3643-4f3d-86ba-0721993535c2",
+      "image_titled_hero_url": null,
+      "name": "DOOM Eternal: The Ancient Gods - Part Two (PC)",
+      "content_rating_age": 17,
+      "microsoft_product_type": "Game",
+      "new": true,
+      "plans": [
+        "essential",
+        "pc",
+        "premium",
+        "ultimate"
+      ],
+      "approximate_size_bytes": null,
+      "genres": [
+        "Shooter"
+      ],
+      "premium": true,
+      "url": "https://www.xbox.com/en-US/games/store/doom-eternal-the-ancient-gods-part-two-pc/9N9LXX68LKWF",
+      "leaving_plans": [],
+      "plan_added_dates": {
+        "essential": "Dec 1, 2026",
+        "pc": "Dec 1, 2026",
+        "premium": "Dec 1, 2026",
+        "ultimate": "Dec 1, 2026"
+      },
+      "essential": true,
       "content_rating": {
         "LongName": "MATURE 17+",
         "Description": "For ages 17 and up",
@@ -40608,21 +40549,13 @@
           "Users Interact"
         ]
       },
-      "platforms": [
-        "PC (Microsoft Windows)"
+      "new_plans": [
+        "essential",
+        "pc",
+        "premium",
+        "ultimate"
       ],
       "developer": "id Software",
-      "trailers": [
-        {
-          "title": "The Ancient Gods, Part Two Official Launch Trailer",
-          "url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/878d2ba9-7648-454f-b614-9c27e2734f48-AVS.m3u8?packagedStreaming=true",
-          "type": "hls",
-          "source": "Microsoft",
-          "dash_url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/878d2ba9-7648-454f-b614-9c27e2734f48-AVS.mpd",
-          "thumbnail_url": "https://store-images.s-microsoft.com/image/apps.16756.14042627103975188.9e5c3c03-16b3-4a74-a9cd-c41b8e8632d5.a5970a45-494b-4fad-a7fd-3a19008925e1"
-        }
-      ],
-      "cover_url": "https://store-images.s-microsoft.com/image/apps.55245.14243883824176739.cbcfff65-214f-42eb-bf4d-f8e2d55d6f9e.c02ab960-3643-4f3d-86ba-0721993535c2",
       "images": [
         {
           "kind": "poster",
@@ -40640,14 +40573,81 @@
           "source": "Microsoft"
         }
       ],
+      "plan_added_date_sources": {
+        "essential": "Microsoft PassMetadataByPassProductId",
+        "pc": "Microsoft PassMetadataByPassProductId",
+        "premium": "Microsoft PassMetadataByPassProductId",
+        "ultimate": "Microsoft PassMetadataByPassProductId"
+      },
+      "publisher": "Bethesda Softworks",
+      "leaving": false,
+      "plan_added_date_precision": {
+        "essential": "day",
+        "pc": "day",
+        "premium": "day",
+        "ultimate": "day"
+      },
+      "leaving_plan_order": {},
+      "content_rating_value": "MATURE 17+",
       "trailer_url": null,
+      "trailers": [
+        {
+          "title": "The Ancient Gods, Part Two Official Launch Trailer",
+          "url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/878d2ba9-7648-454f-b614-9c27e2734f48-AVS.m3u8?packagedStreaming=true",
+          "type": "hls",
+          "source": "Microsoft",
+          "dash_url": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/878d2ba9-7648-454f-b614-9c27e2734f48-AVS.mpd",
+          "thumbnail_url": "https://store-images.s-microsoft.com/image/apps.16756.14042627103975188.9e5c3c03-16b3-4a74-a9cd-c41b8e8632d5.a5970a45-494b-4fad-a7fd-3a19008925e1"
+        }
+      ],
+      "microsoft_trailers_raw": [
+        {
+          "ClosedCaptionsURL": null,
+          "FormatURL": {
+            "Smooth": null,
+            "Dash": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/878d2ba9-7648-454f-b614-9c27e2734f48-AVS.mpd",
+            "Hls": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/is/content/microsoftassets/878d2ba9-7648-454f-b614-9c27e2734f48-AVS.m3u8?packagedStreaming=true"
+          },
+          "PreviewImageURL": "https://store-images.s-microsoft.com/image/apps.16756.14042627103975188.9e5c3c03-16b3-4a74-a9cd-c41b8e8632d5.a5970a45-494b-4fad-a7fd-3a19008925e1",
+          "Caption": "The Ancient Gods, Part Two Official Launch Trailer"
+        }
+      ],
+      "screenshot_urls": [
+        "https://store-images.s-microsoft.com/image/apps.12657.14243883824176739.cbcfff65-214f-42eb-bf4d-f8e2d55d6f9e.56b5b3b1-a225-4fc2-94f6-8caeddab0193",
+        "https://store-images.s-microsoft.com/image/apps.28460.14243883824176739.cbcfff65-214f-42eb-bf4d-f8e2d55d6f9e.36b1f997-87e9-4345-b1c4-703260f041a3",
+        "https://store-images.s-microsoft.com/image/apps.59341.14243883824176739.cbcfff65-214f-42eb-bf4d-f8e2d55d6f9e.b323e6ba-8bff-4efe-91cb-cfe2e6fb2a2a",
+        "https://store-images.s-microsoft.com/image/apps.10878.14243883824176739.cbcfff65-214f-42eb-bf4d-f8e2d55d6f9e.ce73a17a-316e-4090-9a55-0c97888a6448",
+        "https://store-images.s-microsoft.com/image/apps.28786.14243883824176739.cbcfff65-214f-42eb-bf4d-f8e2d55d6f9e.a20130a8-c259-4035-96fb-37865434d068",
+        "https://store-images.s-microsoft.com/image/apps.7253.14243883824176739.cbcfff65-214f-42eb-bf4d-f8e2d55d6f9e.008132fd-e620-4b3b-a61b-c296ae743d45"
+      ],
+      "related_games": [],
+      "content_rating_system": "ESRB",
+      "year": 2021,
+      "gameplay_url": null,
+      "release_date": "March 18th, 2021",
+      "leaving_dates": {},
+      "plan_added_date_platforms": {},
+      "ea_play": false,
+      "platforms": [
+        "PC (Microsoft Windows)"
+      ],
+      "product_id": "9N9LXX68LKWF",
+      "pc_game_pass": true,
+      "ultimate": true,
+      "ubisoft_classics": false,
+      "new_plan_order": {
+        "essential": 1,
+        "pc": 16,
+        "premium": 16,
+        "ultimate": 16
+      },
       "completionist_hours": 5,
-      "main_plus_extras_hours_type": "community_average",
-      "completionist_hours_type": "community_average",
-      "main_story_hours_type": "main_story",
-      "main_story_hours_estimate_type": "hltb_main_story_average",
       "main_plus_extras_hours": 4,
+      "main_plus_extras_hours_type": "community_average",
+      "main_story_hours_type": "main_story",
       "main_story_hours": 4,
+      "completionist_hours_type": "community_average",
+      "main_story_hours_estimate_type": "hltb_main_story_average",
       "localized_descriptions": {
         "de": "Führe die Saga des DOOM Slayers in einem letzten Kampf zu ihrem Höhepunkt. Nachdem du ein uraltes Übel geweckt hast, musst du die verstreuten Sentinel-Krieger vereinen, die letzte Festung der Hölle belagern und dich bis zum Dunklen Lord vorkämpfen. Der zweite Teil der Kampagnenerweiterung bringt neue Schlachtfelder, mächtige Gegner und die entscheidende Konfrontation. Ein kompromissloses Finale, in dem jeder Treffer und jede Bewegung zählt.",
         "es": "La segunda expansión de DOOM Eternal pone el broche final a la saga del DOOM Slayer. Al desafiar a los dioses has despertado un mal ancestral. Reúne a las fuerzas dispersas de los Centinelas, asedia la última fortaleza del Infierno y enfréntate a su señor en una campaña que lleva la acción de la serie a una escala todavía mayor.",
@@ -55194,9 +55194,9 @@
         "Racing & flying"
       ],
       "platforms": [
+        "PC (Microsoft Windows)",
         "Xbox One",
         "Xbox Series X|S",
-        "PC (Microsoft Windows)",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {
@@ -55520,8 +55520,8 @@
         "Racing & flying"
       ],
       "platforms": [
-        "Xbox Series X|S",
         "PC (Microsoft Windows)",
+        "Xbox Series X|S",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {
@@ -61561,9 +61561,9 @@
         "Shooter"
       ],
       "platforms": [
-        "PC (Microsoft Windows)",
         "Xbox One",
         "Xbox Series X|S",
+        "PC (Microsoft Windows)",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {
@@ -76117,8 +76117,8 @@
         "Simulation"
       ],
       "platforms": [
-        "Xbox Series X|S",
         "PC (Microsoft Windows)",
+        "Xbox Series X|S",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {
@@ -77497,8 +77497,8 @@
         "Action & adventure"
       ],
       "platforms": [
-        "PC (Microsoft Windows)",
         "Xbox Series X|S",
+        "PC (Microsoft Windows)",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {
@@ -84434,8 +84434,8 @@
         "Action & adventure"
       ],
       "platforms": [
-        "Xbox Series X|S",
         "PC (Microsoft Windows)",
+        "Xbox Series X|S",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {
@@ -113456,9 +113456,9 @@
         "Role playing"
       ],
       "platforms": [
+        "PC (Microsoft Windows)",
         "Xbox One",
         "Xbox Series X|S",
-        "PC (Microsoft Windows)",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {
@@ -121132,9 +121132,9 @@
         "Sports"
       ],
       "platforms": [
+        "PC (Microsoft Windows)",
         "Xbox One",
         "Xbox Series X|S",
-        "PC (Microsoft Windows)",
         "Cloud Gaming"
       ],
       "plan_added_date_sources": {
@@ -135671,7 +135671,7 @@
   },
   "local_catalogue": {
     "source": "Subli.one persistent local catalogue",
-    "generated_at": "2027-01-01T23:25:12+00:00",
+    "generated_at": "2027-01-02T05:30:17+00:00",
     "record_count": 777,
     "active_count": 769,
     "dlc_record_count": 11,
